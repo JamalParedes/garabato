@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Garabato">
+<meta name="description" content="Busca una canción y tócala: letra, acordes, diagramas y rasgueo. Con el estilo de un cuaderno rayado.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-192.png">
+<title>Garabato</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg id="bg" aria-hidden="true"><defs><pattern id="tile" width="400" height="800" patternUnits="userSpaceOnUse"><g id="doodles" fill="none" stroke="#f2f0e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".3"></g></pattern></defs><rect width="100%" height="100%" fill="url(#tile)"/></svg>
+<div id="grain"></div><div id="vig"></div>
+
+<main id="inicio">
+  <header class="logo"><h1>Garabato</h1><svg id="raya" viewBox="0 0 300 16" aria-hidden="true"></svg><p>busca una canción y tócala</p></header>
+  <form id="buscador" role="search">
+    <input id="q" type="search" placeholder="canción o artista" aria-label="Canción o artista" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+    <button aria-label="Buscar"><svg viewBox="0 0 24 24" class="ico"><path d="M10.2 3.6C6 3.4 3.4 6.4 3.5 10.2c.1 4 3 6.6 6.8 6.5 3.9-.1 6.5-3 6.4-6.7C16.6 6.3 14 3.8 10.2 3.6ZM15.5 15.3l5.3 5.5"/></svg></button>
+  </form>
+  <p id="estado" role="status"></p>
+  <ul id="resultados" class="lista"></ul>
+  <section id="mias"><h2>Mis canciones</h2><ul id="guardadas" class="lista"></ul><p id="vacio" class="nota">Aquí quedan las que guardes, y funcionan sin internet.</p></section>
+  <nav class="fila centro">
+    <button id="nueva" class="bt">+ escribir una</button>
+    <a class="bt" href="https://jamalparedes.github.io/afinador/" target="_blank" rel="noopener">afinador</a>
+    <button id="ajustes" class="bt">ajustes</button>
+  </nav>
+</main>
+
+<main id="cancion" hidden>
+  <header class="top">
+    <button id="volver" class="red" aria-label="Volver"><svg viewBox="0 0 24 24" class="ico"><path d="M20 12.2 4.5 12M11 5 4.3 12l6.5 6.8"/></svg></button>
+    <div class="tit"><h1 id="cTitulo"></h1><p id="cArtista"></p></div>
+    <button id="guardar" class="red" aria-label="Guardar" aria-pressed="false"><svg viewBox="0 0 24 24" class="ico"><path d="M12 20.5C5 15.5 2.8 12 3.2 8.6 3.7 4.6 8.9 3.2 12 7.6c2.8-4.4 8.2-3.2 8.8.8.5 3.6-1.9 7.1-8.8 12.1Z"/></svg></button>
+  </header>
+  <div class="cols">
+    <section id="hoja" aria-label="Letra y acordes"></section>
+    <aside id="panel">
+      <div id="ahora" aria-live="off"></div>
+      <div class="fila ctl">
+        <div class="paso"><span>tono</span><button id="tonoMenos" aria-label="Bajar tono">−</button><b id="tonoV">0</b><button id="tonoMas" aria-label="Subir tono">+</button></div>
+        <div class="paso"><span>cejilla</span><button id="capoMenos" aria-label="Bajar cejilla">−</button><b id="capoV">0</b><button id="capoMas" aria-label="Subir cejilla">+</button></div>
+        <button id="facil" class="bt">versión fácil</button>
+      </div>
+      <p id="suena" class="nota"></p>
+      <h2>Acordes</h2><div id="diagramas"></div>
+      <h2>Rasgueo <small>sugerido</small></h2>
+      <div id="rasgueo"></div>
+      <div class="fila ctl">
+        <select id="patron" aria-label="Patrón de rasgueo"></select>
+        <div class="paso"><span>bpm</span><button id="bpmMenos" aria-label="Más lento">−</button><b id="bpmV">100</b><button id="bpmMas" aria-label="Más rápido">+</button></div>
+        <button id="practicar" class="bt">practicar</button>
+      </div>
+      <div id="tabs"></div>
+      <h2>Más versiones</h2>
+      <div class="fila"><button id="pegar" class="bt">pegar versión</button><button id="oir" class="bt">sacar del audio</button><button id="editar" class="bt">corregir</button><button id="otras" class="bt">otras letras</button></div>
+      <p class="nota">Búscala, cópiala entera y pégala aquí:</p>
+      <div id="enlaces" class="fila"></div>
+    </aside>
+  </div>
+  <footer id="barra">
+    <button id="tocar" aria-label="Tocar"><svg viewBox="0 0 24 24" class="ico"><path id="tocarI" d="M7 4.2 19.5 12 7.2 20Z"/></svg></button>
+    <div class="medio"><input id="pos" type="range" min="0" max="1" step="0.1" value="0" aria-label="Posición"><div class="fila sep"><span id="tiempo">0:00</span><span id="durV">0:00</span></div></div>
+    <button id="vel" class="red" aria-label="Velocidad">1×</button>
+    <button id="bucle" class="red" aria-label="Repetir una parte" aria-pressed="false"><svg viewBox="0 0 24 24" class="ico"><path d="M5 11c0-3 2-4.5 5-4.5h8.5M15.5 3l3.5 3.5-3.5 3.5M19 13c0 3-2 4.5-5 4.5H5.5M8.5 21 5 17.5 8.5 14"/></svg></button>
+  </footer>
+</main>
+
+<dialog id="dlg"><div class="shead"><h2 id="dlgT"></h2><button id="dlgX" class="red" aria-label="Cerrar">✕</button></div><div id="dlgC"></div></dialog>
+<div id="toast" role="status"></div>
+<audio id="audio"></audio>
+<noscript>Garabato necesita JavaScript.</noscript>
+<script src="musica.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
