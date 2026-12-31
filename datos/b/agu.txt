@@ -1,0 +1,435 @@
+141	2	Feel This Moment	Christina Aguilera, Pitbull
+1180	1	Aguacero	Bad Bunny
+1822	3	Moves Like Jagger	Christina Aguilera, Maroon 5
+1967	4	Bajo El Agua	Manuel Medrano
+2795	3	Hoy Tengo Ganas De Ti	Alejandro Fernández, Christina Aguilera
+2843	3	Lady Marmalade	Christina Aguilera, Lil' Kim, Mýa
+3114	2	Bandido De Amores	Antonio Aguilar, Joan Sebastian
+3661	2	Dime Cómo Quieres	Christian Nodal, Ángela Aguilar
+3663	4	Dirrty	Christina Aguilera, Redman
+4148	3	Algo Novo	Kemuel, Lukas Agustinho
+4752	4	Água de Beber	Antônio Carlos Jobim, Astrud Gilberto
+4824	4	Burn It	Agust D, MAX
+4831	2	Candyman	Christina Aguilera
+4854	1	Como Pez Sin Agua	Los Inquietos Del Norte
+4905	2	El Hijo Desobediente	Antonio Aguilar
+5197	5	Pero Me Acuerdo de Tí	Christina Aguilera
+5227	5	Que Me Entierren Con La Banda	Antonio Aguilar
+5706	3	Gotas De Agua Dulce	Juanes
+6390	2	Do What U Want	Christina Aguilera, Lady Gaga
+7159	6	Come on over Baby (All I Want Is You)	Christina Aguilera
+8006	2	Ain't No Other Man	Christina Aguilera
+8111	4	Can't Hold Us Down	Christina Aguilera, Lil' Kim
+8654	4	Por Una Mujer Bonita	Pepe Aguilar
+9536	1	Lamberto Quintero	Antonio Aguilar
+9861	8	Sobre As Águas	Davi Sacer, Trazendo a Arca
+10395	2	Dear my friend	Agust D, Kim Jong Wan of NELL
+10827	2	Mi Gusto Es	Antonio Aguilar
+12002	2	La Chancla	Antonio Aguilar
+12784	4	Aguanile	Marc Anthony
+14352	2	Albur De Amor	Antonio Aguilar
+14560	2	Como Aceite Y Como El Agua	Los Tigres Del Norte
+14686	2	El Moro De Cumpas	Antonio Aguilar
+14706	4	Espelhos d'Água	Patricia Marx, Seu Jorge
+15836	3	Ven y camina conmigo	Bunbury, Pepe Aguilar
+16006	2	Agua	Los Piojos
+16007	5	Agua de Jamaica	Maluma
+16886	3	Loyal Brave True	Christina Aguilera
+16897	5	Magdalena	Freddie Aguilar
+17751	2	Your Body	Christina Aguilera
+17786	2	A Las Once De La Noche	Antonio Aguilar
+18249	2	El Chivo	Antonio Aguilar
+18284	3	Estrella Polar	Juan Aguirre, Pereza
+18689	2	Just A Fool	Blake Shelton, Christina Aguilera
+19486	3	The Voice Within	Christina Aguilera
+19763	2	Agua Con Chia	Sous-Sol
+19983	2	Caballo Prieto Azabache	Antonio Aguilar
+20221	2	El Aguacatero Michoacano	Los Originales De San Juan
+20225	1	El Cantador	Antonio Aguilar
+20237	3	Ella Es Agua	El Plan De La Mariposa
+20746	1	La Cruda	Antonio Aguilar
+20939	3	Minamahal Kita	Freddie Aguilar
+21242	2	Recuérdame Bonito	Pepe Aguilar
+21246	4	Reflection	Christina Aguilera
+22432	1	El Patas Blancas	Antonio Aguilar
+22858	2	Juan Charrasqueado	Antonio Aguilar
+23258	4	Not Myself Tonight	Christina Aguilera
+24099	2	Ya Viene Amaneciendo	Antonio Aguilar
+24779	5	Esclavo Y Amo	Pepe Aguilar
+25329	3	La Mal Sentada	Antonio Aguilar
+26064	4	Show Me How You Burlesque	Christina Aguilera
+26745	2	Aguardiente	Christian Nodal
+26746	5	Agujetas de Color de Rosa (Pink Shoe Laces)	Los Hooligans
+27394	2	El Caballo Bayo	Antonio Aguilar
+27430	3	En tu agujero	Marea
+28218	3	Magbago Ka	Freddie Aguilar
+29168	4	Tu Amor Fue una Mentira	Agua Marina
+29508	3	Água de Oceano	Victor & Leo
+29540	2	Almohada	Pepe Aguilar
+29567	4	Anak	Freddie Aguilar
+29626	2	Ay, Chabela	Antonio Aguilar
+29954	2	Copitas De Mezcal	Antonio Aguilar
+29984	4	Cuatro Meses (Que Se Te Quite Ese Orgullo)	Antonio Aguilar
+30226	1	Falsas Esperanzas	Christina Aguilera
+31356	2	Problema	Freddie Aguilar
+32256	4	You Lost Me	Christina Aguilera
+32382	5	Águas Purificadoras	Ana Paula Valadão, Diante do Trono
+33713	3	Katarungan	Freddie Aguilar
+34219	2	Noches Tenebrosas	Antonio Aguilar
+34408	1	Por Esa Calle Vive	Antonio Aguilar
+34854	4	Su Veneno	La Inolvidable Banda Agua De La Llave
+35534	2	Agua de Estrellas	Happy Banda, Rafa Martínez, Ravi Ramoneda
+35995	2	Como El Agua - Tangos	Camaron De La Isla, Paco de Lucía, Tomatito
+36582	3	Hasta que el cuerpo aguante	Mägo de Oz
+37149	5	Llamarada	Pepe Aguilar
+37266	2	Mas Alto Que Las Aguilas	Pepe Aguilar
+37612	3	Paloma Ajena	Agua Marina
+40298	1	Infatuation	Christina Aguilera
+40838	5	Muerto en Vida	La Inolvidable Banda Agua De La Llave
+41153	1	Por Siempre Tú	Christina Aguilera
+42419	5	Agua	Valeria Castro
+42966	4	Como Dona a Su Agujero	Sam Sam
+43282	4	El Dicharachero	Antonio Aguilar
+43654	5	Hay Un Ser	Antonio Aguilar
+44338	2	Magulang	Freddie Aguilar
+44443	4	Mía	Belén Aguilera
+44674	3	Nunca Te Dejaré	Art Aguilera
+45114	1	Santo	Christina Aguilera, Ozuna
+45786	5	Tough Lover	Christina Aguilera
+45798	10	Tres Agujas	Fito Paez
+46155	4	You Can't Escape Me	Elephants Love Ecstasy, Jorge Aguilar II
+46311	4	Água de Coco	Marcos Valle
+46312	2	Agua del Amor	Ayla Schafer
+46443	4	Ánimas Que No Amanezca	Antonio Aguilar
+46753	5	But I Am A Good Girl	Christina Aguilera
+47648	4	Hay Que Salir del Agujero Interior	Virus
+47930	4	Impossible	Christina Aguilera
+48169	1	La Primera Con Agua	Vicente Fernández
+48655	4	My God Is Good	Uche Agu
+48926	3	Pangako	Freddie Aguilar
+49477	3	Something's Got A Hold On Me	Christina Aguilera
+50118	3	Walk Away	Christina Aguilera
+50716	4	Bayan KO	Freddie Aguilar
+50838	4	Botellita De Tequila	Pepe Aguilar
+50885	3	Buhay	Freddie Aguilar
+51081	5	Como Agua Caliente	Los Reyes Locos
+51862	6	Haunted Heart	Christina Aguilera
+52424	3	La Mula Chula	Antonio Aguilar
+52734	2	Me Importa Poco	Antonio Aguilar
+53253	2	Por El Amor A Mi Madre	Antonio Aguilar
+53631	3	Si Tú Te Vas	Pepe Aguilar
+55849	3	El Beso del Final	Christina Aguilera
+56904	2	La Tumba Abandonada	Antonio Aguilar
+57591	8	O Cheiro das Águas	Ana Paula Valadão, Diante do Trono
+58461	3	Sulat	Freddie Aguilar
+59549	2	Amar Aguner Chhai	Raj Barman
+60032	2	Cartas Marcadas	Antonio Aguilar
+60553	3	El Diccionario	Conjunto Agua Azul
+60558	5	El Mejor Guerrero - De "Mulán"	Christina Aguilera
+60561	1	El Ojo De Vidrio	Antonio Aguilar
+60607	3	Entre Dos Aguas	Paco de Lucía
+60618	4	Esa Mujer	Pepe Aguilar
+61695	1	La Rica Pobre	Antonio Aguilar
+61946	7	Loving Me 4 Me	Christina Aguilera
+62096	6	Mi Reflejo	Christina Aguilera
+62744	3	Quiero Ser Agua Fresca	José Luis Perales
+62952	2	Se Mueven las Aguas	Luis Santiago
+64374	2	Amor del Bueno	Conjunto Agua Azul
+64859	2	Castle Walls	Christina Aguilera, T.I.
+65447	1	Estudyante Blues	Freddie Aguilar
+66691	5	Let There Be Love	Christina Aguilera
+67907	3	Sal Y Agua	Los Vallenatos De La Cumbia
+68063	3	Si Cojo el Fusil	Scila, Sons of Aguirre
+69488	3	Agua y Sal	Rosario
+70242	3	Con Agüita y Con Jabón	Joss Favela
+70471	3	Dime	Andy Aguilera
+70633	2	El Caballo Blanco	Antonio Aguilar
+70648	2	El Toro Serrano	Pepe Aguilar
+70768	4	Fall On Me	A Great Big World, Christina Aguilera
+71822	3	Keeps Gettin' Better	Christina Aguilera
+72384	1	Mercy on Me	Christina Aguilera
+72926	3	Paso Del Norte	Antonio Aguilar
+73077	1	Prisionero De Tus Brazos	Antonio Aguilar
+73294	2	Sa Kabukiran	Freddie Aguilar
+74971	4	Agua Con Amor	Los Iracundos
+74972	3	Aguilita	Adrian Freedman, Lua Maria
+75565	1	Canción Mixteca	Antonio Aguilar
+75619	2	Chaparrita Consentida	Pepe Aguilar
+76070	2	Donde las Aguilas Se Atreven	Attaque 77
+77729	4	Los que Llevan Buenas Nuevas. (Rom 10:14-15)	Maria Agustina, Santiago Benavides
+78249	5	Noches Eternas	Antonio Aguilar
+78338	2	Oh Mother	Christina Aguilera
+80355	2	Ya No Te Aguanto	La Leyenda
+80582	6	Accelerate	2 Chainz, Christina Aguilera, Ty Dolla $ign
+81659	5	Despedida Con La Banda	Antonio Aguilar
+84967	6	Soar	Christina Aguilera
+85616	5	Todo Es Amor	Oscar Agudelo
+85758	4	Underappreciated	Christina Aguilera
+85866	2	Vuela Palomita	Dilbert Aguilar y su Orquesta La Tribu
+86853	2	Bionic	Christina Aguilera
+87001	2	Buhay Nga Naman Ng Tao	Freddie Aguilar
+88333	3	Hay Que Saber Perder	Antonio Aguilar
+89155	2	La Cantinera	Antonio Aguilar
+89192	3	La Reina	Christina Aguilera
+91083	3	Slow Down Baby	Christina Aguilera
+91686	5	The Right Man	Christina Aguilera
+91926	2	Tú eres el agua viva	Hermana Glenda
+91967	4	Twice	Christina Aguilera
+91997	4	Un lazo rojo, un agujero	Coque Malla, Kase.O
+92741	2	Agua Con Sal	José José
+92973	2	Aquel Amor	Agustín Lara, Pedro Vargas
+93738	4	Cruz	Christina Aguilera
+94043	4	Dos Amores	Pepe Aguilar
+94151	1	El Golpe Traidor	Antonio Aguilar
+95512	2	Keep on Singin' My Song	Christina Aguilera
+96201	1	Mi Amigo el Tordillo	Antonio Aguilar
+96392	2	Nada Más Decídete	Juan Gabriel, Ángela Aguilar
+98531	3	Understand	Christina Aguilera
+98540	3	Unless It's With You	Christina Aguilera
+99770	3	Blank Page	Christina Aguilera
+100198	5	Como el Agua y el Aceite	Melendi
+100664	5	Eco	El David Aguilar
+102268	1	La Del Morral	Antonio Aguilar
+102293	2	La Que Sea	Antonio Aguilar
+102480	2	Lift Me Up	Christina Aguilera
+102494	6	Like I Do	Christina Aguilera, GoldLink
+102669	6	Love Will Find a Way	Christina Aguilera
+102889	3	Mensajes Del Agua	Macaco
+104718	2	Tampico Hermoso	Antonio Aguilar
+105343	4	Un Cuento Sobre el Agua	La Oreja de Van Gogh
+106328	3	Army of Me	Christina Aguilera
+107653	1	El Potro Lobo Gateado (La Yegua Colorada)	Antonio Aguilar
+107701	2	Enamorado de Ti	La Inolvidable Banda Agua De La Llave
+108041	3	Fuerte No Soy	Pepe Aguilar
+109851	6	Maria	Christina Aguilera
+110738	2	Pobre Bohemio	Antonio Aguilar
+112460	6	Un Bolero para Lorena	Daniel, Me Estás Matando, Los Aguas Aguas
+112819	4	When You Put Your Hands on Me	Christina Aguilera
+113275	3	Agua de Mar	Alejandro Fernández
+113276	2	Aguacates y Mangos	Little Pepe
+118071	2	Qué Te Ha Dado Esa Mujer	Antonio Aguilar
+118345	4	Salado	Pepe Aguilar
+118992	2	Sucio Plan	I.R.A. Infexion Respiratoria Aguda
+119735	5	Tu Corazon Ya No Aguanta Pela	Vico C
+120246	4	Without You	Christina Aguilera
+122698	4	Fuerza para aguantar - Strength to Endure	A.N.I.M.A.L., Chuck Jhonson and Juan Jose Burgos, Richard Kaplan
+123333	5	I Am	Christina Aguilera
+123398	1	I Got Trouble	Christina Aguilera
+125009	3	No Aguanta	Luifer Cuello
+125222	3	On Our Way	Christina Aguilera
+125915	1	Saca Agua	Jeff Morales
+126405	3	Somos Nada	Christina Aguilera
+128313	2	Aguardiente	Los Choclok
+128371	3	All I Need	Christina Aguilera
+128834	1	Birds Of Prey	Christina Aguilera
+129992	2	El Puente Roto	Antonio Aguilar
+130853	5	Here to Stay	Christina Aguilera
+134364	3	Soy Tu Agua	Javiera Parra, Los Imposibles
+134509	3	Stronger Than Ever	Christina Aguilera
+136273	3	Agua Caliente	Fausto
+136816	2	Best Of Me	Christina Aguilera
+141445	5	Palomas Que Andan Volando	Antonio Aguilar
+143464	3	Traguito	Christina Aguilera
+143553	4	Tus Mentiras	Pepe Aguilar
+144571	5	Agua	Mannarino
+144572	2	Agua Salada	Uff
+144573	1	Aguatera	Feli Colina
+145362	2	Bule De Agua Fresca	Joan Sebastian
+146037	4	Deserve	Christina Aguilera
+146085	3	Dile	Luis Aguile
+148530	1	Light Up The Sky	Christina Aguilera
+149529	1	Ojitos Verdes	Antonio Aguilar
+149829	4	Perra Aguardientera	Chite
+150632	5	Sing For Me	Christina Aguilera
+152844	2	Agua Salada	Los Rumberos, Ximena Sariñana
+152845	4	Aguas Abril	Bebe, Luis Pastor
+153499	2	Bolacha de Água e Sal	Palavra Cantada
+153849	5	Ciudad Solitaria	Luis Aguile
+154061	3	Cuidado	Pepe Aguilar
+154065	4	Cumbia de la Bici	El David Aguilar
+154309	3	Distancia	Ale Aguirre
+154359	1	Dolor	Agua Bendita
+155912	4	I Will Be	Christina Aguilera
+156479	5	La Vida Pasa Felizmente	Luis Aguile
+156654	3	Liberation	Christina Aguilera
+158210	2	Que padre es las vida	Luis Aguilar
+161021	3	Agua Pasada	Camilo Sesto
+161831	3	Camina Entre Aguas	Grupo Mojado
+162656	2	El Aguacero	El Gran Combo De Puerto Rico
+164403	2	Juanita Banana	Luis Aguile
+164567	4	La Grey Zuliana	Ricardo Aguirre
+164621	5	Las Nieves De Enero	Antonio Aguilar
+169202	4	Agua de Rosas	Lila Downs, Niña Pastori, Soledad
+169482	5	Anywhere But Here	Christina Aguilera
+173908	4	Morir De Amor	Antonio Aguilar
+174547	1	Pa' Que Revuelcas El Agua	El Chapo De Sinaloa
+174848	7	Puente Sobre Aguas Turbulentas	Camilo Sesto
+177779	4	A La Ventana Carolina	El David Aguilar
+178230	3	Atentado Terrorista	I.R.A. Infexion Respiratoria Aguda
+178985	3	Chorro de Agua	El Dipy
+181826	3	La Chatunga	Luis Aguile
+181878	2	Laguna De Pesares	Antonio Aguilar
+182115	2	Little Dreamer	Christina Aguilera
+182933	3	Nieve y Agua	Marcos Vidal
+183534	4	Pinocho	Luis Aguile
+187107	3	Antisocial	I.R.A. Infexion Respiratoria Aguda
+188062	5	Como Agua y Aceite	Los Socios Del Ritmo
+188109	1	Corrido Del General Zapata	Antonio Aguilar
+188309	1	Debaixo D'Água	Arnaldo Antunes
+188704	3	El Camino de la Humanidad	I.R.A. Infexion Respiratoria Aguda
+188731	2	El Perro Negro	Antonio Aguilar
+190353	5	Infiel	Luis Aguile
+191933	2	No Se Pué Aguantar	Peret
+193846	6	Tanto	Alas de Águila
+204579	1	Agujero (Sin Tetas No Hay Paraíso)	JOX
+206349	3	Dos Palomas al Volar	Antonio Aguilar
+208450	2	Kuhu Shurey Moner Agun	Helal
+209904	3	Okupa	Agua Bendita
+211331	2	Soy Un Pobre Agujero	León Gieco
+211867	5	The Glory	Uche Agu
+213474	3	Agua Caliente	Fabian Corrales
+213475	3	Agua Fresca	Charijayac
+213476	4	Agua viva	Tercer Cielo
+213477	5	Aguas Negras	Mi Ultima Solucion
+215221	1	Dynamite	Christina Aguilera
+218925	5	Pegue a Senha e Aguarde	Zander
+219628	5	Ser de Viento y Agua	Edgar Oceransky, Los Claxons
+222200	4	Agua de Dos Ríos	Camilo Sesto
+222201	1	Agua Que Va Caer	Santana
+223038	2	Camarero Champagne	Luis Aguile
+224020	1	En Toda La Chapa	Antonio Aguilar
+224059	5	Esperar	Alas de Águila
+224781	3	Hay Casi Un Metro Al Agua	Catupecu Machu
+225767	2	Just Be Free	Christina Aguilera
+228224	2	Selamat Pagi Malam	Agustin Oendari
+230419	6	Ya No Estarás	Ale Aguirre
+230470	3	You Are What You Are (Beautiful)	Christina Aguilera
+230732	2	About Father [Ala-Ala]	Freddie Aguilar
+230773	4	Agua Con Sal	Real De Catorce
+230774	5	Agua De Estrellas	Sage & Sun
+232358	4	Dime, ¿qué tiras al agua?	Alberto Cortez
+232609	3	El Aguacate	Alberto Plaza
+234914	3	Llevo el Futbol en la Sangre	Kun Agüero, Los Leales
+239305	5	Agua	Fernando Cabrera
+239306	4	Agua bendita	Rosana
+239307	4	Água de Lua	Djavan
+239308	2	Agua Dulce	Banda El Recodo
+239309	3	Aguamarina	Los Jaivas
+239310	2	Aguas Profundas	En Tu Presencia
+239311	2	Agung Dan Mulialah Tuhanku	Nikita
+241903	4	Harry Punker	I.R.A. Infexion Respiratoria Aguda
+243566	5	Luis Pulido	Antonio Aguilar
+243591	3	Madre Agua	Alonso Del Rio
+247784	3	Agua del Desierto	Arturo Meza
+247785	4	Aguas Danzantes	Prana
+247786	2	Aguinaldo	Gatillazo
+247787	3	Agung Dan Mulia	Giving My Best
+248880	2	Con el Agua en los Pies	Los Caballeros De La Quema
+249569	5	Era Mi Abuelo	El David Aguilar
+251460	5	La Magia de Tus Ojos	Natalia Aguilar
+256009	3	Aguante La Amistad (Set You Free This Time)	Sui Generis
+256010	2	Águila En El Viento	Joan Sebastian
+257035	5	Cielos Abiertos	Art Aguilera
+257731	1	El aguacero	Pedro Infante
+257732	3	El Aguila y el Condor	Eros Ramazzotti
+257814	5	En Contra de Ellos	I.R.A. Infexion Respiratoria Aguda
+258675	2	Himig Pasko	Freddie Aguilar
+260729	2	No Me Puedo Aguantar	Ricardo Montaner
+264140	2	Agua	Los Cafres
+264141	3	Agua de Mar	Mexicanto
+264142	3	Agüita Pa'l Calor	Rio
+265222	5	Como agua caliente	Yerba Brava
+265879	3	Esperaremos en Tí	Art Aguilera
+272150	5	Aguanieve	Ases Falsos
+272151	1	Agujita De Oro	Kapanga
+272152	4	Agung Cintamu	Munif Ahmad
+272913	2	Caminar sobre las aguas	Heroicos sobrevivientes
+273183	4	Como Agua en el Desierto	Diego Torres
+276089	2	Medley Cumbiones: Agua Que No Has de Beber / La Pena del Campesino / Negrito Cumbá / La Arañita	La Sonora De Tommy Rey
+279836	5	Agua Castradora	Mole
+280591	6	Caminar sobre el agua	Avalanch
+284771	4	Que Te Vaya Bonito	Antonio Aguilar
+285549	2	Spend the Time with You	Joni Agung, Steven Jam
+287474	3	Aguanta el tipo	Rosendo
+287475	3	Aguila Que Ama	Martín Valverde
+288457	5	Con Amor o Sin Amor	Luis Aguile
+288977	2	El Mariachi	Luis Aguilar
+290807	3	Las Manos Dentro del Agua	Aroah, Nacho Vegas
+294962	2	Agua bendita	Los Tres
+294963	4	Agua en Marte	Kapanga
+296246	5	Diwa Ng Pasko	Freddie Aguilar
+296637	1	Fanny	Luis Aguile
+298086	1	La punta de la aguja	Ramoncin
+299193	3	Ojos Sangrados	I.R.A. Infexion Respiratoria Aguda
+300077	4	Si Me Permites	Conjunto Agua Azul
+301346	3	Vestidos de Agua	Color Humano
+302075	1	Água Viva	Raul Seixas
+302076	4	Aguas de Mar	Perrozompopo
+302077	2	Aguner Din Sesh Hobe Ekdin	Kavita Krishnamurthy, Kumar Sanu
+302869	3	Cerca del Agua	Joan Manuel Serrat
+303551	1	El Testamento / Baila Guadalupe / De COlombia a la Argentina / El Aguacero / Cielito Lindo / Río Mamoré / Trinidad / 488 Kilómetros / Cumbia Sobre el Mar	Cuarteto Imperial
+303624	2	Espelho (De Outra Agua)	Paulo Gonzo
+304103	1	Gotita de Agua	Otto de la Rocha
+307098	3	Sin agua - Maqueta	Rosana
+308033	3	Toda el agua del mundo	Gabo Ferro
+308289	2	Vida, Sol y Agua	Etiqueta Rock and Roll
+309797	5	Como Pez en el Agua	Andrea Tessa
+311663	2	La Cuichi	El David Aguilar
+311686	5	La piedra en el agua	Karamelo Santo
+311794	3	Lentejuelas	El David Aguilar
+312897	2	Peregrina	Antonio Aguilar
+315212	2	Aceite Y Agua	One Voice, Parousia
+315236	2	Aguas estancadas	Brotes de Olivo
+316092	4	Cristo es agua viva	Miguel Cassina
+317034	2	Hay un agujero	Los Enemigos
+319591	4	Sobre las Aguas	Trazendo a Arca
+319876	3	Te Coronamos Rey	Art Aguilera, BLEST
+320585	9	Waters Of March (Aguas De Marco)	Antônio Carlos Jobim
+321114	1	Agua blanca, pato negro	Gabo Ferro
+321115	3	Agua de Vida	Vino Nuevo
+322539	4	El Garaje	I.R.A. Infexion Respiratoria Aguda
+323476	7	Huella Mora	Carlos Aguirre, Fernando Silva, Luis Barbiero
+325867	3	Saca Agua de Esta Piedra	Heroicos sobrevivientes
+327039	2	Todas Estas Lágrimas	Charlie Monttana, Chava Aguilar
+328061	2	Agua Que No Has De Beber	Sara Montiel
+328923	2	Cielo Abierto (Agua Viva)	Hillsong en Español
+329216	3	De Agua	Arbolito
+330472	2	Hijo Del Agua	Francisca y Los Exploradores, Gonzalo Aloras
+331993	5	Mi Nave	Antonio Aguilar
+332945	2	Quiero Estar	Art Aguilera
+335631	4	Agua del grifo	Kiko Veneno
+336383	1	Cabeza Fuera del Agua	Miguel Mateos
+337297	3	En Agua Caliente	Rosendo
+341293	2	Silent Night / Noche de Paz	Christina Aguilera
+342533	3	Un Vaso de Agua (Al Enemigo)	Radio Futura
+343401	2	A Todo Dar	Antonio Aguilar
+343474	3	Agua Bendita	El Otro Yo
+343475	2	Agur Jaunak	The Kelly Family
+345144	3	El Agua es la Vida "El Pacucito"	El Canoero
+345155	2	El cóndor y el águila	Mancha De Rolando
+345242	5	En El Agua	The Kingston Trio
+345285	3	Eres Agua y Yo Sed	Organización Apache 16
+347437	4	Los Puntos	Bandalos Chinos, El David Aguilar, Tei Shi
+348673	4	Por el agua de Carmona	Gente del pueblo
+350354	4	Toca nas Águas	Ministério Apascentar de Louvor, Ministério Apascentar de Nova Iguaçu
+351510	1	Agua de Valencia	Los Rebeldes
+352526	5	Como el Agua a los Sembrados	Gustavo Chazarreta
+353218	2	Estrella de mar	Agustín Almeyda
+353547	2	Gaviota Perdida	El David Aguilar
+354940	4	La Pulga de Agua	Angelo Branduardi
+356402	2	Por debajo del agua	Pablo Guerrero
+357613	2	Tengo que empezar otra vez	Agustín Almeyda
+358373	4	Vamos Al Agua	Pablo Malaurie
+358459	3	Vuela aguila	Tercer Cielo
+359297	5	Agua en la Fuente	Chris Syler
+359298	2	Agua y Aceite	Mala Medicina
+360278	6	Click De Los Instantes	El David Aguilar
+360569	2	De Largo Vi Pasar Tus Dedos	El David Aguilar
+360932	2	El agua en sus cabellos	Hilario Camacho
+360980	5	El Verano	El David Aguilar, León Chávez Teixeiro, Lxs Pacientes del Psikiátrico
+367343	6	Agua de la Luna	Ivan Tarabelli, Javier Fioramonti, Jorge Fandermole
+367344	4	Agua Para Tu Sed	Savia
+367345	2	Agua Turbia	Julio de la Rosa
+367346	5	Aguas tranquilas	Duncan Dhu
+367347	2	Aguinaldo Tocuyano	Serenata Guayanesa
+369814	4	Gotas de Agua	Polter

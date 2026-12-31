@@ -1,0 +1,2000 @@
+36	2	Bring Me To Life	Evanescence
+38	2	Can't Stop	Red Hot Chili Peppers
+44	4	How You Remind Me	Nickelback
+73	2	I Want to Know What Love Is	Foreigner
+161	5	One Last Breath	Creed
+183	2	Alive	Pearl Jam
+185	7	All The Small Things	blink-182
+195	3	Best of You	Foo Fighters
+197	2	Black	Pearl Jam
+198	4	Black Hole Sun	Soundgarden
+206	2	Californication	Red Hot Chili Peppers
+213	2	Crazy Train	Ozzy Osbourne
+221	3	Disarm	The Smashing Pumpkins
+230	3	Enter Sandman	Metallica
+231	3	Everlong	Foo Fighters
+236	2	Fade to Black	Metallica
+249	2	Hey Joe	Jimi Hendrix
+260	2	In The End	Linkin Park
+269	4	Killing In The Name	Rage Against The Machine
+270	1	Knockin' On Heaven's Door	Guns N' Roses
+272	1	Last Kiss	Pearl Jam
+273	3	Learn to Fly	Foo Fighters
+278	2	Livin' On A Prayer	Bon Jovi
+285	2	More Than Words	Extreme
+296	2	Numb	Linkin Park
+297	2	Nutshell	Alice In Chains
+301	2	Otherside	Red Hot Chili Peppers
+304	2	Paranoid	Black Sabbath
+305	2	Patience	Guns N' Roses
+322	5	Smoke on the Water	Deep Purple
+323	4	Snow (Hey Oh)	Red Hot Chili Peppers
+333	1	Sweet Child O' Mine	Guns N' Roses
+344	4	The Wind Cries Mary	Jimi Hendrix
+347	2	Times Like These	Foo Fighters
+350	4	Under the Bridge	Red Hot Chili Peppers
+356	3	Wanted Dead Or Alive	Bon Jovi
+365	3	You're Gonna Go Far, Kid	The Offspring
+413	5	Monster	Skillet
+427	3	Rollin' (Air Raid Vehicle)	Limp Bizkit
+451	5	Animal I Have Become	Three Days Grace
+523	2	Sextape	Deftones
+561	4	Before I Forget	Slipknot
+564	3	Bleed It Out	Linkin Park
+583	4	Don't Cry	Guns N' Roses
+586	2	Down with the Sickness	Disturbed
+587	3	Dragula	Rob Zombie
+625	3	More Than a Feeling	Boston
+630	3	My Own Summer (Shove It)	Deftones
+638	2	Papercut	Linkin Park
+661	3	Take A Look Around	Limp Bizkit
+670	3	Throne	Bring Me The Horizon
+695	4	Behind Blue Eyes	Limp Bizkit
+699	4	Bodies	Drowning Pool
+704	3	Burn It to the Ground	Nickelback
+705	1	Can You Feel My Heart	Bring Me The Horizon
+717	5	Dark Necessities	Red Hot Chili Peppers
+746	2	I Miss You	blink-182
+751	4	Jessie's Girl	Rick Springfield
+799	3	Waiting for a Girl like You	Foreigner
+803	6	What's My Age Again?	blink-182
+837	3	BURN IT DOWN	Linkin Park
+854	4	(Don't Fear) The Reaper	Blue Öyster Cult
+860	5	Eye of the Tiger	Survivor
+872	2	Hail to the King	Avenged Sevenfold
+897	4	Just Pretend	Bad Omens
+906	3	Lips Of An Angel	Hinder
+931	2	Paralyzer	Finger Eleven
+948	3	Semi-Charmed Life	Third Eye Blind
+963	4	The Final Countdown	Europe
+965	2	The Zephyr Song	Red Hot Chili Peppers
+1004	2	Bed Of Roses	Bon Jovi
+1015	3	By the Way	Red Hot Chili Peppers
+1022	3	Courtesy Call	Thousand Foot Krutch
+1039	7	Falling Away from Me	Korn
+1059	4	In Too Deep	Sum 41
+1090	2	My Hero	Foo Fighters
+1113	3	Rosemary	Deftones
+1141	5	THE DEATH OF PEACE OF MIND	Bad Omens
+1159	4	Walk	Pantera
+1182	2	All Along the Watchtower	Jimi Hendrix
+1201	2	Bulls On Parade	Rage Against The Machine
+1209	3	Custer	Slipknot
+1229	3	First Date	blink-182
+1238	2	Hero	Skillet
+1293	3	Never Too Late	Three Days Grace
+1301	3	Nookie	Limp Bizkit
+1333	4	Smooth Criminal	Alien Ant Farm
+1445	4	Fat Lip	Sum 41
+1446	5	Feel Invincible	Skillet
+1456	2	Give It Away	Red Hot Chili Peppers
+1459	1	Headstrong	Trapt
+1475	4	In the Shadows	The Rasmus
+1505	3	My Generation	Limp Bizkit
+1507	4	My Own Prison	Creed
+1508	3	My Own Worst Enemy	Lit
+1517	6	No More Tears	Ozzy Osbourne
+1553	4	Second Chance	Shinedown
+1555	3	She Hates Me	Puddle Of Mudd
+1628	3	Ace of Spades	Motörhead
+1635	5	All My Life	Foo Fighters
+1636	2	All Summer Long	Kid Rock
+1672	4	Chokehold	Sleep Token
+1675	6	Come Out and Play	The Offspring
+1690	1	Digital Bath	Deftones
+1755	3	Hysteria	Def Leppard
+1795	3	Like A Villain	Bad Omens
+1797	3	Live And Let Die	Guns N' Roses
+1814	6	Master of Puppets	Metallica
+1830	4	Nightmare	Avenged Sevenfold
+1872	3	Something in Your Mouth	Nickelback
+1893	2	The Boys Are Back In Town	Thin Lizzy
+1894	3	The Devil in I	Slipknot
+1896	5	The Drug In Me Is You	Falling In Reverse
+1900	3	The Red	Chevelle
+1929	2	Wish You Were Here	Incubus
+1958	2	Another Life	Motionless In White
+1961	6	Aqua Regia	Sleep Token
+1964	4	ATWA	System Of A Down
+1979	1	Blurry	Puddle Of Mudd
+2028	3	Eyeless	Slipknot
+2039	6	For Whom The Bell Tolls	Metallica
+2060	3	Hit Me With Your Best Shot	Pat Benatar
+2067	4	I Believe in a Thing Called Love	The Darkness
+2068	2	I Don't Wanna Be Me	Type O Negative
+2073	5	I Stand Alone	Godsmack
+2109	2	Living Dead Girl	Rob Zombie
+2158	5	One	Metallica
+2198	4	Scars	Papa Roach
+2209	4	Sonne	Rammstein
+2214	3	Still Counting	Volbeat
+2232	3	The Resistance	Skillet
+2245	6	Violent Pornography	System Of A Down
+2263	4	You Could Be Mine	Guns N' Roses
+2281	4	Ausländer	Rammstein
+2282	2	Awake and Alive	Skillet
+2361	2	Every Morning	Sugar Ray
+2362	2	Every Rose Has Its Thorn	Poison
+2364	1	Everywhere I Go	Hollywood Undead
+2372	4	Fell On Black Days	Soundgarden
+2373	4	Fiesta Pagana	Mägo de Oz
+2378	5	Gone Away	The Offspring
+2386	4	Heat Of The Moment	Asia
+2412	2	If Today Was Your Last Day	Nickelback
+2421	5	Jaws	Sleep Token
+2507	3	Outside	Staind
+2512	5	Pardon Me	Incubus
+2528	3	Renegade	Styx
+2545	3	Shepherd of Fire	Avenged Sevenfold
+2556	1	Snuff	Slipknot
+2561	4	Spiders	System Of A Down
+2587	2	The Pot	TOOL
+2594	4	Today	The Smashing Pumpkins
+2595	3	Tom Sawyer	Rush
+2619	3	War of Change	Thousand Foot Krutch
+2668	4	Animals	Architects
+2678	2	Bad Medicine	Bon Jovi
+2691	3	Breaking the Law	Judas Priest
+2711	5	Dance With The Devil	Breaking Benjamin
+2746	3	FEEL NOTHING	The Plot In You
+2773	3	Gotta Be Somebody	Nickelback
+2783	2	Heavy	Kiiara, Linkin Park
+2806	4	I'm Not A Vampire	Falling In Reverse
+2820	6	In The End	Black Veil Brides
+2821	1	Indestructible	Disturbed
+2826	3	Just Breathe	Pearl Jam
+2859	2	Lost	Linkin Park
+2872	2	Lying from You	Linkin Park
+2898	2	Molinos De Viento	Mägo de Oz
+2913	3	No One Like You	Scorpions
+2931	5	Photograph	Def Leppard
+2936	3	Please Please Please Let Me Get What I Want	Deftones
+2938	4	Points of Authority	Linkin Park
+2939	2	Porn Star Dancing	Chad Kroeger, My Darkest Days, Zakk Wylde
+2941	3	Prison Song	System Of A Down
+2953	6	Radio	Rammstein
+2963	4	Runaway	Linkin Park
+2966	2	Satellite	Rise Against
+3004	4	Sweetness	Jimmy Eat World
+3008	4	Tell Me Baby	Red Hot Chili Peppers
+3017	2	The Rock Show	blink-182
+3018	3	The Rumbling	SiM
+3031	1	Undead	Hollywood Undead
+3034	1	Urgent	Foreigner
+3037	6	Vermilion, Pt. 2	Slipknot
+3048	2	We Belong	Pat Benatar
+3083	3	A Little Bit Off	Five Finger Death Punch
+3095	2	All I Wanna Do Is Make Love To You	Heart
+3101	2	Amber	311
+3124	3	Better Man	Pearl Jam
+3161	2	Creep	Stone Temple Pilots
+3209	4	Feeling This	blink-182
+3249	3	Holy Wars...The Punishment Due	Megadeth
+3256	3	Hunger Strike	Temple Of The Dog
+3258	5	I Am Machine	Three Days Grace
+3284	5	Just Like You	Three Days Grace
+3288	4	Killing Me Slowly	Bad Wolves
+3314	3	Lifestyles of the Rich & Famous	Good Charlotte
+3317	3	Little Wing	Jimi Hendrix
+3328	4	Luna	The Smashing Pumpkins
+3365	1	Nothin' But A Good Time	Poison
+3382	3	Passenger	Deftones
+3386	6	Prayer Of The Refugee	Rise Against
+3390	2	Purple Haze	Jimi Hendrix
+3411	4	Risk	Deftones
+3426	4	Send the Pain Below	Chevelle
+3430	4	Sexy Drug	Falling In Reverse
+3452	6	Still Loving You	Scorpions
+3483	7	The Last Stand	Sabaton
+3496	5	Time of Dying	Three Days Grace
+3558	5	All I Want	A Day To Remember
+3573	2	Angels Fall	Breaking Benjamin
+3574	6	Animal	Def Leppard
+3580	5	Awake	Godsmack
+3590	2	Bad Girlfriend	Theory of a Deadman
+3593	3	Bawitdaba	Kid Rock
+3605	1	Boom	P.O.D.
+3612	4	Buried Alive	Avenged Sevenfold
+3613	4	Burnin' for You	Blue Öyster Cult
+3634	3	Comatose	Skillet
+3636	2	Control	Puddle Of Mudd
+3647	4	Cut the Cord	Shinedown
+3659	5	Dicke Titten	Rammstein
+3687	4	Epic	Faith No More
+3697	3	Faith	Limp Bizkit
+3709	2	Fly - Fly	Sugar Ray
+3738	2	Happy Song	Bring Me The Horizon
+3760	3	Hurricane	I Prevail
+3762	2	I Am the Highway	Audioslave
+3796	2	IN MY REMAINS	Linkin Park
+3804	3	Iron Man	Black Sabbath
+3806	4	Is It Really You?	Loathe
+3807	2	It's Not My Time	3 Doors Down
+3808	4	It's Not Over	Daughtry
+3840	3	Limits	Bad Omens
+3861	5	Masterpiece	Motionless In White
+3862	5	Mayonaise	The Smashing Pumpkins
+3875	2	Metalingus	Alter Bridge
+3883	2	Mississippi Queen	Mountain
+3884	3	MONSTERS	Shinedown
+3897	4	No One Knows	Queens of the Stone Age
+3900	5	Not Gonna Die	Skillet
+3905	4	Nowhere To Go	Bad Omens
+3949	1	Question!	System Of A Down
+3963	4	Sad But True	Metallica
+3982	2	Shadow of the Day	Linkin Park
+4009	3	Spoonman	Soundgarden
+4026	3	Swerve City	Deftones
+4040	4	Teardrops	Bring Me The Horizon
+4049	4	The End of Heartache	Killswitch Engage
+4054	3	The Stroke	Billy Squier
+4062	2	To Hell and Back	Sabaton
+4088	2	War Pigs / Luke's Wall	Black Sabbath
+4096	3	What If	Creed
+4102	5	Whispers in the Dark	Skillet
+4108	1	Wicked Game	Stone Sour
+4115	4	Working for the Weekend	Loverboy
+4133	3	1x1	Bring Me The Horizon, Nova Twins
+4168	3	Atlantic	Sleep Token
+4174	2	Babe	Styx
+4200	5	Bow Down	I Prevail
+4210	4	By Myself	Linkin Park
+4211	2	Call Me Little Sunshine	Ghost
+4239	2	Dammit	blink-182
+4241	3	Decadence	Disturbed
+4264	1	Doomed	Bring Me The Horizon
+4277	1	Engine No. 9	Deftones
+4305	3	Fuel	Metallica
+4314	3	Glass Heart	Caskets
+4350	4	Higher Ground	Red Hot Chili Peppers
+4356	3	Hold On Loosely	38 Special
+4359	5	Holy Diver	Killswitch Engage
+4382	3	I Miss the Misery	Halestorm
+4436	2	Lithium	Evanescence
+4445	8	Love Bites	Def Leppard
+4477	5	Misery	Memphis May Fire
+4492	2	Never Let You Go	Third Eye Blind
+4497	4	Nightrain	Guns N' Roses
+4498	4	No Excuses	Alice In Chains
+4516	3	Only One	Yellowcard
+4524	2	Parabola	TOOL
+4525	2	Parasite Eve	Bring Me The Horizon
+4528	3	Peace of Mind	Boston
+4534	3	Photograph	Nickelback
+4574	5	ROADS UNTRAVELED	Linkin Park
+4582	5	San Quentin	Nickelback
+4588	4	School's Out	Alice Cooper
+4597	3	Shakin' Hands	Nickelback
+4605	2	Sick Love	Red Hot Chili Peppers
+4608	3	Since You Been Gone	Rainbow
+4611	3	So Far Away	Avenged Sevenfold
+4620	6	Spillways	Ghost
+4631	6	Symphony Of Destruction	Megadeth
+4641	3	Tear Away	Drowning Pool
+4661	2	The Taste of Ink	The Used
+4668	2	To Be With You	Mr. Big
+4692	2	Vasoline	Stone Temple Pilots
+4696	3	Vicinity Of Obscenity	System Of A Down
+4700	1	Voodoo	Godsmack
+4701	3	Voodoo Child (Slight Return)	Jimi Hendrix
+4708	4	We Die Young	Alice In Chains
+4711	4	Welcome to the Family	Avenged Sevenfold
+4749	5	Absolute Zero	Stone Sour
+4751	2	Afterlife	Holding Absence
+4764	4	Angst	Rammstein
+4771	4	Armee der Tristen	Rammstein
+4784	2	Bad Company	Bad Company
+4802	5	Better Than Me	Hinder
+4841	2	Cherub Rock	The Smashing Pumpkins
+4855	4	CONCRETE JUNGLE	Bad Omens
+4861	2	Cowboy	Kid Rock
+4863	5	Critical Acclaim	Avenged Sevenfold
+4897	2	Dosed	Red Hot Chili Peppers
+4922	6	False Pretense	The Red Jumpsuit Apparatus
+4957	7	Good Girls Bad Guys	Falling In Reverse
+4980	3	Hear Me Now	Bad Wolves, DIAMANTE
+4986	3	Here to Stay	Korn
+5003	5	I Am... All Of Me	Crush 40
+5010	5	I'm Made Of Wax, Larry, What Are You Made Of?	A Day To Remember
+5033	3	Jambi	TOOL
+5038	6	Jekyll and Hyde	Five Finger Death Punch
+5053	3	Kill The Noise	Papa Roach
+5071	4	Leave a Light On (Talk Away The Dark)	Papa Roach
+5073	1	Left Behind	Slipknot
+5080	4	Limelight	Rush
+5090	4	Loser	3 Doors Down
+5138	2	My Kinda Lover	Billy Squier
+5144	6	Nemo	Nightwish
+5196	5	Perfect Strangers	Deep Purple
+5220	4	Psycho	Puddle Of Mudd
+5235	4	Re-Education (Through Labor)	Rise Against
+5241	3	Right Here	Staind
+5253	2	Rx (Medicate)	Theory of a Deadman
+5263	3	Sarcasm	Get Scared
+5278	3	Shotgun Blues	Volbeat
+5286	5	Sign Of Life	Motionless In White
+5306	3	Someday	Sugar Ray
+5313	2	Stay Together For The Kids	blink-182
+5323	5	Take It Out On Me	Thousand Foot Krutch
+5344	5	The Flame	Cheap Trick
+5346	7	The Love You Want	Sleep Token
+5354	3	The Worst In Me	Bad Omens
+5360	5	Thunder Kiss '65	White Zombie
+5370	4	Tornado Of Souls	Megadeth
+5374	3	True Friends	Bring Me The Horizon
+5415	4	Wherever I May Roam	Metallica
+5433	6	Zeig dich	Rammstein
+5469	2	All I Want	The Offspring
+5470	6	All In the Family	Fred Durst, Korn
+5482	2	Angel	Theory of a Deadman
+5496	4	Bad Romance	Halestorm
+5505	3	Be Somebody	Thousand Foot Krutch
+5521	4	Bleed American	Jimmy Eat World
+5535	2	Bulletproof	Godsmack
+5573	4	Country Song	Seether
+5586	3	Dance Macabre	Ghost
+5589	4	Dark Signs	Sleep Token
+5606	2	Diggy Diggy Hole	Wind Rose
+5617	2	Doesn't Remind Me	Audioslave
+5620	1	Doomsday	Architects
+5643	5	Enemies	Shinedown
+5681	4	Forgotten	Linkin Park
+5738	3	Hemorrhage (In My Hands)	Fuel
+5805	5	Knife Prty	Deftones
+5815	2	Lateralus	TOOL
+5822	4	Life Is Beautiful -	Sixx:A.M.
+5828	3	Lonely Is The Night	Billy Squier
+5830	5	Lost in Echoes	Caskets
+5868	5	Minerva	Deftones
+5906	5	Night Witches	Sabaton
+5920	4	Nobody Praying For Me	Seether
+5945	6	Outshined	Soundgarden
+5970	4	Primo Victoria	Sabaton
+5983	3	Rain	Creed
+5991	6	Remember When	Bad Wolves
+5994	5	Riot	Hollywood Undead
+5996	4	Rock Of Ages	Def Leppard
+6006	2	Second & Sebring	Of Mice & Men
+6024	2	Since I Don't Have You	Guns N' Roses
+6026	3	Sirens	Pearl Jam
+6031	4	So Called Life	Three Days Grace
+6044	3	Square Hammer	Ghost
+6050	4	Stellar	Incubus
+6055	4	Stormtroopers	Sabaton
+6057	1	Stranglehold	Ted Nugent
+6076	4	Tears Don't Fall	Bullet For My Valentine
+6083	3	Ten Thousand Fists	Disturbed
+6096	3	The Hand That Feeds	Nine Inch Nails
+6104	6	The Outsider	A Perfect Circle
+6112	3	This I Love	Guns N' Roses
+6113	3	This Means War	Avenged Sevenfold
+6142	3	Voices In My Head	Falling In Reverse
+6151	3	Welcome To The Circus	Five Finger Death Punch
+6155	4	Wet Sand	Red Hot Chili Peppers
+6172	5	Wish I Had an Angel	Nightwish
+6205	2	A Grave Mistake	Ice Nine Kills
+6251	1	Animals	Nickelback
+6261	2	Avalanche	Bring Me The Horizon
+6278	4	Beautiful Disaster	311
+6290	3	Bismarck	Sabaton
+6325	2	Cherry Pie	Warrant
+6381	4	Diamond Eyes (Boom-Lay Boom-Lay Boom)	Shinedown
+6385	2	Dig	Incubus
+6444	2	Fall For Me	Sleep Token
+6460	4	Forest	System Of A Down
+6461	2	Foxtrot Uniform Charlie Kilo	Bloodhound Gang
+6495	2	Have Faith In Me	A Day To Remember
+6501	3	Head Like A Hole	Nine Inch Nails
+6502	7	Heaven Beside You	Alice In Chains
+6508	3	Hey Man, Nice Shot	Filter
+6512	5	Hollow	Pantera
+6520	5	Hot Blooded	Foreigner
+6569	2	Jane Says	Jane's Addiction
+6587	3	La danza del fuego	Mägo de Oz
+6596	4	Land of Confusion	Disturbed
+6671	3	Mr. Brownstone	Guns N' Roses
+6677	1	Never Know	Bad Omens
+6699	3	Obey	Bring Me The Horizon, YUNGBLUD
+6720	3	Parallel Universe	Red Hot Chili Peppers
+6749	2	Psycho	System Of A Down
+6788	3	Scars	I Prevail
+6809	6	Shot in the Dark	Ozzy Osbourne
+6815	1	Simple Man	Shinedown
+6818	5	Since U Been Gone	A Day To Remember
+6826	5	Sleeptalk	Dayseeker
+6834	4	Soldier Side	System Of A Down
+6896	3	The Fight Song	Marilyn Manson
+6898	4	The Good Life	Three Days Grace
+6899	2	The Grey	Bad Omens
+6905	1	The Night Does Not Belong To God	Sleep Token
+6907	4	The Spirit Of Radio	Rush
+6912	2	There’s Fear In Letting Go	I Prevail
+6916	4	This Ain't A Love Song	Bon Jovi
+6945	3	Universally Speaking	Red Hot Chili Peppers
+6968	3	Wash It All Away	Five Finger Death Punch
+6986	3	With Me	Sum 41
+6990	4	Words As Weapons	Seether
+7042	4	Alive	P.O.D.
+7057	6	Anna Molly	Incubus
+7068	5	Army of the Night	Powerwolf
+7104	3	Black No. 1 (Little Miss Scare -All)	Type O Negative
+7109	1	Blue Monday	Orgy
+7130	5	Burden In My Hand	Soundgarden
+7161	5	Comfortable Liar	Chevelle
+7204	3	DEVIL	Shinedown
+7234	4	Dreamer	Ozzy Osbourne
+7236	2	Drown	The Smashing Pumpkins
+7280	2	Face to the Floor	Chevelle
+7283	3	Fallen Angel	Three Days Grace
+7291	5	Finish Line	Skillet
+7303	6	Foreplay / Long Time	Boston
+7317	3	Ghost Division	Sabaton
+7319	4	Giftig	Rammstein
+7327	2	Go With The Flow	Queens of the Stone Age
+7363	2	Hero Of War	Rise Against
+7386	1	I Don't Wanna Be In Love (Dance Floor Anthem)	Good Charlotte
+7422	4	It's So Easy	Guns N' Roses
+7471	4	Legendary	Skillet
+7514	3	Love Song	311
+7536	4	MANTRA	Bring Me The Horizon
+7585	4	Needles	System Of A Down
+7592	4	Nice to Know You	Incubus
+7605	3	Not The American Average	Asking Alexandria
+7633	4	Pain	Jimmy Eat World
+7665	4	Prayer	Disturbed
+7681	6	Repentless	Slayer
+7701	5	Rusty Cage	Soundgarden
+7724	4	Self-Destruction	I Prevail
+7733	2	Sex Type Thing	Stone Temple Pilots
+7749	1	Skinny Little Missy	Nickelback
+7752	3	Slow Ride	Foghat
+7758	5	Soldier of Heaven	Sabaton
+7762	5	Somebody Someone	Korn
+7780	2	State of My Head	Shinedown
+7805	3	Take Me First	Bad Omens
+7820	3	Tempest	Deftones
+7835	4	The Attack of the Dead Men	Sabaton
+7841	2	The House of Wolves	Bring Me The Horizon
+7843	7	The Longest Wave	Red Hot Chili Peppers
+7854	6	The Red Baron	Sabaton
+7856	3	Then Came the Last Days of May	Blue Öyster Cult
+7888	3	Until It's Gone	Linkin Park
+7922	4	Weathered	Creed
+7930	2	When I Look Into Your Eyes	Firehouse
+7931	2	When I See You Smile	Bad English
+7959	4	Yesterdays	Guns N' Roses
+7971	5	Zeit	Rammstein
+7973	6	Zick Zack	Rammstein
+7974	5	ZOMBIFIED	Falling In Reverse
+7987	5	96 Quite Bitter Beings	CKY
+7988	4	A Boy Brushed Red Living In Black And White	Underoath
+8004	6	Aeroplane	Red Hot Chili Peppers
+8035	1	Another Way Out	Hollywood Undead
+8040	3	Are You In?	Incubus
+8062	4	Bad Habit	The Offspring
+8078	2	Better Days	Currents
+8086	3	Black Summer	Red Hot Chili Peppers
+8090	3	Blind And Frozen	Beast In Black
+8092	4	Blood Brothers	Papa Roach
+8093	3	Blood Sport	Sleep Token
+8103	4	Brand New Numb	Motionless In White
+8116	2	Carry On	Avenged Sevenfold
+8124	3	Change	Blind Melon
+8194	5	Die By The Blade	Beast In Black
+8211	6	Don't Stop Dancing	Creed
+8213	3	Double Vision	Foreigner
+8216	5	Drowned in Emotion	Caskets
+8218	3	Dumpweed	blink-182
+8249	4	Falling Inside the Black	Skillet
+8272	2	Forever	Papa Roach
+8299	5	Go Robot	Red Hot Chili Peppers
+8307	4	Gone Forever	Three Days Grace
+8312	3	Gotta Get Away	The Offspring
+8321	1	H.	TOOL
+8326	6	Hangar 18	Megadeth
+8336	5	Heartless Madness	Dynazty
+8338	2	Hell Yeah	Rev Theory
+8341	3	Hellraiser	Ozzy Osbourne
+8359	5	Home	Three Days Grace
+8378	7	I Could Die for You	Red Hot Chili Peppers
+8379	4	I'd Come for You	Nickelback
+8381	5	I Just Wanna Live	Good Charlotte
+8447	3	Kill Rock 'n Roll	System Of A Down
+8467	5	Learning to Survive	We Came As Romans
+8476	5	Let The Bad Times Roll	The Offspring
+8488	3	Living After Midnight	Judas Priest
+8516	4	Magic Man	Heart
+8546	3	Miracle	A Day To Remember
+8590	2	Not Good Enough For Truth In Cliché	Escape the Fate
+8603	2	Ohms	Deftones
+8609	3	On My Sleeve	Creed
+8638	2	Pet	A Perfect Circle
+8643	2	Pittsburgh (No Intro)	The Amity Affliction
+8657	3	Pretty Handsome Awkward	The Used
+8661	5	Puppe	Rammstein
+8670	3	Rain When I Die	Alice In Chains
+8680	3	Reincarnate	Motionless In White
+8684	3	Resentment	A Day To Remember
+8689	2	Rock the Night	Europe
+8691	3	Rocket Queen	Guns N' Roses
+8697	2	Rx Queen	Deftones
+8728	3	She's Gone	STEELHEART
+8729	3	She's Out Of Her Mind	blink-182
+8749	5	Smokin'	Boston
+8752	3	Sober	Bad Wolves
+8771	5	Spaceman	Electric Callboy, FiNCH
+8799	2	Talk Dirty To Me	Poison
+8825	4	The Dope Show	Marilyn Manson
+8847	3	The Trooper	Iron Maiden
+8858	2	This Afternoon	Nickelback
+8908	3	Unskinny Bop	Poison
+8910	2	Untraveled Road	Thousand Foot Krutch
+8938	5	Werewolf	Motionless In White
+8943	5	When It's Over - David Kahne Main	Sugar Ray
+8954	3	Wicked Garden	Stone Temple Pilots
+8958	4	Winged Hussars	Sabaton
+8962	4	Would You Still Be There	Of Mice & Men
+8972	2	Yggdrasil	Brothers of Metal
+9013	5	Across the Line	Linkin Park
+9017	5	Adieu	Rammstein
+9020	4	AfterLife	Five Finger Death Punch
+9030	3	All Mixed Up	311
+9062	3	Away From The Sun	3 Doors Down
+9064	4	Baba Yaga	Slaughter to Prevail
+9069	5	bad decisions	Bad Omens
+9070	4	Bad Things	I Prevail
+9103	5	Bitch Came Back	Theory of a Deadman
+9107	5	Blinded in Chains	Avenged Sevenfold
+9115	3	Boiler	Limp Bizkit
+9127	2	Breakdown	Seether
+9128	5	Breaking the Girl	Red Hot Chili Peppers
+9130	4	Bringin' On The Heartbreak	Def Leppard
+9170	8	Cirice	Ghost
+9177	1	Closer To The Heart	Rush
+9186	2	Comin’ In Hot	Hollywood Undead
+9202	4	Crazy Bitch	Buckcherry
+9231	5	Debonaire	Dope
+9253	2	Disguise	Motionless In White
+9262	3	Don't Follow	Alice In Chains
+9263	2	Don't Forget Me	Red Hot Chili Peppers
+9268	2	Don't You Dare Forget the Sun	Get Scared
+9283	3	Drugs	Falling In Reverse
+9300	5	Empire (Let Them Sing)	Bring Me The Horizon
+9310	2	Eternally Yours	Motionless In White
+9313	2	Every Time You Leave	Delaney Jane, I Prevail
+9327	4	Fields of Verdun	Sabaton
+9343	2	Fuck the System	System Of A Down
+9345	5	Full Circle	Five Finger Death Punch
+9358	2	Gimme Chocolate!!	BABYMETAL
+9372	3	Good Goodbye	Linkin Park, Pusha T, Stormzy
+9375	3	Goodbye Angels	Red Hot Chili Peppers
+9399	1	Heaven Knows	The Pretty Reckless
+9405	4	Heretic	Avenged Sevenfold
+9414	5	Hip To Be Scared	Ice Nine Kills, Jacoby Shaddix
+9418	2	Home	Daughtry
+9424	5	Hunter’s Moon	Ghost
+9431	3	I Could Have Lied	Red Hot Chili Peppers
+9474	2	In Pieces	Linkin Park
+9475	4	in the dark	Bring Me The Horizon
+9483	3	It Ends Tonight	The All-American Rejects
+9500	2	Juntos a la Par	Pappo
+9512	3	Keep The Faith	Bon Jovi
+9547	2	Let Me Hear	Fear, and Loathing in Las Vegas
+9573	2	Love-Hate-Sex-Pain	Godsmack
+9611	3	Mein Herz brennt	Rammstein
+9629	5	Missing Limbs	Sleep Token
+9642	3	My Heart Is Broken	Evanescence
+9699	3	Once	Pearl Jam
+9705	3	Only God Knows Why	Kid Rock
+9731	4	Phantom Bride	Deftones
+9755	2	Prison Sex	TOOL
+9768	4	Raised By Wolves	Falling In Reverse
+9780	2	Resist and Bite	Sabaton
+9805	3	Sad Statue	System Of A Down
+9811	4	Say Hello 2 Heaven	Temple Of The Dog
+9857	2	Smile In Your Sleep	Silverstein
+9909	6	Sweet True Lies	Beast In Black
+9912	2	Tainted Love	Marilyn Manson
+9920	2	Tattoo	Rammstein
+9945	3	The Day I Tried To Live	Soundgarden
+9953	2	The Grudge	TOOL
+9960	4	The Mountain	Three Days Grace
+9965	2	THE ONE YOU LOVED	The Plot In You
+9972	3	The Sky Is A Neighborhood	Foo Fighters
+9974	3	The Temple Of The King	Rainbow
+9997	3	Too Late For Love	Def Leppard
+10000	4	Torn	Creed
+10032	1	Two Tickets to Paradise	Eddie Money
+10041	3	Under and Over It	Five Finger Death Punch
+10047	2	Until The End	Breaking Benjamin
+10067	4	Wait A Minute My Girl	Volbeat
+10075	5	Was ich liebe	Rammstein
+10087	4	What If I Was Nothing	All That Remains
+10089	4	What's This Life For	Creed
+10094	3	When Legends Rise	Godsmack
+10124	2	You're All I Need	White Lion
+10129	3	You Want a Battle? (Here's a War)	Bullet For My Valentine
+10200	4	Americana	The Offspring
+10218	3	Armageddon It	Def Leppard
+10226	2	Ava Adore	The Smashing Pumpkins
+10237	2	Back from the Dead	Skillet
+10274	4	Blow Me Away	Breaking Benjamin
+10275	4	Blow Up The Outside World	Soundgarden
+10286	2	Broken Heart	Escape the Fate
+10310	5	Carrion	Parkway Drive
+10314	3	Castles Made of Sand	Jimi Hendrix
+10340	1	Clown	Korn
+10348	2	Come Undone	My Darkest Days
+10358	3	Como Yo Nadie Te Ha Amado	Bon Jovi
+10401	6	Demons Are a Girl's Best Friend	Powerwolf
+10437	4	Drop Dead Cynical	Amaranthe
+10449	4	Electric Eye	Judas Priest
+10464	3	Eulogy	TOOL
+10466	3	Ever Since the World Began	Survivor
+10481	2	Fallen Angel	Poison
+10501	6	Fly By Night	Rush
+10502	4	Fly from the Inside	Shinedown
+10512	2	Fortune Faded	Red Hot Chili Peppers
+10541	4	Godzilla	Blue Öyster Cult
+10542	2	Going Away To College	blink-182
+10554	3	Guilty All the Same	Linkin Park, Rakim
+10557	3	Gypsy Road	Cinderella
+10570	2	Hearts / Wires	Deftones
+10585	5	High Enough	Damn Yankees
+10600	2	House of the Rising Sun	Five Finger Death Punch
+10602	4	How Did You Love	Shinedown
+10605	3	I Am Mine	Pearl Jam
+10625	4	I'm Not Jesus	Apocalyptica, Corey Taylor
+10673	2	Jars	Chevelle
+10697	4	Kill the Ache	Currents
+10717	3	La posada de los muertos	Mägo de Oz
+10752	5	Lifetime	Three Days Grace
+10762	3	Lit Up	Buckcherry
+10763	4	Little Things	Good Charlotte
+10783	5	Love, Hate, Love	Alice In Chains
+10784	3	Love Hurts	Incubus
+10835	4	Mindreader	A Day To Remember
+10839	2	Misunderstood	Bon Jovi
+10860	6	Mr. Jack	System Of A Down
+10870	4	My Michelle	Guns N' Roses
+10912	4	Notorious	Adelitas Way
+10932	5	One Night In Tokyo	Beast In Black
+10949	4	Paranoid	I Prevail
+11024	4	Right Now	Fire From The Gods
+11052	5	Seasons In The Abyss	Slayer
+11056	5	Sehnsucht	Rammstein
+11067	5	Shadows Of The Night	Pat Benatar
+11070	3	Shiroyama	Sabaton
+11082	3	Sinner	Drowning Pool
+11111	3	Sorry You're Not a Winner	Enter Shikari
+11114	5	Sour Girl	Stone Temple Pilots
+11137	1	STUPIDO	Crookers, Massimo Pericolo
+11143	5	sugar honey ice & tea	Bring Me The Horizon
+11156	2	Swing Life Away	Rise Against
+11176	5	Telomeres	Sleep Token
+11181	3	That Was Yesterday	Foreigner
+11186	3	The Drug In Me Is Reimagined	Falling In Reverse
+11207	1	The River	Good Charlotte
+11210	3	The Unforgiven II	Metallica
+11211	4	The Way You Used To Do	Queens of the Stone Age
+11217	2	These Days	Bon Jovi
+11221	2	This Calling	All That Remains
+11234	4	Too Much Time On My Hands	Styx
+11245	3	Trippin' on a Hole in a Paper Heart	Stone Temple Pilots
+11247	3	Trying Not to Love You	Nickelback
+11253	3	Turn Me Loose	Loverboy
+11269	2	Under the Tree	SiM
+11270	3	Under Your Scars	Godsmack
+11296	3	Waiting for Superman	Daughtry
+11297	4	Waiting for the End	Linkin Park
+11303	2	Wasting My Time	Default
+11307	5	We Drink Your Blood	Powerwolf
+11336	3	Without You	Hinder
+11337	1	Without You	Breaking Benjamin
+11382	6	82nd All the Way	Sabaton
+11404	3	Again	Alice In Chains
+11424	4	Alone Again	Dokken
+11476	2	Balls to the Wall	Accept
+11496	2	Better Off This Way	A Day To Remember
+11510	5	Black Wedding	In This Moment, Rob Halford
+11511	3	Blasphemy	Bring Me The Horizon
+11528	4	Breakout	Foo Fighters
+11535	3	Burial Plot	Dayseeker
+11565	4	Chapter Four	Avenged Sevenfold
+11584	5	Closure	Chevelle
+11597	4	Coming Home	Avenged Sevenfold
+11624	5	Crosstown Traffic	Jimi Hendrix
+11641	4	Danger Line	Avenged Sevenfold
+11649	2	Dear Diary,	Bring Me The Horizon
+11651	3	Deep End	I Prevail
+11677	3	Disease	Beartooth
+11684	3	Don't Look Back	Boston
+11703	3	Driven Under	Seether
+11730	7	Élan	Nightwish
+11744	4	Every Lie	My Darkest Days
+11779	2	Fly On the Wall	Thousand Foot Krutch
+11780	1	Follow	Breaking Benjamin
+11788	4	Freak	Silverchair
+11796	2	Funk #49	James Gang
+11812	5	Get Out Alive	Three Days Grace
+11821	3	Give It All	Rise Against
+11822	8	Give Me A Sign	Breaking Benjamin
+11825	4	Glitch	Parkway Drive
+11828	2	God Was Never on Your Side	Motörhead
+11836	4	Griftwood	Ghost
+11851	2	Hard to Concentrate	Red Hot Chili Peppers
+11855	2	Hear Me Now	Hollywood Undead
+11877	5	Hold Me Now	Caskets
+11922	3	I Only Wanna Be With You	Volbeat
+11942	2	Into The Fire	Asking Alexandria
+11945	2	It Ain't Like That	Alice In Chains
+11968	3	Kaisarion	Ghost
+11980	3	King Nothing	Metallica
+12023	3	Last Man Standing	HammerFall
+12024	6	Last Ride of the Day	Nightwish
+12037	3	Let Me Be Sad	I Prevail
+12048	5	Life Eternal	Ghost
+12057	5	Little Sister	Queens of the Stone Age
+12077	10	Losing My Life	Falling In Reverse
+12079	2	Lost in You	Three Days Grace
+12084	3	Love Falls	HELLYEAH
+12117	2	Man Overboard	blink-182
+12128	2	Masochist	Polaris
+12136	3	medicine	Bring Me The Horizon
+12150	3	Midlife Crisis	Faith No More
+12178	2	My Heroine	Silverstein
+12195	3	Never	Heart
+12196	4	Never Again	Nickelback
+12223	2	Not Meant to Be	Theory of a Deadman
+12254	3	Only Time Will Tell	Asia
+12264	4	Overkill	Motörhead
+12276	4	Passive	A Perfect Circle
+12298	3	Planet Zero	Shinedown
+12337	4	Rats	Ghost
+12341	3	Rearviewmirror	Pearl Jam
+12360	4	Riptide	Beartooth
+12362	3	Rocket	Def Leppard
+12364	3	Roll with the Changes	REO Speedwagon
+12370	2	Rope	Foo Fighters
+12385	3	Same Damn Life	Seether
+12402	4	Separate Ways (Worlds Apart)	Daughtry, Lzzy Hale
+12436	2	Slow Cheetah	Red Hot Chili Peppers
+12447	4	Soldier of Love	Pearl Jam
+12457	3	Something to Remind You	Staind
+12484	3	Strip My Mind	Red Hot Chili Peppers
+12506	4	Take Aim	Sleep Token
+12530	6	Territory	Sepultura
+12539	2	The Bird and the Worm	The Used
+12541	6	The Boy	The Smashing Pumpkins
+12542	4	The Call of the Mountains	Eluveitie
+12550	1	The Hollow	A Perfect Circle
+12559	3	The Metal	Tenacious D
+12563	3	The Pusher	Steppenwolf
+12566	1	The Road I'm On	3 Doors Down
+12568	3	The Shower Scene	Ice Nine Kills
+12580	6	This Cocaine Makes Me Feel Like I'm On This Song	System Of A Down
+12581	2	This Is a Call	Foo Fighters
+12582	4	This Is Gonna Hurt	Sixx:A.M.
+12584	5	Thoughtless	Korn
+12637	4	Unsung	Helmet
+12638	5	Until It Sleeps	Metallica
+12654	2	Wait	Earshot
+12658	5	Wake Up	Black Veil Brides
+12673	2	What It Cost	Bad Omens
+12675	5	What It Takes	Adelitas Way
+12682	3	When Everything Means Nothing	Fit For A King
+12715	6	Wings of a Butterfly	HIM
+12721	2	Working Man	Rush
+12732	3	Year Zero	Ghost
+12753	4	1000hp	Godsmack
+12782	4	Adrenalize	In This Moment
+12808	3	Along Comes Mary	Bloodhound Gang
+12824	4	Angry Chair	Alice In Chains
+12831	5	Arrow of Love	Electric Callboy
+12843	3	Baby, You Wouldn't Last A Minute On The Creek	Chiodos
+12882	3	Big City Nights	Scorpions
+12904	3	Bones Exposed	Of Mice & Men
+12911	2	Breaking Down	I Prevail
+12948	3	Carry On	Falling In Reverse
+12955	3	Champagne	311
+12984	2	Coma White	Marilyn Manson
+13010	4	Crawl	Breaking Benjamin
+13024	4	Darkness Settles In	Five Finger Death Punch
+13066	3	Dirt	Alice In Chains
+13070	5	Do the Evolution	Pearl Jam
+13081	2	Down Rodeo	Rage Against The Machine
+13126	5	Erase My Scars	Evans Blue
+13201	1	Garden	Pearl Jam
+13235	6	Great War	Sabaton
+13243	2	Hair Of The Dog	Nazareth
+13256	1	Hate My Life	Theory of a Deadman
+13287	4	Highway Star	Deep Purple
+13319	4	I Caught Fire	The Used
+13335	3	I'll Be Here Awhile	311
+13337	5	I'll Stick Around	Foo Fighters
+13355	3	I Want to Live	Skillet
+13363	5	IDWT$	Bad Omens
+13374	3	If You Only Knew	Shinedown
+13386	6	Infra-Red	Three Days Grace
+13388	4	Inside Out	Five Finger Death Punch
+13405	4	Jailbreak	Thin Lizzy
+13418	3	Judas	Fozzy
+13419	2	Judgement Day	Five Finger Death Punch
+13422	5	Junkhead	Alice In Chains
+13429	2	Kaunaz Dagaz	Brothers of Metal
+13430	5	Keep Away	Godsmack
+13463	4	La Rosa De Los Vientos	Mägo de Oz
+13494	4	Let It Go	Def Leppard
+13496	2	Let Me Be Myself	3 Doors Down
+13501	5	Let's Get Rocked	Def Leppard
+13503	2	Levitate	Sleep Token
+13505	6	Liberate	Disturbed
+13541	5	Love Bites (So Do I)	Halestorm
+13567	4	Man On The Silver Mountain	Rainbow
+13591	4	Meine Tränen	Rammstein
+13631	3	mother tongue	Bring Me The Horizon
+13638	3	Mutt	blink-182
+13643	4	My Girlfriend's Girlfriend	Type O Negative
+13644	3	My Last Breath	Evanescence
+13645	2	My Last Serenade	Killswitch Engage
+13669	4	New York Groove	Ace Frehley
+13720	2	Oh No	Bring Me The Horizon
+13736	3	Once Bitten Twice Shy	Great White
+13744	3	Online Songs	blink-182
+13746	4	Open Your Eyes	Alter Bridge
+13757	4	Over My Head (Cable Car)	A Day To Remember
+13768	4	Panzerkampf	Sabaton
+13785	4	Pick Up The Phone	Falling In Reverse
+13807	4	Pretty Noose	Soundgarden
+13831	4	Raise Your Horns	Amon Amarth
+13837	5	Rebirthing	Skillet
+13841	3	Red Cold River	Breaking Benjamin
+13851	3	River of Deceit	Mad Season
+13859	3	Rock Is Dead	Marilyn Manson
+13875	1	Sad Man's Tongue	Volbeat
+13879	5	Sanctified with Dynamite	Powerwolf
+13888	4	Save Me	Shinedown
+13899	5	Sea Of Sorrow	Alice In Chains
+13917	3	Shake Me	Cinderella
+13959	4	So Far Away	Crossfade
+13992	3	Stabbing In The Dark	Ice Nine Kills
+13998	2	Stars	Sixx:A.M.
+14004	4	Still of the Night	Whitesnake
+14006	2	Still Worth Fighting For	My Darkest Days
+14014	3	Stuck In Your Head	I Prevail
+14070	2	The Clincher	Chevelle
+14074	2	The Four Horsemen	Metallica
+14076	3	The Getaway	Red Hot Chili Peppers
+14082	3	The Last Battle	Sabaton
+14088	2	The Patient	TOOL
+14092	2	The Safety of Disbelief	Light The Torch
+14098	5	The Unkillable Soldier	Sabaton
+14099	5	The Violence	Rise Against
+14100	3	The Void	Parkway Drive
+14104	3	The Zoo	Scorpions
+14112	3	This War Is Ours (The Guillotine II)	Escape the Fate
+14113	3	Those Days	Nickelback
+14129	4	Tourniquet	Marilyn Manson
+14159	2	Two Steps Behind	Def Leppard
+14170	3	Undefeated	Skillet
+14171	4	Under The Same Sun	Scorpions
+14176	2	Until the End	Avenged Sevenfold
+14210	2	Waking Lions	Pop Evil
+14212	2	Walking Disaster	Sum 41
+14225	4	Welcome To Horrorwood	Ice Nine Kills
+14232	3	What You Need	Bring Me The Horizon
+14242	2	When You're Young	3 Doors Down
+14256	4	Wild Child	W.A.S.P.
+14263	1	Wonderful	Everclear
+14264	5	wonderful life	Bring Me The Horizon, Dani Filth
+14275	3	You	Candlebox
+14294	2	14 Years	Guns N' Roses
+14355	2	All American Nightmare	Hinder
+14363	4	All That I've Got	The Used
+14387	2	Animal	Pearl Jam
+14398	3	Are You Ready?	Creed
+14399	4	Arise	Sepultura
+14404	6	Asking for It	Shinedown
+14462	3	Black Diamond	Stratovarius
+14463	4	Black Lungs	Architects
+14468	2	Blood Sugar Sex Magik	Red Hot Chili Peppers
+14502	3	Calling All Cars	Senses Fail
+14512	2	Careful What You Wish For	Bad Omens
+14541	6	Circle The Drain	Wage War
+14581	3	Crying While You're Dancing	Dayseeker
+14597	4	Dark Chest of Wonders	Nightwish
+14606	5	Dead & Bloated	Stone Temple Pilots
+14616	3	Defence of Moscow	Sabaton
+14620	3	Desde mi cielo	Mägo de Oz
+14634	5	Dissident	Pearl Jam
+14658	3	Dreaming	System Of A Down
+14673	4	Echo	Incubus
+14685	3	El libro de las sombras	Mägo de Oz
+14716	5	Ever (Foreign Flag)	Team Sleep
+14721	1	Everything About You	Ugly Kid Joe
+14730	3	Famous	Puddle Of Mudd
+14766	3	For You, And Your Denial	Yellowcard
+14774	2	Forget to Remember	Mudvayne
+14788	5	From Can to Can't	Corey Taylor, Dave Grohl, Rick Nielsen
+14803	3	GET UP	Shinedown
+14842	4	Guardians Of Asgaard	Amon Amarth
+14843	3	Gunfight	SICK PUPPIES
+14864	6	Hated	Beartooth
+14876	4	Heavy Metal	Sammy Hagar
+14878	3	Heirate mich	Rammstein
+14885	2	Helter Skelter	Marilyn Manson, Rob Zombie
+14912	2	Hooker With A Penis	TOOL
+14922	7	HUNTING FOR YOUR DREAM	GALNERYUS
+14926	3	I Can't Drive 55	Sammy Hagar
+14930	3	I Don’t Want To Be Here Anymore	Rise Against
+14938	3	I'LL BE GONE	Linkin Park
+14951	2	I Wanna Dance With Somebody	Sleep Token
+14965	4	If Only	Queens of the Stone Age
+14983	3	Infectious	Imminence
+15013	6	Jet City Woman	Queensrÿche
+15026	3	Just Like Paradise	David Lee Roth
+15039	2	Kings of Metal	Manowar
+15072	3	Last Day Under The Sun	Volbeat
+15082	5	Learn To Walk Again	Bad Wolves
+15112	3	Lifelines	I Prevail
+15119	3	Lion	Hollywood Undead
+15125	5	Live & Learn	Crush 40
+15126	3	Live or Die	Apocalyptica, Joakim Brodén, Sabaton
+15129	6	Living In A Dream	Finger Eleven
+15139	3	Look Around	Red Hot Chili Peppers
+15143	3	Losing My Mind	Falling In Reverse
+15159	3	Love Song	Tesla
+15199	4	MC Thunder	Electric Callboy
+15220	4	Mighty Wings	Cheap Trick
+15221	3	Million Miles Away	The Offspring
+15224	5	Miracle	Bad Omens
+15239	4	Modern Day Cowboy	Tesla
+15249	4	Motorcycle Drive By	Third Eye Blind
+15250	4	Mountain Song	Jane's Addiction
+15265	3	My Life For Hire	A Day To Remember
+15336	4	November Rain	Guns N' Roses
+15346	6	Oceans	Pearl Jam
+15379	5	PA PA YA!!	BABYMETAL, F.HERO
+15415	2	Planet Caravan	Black Sabbath
+15426	4	Porcelain	Red Hot Chili Peppers
+15430	5	Prayers / Triangles	Deftones
+15489	4	Rock & Roll Band	Boston
+15498	5	Run	Foo Fighters
+15519	4	Santa Monica	Theory of a Deadman
+15530	3	Scarlet Cross	Black Veil Brides
+15533	6	Second Heartbeat	Avenged Sevenfold
+15549	4	Sex	Rammstein
+15561	4	Shelf In The Room	Days Of The New
+15562	5	Shelter	Sleep Token
+15566	3	Shot in the Dark	Within Temptation
+15572	7	Sick of It	Skillet
+15605	2	Sometimes You're The Hammer, Sometimes You're The Nail	A Day To Remember
+15624	3	Stargazer	Rainbow
+15640	4	Straight Lines	Silverchair
+15661	4	Sympathy	Too Close To Touch
+15698	4	Temple Of Ekur	Volbeat
+15709	4	The Arms of Sorrow	Killswitch Engage
+15713	1	The Black	Asking Alexandria
+15724	2	The Jester's Dance	In Flames
+15727	6	The Lost Battalion	Sabaton
+15741	3	The Warmth	Incubus
+15753	5	This Time It's Different	Evans Blue
+15754	3	This Velvet Glove	Red Hot Chili Peppers
+15762	5	Til Death Do Us Part	White Lion
+15766	3	Times Like These	Five Finger Death Punch
+15771	4	...To Be Loved	Papa Roach
+15791	5	Trashed and Scattered	Avenged Sevenfold
+15802	4	Turbo Lover	Judas Priest
+15808	3	Uhn Tiss Uhn Tiss Uhn Tiss	Bloodhound Gang
+15817	4	Unbound (The Wild Ride)	Avenged Sevenfold
+15827	2	Until the World Goes Cold	Trivium
+15858	2	We Care a Lot	Faith No More
+15875	3	Whatever It Takes	Hollywood Undead
+15889	4	Whisper	Evanescence
+15902	3	Wishlist	Pearl Jam
+15936	3	You Think I Ain't Worth A Dollar, But I Feel Like A Millionaire	Queens of the Stone Age
+15987	5	A Thousand Faces	Creed
+16034	3	Alone	I Prevail
+16047	3	And We Run	Within Temptation, Xzibit
+16062	5	Are You Ready	Disturbed
+16067	4	Arlandria	Foo Fighters
+16075	3	Audience Of One	Rise Against
+16128	2	Better	Guns N' Roses
+16154	5	Born Again	Beast In Black
+16178	3	Buried a Lie	Senses Fail
+16185	2	</c0de>	Motionless In White
+16190	3	Call Me A Dog	Temple Of The Dog
+16221	5	Charlie	Red Hot Chili Peppers
+16282	3	Crucified	Ghost
+16285	6	Cry Out For A Hero	Beast In Black
+16304	4	Darkside	blink-182
+16315	2	Dead Cell	Papa Roach
+16316	2	Dead Embryonic Cells	Sepultura
+16320	5	deep fake	Architects
+16321	2	Deep in the Willow	Knocked Loose
+16339	3	Die To Live	Neil Fallon, Volbeat
+16348	4	DISCIPLE	The Warning
+16365	3	Don't Lean on Me	The Amity Affliction
+16373	5	Down	Stone Temple Pilots
+16374	5	Down	blink-182
+16377	1	Drag Me Under	Sleep Token
+16378	5	Dreadnought	Sabaton
+16390	2	Dying in Your Arms	Trivium
+16396	3	Eddie	Red Hot Chili Peppers
+16431	2	Everything Changes	Staind
+16437	4	Ex's And Oh's	Atreyu
+16444	3	Fallen Angels	Black Veil Brides
+16449	6	Father	Sabaton
+16473	3	Fire	Jimi Hendrix
+16506	3	Fuck Her Gently	Tenacious D
+16547	5	Got Me Wrong	Alice In Chains
+16552	3	Graduate	Third Eye Blind
+16556	3	Grind	Alice In Chains
+16578	4	Head Games	Foreigner
+16596	7	Hey	Red Hot Chili Peppers
+16615	2	Home	Foo Fighters
+16619	5	Hootsforce	Gloryhammer
+16635	4	Hunted Down	Soundgarden
+16671	2	I Miss You	Incubus
+16674	4	I Really Wish I Hated You	blink-182
+16686	5	If I Had a Tail	Queens of the Stone Age
+16704	3	In the Air Tonight	Nonpoint
+16705	1	In The Dark	Billy Squier
+16725	1	Israel's Son	Silverchair
+16729	5	It's All Over	Three Days Grace
+16730	3	It's Complicated	A Day To Remember
+16734	4	It's Over When It's Over	Falling In Reverse
+16796	2	Lady	Styx
+16819	4	Let It Die	Three Days Grace
+16827	5	Letting You Go	Bullet For My Valentine
+16828	2	Leviathan	Volbeat
+16829	4	Levitate	Hollywood Undead
+16846	2	Livin' in a World Without You	The Rasmus
+16848	4	Living The Dream	Five Finger Death Punch
+16867	3	Losing a Whole Year	Third Eye Blind
+16896	4	Magdalena	A Perfect Circle
+16927	5	Megitsune	BABYMETAL
+16964	3	Moonlight Rendezvous	Beast In Black
+17005	2	Necesito Respirar	Medina Azahara
+17010	2	Never Again	Breaking Benjamin
+17016	4	New Fang	Them Crooked Vultures
+17027	4	No. 5	Hollywood Undead
+17032	3	No Giving Up	Crossfade
+17046	3	Noise	Nightwish
+17077	4	One Day The Only Butterflies Left Will Be In Your Chest As You March Towards Your Death	Amy Lee, Bring Me The Horizon
+17096	4	Over and Over	Three Days Grace
+17129	2	Pennies	The Smashing Pumpkins
+17135	7	Pets	Porno for Pyros
+17159	6	Porch	Pearl Jam
+17166	5	Promises	Megadeth
+17203	6	Respite On The Spitalfields	Ghost
+17211	3	Right Left Wrong	Three Days Grace
+17214	4	Right Side Of The Bed	Atreyu
+17219	5	Rise Above It	I Prevail, Justin Stone
+17250	5	Sabbath Bloody Sabbath	Black Sabbath
+17253	2	Said & Done	Bad Omens
+17262	4	Save Me	Skillet
+17275	4	Schwarz	Rammstein
+17310	2	Sham Pain	Five Finger Death Punch
+17315	4	She's a Lover	Red Hot Chili Peppers
+17377	1	Space Child	UFO
+17378	3	Spare Me The Details	The Offspring
+17379	3	Sparta	Sabaton
+17384	3	Stand Inside Your Love	The Smashing Pumpkins
+17393	5	Stealing Society	System Of A Down
+17398	3	Straight Out Of Line	Godsmack
+17407	4	Subdivisions	Rush
+17428	2	Sympathy For The Devil	Guns N' Roses
+17479	6	The Best Of Times	Styx
+17492	4	The Good Left Undone	Rise Against
+17495	5	The Lost Art Of Keeping A Secret	Queens of the Stone Age
+17498	2	The Meaning Of Life	The Offspring
+17502	7	The One	Limp Bizkit
+17535	1	This Place Is Death	Deftones
+17554	1	Tired	Stone Sour
+17608	3	Valentine's Day	Linkin Park
+17620	3	Vodka	Korpiklaani
+17631	2	Waking the Demon	Bullet For My Valentine
+17639	6	War Ensemble	Slayer
+17645	3	Watcher In The Sky	Ghost
+17657	2	Weit weg	Rammstein
+17659	5	What About Now	Daughtry
+17674	2	White Rabbit	Egypt Central
+17680	3	Who Says You Can't Go Home	Bon Jovi, Jennifer Nettles
+17683	2	Why Go	Pearl Jam
+17688	5	Wish	Nine Inch Nails
+17733	3	you broke me first	Our Last Night
+17794	2	A Praise Chorus	Davey Vonbohlen, Jimmy Eat World
+17833	1	All Fired Up	Pat Benatar
+17836	3	All My Friends Are Nobodies	zebrahead
+17840	3	All The Same	SICK PUPPIES
+17847	3	Am I Demon	Danzig
+17851	3	Ambiramus	Eluveitie
+17870	5	Another Day	Dream Theater
+17872	4	Another World	Gojira
+17887	4	Ashes to Ashes	Faith No More
+17977	2	Blue	A Perfect Circle
+17978	3	Blue and Yellow	The Used
+17994	4	Breakdown	Tantric
+17999	3	Broken Pieces	Apocalyptica, Lacey
+18003	3	Brother	Alice In Chains
+18038	2	Carousel	blink-182
+18041	2	Cat And Mouse	The Red Jumpsuit Apparatus
+18090	6	Coming Home	Falling In Reverse
+18128	3	Damn Regret	The Red Jumpsuit Apparatus
+18132	3	Dancing Dead	Avenged Sevenfold
+18143	3	Dead Butterflies	Architects
+18144	4	Dead End Friends	Them Crooked Vultures
+18150	4	Death Blooms	Mudvayne
+18177	3	Digital World	Amaranthe
+18188	3	DOA	Foo Fighters
+18194	3	Don't Leave Me	blink-182
+18200	5	Don't Tell Me You Love Me	Night Ranger
+18227	3	Dust N' Bones	Guns N' Roses
+18233	5	Echo	Trapt
+18235	5	Eden	Battle Beast
+18276	2	Erase	Imminence
+18298	3	Everything To Everyone	Everclear
+18299	3	Everything Zen	Bush
+18300	4	EVOLVE	The Warning
+18308	2	Faith	Ghost
+18317	2	Familiar Taste of Poison	Halestorm
+18332	3	Fighting the World	Manowar
+18343	4	Flat On the Floor	Nickelback
+18361	5	Freewill	Rush
+18366	1	From Heads Unworthy	Rise Against
+18374	4	FWYTYK	I Prevail
+18414	5	God's Gonna Cut You Down	Marilyn Manson
+18440	3	Greed	Godsmack
+18442	4	Green Machine	Kyuss
+18461	3	Hallowed Be Thy Name	Iron Maiden
+18497	3	Here for You	Firehouse
+18504	3	Hey, Johnny Park!	Foo Fighters
+18509	1	High Time	Nickelback
+18510	4	Highway Song	System Of A Down
+18518	5	Hit the Floor	Linkin Park
+18537	2	hot girl bummer	Our Last Night
+18614	2	If Everyone Cared	Nickelback
+18615	2	If I'd Been The One	38 Special
+18625	5	Impermanence	Architects, Winston McCall
+18635	3	Infinite	Silverstein, Aaron Gillespie
+18648	4	Invisible	Linkin Park
+18652	2	Iridescent	Linkin Park
+18667	2	It's Dangerous Business Walking Out Your Front Door	Underoath
+18691	3	Just Because	Jane's Addiction
+18696	3	KARATE	BABYMETAL
+18697	3	Kasihnya Laila	Jinbara
+18781	3	Let Me Hear You Scream	Ozzy Osbourne
+18831	3	Love Is on the Way	Saigon Kick
+18848	3	Lügen	Rammstein
+18944	5	My God Is the Sun	Queens of the Stone Age
+18946	2	My Heart I Surrender	I Prevail
+18988	2	nihilist blues	Bring Me The Horizon, Grimes
+18990	4	No Brakes	The Offspring
+18992	3	No Bullets Fly	Sabaton
+18998	3	No One Loves Me and Neither Do I	Them Crooked Vultures
+19020	3	Not Now	blink-182
+19029	6	Nymphetamine Fix	Cradle Of Filth
+19041	4	OK	Rammstein
+19047	2	On My Own	Three Days Grace
+19078	5	Over the Mountain	Ozzy Osbourne
+19098	5	Peace and Love	Red Hot Chili Peppers
+19110	1	Perfect Weapon	Black Veil Brides
+19170	5	Race to the Sea	Sabaton
+19179	2	Rebel Love Song	Black Veil Brides
+19181	4	Red Barchetta	Rush
+19201	3	Rise	Sixx:A.M.
+19216	3	Rotting In Vain	Korn
+19227	4	Running With Scissors	I See Stars
+19251	4	Saviour II	Black Veil Brides
+19257	4	Scream of the Butterfly	Acid Bath
+19265	4	Seemann	Rammstein
+19271	6	Self Medicated	Until I Wake
+19286	3	Shakin'	Eddie Money
+19293	3	She's Got Issues	The Offspring
+19319	5	Sleeping Sun	Nightwish
+19329	2	Soil	System Of A Down
+19363	7	Stand My Ground	Within Temptation
+19367	2	State of Love and Trust	Pearl Jam
+19370	3	Steel Commanders	Sabaton, Tina Guo
+19383	6	Strength Beyond Strength	Pantera
+19386	3	Suffocate	Cold
+19387	2	Sugar Pie Honey Bunch	Kid Rock
+19389	4	Suicide Messiah	Black Label Society
+19391	1	Summer Breeze	Type O Negative
+19397	4	Sunshine	Alice In Chains
+19405	3	Swedish Pagans	Sabaton
+19417	2	Talk Shows on Mute	Incubus
+19435	5	Tell Me Why	Three Days Grace
+19440	6	Tentative	System Of A Down
+19445	2	Terrible Lie	Nine Inch Nails
+19457	2	The Catalyst	Linkin Park
+19459	3	The Dark of You	Breaking Benjamin
+19461	3	The End	Five Finger Death Punch
+19462	7	The Everlasting Gaze	The Smashing Pumpkins
+19463	3	The Fixer	Pearl Jam
+19475	3	The Plot To Bomb The Panhandle	A Day To Remember
+19478	5	The Sentinel	Judas Priest
+19484	3	The Vampyre of Time and Memory	Queens of the Stone Age
+19501	4	Think About You	Guns N' Roses
+19502	4	Think I'm In Love	Eddie Money
+19524	6	Tippa My Tongue	Red Hot Chili Peppers
+19564	4	Twist Of Cain	Danzig
+19587	3	Urantia	Deftones
+19596	4	Venom of Venus	Powerwolf
+19602	4	Victim	Avenged Sevenfold
+19611	2	Vitamin	Incubus
+19619	2	Wasted Years	Iron Maiden
+19622	3	We Are	Thousand Foot Krutch
+19623	3	We Are	Hollywood Undead
+19651	3	When You Came into My Life	Scorpions
+19659	2	Who are you?	Bad Omens
+19703	3	You Be Tails, I'll Be Sonic	A Day To Remember
+19731	4	4th Of July	Soundgarden
+19738	3	A Certain Shade of Green	Incubus
+19746	3	A Man with a Plan	Korpiklaani
+19764	3	Ain't It Fun	Guns N' Roses
+19780	4	All or Nothing	Theory of a Deadman
+19782	2	All That I Am Living For	Evanescence
+19794	5	Alpenglow	Nightwish
+19817	5	Angus Mcfife	Gloryhammer
+19824	4	ANTHEM PART 3	blink-182
+19825	5	Any Means Necessary	HammerFall
+19828	2	Architects	Rise Against
+19891	3	Because of You	Nickelback
+19893	3	Been To Hell	Hollywood Undead
+19905	7	Beyond the Realms of Death	Judas Priest
+19911	4	Bite to Break Skin	Senses Fail
+19913	4	Black Dahlia	Hollywood Undead
+19914	5	Black Hole Sun	Chris Cornell
+19916	1	Blackout	Scorpions
+19928	4	BLURRY (out of place)	Crown The Empire
+19939	3	Born of a Broken Man	Rage Against The Machine
+19951	6	Bridge Burning	Foo Fighters
+19959	2	Broken Wings	Alter Bridge
+19961	3	Brotherhood of the Snake	Testament
+19989	5	California Dreaming	Hollywood Undead
+19991	3	Call You Out	Flyleaf
+19997	2	Can't Repeat	The Offspring
+20025	1	Chelsea Smile	Bring Me The Horizon
+20026	3	Chemical Prisoner	Falling In Reverse
+20035	6	Circle The Drain	Machine Head
+20056	4	Come Around	Papa Roach
+20057	4	Come Back	Pearl Jam
+20082	5	Cowboy Song	Thin Lizzy
+20119	7	Dawn of Victory	Rhapsody
+20152	5	Diluted	Slipknot
+20177	4	Don't Treat Me Bad	Firehouse
+20211	4	Dust to Dust	The Warning
+20214	2	E For Extinction	Thousand Foot Krutch
+20219	4	Ego Brain	System Of A Down
+20244	4	End Of All Hope	Nightwish
+20273	1	Everybody Wants You	Billy Squier
+20275	4	Ex-Mørtis	Ice Nine Kills
+20281	2	Faceless Man	Creed
+20282	3	Factory of Faith	Red Hot Chili Peppers
+20303	4	Feelin' Way Too Damn Good	Nickelback
+20314	6	First It Giveth	Queens of the Stone Age
+20331	3	FMLYHM	Seether
+20363	5	Generator	Foo Fighters
+20367	3	Get on Top	Red Hot Chili Peppers
+20370	9	Ghost Love Score	Nightwish
+20388	5	God Damn	Avenged Sevenfold
+20389	6	God, If You Are Above...	Falling In Reverse
+20404	4	Goodbye for Now	P.O.D.
+20440	2	Have You Ever	The Offspring
+20442	2	Have You Ever Needed Someone So Bad	Def Leppard
+20452	2	Heart of Steel	Manowar
+20457	2	Heartbreak Station	Cinderella
+20474	6	Here Ever After	Red Hot Chili Peppers
+20476	5	Hero Of The Day	Metallica
+20500	5	Hitch a Ride	Boston
+20510	3	Honestly	Harem Scarem
+20523	3	Humanity	Scorpions
+20532	4	I Am The Weapon	Three Days Grace
+20534	4	I Appear Missing	Queens of the Stone Age
+20561	4	I'm Not A Vampire - Revamped	Falling In Reverse
+20577	2	I Wanna	The All-American Rejects
+20584	2	I Won't Forget You	Poison
+20592	2	Ievan Polkka	Korpiklaani
+20634	3	Injection	Rise Against
+20642	2	Intolerance	TOOL
+20675	4	Jimmy	TOOL
+20690	4	Just to Get High	Nickelback
+20711	5	Keep Myself Alive	Get Scared
+20721	4	King for a Day	Battle Beast
+20730	3	Knocking At Your Back Door	Deep Purple
+20790	5	Let It Die	Foo Fighters
+20802	3	Lightbringer	Jorn, Pentakill
+20805	4	Like A Stone	Chris Cornell
+20825	3	Lonely World	Limp Bizkit
+20834	4	Loser	Falling In Reverse
+20848	2	Love Is Only a Feeling	The Darkness
+20957	6	Monstrance Clock	Ghost
+20960	3	Moon Baby	Godsmack
+20961	5	Moonglow	Avantasia, Candice Night
+20987	4	My Dad Says That's For Pussies	Bloodhound Gang
+21026	3	Next Contestant	Nickelback
+21036	5	Nitro (Youth Energy)	The Offspring
+21057	3	No Way Back	Foo Fighters
+21064	1	Nosebleed	Deftones
+21114	6	Out For Blood	Sum 41
+21121	3	Over The Hills And Far Away	Nightwish
+21310	4	Scissors	Slipknot
+21318	2	See You on the Other Side	Ozzy Osbourne
+21333	4	Seven Pillars of Wisdom	Sabaton
+21349	5	Show Yourself	Mastodon
+21372	1	SKIN TO BONE	Linkin Park
+21381	3	Smooth Sailing	Queens of the Stone Age
+21385	2	Soak Me in Bleach	The Amity Affliction
+21390	4	Soldier of 3 Armies	Sabaton
+21398	4	Something from Nothing	Foo Fighters
+21406	3	Sons of Plunder	Disturbed
+21407	7	Sooner Or Later	Breaking Benjamin
+21411	1	Sound Of A Gun	Audioslave
+21430	5	Standing In The Dark	Nickelback
+21452	2	Story Of A Lonely Guy	blink-182
+21455	4	Stranger Things Have Happened	Foo Fighters
+21483	4	Superhero	Falling In Reverse
+21524	4	Tension	Avenged Sevenfold
+21529	4	Thanks For Asking	Five Finger Death Punch
+21555	4	The Fight Within	Memphis May Fire
+21556	4	The Final Solution	Sabaton
+21563	3	The Great Southern Trendkill	Pantera
+21567	4	The High Road	Three Days Grace
+21569	4	The Lion From The North	Sabaton
+21572	2	The Mirror And The Ripper	Volbeat
+21580	5	The Party Song	blink-182
+21581	3	The Perfect Drug	Nine Inch Nails
+21585	3	The Quiet Place	In Flames
+21590	4	The Shift	10 Years
+21591	4	The Sinner	Memphis May Fire
+21594	6	The Stage	Avenged Sevenfold
+21599	4	The Time Is Now	Atreyu
+21604	3	The Violence	Asking Alexandria
+21611	3	They Don't Want What We Want (And They Don't Care)	Asking Alexandria
+21628	4	Through the Ghost	Shinedown
+21634	4	Time Stand Still	Aimee Mann, Rush
+21674	2	Turn up the Radio	Autograph
+21695	5	Unforgettable	Godsmack
+21752	3	Walking After You	Foo Fighters
+21764	2	Water's Edge	Seven Mary Three
+21774	3	Well Enough Alone	Chevelle
+21813	3	Wide Awake	Audioslave
+21826	2	Wish You Were Here	Avenged Sevenfold
+21831	6	Witch Image	Ghost
+21891	1	100 In A 55	Pop Evil
+21898	1	37 Stitches	Drowning Pool
+21911	3	A Box Full of Sharp Objects	The Used
+21965	3	All We Are	Warlock
+21996	4	Angel	Judas Priest
+22006	3	Anthem For The Underdog	12 Stones
+22007	4	Antisocialist	Asking Alexandria
+22015	4	Anything Goes	Guns N' Roses
+22021	2	Aqueous Transmission	Incubus
+22026	3	Ashley	Escape the Fate
+22030	4	Atlas Falls	Shinedown
+22034	3	Aurora	Foo Fighters
+22068	5	Battle Born	Five Finger Death Punch
+22075	3	Beautiful	Creed
+22086	6	Been Caught Stealing	Jane's Addiction
+22097	5	Better Off This Way	Bad Wolves
+22113	4	Birdcage	Holding Absence
+22115	5	Bittersweet	Apocalyptica
+22119	3	Black Rose	Danko Jones, Volbeat
+22129	4	Blood And Tears	Danzig
+22160	3	Breaking the Silence	Breaking Benjamin
+22180	3	Burn It Down	Skillet
+22195	3	Calm Snow	I See Stars
+22228	1	Chemical	The Devil Wears Prada
+22234	4	Chinese Democracy	Guns N' Roses
+22277	4	Crackerman	Stone Temple Pilots
+22280	6	Crooked Young	Bring Me The Horizon
+22296	4	Dagen Før	Stine Bramsen, Volbeat
+22306	2	Dark Side	Blind Channel
+22320	4	Dead Horse	Guns N' Roses
+22323	5	Deadweight	I Prevail
+22330	6	Demon	Savage Hands
+22341	3	Devil Without a Cause	Kid Rock
+22346	6	Did My Time	Korn
+22361	5	Disposable Heroes	Metallica
+22376	3	Doll	Foo Fighters
+22397	3	Double Talkin' Jive	Guns N' Roses
+22401	3	Dreamboat Annie	Heart
+22435	2	El Que Quiera Entender Que Entienda	Mägo de Oz
+22439	5	Electric Funeral	Black Sabbath
+22449	5	End Of Me	Apocalyptica, Gavin Rossdale
+22450	4	Engine 45	The Ghost Inside
+22478	1	Fade	Staind
+22484	1	Fall Into Sleep	Mudvayne
+22486	3	Falling Apart	zebrahead
+22489	1	Falling to Pieces	Faith No More
+22493	5	Fantasy	Aldo Nova
+22507	6	Fight Fire With Fire	Metallica
+22516	3	Firefly	Breaking Benjamin
+22530	4	Fly To The Angels	Slaughter
+22531	4	Flying	Anathema
+22533	2	For Evigt	Johan Olsen, Volbeat
+22585	4	Giving Blood	Architects
+22598	6	God Smack	Alice In Chains
+22624	1	Hail and Kill	Manowar
+22630	6	Handshake with Hell	Arch Enemy
+22657	2	Helden	Apocalyptica, Till Lindemann
+22664	3	Hesitate	Stone Sour
+22683	4	Hollow	Breaking Benjamin
+22688	2	Homesick	Dayseeker
+22724	3	I'd Die For You	Bon Jovi
+22727	3	I Don't Like The Drugs (But The Drugs Like Me)	Marilyn Manson
+22804	8	In the Middle of the Night	Within Temptation
+22815	2	Inside Us All	Creed
+22854	2	Johnny Cash	Kid Rock
+22929	1	Lacrymosa	Evanescence
+22947	1	Leader of Men	Nickelback
+22962	4	Let Me Live My Life	Saint Asonia
+22963	3	Let Me Take You Home Tonight	Boston
+22980	3	Life's a Bitch	Accept
+23018	5	Lose Myself	Caskets
+23033	6	Love Like Winter	AFI
+23075	6	Makes No Difference	Sum 41
+23079	3	Mama Said Knock You Out	Five Finger Death Punch, Tech N9ne
+23097	3	Master of Illusion	Battle Beast
+23136	2	Misery Loves My Company	Three Days Grace
+23139	3	Miss You Love	Silverchair
+23148	4	Momma Sed	Puscifer
+23150	3	Monarchy of Roses	Red Hot Chili Peppers
+23162	2	Moth Into Flame	Metallica
+23178	3	Must Be Nice	Nickelback
+23190	3	My Paper Heart	The All-American Rejects
+23209	3	Neurotic	Lukas Rossi, Three Days Grace
+23217	2	Never There	Sum 41
+23225	2	NJ Legion Iced Tea	A Day To Remember
+23226	3	No Apologies	Papa Roach
+23261	2	Note to Self	From First To Last
+23263	5	Nothing to Hide	Caskets
+23279	4	Obsession	Aviana
+23281	5	Of Wolf and Man	Metallica
+23282	3	Off He Goes	Pearl Jam
+23300	5	One Rainy Wish	Jimi Hendrix
+23310	3	Open Your Heart - Main Theme of ”Sonic Adventure” -	Crush 40
+23331	4	Over My Head (Better Off Dead)	Sum 41
+23390	4	Porn Star Dancing	Ludacris, My Darkest Days
+23403	3	Princess of the Night	Saxon
+23450	4	Regular John	Queens of the Stone Age
+23451	4	Regular People (Conceit)	Pantera
+23462	3	Ride The Wind	Poison
+23472	4	Road to Nowhere	Ozzy Osbourne
+23474	1	Rock 'n' Roll	Motörhead
+23477	5	Rockin' Into The Night	38 Special
+23491	5	Rosenrot	Rammstein
+23548	6	Screaming Bloody Murder	Sum 41
+23549	3	Screaming Eagles	Sabaton
+23551	2	Seal The Deal	Volbeat
+23558	1	Seen It All Before	Bring Me The Horizon
+23607	2	Sin	Nine Inch Nails
+23619	4	Sleep Apnea	Chevelle
+23650	3	Someone Like You	Ice Nine Kills
+23676	1	St. Anger	Metallica
+23692	2	Story Of My Life	Bon Jovi
+23693	3	Straight On	Heart
+23697	3	Streamline	System Of A Down
+23708	4	Suicidal Dream	Silverchair
+23715	2	Sunrise	Our Last Night
+23722	4	Survive	The Warning
+23750	4	Take Out the Gunman	Chevelle
+23765	3	Tease Me Please Me	Scorpions
+23781	4	Thank God It's Friday	Ice Nine Kills
+23784	5	The Afterglow	Silverstein
+23786	2	The Background	Third Eye Blind
+23802	3	The Days Of The Phoenix	AFI
+23817	3	The Last Night	Skillet
+23819	5	The Light	Disturbed
+23820	2	The Little Things Give You Away	Linkin Park
+23834	3	The Price of a Mile	Sabaton
+23835	3	The Pride	Five Finger Death Punch
+23844	6	The Sin and the Sentence	Trivium
+23845	2	The Steeple	Halestorm
+23848	3	The Thunder Rolls - Cover	All That Remains
+23851	3	The Webs We Weave	Escape the Fate
+23853	5	The Wizard	Black Sabbath
+23883	2	To Forgive	The Smashing Pumpkins
+23890	4	Tonight	Seether
+23892	2	Too Many Puppies	Primus
+23895	2	Torn	Hands Like Houses
+23902	3	Tourniquet	Breaking Benjamin
+23931	6	U-Fig	System Of A Down
+23943	5	Under the Graveyard	Ozzy Osbourne
+23944	7	Under The Knife	Rise Against
+23947	5	Undertow	TOOL
+23958	4	Uprising	Sabaton
+23978	5	Victorious	Skillet
+23982	5	Violence	blink-182
+24000	4	Waiting On A War	Foo Fighters
+24002	2	Walk Away	James Gang
+24014	5	Wastelands	Linkin Park
+24032	5	What Happened to You?	The Offspring
+24040	4	What You Give	Tesla
+24045	4	When I Was Young	blink-182
+24053	5	Where Did It Go?	Asking Alexandria
+24086	2	Women	Def Leppard
+24108	2	You	Breaking Benjamin
+24152	3	16 Dollars	Volbeat
+24167	5	7734	Sabaton
+24200	2	Aces High	Iron Maiden
+24208	5	Again	Black Stone Cherry
+24224	3	All About Lovin' You	Bon Jovi
+24246	3	Alone	Falling In Reverse
+24247	4	Alone Again	Asking Alexandria
+24312	3	ATTENTION ATTENTION	Shinedown
+24347	3	Battle Hymn	Manowar
+24356	4	Beast In Black	Beast In Black
+24367	2	Behind Closed Doors	Rise Against
+24374	6	Bella Donna	Beast In Black
+24381	1	Best Of Me	Sum 41
+24388	5	Big Bang Baby	Stone Temple Pilots
+24389	6	Big in Japan	Guano Apes
+24402	6	Bitter Taste	Three Days Grace
+24403	3	Black Sabbath	Black Sabbath
+24410	3	Blinding Lights	Saint Asonia
+24417	2	Blue Jeans and a Rosary	Kid Rock
+24446	3	Broken	Falling In Reverse
+24451	3	Brothers Unite	Brothers of Metal
+24464	3	Burning Bright	Shinedown
+24507	6	Catastrophist	Trivium
+24545	5	Cinnamon Girl	Type O Negative
+24547	5	Circles	Incubus
+24548	4	Circus for a Psycho	Skillet
+24556	5	Closure	I Prevail
+24569	2	Come Again	Damn Yankees
+24575	5	Come Out Swinging	The Offspring
+24589	4	Conditions Of My Parole	Puscifer
+24602	5	Countdown To Extinction	Megadeth
+24613	2	Cry Little Sister	Marilyn Manson
+24624	5	Dammit, I Changed Again	The Offspring
+24633	3	Daylight	Shinedown
+24638	1	Dead Bite	Hollywood Undead
+24641	4	Dear Rosemary	Foo Fighters
+24643	1	Death By Rock And Roll	The Pretty Reckless
+24645	3	Deep	Pearl Jam
+24679	1	Dirty White Boy	Foreigner
+24691	4	Does Heaven Even Know You're Missing?	Nickelback
+24718	3	Down In It	Nine Inch Nails
+24724	3	Drive	Deftones
+24741	5	Edge Of A Broken Heart	Vixen
+24771	6	Enough, Enough Now	Bad Omens
+24805	2	Everywhere	Yellowcard
+24825	5	Far Away	Breaking Benjamin, Scooter Ward
+24869	3	Forfeit	Chevelle
+24872	3	Freak Like Me	Halestorm
+24886	3	From The Pinnacle To The Pit	Ghost
+24896	4	Funky Monks	Red Hot Chili Peppers
+24908	4	Genocide	The Offspring
+24913	3	Getaway Car	Audioslave
+24917	2	Ghost Town	Cheap Trick
+24926	4	Give Me One Good Reason	blink-182
+24934	4	God Knows	Knocked Loose
+24939	4	Gods Of War	Def Leppard
+24956	3	Graphic Nature	Deftones
+24972	5	Hallomann	Rammstein
+24979	5	Hard Skool	Guns N' Roses
+24998	3	Heading Out to the Highway	Judas Priest
+25010	4	Hell Patrol	Judas Priest
+25016	6	Heresy	Nine Inch Nails
+25024	4	High on You	Survivor
+25036	1	Hold On	Limp Bizkit
+25039	4	Hole Hearted	Extreme
+25045	5	Hollywood Whore	Papa Roach
+25050	3	Home Is Such a Lonely Place	blink-182
+25072	2	How The Gods Kill	Danzig
+25086	6	I Am An Outsider	Three Days Grace
+25119	5	I'll Never Let You Go	STEELHEART
+25189	2	In This River	Black Label Society
+25194	2	Indifference	Pearl Jam
+25215	3	IT Is The End	Buddy Schaub, Fenix TX, Ice Nine Kills
+25289	3	Killing You	Asking Alexandria
+25361	2	Lay Down	Priestess
+25364	2	Lay Your Hands On Me	Bon Jovi
+25407	4	Lifeline	Thousand Foot Krutch
+25434	4	Long Way Back From Hell	Danzig
+25444	3	Losing You	Dead by April
+25471	3	Lovin' Every Minute of It	Loverboy
+25497	1	Make Yourself	Incubus
+25540	5	Meltdown	Motionless In White
+25552	3	Metal Gods	Judas Priest
+25553	2	Meteor	Architects
+25554	3	Mexico	Incubus
+25564	3	Midway	Sabaton
+25572	3	Mirror Mirror	Blind Guardian
+25599	6	Mortal Reminder	Jorn, Pentakill
+25618	6	Mummy Dust	Ghost
+25619	3	Murder Mitten	I See Stars
+25626	3	My Friend of Misery	Metallica
+25632	4	My Nightmare	Get Scared
+25655	3	Never Enough	Five Finger Death Punch
+25663	3	Next Go Round	Nickelback
+25671	4	Njord	Brothers of Metal
+25677	3	No Leaf Clover	Metallica
+25691	3	Nobody's Listening	Linkin Park
+25701	4	Nothin' At All	Heart
+25720	3	Ohne dich	Rammstein
+25771	4	Panic Attack	Dream Theater
+25788	6	Patient Number 9	Jeff Beck, Ozzy Osbourne
+25829	2	Polo Nord -	Crookers, Massimo Pericolo, Nic Sarno
+25841	4	Prayers For The Damned	Sixx:A.M.
+25845	7	Present Tense	Pearl Jam
+25861	3	Pure Massacre	Silverchair
+25881	3	Radio Girl	Volbeat
+25887	3	Raise Your Hands	Bon Jovi
+25918	5	Return to Serenity	Testament
+25940	3	Rock Me	Great White
+25943	6	Rolling Stone	Falling In Reverse
+25948	5	Rorke's Drift	Sabaton
+25966	4	Saferwaters	Chevelle
+26001	8	Scene Two: II. Strange Déjà Vu	Dream Theater
+26067	5	Si Amaneciera	Saratoga
+26072	2	Si supieras...	Mägo de Oz
+26073	4	Si tú no estás aquí	Ángeles Del Infierno
+26082	1	Sign Of The Wolf (Pentagram)	Pentagram
+26105	4	Small Town Boy	Paradise Lost
+26113	4	So Hott	Kid Rock
+26118	4	So What	Three Days Grace
+26137	4	Somewhat Damaged	Nine Inch Nails
+26157	4	St. James	Avenged Sevenfold
+26158	3	Stacked Actors	Foo Fighters
+26175	5	Still Alive	3 Doors Down
+26176	3	Still Frame	Trapt
+26201	4	Surrender	Godsmack
+26219	4	Taciturn	Stone Sour
+26229	2	Take Me Down	The Pretty Reckless
+26295	3	The Guillotine	Escape the Fate
+26321	2	The Remedy	Puscifer
+26324	2	The Shape	Slipknot
+26325	5	The Shape I'm Takin'	Red Hot Chili Peppers
+26331	6	The Thing That Should Not Be	Metallica
+26352	2	Third Eye	TOOL
+26370	5	Till The End	Motörhead
+26385	2	Toes Across The Floor	Blind Melon
+26397	5	Torn in Two	Breaking Benjamin
+26398	2	Torture Me	Red Hot Chili Peppers
+26446	5	Unbreakable	Of Mice & Men
+26447	4	Uncle Tom's Cabin	Warrant
+26452	2	Unglued	Stone Temple Pilots
+26453	4	Universe on Fire	Gloryhammer
+26471	3	Venice Queen	Red Hot Chili Peppers
+26477	1	VICTIMIZED	Linkin Park
+26502	4	Walla Walla	The Offspring
+26519	3	Waterfall	Dynazty
+26531	2	Weight Of The World	Evanescence
+26560	4	When You Close Your Eyes	Night Ranger
+26561	3	When You Know	Scorpions
+26582	1	Why Am I Like This?	The Word Alive
+26589	5	Why's Everybody Always Pickin' On Me?	Bloodhound Gang
+26593	5	why you gotta kick me when i'm down?	Bring Me The Horizon
+26611	4	Wishmaster	Nightwish
+26619	4	Wonderboy	Tenacious D
+26634	6	Wuthering Heights	ANGRA
+26660	3	You Keep Me Hangin' On	Vanilla Fudge
+26727	2	Abigail	Motionless In White
+26730	4	Absolution	Ghost
+26731	6	Abyss of Time - Countdown to Singularity -	Epica
+26770	3	All for Nothing	Linkin Park, Page Hamilton
+26784	3	All She Wrote	Firehouse
+26790	5	Alles nur geklaut	J.B.O.
+26819	4	Anchor	Skillet
+26830	3	ANIMOSITY	The Warning
+26837	2	Anthem Of The Angels	Breaking Benjamin
+26858	3	At the End of the Rainbow	HammerFall
+26861	5	Attero Dominatus	Sabaton
+26875	4	Away In Silence	Creed
+26915	4	Beast of Gévaudan	Powerwolf
+26920	2	Bed of Nails	Alice Cooper
+26969	3	Black Cadillac	Shinedown
+26975	5	BLACK SOUL	Shinedown
+26977	3	Blade Runner	Beast In Black
+26993	4	Blue Morning, Blue Day	Foreigner
+27007	1	Born To Raise Hell	Motörhead
+27020	4	Breaking Free	Lacey Sturm, Skillet
+27048	3	Burden	Opeth
+27050	2	burn down my house	Architects
+27134	6	Clones	Chevelle
+27164	4	Con Clavi Con Dio	Ghost
+27187	4	Cradle to the Grave	Five Finger Death Punch
+27190	3	Crazy, Mad, Insane	Beast In Black
+27196	3	Cry	The Used
+27202	1	CUBErt	System Of A Down
+27208	4	Cynical	blink-182
+27224	2	Days Go By	The Offspring
+27242	3	Defenders of Valhalla	Brothers of Metal
+27261	1	Devil's Plaything	Danzig
+27307	2	Do Not Disturb	Halestorm
+27308	4	Do This Anymore	Nickelback
+27309	3	DOA	I Prevail
+27323	3	Don't Let Him Go	REO Speedwagon
+27330	7	Don't Talk to Strangers	Rick Springfield
+27352	5	Dream Police	Cheap Trick
+27364	2	Drowning (Face Down)	Saving Abel
+27368	3	Dry County	Bon Jovi
+27412	4	Electric Worry	Clutch
+27422	1	Emily	From First To Last
+27426	3	Empty Apartment	Yellowcard
+27439	5	Entertain You	Within Temptation
+27475	5	Fade Away	Breaking Benjamin
+27488	3	Family System	Chevelle
+27499	4	Feasting on the Flowers	Red Hot Chili Peppers
+27501	3	Feels like I'm Dying	The Amity Affliction
+27514	2	Fire Fire	Flyleaf
+27541	3	Forget It	Breaking Benjamin
+27577	3	Get In The Ring	Guns N' Roses
+27613	4	Good Morning Beautiful	Deftones
+27621	6	Got Your Six	Five Finger Death Punch
+27622	2	Gott Mit Uns	Sabaton
+27630	3	Gravity	Wage War
+27635	2	Growing on Me	The Darkness
+27672	3	He Is	Ghost
+27756	2	Hummer	The Smashing Pumpkins
+27758	6	HUNTING FOR YOUR DREAM! - TV Size	GALNERYUS
+27759	5	Hush	Deep Purple
+27775	5	I Don't Know	Ozzy Osbourne
+27792	3	I Knew You Were Trouble	We Came As Romans
+27798	3	I Like It Heavy	Halestorm
+27801	3	I'll Sleep When I'm Dead	Bon Jovi
+27806	2	I'm Already Gone	A Day To Remember
+27807	3	I'm Always Chasing Rainbows	Alice Cooper
+27855	3	Ich würd' dich gern besuchen	Unheilig
+27862	3	If Looks Could Kill	Heart
+27887	3	In Between	Linkin Park
+27895	1	In The Dark	3 Doors Down
+27917	2	Into The Nothing	Breaking Benjamin
+27939	4	It's Not Me, It's You	Skillet
+27944	5	Ivy (Doomsday)	The Amity Affliction
+27984	2	Just a Phase	Incubus
+28018	2	Keys to the Kingdom	Linkin Park
+28020	5	Kill Everyone	Hollywood Undead
+28021	4	Kill Me	The Pretty Reckless
+28023	2	Kill the Pain	Accept
+28024	6	Killers with the Cross	Powerwolf
+28040	3	Kristy, Are You Doing Okay?	The Offspring
+28068	5	La Vida en un Beso	Warcry
+28082	1	Last Night	Good Charlotte
+28107	6	Let It Happen	Jimmy Eat World
+28115	5	Let You Down	Three Days Grace
+28118	2	Letter from a Thief	Chevelle
+28126	3	Life Goes On	Poison
+28131	5	Like Suicide	Seether
+28173	4	Lost In Paradise	Evanescence
+28204	2	Lowlife	Theory of a Deadman
+28205	1	Lowlife (Living the Highlife)	Kid Rock
+28216	5	Made Of Stone	Evanescence
+28241	4	Mary Ann's Place	Volbeat
+28253	2	Maybe I Maybe You	Scorpions
+28279	6	Mexico	Alestorm
+28280	3	Mexicola	Queens of the Stone Age
+28298	4	Miserable	Lit
+28320	4	Mota	The Offspring
+28321	3	Motorbreath	Metallica
+28338	2	My Mother Told Me	Saltatio Mortis
+28339	5	My Name (Wearing Me Out)	Shinedown
+28340	4	My Wave	Soundgarden
+28361	5	Never Forever	Elysion
+28386	6	No Easy Way Out	Beast In Black
+28412	4	Northwest Passage	Unleash The Archers
+28416	3	Not for You	Pearl Jam
+28468	2	One Day Too Late	Skillet
+28469	2	One Fine Day	The Offspring
+28473	5	One More Time	Caskets
+28482	5	Oops!...I Did It Again	Children Of Bodom
+28495	4	Over It	Bullet For My Valentine
+28503	3	Paper Wings	Rise Against
+28558	1	Poetic Tragedy	The Used
+28561	6	Porcelain	Motionless In White
+28591	4	Put You Down	Alice In Chains
+28596	4	Quantum Flux	Northlane
+28647	3	Rhinoceros	The Smashing Pumpkins
+28669	4	Rum Is for Drinking, Not for Burning	Senses Fail
+28701	3	Satellite	Nickelback
+28704	5	SAVAGES	Ice Nine Kills
+28715	3	SAY10	Marilyn Manson
+28718	5	Screaming Suicide	Metallica
+28733	3	Sell Your Soul	Hollywood Undead
+28751	3	Shade	Silverchair
+28774	3	Shut Up	blink-182
+28821	4	Snowblind	Black Sabbath
+28827	4	Solitude	Black Sabbath
+28831	3	Soma	The Smashing Pumpkins
+28837	5	Something About You	Boston
+28841	3	Sometimes She Cries	Warrant
+28859	3	Spanish Castle Magic	Jimi Hendrix
+28862	5	Spiders	Slipknot
+28872	2	Stand Here With Me	Creed
+28877	3	Start The Healing	Korn
+28891	5	Still Swingin'	Papa Roach
+28892	3	Stockholm Syndrome	blink-182
+28894	2	Stone Cold	Rainbow
+28914	5	Summer Romance (Anti-Gravity Love Song)	Incubus
+28919	5	Superunknown	Soundgarden
+28929	3	Swing On This	Alice In Chains
+28952	3	Tangled up in You	Staind
+28969	3	Tear	Red Hot Chili Peppers
+28970	6	Teardrinker	Mastodon
+29000	3	The Air That I Breathe	All That Remains
+29004	2	The Change	Evanescence
+29014	2	The Doomed	A Perfect Circle
+29046	4	The Past Is Dead	Beartooth
+29048	6	The Power of Equality	Red Hot Chili Peppers
+29049	4	The Pusher	Blind Melon
+29069	3	The Way of Vikings	Amon Amarth
+29076	6	The World Is Yours	Arch Enemy
+29124	3	To Be The Best	Tenacious D
+29138	3	Tones Of Home	Blind Melon
+29163	6	Trust In You	The Offspring
+29262	5	Walk Away	Five Finger Death Punch
+29324	5	White Death	Sabaton
+29336	3	Wicked Game	HIM
+29347	5	Wings of Light	Battle Beast
+29356	3	Woke Up This Morning	Nickelback
+29358	5	Wolf Moon (Including Zoanthropic Paranoia)	Type O Negative
+29409	3	(You Want To) Make A Memory	Bon Jovi
+29411	2	Young And Aspiring	Underoath
+29415	5	Your Love Is Driving Me Crazy	Sammy Hagar
+29416	2	Your Mama Don't Dance	Poison
+29442	2	18 Days	Saving Abel
+29450	2	23	The Warning
+29456	5	4:00 AM	Avenged Sevenfold
+29457	6	4 Words (To Choke Upon)	Bullet For My Valentine
+29466	4	A Ghost in the Trenches	Sabaton
+29469	4	A Liar's Funeral	Slipknot
+29528	5	All Guns Blazing	Judas Priest
+29543	3	Alone + Easy Target	Foo Fighters
+29545	6	Already Gone	Crossfade
+29584	3	Another Rainy Night (Without You)	Queensrÿche
+29588	5	Anthem	zebrahead
+29589	3	Antichrist Superstar	Marilyn Manson
+29609	2	As Above, So Below	In This Moment
+29651	4	Bad Obsession	Guns N' Roses
+29737	4	Blackbird	Alter Bridge
+29742	3	Blood Bound	HammerFall
+29743	4	Blood of Bannockburn	Sabaton
+29787	3	Broken	The Devil Wears Prada
+29788	4	Broken Home	Papa Roach
+29791	4	Brothers Of Metal (Part 1)	Manowar
+29800	3	Burn	Papa Roach
+29812	3	By the Way	Theory of a Deadman
+29860	2	Caught Like A Fly	Falling In Reverse
+29893	3	Cinta Pantai Merdeka	Jinbara
+29903	5	Closure	Asking Alexandria
+29908	5	Coat of Arms	Sabaton
+29927	3	Come Original	311
+29931	3	Comin' Under Fire	Def Leppard
+29947	5	Confusion	Alice In Chains
+29959	3	Count on Me	Default
+29970	3	Crooked Soul	Dayseeker
+30007	2	Danger - Keep Away	Slipknot
+30030	2	Dead Souls	Nine Inch Nails
+30107	3	Down, Set, Go	Underoath
+30124	3	Dull Knives (Cut Better)	The Warning
+30208	2	Eye	The Smashing Pumpkins
+30209	3	Eye of the Storm	Battle Beast
+30235	4	Farewell	Avantasia
+30246	5	Feelings	The Offspring
+30247	1	Feels Like Forever	Of Mice & Men
+30256	2	Fighting	Yellowcard
+30260	3	Fire & Forgive	Powerwolf
+30269	3	Flight of Icarus	Iron Maiden
+30279	4	Fooling Yourself (The Angry Young Man)	Styx
+30293	3	Forsaken	Dream Theater
+30308	3	Frei zu sein	In Extremo
+30313	6	From Out of Nowhere	Faith No More
+30335	4	Get Some	Chevelle
+30336	5	Get The Funk Out	Extreme
+30347	6	Girl on the Moon	Foreigner
+30365	4	Gone Too Soon	Daughtry
+30366	4	Gone With The Sin	HIM
+30426	3	Heart Of Fire	Black Veil Brides
+30463	5	Hey Stoopid	Alice Cooper
+30483	5	Holding on to Smoke	Motionless In White
+30495	2	Homesick	A Day To Remember
+30501	5	Hopeless	Breaking Benjamin
+30531	6	i don't know what to say	Bring Me The Horizon
+30543	6	I Know Somethin (Bout You)	Alice In Chains
+30560	4	I'm Content With Losing	Underoath
+30592	2	I Wanna Go Back	Eddie Money
+30628	3	Immaculate Misconception	Motionless In White
+30636	7	In My Head	Queens of the Stone Age
+30651	5	Inmate 4859	Sabaton
+30660	2	Intension	TOOL
+30676	4	It Only Hurts	Default
+30715	5	Join the Club	Bring Me The Horizon
+30731	6	Just Take My Heart	Mr. Big
+30732	2	Just Tonight	Jimmy Eat World
+30761	5	Kill The Pain Away	Avantasia, Floor Jansen
+30762	2	Killing My Dreams	Elysion
+30765	6	King of Fools	Edguy
+30865	3	Lights Out	Breaking Benjamin
+30867	3	Like the Angel	Rise Against
+30884	2	Living In Sin	Bon Jovi
+30895	3	Long, Long Way from Home	Foreigner
+30909	3	Love And Affection	Nelson
+30918	5	Love Me Forever	Motörhead
+30934	5	Low	I Prevail
+30949	2	Machines	Crown The Empire
+30958	2	Make You Feel Better	Red Hot Chili Peppers
+30969	3	Man of the Hour	Pearl Jam
+31001	6	Meatplow	Stone Temple Pilots
+31022	2	Metal Warriors	Manowar
+31039	3	Miracle	Shinedown
+31049	1	Miss You	W.A.S.P.
+31076	5	Mr. Self Destruct	Nine Inch Nails
+31104	2	My Twin	Katatonia
+31156	4	No Messiah	Bad Wolves
+31165	2	No Son Of Mine	Foo Fighters
+31182	6	Not Listening	Papa Roach
+31195	5	Nova Era	ANGRA
+31258	3	Out of Hell	Skillet
+31259	4	Outcast	Shinedown
+31282	6	Paradise	Stratovarius
+31287	1	Party By Myself	Hollywood Undead
+31352	4	Pretty Tied Up (The Perils Of Rock N' Roll Decadence)	Guns N' Roses
+31357	8	Progenies of the Great Apocalypse	Dimmu Borgir
+31387	5	Quiet	The Smashing Pumpkins
+31409	7	Rebirth	ANGRA
+31413	5	Reise, Reise	Rammstein
+31436	2	Rise of the Dragon Empire	Bloodbound
+31441	3	Rock Believer	Scorpions
+31444	2	Rock Me Tonite	Billy Squier
+31461	4	Rough Landing, Holly	Yellowcard
+31472	1	Sabotage	Thousand Below
+31484	3	Same Old War	Our Last Night
+31499	2	Save Yourself	Stabbing Westward
+31502	5	Savior	Red Hot Chili Peppers
+31514	2	Screaming in the Night	Krokus
+31526	7	See The Light	Ghost
+31532	4	Self Destructor	Chevelle
+31544	1	Set Me Free	Avenged Sevenfold
+31545	6	Set Me Free	The Amity Affliction
+31546	1	Set Me On Fire	Flyleaf
+31615	3	Smashed Into Pieces	Silverstein
+31617	3	Smile	Pearl Jam
+31622	6	Smoking Snakes	Sabaton
+31662	4	Spaceboy	The Smashing Pumpkins
+31668	3	special	Shinedown
+31692	3	Sternhagelvoll	In Extremo
+31701	4	Stone the Crow	DOWN
+31704	6	Storm the Sorrow	Epica
+31707	4	Strange Days	Three Days Grace
+31724	3	Suicide Solution	Ozzy Osbourne
+31747	5	Surviving The Game	Skillet
+31762	2	Take It Away	The Used
+31771	6	Take Me Under	Three Days Grace
+31774	4	Talk To Me	Apocalyptica, Lzzy Hale
+31818	3	Thank You	Chris Cornell
+31835	4	The Deeper the Love	Whitesnake
+31842	2	The Fighter	In This Moment
+31848	4	The Hunted	Saint Asonia, Sully Erna
+31862	5	The Only Ones	Caskets
+31877	5	The Space In Between	How To Destroy Angels
+31891	4	The Weigh Down	The Amity Affliction
+31898	3	There's No Penguins In Alaska	Chiodos
+31899	5	There's Only One Way To Rock	Sammy Hagar
+31909	7	This House Is Not For Sale	Bon Jovi
+31912	3	This Is Letting Go	Rise Against
+31915	3	This Is The House That Doubt Built	A Day To Remember
+31923	1	Throw Away Your Television	Red Hot Chili Peppers

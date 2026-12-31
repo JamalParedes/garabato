@@ -1,0 +1,719 @@
+97	5	Blue Hair	TV Girl
+872	2	Hail to the King	Avenged Sevenfold
+1330	2	Sister Golden Hair	America
+1876	2	Starving	Grey, Hailee Steinfeld, Zedd
+1947	3	Ae Dil Hai Mushkil Title Track	Arijit Singh, Pritam
+1990	2	Capital Letters	BloodPop®, Hailee Steinfeld
+2601	2	Tu Hai Ki Nahi	Ankit Tiwari
+2604	5	Tujh Mein Rab Dikhta Hai	Jaideep Sahni, Roop Kumar Rathod, Salim–Sulaiman
+2777	3	Haan Tu Hain	KK, Pritam
+2778	4	Hair Down	Kendrick Lamar, SiR
+2865	1	Love Myself	Hailee Steinfeld
+3233	3	Hail Mary	Makaveli
+3886	2	Most Girls	Hailee Steinfeld
+4324	3	Hail Mary	2Pac
+5755	2	Hua Hain Aaj Pehli Baar	Amaal Mallik, Armaan Malik, Manoj Yadav
+6131	5	Un peu de haine	PLK
+6268	1	Bahut Pyar Karte Hai	Anuradha Paudwal
+6334	3	Coast	Anderson .Paak, Hailee Steinfeld
+6447	2	Farq hai	Suzonn
+6747	2	Pray to God	Calvin Harris, HAIM
+7214	3	Dil Ne Yeh Kaha Hain Dil Se	Alka Yagnik, Udit Narayan
+7215	3	Dil To Pagal Hai	Anand Bakshi, Lata Mangeshkar, Udit Narayan
+7345	1	Hair Salon	Megan Moroney
+7692	1	Rock Bottom	DNCE, Hailee Steinfeld
+7766	2	Sooraj Dooba Hain	Aditi Singh Sharma, Arijit Singh
+8310	6	Good Morning Baltimore	Motion Picture Cast of Hairspray, Nikki Blonsky
+8322	3	Hailey	Justin Bieber
+8662	3	Pyaar Hota Kayi Baar Hai	Amitabh Bhattacharya, Arijit Singh, Charan
+8887	3	Tu Meri Dost Hain	Benny Dayal, Shreya Ghoshal
+9217	5	cut my hair	MICO
+9218	3	Cut My Hair	Mounika., Cavetown
+9588	3	Maine Payal Hai Chhankai	Falguni Pathak
+10322	5	Chal Wahan Jaate Hain	Arijit Singh
+10558	2	Hair Up	Gwen Stefani, Justin Timberlake, Ron Funches
+11249	2	Tu Hai	A.R. Rahman, Sanah Moidutty
+11338	5	Woh Kisna Hai	Ayesha Darbar, S. Shailaja, Sukhwinder Singh
+11368	4	Zindagi Ki Yahi Reet Hai	Kishore Kumar
+11459	2	Ay Hairathe	A.R. Rahman, Alka Yagnik, Hariharan
+11530	4	Brown Haired Blue Eyed Baby	JD Clayton
+11672	2	Dil De Diya Hai	Anand Raj Anand
+11804	4	Gasoline	HAIM, Taylor Swift
+11991	2	Kuch To Hai	Armaan Malik
+11998	5	Kya Mujhe Pyar Hai	KK
+12142	1	Mera Dil Bhi Kitna Pagal Hai	Alka Yagnik, Kumar Sanu
+12575	2	The Wire	HAIM
+12615	3	Tu Jo Hain	Ankit Tiwari
+12617	2	Tu Pyar Hai Kisi Aur Ka	Anuradha Paudwal, Kumar Sanu
+12807	2	Almost Cut My Hair	Crosby, Stills, Nash & Young
+13242	3	Hai visto mai	Frah Quintale
+13243	2	Hair Of The Dog	Nazareth
+13636	5	Muskaanein Jhooti Hai	Suman Sridhar
+13704	2	Now I'm In It	HAIM
+13816	4	Quanti Anni Hai	Vasco Rossi
+13891	5	Sawan Aaya Hai	Arijit Singh, Tony Kakkar
+14336	4	Afterlife	Hailee Steinfeld
+14758	5	Flowers	Christian Basso, Haien Qiu
+14925	9	I Can Hear The Bells	Motion Picture Cast of Hairspray, Nikki Blonsky
+15138	4	Long Haired Country Boy	The Charlie Daniels Band
+15394	2	Pehli Baar Mile Hain	S. P. Balasubrahmanyam
+15798	3	TU MI HAI CAPITO	Madame, Sfera Ebbasta
+15932	4	You're Such A	Hailee Steinfeld
+16290	2	Cut Your Hair	Pavement
+16479	2	Flashlight	Hailee Steinfeld
+17260	2	Saturdays	HAIM, Twin Shadow
+17583	2	Tumhein Apna Banane Ki Kasam Khai Hai	Kumar Sanu
+17973	5	Blonde Hair, Black Lungs	Sorority Noise
+18180	2	Dil Kehta Hai	Alka Yagnik, Kumar Sanu
+18458	5	Hair	$uicideboy$
+19241	3	San Francisco (Be Sure to Wear Some Flowers In Your Hair)	Scott McKenzie
+19680	5	Woke Up Late	Drax Project, Hailee Steinfeld
+19856	5	Back to Life	Hailee Steinfeld
+19925	6	Blue Haired Boy	Madilyn Mei
+20140	2	Devils Haircut	Beck
+20360	2	Gazab Ka Hai Din	Anand-Milind, Jubin Nautiyal, Prakriti Kakar
+20361	1	Gazab Ka Hai Din	Alka Yagnik, Udit Narayan
+20422	4	Hairat	Lucky Ali, Vishal-Shekhar
+21323	3	Seloka Hari Raya	Hail Amir, Uji Rashid
+22069	4	Bayern	Haindling
+22101	3	Bhagwaan Hai Kahan Re Tu	Shantanu Moitra, Sonu Nigam, Swanand Kirkire
+22350	2	Dil Hai Tumhaara	Alka Yagnik, Kumar Sanu, Udit Narayan
+22392	6	Don't Touch My Hair	Sampha, Solange
+22624	1	Hail and Kill	Manowar
+22837	3	Jadoo Hai Tera	Alka Yagnik, Kumar Sanu
+22930	5	Ladies' Choice	Motion Picture Cast of Hairspray, Zac Efron
+23524	4	Sandese Aate Hai	Roop Kumar Rathod, Sonu Nigam
+23712	1	Summer Girl	HAIM
+23826	5	The New Girl In Town	Brittany Snow, Motion Picture Cast of Hairspray
+24007	3	Want You Back	HAIM
+24706	3	Don't Wanna	HAIM
+24809	4	Excess Love	JJ Hairston, Mercy Chinwo, Youthful Praise
+26060	4	Short Hair	AOA
+26196	4	Sunday Morning	Hailey Tuck
+27038	3	Brown Eyes, Brown Hair	Caleb Hearn
+27144	4	Colour	Hailee Steinfeld, MNEK
+27859	3	If I Could Change Your Mind	HAIM
+27998	4	Kandhon Se Milte Hain Kandhe	Hariharan, Kunal Ganjawala, Roop Kumar Rathod
+28162	2	Long Haired Country Boy	Cody Johnson, The Rockin' CJB
+28695	2	Sambhala Hai Maine	Kumar Sanu
+29059	1	The Steps	HAIM
+29174	2	Tu soltanto tu (Mi hai fatto innamorare)	Al Bano And Romina Power
+29311	4	When You Wash Your Hair	Matt Maltese
+29375	5	Yaad Hai Na	Arijit Singh
+29413	3	Younger	The Hails
+30044	4	Dekha Hai Aise Bhi	Lucky Ali
+30693	4	Jaane Kya Dhoondta Hai	Lucky Ali
+30707	2	Jeete Hain Chal	Kavita Seth
+30815	4	Labradors	Hailaker, Jemima Coulter, Lowswimmer
+32004	1	Tu Mere Agal Bagal Hai	Mika Singh, Pritam
+32007	2	Tu Rehti Hai	Aditya Rikhari
+32880	3	Dancing in the City	Marshall Hain
+32918	2	Deewana Kar Raha Hai	Javed Ali
+32936	4	Dhaaga	Hussain Haidry, Nilotpal Bora
+33151	3	Falling	HAIM
+33338	2	Hai Delle Isole Negli Occhi	Tiziano Ferro
+33431	4	Ho Gaya Hai Tujhko To Pyar Sajna	Lata Mangeshkar, Udit Narayan
+33520	7	I Know Where I've Been	Motion Picture Cast of Hairspray, Queen Latifah
+33653	6	It Takes Two	Motion Picture Cast of Hairspray, Zac Efron
+34000	7	Mama, I'm A Big Girl Now	Marissa Jaret Winokur, Motion Picture Cast of Hairspray, Nikki Blonsky
+34141	2	Mujhe Haq Hai	Shreya Ghoshal, Udit Narayan
+34524	5	Relax / Divide (Explicit)	Hail The Sun
+35354	6	Without You	Haiti Babii, Philthy Rich
+35385	2	Yeh Jo Des Hai Tera	A.R. Rahman
+35551	1	Alabama Haint	Penny and Sparrow
+35700	4	Badi Mushkil Hai	Abhijeet Bhattcharya
+36550	5	Haider e Karrar	Nadeem Sarwar
+36551	3	Haifisch	Rammstein
+36552	6	Hail to the Hordes	Kreator
+36553	7	Hair	The Minions
+36554	2	Hair	Lady Gaga
+37097	5	Let's Talk About Your Hair	Have Mercy
+38758	4	Ye Zamin Gaa Rahi Hai	Amit Kumar, R. D. Burman
+38873	4	Aadmi Chutiya Hai	Rahgir
+39158	5	Black Serotonin (Explicit)	Hail The Sun
+39266	3	Can't Hurt Me	Haiden Henderson
+39351	7	Come So Far (Got So Far To Go)	Elijah Kelley, Motion Picture Cast of Hairspray, Nikki Blonsky
+39729	2	Famous	Hailaker, Jemima Coulter, Lowswimmer
+39797	3	Flowers in My Hair	Wes Reeve
+39813	3	Forever	HAIM
+39952	5	Hail To The Victor	Thirty Seconds To Mars
+40075	3	Holes In The Sky	HAIM, M83
+40318	1	Is Kadar Pyar Hai Tumse	Sonu Nigam
+40614	5	Los Angeles	HAIM
+42100	3	Warm	Charli xcx, HAIM
+42573	3	Aye Dil Laya Hai Bahaar	Hariharan, Kavita Krishnamurthy
+42630	3	Be Gay, Do Drugs, Hail Satan	Super Cassette
+43619	1	Haircut	Ryan Beatty
+43620	5	Hairspray Queen	Nirvana
+43621	1	Haiti	Arcade Fire
+43622	9	Haitian Divorce	Steely Dan
+43625	3	Hallelujah	HAIM
+44168	4	Leaning On You	HAIM
+44237	3	Little of Your Love	HAIM
+44324	4	Lying Has To Stop	Connan Mockasin, LA Priest, Soft Hair
+45816	1	Tu Aisa Kaise Hai?	Osho Jain
+45948	4	Waada Hai	Arjun Kanungo
+46090	5	Wind in My Hair	Rapunzel
+46258	2	a boy named pluto	Hailey Knox
+46902	4	Coltrane	Hailey Tuck
+46980	2	Cry to Me	Hailey Tuck
+47165	2	Don't Save Me	HAIM
+47424	2	Follow Me	Haiti Babii
+47779	1	Hum Kis Galli Jaa Rahe Hai	Atif Aslam
+47826	1	I Hate Goodbyes	Hailey Haus, Matthew Zeitler, Neptune
+48329	5	Long Haired Lady	Linda McCartney, Paul McCartney
+49746	3	The Hairbrush Song	VeggieTales
+49974	5	Tu Mohabbat Hai	Atif Aslam, Monali Thakur, Priya Saraiya
+50313	6	Yaadein Yaad Aati Hai	Hariharan
+50317	2	Yeh Zindagi Hai	The Local Train
+50367	3	Your Name Hurts	Hailee Steinfeld
+51810	2	Haan Pyaar Hai	NAALAYAK
+51815	2	hair out	Stand Atlantic
+51816	6	Hair Tie	SKYLAR
+52041	3	I Know Alone	HAIM
+52855	3	My City Of Ruins (Benefiting Artists For Peace And Justice Haiti Relief)	Eddie Vedder
+54692	3	You Never Knew	HAIM
+55064	4	Baaghi	Shuja Haider
+55089	3	Bahagia Bersamamu	Haico
+55497	2	Colorado	Hailaker, Jemima Coulter, Lowswimmer
+56269	3	Haiku	Tally Hall
+56270	4	Hairline Fracture	Rise Against
+56294	3	Har Zulm Tera Yaad Hai	Sajjad Ali
+56410	2	Hold You Now	Danielle Haim, Vampire Weekend
+58912	1	Tumse Mohabbat Hai	JalRaj, Smriti Thakur
+59119	4	Western Haikus	Title Fight
+59309	10	(You're) Timeless To Me	Christopher Walken, John Travolta, Motion Picture Cast of Hairspray
+59486	4	All Hail	The Devil Makes Three
+59487	3	All Hail King Jesus	Sarahbeth Smith, UPPERROOM
+60598	4	End This (L.O.V.E.)	Hailee Steinfeld
+60850	2	Gazab Ka Hain Yeh Din	Amaal Mallik, Arijit Singh, Manoj Muntashir
+60991	4	Hailstorms	Hugo
+60992	3	Haizea	Ken Zazpi
+61491	5	Jaadu Hai Nasha	Neelesh Misra, Shaan, Shreya Ghoshal
+61670	6	La canzone che hai scritto tu	Brunori Sas
+62240	2	Nancy Got A Haircut	Alec Benjamin
+63221	6	Stay	The Hails
+63558	4	The way her hair falls	Grouper
+63765	2	Up From A Dream	HAIM
+64075	2	Yeh Jo Mohabbat Hai	Kishore Kumar
+64310	2	All Hail The Heartbreaker	The Spill Canvas
+64410	5	Another Try	HAIM
+65316	2	Dye My Hair	ALMA
+65856	2	Hail Mary, Gentle Woman	Kristi McGonagle French, Metropolis Chamber Players, The Cathedral Singers
+65857	1	Hail to Victory	Peyton Parrish
+66061	1	Honey & I	HAIM
+68496	2	Tere Mere Sapne Ab Ek Rang Hain	Mohammed Rafi
+68714	3	(They Long To Be) Close to You - Acoustic	Hailey Gardiner
+68898	9	Un Cuore Ce L'Hai	Gigi D'Alessio
+69258	4	Ye Meera Divanapan Hai	Susheela Raman
+69460	4	Aanewala Pal Janewala Hai	Kishore Kumar
+69501	2	Aisa Zakhm Diya Hai	Aamir Khan, Shankar Madhavan, Udit Narayan
+69944	2	Boys Back Home	Hailey Whitters
+70386	3	Days Are Gone	HAIM
+70945	1	FUBT	HAIM
+71061	3	Golden Hair	Slowdive
+71136	2	Hail Hail Rock 'N' Roll	Garland Jeffreys
+71137	4	Hail to the Freaks	Beatsteaks
+71138	3	Hair	The Cowsills
+71360	1	How I Want Ya	Hailee Steinfeld, Hudson Thames
+72554	3	My Song 5	HAIM
+72628	1	Nickel Sized Hail	Colt Ford, Sunny Ledfurd
+72703	4	Not Much	Hailaker, Jemima Coulter, Lowswimmer
+73620	3	Something To Tell You	HAIM
+73817	2	Sweet Dark-Haired Man	Joan Shelley
+74821	5	Zindagi Kaisi Hai Paheli	Manna Dey
+74895	5	A Hairdryer	The Smile
+75209	5	Baanware	Aima Baig, Shuja Haider
+75338	4	Better Days	Elephant Kind, Heidi (The Girl with the Hair)
+75417	2	Bloodshot	Charlotte Haining, Mike Perry
+76715	5	Hai un amico in me	Riccardo Cocciante
+77116	3	I've Been Down	HAIM
+77745	1	Lost Track	HAIM
+77877	3	Man Up	Hailee Steinfeld
+77893	3	Married in a Gold Rush	Danielle Haim, Vampire Weekend
+78282	3	Nothing's Wrong	HAIM
+78915	1	Sach Mere Yaar Hai	R. D. Burman, S. P. Balasubrahmanyam
+79921	4	Tu Dua Hai	Darshan Raval
+79926	4	Tu Koi Aur Hai	A.R. Rahman, Alma Ferovic, Arjun Chandy
+79939	7	Tumhein Mohabbat Hai	A.R. Rahman, Arijit Singh, Irshad Kamil
+80293	1	Wild	Hailaker, Jemima Coulter, Lowswimmer
+80673	4	All That Ever Mattered	HAIM
+80858	4	Baba Bolta Hain Bas Ho Gaya	Papon, Puneet Sharma, Ranbir Kapoor
+81037	2	Bite Down (Bastille Vs. HAIM)	Bastille, HAIM
+81348	2	Chupke Chupke Raat Din Aansoon Bahanayaad Hai	Ghulam Ali
+81694	3	Digital Love	Digital Farm Animals, Hailee Steinfeld
+82041	3	Fantastic Day	Haircut 100
+82335	2	Goom Hai Kisi Ke Pyar Mein	Kishore Kumar, Lata Mangeshkar
+82391	3	Hail Mi Idren	iNi Kamoze
+82438	8	Harvest (Hai to Gensou no Grimgar)	Bobu Sama
+82671	4	I Am Not My Hair - Featuring Akon	Akon, India.Arie
+83056	3	Jesus at the Center/All Hail King Jesus	Maryanne J. George, Maverick City Music, Naomi Raine
+84492	3	Ready For You	HAIM
+84641	2	Running If You Call My Name	HAIM
+85025	2	Soon Finland	Heidi (The Girl with the Hair)
+87242	4	Coma / Smoke	Hailaker, Jemima Coulter, Lowswimmer
+88029	3	Fragile	Hailee Steinfeld, Prince Fox
+88264	4	Hai Jiwaku	GMS Live
+88265	3	Haircut	Spacey Jane
+88266	4	Haistakaa paska koko valtiovalta	Irwin Goodman
+89615	4	Man from the Magazine	HAIM
+89645	1	Mary Mac	Hair of the Dog
+90762	2	Saamne Hai Savera	Bonnie Chakraborty, Shreya Ghoshal, Wajid
+92207	2	We Belong Together	Danielle Haim, Vampire Weekend
+92459	4	Yeh Mera Diwanapan Hai	Mukesh
+93234	3	Black Is The Color Of My True Love's Hair	Nina Simone
+93239	2	Black Sheep	Hailey Whitters
+94224	2	Eppure mi hai cambiato la vita	Fabrizio Moro
+94719	1	Hai Apna Dil To Aawara	Sanam
+94720	3	Haille Sellasse, Up Your Ass	Propagandhi
+95377	6	Jaane Tu Mera Kya Hai (Aditi)	Runa
+95902	3	Long Hair	Weedd
+95903	1	Long Haired Tattooed Hippie Freaks	Eleven Hundred Springs
+96176	3	Mere Dil Mein Aaj Kya Hai	Kishore Kumar
+96768	1	Paddy On The Railway	Hair of the Dog
+97825	2	Summer Hair = Forever Young	The Academy Is...
+98252	3	They Cut Wrong My Hair	31 Minutos, Chascoberto
+98464	1	Tu Kaun Hai	Lucky Ali
+100094	3	Chitthi Aai Hai	Pankaj Udhas
+100348	4	Dave's Possessed Hair / What We're All About	Sum 41
+100579	4	Dost Hai Tu Mera	Amit Kamble
+101317	4	Hail, Holy Queen Enthroned Above	Stefan Engels, The Cathedral Singers
+101318	2	Hail O Queen	Damascus Worship, Seph Schlueter
+101319	4	Hairdresser on Fire	Morrissey
+102281	3	LA LA LAND	Haiyti
+103168	6	Never Kill a Mouse; Let It Kill Itself	Hail The Sun
+103347	3	Oh, Boy	Hailaker, Jemima Coulter, Lowswimmer
+103715	4	Purani Jeans	Ali Haider
+103827	6	Relaxed Lizard	Connan Mockasin, LA Priest, Soft Hair
+105024	3	The Stranger in Our Pictures	Hail The Sun
+105435	2	Victory Chant (Hail Jesus You're My King)	Terry Clark
+105808	5	Yaad Aa Raha Hai	Bappi Lahiri
+106640	3	Black Hair	Nick Cave & The Bad Seeds
+107220	5	Cut My Hair	Big Thief
+107423	2	Dil Cheez Kya Hai	Asha Bhosle
+107625	2	Ek Pyar Ka Naghma Hai	Lata Mangeshkar, Mukesh
+107996	2	Found It In Silence	HAIM
+108278	5	Hail Mary	Louise Post, Nina Gordon, Skating Polly
+108279	2	Hail the King	Citizens
+108280	1	Hair And Skin	Mazzy Star
+108281	2	Hairtrigger Colt's .44	Chris LeDoux
+108579	4	Honey in the Hair	Blackbird Raum
+110326	1	Non Compos Mentis	Haiku D'Etat
+110911	2	Readout	Hailaker, Jemima Coulter, Lowswimmer
+111004	3	Right Now	HAIM
+111781	4	Take Back the Fear	Hail The Villain
+112059	7	The Nicest Kids in Town	Clarke Thorell, Original Broadway Cast of Hairspray
+112654	3	Walking Away	HAIM
+112684	3	Watercolour	Hailaker, Jemima Coulter, Lowswimmer
+113099	4	ZINDAGI EK SAFAR HAI SUHANA	Kishore Kumar
+113455	5	Ankh Hai Bhari Bhari	Alka Yagnik
+114262	3	Come hai fatto	Domenico Modugno
+115506	3	Hailey - Acoustic	James Smith
+116500	2	L'hai voluto tu	Fedez
+117142	3	Mila Hai Jabse Tu	Ashwin Adwani
+118147	1	Red Haired Mary	Dervish
+118373	1	Sans haine, sans armes et sans violence	HK et Les Saltimbanks
+118737	4	Solamento / Amadurece e Apodrece	Hai Studio, Tuyo
+119959	4	Wajah Kesayangan Hamba	Hail Amir
+120107	5	Whatever Happened To Corey Haim	The Thrills
+120326	5	Ye Ishq Hai	Dj A-Myth, Irshad Kamil, Pritam
+120327	1	Ye Ladka Hay Allah Kaisa Hai Diwana	Asha Bhosle, Mohammed Rafi
+121617	3	Comb My Hair	Coast Modern
+121778	5	Cut My Hair	The Who
+122217	3	Edge	HAIM
+122959	2	Hail Mary	Shane Smith & the Saints
+122960	5	Hairdryer	Seori
+122961	7	Hairpin Turns	The National
+123899	5	Kaisa Tera Pyaar Hai	Sheldon Bangera
+124015	4	Kya Hai Mohabbat	A.R. Rahman
+124460	2	Lowswimmer	Hailaker, Jemima Coulter, Lowswimmer
+125480	3	Phonetically	Hailaker, Jemima Coulter, Lowswimmer
+126972	2	The Most Immaculate Haircut	Metronomy
+127411	5	Two Tone Hair	Made Violent
+127937	3	Woh Hai Zara Khafa Khafa	Lata Mangeshkar, Mohammed Rafi
+127995	3	Yaadein Yaad Aati Hai	Mahalakshmi Iyer, Sunidhi Chauhan
+129082	4	Caffeine Rivers	Hailaker, Jemima Coulter, Lowswimmer
+129962	4	Ek Pyar Ka Nagma Hai	Sanam
+130692	4	Hai rotto il catso	J-AX
+130693	6	Hail to Crail	Gloryhammer
+130694	5	Hairy Trees	Goldfrapp
+131103	3	I Didn't Fall in Love with Your Hair	Brett Kissel, Carolyn Dawn Johnson
+131211	2	I'm Gonna Wash That Man Right Outa My Hair	Nellie Forbush, The Ken Darby Singers
+131477	6	Is Mod Se Jate Hain - Duet	Kishore Kumar, Lata Mangeshkar
+131678	3	Kal Ki Hi Baat Hai	KK
+134063	2	She's Always in My Hair	Prince
+134864	1	The Girl with the Sun in Her Hair	John Barry Orchestra
+135314	2	Tu Hi Rab Hai	Yeshua Ministries
+135319	1	Tu Pyar Ka Sagar Hai	Manna Dey
+135332	2	Tum Pukar Lo Tumhara Intezar Hai	Hemant Kumar
+135722	3	When Did My Hair Get So Long	Worthikids
+136140	2	5 Ways to Bleach Your Hair	No Rome
+136334	2	All Hail The King Of Heaven	Matt Boswell, Matt Papa
+138573	2	Ghumti Ma Naau Hai	Prem Dhoj Pradhan
+138797	3	Hai Ragione Tu	Vasco Rossi
+138798	6	Haiku	Nai Palm
+138799	3	Hail Mary, Gentle Woman	Carey Landry, Robert Kochis
+139622	5	Iridesce	Hailaker, Jemima Coulter, Lowswimmer
+139845	3	Kehna Hai Kehna Hai	Kishore Kumar
+139906	2	Koi Aanay Wala Hai	Strings
+140304	2	Long Blond Hair	Johnny Powers
+141829	2	Random Haiku Generator	Sin Fang, Sóley, Örvar Smárason
+142034	8	Run and Tell That!	Corey Reynolds, Danelle Eugenia Wilson, Hairspray Ensemble
+142092	2	Sama Hai Suhana Suhana	Kishore Kumar
+143175	1	The Rose In Her Hair	Simani
+143583	6	Udah Teleba	Hairee Francis
+145255	2	Body Damage	Hail The Sun
+145402	3	Cabaret	The Hails
+146084	2	Dil To Hai Dil	Lata Mangeshkar
+146123	3	Diye Jalte Hai Phool Khilte Hai	Kishore Kumar
+147083	5	Hai Scelto Me	Zucchero
+147084	5	Hail Bop	Django Django
+147085	1	Hair of the Dog	Ankle Grease
+148111	3	Kami Hai	Abhin & Tanish
+148480	3	Let Your Hair Down	Capital Lights
+148854	4	Manchester England	'Hair' Tribe, Gavin Creel
+149004	5	Mi Hai Fatto Fare Tardi	Nina Zilli
+149238	3	Na Jane Kyon Hota Hai	Lata Mangeshkar
+151411	4	The Hair Song	Black Mountain
+152159	4	Wavin' Flag	Young Artists For Haiti
+153403	2	Bin Tere Kya Hai Jeena	Jawad Ahmad
+155097	3	Girl With The Dirty Hair	Adam Carroll
+155163	3	Golden Hair	Syd Barrett
+155292	2	Hail Mary	Kris Barras Band
+155293	3	Hairpin	Pinegrove
+155294	2	Häitä ja hautajaisii	Antti Tuisku
+155295	2	Haitańskie drzewa	SKUBAS
+156736	2	Little Long-Haired Outlaw	Chris LeDoux
+157363	3	My Hair	The Maine
+160954	4	Aap Par Arz Hai	Lucky Ali
+161365	3	Baby Hai	LooLoo Kids Kinderlieder
+161557	3	Big Family	Hailey Whitters
+162473	3	Do Hi Rastay Hain	Mehdi Maloof
+163397	1	Hai Apna Dil To Aawara	Hemant Kumar
+163398	5	Hail to the Tsar	Siberian Meat Grinder
+163399	4	Hailey	ANSON
+163400	2	Hailing Taquitos	Parry Gripp
+163401	3	Hair of the Dog	Senses Fail
+163450	3	Hardwired	Hailey Knox
+164327	5	Jalte Hain Jiske Liye	Talat Mahmood
+164442	5	Kai Baar Yun Bhi Dekha Hai	Mukesh
+164459	2	Kaun Hai Jo Sapnon Mein Aaya	Mohammed Rafi
+164905	5	Long Hair	Moontower
+165546	3	Nawazishein Karam	Shuja Haider
+165969	5	Outta My Hair	Logan Paul
+166110	3	Phir Wohi Raat Hai Khwab Ki	Kishore Kumar
+166878	5	Silver Haired Daddy of Mine	Billie Joe Armstrong, Norah Jones
+168400	1	Wahan Kaun Hai Tera Musafir	S. D. Burman
+169144	2	Aankhon Mein Jal Raha Hai Kyun	Jagjit Singh
+171245	3	FDR	Cheap Haircuts
+171812	4	Haikara	Antti Autio
+171813	4	Hail to the Lord's Anointed	Indelible Grace Music, Sandra McCracken
+172083	3	Ho Gayi Hai Mohabbat	Aslam
+172283	2	I Could Be Back	Hailaker, Jemima Coulter, Lowswimmer
+172437	3	I Saw A Stranger With Your Hair	John Gorka
+173959	5	Mujhe Tumse Mohabbat Hai	Shaan, Shreya Ghoshal
+174679	4	Phoenix - Haikyuu!! Season 4	Mugi Piano
+174851	3	Pull My Hair	Bright Eyes
+174897	2	Quello che non hai	Alberto Bianco
+176342	2	The Legend of Olog-hai, Pt. 1	The Bridge City Sinners
+176343	2	The Legend of Olog-hai, Pt. 2	The Bridge City Sinners
+177029	2	Victory Chant (Hail Jesus)	Donnie McClurkin
+178675	2	Breakup Haircut	Danny and Alex
+180121	1	Flip My Hair	Jessie James Decker
+180336	1	Ghost Of The Molly Maguires	Hair of the Dog
+180548	2	Haider	Mahmoud Karimi حاج محمود کریمی
+180549	5	Häikäsee	JVG, Reino Nordin
+180550	5	Hail Joseph	Aaron Richards, Damascus Worship
+180551	3	Hail Mary	Haley & Michaels
+180552	2	Haile Selassie	Bright Eyes
+186433	3	Ye Mulaqat Ek Bahana Hai	Lata Mangeshkar
+186737	2	a pixie haircut	Grady
+186775	2	Aaj Phir Jeene Ki Tamanna Hai	Lata Mangeshkar
+186851	3	Airmail	Hailaker, Jemima Coulter, Lowswimmer
+187156	1	As Long As	Heidi (The Girl with the Hair)
+188242	3	Dandelion Hair	Joe Brooks, Melissa Polinar
+189244	2	Gail With The Golden Hair	The Handsome Family
+189380	4	Going Down	'Hair' Tribe, Will Swenson
+189517	5	Hair	The Early November
+189518	3	Haircuts for Everybody	The World Is A Beautiful Place & I Am No Longer Afraid To Die
+189519	2	Haituvat	JANNA, Jukka Poika
+190071	6	I'm Black / Ain't Got No	'Hair' Tribe, Bryce Ryness, Darius Nichols
+190536	3	Jesus Hairdo	The Charlatans
+191315	3	Madhuban Khushboo Deta Hai - Male Vocals	K. J. Yesudas
+191922	4	No Other Name/All Hail the Power	Don Moen
+192938	3	Sage In Her Hair	Dave Stamey
+193087	6	Send Me Down	HAIM
+193193	6	Short Haired Woman Blues	Dave Rawlings Machine
+193512	1	Springfield, or Bobby Got a Shadfly Caught in his Hair	Sufjan Stevens
+195217	1	Wild Hair (across My Ass)	Teenage Bottlerocket
+195393	2	You Comb Her Hair	George Jones
+195482	8	Your Hair	Saint-Preux
+195515	1	Zindagi Ek Safar Hai Suhana - Male Vocals	Kishore Kumar
+195516	2	Zindagi Khwab Hai	Mukesh
+195727	5	Agar Mujhse Mohabbat Hai	Lata Mangeshkar
+195794	9	All Hail the Brain / Terminal Illness	13 Original Broadway Cast, Aaron Simon Gross, Eric Nelsen
+196322	2	Better Off	HAIM
+197319	2	Der Haifisch	Mr. Hurley & Die Pulveraffen
+197594	4	Dye my hair	Teen Suicide
+198183	2	Gham Ka Khazana Tera Bhi Hai Mera Bhi	Jagjit Singh, Lata Mangeshkar
+198419	2	Hai messo in cinta una scema	Giovanni Truppi
+198420	1	Haihui	Vita de Vie
+198421	1	Hail Holy Queen	The Thirsting
+198422	3	Hail Mary	Kevin Morby
+198423	5	Hair	Ashley Tisdale
+198424	2	Hair Match	The Mountain Goats
+199407	1	Jai Jai Naam (Hail Jesus' Name)	Sheldon Bangera
+201467	5	Prabhu Ka Anand Hai Meri Takat	Victor Benjamin
+201623	4	Red Cup Hands Up Long Brown Hair	BOYS LIKE GIRLS
+204637	3	All Hail	Planetshakers
+204730	2	Alumni	Hailaker, Jemima Coulter, Lowswimmer
+204994	4	Bad Hair Day	Fortuna Ehrenfeld
+205153	2	Bertemu Kembali	Haikal Ali
+205461	4	By the Time	Hailaker, Jemima Coulter, Lowswimmer
+205542	2	Car Wash Hair - Full Pull	Mercury Rev
+206303	3	Don't Got One	Hailey Knox
+206841	2	Flowers in Your Hair	Dale Watson
+207147	7	Good Morning Starshine	Galt MacDermot, Gerome Ragni, Hair (Original Broadway Cast)
+207246	5	Gunche Lage Hain Kahne	Shailendra Singh
+207264	2	/hai taim/	MessenJah, Urban Robot
+207629	3	How's My Hair?	McBusted
+208880	3	Long Hair	Drowners
+209971	5	One More Hell	Hailey Whitters
+212395	3	Tu Hai Yahaan	Joseph Raj Allam
+213114	3	Yeh Hai Meri Kahani	Strings
+213535	4	All Hail Blind Love	Del Amitri
+215493	6	Fairy Tale	Homemade Haircuts
+215776	6	Gaadi Bula Rahi Hai	Kishore Kumar
+216032	3	Hairy Ass Hillbillies	Jerry Jeff Walker
+217104	3	Jis Desh Men Ganga Behti Hai	Mukesh
+217227	3	Kehta Hai Joker Sara Zamana	Mukesh
+217231	5	Kessen Spirit - Haikyuu!! Season 4	Mugi Piano
+217549	2	Let Your Hair Down	Adam Ezra Group
+218860	1	Painted Faces and Long Hair	The Orwells
+219508	1	Sarakti Jaye Hai Rukh Se Naqab Aahista Aahista	Jagjit Singh
+220879	3	Thoda Hai	Kishore Kumar, Lata Mangeshkar
+222251	3	All Hail The Power of Jesus Name	Peaceful Christian Music
+224693	4	Hail to the Queen	GROUPLOVE
+224694	1	Hair to the Ferris Wheel	Lady Lamb
+225475	2	Il nome che non hai	Nomadi
+226944	7	Nancy (Let Your Hair Down for Me)	Prefab Sprout
+228180	3	Schnee Im Sommer	Haiyti, MOLA
+228499	2	Snow in His Hair	Johnny Cash
+228656	2	Spiders in Her Hair	King Dude
+229065	2	That Silver Haired Daddy Of Mine	Johnny Cash
+230791	3	Aisi Hai Hawa	Hussain Haidry, Udit Narayan, Vaibhav Bundhoo
+231338	3	Betaab Dil Ki Tamanna Yehi Hai	Lata Mangeshkar
+232838	4	Fair Haired Traveller	Asaf Avidan
+232968	5	Flickin' Your Hair	The Hunna
+233365	3	Hail the Sunny Days	Mando Diao
+233366	1	Hail! The White Grain	Death In June
+233813	1	I. Formerly Hail Centurion: Retrieval of You	The Minus 5
+234234	3	It's My Hair	Descendents
+235074	5	Low All Afternoon	Hailey Whitters
+235192	6	Mary's Boy Child	Alexis Ffrench, Jester Hairston
+235535	4	My Impure Hair	Blonde Redhead
+236179	5	Phos Hilaron (Hail Gladdening Light)	David Crowder Band
+237548	2	Tartan Is the Colour of My True Love's Hair	Barleyjuice
+238279	4	Tu ch'hai le penne, amore	Cecilia Bartoli, Giulio Caccini, György Fischer
+238544	7	Walking in Space	Galt MacDermot, Hair Ensemble
+238951	1	Yeh Hai Bombay Meri Jaan	Geeta Dutt, Mohammed Rafi
+238953	3	Yeh Kya Jagah Hai Doston	Asha Bhosle
+239260	4	Aadmi Musafir Hai, Pt. 2	Lata Mangeshkar, Mohammed Rafi
+239744	5	Back When My Hair Was Short	Gun Hill Road
+241419	2	Five Colours In Her Hair	McFly
+241446	1	Flowers In Your Hair	Derek Ryan
+241849	4	Hailey	Lydia
+241867	1	Ham Hain Rahi Pyar Ke	Kishore Kumar
+243128	4	Lakhon Hain Yahan Dilwale	Mahendra Kapoor
+244324	6	Oceans in Her Hair	Billy Cobb
+245289	2	Shauk Hai	A.R. Rahman, Sowmya Raoh
+245897	4	Take Care (To Comb Your Hair)	Ty Segall
+249456	2	Ek Pyar Ka Naghma Hai - Sad	Lata Mangeshkar, Mukesh
+250186	5	Grey Hair	Waxahatchee
+250214	4	Haal Kaisa Hai Janab Ka	Asha Bhosle, Kishore Kumar
+250215	2	Haal Kya Hai Dilon Ka	Kishore Kumar
+250219	6	Hai un amico in me	Benji & Fede
+250220	3	Hail Kill and Die	Manowar
+251140	5	Jab Pyar Kisi Se Hota Hai - Male Vocals	Mohammed Rafi
+251389	7	Koi Nahi Hai	Emmanuel Gollar
+251787	3	Loopty Loop	Hailey Knox
+253401	4	Roz Sham Aati Hai Magar Aesi	Lata Mangeshkar
+256302	1	Are You There, Do You Care	Hailey Swagger, Matt Riebe, Shea Salisbury
+256612	5	Bitch, Bitch, Bitch	Hailey Knox
+258283	5	Globus	Haiyti
+258441	2	Hail to the Geek	Deaf Pedestrians
+258442	2	Hair Of The Dog	Shooter Jennings
+258443	7	Hairshirt	Pile
+258727	1	Honey Hair	Instant Oatmeal
+260578	6	My Worst Enemy	Hailey Knox
+265521	4	Dil Mein Ek Lehar Si Uthi Hai	Ghulam Ali
+265591	3	Don't Cut Your Hair	Mishka Shubaly
+265974	2	Fake A Laugh	Hailey Knox
+266489	5	Hail, Columbia	Arthur Press, Empire Brass, G. W. E. Friederich
+266490	5	Hail Mary	Jack Conte
+266491	5	Hain Ka	Bullet Dumas
+266492	6	Hair	Porches
+267487	4	Jeanie with the Light Brown Hair	Columbia Symphony Orchestra, Isaac Stern, Milton Katims
+267593	3	Just Put A Ribbon In Your Hair	Alan Jackson
+268243	5	Majesty Medley: Be Exalted O God/Majesty/All Hail King Jesus	Maranatha! Music
+269954	2	Short-Haired Woman Blues	Townes Van Zandt
+272208	2	All Hail The King	Bon Jovi
+272463	6	Baby Let Your Hair Grow Long	Brian Wilson
+272685	2	Black Haired Boy	Guy Clark
+272882	1	C'hai Ragione Tu	Emma, Gianni Bismark
+273456	1	Della's Long Brown Hair	Amazing Rhythm Aces
+274081	1	Fixing Her Hair	Ani DiFranco
+274453	4	Hai Kota Mungil Betlehem (Yesus T'lah Datang)	JPCC Worship
+274454	2	Hail Mary; Gentle Woman	Jon Niven
+275159	6	Inspector Gadget	Haim Saban, Shuki Levy
+275273	3	Jeanie with the Light Brown Hair	Mori Sweet Piano
+275484	3	L'amour de la haine	No One Is Innocent
+277486	2	Scarlet Ribbons (For Her Hair)	Alex Orbison, Chuck Turner, Roy Orbison
+278381	3	The Girl With Gardenias In Her Hair	Marty Robbins
+279403	4	Why Didn't You Get a Haircut?	Math The Band
+280785	2	Cold, Haily, Windy Night	Steeleye Span
+281659	3	Flowers In Her Hair II	Richard Bodgers, The Happy and Cheerful Music Jar
+282067	2	Haircut	Mark Foggo
+283035	3	Kaisay Mumkin Hai	Karavan, Rohail Hyatt
+283960	2	My Hair Goes...	Rhett and Link
+285056	2	Samarth Hai (There Is Power)	Sheldon Bangera
+285118	2	Scarlet Ribbons (For Her Hair)	Jim Ed Brown, The Browns
+285119	7	Scarlet Ribbons (For Her Hair)	Harry Belafonte
+286937	2	When You Shook Your Long Hair Down	Tom Paxton
+287048	3	Wind in Your Hair	Joe Bonamassa, Steve Louw
+287126	4	Yeh Hai Reshmi Zulfon Ka Andhera	Asha Bhosle
+287543	1	All Of The Hard Days Are Gone	Hair of the Dog
+287857	3	Barcelona	Andy Burrows, Matt Haig
+287984	5	Black Haired Girl	Jesse Malin
+288145	4	Bulldog Bite (Hunker Down Hairy Dawgs)	Clisby Clarke
+288563	3	Daddy	Hail Seizures
+289631	2	Haircut	The Waifs
+289782	5	Her Hair Hangs Long	Gorky's Zygotic Mynci
+290518	2	Jeanie with the Light Brown Hair	Sam Cooke
+290611	3	Kaikki Häipyy on Vain NYT	Eppu Normaali
+290656	2	Kind der Sterne	Anne Haigis
+291064	2	Long Come to Jesus	Hailey Whitters
+291066	2	Long Haired Guys from England	Too Much Joy
+293528	3	The Girl with the Long Brown Hair	Shack
+294635	2	Yeshu Tu Hai Sabse Pyara	Kenneth Silway
+294813	4	49 Hairflips	Jonathan Wilson
+295007	5	All Hail the Glorious Christ	Integrity's Hosanna! Music, Sovereign Grace Music
+295299	2	Bad Hair Day	MxPx
+297069	4	Hai Anand Hai	Sheldon Bangera
+297070	3	Haircut	Alex the Astronaut
+297071	2	Haizea garizumakoa	Ruper Ordorika
+300032	6	She Lets Her Hair Down	The Tokens
+300132	4	Sister Golden Hair	The Poverty Plainsmen
+301249	2	Un anno in più che non hai	Pooh
+301824	1	You Comb Her Hair	Johnny Cash
+303933	5	Gas Station Hair	Up Up Down Down Left Right Left Right B A Start
+303952	3	Get Around	Hailey Whitters
+304156	2	Hail the Saints	Electric Century
+304174	4	Ham Chhod Chale Hain Mehfil Ko	Mukesh
+304432	1	How Deep Can I Go?	Hairy Soul Man
+305198	1	La Femme Sans Haine	Ismaël Lô
+305640	3	Manzilen Apni Jagah Hain - Dialogues	Amitabh Bachchan, Kishore Kumar
+305973	1	Neil Young Sings "Whip My Hair"	Bruce Springsteen, Jimmy Fallon
+306583	3	Pretty Roses in Your Hair	The Jayhawks
+306656	1	Raah Pe Rahte Hain	Kishore Kumar
+308668	1	Woh Zinda Hai (Indian Edition)	Sabi Thankachan
+309682	3	Check Your Hair	Spanish Love Songs
+310035	3	Dil Aaj Shair Hai	Kishore Kumar
+310328	6	Every Little Hair Knows Your Name	Jens Lekman
+310456	4	Fistful of Hair	Swain
+310776	4	Hail, Holy Queen	Josh Blakesley
+310777	3	Hail the Day That Sees Him Rise	OCP Choir
+316975	3	Haight Street	Anberlin
+316976	3	Hail Mary	Football, Etc.
+316977	1	Hail To My King	Jah Cure
+317181	1	Home Haircuts	The Goon Sax
+318433	2	Mujhe Raat Din Yeh Khayal Hai	Mukesh
+320937	3	Zindagi Hansne Gane Ke Liye Hai	Kishore Kumar
+323166	5	Hair Down	Mollie King
+323167	3	Hair Like Brian May Blues	Half Man Half Biscuit
+323584	4	I. Formerly Hail Centurion: That's Not the Way That It's Done	The Minus 5
+324854	2	Monahans	Justin Haigh
+325184	3	Now Yr Hair Is Long	Rayne Blakeman
+326008	4	She Cuts Hair	Darren Hanlon
+326107	3	Sirf hai Masih	Sheldon Bangera
+327562	2	White Hair (Blue Effect Street)	The Blue Effect
+327731	5	Yeh Kaun Chitrakar Hai	Mukesh
+329573	2	Ei Se Haittaa	Anniina Timonen, Et Muista Kuitenkaan, Heikki Mäkäräinen
+329825	3	Falling Hair	Ty Segall
+330262	2	Haircut	Kevin Devine
+330407	2	Henrietta's Hair	Justin Roberts
+330593	2	Hum Zinda Qaum Hain	Amjad Hussain, Benjamin Sisters, Fatima Jafari
+332277	2	New Hair	Strange Ranger
+332918	4	Quante vite hai	Marco Ligabue
+333319	4	Seaside Haiku	Laura Veirs
+333551	1	Siti Haida	Jeffrydin
+333884	2	Sundar Hai	Prathap Darshi
+334230	2	The Little Red-Haired Girl	Ezra Furman, The Harpoons
+335225	4	Wind in My Hair	Ronny
+337004	4	Dimmi Cos'Hai	Gianluca Grignani
+337943	7	Hair Of The Dog	Mike Viola
+337944	2	Hairdo	Little Birdy
+337945	3	Hairlasaar	Otgoo
+337946	1	Hairy Flowers	Joel Gion
+337947	5	Hairy Women	Adam Green
+337948	4	Haisulin kepposet	Kaiho Aunesneva
+338540	1	I Think I'll Get My Haircut	Jona Lewie
+338991	3	Just Put a Ribbon in Your Hair	Kenny Chesney
+339051	5	Killstreak	Obscura Hail
+340738	3	Pulling Out My Hair	Starlight Mints
+341007	2	Rusting Friendships	Hail Seizures
+342457	1	Tu Hi Shanti Ka Raja Hai	Samson Adsule
+342800	2	Wer fragt nach mir	Anne Haigis
+343851	3	Baby's Got A Brand New Hairdo	Elvis Costello & The Attractions
+343930	1	Be Proud of the Gray in Your Hair	No Joke Jimmy's
+344030	1	Big Hair	The Bellamy Brothers
+344093	2	Blonde Hair, Blue Jeans	Chris de Burgh
+345073	3	Du Depp	Haindling
+345483	2	Fisherman's Lady	Hair of the Dog
+345490	4	Flamingo Isle	Homemade Haircuts
+345685	4	Girl with the Golden Hair	David Mallett
+345686	2	Girl With Yellow Hair	Betty Curse
+345758	2	Golden Hair	Beto Vazquez Infinity, Candice Night
+345871	4	Hail to the King	Larry Hampton
+347412	3	Long Hair Don't Care	The Aquadolls
+349397	4	Slicked-Back Wig Hair	Jon Snodgrass, Scorpios
+350787	1	Waylon	Justin Haigh
+351088	5	Woh Tho Yahin Hai Lekin	Jonita Gandhi
+352805	4	Diana's Hair	Let's Wrestle
+352829	5	Dil To Bachcha Hai	Vishal Bhardwaj
+353500	3	From Haiti	Amy Ray
+353776	4	Haider	Aafke Romeijn
+353777	3	Hail to the Hills of Westwood	UCLA Bruin Marching Band
+353778	1	Haiya	Kimonos
+354365	1	I Was Just Flipped Off By a Silver Haired Old Lady With a 'honk	Antsy McClain and the Trailer Park Troubadours
+354663	3	Jasmine	Homemade Haircuts
+355745	2	My Little Grey Haired Mother in the West	Montana Slim, Wilf Carter
+356439	3	Pretty Hair	Human Highway
+356708	5	Rote Haar	Haindling
+356922	3	She Cut Off Her Long Silken Hair	Richard Thompson
+356930	2	She Lets Her Hair Down (Early In The Morning)	Gene Pitney
+357558	3	Tanha Hai Kyun	Ali Azmat
+358602	2	Weather	Homemade Haircuts
+359354	5	All Hail King Jesus	Bethany Wohrle, Bethel Music
+359628	6	Ayatollah Cornelius	Andrew Mueller, Cathal Coughlan, Luke Haines
+359659	4	Bad Haircut	Wally Pleasant
+360316	3	Combing My Hair	Travis
+360629	5	Denver Haircut	The Hold Steady
+361701	2	Hail Mary	Addie Pray
+361702	4	Hair Trigger Heart	Tom Russell
+363788	2	Nacht aus Glas	Anne Haigis
+364703	5	Rock n Roll Animals	Luke Haines
+367778	5	Bad Haircut	Silver Sun
+368012	2	Blonde Haired Girl	Shocking Pinks
+368507	5	Coming Home	Anne Haigis
+369485	3	Fluffy Drug	Homemade Haircuts
+369885	2	Hail Mary (And Start Again)	Hannah Wyatt
+369886	2	Hair	60 Ft Dolls
+369986	1	He Took a White Rose from Her Hair	The Carter Family
+370910	5	Jo Kehna Hai	Junaid Jamshed, Vital Signs
+371092	3	Kuch HAI	Mizraab
+371100	3	Kyun Chalti Hai Pawan (Na Tum Jano Na Hum)	Lucky Ali
+372209	3	No Man's Land	Anne Haigis
+372655	3	Perfumed Hair	Chris Trapper
+375343	4	With the Wind and the Rain in Your Hair	Pat Boone
+375553	5	your hair	Nice Try

@@ -1,0 +1,125 @@
+# artista|título|año|segundos por acorde (0 = usar versión de la base)|secciones...  o  @cover:transporte
+Nirvana|Smells Like Teen Spirit|1991|1.03|v:F5 Bb5 Ab5 Db5|c:F5 Bb5 Ab5 Db5
+Nirvana|Come As You Are|1991|2|v:Em D|c:Em G|b:A C
+Nirvana|About a Girl|1989|0.9|v:Em G|c:C#5 G#5 F#5 C#5 G#5 F#5 C A C A
+Nirvana|Lithium|1991|0.98|v:E G#5 C#5 A C5 D5 B5 D5|c:E G#5 C#5 A C5 D5 B5 D5
+Nirvana|Heart-Shaped Box|1993|2.4|v:A F D7|c:A F D7
+Nirvana|Polly|1991|0.98|v:E5 G5 D5 C5|c:D5 C5 G5 Bb5
+Radiohead|Creep|1993|5.2|v:G B C Cm|c:G B C Cm
+Radiohead|Karma Police|1997|1.6|v:Am D/F# Em G Am F Em G Am D G D/F# C D|c:C D G F#
+Radiohead|High and Dry|1995|2.75|v:F#m7 A E|c:F#m7 A E
+Oasis|Live Forever|1994|2.65|v:G D Am C D|c:Em D Am C D
+Metallica|Enter Sandman|1991|1.95|v:E5 F5 E5 F5|c:F#5 B5 F#5 B5 E5 F#5
+Metallica|Fade to Black|1984|2.1|v:Bm A D E
+Led Zeppelin|Stairway to Heaven|1971|0|@jack russell s great white:0
+Pink Floyd|Comfortably Numb|1979|3.8|v:Bm A G Em Bm|c:D A D A C G C G A C G D
+Pink Floyd|Time|1973|3.9|v:F#m A E F#m|c:Dmaj7 Amaj7 Dmaj7 Amaj7
+Pink Floyd|Money|1973|6.8|v:Bm Bm Bm Bm F#m Em Bm Bm
+Guns N' Roses|Sweet Child O' Mine|1987|3.8|v:D C G D|c:A C D D
+Guns N' Roses|Patience|1988|2|v:C G A D C G A D C G C Em C G D D|c:D G D G
+Guns N' Roses|Knockin' On Heaven's Door|1991|1.8|v:G D Am G D C|c:G D Am G D C
+AC/DC|Back In Black|1980|1.3|v:E5 D A|c:A E B A B A E B A B
+AC/DC|You Shook Me All Night Long|1980|1.9|v:G C G D|c:G C G D
+AC/DC|T.N.T.|1975|1.9|v:E G A|c:E G A
+Deep Purple|Smoke on the Water|1972|0|@jacoby shaddix:0
+Black Sabbath|Paranoid|1970|2.9|v:E5 D5 G5 E5
+The White Stripes|Seven Nation Army|2003|1.9|v:E5 G5 D5 C5 B5|c:E5 G5 D5 C5 B5
+The Cranberries|Zombie|1994|2.9|v:Em C G D/F#|c:Em C G D/F#
+The Cranberries|Ode to My Family|1994|2.5|v:D Am7 C G|c:D Am7 C G
+Red Hot Chili Peppers|Under the Bridge|1991|1.4|v:E B C#m G#m A E B C#m A|c:F#m E B F#m
+Red Hot Chili Peppers|Californication|1999|2.5|v:Am F|c:C G F Dm C G Dm Dm
+Red Hot Chili Peppers|Snow (Hey Oh)|2006|1.15|v:G#m E B F#|c:E B F# G#m
+Green Day|Basket Case|1994|1.4|v:Eb Bb Cm Gm Ab Eb Bb Bb|c:Ab Bb Eb Eb Ab Bb Eb Bb Cm
+Green Day|Wake Me up When September Ends|2004|2.3|v:G G G Em C Cm G G|c:Em Bm C G Em Bm C D
+Green Day|21 Guns|2009|1.5|v:Dm Bb F C|c:F C Dm C Bb F C C
+The Beatles|Here Comes the Sun|1969|1.9|v:D D G A7|c:D D G E7
+The Beatles|Blackbird|1968|1.3|v:G Am G C D Em D C Cm G A7 D7 G|c:F C Dm C Bb6 C
+The Beatles|Something|1969|3.6|v:C Cmaj7 C7 F D G Am D|c:A C#m F#m A D G A
+The Beatles|In My Life|1965|1.2|v:A E F#m A7 D Dm A A|c:F#m D G A F#m B Dm A
+The Beatles|Help!|1965|0|@bananarama:3
+The Beatles|Day Tripper|1965|0|@ocean colour scene:0
+The Beatles|Eleanor Rigby|1966|0|@alice cooper:0
+The Rolling Stones|(I Can't Get No) Satisfaction|1965|1.75|v:E A E A|c:E B7 E A
+The Rolling Stones|Angie|1973|0|@tori amos:0
+The Rolling Stones|Paint It, Black|1966|0|@versaemerge:0
+The Rolling Stones|Wild Horses|1971|0|@flying burrito:0
+The Rolling Stones|Sympathy for the Devil|1968|2|v:E D A E|c:B B E E
+Eagles|Desperado|1973|1.9|v:G G7 C Cm G D/F# Em7 A7 D7|c:Em Bm C G Em Bm C D
+America|A Horse with No Name|1971|1.95|v:Em D6/9|c:Em D6/9
+Bob Dylan|Like a Rolling Stone|1965|0|@jimi hendrix:0
+Eric Clapton|Tears in Heaven|1992|1.5|v:A E F#m A D A E E|c:F#m C#7 A7 F#7 Bm7 E7 A A
+Eric Clapton|Wonderful Tonight|1977|0|@don williams:2
+Eric Clapton|Cocaine|1977|1.2|v:E5 D5|c:E5 D5 C5 B5
+Cream|Sunshine of Your Love|1967|2|v:D7 D7 G7 D7|c:A5 C5 G5 A5
+Jimi Hendrix|Hey Joe|1966|1.45|v:C G D A E E
+Jimi Hendrix|The Wind Cries Mary|1967|1.7|v:C Bb F F|c:G Bb Eb E F
+Creedence Clearwater Revival|Bad Moon Rising|1969|0|@suzi quatro:0
+Creedence Clearwater Revival|Fortunate Son|1969|0|@dead daisies:0
+Coldplay|The Scientist|2002|0|@zucchero:7
+Coldplay|Clocks|2002|2.2|v:D Am Am Em|c:D Am Am Em
+Pearl Jam|Black|1991|3.1|v:E A|c:Em D C
+Pearl Jam|Alive|1991|3.2|v:A5 E5|c:E5 G5 D5 A5
+Pearl Jam|Last Kiss|1999|2.2|v:G Em C D|c:G Em C D
+Foo Fighters|Everlong|1997|3|v:D B5 G|c:B5 G5 D5
+Foo Fighters|Best of You|2005|1.85|v:C#m A E B|c:C#m A E B
+Foo Fighters|Times Like These|2002|0|@live lounge:0
+Foo Fighters|Learn to Fly|1999|1.8|v:B F#m E E|c:B F#m E E
+Goo Goo Dolls|Iris|1998|0|@sleeping with sirens:0
+Extreme|More Than Words|1990|0|@westlife:0
+Bon Jovi|Wanted Dead Or Alive|1986|0|@montgomery gentry:7
+Bon Jovi|Livin' On A Prayer|1986|0|@bandit unplugged:0
+Aerosmith|Dream On|1973|0|@boyce avenue:11
+Aerosmith|I Don't Want to Miss a Thing|1998|1.95|v:D A Bm G|c:D A Em G
+Queen|Under Pressure|1981|0|@karen o:0
+Queen|Another One Bites The Dust|1980|4.4|v:Em Am|c:C G C G C G Am B
+The Police|Every Breath You Take|1983|4.1|v:A F#m D E A A F#m F#m|c:D Dm A A B7 B7 E E
+The Police|Roxanne|1978|1.8|v:Gm F Eb Dm Cm F Gm Gm|c:Cm F Gm Bb Eb F
+U2|With Or Without You|1987|2.2|v:D A Bm G|c:D A Bm G
+U2|Sunday Bloody Sunday|1983|1.2|v:Bm D G G|c:Em D Bm D
+R.E.M.|Losing My Religion|1991|0|@shawn james:0
+R.E.M.|Everybody Hurts|1992|3.8|v:D G|c:Em A
+Johnny Cash|Hurt|2002|0|@drew jacobs:7
+Johnny Cash|Folsom Prison Blues|1955|0|@gunter gabriel:0
+Bob Marley & The Wailers|Three Little Birds|1977|3.1|v:A E A D|c:A A D A
+Bob Marley & The Wailers|No Woman, No Cry|1974|1.6|v:C G/B Am F|c:C G/B Am F C F C G
+Bob Marley & The Wailers|Redemption Song|1980|2|v:G Em7 C Am|c:D G C D
+Bob Marley & The Wailers|Is This Love|1978|2|v:F#m D A A|c:Bm Bm C#m C#m
+Bill Withers|Ain't No Sunshine|1971|0|@shawn james:0
+Jason Mraz|I'm Yours|2008|3.2|v:G D Em C|c:G D Em C
+John Denver|Leaving on a Jet Plane|1966|0|@chantal:7
+Neil Young|Heart of Gold|1972|0|@roch voisine:0
+Neil Young|Old Man|1972|1.9|v:D F C G D F C F|c:D A7 Em7 G D A7 Em7 G
+Lynyrd Skynyrd|Free Bird|1973|2|v:G D/F# Em F C D D|c:F C D D
+Simon & Garfunkel|The Sound of Silence|1964|0|@thedooo:5
+Simon & Garfunkel|Mrs. Robinson|1968|0|@kirka:2
+4 Non Blondes|What's Up?|1992|3.6|v:G Am C G|c:G Am C G
+Linkin Park|In The End|2000|1.15|v:Em Bm C D|c:Em C G D
+Linkin Park|Numb|2003|2.2|v:F#m D A E|c:F#m D A E
+Arctic Monkeys|Do I Wanna Know?|2013|2.8|v:Gm Gm Cm Eb|c:Gm Eb Cm Gm
+Arctic Monkeys|505|2007|3.4|v:Dm Em|c:Dm Em
+The Killers|Mr. Brightside|2003|1.6|v:Db Db Gb Gb|c:Db Gb Bbm Ab
+Weezer|Say It Ain't So|1994|1.6|v:Cm G Ab Eb|c:Cm G Ab Eb
+Weezer|Island In The Sun|2001|1.05|v:Em Am D G|c:D G D G
+John Lennon|Imagine|1971|0|@eva cassidy:0
+The Animals|The House of the Rising Sun|1964|1.55|v:Am C D F Am C E E Am C D F Am E Am E
+Alice In Chains|Nutshell|1994|1.7|v:Em7 G D Cadd9|c:Em7 G D Cadd9
+Soundgarden|Black Hole Sun|1994|0|@brandi carlile:0
+The Smashing Pumpkins|Disarm|1993|0|@civil wars:5
+The Cure|Boys Don't Cry|1979|1.4|v:A Bm C#m D C#m Bm|c:E F#m D E
+The Cure|Just Like Heaven|1987|0|@infamous stringdusters:10
+The Cure|Friday I'm In Love|1992|0|@trampolene:0
+Ozzy Osbourne|Crazy Train|1980|1.7|v:A E D A|c:F#m A E D
+Fleetwood Mac|Landslide|1975|1.55|v:C G/B Am7 G/B|c:G D/F# Em C G/B Am7 D7 D7
+Adele|Someone Like You|2011|1.8|v:A C#m F#m D|c:A E F#m D
+Adele|Rolling in the Deep|2010|2.3|v:Cm Gm Bb Gm|c:Cm Bb Ab Bb
+Taylor Swift|Shake It Off|2014|0|@ryan adams:0
+Andrés Calamaro|Crímenes Perfectos|1998|1.9|v:A E F#m D Bm E|c:D E A F#m
+Juanes|A Dios Le Pido|2002|1.2|v:Em D C B7|c:Em D C B7
+Los Rodríguez|Mucho Mejor|1995|0|@los hermanos dalton:5
+Vicente Fernández|El Rey|1974|0|@moderatto:2
+José José|El Triste|1970|0|@cristian castro:3
+Luis Fonsi|Despacito|2017|2.7|v:Bm G D A|c:Bm G D A
+Nirvana|The Man Who Sold the World|1994|2.1|v:A7 A7 Dm Dm A7 A7 F F|c:C F C#5 F C F C#5 A7
+Michael Jackson|Billie Jean|1982|1.03|v:F#m G#m A G#m|c:F#m G#m Bm F#m
+Van Morrison|Brown Eyed Girl|1967|1.6|v:G C G D|c:C D G Em C D G D
+Eagles|Hotel California|1976|3.26|v:Bm F# A E G D Em F#|c:G D F# Bm G D Em F#

@@ -1,0 +1,2000 @@
+0	2	I Wanna Be Yours	Arctic Monkeys
+1	2	See You Again	Kali Uchis, Tyler, The Creator
+2	2	Sweater Weather	The Neighbourhood
+3	3	End of Beginning	Djo
+4	2	A Sky Full of Stars	Coldplay
+5	3	Night Changes	One Direction
+6	4	No. 1 Party Anthem	Arctic Monkeys
+7	2	Snooze	SZA
+8	4	Something Just Like This	Coldplay, The Chainsmokers
+9	5	When I Was Your Man	Bruno Mars
+10	3	Dreams	Fleetwood Mac
+11	3	Flowers	Miley Cyrus
+12	1	Give Me Everything	AFROJACK, Nayer, Ne-Yo
+13	4	I Love You So	The Walters
+14	3	Lovers Rock	TV Girl
+15	5	Pink Pony Club	Chappell Roan
+16	3	Pink + White	Frank Ocean
+17	1	Swim	Chase Atlantic
+18	2	Viva La Vida	Coldplay
+19	4	Without Me	Eminem
+20	6	All of Me	John Legend
+21	3	Believer	Imagine Dragons
+22	2	Counting Stars	OneRepublic
+23	2	Dandelions	Ruth B.
+24	2	Fix You	Coldplay
+25	4	goosebumps	Travis Scott
+26	6	I'm Good (Blue)	Bebe Rexha, David Guetta
+27	1	Mockingbird	Eminem
+28	2	Nobody Gets Me	SZA
+29	3	Nonsense	Sabrina Carpenter
+30	4	One Dance	Drake, Kyla, Wizkid
+31	2	Photograph	Ed Sheeran
+32	2	Someone You Loved	Lewis Capaldi
+33	2	traitor	Olivia Rodrigo
+34	3	Unforgettable	French Montana, J Balvin, Swae Lee
+35	5	White Ferrari	Frank Ocean
+36	2	Bring Me To Life	Evanescence
+37	2	Can't Hold Us	Macklemore, Macklemore & Ryan Lewis, Ray Dalton
+38	2	Can't Stop	Red Hot Chili Peppers
+39	2	Cigarettes out the Window	TV Girl
+40	2	Daddy Issues	The Neighbourhood
+41	2	deja vu	Olivia Rodrigo
+42	5	drivers license	Olivia Rodrigo
+43	1	Here With Me	d4vd
+44	4	How You Remind Me	Nickelback
+45	2	LA CANCIÓN	Bad Bunny, J Balvin
+46	1	No Role Modelz	J. Cole
+47	5	Promiscuous	Nelly Furtado, Timbaland
+48	2	Romantic Homicide	d4vd
+49	2	Save Your Tears	The Weeknd
+50	3	Shut up My Moms Calling	Hotel Ugly
+51	3	Sign of the Times	Harry Styles
+52	3	Softcore	The Neighbourhood
+53	2	Story of My Life	One Direction
+54	3	The Color Violet	Tory Lanez
+55	8	The Hills	The Weeknd
+56	3	There's Nothing Holdin' Me Back	Shawn Mendes
+57	3	Thunderstruck	AC/DC
+58	2	TV	Billie Eilish
+59	2	About You	The 1975
+60	3	Call Out My Name	The Weeknd
+61	3	cardigan	Taylor Swift
+62	6	DJ Got Us Fallin' In Love	Pitbull, USHER
+63	1	Fade Into You	Mazzy Star
+64	2	Flashing Lights	Dwele, Kanye West
+65	2	Happier Than Ever	Billie Eilish
+66	2	Have You Ever Seen The Rain	Creedence Clearwater Revival
+67	2	Heather	Conan Gray
+68	3	HIGHEST IN THE ROOM	Travis Scott
+69	3	Highway to Hell	AC/DC
+70	3	Hotel California	Eagles
+71	4	Hymn for the Weekend	Coldplay
+72	2	I miss you, I’m sorry	Gracie Abrams
+73	2	I Want to Know What Love Is	Foreigner
+74	4	Linger	The Cranberries
+75	5	LOVE. FEAT. ZACARI.	Kendrick Lamar, Zacari
+76	3	Love The Way You Lie	Eminem, Rihanna
+77	5	Lover	Taylor Swift
+78	2	Low Life	Future, The Weeknd
+79	2	Not Allowed	TV Girl
+80	4	One Last Time	Ariana Grande
+81	10	Red Wine Supernova	Chappell Roan
+82	2	Say You Won't Let Go	James Arthur
+83	2	Shivers	Ed Sheeran
+84	2	Smack That	Akon, Eminem
+85	2	Something in the Orange	Zach Bryan
+86	3	Stressed Out	Twenty One Pilots
+87	2	Tennessee Whiskey	Chris Stapleton
+88	6	Time of Our Lives	Ne-Yo, Pitbull
+89	3	Under The Influence	Chris Brown
+90	2	Watermelon Sugar	Harry Styles
+91	3	What Makes You Beautiful	One Direction
+92	2	20 Min	Lil Uzi Vert
+93	5	24K Magic	Bruno Mars
+94	7	Alright	Kendrick Lamar
+95	4	Beggin'	Måneskin
+96	2	Best Part	Daniel Caesar
+97	5	Blue Hair	TV Girl
+98	3	Car's Outside	James Arthur
+99	2	Dancing In the Dark	Bruce Springsteen
+100	2	Don’t Blame Me	Taylor Swift
+101	1	Freaks	Surf Curse
+102	4	Fuck Love	Trippie Redd, XXXTENTACION
+103	3	Ghost	Justin Bieber
+104	3	Gimme More	Britney Spears
+105	6	Good Days	SZA
+106	2	happier	Olivia Rodrigo
+107	8	Heavy	The Marías
+108	2	Kiss Me	Sixpence None The Richer
+109	3	Kiss Me More	Doja Cat, SZA
+110	6	Maneater	Nelly Furtado
+111	4	Memories	Maroon 5
+112	2	Ms. Jackson	Outkast
+113	4	No Surprises	Radiohead
+114	3	Ojitos Lindos	Bad Bunny, Bomba Estéreo
+115	3	Reflections	The Neighbourhood
+116	2	She Will Be Loved	Maroon 5
+117	4	Solo	Future
+118	2	Stitches	Shawn Mendes
+119	5	Sundress	A$AP Rocky
+120	2	The Chain	Fleetwood Mac
+121	2	The Spins	Empire Of The Sun, Mac Miller
+122	3	The Way I Are	D.O.E., Keri Hilson, Timbaland
+123	2	we fell in love in october	girl in red
+124	2	We Found Love	Calvin Harris, Rihanna
+125	2	When It Rains It Pours	Luke Combs
+126	1	Where the Wild Things Are	Luke Combs
+127	4	You Should Probably Leave	Chris Stapleton
+128	2	Again	Fetty Wap
+129	2	Beauty And A Beat	Justin Bieber, Nicki Minaj
+130	3	Bitter Sweet Symphony	The Verve
+131	4	Borro Cassette	Maluma
+132	6	Bound 2	Kanye West
+133	3	Brooklyn Baby	Lana Del Rey
+134	3	Chamber Of Reflection	Mac DeMarco
+135	2	Chasing Cars	Snow Patrol
+136	2	Confident	Chance the Rapper, Justin Bieber
+137	3	Could You Be Loved	Bob Marley & The Wailers
+138	4	Dile	Don Omar
+139	5	DNA.	Kendrick Lamar
+140	3	favorite crime	Olivia Rodrigo
+141	2	Feel This Moment	Christina Aguilera, Pitbull
+142	4	Glue Song	beabadoobee
+143	5	Godzilla	Eminem, Juice WRLD
+144	3	Good Looking	Suki Waterhouse
+145	7	Happy	Pharrell Williams
+146	3	Hard Times	Paramore
+147	8	Heart To Heart	Mac DeMarco
+148	4	Hope	XXXTENTACION
+149	3	I Ain't Worried	OneRepublic
+150	2	I Don’t Wanna Live Forever (Fifty Shades Darker)	Taylor Swift, ZAYN
+151	4	I WANNA BE YOUR SLAVE	Måneskin
+152	2	I Wanna Dance with Somebody (Who Loves Me)	Whitney Houston
+153	3	I Wonder	Kanye West
+154	3	If I Ain't Got You	Alicia Keys
+155	3	Let Me Down Slowly	Alec Benjamin
+156	2	Lost in the Fire	Gesaffelstein, The Weeknd
+157	4	Money Trees	Jay Rock, Kendrick Lamar
+158	7	My Kind of Woman	Mac DeMarco
+159	2	No Lie	Dua Lipa, Sean Paul
+160	3	Novacane	Frank Ocean
+161	5	One Last Breath	Creed
+162	5	Praise The Lord (Da Shine)	A$AP Rocky, Skepta
+163	4	Reminder	The Weeknd
+164	3	SexyBack	Justin Timberlake, Timbaland
+165	2	Shameless	Camila Cabello
+166	3	Something About You	Dent May, Eyedress
+167	1	Steal My Girl	One Direction
+168	6	Still D.R.E.	Dr. Dre, Snoop Dogg
+169	3	Sunroof	Nicky Youre, hey daisy
+170	3	The Box	Roddy Ricch
+171	3	Thinking out Loud	Ed Sheeran
+172	5	Woman	Doja Cat
+173	3	21 Guns	Green Day
+174	1	505	Arctic Monkeys
+175	3	7 Years	Lukas Graham
+176	2	A Dios Le Pido	Juanes
+177	4	A Horse with No Name	America
+178	3	A Mí	Rels B
+179	3	About a Girl	Nirvana
+180	5	After Hours	The Weeknd
+181	6	After The Storm	Bootsy Collins, Kali Uchis, Tyler, The Creator
+182	2	Ain't No Sunshine	Bill Withers
+183	2	Alive	Pearl Jam
+184	5	All Falls Down	Kanye West, Syleena Johnson
+185	7	All The Small Things	blink-182
+186	6	American Idiot	Green Day
+187	1	Anchor	Novo Amor
+188	2	Angie	The Rolling Stones
+189	3	Another Brick in the Wall, Pt. 2	Pink Floyd
+190	2	Another One Bites The Dust	Queen
+191	3	Back In Black	AC/DC
+192	2	bad guy	Billie Eilish
+193	1	Bad Moon Rising	Creedence Clearwater Revival
+194	5	Basket Case	Green Day
+195	3	Best of You	Foo Fighters
+196	4	Billie Jean	Michael Jackson
+197	2	Black	Pearl Jam
+198	4	Black Hole Sun	Soundgarden
+199	4	Blackbird	The Beatles
+200	3	Boys Don't Cry	The Cure
+201	4	Brazil	Declan McKenna
+202	1	Brown Eyed Girl	Van Morrison
+203	3	BUTTERFLY EFFECT	Travis Scott
+204	4	Cake By The Ocean	DNCE
+205	3	California Love	2Pac, Dr. Dre, Roger
+206	2	Californication	Red Hot Chili Peppers
+207	2	Can't Tell Me Nothing	Kanye West
+208	1	Clocks	Coldplay
+209	3	Cocaine	Eric Clapton
+210	3	Cold Heart	Dua Lipa, Elton John, PNAU
+211	2	Come As You Are	Nirvana
+212	2	Comfortably Numb	Pink Floyd
+213	2	Crazy Train	Ozzy Osbourne
+214	3	Creep	Radiohead
+215	3	Creepin'	21 Savage, Metro Boomin, The Weeknd
+216	3	Crímenes Perfectos	Andrés Calamaro
+217	4	Cuatro Babys	Bryant Myers, Juhn, Maluma
+218	4	Day Tripper	The Beatles
+219	2	Despacito	Luis Fonsi
+220	4	Desperado	Eagles
+221	3	Disarm	The Smashing Pumpkins
+222	3	Disco	Surf Curse
+223	4	Do I Wanna Know?	Arctic Monkeys
+224	2	Don't Let Me Down	Daya, The Chainsmokers
+225	3	Dream On	Aerosmith
+226	4	El Perdedor	Maluma
+227	2	El Rey	Vicente Fernández
+228	5	El Triste	José José
+229	4	Eleanor Rigby	The Beatles
+230	3	Enter Sandman	Metallica
+231	3	Everlong	Foo Fighters
+232	3	Every Breath You Take	The Police
+233	1	Everybody Hurts	R.E.M.
+234	3	Everywhere	Fleetwood Mac
+235	2	Extssy Model	Junior H
+236	2	Fade to Black	Metallica
+237	3	Fast Car	Tracy Chapman
+238	4	Father Stretch My Hands Pt. 1	Kanye West
+239	1	Folsom Prison Blues	Johnny Cash
+240	2	Fortunate Son	Creedence Clearwater Revival
+241	2	Free Bird	Lynyrd Skynyrd
+242	2	Friday I'm In Love	The Cure
+243	3	Good Riddance (Time of Your Life)	Green Day
+244	2	Heart of Gold	Neil Young
+245	2	Heart-Shaped Box	Nirvana
+246	2	Heaven	Bryan Adams
+247	3	Help!	The Beatles
+248	2	Here Comes the Sun	The Beatles
+249	2	Hey Joe	Jimi Hendrix
+250	2	High and Dry	Radiohead
+251	1	Hit 'Em Up	2Pac, Outlawz
+252	2	Hurt	Johnny Cash
+253	2	Hypnotize	The Notorious B.I.G.
+254	5	I Bet on Losing Dogs	Mitski
+255	1	(I Can't Get No) Satisfaction	The Rolling Stones
+256	2	I Don't Want to Miss a Thing	Aerosmith
+257	1	I'm Yours	Jason Mraz
+258	4	Imagine	John Lennon
+259	3	In My Life	The Beatles
+260	2	In The End	Linkin Park
+261	4	Into It	Chase Atlantic
+262	3	Iris	Goo Goo Dolls
+263	3	Is There Someone Else?	The Weeknd
+264	4	Is This Love	Bob Marley & The Wailers
+265	1	Island In The Sun	Weezer
+266	2	Jealous	Eyedress
+267	2	Just Like Heaven	The Cure
+268	3	Karma Police	Radiohead
+269	4	Killing In The Name	Rage Against The Machine
+270	1	Knockin' On Heaven's Door	Guns N' Roses
+271	3	Landslide	Fleetwood Mac
+272	1	Last Kiss	Pearl Jam
+273	3	Learn to Fly	Foo Fighters
+274	1	Leaving on a Jet Plane	John Denver
+275	3	Like a Rolling Stone	Bob Dylan
+276	3	Lithium	Nirvana
+277	2	Live Forever	Oasis
+278	2	Livin' On A Prayer	Bon Jovi
+279	2	Look After You	The Fray
+280	2	Losing My Religion	R.E.M.
+281	5	Lovely Day	Bill Withers
+282	4	Maneater	Daryl Hall & John Oates
+283	3	Me Porto Bonito	Bad Bunny, Chencho Corleone
+284	4	Money	Pink Floyd
+285	2	More Than Words	Extreme
+286	1	Moscow Mule	Bad Bunny
+287	5	Mr. Brightside	The Killers
+288	3	Mr. Loverman	Ricky Montgomery
+289	4	Mrs. Robinson	Simon & Garfunkel
+290	2	Mucho Mejor	Los Rodríguez
+291	4	MY EYES	Travis Scott
+292	1	Needed Me	Rihanna
+293	1	NIGHTS LIKE THESE	Benson Boone
+294	3	No Scrubs	TLC
+295	2	No Woman, No Cry	Bob Marley & The Wailers
+296	2	Numb	Linkin Park
+297	2	Nutshell	Alice In Chains
+298	2	Ode to My Family	The Cranberries
+299	3	Old Man	Neil Young
+300	3	On The Floor	Jennifer Lopez, Pitbull
+301	2	Otherside	Red Hot Chili Peppers
+302	5	Pain	PinkPantheress
+303	3	Paint It, Black	The Rolling Stones
+304	2	Paranoid	Black Sabbath
+305	2	Patience	Guns N' Roses
+306	2	Perfect	One Direction
+307	3	Polly	Nirvana
+308	2	PROVENZA	KAROL G
+309	2	Quevedo: Bzrp Music Sessions, Vol. 52	Bizarrap, Quevedo
+310	2	Redemption Song	Bob Marley & The Wailers
+311	3	Rock and A Hard Place	Bailey Zimmerman
+312	5	Rock Your Body	Justin Timberlake
+313	5	Rolling in the Deep	Adele
+314	5	Roxanne	The Police
+315	4	Say It Ain't So	Weezer
+316	5	Se Preparó	Ozuna
+317	6	seasons	wave to earth
+318	6	September	Earth, Wind & Fire
+319	3	Seven Nation Army	The White Stripes
+320	1	Shake It Off	Taylor Swift
+321	3	Smells Like Teen Spirit	Nirvana
+322	5	Smoke on the Water	Deep Purple
+323	4	Snow (Hey Oh)	Red Hot Chili Peppers
+324	3	Someone Like You	Adele
+325	3	Something	The Beatles
+326	4	Stairway to Heaven	Led Zeppelin
+327	1	Stay With Me	Sam Smith
+328	2	Stereo Hearts	Adam Levine, Gym Class Heroes
+329	2	Still into You	Paramore
+330	4	Summer Of '69	Bryan Adams
+331	2	Sunday Bloody Sunday	U2
+332	3	Sunshine of Your Love	Cream
+333	1	Sweet Child O' Mine	Guns N' Roses
+334	2	Sympathy for the Devil	The Rolling Stones
+335	1	T.N.T.	AC/DC
+336	3	Take Me to Church	Hozier
+337	4	Tears in Heaven	Eric Clapton
+338	5	Telephones	Vacations
+339	4	Temperature	Sean Paul
+340	2	The House of the Rising Sun	The Animals
+341	3	The Man Who Sold the World	Nirvana
+342	3	The Scientist	Coldplay
+343	3	The Sound of Silence	Simon & Garfunkel
+344	4	The Wind Cries Mary	Jimi Hendrix
+345	1	Three Little Birds	Bob Marley & The Wailers
+346	3	Time	Pink Floyd
+347	2	Times Like These	Foo Fighters
+348	2	Total Eclipse of the Heart	Bonnie Tyler
+349	1	Under Pressure	Queen
+350	4	Under the Bridge	Red Hot Chili Peppers
+351	5	Uptown Girl	Billy Joel
+352	3	Use Somebody	Kings of Leon
+353	3	Vienna	Billy Joel
+354	3	Waiting For Love	Avicii
+355	2	Wake Me up When September Ends	Green Day
+356	3	Wanted Dead Or Alive	Bon Jovi
+357	2	Waves	Mr. Probz, Robin Schulz
+358	5	welcome and goodbye	Dream, Ivory
+359	4	Wet Dreamz	J. Cole
+360	1	What's Up?	4 Non Blondes
+361	2	Wild Horses	The Rolling Stones
+362	2	With Or Without You	U2
+363	2	Wonderful Tonight	Eric Clapton
+364	3	Wrecking Ball	Miley Cyrus
+365	3	You're Gonna Go Far, Kid	The Offspring
+366	1	You Shook Me All Night Long	AC/DC
+367	1	Zombie	The Cranberries
+368	5	2002	Anne-Marie
+369	4	90210	Kacy Hill, Travis Scott
+370	3	A New Kind Of Love	Frou Frou, Guy Sigsworth, Imogen Heap
+371	3	Again	Noah Cyrus, XXXTENTACION
+372	4	Always Forever	Cults
+373	2	Amanece	Anuel AA, Haze
+374	6	Angels Like You	Miley Cyrus
+375	5	anything	Adrianne Lenker
+376	2	Babydoll	Dominic Fike
+377	5	Bad Liar	Imagine Dragons
+378	7	Best Day Of My Life	American Authors
+379	7	BEST INTEREST	Tyler, The Creator
+380	2	Bones	Imagine Dragons
+381	2	Bored	Billie Eilish
+382	2	Calm Down	Rema, Selena Gomez
+383	2	Can't Get You out of My Head	Kylie Minogue
+384	5	Can't Help Falling in Love	Elvis Presley
+385	2	Dancing in the Moonlight	Toploader
+386	2	Dark Horse	Juicy J, Katy Perry
+387	3	Die Young	Kesha
+388	2	Dreams	The Cranberries
+389	3	Duka	Last Child
+390	4	Efecto	Bad Bunny
+391	3	Enemy	Arcane, Imagine Dragons, JID
+392	3	Escapism.	070 Shake, RAYE
+393	5	Everybody Dies In Their Nightmares	XXXTENTACION
+394	3	Faded	Alan Walker
+395	2	Feel It Still	Portugal. The Man
+396	4	Girl With The Tattoo Enter.lewd	Miguel
+397	4	Good Feeling	Flo Rida
+398	2	Homecoming	Chris Martin, Kanye West
+399	2	I Took A Pill In Ibiza	Mike Posner, Seeb
+400	3	Isa lang	Arthur Nery
+401	2	Knockin' On Heaven's Door	Bob Dylan
+402	3	La Curiosidad	DJ Nelson, Jay Wheeler, Myke Towers
+403	2	La Old Skul	Rauw Alejandro
+404	4	Last Night	Morgan Wallen
+405	5	Let It Happen	Tame Impala
+406	2	Line Without a Hook	Ricky Montgomery
+407	1	Little Talks	Of Monsters and Men
+408	3	Love Songs	Kaash Paige
+409	4	LoveHate Thing	Sam Dew, Wale
+410	2	Me and the Devil	Soap&Skin
+411	4	Me Dediqué a Perderte	Alejandro Fernández
+412	2	Me, Myself & I	Bebe Rexha, G-Eazy
+413	5	Monster	Skillet
+414	2	Moth To A Flame	Swedish House Mafia, The Weeknd
+415	6	Mrs Magic	Strawberry Guy
+416	3	My Girl	The Temptations
+417	2	My Love	Justin Timberlake, T.I.
+418	5	No Idea	Don Toliver
+419	4	Nothing's New	Rio Romeo
+420	7	Or Nah	Mustard, The Weeknd, Ty Dolla $ign
+421	3	Oscar Winning Tears.	RAYE
+422	1	Paper Planes	M.I.A.
+423	3	Paris	The Chainsmokers
+424	3	party 4 u	Charli xcx
+425	3	Pesan Terakhir	Lyodra
+426	3	Propuesta Indecente	Romeo Santos
+427	3	Rollin' (Air Raid Vehicle)	Limp Bizkit
+428	2	Salió El Sol	Don Omar
+429	2	Save Your Tears	Ariana Grande, The Weeknd
+430	2	Serana	For Revenge
+431	2	She Got the Best of Me	Luke Combs
+432	3	Somebody Told Me	The Killers
+433	2	Sun to Me	Zach Bryan
+434	3	Supermassive Black Hole	Muse
+435	3	Sweet but Psycho	Ava Max
+436	2	Sweet Home Alabama	Lynyrd Skynyrd
+437	4	The Adults Are Talking	The Strokes
+438	5	The Next Episode	Dr. Dre, Snoop Dogg
+439	1	Torn	Natalie Imbruglia
+440	2	Tumblr Girls	Christoph Andersson, G-Eazy
+441	3	Where's My Love	SYML
+442	3	You Belong With Me	Taylor Swift
+443	2	16	Baby Keem
+444	2	2 On	ScHoolboy Q, Tinashe
+445	4	a lot	21 Savage
+446	5	Aku Yang Jatuh Cinta	Dudy Oris
+447	1	All I Need	Radiohead
+448	2	All Star	Smash Mouth
+449	5	All That She Wants	Ace of Base
+450	4	All Too Well	Taylor Swift
+451	5	Animal I Have Become	Three Days Grace
+452	3	Are You Bored Yet?	Clairo, Wallows
+453	2	Art Deco	Lana Del Rey
+454	2	Bags	Clairo
+455	2	Beautiful Girls	Sean Kingston
+456	3	Better Now	Post Malone
+457	1	Better Off Alone	Alice Deejay
+458	5	Boogie Wonderland	Earth, Wind & Fire, The Emotions
+459	3	Castle on the Hill	Ed Sheeran
+460	6	Chanel	Frank Ocean
+461	7	Chicago	Michael Jackson
+462	1	Club Can't Handle Me	David Guetta, Flo Rida
+463	1	Crazy In Love	Beyoncé, JAY-Z
+464	3	Delicate	Taylor Swift
+465	4	Dilemma	Kelly Rowland, Nelly
+466	6	Don't Speak	No Doubt
+467	1	double take	Dhruv
+468	2	Down	Jay Sean, Lil Wayne
+469	4	Electric Love	BØRNS
+470	2	Eres Mía	Romeo Santos
+471	3	Es Por Ti	Juanes
+472	2	Fair Trade	Drake, Travis Scott
+473	2	Fall In Love	Bailey Zimmerman
+474	4	Family Affair	Mary J. Blige
+475	2	Fireball	John Ryan, Pitbull
+476	2	forwards beckon rebound	Adrianne Lenker
+477	5	Ghost Town	Kanye West, PARTYNEXTDOOR
+478	3	Gold Digger	Jamie Foxx, Kanye West
+479	3	Hasta la Raíz	Natalia Lafourcade
+480	1	Hate It Or Love It	50 Cent, The Game
+481	7	Heart Attack	Demi Lovato
+482	4	Heartbreak Anniversary	GIVĒON
+483	7	How Deep Is Your Love	Bee Gees
+484	3	i'm yours	Isabel LaRosa
+485	2	In The Air Tonight	Phil Collins
+486	5	In the Name of Love	Bebe Rexha, Martin Garrix
+487	3	It Wasn't Me	Rik Rok, Shaggy
+488	2	Kingston	Faye Webster
+489	3	Lamento Boliviano	Los Enanitos Verdes
+490	6	Lantas	Juicy Luicy
+491	1	Leave Before You Love Me	Jonas Brothers, Marshmello
+492	3	Let Down	Radiohead
+493	6	Let's Groove	Earth, Wind & Fire
+494	7	Like a Tattoo	Sade
+495	2	Llévame Contigo	Romeo Santos
+496	3	Los Infieles	Aventura
+497	3	LOT OF ME	Lil Tecca
+498	5	Love Galore	SZA, Travis Scott
+499	3	Magnolia	Playboi Carti
+500	5	Marry You	Bruno Mars
+501	4	Me and Your Mama	Childish Gambino
+502	5	Melting	Kali Uchis
+503	2	Mess It Up	Gracie Abrams
+504	6	More Than You Know	Axwell /\ Ingrosso
+505	3	my tears ricochet	Taylor Swift
+506	6	Need 2	Pinegrove
+507	4	Need to Know	Doja Cat
+508	6	New Person, Same Old Mistakes	Tame Impala
+509	6	not a lot, just forever	Adrianne Lenker
+510	5	Notion	The Rare Occasions
+511	2	Otro Atardecer	Bad Bunny, The Marías
+512	2	Peaches	Daniel Caesar, GIVĒON, Justin Bieber
+513	5	Pon de Replay	Rihanna
+514	2	Que Lloro	Sin Bandera
+515	3	Rasputin	Boney M., Majestic
+516	3	Rich Girl	Daryl Hall & John Oates
+517	2	Right Now (Na Na Na)	Akon
+518	4	Runtuh	Feby Putri, Fiersa Besari
+519	2	Saturno	Pablo Alborán
+520	2	Scars To Your Beautiful	Alessia Cara
+521	2	Scream & Shout	Britney Spears, will.i.am
+522	2	Señorita	Camila Cabello, Shawn Mendes
+523	2	Sextape	Deftones
+524	5	Slow Down	Chase Atlantic
+525	2	Sofia	Clairo
+526	3	STAY	Justin Bieber, The Kid LAROI
+527	4	Stole the Show	Kygo, Parson James
+528	3	Stuck with U	Ariana Grande, Justin Bieber
+529	4	Taking What's Not Yours	TV Girl
+530	2	Teenagers	My Chemical Romance
+531	2	Tennessee Orange	Megan Moroney
+532	3	thank u, next	Ariana Grande
+533	3	The Blonde	TV Girl
+534	4	The Monster	Eminem, Rihanna
+535	2	The Night We Met	Lord Huron
+536	3	The Only Exception	Paramore
+537	4	The Thrill	Empire Of The Sun, Wiz Khalifa
+538	3	This Town	Niall Horan
+539	1	Tongue Tied	GROUPLOVE
+540	2	Treehouse	Alex G, Emily Yacina
+541	2	Tujhe Kitna Chahne Lage	Arijit Singh, Mithoon
+542	4	Wasted On You	Morgan Wallen
+543	3	watch	Billie Eilish
+544	4	Wonderwall	Oasis
+545	3	XO Tour Llif3	Lil Uzi Vert
+546	6	YKWIM?	Yot Club
+547	4	You	Lil Wayne, Lloyd
+548	3	You Proof	Morgan Wallen
+549	5	Young	Vacations
+550	2	Your Song	Elton John
+551	2	9 to 5	Dolly Parton
+552	2	A Thousand Miles	Vanessa Carlton
+553	4	Alien Blues	Vundabar
+554	1	All Eyez On Me	2Pac, Big Syke
+555	6	All I Want	Kodaline
+556	2	All Of The Lights	Kanye West
+557	3	Angels	Robbie Williams
+558	1	Applause	Lady Gaga
+559	1	Be Alright	Dean Lewis
+560	1	Beer Never Broke My Heart	Luke Combs
+561	4	Before I Forget	Slipknot
+562	3	Besos En Guerra	Juanes, Morat
+563	6	Billie Bossa Nova	Billie Eilish
+564	3	Bleed It Out	Linkin Park
+565	2	Bleeding Love	Leona Lewis
+566	3	boyfriend	Ariana Grande, Social House
+567	3	Bruises	Lewis Capaldi
+568	5	Burn, Burn, Burn	Zach Bryan
+569	3	Buy Dirt	Jordan Davis, Luke Bryan
+570	3	Can't Remember to Forget You	Rihanna, Shakira
+571	5	Candy	Doja Cat
+572	3	Circus	Britney Spears
+573	4	Colgando en tus manos	Carlos Baute, Marta Sánchez
+574	2	Coming Down	The Weeknd
+575	5	Con Calma	Daddy Yankee, Snow
+576	3	Cooler Than Me	Gigamesh, Mike Posner
+577	3	Count Me Out	Kendrick Lamar
+578	4	Cuando Nadie Ve	Morat
+579	2	DÁKITI	Bad Bunny, JHAYCO
+580	2	Daylight	Taylor Swift
+581	3	Devil in a Dress	Teddy Swims
+582	2	Doin' Time	Lana Del Rey
+583	4	Don't Cry	Guns N' Roses
+584	5	Don't Give Up On Me	Andy Grammer
+585	2	Don't Stop 'Til You Get Enough	Michael Jackson
+586	2	Down with the Sickness	Disturbed
+587	3	Dragula	Rob Zombie
+588	4	Ella	Junior H
+589	2	En algún lugar	Duncan Dhu
+590	3	Evaluasi	Hindia
+591	2	exile	Bon Iver, Taylor Swift
+592	3	Firestone	Conrad Sewell, Kygo
+593	2	Forgot About Dre	Dr. Dre, Eminem
+594	1	Fourth of July	Sufjan Stevens
+595	2	Gilded Lily	Cults
+596	2	Heaven Knows I'm Miserable Now	The Smiths
+597	5	Helena	My Chemical Romance
+598	2	Hey There Delilah	Plain White T's
+599	3	Hold On	Chord Overstreet
+600	5	Hotel	Montell Fish
+601	5	Hungry Eyes	Eric Carmen
+602	2	Hurricane	Luke Combs
+603	2	I Know You	Faye Webster
+604	5	Imitadora	Romeo Santos
+605	4	Immigrant Song	Led Zeppelin
+606	5	In My Mind	Dynoro, Gigi D'Agostino
+607	2	Instant Crush	Daft Punk, Julian Casablancas
+608	6	It Ain't Over 'Til It's Over	Lenny Kravitz
+609	2	It's Called: Freefall	Rainbow Kitten Surprise
+610	3	July	Noah Cyrus
+611	4	La Bachata	Manuel Turizo
+612	5	LA INOCENTE	Feid, Mora
+613	3	La Tortura	Alejandro Sanz, Shakira
+614	4	Lean Wit Me	Juice WRLD
+615	3	Let It Be	The Beatles
+616	3	Let You Down	NF
+617	2	Love Sosa	Chief Keef
+618	3	Made You Look	Meghan Trainor
+619	3	Mamma Mia	ABBA
+620	3	Me Voy	Julieta Venegas
+621	5	MIDDLE CHILD	J. Cole
+622	5	Mientes	Camila
+623	5	Miss Independent	Ne-Yo
+624	3	Monokrom	Tulus
+625	3	More Than a Feeling	Boston
+626	2	Motorcycle Drive By	Zach Bryan
+627	4	Murder on My Mind	YNW Melly
+628	3	My Boo	Alicia Keys, USHER
+629	5	My Love	Jess Glynne, Route 94
+630	3	My Own Summer (Shove It)	Deftones
+631	6	Naked In Manhattan	Chappell Roan
+632	3	Nightcrawler	Chief Keef, Swae Lee, Travis Scott
+633	2	No Diggity	Blackstreet, Dr. Dre, Queen Pen
+634	4	No Guidance	Chris Brown, Drake
+635	2	No Se Va	Morat
+636	4	Obsesion	Aventura, Judy Santos
+637	3	Oye Mi Amor	Maná
+638	2	Papercut	Linkin Park
+639	2	Party Monster	The Weeknd
+640	1	Pepas	Farruko
+641	1	Poison	Brent Faiyaz
+642	3	Porch Light	Josh Meloy
+643	2	POWER	Kanye West
+644	1	Pray For Me	Kendrick Lamar, The Weeknd
+645	2	Raise Your Glass	P!nk
+646	2	RAPSTAR	Polo G
+647	2	...Ready For It?	Taylor Swift
+648	4	Sad Girl	Lana Del Rey
+649	3	Salvatore	Lana Del Rey
+650	1	San Lucas	Kevin Kaarl
+651	4	Sativa	Jhené Aiko, Swae Lee
+652	3	Selamat (Selamat Tinggal)	Audy, Virgoun
+653	4	Shakira: Bzrp Music Sessions, Vol. 53	Bizarrap, Shakira
+654	6	She	Frank Ocean, Tyler, The Creator
+655	2	Should I Stay or Should I Go	The Clash
+656	4	Sk8er Boi	Avril Lavigne
+657	6	SKELETONS	Travis Scott
+658	2	Snap Out Of It	Arctic Monkeys
+659	2	Stayin' Alive	Bee Gees
+660	3	Super Shy	NewJeans
+661	3	Take A Look Around	Limp Bizkit
+662	3	Tarot	Bad Bunny, JHAYCO
+663	2	The Kind of Love We Make	Luke Combs
+664	2	The Man	Taylor Swift
+665	3	The Middle	Grey, Maren Morris, Zedd
+666	3	The Winner Takes It All	ABBA
+667	5	This Girl (Kungs Vs. Cookin' On 3 Burners)	Cookin' On 3 Burners, Kungs
+668	3	This Is What You Came For	Calvin Harris, Rihanna
+669	4	Those Eyes	New West
+670	3	Throne	Bring Me The Horizon
+671	2	Train Wreck	James Arthur
+672	3	Tum Se Hi	Irshad Kamil, Mohit Chauhan, Pritam
+673	2	Ultraviolence	Lana Del Rey
+674	3	Un Coco	Bad Bunny
+675	2	Wagon Wheel	Darius Rucker
+676	5	Wait a Minute!	WILLOW
+677	5	Walking On Sunshine	Katrina & The Waves
+678	3	Where'd All the Time Go?	Dr. Dog
+679	4	White Mustang	Lana Del Rey
+680	2	You Found Me	The Fray
+681	3	You're So Vain	Carly Simon
+682	3	You're The One That I Want	John Travolta, Olivia Newton-John
+683	1	18	One Direction
+684	2	2055	Sleepy Hallow
+685	4	Aléjate de Mí	Camila
+686	5	ALL MINE	Brent Faiyaz
+687	4	All The Things She Said	t.A.T.u.
+688	2	Alors on danse	Stromae
+689	2	American Pie	Don McLean
+690	5	Amor Tumbado	Natanael Cano
+691	2	Andrea	Bad Bunny, Buscabulla
+692	2	Angel	Rayvon, Shaggy
+693	5	Armed And Dangerous	Juice WRLD
+694	4	Baby Shark	Pinkfong
+695	4	Behind Blue Eyes	Limp Bizkit
+696	3	Beso	Jósean Log
+697	2	Best I Ever Had	Drake
+698	3	bloodline	Ariana Grande
+699	4	Bodies	Drowning Pool
+700	5	Brain Stew	Green Day
+701	6	Break My Heart	Dua Lipa
+702	3	Breathe	Olly Alexander (Years & Years)
+703	5	brutal	Olivia Rodrigo
+704	3	Burn It to the Ground	Nickelback
+705	1	Can You Feel My Heart	Bring Me The Horizon
+706	2	Carry on Wayward Son	Kansas
+707	3	Champagne Coast	Blood Orange
+708	5	Chicago Freestyle	Drake, GIVĒON
+709	3	Ciega, Sordomuda	Shakira
+710	4	Clouded	Brent Faiyaz
+711	3	Come On Eileen	Dexys Midnight Runners
+712	3	Come Together	The Beatles
+713	7	Congratulations	Bilal, Mac Miller
+714	3	Cool for the Summer	Demi Lovato
+715	2	Cry	Cigarettes After Sex
+716	4	Dance, Dance	Fall Out Boy
+717	5	Dark Necessities	Red Hot Chili Peppers
+718	4	Desesperados	Chencho Corleone, Rauw Alejandro
+719	4	Devuélveme a mi chica	Hombres G
+720	2	Die Hard	Amanda Reifer, Blxst, Kendrick Lamar
+721	5	Dile al Amor	Aventura
+722	4	Dueles	Jesse & Joy
+723	3	Dust in the Wind	Kansas
+724	2	Enséñame a Bailar	Bad Bunny
+725	4	Est-ce que tu m'aimes ? - Pilule bleue	GIMS
+726	4	Ferrari	James Hype, Miggy Dela Rosa
+727	2	Fetish	Gucci Mane, Selena Gomez
+728	2	Finesse	Bruno Mars, Cardi B
+729	3	Flatline	Justin Bieber
+730	4	Freed From Desire - prod. Molella, Phil Jay	Gala, Molella, Phil Jay
+731	5	Get Busy	Sean Paul
+732	3	Getaway Car	Taylor Swift
+733	5	Girls Need Love	Drake, Summer Walker
+734	3	golden hour	JVKE
+735	4	GONE, GONE / THANK YOU	Tyler, The Creator
+736	4	Good Time	Carly Rae Jepsen, Owl City
+737	4	Heartless	Diplo, Morgan Wallen
+738	2	Hey Baby (Drop It to the Floor)	Pitbull, T-Pain
+739	4	Hey Daddy (Daddy's Home)	USHER
+740	6	Hold Me Down	Daniel Caesar
+741	5	House Of Balloons / Glass Table Girls	The Weeknd
+742	2	I Love Rock 'N Roll	Joan Jett & the Blackhearts
+743	3	I'm God	Clams Casino, Imogen Heap
+744	4	I'm Not Okay (I Promise)	My Chemical Romance
+745	1	I'm On Fire	Bruce Springsteen
+746	2	I Miss You	blink-182
+747	3	I Will Always Love You	Whitney Houston
+748	3	IDGAF	Dua Lipa
+749	3	Infinity	Jaymes Young
+750	3	Jakarta Hari Ini	For Revenge, Stereo Wall
+751	4	Jessie's Girl	Rick Springfield
+752	3	Language	Brent Faiyaz, Paperboy Fabe
+753	6	Late Night Talking	Harry Styles
+754	3	Lay All Your Love On Me	ABBA
+755	1	Lights Are On	Tom Rosenthal
+756	2	Locos	León Larregui
+757	3	Looking at Me	Sabrina Carpenter
+758	1	Love Story	Taylor Swift
+759	1	Loyal	Chris Brown, Lil Wayne, Tyga
+760	2	Martin & Gina	Polo G
+761	3	Me & U	Cassie
+762	1	Meddle About	Chase Atlantic
+763	5	Message In A Bottle	The Police
+764	4	Middle	Bipolar Sunshine, DJ Snake
+765	2	Missed Call	Treaty Oak Revival
+766	6	Mood	24kGoldn, iann dior
+767	2	Moonlight on the River	Mac DeMarco
+768	3	Mount Everest	Labrinth
+769	3	Nevermind	Dennis Lloyd
+770	2	No Hands	Roscoe Dash, Waka Flocka Flame, Wale
+771	1	Not You Too	Chris Brown, Drake
+772	2	Oklahoma Smokeshow	Zach Bryan
+773	1	Only Love Can Hurt Like This	Paloma Faith
+774	1	Parachute	Chris Stapleton
+775	1	People	Libianca
+776	2	Rhinestone Eyes	Gorillaz
+777	2	Ride Wit Me	City Spud, Nelly
+778	1	Royals	Lorde
+779	4	Say It	Tory Lanez
+780	2	Secukupnya	Hindia
+781	5	Sexy Movimiento	Wisin & Yandel
+782	2	Si Veo a Tu Mamá	Bad Bunny
+783	3	Simple Man	Lynyrd Skynyrd
+784	3	Snowman	Sia
+785	3	Somebody That I Used To Know	Gotye, Kimbra
+786	3	Space Cadet	Gunna, Metro Boomin
+787	3	Stand By Me	Ben E. King
+788	5	Starting Over	Chris Stapleton
+789	2	Stay Ready (What A Life)	Jhené Aiko, Kendrick Lamar
+790	2	Take It Easy	Eagles
+791	2	Tera Chehra	Arijit Singh, Sameer Anjaan
+792	5	The Party & The After Party	The Weeknd
+793	2	This Could Be Us	Rae Sremmurd
+794	2	Thunder	Gabry Ponte, LUM!X, Prezioso
+795	4	Transportin'	Kodak Black
+796	7	United In Grief	Kendrick Lamar
+797	1	Vaina Loca	Manuel Turizo, Ozuna
+798	8	Valentine	Laufey
+799	3	Waiting for a Girl like You	Foreigner
+800	2	We Didn't Start the Fire	Billy Joel
+801	2	We Ride	Bryan Martin
+802	6	Weekend	Mac Miller, Miguel
+803	6	What's My Age Again?	blink-182
+804	6	What You Know Bout Love	Pop Smoke
+805	5	When I Come Around	Green Day
+806	4	Where Are You Now	Calum Scott, Lost Frequencies
+807	2	White Iverson	Post Malone
+808	1	Whole Lotta Love	Led Zeppelin
+809	3	Wild World	Yusuf / Cat Stevens
+810	3	Work	Drake, Rihanna
+811	3	X	J Balvin, Nicky Jam
+812	3	Ya Te Perdí La Fe	La Arrolladora Banda El Limón De Rene Camacho
+813	6	Yonaguni	Bad Bunny
+814	2	You Are The Reason	Calum Scott, Leona Lewis
+815	1	You Need To Calm Down	Taylor Swift
+816	5	You Right	Doja Cat, The Weeknd
+817	1	1000 Blunts	$uicideboy$
+818	5	4 Minutes	Justin Timberlake, Madonna, Timbaland
+819	4	8 Letters	Why Don't We
+820	1	A Tu Merced	Bad Bunny
+821	3	Against All Odds	Phil Collins
+822	6	Ajab Si	KK, Vishal-Shekhar
+823	2	...And to Those I Love, Thanks for Sticking Around	$uicideboy$
+824	3	Antarctica	$uicideboy$
+825	5	Apa Mungkin	Bernadya
+826	3	At Last	Etta James
+827	3	Aunque no te pueda ver	Alex Ubago
+828	3	BAD!	XXXTENTACION
+829	7	Been Away	Brent Faiyaz
+830	5	Before He Cheats	Carrie Underwood
+831	3	Bewajah	Himesh Reshammiya, Sameer Anjaan
+832	2	Blank Space	Taylor Swift
+833	2	Boss Bitch	Doja Cat
+834	2	Broken Window Serenade	Whiskey Myers
+835	4	Buddy Holly	Weezer
+836	3	Build Me Up Buttercup	The Foundations
+837	3	BURN IT DOWN	Linkin Park
+838	2	Burning Love	Elvis Presley
+839	2	Callaita	Bad Bunny, Tainy
+840	4	Can I Call You Tonight?	Dayglow
+841	2	Coastline	Hollow Coves
+842	6	Coming Home	Leon Bridges
+843	2	Country Girl (Shake It For Me)	Luke Bryan
+844	2	Crank That (Soulja Boy)	Soulja Boy
+845	2	Dancing With A Stranger	Normani, Sam Smith
+846	4	Dancing With Your Ghost	Sasha Alex Sloan
+847	1	Dangerous	Akon, Kardinal Offishall
+848	3	Dating Tayo	TJ Monterde
+849	2	Dawns	Maggie Rogers, Zach Bryan
+850	4	Dear Future Husband	Meghan Trainor
+851	5	Deep Down	Alok, Ella Eyre, Kenny Dope
+852	2	Despeinada	Camilo, Ozuna
+853	1	Disfruto	Carla Morrison
+854	4	(Don't Fear) The Reaper	Blue Öyster Cult
+855	2	Don't Know Why	Norah Jones
+856	3	Doo Wop (That Thing)	Ms. Lauryn Hill
+857	4	El Bolero	Milo j, Yami Safdie
+858	1	enough for you	Olivia Rodrigo
+859	4	Eres	Café Tacvba
+860	5	Eye of the Tiger	Survivor
+861	4	Fall in Love with You.	Montell Fish
+862	2	Fight Song	Rachel Platten
+863	1	Fire On Fire	Sam Smith
+864	2	First Class	Jack Harlow
+865	2	Flaca	Andrés Calamaro
+866	1	Fly Away	Lenny Kravitz
+867	2	Forever Ever	Reese LAFLARE, Trippie Redd, Young Thug
+868	2	Formula	Labrinth
+869	4	Friday	Dopamine, Mufasa, Mufasa & Hypeman
+870	1	Girls Want Girls	Drake, Lil Baby
+871	3	Going Bad	Drake, Meek Mill
+872	2	Hail to the King	Avenged Sevenfold
+873	3	Half A Man	Dean Lewis
+874	3	Head & Heart	Joel Corry, MNEK
+875	1	Heartache Medication	Jon Pardi
+876	5	HEAVEN AND BACK	Chase Atlantic
+877	2	Heaven Takes You Home	Connie Constance, Swedish House Mafia
+878	3	Hells Bells	AC/DC
+879	2	Hold Me While You Wait	Lewis Capaldi
+880	4	Honeypie	JAWNY
+881	5	How To Never Stop Being Sad	dandelion hands
+882	3	Hung Up	Madonna
+883	4	I'd Rather Go Blind	Etta James
+884	3	I Feel Like I'm Drowning	Two Feet
+885	1	I Gotta Feeling	Black Eyed Peas
+886	8	I Just Called To Say I Love You	Stevie Wonder
+887	5	I Like It	Bad Bunny, Cardi B, J Balvin
+888	4	I Like You (A Happier Song)	Doja Cat, Post Malone
+889	1	I Lived	OneRepublic
+890	2	I'm Gonna Be (500 Miles)	The Proclaimers
+891	3	I Want You Back	The Jackson 5
+892	3	In The Stars	Benson Boone
+893	5	Inside Out	Duster
+894	6	Jugaste y Sufrí	DannyLux, Eslabon Armado
+895	3	Juicy	The Notorious B.I.G.
+896	2	Jump Around	House Of Pain
+897	4	Just Pretend	Bad Omens
+898	2	Karma	Taylor Swift
+899	3	Khuda Jaane	Anvita Dutt Guptan, KK, Shilpa Rao
+900	3	Kilby Girl	The Backseat Lovers
+901	1	King For A Day	Kellin Quinn, Pierce The Veil
+902	4	Kiss of Life	Sade
+903	3	L'Amour Toujours	Gigi D'Agostino
+904	3	Lemonade	Don Toliver, Gunna, Internet Money
+905	3	Let It All Work Out	Lil Wayne
+906	3	Lips Of An Angel	Hinder
+907	2	listen before i go	Billie Eilish
+908	3	Love Story	Indila
+909	1	Loving Machine	TV Girl
+910	2	Mambo No. 5 (a Little Bit of...)	Lou Bega
+911	1	MAMIII	Becky G, KAROL G
+912	2	Marvins Room	Drake
+913	3	MIA	Bad Bunny, Drake
+914	3	Mientes Tan Bien	Sin Bandera
+915	2	Mind Over Matter (Reprise)	Young the Giant
+916	3	Mirror	Bruno Mars, Lil Wayne
+917	4	Mon Amour	Aitana, zzoilo
+918	5	Moon River	Frank Ocean
+919	3	More Than A Woman	Bee Gees
+920	3	Musika	Dionela
+921	3	My Songs Know What You Did In The Dark (Light Em Up)	Fall Out Boy
+922	5	Netflixxx	Bad Bunny, Brytiago
+923	3	Nice For What	Drake
+924	2	No Vacancy	Treaty Oak Revival
+925	3	Normal Girl	SZA
+926	2	Nose On The Grindstone	OurVinyl, Tyler Childers
+927	2	One Number Away	Luke Combs
+928	2	Open Arms	SZA, Travis Scott
+929	5	Orange Juice	Noah Kahan
+930	3	Paper Rings	Taylor Swift
+931	2	Paralyzer	Finger Eleven
+932	2	Physical	Dua Lipa
+933	2	Play It Again	Luke Bryan
+934	2	Por un Segundo	Aventura
+935	2	Pretty When You Cry	Lana Del Rey
+936	4	Rahasia Hati	Element
+937	2	Read your Mind	Sabrina Carpenter
+938	4	Rebel Yell	Billy Idol
+939	3	Renegades	X Ambassadors
+940	2	Return of the Mack	Mark Morrison
+941	2	Revival	Zach Bryan
+942	4	Right Down the Line	Gerry Rafferty
+943	3	Romantic Lover	Eyedress
+944	2	Rumor	Lee Brice
+945	2	Runaway (U & I)	Galantis
+946	2	Scott Pilgrim vs. My GPA	Mom Jeans.
+947	3	Secrets	OneRepublic
+948	3	Semi-Charmed Life	Third Eye Blind
+949	3	She's My Collar	Gorillaz, Kali Uchis
+950	3	Si Tu Novio Te Deja Sola	Bad Bunny, J Balvin
+951	3	Sing For The Moment	Eminem
+952	2	Sorai	Nadin Amizah
+953	1	State Lines	Novo Amor
+954	3	Stuck In The Middle With You	Stealers Wheel
+955	2	Sweet Caroline	Neil Diamond
+956	8	SWEET / I THOUGHT YOU WANTED TO DANCE	Brent Faiyaz, Fana Hues, Tyler, The Creator
+957	2	Take A Chance On Me	ABBA
+958	4	TAKE ALL THE LOVE	Arthur Nery
+959	2	Take Care	Drake, Rihanna
+960	3	Te Va A Doler	Maelo Ruiz
+961	5	Te Vi	Micro TDH, Piso 21
+962	1	Texas Sun	Khruangbin, Leon Bridges
+963	4	The Final Countdown	Europe
+964	3	The Weekend	SZA
+965	2	The Zephyr Song	Red Hot Chili Peppers
+966	2	Thought You Should Know	Morgan Wallen
+967	3	Troublemaker	Flo Rida, Olly Murs
+968	5	Umaasa	Calein
+969	7	UNDERSTAND	keshi
+970	4	Uprising	Muse
+971	3	Viento	Caifanes
+972	2	Vivir Mi Vida	Marc Anthony
+973	4	WAP	Cardi B, Megan Thee Stallion
+974	3	Wasted	Juice WRLD, Lil Uzi Vert
+975	5	Weird Fishes / Arpeggi	Radiohead
+976	10	What A Wonderful World	Louis Armstrong
+977	2	What I Got	Sublime
+978	2	What the Hell	Avril Lavigne
+979	4	Where Have You Been	Rihanna
+980	2	Where It Ends	Bailey Zimmerman
+981	3	Wherever You Will Go	The Calling
+982	3	White Horse	Chris Stapleton
+983	3	With You	Chris Brown
+984	2	Would That I	Hozier
+985	4	You And Me	Lifehouse
+986	3	you should see me in a crown	Billie Eilish
+987	2	4EVER	Clairo
+988	5	99 Luftballons	Nena
+989	3	A Ella	KAROL G
+990	3	A un minuto de ti	Mikel Erentxun
+991	3	Acepto Mi Derrota	Los Bukis
+992	6	Ahora Dice	Arcángel, Chris Jedi, J Balvin
+993	5	Ain't Shit	Doja Cat
+994	2	All I Wanted	Paramore
+995	2	All That Really Matters	ILLENIUM, Teddy Swims
+996	4	Almost (Sweet Music)	Hozier
+997	7	Amiga mía	Alejandro Sanz
+998	2	Any Way You Want It	Journey
+999	1	Apocalypse	Cigarettes After Sex
+1000	3	Arcade	Duncan Laurence
+1001	5	Ay Vamos	J Balvin
+1002	2	Baarishein	Anuv Jain
+1003	3	Beautiful Mistakes	Maroon 5, Megan Thee Stallion
+1004	2	Bed Of Roses	Bon Jovi
+1005	2	Big Black Car	Gregory Alan Isakov
+1006	3	Bitch Better Have My Money	Rihanna
+1007	4	Black and Yellow	Wiz Khalifa
+1008	1	Blurred Lines	Pharrell Williams, Robin Thicke, T.I.
+1009	5	Bonita	J Balvin, Jowell & Randy
+1010	3	Boy With Luv	BTS, Halsey
+1011	2	break up with your girlfriend, i'm bored	Ariana Grande
+1012	3	Bubble Gum	Clairo
+1013	2	bury a friend	Billie Eilish
+1014	2	Butterflies	MAX, Ali Gatie
+1015	3	By the Way	Red Hot Chili Peppers
+1016	2	California Gurls	Katy Perry, Snoop Dogg
+1017	6	Can I Call You Rose?	Thee Sacred Souls
+1018	4	changes	XXXTENTACION
+1019	4	Clavado en Un Bar	Maná
+1020	1	Colapso	Kevin Kaarl
+1021	3	Come & Go	Juice WRLD, Marshmello
+1022	3	Courtesy Call	Thousand Foot Krutch
+1023	3	Crazy	Aerosmith
+1024	5	Crew	Brent Faiyaz, GoldLink, Shy Glizzy
+1025	3	Criminal	NATTI NATASHA, Ozuna
+1026	3	Cry Me a River	Justin Timberlake
+1027	4	CUFF IT	Beyoncé
+1028	3	De Los Besos Que Te Di	Christian Nodal
+1029	1	Devil Eyes	Hippie Sabotage
+1030	1	Dile Que Tu Me Quieres	Ozuna
+1031	5	Dirt On My Boots	Jon Pardi
+1032	3	Do Not Disturb	Drake
+1033	2	Dog Days Are Over	Florence + The Machine
+1034	3	Don't Tell 'Em	Jeremih, YG
+1035	3	Dress	Taylor Swift
+1036	5	EL BARCO	KAROL G
+1037	4	Evergreen (You Didn’t Deserve Me At All)	Omar Apollo
+1038	5	Everything I Am	DJ Premier, Kanye West
+1039	7	Falling Away from Me	Korn
+1040	4	Feels Like	Gracie Abrams
+1041	2	Forever	Drake, Eminem, Kanye West
+1042	7	Freaking Out the Neighborhood	Mac DeMarco
+1043	3	FRIENDS	Anne-Marie, Marshmello
+1044	2	Fuentes de Ortiz	Ed Maverick
+1045	2	Gangnam Style (강남스타일)	PSY
+1046	3	Golden	Harry Styles
+1047	4	Goodbyes	Post Malone, Young Thug
+1048	3	Happier	Ed Sheeran
+1049	3	Hasta el Amanecer	Nicky Jam
+1050	3	HASTA LA MUERTE	Eslabon Armado, Ivan Cornejo
+1051	3	Hayloft II	Mother Mother
+1052	3	Heartache On The Dance Floor	Jon Pardi
+1053	4	Higa	Arthur Nery
+1054	3	hostage	Billie Eilish
+1055	6	I Got 5 On It	Luniz, Michael Marshall
+1056	6	I Really Want to Stay at Your House	Hallie Coggins, Rosa Walton
+1057	3	I Wanna Love You	Akon, Snoop Dogg
+1058	2	If We Have Each Other	Alec Benjamin
+1059	4	In Too Deep	Sum 41
+1060	5	Infinity 2008	Guru Josh Project, Klaas
+1061	4	Innerbloom	RÜFÜS DU SOL
+1062	2	Insane	Baasik, Black Gryph0n
+1063	7	Janji Setia	Tiara Andini
+1064	3	Just A Dream	Nelly
+1065	2	Knee Socks	Arctic Monkeys
+1066	3	La Bicicleta	Carlos Vives, Shakira
+1067	3	La Media Vuelta	Luis Miguel
+1068	3	Last Night on Earth	Green Day
+1069	3	Laugh Now Cry Later	Drake, Lil Durk
+1070	3	LET EM GO	Matt Hansen
+1071	2	Let Go	Aaron May
+1072	6	Let Me Go	Daniel Caesar
+1073	5	LIMBO	keshi
+1074	1	Little Lies	Fleetwood Mac
+1075	2	Loca	El Cata, Shakira
+1076	3	Location	Burna Boy, Dave
+1077	2	Love Again	Dua Lipa
+1078	4	Love Me	Lil Tecca
+1079	5	love nwantiti (ah ah ah)	CKay
+1080	7	Love Tonight	David Guetta, Shouse
+1081	7	Love Yourz	J. Cole
+1082	3	Mamichula	Bizarrap, Nicki Nicole, TATOOL
+1083	1	Mary Jane's Last Dance	Tom Petty and the Heartbreakers
+1084	7	Mayonaka no Door / Stay With Me	Miki Matsubara
+1085	4	Mayores	Bad Bunny, Becky G
+1086	2	Mean It	LANY, Lauv
+1087	2	MIDDLE OF THE NIGHT	Elley Duhé
+1088	3	Millionaire	Chris Stapleton
+1089	2	Miss Americana & The Heartbreak Prince	Taylor Swift
+1090	2	My Hero	Foo Fighters
+1091	2	My House	Flo Rida
+1092	4	My Name Is	Eminem
+1093	4	my strange addiction	Billie Eilish
+1094	2	New Light	John Mayer
+1095	6	Night Fever	Bee Gees
+1096	5	No Hay Nadie Más	Sebastian Yatra
+1097	5	No Other Heart	Mac DeMarco
+1098	1	Ode To Bourbon	Treaty Oak Revival
+1099	2	Open the Gate	Zach Bryan
+1100	5	oui	Jeremih
+1101	5	Out of Time	The Weeknd
+1102	3	Oysters In My Pocket	Royel Otis
+1103	3	Pagsamo	Arthur Nery
+1104	4	Panama	Van Halen
+1105	4	Party	Bad Bunny, Rauw Alejandro
+1106	4	Pasilyo	SunKissed Lola
+1107	7	Pluto Projector	Rex Orange County
+1108	3	Procura	ChiChi Peralta, Jandy Feliz
+1109	2	Rayando el Sol	Maná
+1110	2	Remember the Time	Michael Jackson
+1111	3	Reptilia	The Strokes
+1112	2	right where you left me	Taylor Swift
+1113	3	Rosemary	Deftones
+1114	4	Run BTS	BTS
+1115	6	RUNNING OUT OF TIME	Tyler, The Creator
+1116	3	Sacrifice	Elton John
+1117	4	SAD GIRLZ LUV MONEY Remix	Amaarae, Kali Uchis, MOLIY
+1118	2	Sail	AWOLNATION
+1119	5	Self Control	Laura Branigan
+1120	3	Sexual Healing	Marvin Gaye
+1121	3	She Knows	Amber Coffman, Cults, J. Cole
+1122	4	Shirt	SZA
+1123	3	Si Te Pudiera Mentir	Calibre 50
+1124	4	Sleep Well	d4vd
+1125	5	Small Worlds	Mac Miller
+1126	1	So Fresh, So Clean	Outkast
+1127	6	Step On Me	The Cardigans
+1128	2	Subhanallah	Pritam, Shilpa Rao, Sreeram
+1129	3	Supercut	Lorde
+1130	3	Surat Cinta Untuk Starla	Virgoun
+1131	3	Taboo	Don Omar
+1132	3	Tadow	FKJ, Masego
+1133	5	Take Me Home, Country Roads	John Denver
+1134	2	Tal Vez	Paulo Londra
+1135	3	Tanpa Cinta	Yovie & Nuno
+1136	3	Te Esperé	Jesse & Joy
+1137	1	Tera Fitoor	Arijit Singh
+1138	6	THATS WHAT I WANT	Lil Nas X
+1139	3	The Archer	Taylor Swift
+1140	5	The Day You Said Goodnight	Hale
+1141	5	THE DEATH OF PEACE OF MIND	Bad Omens
+1142	4	The Perfect Girl	Mareux
+1143	3	The Sweet Escape	Akon, Gwen Stefani
+1144	1	The Way I Loved You	Taylor Swift
+1145	2	They Don't Care About Us	Michael Jackson
+1146	3	this is what falling in love feels like	JVKE
+1147	4	Through The Wire	Kanye West
+1148	5	Trust	Brent Faiyaz
+1149	3	Tunnel Vision	Kodak Black
+1150	2	Twist And Shout	The Beatles
+1151	2	Un Millón de Primaveras	Vicente Fernández
+1152	2	Un Verano Sin Ti	Bad Bunny
+1153	3	Vámonos a Marte	Kevin Kaarl
+1154	2	Vampire Empire	Big Thief
+1155	1	Vete	Alfredo Olivas
+1156	2	VISTA AL MAR	Quevedo
+1157	3	Volando	Bad Bunny, Mora, Sech
+1158	4	Waiting On the World to Change	John Mayer
+1159	4	Walk	Pantera
+1160	4	Wants and Needs	Drake, Lil Baby
+1161	3	Waves	Dean Lewis
+1162	5	We Built This City	Starship
+1163	4	What A Time	Julia Michaels, Niall Horan
+1164	4	What's The Difference	Dr. Dre, Eminem, Xzibit
+1165	6	What Would I Do?	Strawberry Guy
+1166	5	When the Sun Hits	Slowdive
+1167	3	Will I See You Again?	Thee Sacred Souls
+1168	3	Wine Pon You	Doja Cat, Konshens
+1169	5	WUSYANAME	Ty Dolla $ign, Tyler, The Creator, YoungBoy Never Broke Again
+1170	4	Yes or No	Jung Kook
+1171	3	You Can't Hurry Love	Phil Collins
+1172	3	You Know I'm No Good	Amy Winehouse
+1173	4	Young, Wild & Free	Bruno Mars, Snoop Dogg, Wiz Khalifa
+1174	2	21	Gracie Abrams
+1175	2	512	JHAYCO, Mora
+1176	3	abcdefu	GAYLE
+1177	3	Adan y Eva	Paulo Londra
+1178	3	Addicted to You	Shakira
+1179	2	Afterglow	Taylor Swift
+1180	1	Aguacero	Bad Bunny
+1181	3	Alejandro	Lady Gaga
+1182	2	All Along the Watchtower	Jimi Hendrix
+1183	3	Amor Completo	Mon Laferte
+1184	3	Apna Bana Le	Amitabh Bhattacharya, Arijit Singh, Sachin-Jigar
+1185	2	Aprender A Quererte	Morat
+1186	1	Are You Gonna Go My Way	Lenny Kravitz
+1187	2	As If It's Your Last	BLACKPINK
+1188	3	Awkward	SZA
+1189	5	Baby Come Back	Player
+1190	3	Back To You	Selena Gomez
+1191	4	Bad Religion	Frank Ocean
+1192	5	Bank Account	21 Savage
+1193	3	Be My Lover	David Guetta, Hypaton, La Bouche
+1194	4	Bennie And The Jets	Elton John
+1195	3	Birthday Sex	Jeremih
+1196	3	Black Betty	Ram Jam
+1197	3	Blind	SZA
+1198	2	Blowin' in the Wind	Bob Dylan
+1199	2	Botella Tras Botella	Christian Nodal, Gera MX
+1200	2	Brother Louie	Modern Talking
+1201	2	Bulls On Parade	Rage Against The Machine
+1202	3	Call It Love	Felix Jaehn, Ray Dalton
+1203	3	Calling My Phone	6LACK, Lil Tjay
+1204	4	Caribbean Queen (No More Love On the Run)	Billy Ocean
+1205	2	champagne problems	Taylor Swift
+1206	4	Cold Little Heart	Michael Kiwanuka
+1207	4	Conversations	Juice WRLD
+1208	3	Cúrame	Rauw Alejandro
+1209	3	Custer	Slipknot
+1210	2	Dancin	Aaron Smith, Krono, Luvli
+1211	6	Days Like This	Van Morrison
+1212	2	Dead To Me	Kali Uchis
+1213	3	Dejaría Todo	Chayanne
+1214	1	Después de la Playa	Bad Bunny
+1215	2	Destroy Myself Just For You	Montell Fish
+1216	4	Desvelado	Bobby Pulido
+1217	3	Die A Happy Man	Thomas Rhett
+1218	4	Don't Look Back In Anger	Oasis
+1219	8	Don't Stop Me Now	Queen
+1220	2	Drinkin' Problem	Midland
+1221	2	El Malo	Aventura
+1222	2	El Mismo Aire	Camilo, Pablo Alborán
+1223	1	El Perdón	Enrique Iglesias, Nicky Jam
+1224	5	Empty	Juice WRLD
+1225	2	Eres para Mí	Ana Tijoux, Julieta Venegas
+1226	5	Excuses	AP Dhillon, Gurinder Gill, Intense
+1227	4	False Confidence	Noah Kahan
+1228	3	Feel No Ways	Drake
+1229	3	First Date	blink-182
+1230	4	From Now On	Hugh Jackman, The Greatest Showman Ensemble
+1231	5	Gangsta	Kehlani
+1232	3	GIRL LIKE ME	Black Eyed Peas, Shakira
+1233	3	Green Light	Lorde
+1234	5	HACIENDO QUE ME AMAS	Bad Bunny
+1235	4	Happy Together	The Turtles
+1236	2	Hear Me Now	Alok, Bruno Martini, Zeeba
+1237	5	Here's Your Perfect	Jamie Miller
+1238	2	Hero	Skillet
+1239	2	Heroes	David Bowie
+1240	2	hot girl bummer	blackbear
+1241	2	I Did Something Bad	Taylor Swift
+1242	3	I'm Not Pretty	Megan Moroney
+1243	4	I See Red	Everybody Loves an Outlaw
+1244	8	I THINK	Tyler, The Creator
+1245	4	i wanna be your girlfriend	girl in red
+1246	2	If You Love Her	Forest Blakk
+1247	5	IFHY	Pharrell Williams, Tyler, The Creator
+1248	3	Ilahi	Arijit Singh, Pritam
+1249	3	ily (i love you baby)	Emilee, Surf Mesa
+1250	4	In A Good Way	Faye Webster
+1251	3	In Da Club	50 Cent
+1252	3	In My Place	Coldplay
+1253	6	INDUSTRY BABY	Jack Harlow, Lil Nas X
+1254	5	Ishq Sufiyana (Male)	Kamal Khan, Vishal-Shekhar
+1255	2	Issues	Julia Michaels
+1256	5	It's Too Late	Carole King
+1257	2	It's You	Ali Gatie
+1258	1	Jeene Laga Hoon	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
+1259	2	Johnny B. Goode	Chuck Berry
+1260	2	Just A Girl	No Doubt
+1261	5	Just the Way You Are	Billy Joel
+1262	2	Kabira	Pritam, Rekha Bhardwaj, Tochi Raina
+1263	4	Kau Masih Kekasihku	NaFF
+1264	3	La Chica de Humo	Emmanuel
+1265	3	La Corriente	Bad Bunny, Tony Dize
+1266	3	La Gozadera	Gente De Zona, Marc Anthony
+1267	5	La Mitad	Camilo, Christian Nodal
+1268	1	LA NOCHE DE ANOCHE	Bad Bunny, ROSALÍA
+1269	3	La Playa	La Oreja de Van Gogh
+1270	4	La Última Canción	Rels B
+1271	2	Let Her Go	Passenger
+1272	3	Lie	NF
+1273	5	Life Goes On	Gunna, Lil Baby, Lil Uzi Vert
+1274	3	Life is a Highway	Rascal Flatts
+1275	5	Limón y Sal	Julieta Venegas
+1276	10	Liquid Smooth	Mitski
+1277	4	Loco Contigo	DJ Snake, J Balvin, Tyga
+1278	3	Look Back at It	A Boogie Wit da Hoodie
+1279	7	Loose	Daniel Caesar
+1280	4	Love In The Dark	Adele
+1281	2	Love in This Club	Jeezy, USHER
+1282	6	Love Like You - End Credits	Rebecca Sugar, Steven Universe
+1283	4	Me Cuesta Tanto Olvidarte	Mecano
+1284	3	Mi Mayor Anhelo	Banda MS de Sergio Lizárraga
+1285	2	Midnight Rain	Taylor Swift
+1286	3	Miss You	Oliver Tree, Robin Schulz
+1287	1	Money	The Drums
+1288	2	Morena mía	Miguel Bosé
+1289	3	Music To Watch Boys To	Lana Del Rey
+1290	2	My Kink Is Karma	Chappell Roan
+1291	3	Navajo	Masego
+1292	5	Necio	Carlos Santana, Romeo Santos
+1293	3	Never Too Late	Three Days Grace
+1294	3	Next Thing You Know	Jordan Davis
+1295	3	Nights Like This	Kehlani, Ty Dolla $ign
+1296	3	No Dejes Que...	Caifanes
+1297	4	No Love	SZA, Summer Walker
+1298	2	NO SE VA	Grupo Frontera
+1299	3	Nobody	Mitski
+1300	3	Noche De Sexo	Romeo Santos, Wisin & Yandel
+1301	3	Nookie	Limp Bizkit
+1302	2	ocean eyes	Billie Eilish
+1303	5	Oh, Pretty Woman	Roy Orbison
+1304	4	Ok Love You Bye	Olivia Dean
+1305	4	Old Town Road	Billy Ray Cyrus, Lil Nas X
+1306	4	On & On	Cartoon, Daniel Levi, Jéja
+1307	2	Out of My League	Fitz and The Tantrums
+1308	2	Pacify Her	Melanie Martinez
+1309	2	Pareja Del Año	Myke Towers, Sebastian Yatra
+1310	2	Pee Loon	Irshad Kamil, Mohit Chauhan, Pritam
+1311	4	Playing Games	Bryson Tiller, Summer Walker
+1312	3	Pop Out	Lil Tjay, Polo G
+1313	2	Prayer in C	Lilly Wood and The Prick, Robin Schulz
+1314	2	Pretty Girl	Clairo
+1315	4	Rakata	Wisin & Yandel
+1316	3	Recognize	Drake, PARTYNEXTDOOR
+1317	3	Regulate	Nate Dogg, Warren G
+1318	4	Respect	Aretha Franklin
+1319	2	Rise Up	Andra Day
+1320	4	River	Bishop Briggs
+1321	5	ROCKSTAR	DaBaby, Roddy Ricch
+1322	4	Roi	Adèle Castillon, Mattyeux, Videoclub
+1323	4	Run To You	Bryan Adams
+1324	4	Seigfried	Frank Ocean
+1325	3	Seluruh Nafas Ini	Gisel, Last Child
+1326	3	Sempurna	Andra & The Backbone
+1327	5	Sex Sounds	Lil Tjay
+1328	2	She Drives Me Crazy	Fine Young Cannibals
+1329	2	Si tú no vuelves	Miguel Bosé
+1330	2	Sister Golden Hair	America
+1331	2	Sleeping on the Blacktop	Colter Wall
+1332	3	Slow Hands	Niall Horan
+1333	4	Smooth Criminal	Alien Ant Farm
+1334	6	Solo	Frank Ocean
+1335	4	Someone To Stay	Vancouver Sleep Clinic
+1336	3	Spread Thin	Mariah the Scientist
+1337	2	stranger	Jhené Aiko
+1338	3	Sucker for Pain	Imagine Dragons, Lil Wayne, Logic
+1339	3	Supermercado	Mon Laferte
+1340	2	Suspicious Minds	Elvis Presley
+1341	4	Taste	Offset, Tyga
+1342	2	Tatuajes	Joan Sebastian
+1343	3	Te Pintaron Pajaritos	Andy Rivera, Yandar & Yostin
+1344	6	Tears Dry On Their Own	Amy Winehouse
+1345	3	the 1	Taylor Swift
+1346	8	The Great Gig in the Sky	Pink Floyd
+1347	6	The Happy Song	Imogen Heap
+1348	5	The Motto	Ava Max, Tiësto
+1349	4	The Other Side	Hugh Jackman, Zac Efron
+1350	7	The Power Of Love	Huey Lewis & The News
+1351	2	the remedy for a broken heart (why am I so in love)	XXXTENTACION
+1352	1	Therefore I Am	Billie Eilish
+1353	1	this is me trying	Taylor Swift
+1354	2	Thumbs	Sabrina Carpenter
+1355	5	Tieduprightnow	Parcels
+1356	4	Tom's Diner	AnnenMayKantereit, Giant Rooks
+1357	2	Too Fast	Sonder
+1358	3	Traicionera	Sebastian Yatra
+1359	5	Un Ratito	Bad Bunny
+1360	3	Ven Porque Te Necesito	Los Temerarios
+1361	1	Walk This Way	Aerosmith
+1362	2	WASTE	KXLLSWXTCH
+1363	3	What About Us	P!nk
+1364	3	What Goes Around.../...Comes Around (Interlude)	Justin Timberlake
+1365	5	What Once Was	Her's
+1366	3	Whiskey On You	Nate Smith
+1367	2	Who Can It Be Now?	Men At Work
+1368	3	Wildest Dreams	Taylor Swift
+1369	4	Woo	Rihanna
+1370	3	Words	Alesso, Zara Larsson
+1371	3	Words	F.R. David
+1372	3	Ya Me Enteré	Reik
+1373	1	YOSEMITE	Travis Scott
+1374	1	you are my sunshine	Christina Perri
+1375	2	You Are the Right One	Sports
+1376	2	You Say	Lauren Daigle
+1377	5	You Spin Me Round (Like a Record)	Dead Or Alive
+1378	2	You Were Right	RÜFÜS DU SOL
+1379	1	Your Love (9PM)	A7S, ATB, Topic
+1380	1	Zun Da Da	Zion
+1381	2	200 COPAS	KAROL G
+1382	4	8TEEN	Khalid
+1383	3	Abrazado a Ti	Kevin Kaarl
+1384	4	Acquainted	The Weeknd
+1385	2	Afraid	The Neighbourhood
+1386	4	After Party	Don Toliver
+1387	2	Algo Me Gusta De Ti	Chris Brown, T-Pain, Wisin & Yandel
+1388	5	All I Want for Christmas Is You	Mariah Carey
+1389	1	All I Want Is You	J. Cole, Miguel
+1390	3	All These Things That I've Done	The Killers
+1391	3	Amapolas	Leo Rizzi
+1392	3	Amargo Adiós	Inspector
+1393	3	Amor Prohibido	Grupo Bryndis
+1394	2	Amour plastique	Adèle Castillon, Mattyeux, Videoclub
+1395	2	Andar Conmigo	Julieta Venegas
+1396	5	Antidote	Travis Scott
+1397	2	Around the World	Daft Punk
+1398	2	Atrévete-Te-Te	Calle 13
+1399	3	Bad Girls	M.I.A.
+1400	3	Bam Bam	Camila Cabello, Ed Sheeran
+1401	6	Bang Bang	Adam Levine, K'NAAN
+1402	2	BEBÉ	Camilo, El Alfa
+1403	3	Better When I'm Dancin'	Meghan Trainor
+1404	3	Billionaire	Bruno Mars, Travie McCoy
+1405	5	Bitch, Don’t Kill My Vibe	Kendrick Lamar
+1406	2	bitches broken hearts	Billie Eilish
+1407	3	Black Dog	Led Zeppelin
+1408	1	Blueberry Faygo	Lil Mosey
+1409	4	Burnout	Sugarfree
+1410	5	CAIRO	KAROL G, Ovy On The Drums
+1411	1	California Dreamin'	The Mamas & The Papas
+1412	3	Call on Me	Eric Prydz
+1413	1	Candy Paint	Post Malone
+1414	6	Cariño	The Marías
+1415	5	Cherry	Lana Del Rey
+1416	2	Cleanin' Out My Closet	Eminem
+1417	4	Coco Jamboo	Mr. President
+1418	4	Cold	Chris Stapleton
+1419	2	Come and See Me	Drake, PARTYNEXTDOOR
+1420	3	Come Away With Me	Norah Jones
+1421	3	Come Get Her	Rae Sremmurd
+1422	2	Cómo Te Extraño Mi Amor	Leo Dan
+1423	2	Copines	Aya Nakamura
+1424	2	Cornelia Street	Taylor Swift
+1425	2	¡Corre!	Jesse & Joy
+1426	2	Criminal	Britney Spears
+1427	1	Daddy Cool	Boney M.
+1428	3	Dan...	Sheila On 7
+1429	2	Darkside	Alan Walker, Au/Ra, Tomine Harket
+1430	2	Darte un Beso	Prince Royce
+1431	5	Déjala Que Vuelva	Manuel Turizo, Piso 21
+1432	5	Delilah (pull me out of this)	Delilah Montagu, Fred again..
+1433	4	Diary Depresiku	Last Child
+1434	4	Dirty Deeds Done Dirt Cheap	AC/DC
+1435	3	Do It Again	Steely Dan
+1436	1	Don't Stop The Music	Rihanna
+1437	3	Doubt	Twenty One Pilots
+1438	3	Dumb	Nirvana
+1439	4	Earned It (Fifty Shades Of Grey)	The Weeknd
+1440	2	Échame La Culpa	Demi Lovato, Luis Fonsi
+1441	4	El lado oscuro	Jarabe De Palo
+1442	3	En Donde Esta Tu Amor	Virlan Garcia
+1443	3	End Game	Ed Sheeran, Future, Taylor Swift
+1444	3	Everyone Adores You (at least I do)	Matt Maltese
+1445	4	Fat Lip	Sum 41
+1446	5	Feel Invincible	Skillet
+1447	4	Finesse	Drake
+1448	3	Fire Burning	Sean Kingston
+1449	1	Follow You To Virgie	OurVinyl, Tyler Childers
+1450	4	Forever You and Me	The Teskey Brothers
+1451	2	Freak	Doja Cat
+1452	5	Free Mind	Tems
+1453	5	Get Into It (Yuh)	Doja Cat
+1454	2	Ghost in the Machine	Phoebe Bridgers, SZA
+1455	4	Gin and Juice	Snoop Dogg
+1456	2	Give It Away	Red Hot Chili Peppers
+1457	3	Hamari Adhuri Kahani (Title Track)	Arijit Singh, Jeet Gannguli, Rashmi Virag
+1458	4	Hasi	Ami Mishra, Kunaal Vermaa
+1459	1	Headstrong	Trapt
+1460	2	Hell N Back	Bakar
+1461	4	Hey You	Pink Floyd
+1462	3	Hide	Juice WRLD, Seezyn
+1463	3	Hilito	Romeo Santos
+1464	2	Hold My Hand	Lady Gaga
+1465	10	Homage	Mild High Club
+1466	2	Hot N Cold	Katy Perry
+1467	3	How Far I'll Go	Auli'i Cravalho, Disney
+1468	5	How You Like That	BLACKPINK
+1469	2	Humnava Mere	Jubin Nautiyal, Manoj Muntashir
+1470	2	I Don't Want This Night To End	Luke Bryan
+1471	2	I'm Just a Kid	Simple Plan
+1472	6	i walk this earth all by myself	EKKSTACY
+1473	3	I Write Sins Not Tragedies	Panic! At The Disco
+1474	3	In My Feelings	Drake
+1475	4	In the Shadows	The Rasmus
+1476	2	Inolvidable	Reik
+1477	5	It's All Coming Back to Me Now	Céline Dion
+1478	3	It Will Rain	Bruno Mars
+1479	4	Jerk It Out	Caesars
+1480	3	Kaise Hua	Manoj Muntashir, Vishal Mishra
+1481	5	Kelingan Mantan	NDX A.K.A.
+1482	5	KU LO SA - A COLORS SHOW	Oxlade
+1483	6	La Camisa Negra	Juanes
+1484	3	La Muralla Verde	Los Enanitos Verdes
+1485	1	La vie qu'on mène	Ninho
+1486	5	Lalala	Y2K, bbno$
+1487	3	Last Christmas	Wham!
+1488	2	Lavender Haze	Taylor Swift
+1489	4	Layla	Derek & The Dominos
+1490	2	Let Your Love Flow	The Bellamy Brothers
+1491	2	Love Is a Bitch	Two Feet
+1492	2	Love Me Like You	Little Mix
+1493	6	Love On Top	Beyoncé
+1494	2	Love You Anyway	Luke Combs
+1495	3	Malang Sajna	Kumaar, Parampara Tandon, Sachet Tandon
+1496	2	Malibu Nights	LANY
+1497	2	Maria Maria	Santana, The Product G&B
+1498	6	Me and My Husband	Mitski
+1499	3	Me Fui de Vacaciones	Bad Bunny
+1500	3	Meet Me At Our Spot	THE ANXIETY, Tyler Cole, WILLOW
+1501	4	MEMORIAS	JHAYCO, Mora
+1502	7	Miku	Anamanaguchi, Hatsune Miku
+1503	4	Mind Games	Sickick
+1504	4	My Alcoholic Friends	The Dresden Dolls
+1505	3	My Generation	Limp Bizkit
+1506	4	My Oh My	Camila Cabello, DaBaby
+1507	4	My Own Prison	Creed
+1508	3	My Own Worst Enemy	Lit
+1509	4	My Shit	A Boogie Wit da Hoodie
+1510	3	Nangs	Tame Impala
+1511	3	Nervous	The Neighbourhood
+1512	5	Ni Parientes Somos	Los Tigres Del Norte
+1513	5	Night Moves	Bob Seger
+1514	3	Nightcall	Kavinsky
+1515	3	NO	Meghan Trainor
+1516	2	No Air	Chris Brown, Jordin Sparks
+1517	6	No More Tears	Ozzy Osbourne
+1518	4	No Podras	Cristian Castro
+1519	7	No Sé Tú	Luis Miguel
+1520	3	No Te Contaron Mal	Christian Nodal
+1521	4	Norman fucking Rockwell	Lana Del Rey
+1522	2	Noviembre Sin Ti	Reik
+1523	6	Numb	Khalid, Marshmello
+1524	5	O Rangrez	Javed Bashir, Shankar-Ehsaan-Loy, Shreya Ghoshal
+1525	2	Oh My God	Adele
+1526	5	Old Love	putri dahlia, yuji
+1527	5	On My Way	Alan Walker, Farruko, Sabrina Carpenter
+1528	7	Owner of a Lonely Heart	Yes
+1529	4	Peradaban	.Feast
+1530	3	Perfecta	Miranda!
+1531	5	Permission to Dance	BTS
+1532	5	Pies Descalzos, Sueños Blancos	Shakira
+1533	4	Play with Fire	Sam Tinnesz, Yacht Money
+1534	2	¿Por Qué Me Haces Llorar?	Juan Gabriel
+1535	3	pov	Ariana Grande
+1536	2	Primadonna	MARINA
+1537	3	Probablemente	Christian Nodal
+1538	1	Proud Mary	Creedence Clearwater Revival
+1539	4	PUNTO G	Quevedo
+1540	2	Quién Como Tú	Ana Gabriel
+1541	3	Quién Es Usted	Sergio Vega "El Shaka"
+1542	5	Ramble On	Led Zeppelin
+1543	5	Red Red Wine	UB40
+1544	1	Reggaetón Lento (Bailemos)	CNCO
+1545	1	Rehab (Winter In Paris)	Brent Faiyaz
+1546	5	Remember That Night?	Sara Kays
+1547	2	Right Side of My Neck	Faye Webster
+1548	4	Run	OneRepublic
+1549	2	Run Boy Run	Woodkid
+1550	7	Sa Ngalan Ng Pag-Ibig	December Avenue
+1551	5	Sabotage	Beastie Boys
+1552	4	Sampai Akhir	Duma, Judika
+1553	4	Second Chance	Shinedown
+1554	2	Shake That	Eminem, Nate Dogg
+1555	3	She Hates Me	Puddle Of Mudd
+1556	4	Shiny Happy People	R.E.M.
+1557	3	Should've Been A Cowboy	Toby Keith
+1558	3	Si Te Vas	Shakira
+1559	6	Sial	Mahalini
+1560	4	Sidewalks	Kendrick Lamar, The Weeknd
+1561	4	Sit Next to Me	Foster The People
+1562	9	Six Feet Under	Billie Eilish
+1563	4	Sky Walker	Miguel, Travis Scott
+1564	5	Sleepless	AVAION, Nu Aspect, PaulWetz
+1565	4	Slide	Calvin Harris, Frank Ocean, Funk Wav
+1566	2	Slow Down	Jorja Smith, Maverick Sabre, Slow Motion
+1567	1	Slumber Party	Ashnikko, Princess Nokia
+1568	3	Sobredosis	Ozuna, Romeo Santos
+1569	1	Somebody To Love	Justin Bieber
+1570	6	SOS	Aloe Blacc, Avicii
+1571	4	Spring Day	BTS
+1572	5	Still Don't Know My Name	Labrinth
+1573	3	Still Not a Player	Big Pun, Joe
+1574	1	Stir Fry	Migos
+1575	3	Strangers In The Night	Frank Sinatra
+1576	5	Sunday Best	Surfaces
+1577	4	Superheroes	The Script
+1578	4	Sway	Michael Bublé
+1579	4	Tacones Rojos	Sebastian Yatra
+1580	2	Take My Breath Away	Berlin
+1581	2	Tattoo	Camilo, Rauw Alejandro
+1582	3	Te Juro Que Te Amo	Los Terricolas
+1583	4	Te Mando Flores	Fonseca
+1584	2	Teacher's Pet	Melanie Martinez
+1585	7	Television / So Far So Good	Rex Orange County
+1586	2	Tempo Perdido	Legião Urbana
+1587	5	Tere Bina	A.R. Rahman, Chinmayi, Murtuza Khan
+1588	2	Tere Sang Yaara	Atif Aslam, Manoj Muntashir
+1589	2	Teri Deewani	Kailash Kher, Naresh Kamath, Paresh Kamath
+1590	2	That's My Kind Of Night	Luke Bryan
+1591	4	The Boy Is Mine	Brandy, Monica
+1592	3	The Greatest	Sia
+1593	2	The Look	Metronomy
+1594	4	The Search	NF
+1595	3	The Sign	Ace of Base
+1596	2	The Time (Dirty Bit)	Black Eyed Peas
+1597	2	The Way I Am	Eminem
+1598	8	This Will Be (An Everlasting Love)	Natalie Cole
+1599	3	Till Forever Falls Apart	Ashe, FINNEAS
+1600	2	Time	Hans Zimmer
+1601	5	Tired	beabadoobee
+1602	3	Too Good	Drake, Rihanna
+1603	4	Touch My Body	Mariah Carey
+1604	2	Tusa	KAROL G, Nicki Minaj
+1605	4	Two Birds	Regina Spektor
+1606	2	Vente Pa' Ca	Maluma, Ricky Martin
+1607	2	Veridis Quo	Daft Punk
+1608	4	Waiting Room	Phoebe Bridgers
+1609	2	We R Who We R	Kesha
+1610	3	Welcome To Jamrock	Damian Marley
+1611	3	What is Love?	TWICE
+1612	9	What More Can I Say	Teddy Swims
+1613	3	When You Say Nothing At All	Ronan Keating
+1614	3	Where You Are	Auli'i Cravalho, Christopher Jackson, Disney
+1615	4	Wildfires	SAULT
+1616	2	WITHOUT YOU	The Kid LAROI
+1617	2	Wonder	Megan Moroney
+1618	4	Worth It.	RAYE
+1619	3	Ya Supérame	Grupo Firme
+1620	3	You're Still The One	Teddy Swims
+1621	2	Young Hearts Run Free	Candi Staton
+1622	2	11 PM	Maluma
+1623	3	20191009 I Like Her	Mac DeMarco
+1624	1	21 Questions	50 Cent, Nate Dogg
+1625	1	3AM	Matchbox Twenty
+1626	4	Abusadora	Wisin & Yandel
+1627	3	Acá Entre Nos	Vicente Fernández
+1628	3	Ace of Spades	Motörhead
+1629	2	Adorn	Miguel
+1630	1	Agar Tum Saath Ho	Alka Yagnik, Arijit Singh
+1631	1	Agosto	Bad Bunny
+1632	4	Ahora Es	Wisin & Yandel
+1633	1	All About That Bass	Meghan Trainor
+1634	4	all I want is you	Rebzyyx, hoshie star
+1635	5	All My Life	Foo Fighters
+1636	2	All Summer Long	Kid Rock
+1637	5	Almas Gemelas	El Trono de Mexico
+1638	3	Aloha	Beéle, DJ Luian, Darell
+1639	3	Amigos Con Derechos	Maluma, Reik
+1640	3	Amsterdam	Gregory Alan Isakov
+1641	3	Angel Baby	Troye Sivan
+1642	2	Antes de Morirme	C. Tangana, ROSALÍA
+1643	2	Any Man Of Mine	Shania Twain
+1644	4	Así Es la Vida	Elefante
+1645	2	¡Ay Amor!	Ana Gabriel
+1646	3	Baby Came Home 2 / Valentines	The Neighbourhood
+1647	6	Bachata En Fukuoka	Juan Luis Guerra 4.40
+1648	3	Back To December	Taylor Swift
+1649	3	bad idea!	girl in red
+1650	1	Bad Memories	Elley Duhé, FAST BOY, James Carter
+1651	2	Baila Baila Baila	Anuel AA, Daddy Yankee, Farruko
+1652	3	Balam Pichkari	Pritam, Shalmali Kholgade, Vishal Dadlani
+1653	5	Ballerina	Yehezkel Raz
+1654	2	Bandit	Juice WRLD, YoungBoy Never Broke Again
+1655	4	Bawalah Cintaku	Afgan
+1656	3	BEBE	6ix9ine, Anuel AA
+1657	3	Bed Peace	Childish Gambino, Jhené Aiko
+1658	4	Black & White	Juice WRLD
+1659	6	Blood Sweat & Tears	BTS
+1660	2	Bodak Yellow	Cardi B
+1661	2	Boombastic	Shaggy
+1662	3	Boulevard of Broken Dreams	Green Day
+1663	3	Boyfriend	Dove Cameron
+1664	6	Break It Off	PinkPantheress
+1665	6	Break My Stride	Matthew Wilder
+1666	4	Breakfast In America	Supertramp
+1667	4	Bumalik Ka Na Sa'kin	Silent Sanctuary
+1668	2	Burn	USHER
+1669	2	Calma	Farruko, Pedro Capó
+1670	2	Charleston Girl	Tyler Childers
+1671	3	China	Anuel AA, Daddy Yankee, J Balvin
+1672	4	Chokehold	Sleep Token
+1673	3	Collide	Justine Skye, Tyga
+1674	3	Come a Little Closer	Cage The Elephant
+1675	6	Come Out and Play	The Offspring
+1676	3	comethru	Jeremy Zucker
+1677	4	Con Tus Besos	Eslabon Armado
+1678	2	Confident	Demi Lovato
+1679	3	Conteo Regresivo	Gilberto Santa Rosa
+1680	3	Controlla	Drake
+1681	4	Could Have Been Me	The Struts
+1682	4	Covet	Basement
+1683	5	Crack Rock	Frank Ocean
+1684	5	Crimen	Gustavo Cerati
+1685	3	Cry Baby	The Neighbourhood
+1686	2	Dakota	Stereophonics
+1687	5	Dark Knight Dummo	Travis Scott, Trippie Redd
+1688	3	DEAD MAN WALKING	Brent Faiyaz
+1689	6	Dealer	Lana Del Rey
+1690	1	Digital Bath	Deftones
+1691	2	Dil Diyan Gallan	Atif Aslam
+1692	4	Dil Nu	AP Dhillon, Shinda Kahlon
+1693	5	Do It Again	Chris Brown, Pia Mia, Tyga
+1694	5	Dollhouse	Melanie Martinez
+1695	5	Don	Miranda!
+1696	3	Don't Call Me Up	Mabel
+1697	3	Down	R.K.M & Ken-Y
+1698	3	Drink In My Hand	Eric Church
+1699	1	Drunk in Love	Beyoncé, JAY-Z
+1700	3	Duele El Amor	Aleks Syntek, Ana Torroja
+1701	2	dying on the inside	Nessa Barrett
+1702	2	Echo	Julia Kleijn, RSCL, Repiet
+1703	1	Edge of Seventeen	Stevie Nicks
+1704	5	Enamorado tuyo	El Cuarteto De Nos
+1705	3	End Of The Road	Boyz II Men
+1706	5	Enseñame a Olvidar	Aventura
+1707	2	Eso Y Más	Joan Sebastian
+1708	2	Essence	Tems, Wizkid
+1709	2	Estranghero	Cup of Joe
+1710	3	Everyday Normal Guy 2	Jon Lajoie
+1711	4	Famous Last Words	My Chemical Romance
+1712	4	FANCY	TWICE
+1713	6	Father Time	Kendrick Lamar, Sampha
+1714	5	Fiebre - Prod. King DouDou	Bad Gyal
+1715	3	Fire & Desire	Drake
+1716	5	Flaws And Sins	Juice WRLD
+1717	2	Flor Pálida	Marc Anthony
+1718	2	Follow God	Kanye West
+1719	3	Following the Sun	NEEKA, SUPER-Hi
+1720	2	For You	Liam Payne, Rita Ora
+1721	2	Forget Me	Lewis Capaldi
+1722	4	Forget Me Nots	Patrice Rushen
+1723	5	Freaky Friday	Chris Brown, Lil Dicky
+1724	2	Fresh Eyes	Andy Grammer
+1725	2	Gasoline	Halsey
+1726	4	Get It Together	Black Coffee, Drake, Jorja Smith
+1727	3	Gettin' Jiggy Wit It	Will Smith
+1728	1	Go Crazy	Chris Brown, Young Thug
+1729	2	Good Morning	Kanye West
+1730	2	Green Green Grass	George Ezra
+1731	2	Green River	Creedence Clearwater Revival
+1732	2	Gyal You a Party Animal	Charly Black
+1733	2	Hangover	Flo Rida, Taio Cruz
+1734	5	Happiest Year	Jaymes Young
+1735	4	Harness Your Hopes - B-side	Pavement
+1736	7	Harvey	Her's
+1737	3	HASTA ABAJO	Bryant Myers, KEVIN ROLDAN, Lyanno
+1738	1	Heaven	Niall Horan
+1739	7	Heaven Can Wait	Michael Jackson
+1740	3	Hecha Pa' Mi	Boza
+1741	3	Hell's Comin' with Me	Poor Man's Poison
+1742	2	Hey Lover	The Daughters Of Eve
+1743	4	High Enough	K.Flay
+1744	2	Higher	Tems
+1745	3	Hitam Putih	Fourtwnty
+1746	5	Hits Different	Taylor Swift
+1747	3	Hold Me Closer	Britney Spears, Elton John
+1748	2	Hollywood's Bleeding	Post Malone
+1749	2	hope ur ok	Olivia Rodrigo
+1750	3	House Of The Rising Sun	The Animals
+1751	5	How Do I Live	LeAnn Rimes
+1752	2	How to disappear	Lana Del Rey
+1753	5	Hrs & Hrs	Muni Long
+1754	4	Hurt Me	Juice WRLD
+1755	3	Hysteria	Def Leppard
+1756	3	I Can See Clearly Now	Johnny Nash
+1757	3	I'd Love to Change the World	Ten Years After
+1758	5	I Just Can't Wait to Be King	Jason Weaver, Laura Williams, Rowan Atkinson
+1759	2	I Know What You Did Last Summer	Camila Cabello, Shawn Mendes
+1760	1	I'll Be Missing You	112, Diddy, Faith Evans
+1761	2	I'll Make a Man Out of You	Chorus - Mulan, Disney, Donny Osmond
+1762	4	I Love You Always Forever	Donna Lewis
+1763	3	I'm an Albatraoz	AronChupa, Little Sis Nora
+1764	4	I'm Coming Out	Diana Ross
+1765	2	I'm Shipping Up To Boston	Dropkick Murphys
+1766	5	I Will Survive	Gloria Gaynor
+1767	3	I Won't Give Up	Jason Mraz
+1768	4	III. Urn	Childish Gambino
+1769	2	Ikaw At Ako	TJ Monterde
+1770	3	In The Night	The Weeknd
+1771	3	In This Shirt	The Irrepressibles
+1772	5	Into Your Arms	Ava Max, Witt Lowry
+1773	2	invisible string	Taylor Swift
+1774	5	Irreplaceable	Beyoncé
+1775	5	Is It True	Tame Impala
+1776	1	It's a Long Way to the Top (If You Wanna Rock 'N' Roll)	AC/DC
+1777	2	It's Gonna Be Me	*NSYNC
+1778	2	Jolene	Dolly Parton
+1779	1	Kahani Suno 2.0	Kaifi Khalil
+1780	6	Kaikai Kitan	Eve
+1781	3	Kau Rumahku	raissa anggiani
+1782	3	Kenanglah Aku	NaFF
+1783	4	Kill This Love	BLACKPINK
+1784	2	La Carretera	Prince Royce
+1785	3	La Distancia	Manuel Medrano
+1786	2	La Mesa Del Rincón	Los Tigres Del Norte
+1787	3	Lady Of Namek	Tory Lanez
+1788	3	Le Hace Falta Un Beso	El Chapo De Sinaloa
+1789	4	Learning To Fly	Tom Petty and the Heartbreakers
+1790	3	Left and Right	BTS, Charlie Puth, Jung Kook
+1791	2	Less Than Zero	The Weeknd
+1792	3	LET GO	Central Cee
+1793	4	Life Goes On	Oliver Tree
+1794	3	Life Is Good	Drake, Future
+1795	3	Like A Villain	Bad Omens
+1796	6	Little Girl Gone	CHINCHILLA
+1797	3	Live And Let Die	Guns N' Roses
+1798	2	Living Legend	Lana Del Rey
+1799	1	Llorar	Los Socios Del Ritmo
+1800	4	Lluvia	Eddie Santiago
+1801	5	Loading	Central Cee
+1802	2	Loser	Beck
+1803	4	Love Someone	Lukas Graham
+1804	2	Lust For Life	Lana Del Rey, The Weeknd
+1805	4	Maan Meri Jaan	King
+1806	3	Mad	Ne-Yo
+1807	3	Make You Mine	PUBLIC
+1808	2	Making Love Out of Nothing at All	Air Supply
+1809	5	Malabares	Duelo
+1810	2	Mama Cry	YNW Melly
+1811	2	Manjha	Vishal Mishra
+1812	1	Marca Evidente	Israel & Rodolffo, Jorge & Mateus
+1813	3	Mary	Alex G
+1814	6	Master of Puppets	Metallica
+1815	2	Me and My Kind	Cody Johnson
+1816	2	Meant to Be	Bebe Rexha, Florida Georgia Line
+1817	2	Membasuh	Hindia, Rara Sekar
+1818	5	Menjaga Hati	Yovie & Nuno
+1819	3	Missing You	John Waite
+1820	4	Monster	Bon Iver, JAY-Z, Kanye West
+1821	3	motive	Ariana Grande, Doja Cat
+1822	3	Moves Like Jagger	Christina Aguilera, Maroon 5
+1823	2	My Demons	STARSET
+1824	7	my ex's best friend	blackbear, mgk
+1825	8	My Happy Ending	Avril Lavigne
+1826	4	My Head & My Heart	Ava Max
+1827	4	Nada Valgo Sin Tu Amor	Juanes
+1828	1	New Flame	Chris Brown, Rick Ross, USHER
+1829	2	New Romantics	Taylor Swift
+1830	4	Nightmare	Avenged Sevenfold
+1831	2	No More ?'s	Eazy-E
+1832	10	Nothing's Gonna Change My Love for You	George Benson
+1833	5	Nuvole Bianche	Ludovico Einaudi
+1834	4	O Come to the Altar	Elevation Worship
+1835	3	Ojos Así	Shakira
+1836	2	On My Own	Darci
+1837	3	Only Time	Enya
+1838	5	Otra vez	J Balvin, Zion & Lennox
+1839	4	Party And Bullshit	The Notorious B.I.G.
+1840	2	Payphone	Maroon 5, Wiz Khalifa
+1841	3	Pehla Pyaar	Armaan Malik, Irshad Kamil, Vishal Mishra
+1842	6	Play That Funky Music	Wild Cherry
+1843	4	Poison	Bell Biv DeVoe
+1844	2	Por Fin Te Encontré	Cali Y El Dandee, Juan Magán, Sebastian Yatra
+1845	2	Power	Little Mix
+1846	3	Presiento	Aitana, Morat
+1847	6	Prisión De Amor	Los Tigres Del Norte
+1848	4	Prohibidox	Feid
+1849	2	prom dress	mxmtoon
+1850	2	Que Vuelvas	Carin Leon, Grupo Frontera
+1851	3	Quiéreme Mientras Se Pueda	Manuel Turizo
+1852	2	Radioactive	Imagine Dragons
+1853	2	Rain On Me	Ariana Grande, Lady Gaga
+1854	4	Ready or Not	Fugees, Ms. Lauryn Hill, Pras
+1855	3	Resah Jadi Luka	Daun Jatuh
+1856	2	Rescue	Lauren Daigle
+1857	2	Righteous	Juice WRLD
+1858	5	Roll in Peace	Kodak Black, XXXTENTACION
+1859	2	Runaway Train	Soul Asylum
+1860	3	Saiyyan	Kailash Kher, Naresh Kamath, Paresh Kamath
+1861	4	Say You, Say Me	Lionel Richie
+1862	5	Sea Gets Hotter	Aaron Frazer, Durand Jones, Durand Jones & The Indications
+1863	2	Secuestro De Amor	Los Tucanes De Tijuana
+1864	2	Sentimental	Joan Sebastian
+1865	3	Sex With Me	Rihanna
+1866	5	Sexy Love	Ne-Yo
+1867	5	Shine	Collective Soul
+1868	3	Show Me Love	Robin S
+1869	3	Sientes Lo Que Siento	Virlan Garcia
+1870	8	Sisa Rasa	Mahalini
+1871	3	So High	Doja Cat
+1872	3	Something in Your Mouth	Nickelback
+1873	3	Something to Talk About	Koe Wetzel
+1874	2	Sometimes (Backwood)	Gigi Perez
+1875	5	Soy Peor	Bad Bunny
+1876	2	Starving	Grey, Hailee Steinfeld, Zedd
+1877	2	Stevie Doesn't Wonder	Hotel Ugly
+1878	4	Still Beating	Mac DeMarco
+1879	2	Suga Suga	Baby Bash, Frankie J
+1880	2	Suicidal	Juice WRLD, YNW Melly
+1881	2	Sunsetz	Cigarettes After Sex
+1882	2	Super Freak	Rick James
+1883	5	Swang	Rae Sremmurd
+1884	8	Sweet Life	Frank Ocean
+1885	5	sweetener	Ariana Grande
+1886	4	Take A Slice	Glass Animals
+1887	5	Talk 2 Me	Montell Fish
+1888	1	Talk That Talk	JAY-Z, Rihanna
+1889	3	Te Felicito	Rauw Alejandro, Shakira
+1890	2	Te Metiste	Ariel Camacho y Los Plebes Del Rancho
+1891	3	te quiero tanto	Kevin Kaarl
+1892	2	The A Team	Ed Sheeran
+1893	2	The Boys Are Back In Town	Thin Lizzy
+1894	3	The Devil in I	Slipknot
+1895	3	The Dress	Dijon
+1896	5	The Drug In Me Is You	Falling In Reverse
+1897	1	The Gold	Manchester Orchestra, Phoebe Bridgers
+1898	5	The Other Woman	Lana Del Rey
+1899	7	The Power of Love	Céline Dion
+1900	3	The Red	Chevelle
+1901	2	The Times They Are A-Changin'	Bob Dylan
+1902	3	The Walls	Chase Atlantic
+1903	4	The Worst	Jhené Aiko
+1904	3	Things A Man Oughta Know	Lainey Wilson
+1905	4	This Feeling	Kelsea Ballerini, The Chainsmokers
+1906	6	This Night Has Opened My Eyes	The Smiths
+1907	3	TSU	Drake
+1908	2	Tu	Carin Leon
+1909	1	Tú Foto	Ozuna
+1910	2	Tujhe Bhula Diya	Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak
+1911	6	U Got It Bad	USHER
+1912	4	Un-Break My Heart	Toni Braxton
+1913	2	Una y Otra Vez	Manuel Medrano
+1914	5	Untouchable	YoungBoy Never Broke Again
+1915	3	Velha Infância	Tribalistas
+1916	3	Venom	Eminem
+1917	3	Wait for It	Leslie Odom Jr., Original Broadway Cast of Hamilton
+1918	3	Wake Up in the Sky	Bruno Mars, Gucci Mane, Kodak Black
+1919	4	Watching Him Fade Away	Mac DeMarco
+1920	3	Welcome Home, Son	Radical Face
+1921	4	West End Girls	Pet Shop Boys
+1922	2	What It's Like	Everlast
+1923	1	What My World Spins Around	Jordan Davis
+1924	1	What You Need	The Weeknd
+1925	6	What You Won't Do for Love	Bobby Caldwell
+1926	4	WHATS POPPIN	Jack Harlow
+1927	3	When I Grow Up	The Pussycat Dolls
+1928	2	Where Did You Go?	Jax Jones, MNEK
+1929	2	Wish You Were Here	Incubus
+1930	5	witchblades	Lil Peep, Lil Tracy
+1931	3	worldstar money (interlude)	Joji
+1932	3	Wrong Way	Sublime
+1933	2	¿Y Cómo Es Él?	José Luis Perales
+1934	3	Yo (Excuse Me Miss)	Chris Brown
+1935	6	You Can't Hurry Love	The Supremes
+1936	5	You Don't Own Me	G-Eazy, SAYGRACE
+1937	1	You Make Me Feel...	Cobra Starship, Sabi
+1938	4	ZITTI E BUONI	Måneskin
+1939	2	1, 2 Many	Brooks & Dunn, Luke Combs
+1940	5	13	LANY
+1941	3	1985	Bowling For Soup
+1942	2	7 Days	Craig David
+1943	2	7 Weeks & 3 Days	yungatita
+1944	4	A BOY IS A GUN*	Tyler, The Creator
+1945	3	A Lo Mejor	Banda MS de Sergio Lizárraga
+1946	5	A Pearl	Mitski
+1947	3	Ae Dil Hai Mushkil Title Track	Arijit Singh, Pritam
+1948	3	After LIKE	IVE
+1949	4	Akhir Tak Bahagia	Misellia
+1950	3	Aku Milikmu	Dewa 19
+1951	2	Aku Yang Tersakiti	Judika
+1952	3	Alag Aasmaan	Anuv Jain
+1953	5	All Mine	Kanye West
+1954	2	Alone	Marshmello
+1955	8	Alone Again (Naturally)	Gilbert O'Sullivan
+1956	3	Alone, Pt. II	Alan Walker, Ava Max
+1957	7	Amin Paling Serius	Nadin Amizah, Sal Priadi
+1958	2	Another Life	Motionless In White
+1959	2	Antes	Obie Bermudez
+1960	4	Apple Pie	Travis Scott
+1961	6	Aqua Regia	Sleep Token
+1962	4	Aquí Abajo	Christian Nodal
+1963	3	Astronaut In The Ocean	Masked Wolf
+1964	4	ATWA	System Of A Down
+1965	3	Bachata Rosa	Juan Luis Guerra 4.40
+1966	2	Badfish	Sublime
+1967	4	Bajo El Agua	Manuel Medrano
+1968	3	Bandido	Juhn, Myke Towers
+1969	1	Bandoleros	Don Omar, Tego Calderón
+1970	2	Be Kind	Halsey, Marshmello
+1971	3	Be My Baby	The Ronettes
+1972	5	Beautiful Boy (Darling Boy)	John Lennon
+1973	1	Bella y Sensual	Daddy Yankee, Nicky Jam, Romeo Santos
+1974	4	Binhi	Arthur Nery
+1975	2	Black Creek	Brent Cobb
+1976	2	Black Sheep	Brie Larson, Metric
+1977	2	Bless The Broken Road	Rascal Flatts
+1978	4	Blue Monday	New Order
+1979	1	Blurry	Puddle Of Mudd
+1980	3	Bon Appétit	Katy Perry, Migos
+1981	1	Bongo Bong	Manu Chao
+1982	5	Bottoms Up	Nicki Minaj, Trey Songz
+1983	6	Breakfast At Tiffany's	Deep Blue Something
+1984	6	Brother	Kodaline
+1985	1	Buzzcut Season	Lorde
+1986	4	Bye Bye	Vilma Palma e Vampiros
+1987	3	Cake	Melanie Martinez
+1988	6	Can't Get Enough Of Your Love, Babe	Barry White
+1989	2	Can We Kiss Forever?	Adriana Proenza, Kina
+1990	2	Capital Letters	BloodPop®, Hailee Steinfeld
+1991	5	Carry On	XXXTENTACION
+1992	6	Carrying Your Love With Me	George Strait
+1993	2	Catch & Release	Deepend, Matt Simons
+1994	2	Champagne & Sunshine	PLVTINUM, Tarro
+1995	4	Chandelier	Will Paquin
+1996	3	Check It Out	Paradox, Parmish Verma
+1997	3	Check Yes, Juliet	We The Kings
+1998	1	Chica Paranormal	Paulo Londra
+1999	4	Christmas Tree	V

@@ -1,0 +1,27 @@
+# artista|título|nombre|afinación|notas  (cuerda.traste; + suenan juntas; - silencio; | compás)
+Nirvana|Come As You Are|Riff principal|un tono abajo (D G C F A D)|6.0 6.0 6.1 6.2 5.0 6.2 5.0 6.2 | 6.2 6.1 6.0 5.2 6.0 6.0 5.2 6.0
+Nirvana|Smells Like Teen Spirit|Riff principal||6.1+5.3+4.3 6.1+5.3+4.3 - 5.1+4.3+3.3 5.1+4.3+3.3 - | 6.4+5.6+4.6 6.4+5.6+4.6 - 5.4+4.6+3.6 5.4+4.6+3.6 -
+Nirvana|The Man Who Sold the World|Riff de entrada|medio tono abajo|3.2 3.2 3.2 3.0 | 3.2 3.3 3.2 3.0 3.2
+Deep Purple|Smoke on the Water|Riff principal||4.0+3.0 - 4.3+3.3 - 4.5+3.5 - | 4.0+3.0 - 4.3+3.3 - 4.6+3.6 4.5+3.5 | 4.0+3.0 - 4.3+3.3 - 4.5+3.5 - | 4.3+3.3 - 4.0+3.0
+The White Stripes|Seven Nation Army|Riff principal||5.7 - 5.7 5.10 5.7 5.5 | 5.3 - 5.2 -
+Guns N' Roses|Sweet Child O' Mine|Riff de entrada|medio tono abajo|4.12 2.15 3.14 3.12 1.15 3.14 1.14 3.14 | 4.14 2.15 3.14 3.12 1.15 3.14 1.14 3.14 | 4.17 2.15 3.14 3.12 1.15 3.14 1.14 3.14
+The Beatles|Day Tripper|Riff principal||6.0 - 6.3 6.4 5.2 4.2 4.0 5.2 | 4.4 5.2 4.0 4.2
+Black Sabbath|Iron Man|Riff principal||6.7+5.9 - 5.5+4.7 5.5+4.7 5.7+4.9 5.7+4.9 | 5.10+4.12 5.9+4.11 5.10+4.12 5.9+4.11 5.10+4.12 5.9+4.11 5.5+4.7 5.5+4.7 5.7+4.9 5.7+4.9
+Cream|Sunshine of Your Love|Riff principal||4.12 4.12 4.10 4.12 - 5.12 5.11 5.10 | 6.10 - 6.13 6.10 -
+Metallica|Enter Sandman|Riff de entrada||6.0 5.7 4.5 - 6.6 6.5 5.7
+Metallica|Nothing Else Matters|Arpegio de entrada||6.0 3.0 2.0 1.0 2.0 3.0 | 6.0 3.0 2.0 1.0 2.0 3.0
+AC/DC|Highway to Hell|Riff principal||5.0+4.2+3.2+2.2 5.0+4.2+3.2+2.2 5.0+4.2+3.2+2.2 - | 6.2+4.0+3.2+2.3 6.2+4.0+3.2+2.3 6.3+4.0+3.0+2.3 - | 6.2+4.0+3.2+2.3 6.2+4.0+3.2+2.3 6.3+4.0+3.0+2.3 - | 6.2+4.0+3.2+2.3 5.0+4.2+3.2+2.2
+AC/DC|Thunderstruck|Riff de entrada||2.4 2.0 2.7 2.0 2.4 2.0 2.7 2.0 | 2.5 2.0 2.8 2.0 2.5 2.0 2.8 2.0
+Queen|Another One Bites The Dust|Línea de bajo||6.0 6.0 6.0 - | 6.0 6.0 6.3 6.0 5.0
+Queen|Under Pressure|Línea de bajo||5.5 5.5 5.5 5.5 5.5 5.5 6.5 -
+The Rolling Stones|(I Can't Get No) Satisfaction|Riff principal||5.2 5.2 - 5.2 5.4 5.5 | 5.5 5.5 5.4 5.4 5.2
+Roy Orbison|Oh, Pretty Woman|Riff principal||6.0 6.0 6.4 5.2 4.0 - | 6.0 6.0 6.4 5.2 4.0 4.4 4.2 4.0
+Led Zeppelin|Stairway to Heaven|Arpegio de entrada||4.7 3.5 2.5 1.5 4.6+1.7 2.5 3.5 1.7 | 4.5+1.8 2.5 3.5 1.8 4.4+1.2 2.3 3.2 1.2 | 4.3+1.0 2.1 3.2 2.1 1.0
+Led Zeppelin|Whole Lotta Love|Riff principal||5.2 4.0 5.2 4.0 6.0+5.2+4.2 6.0 6.0 6.0 6.0
+Ozzy Osbourne|Crazy Train|Riff principal||6.2 6.2 5.4 6.2 5.5 6.2 5.4 6.2 | 5.2 5.0 6.4 5.0 5.2 5.0 6.4 6.0
+The Animals|The House of the Rising Sun|Arpegio||5.0 4.2 3.2 2.1 1.0 2.1 | 5.3 4.2 3.0 2.1 1.0 2.1 | 4.0 3.2 2.3 1.2 2.3 3.2 | 4.3 3.2 2.1 1.1 2.1 3.2
+The Police|Message In A Bottle|Riff principal||5.4 4.6 3.8 | 6.5 5.7 4.9 | 6.7 5.9 4.11 | 6.2 5.4 4.6
+Pink Floyd|Money|Línea de bajo||5.2 - 3.4 4.4 5.2 - 6.2 - 5.0 - 5.2 - 5.5 -
+Lynyrd Skynyrd|Sweet Home Alabama|Riff principal||4.0 4.0 2.3 3.2 | 5.3 5.3 2.3 3.0 | 6.3 6.3 4.0 3.0
+Michael Jackson|Billie Jean|Línea de bajo||6.2 5.4 4.2 4.4 4.2 5.4 5.2 5.4
+Survivor|Eye of the Tiger|Riff principal||5.3+4.5 - 5.3+4.5 5.1+4.3 5.3+4.5 - | 5.3+4.5 5.1+4.3 5.3+4.5 - 5.3+4.5 6.3+5.5 6.4+5.6

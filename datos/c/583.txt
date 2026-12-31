@@ -1,0 +1,256 @@
+Naive Orleans	Anberlin	2003	248	154	1	3		x:Cadd9 G Am F C D Cadd9 (G F C)3 F G Am (C Am F G)4 (Am G F)2 (C F)2 D (C F)2 G (C D)2
+Naked	Sports	2015	146	92		3		i:F G Gmaj7 C F C D C F G D C Dm Gmaj7 F G9|n:(C F C D C F G D)2 C
+Naked	James TW	2016	172	117	5	2		v:(Em Am G D)3 (Em Am G)2 D Em Am G C|c:(Em Am G D)2|v:(Em Am G D)3 (Em Am G)2 C Em Am G C|c:(Em Am G D)4
+Name You Beautiful	Helena Josefsson, Per Gessle	2018	235	104		5		i:(A Bm D)3 A Gm Bm D A|v:Bm D A Bm D Em Gm D|c:A Bm D A Gm (Bm D A)2|v:Bm D A Bm D E D|c:A Bm D A Gm Bm D A|n:G Am C G Em Am C G|c:A Bm D A Gm Bm D A Bb Cm Eb Bb Gm Cm Eb Bb|o:Cm Eb Bb Gm (Cm Eb Bb)2
+Nandito	Parokya Ni Edgar	2005	263	165		4		i:E Bm|v:E Bm A Am|c:C#m F#m A Am|n:E Bm|v:E Bm A Am|c:C#m F#m A Am|b:D Am G Gm|c:C#m F#m A Am E Bm A Am|c:C#m F#m A Am|o:E Bm A Am
+Nantettano	Fishmans	1992	279	81	1	3		i:(Cmaj7 Fmaj7)2|v:(Em Fmaj7)2 F/G (Dm C C7)2|c:(Fmaj7 Cmaj7 Fmaj7 Cmaj7 C7)2 Fmaj7 G (Cmaj7 Fmaj7)2|v:(Em Fmaj7)2 F/G (Dm C C7)2|c:(Fmaj7 Cmaj7 Fmaj7 Cmaj7 C7)2 Fmaj7 G Cmaj7 Fmaj7|o:Cmaj7 Fmaj7
+Não me mintas	Rui Veloso	2000	230	82		3		i:Dm A|v:(Dm A)16|c:(Gm Dm)2 Gm F# F Gm F# A|v:(Dm A)4 (Gm Dm)2 Gm F# F Gm F# A|v:(Dm A)4|c:(Gm Dm)2 Gm F# F Gm F# A
+Não Precisa Mudar	Ivete Sangalo, Saulo	2007	230	90	7	7		x:F (Cadd9 Fmaj7 E7)2 (G7 Cadd9 Fmaj7 Cadd9 Fmaj7 Am7 Am6)2 G7 Fmaj7 E7 Am7 D7 Dm7 Em7 Fmaj7 G7 (Fmaj7 C/E Dm7 C/E Fmaj7 C/E A7)2 Gm7 (Fadd9 Bbmaj7 Fadd9 Bbmaj7 Dm7 Dm6 C7)2 Bbmaj7 A7 Dm7 G7 Gm7 Am7 Bbmaj7 C7 (Bbmaj7 F/A Gm7 F/A Bbmaj7 F/A D7)2 G7 Fmaj7 C/E Ab Am7 Bbmaj7 Am7 Ab Am7 Fmaj7 C/E Ab Am7 Bbmaj7 Am7 B E E7 Fmaj7 E7 Am7 D7 Dm7 Em7 Fmaj7 G7 (Fmaj7 C/E Dm7 C/E Fmaj7 C/E A7)4 G7 (Cadd9 Fmaj7)3 Cmaj7
+Napalm Girls	Creeper	2020	214	168		3		v:Dm F Dm Bb (F Dm C Dm)2 (Bb C)2 (Dm F C)2 Bb C Dm Bb C F Dm|c:(F Dm Am C)2|v:(Dm F)2 C (Bb C Dm)2|c:(F Dm Am C)2|b:(G Dm G Dm Bb Am)2 Dm Bb Am Dm G Dm Bb Am C|c:(F Dm Am C)2|o:F Dm Am Dm C F Dm Am C
+Napoleone	Giorgio Poi	2019	213	164		4		v:(D F#m7 G A)2 Gmaj7 F#m7 Bm D Em F#m7 Bm D G Gm|c:D F#m7 Bm D Em F#m7 Bm D G A D|v:F#m7 G A D F#m7 G A Gmaj7 F#m7 Bm D Em F#m7 Bm D G Gm|c:D F#m7 Bm D Em F#m7 Bm D G Gm
+Naranjo en flor	Andrés Calamaro	1999	232	169	5	6		x:E E7 A7 Dsus4 D Am B7 E E7 F#m A B7 Eadd9 Em/G C Dsus4 D Am D7 G B7 E F#7 B7 Em Emmaj7 E7 A Am Em F#7 (B7 Em)2 Emmaj7 E7 A Am D7 G F F/E B7 Em
+Narcolepsy	Ben Folds Five	1999	324	117		7		i:(C Cmaj7 Cadd9 C6 Cadd11 Cmaj7 Cadd11)2 C G (C Cmaj7 Cadd9 C6 Cadd11 Cmaj7 Cadd11)2 C G C/G|v:(C Cmaj7 Cadd9 C6 Cadd11 Cmaj7 Cadd11)2 C G|v:(C Cmaj7 Cadd9 C6 Cadd11 Cmaj7 Cadd11)2 C|c:(G7 G6 G Gadd11 G)2|n:C D Eb E F E Eb D C D Eb E F|b:(Ab Am Bm C)2 Ab C Dm F G C|v:(Cmaj7 Cadd9 C6 Cadd11 Cmaj7 Cadd11 C)2|o:(G G7 G6 G Gadd11)4 G
+Narkkarirakkautta	Klamydia	2009	187	161		3		i:E B C#m A E|v:(B A B E)3 B A B|b:(A B)4|c:(E B C#m A)4 E|s:B E A E B E|v:(B A B E)3 B A B|b:(A B)4
+Nasha	Shevya	2022	265	72		9		i:(Fm9 Bbm9)2 F#m9|v:(Fm9 Bbm9)4 F#m9 (Fm9 Bbm9)2 F#m9|c:(Fm9 Bm9 Gdim7 C7b9 F#m9)2|v:(Fm9 Bbm9)4 F#m9 (Fm9 Bbm9)2 F#m9|c:(Fm9 Bm9 Gdim7 C7b9 F#m9)2|o:(Abmaj9 Fm9 Abmaj9 Fm9 C#maj9)4
+Nashville's Gone Hollywood	Heather Myles	2002	177	143	1	1		i:(G D)2 G (C D)2 C G D G (C D)2 C G|c:(D C G)2 (D G)2 (C D)2 C G|c:(D C G)2 D G C G D G
+Natives	Christy Moore	1994	215	113		2		x:(C G)2 Am Em Am C G Am F G Am G F (G C)2 G Am Em Am C G Am F G Am G F (G C)2 G Am Em Am C G Am F G Am G F (G C)2
+Natural	Anton Ewald	2014	182	127		2		x:(Am F G)16
+Natural High	Janie Fricke, Merle Haggard	1984	186	71	2	3		x:(D G D E Em A D F# G E D A7)3 Bm A G D F# G E D A7 G D
+Naturaleza	Donato Y Estefano	1995	297	154		3		x:C F G Am F G Dm G Em F G
+Navigator	Real Estate	2014	214	123	7	3		x:Em F Cmaj7 (G6 Em F G6 Em F Am)3 (Em Cmaj7 G6)4 Em/F G6 Em/F Am (Em Cmaj7 G6)4 Em/F G6 Em/F (Am G6 Em F G6 Em F)2 Am G6
+Nebel	Betontod	2011	211	200		2		i:Em C G Bm|v:(Em C G Bm)2 Em|c:(C G Bm Em)2 (C G D Em)2 C G Bm|v:(Em C G Bm)2 Em|c:(C G Bm Em C G D Em)2|s:C Bm Em C G D|c:Em C G Bm Em C G D Em
+Need a Bar Sometimes	Clay Walker	2020	164	122		2		i:C D (G C)2 D G C D G|v:C D (G C)3 G|c:(C D G)4 C D Em D C D G|s:(C D G)2|v:(C G)2 (C D G)2|c:(C D G)4 C D Em D C D G|b:(C D G)2|c:(C D G)3 C (G C D Em D C D)2 (G C D)2 G
+Needles	The Pack a.d.	2014	169	51	1	1		x:(G Em)4 (C Am G Em)2 C G Am Em C G Am C (G Em)5 (C Am G Em)2 C G Am Em C G Am C
+Neela Kadukate	Gayya, Raini Charuka	2014	216	90		4		c:(C5 G)2 Abm (Am7 Em)2 F G C5 (Am7 Em)2 F G C C9|v:F F# C9 F Em Am7 F G C5|v:C9 F F# C9 F Em Am7 F G C5|c:G C5 G Abm (Am7 Em)2 F G C5 (Am7 Em)2 F G C
+Negative Girl	Steely Dan	2000	335	101		10		i:Gm9 Ebm9 Fm9 C#m9 G/C E/C D/E G/C E/C F9 Bbmaj7 C/Bb Csus4/F Bbmaj7 C/Bb Am7 Bbm9 Gm9 Cmaj7#5 Abmaj7 Ab6 Fmaj7 G/C E/C D/E G/C E/C F9 Bbmaj7 C/Bb Csus4/F Bbmaj7 C/Bb Am7 Bbm9 Gm7 Cmaj7#5 Abmaj7 Ab6 Fmaj7 Ebmaj7 Gmaj7|c:F# D9 Bm7 Abm7 C9 G7 D/C Ebmaj9 D/C Ebm7|b:G/A D/E Am7 E/A Cmaj7 Am7 C9 Am7 D9 F#m7 Bm7 Gmaj7 G6 Fmaj7 F/C# Gmaj7 Fmaj7 G/C E/C D/E G/C E/C F9 Bbmaj7 C/Bb Csus4/F Bbmaj7 C/Bb Am7 Bbm9 Gm7 Cmaj7#5 Abmaj7 Ab6 Fmaj7 Ebmaj7 Gmaj7|c:F# D9 Bm7 Abm7 C9 G7 D/C Ebmaj9 D/C D9 C#7 D9 F9 Bbmaj7 C/Bb Csus4/F Bbmaj7 C/Bb Am7 Bbm9 Gm7 Gm/F F#m/E Fm/Eb Em/D C#maj7 Fmaj7 Ebmaj7 Gmaj7|c:F# D9 Bm7 Abm7 C9 G7 (D/C Ebmaj9)2 D/C|o:Ebm11
+Neighborhood	Pepper	2019	201	83		4		v:(F Bb C)2 (Am F)2 (Gm C)2|c:(F Bb C Bb F Bb Gm C)2|v:(F Bb C)2 (Am F)2 (Gm C)2|c:(F Bb C Bb F Bb Gm C)2|b:Am Abm Gm Abm Am Abm Gm C C7|c:(F Bb C Bb F Bb Gm C)2|o:(F Bb C Bb F Bb Gm C)2 F
+Neighbors	The Academy Is...	2007	191	78		3		x:(C F)5 G F G (C F)2 G Am (C F)9 Am F G C (Am F)2 (C F)6 C Am
+Nejde Vrátit Čas	Kreyson	2015	350	132		2		i:C G Am F G C G F G|v:(C G Am G)4 F G C G Am (F G)3|c:(Am F G)4|v:(C G Am G)4 (F G)2|c:(Am F G)3 Am C G Am F G C G F|s:G Am G F G|v:C G Am (G C G Am F)2 G F G|c:(Am F G)4|s:Am F G|v:(C G Am G)5 C G Am|o:C G Am F G C G F
+Nel letto di Lucia	Rino Gaetano	1979	283	103		3		i:F|v:(Dm Am Bb F Bb F C F C F)3|c:(Dm Am Bb C F)2|v:(Dm Am Bb F Bb F C F C F)3|c:(Dm Am Bb C F)2|o:(Am Dm Am Bb C F)8
+Nelgid	Vaiko Eplik	2014	225	139		5		v:(A7 F7 A7 F7 C7 F7 C7 F7)3 A7 F7 A7 F#m7|c:Bm7 E7 C#m7 F#m7 Bm7 E7 A7 Am7 A7|v:(F7 A7 F7 C7 F7 C7 F7 A7)2|c:F7 A7 F#m7 Bm7 E7 C#m7 F#m7 Bm7 E7 A7 Am7 A7|v:F7 A7 (F7 C7)6 (F7 A7)2 F#m7 (Bm7 E7 C#m7 F#m7 Bm7 E7 A7)2|o:Am7 A7
+Nemesis	Mono Inc.	2021	239	130	3	2		i:Em|v:(Am Em D Em)2|n:D C D G|c:D Am Em G D Bm Em G D Am Em G D Bm Em|v:(Am Em D Em)2|n:D C D G|c:D Am Em G D Bm Em G D Am Em G D Bm (Em Am Em D)2 Em D C D G|c:D Am Em G D Bm Em G D Am Em G D Bm Em|c:(G D Am Em G D Bm Em)2
+Neon Blue	The Mavericks	1994	237	88		1		i:D A E A|v:D E (D A)4 (D E D A D A)2 (D A)2 D E (D A)2 E A|c:D A E A D A B7 E A D E (D A)2 (E A D A)2 B7 E A D E (D A)2 E A D A E A|o:D A
+Neon Crimson	The Paper Kites	2015	263	96		3		x:D5 B/G (C9 G)2 C9 A5/E C Em G D5 C Em Am B/G C D5 (C Em)2 Am D5 (C Em)3 Am C G D5 C Em Am B/G C D5 (C Em)2 Am C D5 (C Em)3 Am C G D5 C Em Am B/G C D5 (C Em)2 (Am C)2
+Neon Lights	Natasha Bedingfield	2010	224	117		2		x:(G C)3 (G D G C)4 G C G (Em C G D)2 (G C)2 (G D G C)2 G (C G D Em)2 C G D (G C)2 G (D G C)2 (G D Em C)2 (G D G C)4 G D
+Neon Wound	Silversun Pickups	2019	338	145		2		i:(Em C)2 G Em D (Em C)2 G Am (D Em)3|v:(C Em C G Em D Em)2|c:C Em C G Em D (Em C)2 (D Em)2 C Em C G Am (D Em)2|v:(C Em C G Em D Em)2|c:C Em C G Em D (Em C)2 (D Em)2|v:C D Em G C D (G Em)2|b:Am (Em G)2 Am C Em|o:(C D Em G)2 C (D Em)4 D C
+Nervous Kids	Tigers Jaw	2014	175	128		3		i:F#m A E A D|v:(F#m A E A D)4|n:F#m A D|v:F#m A E (D F#m A E A)3 D|c:(F#m A D)4 F#m A E A D|v:F#m A E A D|c:(F#m A D F#m A D F#m A F#m A D)2 (F#m A D)3
+Never	Canova	2020	205	126		3		v:(G A D)7|c:(G A D)2 D7 G A Bm Em A D|v:G D G (Em A)2 A7|c:(G A D)2 D7 G A Bm Em A G F# Bm A G A|o:D F#m G D
+Never Again	Elvis Presley	1976	171	80	4	2		v:D Bm E A G E A A7|v:D (G E A)2 A7|v:D G A G D Em E A A7|v:D Bm E A G E A A7|o:D G E (A D)2 A Bm G D A D G
+Never Again	Agnetha Fältskog, Tomas Ledin	1982	234	166		5		i:C Em F Fm C|v:F G F C Em Am F/G G F Em (Am Dm7)2 G|c:C Em F Fm Am Bb F G|v:C G F C Em Am G F Em (Am Dm7)2 G|c:C Em F Fm Am Bb F G|n:C Em F Fm Am Bb F G A|c:(D F#m G Gm Bm C G A)2 D F#m G Gm D
+Never Be That High	Randy Rogers Band	2008	222	123		2		i:G|v:(F C G)3|c:D C G D Em C G D F G F C|v:(G F C)2 G|c:D C G D Em C G D F G C F C D|b:(G F)2|c:D C G D Em C G D F G|o:(F G)4
+Never Been Wrong	Waxahatchee	2017	192	117		3		x:F C Dm Bb (F Dm C)3 (Bb C)4 (F Dm C)2 (Bb C)8 (F Dm C)3 (Bb C)5
+Never Coming Home	Pat The Bunny	2014	227	81		3		i:(E B A)2|v:(E B A)2 E B C#m (A E B)4 C#m A E B A|c:(E C#m B A)4|v:(E B A)2 E B C#m (A E B)4 C#m A E B A|c:(E C#m B A)4|o:(E C#m A B)4 E
+Never Compare	Savine	2020	267	144		3		x:F#m A C#m Bm D Dm D E A C#m Bm (E D Dm A)2 E D Dm D (A C#m Bm D Dm)2 (A E D Dm)2 Bm G D A Bm G D E (A E D Dm)2 F (A E D Dm)3 A
+Never Destination	Pearl Jam	2020	258	163		2		i:A G|v:(A G)4 (D C9)2 (A G)2 E D (A G)2|v:(A G)4 (D C9)2 (A G)2 E D (A G)2|n:A G D C9 A G E D (A G)2|n:A|n:E A G|v:(A G)4 (D C9)2 (A G)2 E D|n:A G|o:(A G)4 D C9 G C9 D
+Never Didn’t Love You	Bobby Wills	2014	193	108		3		x:(G D A Bm7 G D A)3 Em D G A G Bm7 G D A Bm7 G Bm7 (A G D A Bm7 G D)3 A Em D G A G Bm7 G D A Bm7 G Bm7 A G Bm7 G D A F#m (Bm7 G)2 D (A G Bm7)2 G D A Bm7 G Bm7 A G D A Bm7 G D A
+NEVER EVER ENDER	RADWIMPS	2018	332	135		3		i:E Abm F#|v:(Abm E B)4|n:Abm E B|v:(Abm E B)4|c:(E Abm F#)2 (B E)3 B|n:E Abm F#|v:(Abm E B)4|n:F# E B E F# B E B|v:(E Abm F#)2 (B E)3 B|c:(E Abm F#)2 (B E)3 B|n:E Abm F# B
+Never Get Over You	George Harrison	2002	206	95		8		i:(D Edim7)2|v:D Gmadd9 Gm Gmadd9 D Edim7 D Gmadd9 Gm Gmadd9 D Em7 A7 D Edim7 Bbdim7 Gdim7 D Gm Gm6 (D Edim7)2|v:D Gmadd9 Gm Gmadd9 D Edim7 D Gmadd9 Gm Gmadd9 D Em7 A7 D Edim7 Bbdim7 Gdim7 D Gm Gm6 D|n:F# Bm E D F# B Em Gm6 D Dmaj7/C# D Gmadd9 D Edim7|v:D Gmadd9 Gm Gmadd9 D Em7 A7 D Edim Bbdim Gdim D Gm Gm6 D Edim7 Gdim7 Bbdim7 C#dim7|o:D Gm Gm6 D Edim7 Gdim7 Bbdim7 C#dim7 (D Edim7 Gdim7 Bbdim7)2 D
+Never In A Million Years	Asia	1983	226	128		4		i:(Am G/A F/A Em7)2|v:Am G Dm G/F F G Am G Dm (G/F F)2 G|c:(C G Am F G)2 C G/B Am Dm F|v:Am G Dm G/F F G Am G Dm (G/F F)2 G|c:(C G Am F)2 G C G/B Am Dm F|n:(Am G/A F/A Em7)2|v:Am G Dm G/F F G Am G Dm (G/F F)2 G|c:(C G Am F)2
+Never Knock	Kevin Garrett	2015	276	74		2		v:(G Am Em Am G Am)2 Em (Am G)2 Am Em G|c:D C D G C G D C D G C|v:(G Am Em Am G Am)2 Em (Am G)3|c:D C D G C G D C D G Am|b:G Em G (Am G Em)2 G Am|v:(G Am Em Am G Am)2 Em (Am G)2 Am Em G|c:(D C D G C G D C D G Am)2
+Never Learn Not To Love	The Beach Boys	1970	153	143	5	2		v:E G A E|v:G A E|c:A E G A C F G E D|v:E G A E|c:A E G A C F G E D|o:E
+Never Lonely	Space Mountain	2016	231	156		4		i:(A C#m D Dm)3 (Bm D A)2 F#m Bm D A F#m Bm D E (A C#m D Dm)5 (Bm D A)2 F#m Bm D A F#m Bm D E A G F#m (Bm D Bm D B A G F#m7)2 (Bm D)2 B A G F#m (Bm D)2 B A G F#m7 (Bm D)2 B|o:A G F#m (Bm D)2 B
+Never Loved Before	CHASE WRIGHT	2023	183	120		3		i:A F#m D E A|v:F#m D A E A F#m D E D Bm D Bm7 A|c:F#m D A E A F#m D E A D E|v:A F#m D A E A F#m D E A|c:F#m D A E A F#m D E F#m|c:F A D (A F#m D A E)2 A (F#m D E)2 A
+Never Meant to Be	Tony Rice	2008	247	113	4	3		i:C G (F C)2 G Am Em Am G Am F C G C|v:G (F C)2 G Am Em Am G Am F C G C|c:G (F C)2 G Am Em Am G Am F C G C|n:G (F C)2 G Am Em Am G Am F C G C|v:G (F C)2 G Am Em Am G Am F C G C|c:G (F C)2 G Am Em Am G Am F C G C|n:G (F C)2 G Am Em Am G Am F C G C|v:G (F C)2 G Am Em Am G Am F C G C|c:G (F C)2 G Am Em Am G Am F C G C|n:G (F C)2 G Am Em Am G Am F C G C|v:G (F C)2 G Am Em Am G Am F C G C|c:G (F C)2 G Am Em Am G Am F C G C|o:Am Em Am G Am F C G F C
+Never Said It	Papa Roach	2002	186	161		3		i:(A C#m)2|v:A|c:(C#m A)3 (C#m F#m E A)2 C#m|v:A|c:(C#m A)3 (C#m F#m E A)2 C#m|b:A F#m E C#m|s:(A C#m)2|n:(A C#m)4|c:(A C#m)4 (F#m E A C#m)2 A C#m
+Never Saw A Miracle	Curtis Stigers	1991	222	69		5		i:F#m Dmaj7|v:A Cmaj7 Bm7 E Amaj7 Bm Dmaj7 Cmaj7 F#m7 Cmaj7 E E7|c:D C#m7 A Bm E A D Bm7 E A G F#m7 A Dmaj7|v:C#m7 Cmaj7 Bm7 Amaj7 Bm7 C# Dmaj7 C#m7 Fm7 Cmaj7 E7 E|c:Dmaj7 C#m7 A Bm7 E A E Bm E A G F#m A D G A C#|b:F#m E A Bm A E F#m C# F#m E A Bm A Dm|c:D A Bm7 E A D Bm D A G F#m A D G A G
+Never Say Die / When You're Young	The Bouncing Souls	2010	239	124		1		i:(G C D C)2|v:(G C D)3 C|c:(G C D C)2 G|n:C D C G C D C|v:(G C D)3 C|c:(G C D C)2 G|n:(C D C G)3 C D C|b:(D C)2|c:(G C D C)2 G|i:D C G D C|c:(G D C)4|c:(G D C)4|o:(G D C)4 G
+Never Stops	Lagwagon	2003	214	99		3		c:(A E F#m D E)2 F#m|v:D A E B F#m D A E D E C#m (D E)2|c:(A E F#m D E)2 F#m D A E B F#m D A E D E C#m (D E)2|b:(G E A F#m)3 G E A G D A G E A B D E|v:A F#m D E F#m D A E B F#m D A E D E C#m (D E)2|o:A E F#m D E A
+Never Yours	thủy	2018	173	142		4		i:(F#m Bm D C#7)3|c:(F#m Bm D C#7)2|v:(F#m Bm D C#7)6|c:(F#m Bm D C#7)2|v:(F#m Bm D C#7)6|c:(F#m Bm D C#7)2|o:(F#m Bm D C#7)2 F#m
+New Angel	Saosin	2005	176	120		5		x:Eb Cm Ab Eb Bb Gm Cm (Ab Cm Bb Cm Gm)3 (Ab Bb)2 (Cm Ab Cm Ab Bb)2 (Cm Gm)4 (Cm Ab)2 Fm Cm
+New Bohemia	Transviolet	2015	219	172		2		x:(C#m A E)13
+New Favorite Memory	Brad Paisley	2011	251	124		2		x:(Am D)2 (G C D Em D/F#)2 G (Am D)2 C G Am D (G C D Em D/F#)2 G (Am D)2 C (G Am D)2 (Am D)2 G C D Em D/F# G C D C (G Am D)2 G
+New Illusion	Houndstooth	2013	253	82		2		i:(G Dm)2|v:(G Dm)6|v:(G Dm)6|c:(F Bb G)2 C F G F Bb G|b:(Dm G)5 Dm|v:(G Dm)6|c:(F Bb G)2 C F G F Bb G|o:(Dm G)9
+New Life	Blind Melon	1995	215	121		3		v:(A G)3 (A C)2 (D F A)2 C|c:(G A F G A F D F)3 (G A F)2 G E|v:(A G)3 (A C)2 (D F A)2 C|c:(G A F G A F D F)4|v:(A D F)2 A G E (A D F)4 (A G)2 E
+New Mule Skinner Blues	Bill Monroe & His Blue Grass Boys	1994	149	108	1	1		i:G C G D G|v:(C G)2|n:C G D G|v:(C G)2|n:C G D G|o:(C G)2
+New New York	The Cranberries	2002	249	103		4		x:(Bm B D)8 (Bm D A)9 (Bm B D)6 (Bm D A)6 (Bm B D)4 (Bm D A)8 (D A G)4 (Bm B D A)3 (Bm B D)2 Bm
+New Resolution	Azure Ray	2003	203	90	5	1		x:(C G Am Em)3 (Am Em G C)2 Am Em G
+New Thang	French Montana, Remy Ma	2018	160	176		3		i:(B A)3 B
+New Toy	Lene Lovich	1982	199	142		3		i:G A F G|b:Em|v:(G A F)4 G|c:(Em A D A)4 Em F#m G (A Em A D)2 A G A F G|b:Em|v:(G A F)4 G|c:(Em A D A)4 Em F#m G (A Em A D)2 A A7|o:(G B)4 (Em A D A)4 (Em F#m G A Em A D A)3 Em F#m G A
+New Ways to Fail	Sarah Shook & the Disarmers	2018	247	144		1		i:G D G|v:C G D D7 G C G D G|c:(C D G)2|n:C G D D7 G C G D G|v:C G D D7 G C G D G|c:(C D G)2|n:C G D D7 G C G D G|c:(C D G)2 D G|o:D C G
+New Year's Eve	Derivakat	2022	174	100		3		i:D E F#m7 E|v:A E F#m D E A|v:E F#m D E A|c:(D E F#m)2 D E F#m7 E D E F#m7 D E F#m D E A|v:E F#m D E A|v:E F#m D E A|c:(D E F#m)3 E (D E F#m)3 B|o:D E A
+New York	Swell Maps	1999	199	173	1	3		x:(G D E)8 (C G A)2 Bb B C (G D E)4 (C G A)2 Bb B (C G)3 E D (G C)2 G E D (G D E)4 (C G A)2 Bb B C (G D E)4 (C G A)2 Bb B (C G)3 A G E D A
+New York	U2	2000	328	125	5	2		x:A G Cadd9 (A G A Cadd9 G)2 (A G)2 (Cadd9 G A G)29 (Cadd9 G)2 (A G Cadd9 G)5 A G A
+New York	The Milk Carton Kids	2011	213	108		2		x:(G A D Bm G A D)2 Bm G D Bm G A
+New York	JW Francis	2020	179	180		2		v:(Fmaj7 G)4|v:(Fmaj7 G)4 Fmaj7|v:(G Fmaj7)3 (Dm7 G7)2 (Fmaj7 G)5 Dm7 G7 Dm7 (G Fmaj7)2
+Newton's Cradle	Sean Rowe	2017	252	130		4		i:(Bbmaj7 Fmaj7/A Fmaj7 Fmaj7/A)6|v:(Bbmaj7 Fmaj7/A)4|c:(Bbmaj7 Fmaj7/A)4|n:(Bbmaj7 Fmaj7/A)6|n:(Bbmaj7 Fmaj7/A)4|v:(Bbmaj7 Fmaj7/A)4|c:(Bbmaj7 Fmaj7/A)8|n:(Bbmaj7 Fmaj7/A)13|o:(Bbmaj7 Fmaj7/A)17
+Next Time, This Time	Jim Croce	2014	197	125		4		v:C C/B A Asus4 Dm G7 C C/B Am F E7 Am D7 G7|c:C F C G7 C C7 F D7 F G7 C F C G7 C C7 F C G7 F C|v:C/B A Asus4 Dm G7 C C/B Am F E7 Am D7 G7|c:C F C G7 C C7 F D7 F G7 C F C G7 C C7 F C G7 F C|v:C/B A Asus4 Dm G7 C C/B Am F E7 Am D7 G7|c:C F C G7 C C7 F D7 F G7 C F C G7 (C C7 F C G7 F)2 C
+Ni Con La Vida Te Pago	Vicente Fernández	1993	175	103	5	3		x:(Em Am B7)2 Em Am D7 G Em Am (B7 E F#m B7 E)2 B7 E (Em Am B7)2 E
+Nia	The Panasdalam	2014	230	135		1		x:(G D Em C G D C D)4 G D G (C D G D Em C G D)3 (C D G D G)2 C D
+Nick Cave	Thelma Plum	2019	166	166	4	1		v:(G C)6|c:(Em C G D)4|v:(G C)6|c:(Em C G D)4|o:(G C)2
+Nicotine and Alcohol Saved My Life	Deaf Havana	2009	281	162	7	3		x:Em7 D/A C/G B7 Em7 D/A C/G G Cadd9 Em7 D/A C/G B7 Em7 Cadd9 B7 Em7 C/G B7 Em7 D/A B7 C/G (Em7 D/A C/G B7)3 Em7 D/A C/G Em7 (D/A Em7 C/G)2 Em7 D/A C/G B7 D/A Em7 D/A C/G B7 Em7 D/A C/G Em7 (D/A Em7 C/G)2 D/A Em7 G (D/A Em7 C/G)3
+Nicuzza	Tinturia	1999	168	95		4		v:Dm Gm A7 Dm Dm7 Gm E7 A7 Gm (Dm Gm A7)2 D|c:A A7 D B G Gm D A7 D|b:A A7 D B G Gm D A7 Dm|v:Gm A7 Dm Dm7 Gm E7 A7 Gm (Dm Gm A7)2 D|c:A A7 D B G Gm D A7 D
+Nie zrobisz mi tak	Dawid Kwiatkowski	2021	222	117		3		i:F C Dm Bb|v:(F C Dm Bb)2|c:(F C Dm Bb)2|v:(F C Dm Bb)2|c:(F C Dm Bb)2|b:F C Dm Bb|o:F C Dm Bb
+Niederbayern	Da Huawa, da Meier und I	2012	284	129		1		x:(G C D)6 (C G D C D G D)2 C G D (C D G)7 C (D C G D C D G)3 (C D G)6 C (D C G D C D G)3 (C D G)2 D C G D (C D G)2
+Niemals	Die Nerven	2018	253	183		3		i:C|v:(Am G C)2 Bb A Bb C|c:(Am Em G)2 Am|v:(C Am G)2 C Bb A Bb C|c:(Am Em G)2 Am|b:(C Am)2 F Am Cm Am|c:E (G Am Em)3 G Am
+Niemand	OOMPH!	2001	259	113	4	2		x:F Dm (Am G)2 F G Am G F (G Dm C Am)2 (G F Dm Am)5 (G Am G F)2 (G Dm C Am)2 (G F Dm Am)4 (G Dm C Am)2 (G F Dm Am)3 G (F Dm)2 (Am G F Dm)3 Am
+Niet Als Jouw	De Jeugd Van Tegenwoordig	2008	355	124		2		v:(Am G F)8|c:(Am G F)4|v:(Am G F)8|c:(Am G F)4|v:(Am G F)8|c:(Am G F)4
+Night After Night	Rare Americans	2018	104	162	5	4		v:(A5 D5 A5 E5)8|c:(D A E A)4 (D5 E5 A5)2 F#5 F5|v:(A5 D5 A5 E5)8|c:(D A E A)4 D5 E5 A5 D5 E5|o:(F#5 D5 A5 E5)6 F#5 F5
+Night Falls	Sam Riggs	2021	217	152		2		i:Am F C G|v:(Am F C G)3|c:(Am F C G)3|v:(Am F C G)2|c:(Am F C G)3|b:Am F C G|c:(Am F C G)3|o:Am F
+Night Is the Notion	Dax Riggs	2007	159	124	6	2		x:(G A B C D E D C G A)3
+Night Like This	daydream Masi	2021	183	150	6	3		i:(Bm G D)4 A|c:(Bm G D A Bm G D)2|c:(Bm G D A Bm G D)2|v:(Bm G D)2|b:(Bm G D)2|c:(Bm G D A Bm G D)2 (Bm G D)2 A|c:(Bm G D A Bm G D)2|o:(Bm G D)2
+Night Scented Stock	Kate Bush	1980	52	79		6		x:E/F# F# E/F# Ebm F# (E Eb)2 E F# F#9 E Eb E Abm Eb C#m Eb Abm F#7 (B F#)6 B
+Nightclub Jitters	The Replacements	1987	166	115		2		x:(G Fmaj7 G Fmaj7 Dm7)3 G Dm7 Am7 Dm7 (C Fmaj7)3 C Dm7 G
+Nightmare	Tuesday Knight	2016	161	100	2	3		i:(Am F Em G)2|v:(Am G/A D/A)2 F Em F G|c:(Am F C G)2 Am F Em G|v:(Am G/A D/A)2 F Em F G|c:(Am F C G)2 F|n:(Am F Em G)2|v:(Am G/A D/A)2 F Em F G|c:(Am F C G)2 F Am
+Nights	Totally Mild	2015	228	167		2		x:(Bm Em A)3 Bm E A E (Bm Em A)2 Bm E A (Em Bm E)2 Em (Bm Em A)3 Bm E A E (Bm E Em)4 Bm
+Nights Are Forever Without You	Dan Seals	2009	206	81		3		i:E Am|v:(E Am/C F#m B)2 (E F#m E/Ab A)2 B|c:(E B A B E B A)2 E B A|n:E Am/C|v:(E Am/C F#m B)2 (E F#m E/Ab A)2 B|c:(E B A)5
+Nihilist	MUNA	2020	205	78		3		v:(Dm C Bb)4 C Bb|c:(F Bb)2 Dm C Bb Gm|v:(Dm C Bb)4 (C Bb)2|c:(F Bb)2 Dm C Bb Gm Bb|c:(Dm C Bb)4|c:(Dm C Bb)4
+Nikes (Alt)	Jeff Rosenstock	2020	111	170		5		i:B (E B Ebm)2 Abm F# E|v:(B E)4 C#m A (B E)6 C#m A B|c:(Ebm C#m)2 B E B D A|v:(B E)4 C#m A (B E)6 C#m A B|c:(Ebm C#m)4 F# (E B)4 E|s:B E Ebm C#m
+Nilanjana I Se Pratham Prem	Nachiketa Chakraborty	2004	335	100		2		i:(Am G C)2 Am Dm C (E7 Am G F)2 G Am|v:(C Am)2 Dm G F (Am G F E7)3 Am G F G Am|v:(C Am)2 Dm G F (Am G F E7)3 Am G F G Am
+Nimm's leicht	Die Orsons	2019	240	160		4		x:(Bm F# Em F#)39
+Nindiya	Arijit Singh	2016	177	82	4	6		x:E Abm Cmaj7#5 F#dim D7 (G C)2 Am B7 Cmaj7 E/Ab Cmaj7 E/B Ab F#m7 Ab Cdim/F# F#m6 F# B7 E Abm Cmaj7#5 F#dim D7 (G C)2 Am B7 Cmaj7 E/Ab Cmaj7 E/B E Abm Cmaj7#5 F#dim D7 (G C)2 Am B7 Cmaj7 E/Ab Cmaj7 E/B
+Nineteen	The Moving Stills	2018	176	119		5		v:(C# F#)2 Ab (C# F#)2|c:(C# F#)4|v:C# F# Ab|v:C# F# Ab (C# F#)2|c:(C# F#)4|b:(Ab F#)2 C# F# C# Bbm C#|c:(F# C#)4
+Nirvana	Adam Lambert	2012	263	160	4	2		x:(Em G D Em G D Em G D C G D)2 C G (D Em G Cadd9)4 (D Em G D Em G D Em G D C G)2 D C G D Bm C Em G Bm Em C D (Em G Cmaj7 Dsus4)2 (Em G Cadd9 D)2 Em G C
+Nisi Bio Tu - Outro	Senidah	2019	260	105		3		i:Em D C Bm|v:(Em D C Bm)4|n:(Em D C Bm)2|c:(Em D C Bm)2 (Am G Em D)2|n:(Am G Em D)2|n:Em D C Bm|v:(Em D C Bm)4|n:(Em D C Bm)2|c:(Em D C Bm)2 (Am G Em D)2|n:(Am G Em D)2|o:(Am G Em D)2
+Nite And Fog	Mercury Rev	2001	238	95	4	3		x:Fmaj7 Bb/D (Am Fmaj7 C)10 Bb C Bb/D F Eb Bb F Am Fmaj7 C Am F (C Am Fmaj7)8 C Bb C Bb/D F Eb Bb F (Am Fmaj7 C)10 Bb C Bb/D F Eb Bb F (Am Fmaj7 C F C)3 Am Fmaj7 C
+No Capes	Waterparks	2016	225	165		2		i:(D A D A Bm)2 G|v:(D A Bm G)3|c:(D A Bm G)2|n:(D A)2 Bm|v:(D A Bm G)3|c:(D A Bm G)2|b:D A Bm G D A Bm D|v:(A Bm G D)2 A D A Bm
+No Choice	Ingrid Andress	2022	233	72		5		i:F Bb|v:(F Bb)2 (Gm Csus4)2|c:(Bb F Dm Csus4)2 Gm Bb F Bb|v:(F Bb)2 (Gm Csus4)2|c:(Bb F Dm Csus4)2 Gm Bb F|b:Bb (F Dm Csus4)2|n:Bb F Dm Csus4|c:(Bb F Dm Csus4)2 Gm (Bb F)3
+No Devil	San Fermin	2015	238	144		6		v:(B C#m Abm E6)2|n:B C#m Abm E6|v:(B C#m Abm E6)4|c:(B C#m Abm E6)2|n:B C#m Abm E6|v:(B C#m Abm E6)3 B C# Ab (E6 B C#m Abm)2 E6|c:(B C#m Abm E6)2|b:(B C#m Abm E6)6 B C#m Abm|c:(B C#m Abm E6)2 B C#m Abm E B C#m Abm E6|o:(B C#m Abm E6)3
+No Difference	Hand Habits	2021	171	132		3		v:Em F C Am G F|c:(G C F)2 (Em F)2|v:Em F C Am G F|c:(G C F)2|b:Em F C G F|v:Em F C Am G F|c:(G C F)2|o:Fmaj7
+No Easy Road	Wishbone Ash	1972	217	129	5	2		v:B A E G D E|v:B A E G D E|c:(G D E)2 B A E|n:B A E G D E|v:B A E G D E|v:B A E G D E|c:(G D E)2 B A E|c:(G D E)2 B A E
+No Easy Way Down	Carole King	1970	274	94		7		x:(G Bm7 Cmaj7 Am7/D D11)2 G Bm7 Cmaj7 Am7/D (Gmaj9 Cmaj9)2 G Bm7 Cmaj7 Bm7 Am7 Am7/D D7 G Bm7 Cmaj7 Bm7 E7 (G F Am7/D)5 Am7 Am7/D D7 G Bm7 Cmaj7 Bm7 E Emaj7 D11 D A C E G Cmaj9 C E G B D Fmaj9 F A (C E G)2 B Amaj7 A C# E Ab Emaj7 E Ab B Eb
+No existen límites	Armando Manzanero, Lydia	2000	155	140	6	2		x:(G Em)2 C Am Bm Em C D (G Em)2 C Am D Bm (C D)2 D7 G
+No Gag Reflex	Scuzz Twittly	2015	160	170	5	1		i:A|v:A7 D A E A|c:(D A D E)2|v:A A7 D A E A|c:(D A D E)2|v:A A7 D A E A|c:(D A D E)2 D A|o:D E A
+No Good Trying	Syd Barrett	2016	202	90	2	2		x:(G G7)4 D A D G Bb C D E D A
+No Hablo Inglés	Bowling For Soup	2009	210	136		3		x:(A F#m E D)3 A (E D A F#m)4 E D G (D A)2 G D E (A F#m E D)9 G (A D)2 G D E (A F#m E D)6
+NO HOTEL	Lykke Li	2022	147	130		5		v:Bb Gm Eb Bb|v:Gm Eb Bb Gm Eb F|c:Cm Gm Eb (Cm Gm)2 Eb Cm Bb|v:Gm Eb F Bb Gm Eb F|c:Cm Gm Eb (Cm Gm)2 Eb Cm Bb
+No Hurry	Terra Lightfoot	2016	212	200	4	3		i:(C Am F)2 C|v:(Am F C)4|c:F Em D G (C Am G F)3 (C Am F)2 C|v:(Am F C)4 F Em D G (C Am G F)3 (C Am F)2 C|n:Am F C|c:F Em D G (C Am G F)3 C (G F C Am F C Am)2 (F C Am)2 F C
+No Juegues Con Mi Amor	Los Chichos	2014	177	151		2		x:(E F)3 G F (E F G)2 F G F E
+No Llores Amigo	Yndio	2005	187	92		4		x:C F Fm C G C Cm Fm Bb Eb (Ab G)2 C Dm G C
+No Me Alcanza	Dulce y Agraz, Francisco Victoria	2019	207	74	1	1		x:(C Em Dm Em)3 (Dm Em C Em Dm Em)3 (C Em Dm Em)2 (Dm Em C Em Dm Em)5
+No Me Amenaces - La Comadrita	Hazel	2011	241	145		3		x:E B G D A E (C G)3 (C F)2 (C G F)2 C
+No me dejes no mi amor	Sandro	1971	256	79	7	4		x:(Em D)2 (Am Em)2 C B7 Em Am B7 (Em D)2 (Am Em)2 C B7 Em Am B7 (Em D)2 (Am Em)2 G C B7 Em Am (B7 E)2 (Abm C#m Abm C#m A F#7 B7 E)2 (Abm C#m)2 A F#7 B7 (Am B7 Em)3 (E Abm C#m Abm C#m A F#7 B7)2
+No Me Digas Que No	Los Malditos Subercaseaux	2020	195	153		4		i:(D F#m)4|c:(Em F#m F# Bm)4|n:(Em F#m F# Bm)2|v:(D F#m)3 D|c:(Em F#m F# Bm)4|b:Em F#m Bb Bm Em F#m F# Bm|o:(Em F#m F# Bm)4 Em F#m Bb Bm
+No Me Lastimes	Marcela Morelo	1997	227	102		3		x:Dm Gm C F A Gm Dm Bb A A7 Dm Bb C F A Dm
+No Medicine Like the Blues	Buck69	2013	531	123		4		i:(Dm Gm7 Dm Bb7 A7 Dm Bb7 Dm7 A7)2|v:Dm Gm Dm Bb7 A7 Dm Bb7 Dm A7|v:Dm Gm Dm Bb7 A7 Dm Bb7 Dm A7 Dm Gm Dm Bb7 A7 Dm7 Bb7 Dm7 A7|v:Dm Gm Dm Bb7 A7 Dm Bb7 Dm (A7 Dm7 Gm7 Dm7 Bb7 A7 Dm7 Bb7 Dm7)5 A7|v:Dm7 Gm7 Dm7 Bb7 A7
+No Messiah	Skinny Living	2019	185	72		3		i:G Am Bm Em C|v:(G Am Bm Em C)4|c:Am D G D/F# Em Am D G D/F# E Am Bm C G Am Bm Em C|v:(G Am Bm Em C)4|c:Am D G D/F# Em Am D G D/F# E Am Bm C G|b:D Em Am G Am Bm C D|c:Am D G D/F# Em Am D G D/F# E Am Bm C G
+No More Auction Block	Bob Dylan	1991	182	126	5	4		x:Csus4 C/E G/D F G C Csus4 C Am G G6 G7 C F C C/B Am F C/E G/D C F C Am G G6 G7 C F C Am F C/E G/D C/E F C F C/E G/D C F C Am G G6 G7 C F C Am F C/E G/D C/E F C F C/E G/D C F C Am G G6 G7 C F C Am F C/E G/D C/E F C F C/E G/D C F C Am G G6 G7 C F C Am F C/E G/D C/E F C
+No More Room	The Scarring Party	2008	93	202		3		v:(Dm Bb Dm A)2 (Gm A Dm A)2 Dm Bb Dm A Gm Dm A Dm|c:Bb Dm A Gm Dm A Dm|v:Bb Dm A Dm Bb (Dm A Gm A)2 Dm A|c:(Dm Bb Dm A Gm Dm A)2 Dm
+No More Worlds to Conquer	Robin Trower	2022	235	137	7	2		i:D F D|v:(C G Dm)3 F C D|v:(C G Dm)3 F C D|c:(G F Dm)3 D C F D|n:C G Dm F C Dm|v:(C G Dm)3 F C D|c:(G F Dm)3 D C F D (C G Dm F C Dm)2 F C D
+No Need For Eyes	The Growlers	2013	227	181		4		i:(C#m Ab)2|v:(C#m Ab)4|v:(C#m Ab)4|c:(C#m E)2 C#m|v:(Ab C#m)3 Ab|c:(C#m E)3 Ab C#m|n:Ab|v:(C#m Ab)4|c:(C#m E)2 C#m Ab|v:(C#m Ab)4|c:(C#m E)2 C#m|c:(E C#m)2 E Ab C#m|o:(Ab C#m)4
+No One Has the Answers	Holly Macve	2017	209	151	3	2		i:G G7 C C7 G D G|v:G7 C C7 G D G|v:G7 C C7 G D G G/B Am Em Am G D Am|c:Em Am G D G|b:G7 C C7 G D G|v:G7 C C7 G D G G/B (Am Em Am G D)2 (Am G D)3 G C G
+No One's Gonna Love You Like Me	Mary McBride	2006	186	89		3		c:G G7 Dm G|v:C B7 C F G C B7 C A7 D7 G7 C|n:B7 C|v:F G C B7 C A7 D7 G7 C|c:A D7 G7 E A7 D7 G7 Dm G|v:C B7 C A7 D7 G7 C|n:B7 C F G C B7 C A7 D7 G7 C|c:A D7 G7 E A7 D7 G7 Dm G|v:C B7 (C A7 D7 G7)2 C|o:F C
+No One's Gonna Sleep Tonight	Westlife	2010	235	122	1	3		x:(A Bm G D)3 (F#m E A D)2 A E F#m D A E Bm D A E Fm D A E Bm D A E F#m (D A Bm G)2 (D F#m E A)2 D A E F#m D A E Bm D A E Fm D A E Bm D (Bm E F#m E)2 A E F#m D A E Bm D A E Fm D A E Bm D A
+No One Saving Me	Ewan Mainwood	2022	205	160		3		i:F Am C|v:(F Am C)4 (F G C/E)2 F|c:(G C/E F)2|v:(Am C F)2 (G C/E F)2|c:(G C/E F)2|b:(G C/E F)2|c:G C G/B Am (F G C/E)3 F|o:G C/E F
+No puedo estar sin ti	Sangre Azul	1989	297	127		4		i:C#m B A|v:C#m B Abm A Abm C#m B Abm (A E F#m E)2 A|c:(D A Bm Em A)2|v:(C#m B Abm A)2 Abm F#m E A E F#m E A B A|c:(D A Bm Em A)2|b:Abm A F#m B A B|s:C#m A B A|c:(D A Bm Em A)2
+No Puedo Quitar Mis Ojos De Ti	Matt Monro	1970	217	134		3		x:C Em C7 F Fm C A7 Dm G7 C (Dm G)3 C C7 F G Em A7 Dm G C C7 F G Em A7 Dm F G
+No Quiero Cambiar	Eskorbuto	2009	193	161		2		x:(F G A)5
+No Rasta	Starfish	2016	212	94		4		i:G C# Ebm B|c:G C# Ebm (B G C#)2 Ebm B G C# Ebm B|v:(G C# Ebm B)4 C# B C#|c:G C# Ebm (B G C#)2 Ebm B G C# Ebm B|v:(G C# Ebm B)5 C# B C#|c:G C# Ebm (B G C#)2 Ebm B G C# Ebm B|s:G C# Ebm B|c:G C# Ebm (B G C#)2 (Ebm B G C#)3 Ebm B G7
+No Rolling Back	Jay Farrar	2012	193	129		2		x:(D Bm G E)2
+No Roots	Faithless	2004	324	90	1	2		i:Am Asus2|v:(Am Asus2)4|n:Am Asus2|c:(C D G Am)8 Asus2 C D G Am|b:(Asus2 C Cmaj7 Am)4 Asus2|v:(Am C)12|o:(Am C)2
+No Saving Me	Walls of Jericho	2006	248	112		2		x:(Am G Em F)7
+No Se Detiene	Memphis La Blusera	2008	336	132		1		x:(D A E D A E A D A)2 (E D A E A D A)2 (D A E)2 A (D A E)2
+No se Puede Morir por Dentro	Wilkins	2003	236	144		3		x:G C F#m B7 G F#m F#m7 C D D7 (G C D)2 (Bm Em C D)2 (G C D)2 (Bm Em C D)2 G C D G C F#m B7 G F#m F#m7 C D D7 (G C D)2 (Bm Em C D)2 (G C D)2 (Bm Em C D)2 (G C D)2 (Bm Em C D)2 (G C D)2 (Bm Em C D)2 G C D G
+No Smoke	Queensberry	2009	201	136		3		x:(C#5 A5 Ab5)2 C# (A5 Ab5 C5 C#5)2 A5 Ab5
+No Soy Digno De Ti	Gianni Morandi	2015	191	88		2		x:(G Em Am D7 G B Em Am D7)2 G (Em D7)2 G Em Am D7 G B Em Am D7 G (Em D7)2 G Em Am D7 G B (Em Am D7 G)2
+No Stage	Momma	2022	259	120		4		i:G D F|v:(G D F)7 G (C Bb Eb)2 F G|c:(D F G)8 D|v:(G D F)7 G (C Bb Eb)2 F G|c:(D F G)8 D|b:G (C Bb Eb)4 F G|o:(D F G)4 D F
+No Surprises	Chloe Feoranzo, Scott Bradlee's Postmodern Jukebox	2017	212	90		3		v:D Gmaj7 G Em A7 D Gm A D Gmaj7 Em7 A7 D Gm A D Gmaj7|c:Em A Em A7 A Em7 A D G Gm D Gm A7|b:Dmaj7 F#m Gmaj7|c:Em7 (A Em)2 Gm A (D Em)3 D Dmaj7
+No Surprize	Aerosmith	1979	266	139		3		x:Dm (B E)3 (A B)2 (E B E A B A B Dm B Dm)2 (B Dm)2
+No Te Duele Nada	La Leyenda	2009	186	167		2		x:C7 F (C G7)5 (C C7 F C G7)3 (C G7)2 (C C7 F C G7)2 C G7 C
+No Telling	David Jennings, James Wilson	2022	409	140		8		i:Ebm7 Badd9 F# F#sus4 F# Ebm7 Badd9 F#|v:Ebm7 Badd9 F# Ebm7 Ebm9 (Badd9 F# Ebm7)2 C#add9/F F# Badd9 F# F#sus4 F#|v:Ebm7 Badd9 F# F#sus4 F# Emaj7 C# Eb Emaj7 F# F#sus4 F#|c:C# B F# Bb Ebm7 C#7 Abm7 C#7 F# F#sus4 F#|o:Ab7/C Ab7 C#7 B/Eb C#7/F F#7
+No Voy a Mirar Atrás	Edgar Lira	1997	241	115		1		x:(G Em)3 C D Em C D (G Em)2 (C D Em C D G)2 D Em C (G Em)2 (C D Em C D G)2 (D Em C G)3
+No Voy a Morir por Tu Amor	Tatuaje Vivo	2014	195	152		2		x:(G Bm C D)2 (G C D Bm Em C D)3 G
+No Woman, No Cry	[spunge]	2006	266	172		2		x:(D A Bm G)4 A (D A Bm G)4 A (D A Bm G)4 A (D A Bm G)4 A D G A (D A Bm G)6 A D G A (D A Bm G)7 D A Bm
+Nobody Else	Take That	1995	349	82		7		i:(Eb C#)2 (Eb Ab)3|v:Abm Bbm Ab Cm Bbm Cm Fm Bbm Ab Bbm Cm Fm C# Bbm Cm Eb Fm Cm|c:Ab Eb Cm Fm Ab Eb Ab Fm Eb Cm C Am Ab Bb (C# Ab)3|v:Abm (Bbm Ab Bbm Cm Fm)2 Bbm Ab Eb Fm Eb|c:Ab Eb Cm Fm Ab Eb Ab Fm Eb Cm C Fm Abm Am E Ab Bb C# Ab C#|b:Cm Fm Ab C# Ab Cm Fm Cm|c:Bb F Dm Gm Bb F C Bb Gm F Cm Dm D Gm D F#m Bb C Eb Bb Gm Cm Bb F Dm Cm Bb F Eb Bb Gm Dm Cm D Gm F# Bb C Eb Bb Fm F# Ebm F# Ab Bb
+Nobody Knows The Trouble I've Seen	Louis Armstrong	1995	294	129		5		c:E Amaj7 E C#m E Amaj7 F#m B E Amaj7 E Abm C#m F#m B E|v:(C#m Abm)2 C#m F#m B E E7 A Am E B7 E|c:Amaj7 E C#m E Amaj7 F#m B E Amaj7 E Abm C#m F#m B E|v:(C#m Abm)2 C#m F#m B E E7 A Am E B7 E|c:Amaj7 E C#m E Amaj7 F#m B E Amaj7 E Abm C#m Amaj7 B E|o:F#m B Esus4 E
+Nobody Like You	Red Rocks Worship	2017	443	120		5		i:(C#add9 Ab Ebsus4)2|v:(C#add9 Ab Ebsus4)4|c:Ab Fm7 (C#add9 Ab)2 Ebsus4 C#add9 Ab Ebsus4|v:(C#add9 Ab Ebsus4)4|c:Ab Fm7 C#add9 Ebsus4 Fm7 C#add9 Ab|b:(Ebsus4 Fm7 C#add9 Ab)3 Ebsus4 Fm7 C#add9|b:(Ebsus4 Fm7 C#add9 Ab)3 Ebsus4 Fm7 C#add9|c:Ab Fm7 C#add9|c:Ab Fm7 C#add9|n:(Ab Fm7 C#add9)2 Ab|b:(Ebsus4 Fm7 C#add9 Ab)3 Ebsus4 Fm7 C#add9|c:Ab Fm7 C#add9|c:Ab Fm7 C#add9|o:Ab Fm7 C#add9 Ab
+Nobody Loves Me	ELIO, Winona Oak	2021	151	170		4		i:Fsus2 Am Gsus4 G|v:(Fsus2 Am Gsus4 C)2 Dm Fsus2 C Gsus4|c:Fsus2 Gsus4 G Fsus2 Gsus4|v:(C Fsus2 Am Gsus4)2 Dm Fsus2 C Gsus4|c:(Fsus2 Gsus4 G)2 (Fsus2 Gsus4)2 G
+Nobody Moves	Brand New	2016	417	150		6		i:Em Em6 Em7 Em (Em7 Em6)2 Em Em6 Em E5 (Em Em6)2 Em7 Em (Em7 Em6)2 Em Em6 Em E5 Em Em6|c:F#m7 Eadd11 E6 Dadd9 D C#m|c:F#m7 Eadd11 E6 Dadd9 D C#m F#m7 Eadd11 E6 C#m B A E F#m|c:(A5 E5)2 Am C F E7 Am G F E7|v:F#5 E5 A5 F#5|c:F#m7 Eadd11 E6|c:(A5 E5)4|n:(Am Em)6|c:(A5 E5)4|n:Am Em
+Nobody's Child	Electric Light Orchestra	1974	237	81		6		x:Ebdim Gdim (Bbm Ebdim Bbm F#m C#)2 (Bbm Ebm F Bbm Ebdim Bbm Ebdim Bbm F#m C#)3 Bbm Ebm F Dm Gdim (F Dm Gm A Dm Gdim Dm Gdim Dm Bbm)2 F Dm Gm A Dm Gdim F Dm Gm A
+Nobody's Fault But Mine	Beth Rowley	2008	230	180	7	3		x:E G (Am A)2 Am C E G Am G D F E Dm (E Am)3 C E Am G D F (Am E)2 Em (Am E)2 G Am C E G Am G C F (Am E)3 Dm Am E Am G Am F (Am E)2 Am D F Am E Am G D F Am E G C Am A
+Nobody's Here Anymore	John Fogerty	2004	243	146		2		i:Em D C Em C D|v:(Em D C Am G Em D)2|c:G C (G D)2 (Em C)2 D|v:(Em D C Am G Em D)2|c:G C (G D)2 (Em C)2 D Em D C Am G (Em D)2 C Em C D|v:(Em D C Am G Em D)2|c:(G C G D G D Em C)2 (Em C D)2 (Em D C Em C D)3 Em D C Em
+Nobody's Side	Chess In Concert	2009	226	141		4		i:B E|v:B F#m C#m A B F# F#m A C#m|c:A E|v:B F#m C#m B A F#m A B C#m|c:(A E B Abm A E B)2|v:A F#m C#m B F#m A B C#m E C#m B C#m A|c:E B Abm (A E B)2 Abm A E (Bm F#)2 C#m Abm Ab7 E Ab7 A E B Abm (E A E B A E B)3 Abm E A E B
+Nocturne	Celtic Woman	2016	214	98		1		v:(Am Em Am Em Dm Em Dm Em)2 Am|c:(Em Am Dm E)2 Dm|v:(Am Em Am Em Dm Em Dm Em)2 Am|c:Em Am Dm E Em Am Dm Em E Am|o:Em Am (Em Dm)2 Am
+Noia mortale	Colapesce, Dimartino	2020	226	93		5		i:(A Bm7 D7)2 A|v:(Bm D Bm A)2|c:Eadd11 F#m D A Eadd11 F#m D7 D E F#m D7 E A D7 C#m7 F#m Dadd9 E F#m A Bm7 D7 Bm7 A|v:Bm D Bm A|c:Eadd11 F#m D A Eadd11 F#m D7 D E F#m D7 E A D7 C#m7 F#m Dadd9 E F#m D E F#m D7 E A D7 C#m7 F#m Dadd9 E A Bm7 D7 Bm7 A|b:E F#m D E Fm D E F#m D E A D C#m7 F#m D E F#m|o:D E F#m D7 E A D7 C#m7 F#m Dadd9 E (A Bm7 D7 Bm7)2 A
+Noite Dos Mascarados	Chico Buarque	1970	176	98		7		x:Bb D7 Am7 D7 Gm7 Gm/F Gm/E A7 Dm Dm/C Bm7 E7 Cm7 F7 Bb D7 Am7 D7 Gm7 Gm/F Gm/E A7 Dm Dm/C Bm7 E7 (Cm7 F7 Bb D7 Dm7 G7 Cm Ebm F/A Bbm C)2 Cm7 F7 Bb D7 Am7 D7 Gm7 Gm/F Gm/E A7 Dm/C Bm7 E7 Cm7 F7 Bb D7 Am7 D7 G7 C7 F7 Bb G7 C7 F7 D7 G7 C7 F7 Bb
+Nomads Revolt	Mischief Brew	2005	244	78		3		x:D F# Bm (G A D Bm A D Bm A G Bm A)2 G A (D F# Bm G)3 (A D Bm A D Bm A G Bm A G)2 A (D F# Bm G)3 (A G Bm)4 A F# Bm G (A D Bm A G Bm A G A D Bm)2 A D (Bm A G)2 A (D F# Bm G)2 D
+Nombre sobre todo	Adoración La IBI, Gracia Soberana Música	2014	356	132		2		x:(D A Bm G)2 (Bm G D A)2 (D G Bm A)4 (G D Bm A)2 (D A Bm G)2 (Bm G D A)2 (D G Bm A)4 (G D Bm A)2 (D A Bm G)2 (Bm G D A)2 (D G Bm A)4 (G D Bm A)2
+Non é facile	Baciamolemani, La Pegatina	2013	175	154		2		v:(G D Em Am D Am D)2|c:(G C D)3 G|v:D Em (Am D)2 G D Em (Am D)2|c:(G C D)6 G|n:C D|b:(Am Em)2 Am A D|c:(G C D)6 G|n:C D
+Non Servium	Non Servium	1999	161	81	5	2		x:(A C G)3 (A F G)2 A
+Non ti conosco	Venerus	2018	198	80		1		i:C G Fmaj7 C G|c:Fmaj7 C G Fmaj7|v:(C G Fmaj7)2 C G|c:Fmaj7 C G Fmaj7|v:(C G Fmaj7)2|o:(C G Fmaj7)6
+Non voglio perderti	Gianluca Capozzi	1998	254	150		7		i:(F C Dm7)2 Cadd11 C|v:G Am C F Em Am Em F Am Gadd11 G C G Am C F Em Am Em F Am Gadd11 G G7|c:(C G Am F Em Dm7 G)2 Em Am G F D7 G C G Am F G F|v:D A Bm Em D G F#m Bm F#m G Bm Aadd11 A|c:(D A Bm G F#m Em7 Aadd11)2 G A F#m Bm A G E7 Aadd11 D A Bm G Aadd11 D|s:B E B C#m A Abm A B|c:A B Abm C#m B A F#7 Badd11 E B C#m A Badd11 E
+NONE of this has been about you	Spencer Sutherland	2019	154	71		4		x:Eb C# Cm B Bb (D C Bm)2 (Bb A D C Bm)6 (D C Bm Bb A)6 (D C Bm)2 (Bb A D C Bm)7 Bb A
+Nora	Miro Mas	2022	138	170		5		i:D Am9 Bm G D Am9 G|v:(D Am9 Bm G)4|b:D Am9 G|v:(D Am9 Bm G)6|b:(D Am9 Bm G)4|b:D Am9 Bm G D Am9 G|v:(D Am9 Bm G)4|o:D Am9 Bm G D Am9 Bm D
+Northern Whale	The Good, the Bad & the Queen	2007	234	122		4		x:(F#m E F#m E F#m E A B D A G)2 (F#m E)2 (A B D C#m F#m)2 B D C#m C Bm A (F#m E)3 A B D A G (F#m E)2 (A B D C#m F#m)2 B D C#m C Bm A (F#m E)2
+Norwegian Sunset - Reodors Ballade	Bent Fabricius-Bjerre	2015	123	89		3		v:Em B7 C D G Em Am B7 Em B7 C D G Em B7 Em|v:B7 C D G Em Am B7 Em B7 C D G Em B7 Em|c:C Em F B7 Em C Em F B7|v:Em B7 C D G Em Am B7 Em B7 C D G Em B7 Em
+Nos Cruzamos	El Perro	2018	154	95	7	2		x:C G F (G C)3 (G F G C)4 G F G
+Nos desenhos animados (Nunca acaba mal)	Os Azeitonas	2014	252	138		6		x:E B/Eb C#m A E B Cdim C#m A E/Ab Cdim F#7 Bb A B Cdim C#m F#7 Bb A A/B E B/Eb C#m A E B Cdim C#m A E/Ab Cdim F#7 Bb A B Cdim C#m F#7 Bb A A/B (E A B)2 E Bm E7 A Am E C#7/F F#7 B E B/Eb C#m A E B Cdim C#m A E/Ab Cdim F#7 Bb A B Cdim C#m F#7 Bb A A/B (E A B)2 E Bm E7 A Am E C#7/F F#7 B E B/Eb C#m A E B Cdim C#m A E/Ab Cdim F#7 Bb A B Cdim C#m F#7 Bb A A/B E
+Nostalsong	Eros Ramazzotti	1993	270	189		6		x:(C#m B E)3 F#m B (C#m B E)2 F#m Abm A B E Abm Eb B A B E G B A B C#m F# B A Ab C#m F# B A B E Abm Eb B A B E G B A B C#m F# B A Ab C#m F# B (A B E F#)2 A B E (C#m F#)2 A B E F Am E C Bb C F Ab C Bb C Dm G C Bb A Dm G C Bb C F Am E C Bb C F Ab C Bb C Dm G C Bb A Dm Fm C F Fm C
+Not About You	Glades	2018	190	93	6	2		i:C F|v:(C F Am G)2 C G F Am G|c:(C G F Am G)2 C G F|v:C F Am G C G F Am G|c:(C G F Am G)4|c:C (F Am G C G)5 F Am G
+Not Afraid Of The Dark	Carrollton	2020	233	136	1	1		x:(D G D G Bm A)2 (G D A)3 G (A D G D G Bm)2 (A G D)3 (A G)4 (D A G)4 (A G D)3 A G A D G D
+Not Done Loving You	Sara Kays	2018	231	90		4		i:Bm F#7 A E|v:(Bm F#7 A E)2 G D Em F#7|c:Bm F#7 A E G D Em F#7 Bm F# A|v:(E Bm F#7 A)2 E G D Em F#7|c:Bm F#7 A E G D Em F#7 Bm F# A|b:(E Bm F#7 A)2 E G D Em F#7|c:Bm F#7 A E G D Em F#7 Bm F#7 A E Bm F# A
+Not Enough Romance	Tina Turner	1989	244	145		3		i:(G Am)4|v:(G Am G Am Bb F)2 (Bb F)2|c:(C Am F)4 (G Am)2|v:(G Am)2 G (Bb F)3|c:(C Am F)4|b:Em D Em C D G Em D Em F G|o:(C Am F)8
+Not for Sale	Michael Combs	2000	298	121	2	2		x:G Em C (D G Em7 C Cadd9)2 (D C)4 (G Em C D G Em7 C Cadd9 D)2 G Em (C D G Em7)4 (C D)4 C (G Em7 C D)2 G
+Not Going Home	Tones And I	2021	211	51		4		v:(Bm D A F#7)3|c:(Bm D F#m E D C#m)2 Bm|v:(D A F#7 Bm)2 D A F#7|c:(Bm D F#m E D C#m)2 Bm|b:D A F#7 Bm D A F#7|c:(Bm D F#m E D C#m)2 Bm
+NOT HUMAN	ionnalee	2018	317	119		4		x:(Em F#m Bm G F#m)6 Em A F#m G (Em F#m Bm G F#m)3 (Em F#m Bm G)2 (F#m Em F#m Bm G)4 F#m Em A F#m G (Em F#m Bm G F#m)3 Em A F#m G (Em F#m Bm G F#m)7 Em
+not like you	Nightly	2020	163	100		3		i:F C Bb Dm C|c:(F C Bb Dm C)2|v:(F C Bb Dm C)3|c:(F C Bb Dm C)2|b:(F C Bb Dm C)3|c:(F C Bb Dm C)2
+Not Me Anymore	POLYDRIVE	2021	203	125	1	3		i:D A B G|v:D Am Em G D Am G A Bm G A D Am G|c:(D A Bm G)4|v:D A G Gm G D A G A Bm G D G|c:(D A Bm G)4|n:(D A Bm G)6|o:(A Bm G)2
+Not My Friend	Norah Jones	2007	174	147		5		v:F#maj7 Bmaj7|v:F#maj7|c:Bmaj7 F#maj7|c:Bmaj7 F#maj7|c:Bmaj7 F#maj7
+Not Nice	Pink Sweat$, Xuitcasecity	2018	134	77	4	3		i:Am C Em F|c:(Am C Em F)4|v:(Am C Em F)6|c:(Am C Em F)2 Am|v:(C Em F Am)3 C Em F|c:(Am C Em F)2 Am C|o:Em F Am C Em F Am
+Not Ok	Teenage Bottlerocket	2009	198	198		3		x:C G Am F Em (C F G)4 (Am G C F)3 G F G (C G Am F)3 Em (F G C)2 (G Am F C)2 G Am F Em F G (Am G C G F)2 C (G F)2 G (C G Am F)3 Em F G C
+Not Quite Almost Christmas Time	Tom Cardy	2021	191	100		5		i:C#m F#m A E|v:F# A E Ab C#m A B E F#m A E F#m Abm A B|n:E C#m F#m A B E|c:C#m F# A E C#m F#m F# E C#m F#m A B E|v:F#7 A E Ebm Ab C#m A C#m F#7 F#m Am A B C#m F# A E C#m F#m B E|c:C#m F# F#m A E C#m F#m F# E C#m F#m A B E|b:(F# A E B)3 F#m Abm A B C#m F#m A E|c:C#m A E B F#m A E B Abm A Ab C#m (E C#m F#m F# B)3 E
+Not Quite Sonic	I Mother Earth	1993	355	109		1		i:E|v:(D A E)6|v:(D A E)4|c:(D G A E)3 D G A|b:(E D G A)4 (E D A)4 (E D)4|v:(E D A)2 E|c:(D G A E)3 D G A|o:(E D A)3 E D
+Not That Simple	Kyle Tree, Mike Posner	2016	207	107	4	2		i:G C Em D G C D|v:(Em C G D)5 Em G D|c:(Em C G D)3 (Em C G)2 D|v:(Em C G D)5 Em C D|c:(Em C G D)3 (Em C G)2 D|b:C G Em G D C G Em (D Em C G)2 D|c:(Em C G D)3 (Em C G)2 D
+Not That Way Anymore	Billie Joe Armstrong, Green Day	2020	173	153		3		i:A (D E)2 A|v:D E A D E C#m F#m A F#m Bm E B D E A|v:D E A D E C#m F#m A F#m Bm E B D E A|c:D E A D E D (A E)2|b:A (D E)2 A C#m F#m A F#m Bm E B D E A|c:(D E A)2 D E D (A E)2 (A D E)3 D A (E A D)2 E A
+Not to Me	M2M	2018	189	160	5	3		i:G Em (Am F G)5 (D Em C)2 (D G Am)3 D C G/B Am D G Em (Am F G)5 (D Em C)2 (D G Am)3 D C G/B Am D (G Em Am F)2 (D Em C)2 (D G Am)3 D C G/B Am D (G Em Am F)2
+Not Too Far	Kutless	2015	224	183		3		i:(Bm G)2|v:(Bm G)2 E G Bm Em G Bm A|c:(G D A)3 F# G A Bm G|v:(Bm G)2 E G Bm Em G Bm A|c:(G D A)3 F# G A D G D A|b:Bm A G Em G A E G Bm Em G Bm A|c:(G D A)3 F# G A (D G)4 Bm D
+Nothin' Heavy	The Bellamy Brothers	1976	207	125		2		x:(G Am C D Em D)2 G C Am (D G Am C D Em)2 D G C Am D G Am C D G C Am G C D (Em D G)5
+Nothin’ On You	Randy Houser	2019	178	117	2	2		i:D|c:G D A Bm G D|c:G D A Bm G D|c:G D A Bm G D|c:G D A Bm (G D)3
+Nothin' With You	Nikki Hill	2015	217	179		5		i:F|v:Bb Cm Bb (F Eb)2 Bb F|v:Bb Cm Bb (F Eb)2 Bb F|b:(Eb Bb)2 (Gm Eb)2 F|v:Bb (F Eb)2 Bb Eb Bb
+Nothing but the Blood of Jesus	Redemption Church	2012	268	120		3		i:(E A)2|v:(E Bsus4 C#m7 A)2|n:(E A)2|v:(E Bsus4 C#m7 A)2|c:(E Bsus4 C#m7 A)2|n:(E A)2|n:(E Bsus4 A)6|c:(E Bsus4 C#m7 A)6|o:(E A)3
+Nothing Much to Do	Muscadine Bloodline	2020	241	138	7	2		x:(D A)5 (F#m A D E A E)2 D A D C#m (D A)4 (E F#m A D E A)2 E D A D C#m D A D
+Nothing To Lose But Your Head	Augustines	2014	233	128	5	1		i:D|v:(G D)3 (A G D G D)3 A (D G)2 A D G|c:(D G D A G)2|i:D|v:(G D G D G D A G D)2 (G D A D)2 G|c:D G D A (G D)3 A D G D A D G|i:D|b:(G D A G D)3 G D A G|o:(D G)8 D
+Nothing to See	Miya Folick	2023	215	135		3		i:C F G Am|v:(C F G Am)4|c:(F C Am G F C Am Em)2 F C G F G C|n:F G Am|v:(C F G Am)4 G|c:(F C Am G F C Am Em)2 (F C G)5 F G|b:F C Am G F C Am Em|c:(F C Am G F C Am Em)2 (F C G)3
+Nothing to Show For	Nathaniel Rateliff	2013	249	148		3		x:(F Dm C)3 Gm C F Bb C Dm Gm Bb C (F Dm)2 (C F Dm)2 C F Bb C Dm Gm Bb C (F C Gm)5 (Dm F C Gm)2 F
+Nothing Was Stolen (Love Me Foolishly)	Phosphorescent	2010	290	134		3		x:(B E B E B E B E F# E)4 B
+Nothing Would Be Better	Nick Jonas	2015	274	94		3		x:(A B C#m E)5
+Nothingness	Editors	2018	306	110		2		i:Em F Am C Dm Am|v:(Em F Am C Dm Am)3 F Dm Am|c:(F Dm Am)4|b:Em F Am C Dm Am|v:(Em F Am C Dm Am)2|c:(F Dm Am)4|s:(F Dm Am)2|c:(F Dm Am)4|o:(F Dm Am)2
+Nothingness and No Regrets	Mew	2017	267	130		6		i:(Bb Gm7)2|v:(Bb Gm7 Bb Gm7 Eb)2 F (Bb Gm7)4 (Eb F)3 Eb Dm/A|c:(Bb Dm/A Gm F Cm Fsus4 F)2 Bb|n:Gm7 Bb Gm7|v:(Bb Gm7 Bb Gm7 Eb)2 F|c:(Bb Dm/A Gm F Cm Fsus4 F)2|b:(C# Fm Bbm Fm)2|c:(Bb Dm/A Gm F Cm Fsus4 F)2|o:(Bb Dm/A Gm F Cm Fsus4 F)2 Bb
+Notturna	Enrico Nigiotti	2020	173	103	2	2		i:Em G C Am D|v:(Em G C Am D)3 Em G C Am|c:D Em G C Am D|v:(Em G C Am D)3 Em G C Am|c:(D Em G C Am)2 D|b:Am Bm C D Am Bm Em (Am Bm C D)2 Em G C Am D Em G C Am|o:(D Em G C Am)2 D
+Nous aurons	Richard Desjardins	2003	164	100	4	4		x:(Am Dm G C F Dm E)2 Am F (F# Bm Em A D G Em)2 F# Bm Em Bm
+Nova Nada	Detour	2014	205	108		3		i:Bm A G A|v:(Bm A G A)3 Bm A G F# (Bm A G A)4 F#|c:(D A Bm F# G D A)2 Bm A G A Bm A G F#|v:(Bm A G A)8 F#|c:D A Bm F# G (D A)2 Bm F# G D Gm D A Bm F# G D Gm|o:Bm A G A Bm
+Novantasei	Coma_Cose	2021	194	126		3		v:(F G)8 Em F C|c:(Am Em F C)3 Am Em (F G C)2|v:(F G)8 Em F C|c:(Am Em F C)3 (Am Em F)2 C Am Em (F G C)3
+November	Tom Waits	1993	174	97	1	4		i:Em C B B7|v:Em B7/F# G Dsus4 D (Em B7)2 D G Em C B7 Em C D G (B7 Em B)2 B7|v:Em D/F# (G D)2 G B7 Em C D G Em C D (B7 Em B)2 B7 Em|b:Bm C C#m D Ebm E B7|v:(Em B7)4 Em C D G Em C D (B7 Em B)2 B7 Em
+November 9	Griffin Peterson	2015	259	84		3		v:(G Dsus4 Em7 Dsus4 Cadd9)2 G Dsus4 Em7 Dsus4 C G Dsus4 Em7 Dsus4 Cadd9|c:(G Dm Em7 Dsus4 C)2 Em7 D C G Dm F C|v:(G Dsus4 Em7 Dsus4 C)2 Cm|c:(G Dm Em7 Dsus4 C)2 Em7 D (C G Dm F)2 C|b:(D Em7 C)2 Cm G Dsus4|o:(F C G Dm)2 F C
+Novembre	Odezenne	2014	156	78		5		i:C Csus4 C|v:(Cm Eb F C Cm Eb Ab F C Csus4 C)2 Cm Eb F C Cm Eb Ab F C|b:(Cm Eb Bb Dm Ab)2|v:C Eb F C Eb Ab F C Csus4 C Cm Eb F C Cm|o:Eb F C Cm Eb Ab F C (Cm Eb Bb Dm Ab)2
+Now I Don't	Blake Shelton	2021	230	140		1		i:Am G|v:Am G|v:Am G|c:(Am G)3|v:Am G|c:(Am G)2 Am7|b:(C Am7)2 G Am G|c:(Am G)5
+Now's the Only Time I Know	Fever Ray	2009	239	124		6		i:Cm Csus2 G Cm Csus2 Gm Fm Ebsus2 Cm Csus2 Gm C Csus2 Gm Fm Ebsus2 (Cm Csus2 Gm)2 Fm Ebsus2 Cm Csus2 G Cm Csus2 Gm (Fm Ebsus2)2 Eb C Am Csus2 Asus2 G Em Fm Dm Ebsus2 Csus2 Ebm C
+Now Thank We All Our God	Joshua David Harris	2015	154	88		2		v:(G C G Am D)2 (G D)2 G Em D (Em Am)2 D G|v:(C G Am D G)2 (D G)2 Em D (Em Am)2 D G|v:(C G Am D G)2 (D G)2 Em D (Em Am)2 D G
+Now You're Gone	Jeff Lynne	1990	238	120		3		x:(Em E Am D B Em G C Am B)2 Em E E7 (Am B Em E Am D B Em G C)2 Am B Em E E7 (Am B Em C)3 E7
+Now You're Here	Yola	2021	248	147		6		i:(Abmaj7 C#maj7)2|c:Abmaj7 C#maj7 C# (C#maj7 Abmaj7)2 C#maj7|v:(Abmaj7 Ebm7)2 C#7 Bbm7 Eb7 Bbm7 Eb|c:(Abmaj7 C#maj7)3|v:Abmaj7 Ebm7 C#7 Bbm7 Eb7 Ebmaj7 Bbmaj7 Eb|c:(Abmaj7 C#maj7)4 Abmaj7|o:C#maj7 Abmaj7 C#
+nowadays	boy pablo	2020	80	89		2		x:(B7 E)5
+Nowhere to Be	Remember Sports	2016	111	165		5		v:(F# Ab B)4|c:(F# Bb B Ab)3|v:(F# Ab B)4|c:(F# Bb B Ab)6 F#
+Nude School	Painters and Dockers	1988	218	147	5	1		v:(E A)6 E|c:(A E)4|v:(A E)6 A|c:(E A)6 E|c:(A E)12
+Nuestro Dios	Marco Barrientos	2010	428	144		5		x:(Gm F Bb Cm)2 Gm Am Bb Cm (Bb F Gm Cm Eb/Bb)2 Bb F Gm F Am/E Cm Eb Cm Gm Am Bb Cm
+Nuevos Planes, Idénticas Estrategias	Nacho Vegas	2006	352	122	2	2		x:(Dm Am G C)2 (C7 Dm Am G C)5 (Dm Am G C C7)5 (Dm Am)2 G C C7
+Nuisance	John Reuben, Matthew Thiessen	2005	217	142	4	2		x:D Dsus2 Asus2 D Dsus2 A Asus2 D Dsus2 (G D A D)2 (G D)3 A D G
+Numai iubirea	Pepe	2004	207	150		3		v:Am E E7 Am A7 Dm F E|v:Am E E7 Am A7 Dm F E|c:Am E E7 Am F C Dm E
+Numbers	Bobby Bare	1973	305	129	5	2		x:(G D G C D)4 G (A E A D E)5 A
+Nuovo swing	Enrico Ruggeri	1987	255	120		3		v:(C Em F Dm)2 G C F Dm Em C (Dm C Em F)2 Dm G C F Dm Em C Dm C|c:G Em7 F G C G Em7 F G Am Em7 Dm F Em Am Em7 Dm (F G7 C)3|v:Em F Dm C Em F Dm G C F Dm Em C Dm C|c:G Em7 F G C G Em7 F G Am Em7 Dm F Em Am Em7 Dm (F G7 C)4
+Nur mit dir	Thor Braarvig	2014	280	96		2		x:C D Bm Em C D (G D Em C)2 (D Bm Em C)2 (D Em C D Bm Em C)2 D G D Em C G D Em G (C D Bm Em)2 (C D Em C D Bm Em)2 (C D G C D Bm Em)2 C D Em (C D Bm Em C D G)2
+Nur mit dir	Element Of Crime	2005	241	84		3		i:(D E G A7 D Bm Em Gmaj7 A7 D A7)2 D E G A7 D Bm Em Gmaj7 A7 D G Em F#m Bm Gmaj7 A7 D A7|n:D E G A7 D Bm Em Gmaj7 (A7 D)2 E G A7 D Bm Em Gmaj7 A D G Em F#m Bm Gmaj7 A7 D A7|n:D E G A7 D Bm Em Gmaj7 (A7 D)2 E G A7 D Bm Em Gmaj7 A D G Em F#m Bm (Gmaj7 A D)4
+Nurse Ratched	Cherry Glazerr	2017	181	82		5		i:Cm Ab G F|v:(Cm Ab G F)6|c:(Cm F Ab Bb)4 (Cm Ab G F)3 Cm Ab|n:G (Cm Ab G F)6 Cm Ab G|c:(Cm F Ab Bb)4 (Cm Ab G F)4
+Nusantara V	Koes Plus	1994	154	110		3		i:C G F G|v:(C F C F G G7)2|c:(F G)3|v:(C F C F G G7)2|c:(F G)3|o:(C F C F G G7)2 C (F G)3
+Nusrat	Jasmine Kaur, NAALAYAK, Subir Malik	2022	266	83	3	1		x:(C Em)4 Am C Em (C Am)2 Em C (Am Em C Em)2 (C Em)7 (Am C Em C)2 Am C (Em Am)2 C Em (C Am)2 Em C Am Em
+Nymphomaniac Fantasia	Nightwish	1997	285	106		2		i:(Em Am Em Am C Am)2 Em D (Em Am)2 C Am B7 (Em C D)4|v:(Em Am)2 C Am B|n:(Em C D)2|v:(Am Dm)2 F Dm E|n:(Em Am Em Am D Em D)2 Em (Am Dm Am Dm F Dm F Dm)2 (Em D)2|o:(Em Am)2 C Am B7 (Em Am)2 C Am Em D
+o	iamamiwhoami, ionnalee	2010	397	107		5		x:Cm Eb Cm Ab Bb (Cm Eb)2 Gm (Cm Eb)2 (Bb Cm Ab)2 Bb (Cm Eb)4 Gm (Cm Eb)2 (Bb Cm Ab)2 Bb (Cm Eb)2 Cm
+O, Come All Ye Faithful	Chris Tomlin	2009	339	144		4		i:(A Asus4)2 A E F#m A C#m F#m B Esus4 E A/C# D E/Ab A Bm F#m Esus4 E|c:A A/C# D A E D F#m A D A E A A/C# D A Asus4 A E F#m E/Ab A C#m F#m B Esus4 E A/C# D E/Ab A Bm F#m Esus4 E|c:A Asus4 A E F#m E/Ab A C#m F#m B Esus4 E A/C# D E/Ab A Bm F#m Esus4 E|c:A Asus4|c:A Bm A/C# D Esus4 F#m A E D F#m A D A E A A/C# D A Bm A/C# D Esus4 F#m A E D F#m A D A E A
+O Come All Ye Faithful	Casting Crowns	2008	227	102		2		i:(G C D)2|v:(G D)2 Em (A D)2 G D7 G D Em D|c:G G/F# D A7 (D G)2|n:C D|v:(G D)2 Em (A D)2 G D7 G D Em D|c:G G/F# D A7 (D G)2|n:(C G D)2 (C D)2 G|v:D G D Em (A D)2 G D7 G D Em D|c:G G/F# D A7 (D G)2
+O Cumberland River	Old Crow Medicine Show	2014	201	168		1		x:(A E)4 (D A E)3 A E (A D)2 (A E)2 (D A E)3 A E (A D)2 (A E)2 (D A E)2 D A
+O! Grace	Jason Molina, Magnolia Electric Co.	2009	208	96	4	2		v:(D Bm)2 A G D Bm A Em G D|v:Bm D Bm A G D Bm A Em G D A|c:(G D A)2 G D Bm A Em G A G D|s:Bm (D Bm A G)2 A|c:(G D A)2 G D Bm A Em G A G D|v:Bm D Bm A G D Bm A Em G D A|v:(G D A)2 G D Bm A Em G A G D
+O Holy Night	Boyce Avenue	2020	225	80		6		i:C# F# Ab|v:C# F# C# Bbm C# Ab Ab7 C# F# Ab C# F# C# Bbm Fm C7 Fm (Ab Ab7 C#)2|c:Bbm Fm Ebm Bbm (Ab C#)2 F# C# Ab C# F# Ab|v:C# F# C# Bbm Fm C7 Fm (Ab Ab7 C#)2|c:Bbm Fm Ebm Bbm (Ab C# Ab C# F# C#)2 Ab C# F# Ab C#
+O Kind	Bernice West	2020	233	143		3		i:C G F|v:(C G F)7 (Am G F)2|c:(C G Am G F Em Dm G)2 (C G F)2|v:(C G F)3 (Am G F)2|c:C G Am G F C Dm G C G Am G Em F C Dm G (C G F)4|o:(C G F)3
+O Maior	D.A.M.A	2015	166	76		3		x:(A D E D7)5 A E C#m F#m D E F#m A E C#m F#m D E (A D E D7)7 A E C#m F#m D E F#m A E C#m F#m D E (A D E D7)4
+O Tano Batak	Viky Sianipar	2003	294	120		5		i:D Bm D/F# G A|v:(D G/D)2 Bm7 A E A D G/D Bm E D/A A D|n:C F Bb D/C D|v:(G C/G)2 Em A Asus4 A G/B C Em A/C# G/D D G Gsus4 G|c:C D/C Bm Em Am D G C D/C Bm Em G/D D G Gsus4 G|n:F Bb Eb F/G G|v:(C F/C)2 Am C/E F G C/E F Am D/F# C/G G Bb7 Eb7 Ab7 C#7 G|c:C D/C Bm Em Am D G C D/C Bm Em G/D D G Gsus4 G|o:G/B C D Em Em/Eb Em7/D A7/C# D G
+O The Blood	Selah	2014	327	128		3		i:(G C)2|v:G C G Dsus4 D G C Am7/E D/F# Gsus4 G|c:(D/F# C/E G)2 Am Em C Am7 D/F# C/E G|v:C G Dsus4 D G C Am7/E D/F# Gsus4 G|c:(D/F# C/E G)2 Am Em C Am7 D/F# C/E G|b:(D/F# C/E G)4 Am Em C Am7 (D/F# C/E G)2|v:C G Dsus4 D G C Am7/E D/F# Gsus4 G|o:(C G)3 D G
+O Verdadeiro Amor	Ludmila Ferber	2010	340	108		4		v:(D Dadd11 D Dadd11 A9 G D Dadd11)2|c:(G A9)3 D Dadd11
+Oasis	Jasmine Thompson	2016	198	120		5		c:(Bbm C# Ab Eb)4|v:(Bbm C# Ab Eb)8|v:(Bbm C# Ab Eb)4|c:(Bbm C# Ab Eb)4
+Obsesionado (Ando Parado)	Magneto	1992	239	142		3		x:(E A)2 B E A B C#m (E B)2 C#m A B E A B C#m (E B)2 C#m E (A B)2 (E C#m A B)3 (A B E C#m)3 A B (E A)2 B E A B C#m (E B)2 C#m E (A B)2 E C#m A B E C#m
+Oceans	Charlotte Cardin	2021	209	122		2		i:Em D Am C|v:(Em G Am C)2 Em D Am C|c:Em D Am C|v:(Em G Am C)2 Em D Am C|c:Em D Am C|v:Em D Am D/C (Em D Am C)2|o:Em D Am C
+Oceans	The Wombats	2018	221	128	7	2		i:(G Bm Em C D)2 Eb G|v:Em (C D)2 (G Em)2 C D G|c:(D Am G C)2 D|n:(G Bm Em C D)2 Eb G|v:Em G Em (C D)2 (G Em)2 C D G|c:D Am G C D Am Em C D|b:(Am G C D)2
+Oceans As Well	Nahko And Medicine For The People	2012	418	124		2		x:Am (E7 Am C)2 (E7 Am E7 Am C)2 (E7 Am)2 (Dm E7 Am)2 (E7 Am C E7 Am)3 (E7 Am Dm E7 Am Dm E7 Am)2 (E7 Am C E7 Am)3 (E7 Am Dm)2 (E7 Am)2 (Dm E7 Dm Am)2 (E7 Am Dm)2 E7 Am
+October	a-ha	1986	236	106	7	3		x:A G D7 G (E C G C)2 (F# E)2 G D (E C G C)2 (F# E)2 G D7 G D (E C G C)2 G C (F# E)2 G D7 G B (F# E)2 F#
+Oculta realidad	OBK	1991	216	122	1	2		x:(Em C)4 Am Bm (Em C)2 E
+Odd Socks	Keyframe	2018	169	164		5		x:E Ab C#m (A B)2 E A (E B E Ab C#m Ab A B)5 E (B A B C#m A)2 B E A (E B E Ab C#m Ab A B)4 E (B A B C#m A)2 B E A (E B E Ab C#m Ab A B)5 E (B A B C#m A)2 B E A E B E
+Oddfellows Local 151	R.E.M.	1987	322	116	7	2		i:E C|v:(Em C)4|c:(Em Am7)4|v:(Em C)4|c:(Em Am7)4|b:C|b:(E C)2|v:(Em C)4|c:(Em Am7)8|o:(Em C)4
+ODE A TRISTEZA	FBC, Gee Rocha, Go Dassisti	2019	150	111		3		v:(Am F)4 Dm Em G Ab (Am F G Dm)3|v:(Am F G Dm)6 Am
+Ode to Joy 2	Remo Drive	2020	226	157		3		v:Em A D F# A Em7 A Em A F# D Em A D D7|c:D Em A D D7 B7 Em A D|v:Em A Dm7 A Em A Em7 A Dm7 Gmaj7 Em A D D7|c:(D Em A D D7 B7 Em A)2 D
