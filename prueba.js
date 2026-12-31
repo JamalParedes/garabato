@@ -86,6 +86,10 @@ assert.ok(r.lineas.some(l => l.sec === 'solo' && n([l], 0) === 'Am D')); assert.
 assert.ok(r.lineas.every(l => l.ac.every(c => M.acorde(c.n))));
 r = M.repartir([], ficha); assert.deepEqual([r[1].sec, n(r, 1), r[1].veces], ['verso', 'Em C G D', 2]);
 assert.ok(M.repartir(Vs.map(letra => ({letra, ac: []})), {...ficha, sec: [ficha.sec[0]]}).length >= 4, 'letra sin sincronizar y ficha corta');
+const cortada = M.leerFicha('X\tY\t\t40\t\t\t3\t\tx:Em C ; G ; D Em C ; G D\tfo'); // renglones de la versión original
+assert.deepEqual([cortada.sec[0].cortes, cortada.sec[0].txt, cortada.estilo], [[0, 2, 3, 6, 8], 'Em C G D Em C G D', 'fo']);
+r = {lineas: M.repartir(Vs.map((letra, i) => ({t: i * 10, letra, ac: []})), cortada)};
+assert.deepEqual(Vs.map(l => n(de(l), 0)), ['Em C', 'G', 'D Em C', 'G D']);
 console.log('bien  fichas sobre la letra');
 
 // Buscador: una entrada por canción, con la letra que más se repite

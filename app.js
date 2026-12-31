@@ -217,15 +217,33 @@ function sonarRiff(riff) {
   sonido(); let t = ctx.currentTime + .05; if (!salida) { salida = ctx.createDynamicsCompressor(); salida.connect(ctx.destination); }
   riff.split(' ').filter(x => x !== '|').forEach(x => { if (x !== '-') x.split('+').forEach(y => { const [c, tr] = y.split('.'); nota(AL_AIRE[6 - c] + +tr, t, .4, .5); }); t += .26; });
 }
+/* D abajo, U arriba, B solo el bajo, X golpe apagado, S y s golpe corto (abajo y arriba), M y m apagado (abajo y arriba), P abajo con la palma */
+const ESTILOS = {
+  po: ['pop', 'D.DU.UDU', 2, 0], pr: ['pop movido', 'D.DUDUDU', 2, 0], le: ['balada', 'D...D.DU.UD.D.DU', 4, 0], ro: ['rock', 'D.DUD.DU', 2, 0], rl: ['rock lento', 'D.D.D.DUD.D.D.DU', 4, 0], rr: ['rock rápido', 'DDDUD.DU', 2, 0],
+  pu: ['punk', 'DDDDDDDD', 2, 0], me: ['metal', 'PPPPPPPP', 2, 0], gr: ['grunge', 'D.DUXUDU', 2, 0], fo: ['acústico', 'D.D.DUDU', 2, 0], fl: ['acústico lento', 'D...D.DUD...D.DU', 4, 0], co: ['country', 'B.DUB.DU', 2, 0], bl: ['blues y swing', 'D..D.UD..D.U', 3, 0],
+  fu: ['soul y funk', 'D.XUD.XU', 2, 0], rg: ['reggae', '.S.S.S.S', 2, 0], sk: ['ska', '.s.s.s.s', 2, 0], ba: ['bachata', 'D.DUD.XU', 2, 0], cu: ['cumbia', 'B.DUB.DU', 2, 0], ra: ['ranchera en vals', 'B.D.D.', 2, 0], no: ['norteño', 'B.D.B.D.', 2, 0],
+  bo: ['bolero', 'B.DUDUDU', 2, 0], tr: ['tropical', 'D.XU.UXU', 2, 0], ru: ['rumba', 'D.XUDUXU', 2, 0], bs: ['bossa', 'D..D..D...D..D..', 4, 0], rt: ['reguetón', 'D..U..D.D..U..D.', 4, 0], va: ['vals', 'B.DUDU', 2, 0],
+};
+const GOLPES = {D: 'abajo', U: 'arriba', B: 'solo el bajo', X: 'golpe apagado', S: 'corto', s: 'corto', M: 'cuerdas apagadas', m: 'cuerdas apagadas', P: 'con la palma apoyada'};
+function dibujarRasgueo(barras, div, swing) {
+  const r = rng(5), abajo = [wLine(15, 5, 15, 38, r, 1), wLine(15, 38, 7, 28, r, .5, 2), wLine(15, 38, 23, 28, r, .5, 2)], arriba = [wLine(15, 38, 15, 5, r, 1), wLine(15, 5, 7, 15, r, .5, 2), wLine(15, 5, 23, 15, r, .5, 2)], punto = wCircle(2.6, .4, 8, r, 25, 40), raya = wLine(8, 21, 22, 21, r, .5, 2);
+  const A = {D: abajo, U: arriba, B: [wCircle(8, .8, 12, r, 15, 26)], X: [wLine(7, 14, 23, 30, r, 1), wLine(23, 14, 7, 30, r, 1)], S: [...abajo, punto], s: [...arriba, punto], M: [...abajo, raya], m: [...arriba, raya], P: [...abajo, wLine(6, 43, 24, 43, r, .5, 2)], '.': []};
+  const cuenta = i => i % div === 0 ? String(i / div + 1) : div === 2 ? 'y' : div === 4 ? ['', 'e', 'y', 'a'][i % 4] : '·';
+  return h('div', {class: 'rasgueo', role: 'img', 'aria-label': 'Rasgueo: ' + [...barras].map(c => GOLPES[c] || (c === '|' ? 'segundo compás' : '')).filter(Boolean).join(', ')},
+    barras.split('|').map(b => h('div', {class: 'compas'}, [...b].map((c, i) => { const v = mk('svg', {viewBox: '0 0 30 46', 'aria-hidden': 'true'}); (A[c] || []).forEach(d => mk('path', {d}, v)); return h('div', {class: 'gol' + (i % div ? '' : ' pulso')}, v, cuenta(i)); }))), swing ? h('p', {class: 'nota'}, 'Con swing: el segundo golpe de cada par llega un poco tarde.') : null);
+}
+const leyenda = b => { const l = []; if (/B/.test(b)) l.push('círculo: solo la cuerda grave'); if (/X/.test(b)) l.push('×: golpe apagado'); if (/[Ss]/.test(b)) l.push('con punto: corto, corta el sonido enseguida'); if (/[Mm]/.test(b)) l.push('con raya: cuerdas apagadas'); if (/P/.test(b)) l.push('subrayado: con la palma apoyada'); return l.length ? h('p', {class: 'nota'}, l.join(' · ')) : ''; };
 function pintarExtras() {
   const f = C.ficha || {}, out = [], arriba = [], q = encodeURIComponent(`${C.titulo} ${C.artista}`);
   if (f.riff) { const [n, af, r] = f.riff; arriba.push(h('h2', {}, n), h('pre', {tabindex: 0}, tabular(r)), h('div', {class: 'fila'}, h('button', {class: 'bt', onclick: () => sonarRiff(r)}, 'oír el riff'), af ? h('span', {class: 'nota'}, 'Afinación: ' + af + '.') : null)); }
   if (C.tabs && C.tabs.length) out.push(h('h2', {}, 'Tablatura'), ...C.tabs.map(t => h('pre', {tabindex: 0}, t)));
-  out.push(h('h2', {}, 'Rasgueo'));
+  const est = ESTILOS[f.estilo], video = h('a', {href: `https://www.youtube.com/results?search_query=${q}+rasgueo+guitarra`, target: '_blank', rel: 'noopener'}, 'Verlo en video');
   if (f.ras) {
-    const r = rng(5), A = {D: () => [wLine(15, 5, 15, 38, r, 1), wLine(15, 38, 7, 28, r, .5, 2), wLine(15, 38, 23, 28, r, .5, 2)], U: () => [wLine(15, 38, 15, 5, r, 1), wLine(15, 5, 7, 15, r, .5, 2), wLine(15, 5, 23, 15, r, .5, 2)], '-': () => []};
-    out.push(h('div', {id: 'rasgueo'}, [...f.ras[0]].map((s, i) => { const v = mk('svg', {viewBox: '0 0 30 44', 'aria-hidden': 'true'}); A[s]().forEach(d => mk('path', {d}, v)); return h('div', {class: 'gol', title: {D: 'abajo', U: 'arriba', '-': 'no toques'}[s]}, v, i % 2 ? 'y' : String(i / 2 + 1)); })), h('p', {class: 'nota'}, 'El de esta canción, según ' + f.ras[1] + '.'));
-  } else out.push(h('p', {class: 'nota'}, 'No tengo el original de esta canción y no te voy a inventar uno. ', h('a', {href: `https://www.youtube.com/results?search_query=${q}+rasgueo+guitarra`, target: '_blank', rel: 'noopener'}, 'Verlo en video')));
+    out.push(h('h2', {}, 'Rasgueo de la canción'));
+    f.ras.forEach(([b, d, sw, n]) => out.push(n ? h('p', {class: 'nota'}, n) : '', dibujarRasgueo(b, d, sw)));
+    out.push(leyenda(f.ras.map(x => x[0]).join('')), h('p', {class: 'nota'}, `Según ${f.ras[0][4]}. `, video));
+  } else if (est) out.push(h('h2', {}, 'Rasgueo ', h('small', {}, 'sugerido')), dibujarRasgueo(...est.slice(1)), leyenda(est[1]), h('p', {class: 'nota'}, `Estilo ${est[0]}: va bien con esta canción, pero no es el original. `, video));
+  else if (C.lineas.some(l => l.ac.length)) out.push(h('h2', {}, 'Rasgueo'), h('p', {class: 'nota'}, 'No lo tengo. ', video));
   $('riff').replaceChildren(...arriba); $('extras').replaceChildren(...out);
 }
 
@@ -415,7 +433,7 @@ $('ajustes').onclick = () => {
   const nt = h('select', {onchange: e => { S.notas = e.target.value; cambia(); }}, h('option', {value: 'en', selected: S.notas === 'en'}, 'C D E F G A B'), h('option', {value: 'es', selected: S.notas === 'es'}, 'Do Re Mi Fa Sol La Si'));
   ventana('Ajustes', h('label', {}, 'Nombres de las notas', h('br'), nt), h('label', {}, 'Tamaño de la letra', tam), f,
     h('div', {class: 'fila'}, h('button', {class: 'bt', onclick: exportar}, 'exportar canciones'), h('button', {class: 'bt', onclick: () => f.click()}, 'importar')), h('p', {class: 'nota'}, 'Exporta en la laptop e importa en el celular para llevar tus canciones.'),
-    h('p', {class: 'nota'}, 'Acordes: Chordonomicon, de Kantarelis y otros (CC BY-NC 4.0). Letras: LRCLIB y lyrics.ovh. Diagramas: chords-db, de David Rubert (MIT).'));
+    h('p', {class: 'nota'}, 'Acordes: Chordonomicon, de Kantarelis y otros (CC BY-NC 4.0), y cancioneros públicos. Rasgueos: The Strumming Ladder, de Pedro Santos (CC BY-SA 4.0), y Melodika. Letras: LRCLIB y lyrics.ovh. Diagramas: chords-db, de David Rubert (MIT).'));
 };
 function exportar() { const a = h('a', {download: 'garabato-canciones.json', href: URL.createObjectURL(new Blob([JSON.stringify({garabato: 1, canciones: mias})], {type: 'application/json'}))}); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
 /* Reconstruye cada canción campo por campo: un archivo dañado no debe romper la app */
@@ -427,8 +445,8 @@ function limpiarCancion(c) {
   o.op = o.opciones[c.op] ? c.op : 0; o.lineas = l(c.lineas).map(x => ({letra: t(x.letra), ac: ac(x.ac), ...(Number.isFinite(x.t) ? {t: x.t} : {}), ...(t(x.sec) ? {sec: x.sec} : {}), ...(x.veces > 1 ? {veces: n(x.veces, 1)} : {})}));
   o.versiones = l(c.versiones).filter(v => t(v.texto)).map(v => ({nombre: t(v.nombre), texto: v.texto}));
   const f = c.ficha; if (f && typeof f === 'object') {
-    const sec = l(f.sec).map(s => ({z: t(s.z)[0] || 'x', ac: (Array.isArray(s.ac) ? s.ac : []).filter(a => M.acorde(t(a)))})).filter(s => s.ac.length).map(s => ({...s, txt: s.ac.join(' ')})), tx = x => Array.isArray(x) && x.every(y => typeof y === 'string');
-    if (sec.length) o.ficha = {sec, dur: n(f.dur, 0), bpm: n(f.bpm, 0), capo: n(f.capo, 0), seg: n(f.seg, 0), ...(tx(f.riff) && f.riff.length === 3 && /^[\d.+| -]+$/.test(f.riff[2]) ? {riff: f.riff} : {}), ...(tx(f.ras) && /^[DU-]+$/.test(f.ras[0]) ? {ras: f.ras} : {})};
+    const sec = l(f.sec).map(s => ({z: t(s.z)[0] || 'x', ...(Array.isArray(s.cortes) && s.cortes.every(Number.isFinite) ? {cortes: s.cortes} : {}), ac: (Array.isArray(s.ac) ? s.ac : []).filter(a => M.acorde(t(a)))})).filter(s => s.ac.length).map(s => ({...s, txt: s.ac.join(' ')})), tx = x => Array.isArray(x) && x.every(y => typeof y === 'string');
+    if (sec.length) o.ficha = {sec, dur: n(f.dur, 0), bpm: n(f.bpm, 0), capo: n(f.capo, 0), seg: n(f.seg, 0), ...(tx(f.riff) && f.riff.length === 3 && /^[\d.+| -]+$/.test(f.riff[2]) ? {riff: f.riff} : {}), estilo: t(f.estilo), ...(l(f.ras).length && f.ras.every(x => Array.isArray(x) && /^[DUBXSsMmP.|]+$/.test(t(x[0])) && [2, 3, 4].includes(x[1])) ? {ras: f.ras.map(x => [x[0], x[1], x[2] ? 1 : 0, t(x[3]), t(x[4])])} : {})};
   }
   o.tabs = (Array.isArray(c.tabs) ? c.tabs : []).filter(x => typeof x === 'string'); o.editada = !!c.editada;
   ['dif', 'sube', 'capo', 'capoV', 'coinciden'].forEach(k => { o[k] = n(c[k], 0); }); return o;

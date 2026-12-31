@@ -335,9 +335,11 @@ function conservarTiempos(nuevas, viejas) {
 const desdoblar = s => { const o = []; for (const m of s.matchAll(/\(([^)]*)\)(\d+)|(\S+)/g)) m[3] ? o.push(m[3]) : [...Array(+m[2])].forEach(() => o.push(...m[1].split(' '))); return o; };
 /* Línea de datos/c/*.txt. z: v verso, c coro, b puente, i intro, n instrumental, s solo, o final, x sin nombre */
 function leerFicha(l) {
-  const [titulo, artista, anio, dur, bpm, capo, dif, seg, ac] = l.split('\t');
-  return {titulo, artista, anio, dur: +dur, bpm: +bpm, capo: +capo, dif: +dif, seg: +seg,
-    sec: ac.split('|').map(x => ({z: x[0], ac: desdoblar(x.slice(2)), txt: x.slice(2)}))};
+  const [titulo, artista, anio, dur, bpm, capo, dif, seg, ac, estilo] = l.split('\t');
+  return {titulo, artista, anio, dur: +dur, bpm: +bpm, capo: +capo, dif: +dif, seg: +seg, estilo,
+    sec: ac.split('|').map(x => { const t = x.slice(2); if (!t.includes(';')) return {z: x[0], ac: desdoblar(t), txt: t};
+      // ";" marca dónde acaba cada renglón de la versión original
+      const cortes = [0], a = []; t.split(';').forEach(l => { a.push(...l.trim().split(' ').filter(Boolean)); cortes.push(a.length); }); return {z: x[0], ac: a, cortes, txt: a.join(' ')}; })};
 }
 const NOMSEC = {v: 'verso', c: 'coro', b: 'puente', i: 'intro', n: 'instrumental', s: 'solo', o: 'final', x: ''};
 /* Línea de acordes sin letra; "(Bm G D A)4" se muestra una vez con ×4 */
@@ -392,7 +394,9 @@ function repartir(base, f) {
   let g = [], cd = f.seg;
   if (solo && !f.seg) {
     const q = Q[0], t0 = real ? 0 : T[idx[0]] * .5, t1 = f.dur || T[idx[idx.length - 1]] + med * 4; cd = (t1 - t0) / q.ac.length;
-    if (cd > 5 && q.p) { cd = beat * 4; q.ac = Array.from({length: largo(q, t1 - t0, cd)}, (_, i) => q.ac[i % q.p]); }
+    // muy pocos acordes para tanta letra: la ficha es un ciclo o solo trae la primera estrofa, así que se repite
+    const vuelta = q.p || (cd > 7 && q.ac.length);
+    if (cd > 5 && vuelta) { cd = beat * 4; const ac = q.ac; q.ac = Array.from({length: Math.max(1, Math.round((t1 - t0) / cd / vuelta)) * vuelta}, (_, i) => ac[i % vuelta]); }
     g = [{q, l: E.flat(), t0, t1, ac: q.ac}];
   } else {
     let mejor = Infinity;
@@ -418,7 +422,8 @@ function repartir(base, f) {
   g.forEach((x, n) => {
     const ls = x.l, {t0, t1, ac} = x;
     const N = ac.length, p = ciclo(ac), m = ls.length, esc = Math.max(.6, N / m * .6);
-    const fase = j => j >= N ? .6 : !p ? .25 : j % p === 0 ? 0 : p % 2 === 0 && j % (p / 2) === 0 ? .35 : p === 1 ? 0 : .9;
+    const cor = x.q.cortes && N === x.q.cortes[x.q.cortes.length - 1] && new Set(x.q.cortes);
+    const fase = j => j >= N ? .6 : cor ? (cor.has(j) ? 0 : .9) : !p ? .25 : j % p === 0 ? 0 : p % 2 === 0 && j % (p / 2) === 0 ? .35 : p === 1 ? 0 : .9;
     // en qué acorde empieza cada línea: cerca de su tiempo y, si se puede, al empezar el ciclo
     const D = [], de = [];
     ls.forEach((i, k) => { const e = N * (T[i] - t0) / (t1 - t0 || 1); D.push(new Float64Array(N + 1)); de.push(new Int32Array(N + 1));
