@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Garabato">
-<meta name="description" content="Busca una canción y tócala: letra, acordes, diagramas y rasgueo. Con el estilo de un cuaderno rayado.">
+<meta name="description" content="Más de 375.000 canciones con acordes, letra y dificultad. Con el estilo de un cuaderno rayado.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icono-192.png">
 <link rel="apple-touch-icon" href="icono-192.png">
@@ -27,6 +27,15 @@
   </form>
   <p id="estado" role="status"></p>
   <ul id="resultados" class="lista"></ul>
+  <section id="explorar">
+    <h2>Canción al azar</h2>
+    <p class="nota">Elige la dificultad de los acordes.</p>
+    <div class="fila"><div id="niveles" class="fila" role="group" aria-label="Dificultad"></div><button id="sorpresa" class="bt lleno">sorpréndeme</button></div>
+    <h2>Por categoría</h2>
+    <div id="cats"></div>
+    <ul id="sugeridas" class="lista"></ul>
+    <button id="otrasCat" class="bt">otras 8</button>
+  </section>
   <section id="mias"><h2>Mis canciones</h2><ul id="guardadas" class="lista"></ul><p id="vacio" class="nota">Aquí quedan las que guardes, y funcionan sin internet.</p></section>
   <nav class="fila centro">
     <button id="nueva" class="bt">+ escribir una</button>
@@ -38,7 +47,7 @@
 <main id="cancion" hidden>
   <header class="top">
     <button id="volver" class="red" aria-label="Volver"><svg viewBox="0 0 24 24" class="ico"><path d="M20 12.2 4.5 12M11 5 4.3 12l6.5 6.8"/></svg></button>
-    <div class="tit"><h1 id="cTitulo"></h1><p id="cArtista"></p></div>
+    <div class="tit"><h1 id="cTitulo"></h1><span id="cDif"></span><p id="cArtista"></p></div>
     <button id="guardar" class="red" aria-label="Guardar" aria-pressed="false"><svg viewBox="0 0 24 24" class="ico"><path d="M12 20.5C5 15.5 2.8 12 3.2 8.6 3.7 4.6 8.9 3.2 12 7.6c2.8-4.4 8.2-3.2 8.8.8.5 3.6-1.9 7.1-8.8 12.1Z"/></svg></button>
   </header>
   <div class="cols">
@@ -51,18 +60,12 @@
         <button id="facil" class="bt">versión fácil</button>
       </div>
       <p id="suena" class="nota"></p>
+      <div id="riff"></div>
       <h2>Acordes</h2><div id="diagramas"></div>
-      <h2>Rasgueo <small>sugerido</small></h2>
-      <div id="rasgueo"></div>
-      <div class="fila ctl">
-        <select id="patron" aria-label="Patrón de rasgueo"></select>
-        <div class="paso"><span>bpm</span><button id="bpmMenos" aria-label="Más lento">−</button><b id="bpmV">100</b><button id="bpmMas" aria-label="Más rápido">+</button></div>
-        <button id="practicar" class="bt">practicar</button>
-      </div>
-      <div id="tabs"></div>
+      <div id="extras"></div>
       <h2>Más versiones</h2>
-      <div class="fila"><button id="pegar" class="bt">pegar versión</button><button id="oir" class="bt">sacar del audio</button><button id="editar" class="bt">corregir</button><button id="otras" class="bt">otras letras</button></div>
-      <p class="nota">Búscala, cópiala entera y pégala aquí:</p>
+      <div class="fila"><button id="pegar" class="bt">pegar versión</button><button id="editar" class="bt">corregir</button><button id="otras" class="bt">otras letras</button></div>
+      <p class="nota">¿Prefieres otra versión? Ábrela, cópiala entera y pégala:</p>
       <div id="enlaces" class="fila"></div>
     </aside>
   </div>
@@ -70,13 +73,11 @@
     <button id="tocar" aria-label="Tocar"><svg viewBox="0 0 24 24" class="ico"><path id="tocarI" d="M7 4.2 19.5 12 7.2 20Z"/></svg></button>
     <div class="medio"><input id="pos" type="range" min="0" max="1" step="0.1" value="0" aria-label="Posición"><div class="fila sep"><span id="tiempo">0:00</span><span id="durV">0:00</span></div></div>
     <button id="vel" class="red" aria-label="Velocidad">1×</button>
-    <button id="bucle" class="red" aria-label="Repetir una parte" aria-pressed="false"><svg viewBox="0 0 24 24" class="ico"><path d="M5 11c0-3 2-4.5 5-4.5h8.5M15.5 3l3.5 3.5-3.5 3.5M19 13c0 3-2 4.5-5 4.5H5.5M8.5 21 5 17.5 8.5 14"/></svg></button>
   </footer>
 </main>
 
 <dialog id="dlg"><div class="shead"><h2 id="dlgT"></h2><button id="dlgX" class="red" aria-label="Cerrar">✕</button></div><div id="dlgC"></div></dialog>
 <div id="toast" role="status"></div>
-<audio id="audio"></audio>
 <noscript>Garabato necesita JavaScript.</noscript>
 <script src="musica.js"></script>
 <script src="app.js"></script>

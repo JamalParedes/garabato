@@ -1,7 +1,7 @@
 {
   "name": "Garabato",
   "short_name": "Garabato",
-  "description": "Busca una canción y tócala: letra, acordes, diagramas y rasgueo.",
+  "description": "Busca una canción y tócala: letra, acordes, riffs y dificultad.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

@@ -15,7 +15,7 @@ const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart
 /* ================= Guardado ================= */
 const leer = (k, x) => { try { return JSON.parse(localStorage.getItem(k)) || x; } catch (e) { return x; } };
 const escribirL = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { toast('no hay espacio para guardar'); return false; } };
-const S = Object.assign({notas: 'en', letra: 21, clic: true, cuerda: true}, leer('garabato.ajustes', {}));
+const S = Object.assign({notas: 'en', letra: 21}, leer('garabato.ajustes', {}));
 let mias = leer('garabato.canciones', {});
 if (typeof mias !== 'object' || Array.isArray(mias)) mias = {};
 
@@ -60,73 +60,102 @@ function wLine(x1, y1, x2, y2, r, amp, n) { amp = amp == null ? 1.1 : amp; n = n
   mk('path', {d: smooth([[4, 9], [60, 4], [120, 11], [190, 5], [250, 10], [296, 6]])}, $('raya'));
 })();
 
-/* ================= Fuentes de canciones ================= */
-const pedir = async (url, señal) => { const r = await fetch(url, {signal: señal}); if (!r.ok) throw Object.assign(new Error('http'), {codigo: r.status}); return r.json(); };
-const deLrclib = l => (Array.isArray(l) ? l : []).filter(r => !r.instrumental && !/karaoke/i.test(r.trackName + r.artistName)).map(r => ({uid: 'l' + r.id, titulo: r.trackName || '', artista: r.artistName || '', dur: r.duration || 0, letra: r.plainLyrics || '', lrc: r.syncedLyrics || ''}));
-const FUENTES = [
-  (q, s) => pedir('https://lrclib.net/api/search?q=' + encodeURIComponent(q), s).then(deLrclib),
-  (q, s) => pedir('https://api.lyrics.ovh/suggest/' + encodeURIComponent(q), s).then(d => (d.data || []).filter(r => !/karaoke/i.test(r.title + (r.artist && r.artist.name))).map(r => ({uid: 'o' + r.id, titulo: r.title || '', artista: r.artist && r.artist.name || '', dur: r.duration || 0, letra: '', lrc: ''}))),
-];
-let turno = 0, cortar = null;
+/* ================= Base de acordes (carpeta datos) ================= */
+const texto = async u => { const r = await fetch(u); if (!r.ok) throw Object.assign(new Error('http'), {codigo: r.status}); return r.text(); };
+const memo = f => { const m = new Map(); return k => { if (!m.has(k)) m.set(k, f(k).catch(e => { m.delete(k); throw e; })); return m.get(k); }; };
+const fila = l => { const [i, dif, titulo, artista] = l.split('\t'); return {i: +i, dif: +dif, titulo, artista}; };
+const lista = memo(async u => (await texto('datos/' + u + '.txt')).split('\n').filter(Boolean).map(fila));
+const trozo = memo(async n => (await texto(`datos/c/${n}.txt`)).split('\n'));
+const indice = memo(async () => JSON.parse(await texto('datos/indice.json')));
+const especiales = memo(async () => JSON.parse(await texto('datos/especiales.json')));
+const ficha = async i => ({...M.leerFicha((await trozo(i >> 8))[i & 255]), i, ...(await especiales())[i]});
+const archivo = p => { const b = p.replace('$', ''); return (/^[a-z0-9]+$/.test(b) ? b : '_' + [...b].map(c => c.codePointAt(0).toString(16)).join('-')) + (b === p ? '' : '$'); };
+/* Cada palabra vive en un archivo según sus primeras letras; se baja solo el de la palabra menos común */
+async function buscarLocal(q) {
+  const ix = await indice(), ws = M.plano(q).split(' ').filter(Boolean); let mejor = null;
+  ws.forEach(w => { for (let n = w.length; n > 0; n--) { const p = w.slice(0, n), c = ix[p]; if (c == null) continue;
+    const k = c < 0 && ix[p + '$'] && p === w && ws.length > 1 ? p + '$' : p, t = Math.abs(ix[k]) + (c < 0 && k === p ? 1e6 : 0);
+    if (!mejor || t < mejor.t) mejor = {k, t}; break; } });
+  if (!mejor) return [];
+  const cabe = r => { const t = (M.plano(r.titulo) + ' ' + M.plano(r.artista)).split(' '); return ws.every(w => t.some(x => x.startsWith(w))); };
+  const nota = r => { const t = M.plano(r.titulo), a = M.plano(r.artista), x = ws.join(' '); return (x === t + ' ' + a || x === a + ' ' + t || a === x ? 1e6 : t === x ? 2e4 : t.startsWith(x) ? 1500 : 0) - r.i; };
+  return (await lista('b/' + archivo(mejor.k))).filter(cabe).sort((a, b) => nota(b) - nota(a));
+}
+
+/* ================= Letras ================= */
+const pedir = async url => { const r = await fetch(url); if (!r.ok) throw Object.assign(new Error('http'), {codigo: r.status}); return r.json(); };
+const deLrclib = l => (Array.isArray(l) ? l : []).filter(r => !r.instrumental && r.plainLyrics && !/karaoke/i.test(r.trackName + r.artistName)).map(r => ({titulo: r.trackName || '', artista: r.artistName || '', dur: r.duration || 0, letra: r.plainLyrics, lrc: r.syncedLyrics || ''}));
+/* Busca la letra en varias fuentes y se queda con la que más se repite */
+async function letras(titulo, artista) {
+  const t = M.titulo(titulo), a = artista.split(', ')[0], q = encodeURIComponent; let regs = [], fallo = 0;
+  const mia = r => M.parecido(M.titulo(r.titulo), t) > .6 && (!a || M.claveArtista(r.artista).includes(M.claveArtista(a)) || M.claveArtista(a).includes(M.claveArtista(r.artista)));
+  try { regs = deLrclib(await pedir(`https://lrclib.net/api/search?track_name=${q(t)}&artist_name=${q(a)}`)).filter(mia); } catch (e) { fallo++; }
+  if (!regs.length) try { regs = deLrclib(await pedir(`https://lrclib.net/api/search?q=${q(t + ' ' + a)}`)).filter(mia); } catch (e) { fallo++; }
+  if (!regs.length && a) try { const d = await pedir(`https://api.lyrics.ovh/v1/${q(a)}/${q(t)}`); if (d.lyrics) regs = [{titulo, artista, dur: 0, letra: d.lyrics.replace(/^Paroles de la chanson.*\r?\n/i, ''), lrc: ''}]; } catch (e) { if (!e.codigo) fallo++; }
+  return regs.length ? M.masRepetido(regs).opciones : fallo ? null : [];                 // null: no hubo conexión
+}
+
+/* ================= Buscador ================= */
+let turno = 0;
+const dif = n => n ? h('span', {class: 'dif ' + (n < 4 ? 'baja' : n < 7 ? 'media' : 'alta'), title: 'Dificultad de los acordes', 'aria-label': `Dificultad ${n} de 10`}, h('b', {}, n), '/10') : null;
+const filaCancion = r => h('li', {}, h('button', {class: 'abrir', onclick: () => abrirFila(r)}, h('b', {}, r.titulo), h('span', {}, r.artista)), dif(r.dif));
+function mostrar(rs, dicho) { $('resultados').replaceChildren(...rs.map(filaCancion)); $('estado').textContent = dicho || ''; }
 async function buscar(q) {
-  const mio = ++turno; if (cortar) cortar.abort(); cortar = new AbortController();
-  $('resultados').replaceChildren(); $('mias').hidden = !!q;
-  if (!q) { $('estado').textContent = ''; return; }
+  const mio = ++turno; $('explorar').hidden = $('mias').hidden = !!q; if (!q) return mostrar([]);
   $('estado').textContent = 'buscando…';
-  const regs = []; let fallos = 0, listas = 0;
-  const pintar = () => {
-    if (mio !== turno) return;
-    const quiero = M.plano(q).split(' ');
-    const g = M.agrupar(regs).map(x => ({x, p: quiero.filter(w => (M.plano(x.titulo) + ' ' + M.plano(x.artista)).includes(w)).length / quiero.length}))
-      .sort((a, b) => b.p - a.p || b.x.regs.length - a.x.regs.length).slice(0, 25).map(o => o.x);
-    $('resultados').replaceChildren(...g.map(filaResultado));
-    $('estado').textContent = listas < FUENTES.length ? 'buscando…' : g.length ? '' : fallos === FUENTES.length ? (navigator.onLine ? 'Las fuentes no responden. Prueba en un momento.' : 'Sin internet: solo puedes abrir tus canciones guardadas.') : 'No la encontré. Prueba con otro nombre o usa «escribir una».';
-  };
-  await Promise.all(FUENTES.map(f => f(q, cortar.signal).then(r => regs.push(...r)).catch(() => fallos++).then(() => { listas++; pintar(); })));
+  try {
+    const rs = await buscarLocal(q); if (mio !== turno) return;
+    if (rs.length) return mostrar(rs.slice(0, 40));
+    // no está en la base: al menos se ofrece la letra
+    const otras = M.agrupar(deLrclib(await pedir('https://lrclib.net/api/search?q=' + encodeURIComponent(q)))).slice(0, 12); if (mio !== turno) return;
+    mostrar(otras.map(g => ({titulo: g.titulo, artista: g.artista})), otras.length ? 'No tengo los acordes de esta. Hay letra, y puedes pegarle los acordes:' : 'No la encontré. Revisa cómo está escrita o prueba solo con el título.');
+  } catch (e) { if (mio === turno) mostrar([], navigator.onLine ? 'No pude buscar. Prueba en un momento.' : 'Sin internet: abre una de tus canciones guardadas.'); }
 }
-function filaResultado(g) {
-  const o = g.opciones[0], info = [g.artista, mias[g.id] ? h('em', {}, ' · guardada') : o && o.lrc ? h('em', {}, ' · letra sincronizada') : o ? ' · con letra' : ''];
-  return h('li', {}, h('button', {class: 'abrir', onclick: () => abrirResultado(g)}, h('b', {}, g.titulo), h('span', {}, ...info)));
+const CATEGORIAS = [['populares', 'populares'], ['rock-espanol', 'rock en español'], ['latina', 'latina'], ['rock', 'rock'], ['grunge', 'grunge'], ['clasicos', 'clásicos'], ['pop', 'pop'], ['indie', 'indie'], ['punk', 'punk'], ['metal', 'metal'], ['folk', 'acústica'], ['reggae', 'reggae'], ['country', 'country'], ['blues-jazz', 'blues y jazz'], ['cristiana', 'cristiana']];
+const azar = (l, n) => { l = [...l]; const o = []; while (o.length < n && l.length) o.push(l.splice(Math.floor(Math.random() * l.length), 1)[0]); return o; };
+let cat = 'rock-espanol', nivel = 0;
+async function pintarCategoria() {
+  document.querySelectorAll('#cats button').forEach(b => b.setAttribute('aria-pressed', b.dataset.c === cat));
+  try { $('sugeridas').replaceChildren(...azar(await lista('k/' + cat), 8).map(filaCancion)); } catch (e) { $('sugeridas').replaceChildren(h('li', {}, h('p', {class: 'nota'}, 'No pude cargar las canciones.'))); }
 }
-async function abrirResultado(g) {
-  if (mias[g.id]) return abrir(mias[g.id]);
-  $('estado').textContent = 'abriendo…'; const mio = ++turno;
-  // más registros de esta canción = una votación más fiable
-  const q = `track_name=${encodeURIComponent(g.titulo)}&artist_name=${encodeURIComponent(g.artista)}`;
-  let regs = g.regs;
-  try { const mas = M.agrupar([...regs, ...deLrclib(await pedir('https://lrclib.net/api/search?' + q))].filter((r, i, v) => v.findIndex(x => x.uid === r.uid) === i)); regs = (mas.find(x => x.regs.includes(g.regs[0])) || g).regs; } catch (e) { /* se sigue con lo que ya hay */ }
-  if (!regs.some(r => r.letra)) {
-    try { const d = await pedir(`https://api.lyrics.ovh/v1/${encodeURIComponent(g.artista)}/${encodeURIComponent(g.titulo)}`); if (d.lyrics) regs = [...regs, {...g.regs[0], letra: d.lyrics.replace(/^Paroles de la chanson.*\r?\n/i, ''), lrc: ''}]; } catch (e) { /* no hay letra */ }
-  }
-  if (mio !== turno) return;
-  $('estado').textContent = '';
-  const [x] = M.agrupar(regs).sort((a, b) => b.regs.length - a.regs.length);
-  abrir(nueva(g.id, g.titulo, g.artista, x.opciones, x.opciones[0] ? x.opciones[0].dur : g.regs[0].dur));
+async function sorpresa() {
+  try { const l = nivel ? await lista('n/' + nivel) : await lista('k/populares'); abrirFila(azar(l, 1)[0]); } catch (e) { toast('no pude elegir una canción'); }
 }
-const nueva = (id, titulo, artista, opciones, dur) => ({id, titulo, artista, dur: dur || 0, opciones: opciones || [], op: 0, versiones: [], lineas: [], editada: false, bpm: 0, patron: '', sube: 0, capo: 0, capoV: 0, coinciden: 0, desfase: 0});
 
 /* ================= Canción abierta ================= */
 let C = null, tiempos = [], linea = [], acs = [], iL = -1, iA = -1, sencillos = false, bemoles = false;
+const idDe = (t, a) => M.plano(M.titulo(t)) + '|' + M.claveArtista(a);
+const nueva = (id, titulo, artista) => ({id, titulo, artista, dur: 0, dif: 0, ficha: null, opciones: [], op: 0, versiones: [], lineas: [], tabs: [], editada: false, sube: 0, capo: 0, capoV: 0, coinciden: 0});
 const guardada = () => C && !!mias[C.id];
-function guardar() { mias[C.id] = C; if (!escribirL('garabato.canciones', mias)) { if (!guardada()) delete mias[C.id]; } $('guardar').setAttribute('aria-pressed', guardada()); }
-/* Reúne letra, versiones pegadas y audio en una sola hoja */
+function guardar() { mias[C.id] = C; if (!escribirL('garabato.canciones', mias)) delete mias[C.id]; $('guardar').setAttribute('aria-pressed', guardada()); }
+const alCambiar = () => { if (guardada()) guardar(); };
+async function abrirFila(r) {
+  const id = idDe(r.titulo, r.artista); if (mias[id]) return abrir(mias[id]);
+  const c = nueva(id, r.titulo, r.artista); c.cargando = true;
+  if (r.i != null) { try { c.ficha = await ficha(r.i); } catch (e) { return toast('no pude abrir esa canción'); } c.dif = c.ficha.dif; c.dur = c.ficha.dur; }
+  abrir(c);                                                 // los acordes se ven ya; la letra llega enseguida
+  const o = await letras(c.titulo, c.artista); c.cargando = false; c.sinRed = o === null; c.opciones = o || [];
+  if (o && o[0]) c.dur = c.dur || o[0].dur;
+  if (C === c) { recalcular(); pintar(); }
+}
+/* Letra + acordes. Si el usuario pegó versiones, mandan esas; si no, la ficha de la base. */
 function recalcular() {
   if (C.editada) return;
-  const o = C.opciones[C.op];
-  let base = !o ? [] : o.lrc ? M.leerLRC(o.lrc).map(l => ({...l, t: Math.max(0, l.t + C.desfase)})) : M.leerLetra(o.letra);
-  const pegadas = C.versiones.filter(v => v.texto).map(v => M.leerPegado(v.texto)), audio = C.versiones.find(v => v.acordes);
-  if (!base.some(l => l.letra) && pegadas.length) base = pegadas.reduce((a, b) => b.lineas.length > a.lineas.length ? b : a).lineas.filter(l => !l.ac.length || l.letra).map(l => ({letra: l.letra, ac: []}));
-  const V = [...pegadas]; if (audio) V.push({lineas: M.audioAVersion(audio.acordes, base, audio.dur), audio: true});
-  const r = M.votar(base, V);
-  C.lineas = r.lineas; C.coinciden = r.coinciden; C.capoV = C.capo = r.capo;
-  C.tabs = [...new Set(pegadas.flatMap(p => p.tabs))];
+  const o = C.opciones[C.op]; let base = !o ? [] : o.lrc ? M.separarEstrofas(M.leerLRC(o.lrc), o.letra) : M.leerLetra(o.letra);
+  const V = C.versiones.map(v => M.leerPegado(v.texto));
+  if (V.length) {
+    if (!base.some(l => l.letra)) base = V.reduce((a, b) => b.lineas.length > a.lineas.length ? b : a).lineas.filter(l => !l.ac.length || l.letra).map(l => ({letra: l.letra, ac: []}));
+    const r = M.votar(base, V); C.lineas = r.lineas; C.coinciden = r.coinciden; C.capoV = C.capo = r.capo;
+  } else { C.lineas = C.ficha ? M.repartir(base, {...C.ficha, dur: o && o.dur || C.ficha.dur}) : base; C.capoV = C.capo = 0; }
+  C.tabs = [...new Set(V.flatMap(p => p.tabs))];
 }
 /* Acorde guardado -> el que se toca ahora: cejilla de la versión + cambio de tono - cejilla puesta */
 const suena = a => M.mover(a, C.capoV + C.sube);
 function visto(n) { let a = M.mover(suena(M.acorde(n)), -C.capo); if (sencillos) a = M.sencillo(a); return a; }
 const nom = a => M.escribir(a, bemoles, S.notas);
 
-/* Momento de cada línea y de cada acorde. Sin letra sincronizada, se reparte la duración entre las líneas. */
+/* Momento de cada línea y acorde, para que la hoja avance sola */
+const duracion = () => Math.max(C.dur || 0, Math.max(0, ...C.lineas.map(l => l.t || 0)) + 5, 60);
 function calcularTiempos() {
   const L = C.lineas, n = L.length, dur = duracion(), peso = l => l.letra || l.ac.length ? 1 : .4;
   tiempos = L.map(l => l.t != null ? l.t : null);
@@ -144,50 +173,73 @@ function calcularTiempos() {
     l.ac.forEach((c, k) => acs.push({i, k, n: c.n, t: c.t != null ? c.t : tiempos[i] + (l.letra ? Math.min(d * .95, canto * c.p / Math.max(l.letra.length, 1)) : d * k / l.ac.length)}));
   });
 }
-const duracion = () => { const a = $('audio'); if (a.src && isFinite(a.duration)) return a.duration; const u = Math.max(0, ...C.lineas.map(l => l.t || 0)); return Math.max(C.dur || 0, u + 5, 60); };
 
 function abrir(c) {
-  C = c; sencillos = false; parar(); quitarAudio(); R.pos = 0; R.a = R.b = null; bucleModo(false);
-  if (!C.lineas.length) recalcular();
-  $('cTitulo').textContent = C.titulo; $('cArtista').textContent = C.artista; document.title = C.titulo + ' · Garabato';
+  C = c; sencillos = false; parar(); R.pos = 0; if (!C.lineas.length) recalcular();
+  $('cTitulo').textContent = C.titulo; $('cArtista').textContent = C.artista; $('cDif').replaceChildren(dif(C.dif) || ''); document.title = C.titulo + ' · Garabato';
   $('inicio').hidden = true; $('cancion').hidden = false; document.body.classList.add('leyendo'); scrollTo(0, 0);
   if (!history.state || !history.state.c) history.pushState({c: 1}, '');
   pintar();
 }
-function cerrar() { if (!C) return; parar(); pararRasgueo(); quitarAudio(); C = null; document.title = 'Garabato'; $('cancion').hidden = true; $('inicio').hidden = false; document.body.classList.remove('leyendo'); pintarGuardadas(); if (!$('q').value.trim()) $('mias').hidden = false; }
+function cerrar() { if (!C) return; parar(); C = null; document.title = 'Garabato'; $('cancion').hidden = true; $('inicio').hidden = false; document.body.classList.remove('leyendo'); pintarGuardadas(); }
 addEventListener('popstate', cerrar);
 $('volver').onclick = () => history.back();
 
 function pintar() {
-  const todos = M.acordesDe(C.lineas), tono = M.tonalidad(todos.map(suena)), posturas = M.tonalidad(todos.map(a => M.mover(suena(a), -C.capo)));
-  bemoles = M.usaBemoles(posturas);
-  calcularTiempos(); iL = iA = -1;
+  const todos = M.acordesDe(C.lineas), tono = M.tonalidad(todos.map(suena)), pos = M.tonalidad(todos.map(a => M.mover(suena(a), -C.capo))), f = C.ficha || {};
+  bemoles = M.usaBemoles(pos); calcularTiempos(); iL = iA = -1;
   $('guardar').setAttribute('aria-pressed', guardada());
   $('tonoV').textContent = (C.sube > 0 ? '+' : '') + C.sube; $('capoV').textContent = C.capo;
-  const tn = (t, b) => nom2({r: t.r, q: '', b: null}, b) + (t.m ? ' menor' : ' mayor');
-  $('suena').textContent = !tono ? '' : `Suena en ${tn(tono, M.usaBemoles(tono))}` + (C.capo ? `, con posturas de ${tn(posturas, bemoles)} y cejilla en el traste ${C.capo}.` : '.') + (sencillos ? ' Acordes simplificados.' : '');
+  const tn = (t, b) => M.escribir({r: t.r, q: '', b: null}, b, S.notas) + (t.m ? ' menor' : ' mayor');
+  $('suena').textContent = !tono ? '' : `Suena en ${tn(tono, M.usaBemoles(tono))}` + (C.capo ? `, con posturas de ${tn(pos, bemoles)} y cejilla en el traste ${C.capo}.` : '.') + (sencillos ? ' Acordes simplificados.' : '')
+    + (f.capo > 0 && f.capo < 5 && !C.capo && !C.sube ? ` Para tocar encima del disco, prueba la cejilla en el ${f.capo}.` : '') + (f.bpm ? ` ${f.bpm} bpm.` : '');
   $('facil').setAttribute('aria-pressed', sencillos); $('facil').disabled = !tono;
-  pintarHoja(); pintarDiagramas(); pintarRasgueo();
-  $('tabs').replaceChildren(...(C.tabs && C.tabs.length ? [h('h2', {}, 'Tablatura'), ...C.tabs.map(t => h('pre', {tabindex: 0}, t))] : []));
+  pintarHoja(); pintarDiagramas(); pintarExtras();
   const q = encodeURIComponent(`${C.titulo} ${C.artista}`), sitio = s => `https://duckduckgo.com/?q=${encodeURIComponent('site:' + s + ' ')}${q}`;
-  $('enlaces').replaceChildren(...[['Ultimate Guitar', `https://www.ultimate-guitar.com/search.php?search_type=title&value=${q}`], ['Cifra Club', sitio('cifraclub.com')], ['LaCuerda', sitio('lacuerda.net')], ['Songsterr (tabs)', `https://www.songsterr.com/?pattern=${q}`], ['YouTube', `https://www.youtube.com/results?search_query=${q}`]]
+  $('enlaces').replaceChildren(...[['Ultimate Guitar', `https://www.ultimate-guitar.com/search.php?search_type=title&value=${q}`], ['Cifra Club', sitio('cifraclub.com')], ['LaCuerda', sitio('lacuerda.net')], ['Songsterr', `https://www.songsterr.com/?pattern=${q}`], ['YouTube', `https://www.youtube.com/results?search_query=${q}+guitarra`]]
     .map(([n, u]) => h('a', {href: u, target: '_blank', rel: 'noopener'}, n)));
   $('otras').hidden = C.opciones.length < 2;
   $('pos').max = duracion(); $('durV').textContent = mmss(duracion());
   cuadro(true);
 }
-const nom2 = (a, b) => M.escribir(a, b, S.notas);
+
+/* Riff y rasgueo: solo los que son de verdad de esta canción */
+function tabular(riff) {
+  const f = ['e', 'B', 'G', 'D', 'A', 'E'].map(x => x + '|');
+  riff.split(' ').forEach(t => {
+    if (t === '|') return f.forEach((_, i) => { f[i] += '-|'; });
+    const n = {}; if (t !== '-') t.split('+').forEach(x => { const [c, tr] = x.split('.'); n[c] = tr; });
+    const w = Math.max(1, ...Object.values(n).map(x => x.length)); f.forEach((_, i) => { f[i] += '-' + (n[i + 1] || '').padEnd(w, '-'); });
+  });
+  return f.map(l => l + '-|').join('\n');
+}
+function sonarRiff(riff) {
+  sonido(); let t = ctx.currentTime + .05; if (!salida) { salida = ctx.createDynamicsCompressor(); salida.connect(ctx.destination); }
+  riff.split(' ').filter(x => x !== '|').forEach(x => { if (x !== '-') x.split('+').forEach(y => { const [c, tr] = y.split('.'); nota(AL_AIRE[6 - c] + +tr, t, .4, .5); }); t += .26; });
+}
+function pintarExtras() {
+  const f = C.ficha || {}, out = [], arriba = [], q = encodeURIComponent(`${C.titulo} ${C.artista}`);
+  if (f.riff) { const [n, af, r] = f.riff; arriba.push(h('h2', {}, n), h('pre', {tabindex: 0}, tabular(r)), h('div', {class: 'fila'}, h('button', {class: 'bt', onclick: () => sonarRiff(r)}, 'oír el riff'), af ? h('span', {class: 'nota'}, 'Afinación: ' + af + '.') : null)); }
+  if (C.tabs && C.tabs.length) out.push(h('h2', {}, 'Tablatura'), ...C.tabs.map(t => h('pre', {tabindex: 0}, t)));
+  out.push(h('h2', {}, 'Rasgueo'));
+  if (f.ras) {
+    const r = rng(5), A = {D: () => [wLine(15, 5, 15, 38, r, 1), wLine(15, 38, 7, 28, r, .5, 2), wLine(15, 38, 23, 28, r, .5, 2)], U: () => [wLine(15, 38, 15, 5, r, 1), wLine(15, 5, 7, 15, r, .5, 2), wLine(15, 5, 23, 15, r, .5, 2)], '-': () => []};
+    out.push(h('div', {id: 'rasgueo'}, [...f.ras[0]].map((s, i) => { const v = mk('svg', {viewBox: '0 0 30 44', 'aria-hidden': 'true'}); A[s]().forEach(d => mk('path', {d}, v)); return h('div', {class: 'gol', title: {D: 'abajo', U: 'arriba', '-': 'no toques'}[s]}, v, i % 2 ? 'y' : String(i / 2 + 1)); })), h('p', {class: 'nota'}, 'El de esta canción, según ' + f.ras[1] + '.'));
+  } else out.push(h('p', {class: 'nota'}, 'No tengo el original de esta canción y no te voy a inventar uno. ', h('a', {href: `https://www.youtube.com/results?search_query=${q}+rasgueo+guitarra`, target: '_blank', rel: 'noopener'}, 'Verlo en video')));
+  $('riff').replaceChildren(...arriba); $('extras').replaceChildren(...out);
+}
 
 function pintarHoja() {
   const cont = $('hoja'), out = [], con = C.lineas.some(l => l.ac.length); linea = [];
-  if (!con) out.push(h('div', {class: 'aviso'}, h('b', {}, C.lineas.length ? 'Falta ponerle los acordes' : 'No encontré la letra'),
-    h('p', {}, 'Sácalos del audio de la canción, o pega una versión de otra página. Si pegas varias, me quedo con lo que más se repite.'),
-    h('div', {class: 'fila'}, h('button', {class: 'bt lleno', onclick: hojaAudio}, 'sacar del audio'), h('button', {class: 'bt', onclick: hojaPegar}, 'pegar versión'))));
-  else if (C.versiones.length) out.push(h('p', {class: 'nota'}, C.editada ? 'Corregida por ti.' : C.versiones.length === 1 ? (C.versiones[0].acordes ? 'Acordes sacados del audio: son aproximados.' : 'Acordes de 1 versión.') : `${C.coinciden} de ${C.versiones.length} versiones coinciden.`));
+  const letra = C.lineas.some(l => l.letra), rep = C.versiones.length;
+  if (C.cargando) out.push(h('p', {class: 'nota'}, con ? 'Acordes listos. Trayendo la letra…' : 'Trayendo la letra…'));
+  else if (!con) out.push(h('div', {class: 'aviso'}, h('b', {}, letra ? 'No tengo los acordes de esta' : 'No encontré esta canción'), h('p', {}, 'Ábrela en una de las páginas de «Más versiones», cópiala entera y pégala aquí. Si pegas varias, me quedo con lo que más se repite.'), h('button', {class: 'bt lleno', onclick: hojaPegar}, 'pegar versión')));
+  else out.push(h('p', {class: 'nota'}, C.editada ? 'Corregida por ti.' : rep ? (rep === 1 ? 'Acordes de la versión que pegaste.' : `${C.coinciden} de ${rep} versiones coinciden.`)
+    : letra ? 'El lugar de cada acorde sobre la letra es aproximado.' : C.sinRed ? 'Sin conexión para traer la letra: aquí están los acordes por secciones.' : 'No encontré la letra: aquí están los acordes por secciones.'));
   C.lineas.forEach((l, i) => {
     if (l.sec) out.push(h('div', {class: 'sec'}, l.sec));
     const e = h('div', {class: 'ln' + (l.letra ? l.ac.length ? ' ca' : '' : l.ac.length ? ' solo' : ''), onclick: () => tocarLinea(i)});
-    if (!l.letra) l.ac.forEach((c, k) => e.append(h('i', {'data-k': k}, nom(visto(c.n)))));
+    if (!l.letra) { l.ac.forEach((c, k) => e.append(h('i', {'data-k': k}, nom(visto(c.n))))); if (l.veces > 1) e.append(h('span', {class: 'veces'}, '×' + l.veces)); }
     else {
       // cada acorde se pega al trozo de palabra que empieza debajo, para que al partirse la línea no se separen
       let p = 0; const s = l.letra;
@@ -201,7 +253,7 @@ function pintarHoja() {
     }
     linea.push(e); out.push(e);
   });
-  cont.replaceChildren(...out); marcarBucle();
+  cont.replaceChildren(...out);
 }
 
 /* ================= Diagramas ================= */
@@ -231,7 +283,7 @@ function pintarDiagramas() {
   const v = new Map(); C.lineas.forEach(l => l.ac.forEach(c => { const a = visto(c.n), k = M.escribir(a); if (!v.has(k)) v.set(k, a); }));
   $('diagramas').replaceChildren(...(v.size ? [...v].map(([k, a]) => {
     const n = posturas(a).length;
-    return h('div', {class: 'dg', 'data-n': k}, h('button', {'aria-label': 'Oír ' + nom(a), onclick: () => sonarAcorde(a, 0, 1)}, h('span', {class: 'n'}, nom(a)), dibujar(a)),
+    return h('div', {class: 'dg', 'data-n': k}, h('button', {'aria-label': 'Oír ' + nom(a), onclick: () => sonarAcorde(a)}, h('span', {class: 'n'}, nom(a)), dibujar(a)),
       n > 1 ? h('button', {class: 'otro', onclick: () => { elegida[k] = ((elegida[k] || 0) + 1) % n; pintarDiagramas(); cuadro(true); }}, `otra (${(elegida[k] || 0) + 1}/${n})`) : null);
   }) : [h('p', {class: 'nota'}, 'Aparecen cuando la canción tenga acordes.')]));
 }
@@ -247,75 +299,35 @@ function cuerda(m) {   // cuerda pulsada, como en el Afinador: los agudos se apa
   return pulsadas[m] = b;
 }
 let salida = null;
-function sonarAcorde(a, cuando, fuerza, arriba, corto) {
-  sonido(); const p = postura(a); if (!p) return;
+function sonarAcorde(a) {
+  const p = postura(a); if (!p) return; sonido();
   if (!salida) { salida = ctx.createDynamicsCompressor(); salida.connect(ctx.destination); }
-  const notas = p[0].map((f, i) => f < 0 ? null : AL_AIRE[i] + C.capo + (f ? f + p[2] - 1 : 0)).filter(x => x != null); if (arriba) { notas.reverse(); notas.length = Math.min(4, notas.length); }
-  const t0 = (cuando || ctx.currentTime + .03);
-  notas.forEach((m, i) => { const s = ctx.createBufferSource(), g = ctx.createGain(), t = t0 + i * .011; s.buffer = cuerda(m); g.gain.setValueAtTime(.24 * fuerza, t); g.gain.setTargetAtTime(0, t + (corto ? .03 : .9), corto ? .02 : .3); s.connect(g).connect(salida); s.start(t); s.stop(t + (corto ? .2 : 1.8)); });
+  p[0].map((f, i) => f < 0 ? null : AL_AIRE[i] + C.capo + (f ? f + p[2] - 1 : 0)).filter(x => x != null).forEach((m, i) => nota(m, ctx.currentTime + .03 + i * .011, .24, 1.8));
 }
-function clic(t, fuerte) { const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = fuerte ? 1500 : 1000; g.gain.setValueAtTime(.18, t); g.gain.exponentialRampToValueAtTime(.001, t + .05); o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + .06); }
+function nota(m, t, vol, dura) { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = cuerda(m); g.gain.setValueAtTime(vol, t); g.gain.setTargetAtTime(0, t + dura * .5, dura * .17); s.connect(g).connect(salida); s.start(t); s.stop(t + dura); }
 
-/* ================= Rasgueo ================= */
-const patron = () => M.PATRONES.find(p => p.id === C.patron) || M.PATRONES.find(p => p.id === M.sugerir(4, bpm()));
-const bpm = () => C.bpm || 100;
-const G = {on: false, paso: 0, prox: 0, reloj: 0, golpes: []};
-function pintarRasgueo() {
-  const p = patron(), r = rng(5), cuenta = p.c === 6 ? ['1', '2', '3', '4', '5', '6'] : [...p.p].map((_, i) => i % 2 ? 'y' : String(i / 2 + 1));
-  $('rasgueo').replaceChildren(...G.golpes = [...p.p].map((s, i) => {
-    const v = mk('svg', {viewBox: '0 0 30 44', 'aria-hidden': 'true'});
-    ({D: () => [wLine(15, 5, 15, 38, r, 1), wLine(15, 38, 7, 28, r, .5, 2), wLine(15, 38, 23, 28, r, .5, 2)], U: () => [wLine(15, 38, 15, 5, r, 1), wLine(15, 5, 7, 15, r, .5, 2), wLine(15, 5, 23, 15, r, .5, 2)], x: () => [wLine(7, 14, 23, 30, r, 1), wLine(23, 14, 7, 30, r, 1)], '-': () => []})[s]().forEach(d => mk('path', {d}, v));
-    return h('div', {class: 'gol', title: {D: 'abajo', U: 'arriba', x: 'golpe apagado', '-': 'no toques'}[s]}, v, cuenta[i]);
-  }));
-  $('patron').replaceChildren(...M.PATRONES.map(x => h('option', {value: x.id, selected: x === p}, `${x.n} (${x.c === 6 ? '6/8' : x.c + '/4'})`)));
-  $('bpmV').textContent = bpm();
-}
-$('patron').onchange = e => { C.patron = e.target.value; G.paso = 0; pintarRasgueo(); alCambiar(); };
-const ponerBpm = d => { C.bpm = Math.max(40, Math.min(220, bpm() + d)); pintarRasgueo(); alCambiar(); };
-$('bpmMenos').onclick = () => ponerBpm(-4); $('bpmMas').onclick = () => ponerBpm(4);
-function pararRasgueo() { G.on = false; clearInterval(G.reloj); $('practicar').setAttribute('aria-pressed', false); G.golpes.forEach(e => e.classList.remove('on')); }
-$('practicar').onclick = () => {
-  if (G.on) return pararRasgueo();
-  sonido(); G.on = true; G.paso = 0; G.prox = ctx.currentTime + .15; $('practicar').setAttribute('aria-pressed', true);
-  // practica con los acordes de la canción, uno por compás
-  const lista = acs.map(a => visto(a.n)).filter((a, i, v) => !i || M.escribir(a) !== M.escribir(v[i - 1]));
-  G.reloj = setInterval(() => {
-    const p = patron(), n = p.p.length;
-    if (G.prox < ctx.currentTime - .2) G.prox = ctx.currentTime + .05;                         // la pestaña estuvo dormida
-    while (G.prox < ctx.currentTime + .12) {
-      const i = G.paso % n, s = p.p[i], a = lista[Math.floor(G.paso / n) % (lista.length || 1)], t = G.prox;
-      if (S.clic && (p.c === 6 ? i % 3 === 0 : i % 2 === 0)) clic(t, i === 0);
-      if (S.cuerda && a && s !== '-') sonarAcorde(a, t, i === 0 ? 1 : .75, s === 'U', s === 'x');
-      const col = G.golpes[i]; setTimeout(() => { if (!G.on) return; G.golpes.forEach(e => e.classList.toggle('on', e === col)); if (a && !R.on) document.querySelectorAll('.dg').forEach(e => e.classList.toggle('on', e.dataset.n === M.escribir(a))); }, Math.max(0, (t - ctx.currentTime) * 1000));
-      G.paso++; G.prox += 60 / bpm() / (p.c === 6 ? 3 : 2) ;
-    }
-  }, 30);
-};
-
-/* ================= Tocar: la letra avanza sola ================= */
-const R = {on: false, pos: 0, ini: 0, vel: 1, a: null, b: null, elige: false}, au = $('audio');
-const ahora = () => au.src ? au.currentTime : R.on ? R.pos + (performance.now() - R.ini) / 1000 * R.vel : R.pos;
-function ir(t) { t = Math.max(0, Math.min(t, duracion())); if (au.src) au.currentTime = t; R.pos = t; R.ini = performance.now(); cuadro(true); }
+/* ================= La hoja avanza sola ================= */
+const R = {on: false, pos: 0, ini: 0, vel: 1};
+const ahora = () => R.on ? R.pos + (performance.now() - R.ini) / 1000 * R.vel : R.pos;
+function ir(t) { R.pos = Math.max(0, Math.min(t, duracion())); R.ini = performance.now(); cuadro(true); }
 let pantalla = null;
 function tocar() {
   if (!C) return; if (R.on) return parar();
   if (ahora() >= duracion() - .3) ir(0);
-  if (au.src) au.play().catch(() => { parar(); toast('no pude reproducir el audio'); });
   R.ini = performance.now(); R.on = true; $('tocarI').setAttribute('d', 'M8 4.5V19.5M16 4.5V19.5'); $('tocar').setAttribute('aria-label', 'Pausar'); $('tocarI').style.strokeWidth = 5;
   if (navigator.wakeLock) navigator.wakeLock.request('screen').then(w => { R.on ? pantalla = w : w.release(); }).catch(() => {});
-  cuadro(true); requestAnimationFrame(bucleCuadro);
+  cuadro(true); requestAnimationFrame(avanzar);
 }
 function parar() {
-  if (R.on) R.pos = ahora(); R.on = false; au.pause();
+  if (R.on) R.pos = ahora(); R.on = false;
   $('tocarI').setAttribute('d', 'M7 4.2 19.5 12 7.2 20Z'); $('tocarI').style.strokeWidth = ''; $('tocar').setAttribute('aria-label', 'Tocar');
   if (pantalla) { pantalla.release().catch(() => {}); pantalla = null; }
 }
 let ult = 0;
-function bucleCuadro(t) { if (!R.on) return; if (t - ult > 60) { ult = t; cuadro(); } requestAnimationFrame(bucleCuadro); }
+function avanzar(t) { if (!R.on) return; if (t - ult > 60) { ult = t; cuadro(); } requestAnimationFrame(avanzar); }
 function cuadro(forzar) {
   if (!C) return;
   let t = ahora();
-  if (R.on && R.b != null && t >= finLinea(R.b)) return ir(tiempos[R.a]);
   if (R.on && t >= duracion()) { parar(); t = R.pos = duracion(); }
   let l = -1; for (let i = 0; i < tiempos.length && tiempos[i] <= t + .05; i++) l = i;
   let a = -1; for (let i = 0; i < acs.length && acs[i].t <= t + .05; i++) a = i;
@@ -338,23 +350,11 @@ function cuadro(forzar) {
     iA = a;
   }
 }
-const finLinea = i => i + 1 < tiempos.length ? tiempos[i + 1] : duracion();
 $('tocar').onclick = tocar; $('pos').oninput = e => ir(+e.target.value);
-$('vel').onclick = () => { const v = [1, .9, .8, .7, .6, .5, 1.1, 1.25]; const p = ahora(); R.vel = v[(v.indexOf(R.vel) + 1) % v.length]; R.pos = p; R.ini = performance.now(); au.playbackRate = R.vel; $('vel').textContent = String(R.vel).replace('.', ',') + '×'; };
-function marcarBucle() { linea.forEach((e, i) => e.classList.toggle('bu', R.a != null && i >= R.a && i <= (R.b == null ? R.a : R.b))); }
-function bucleModo(on) { R.elige = on; if (!on) R.a = R.b = null; $('bucle').setAttribute('aria-pressed', on); marcarBucle(); }
-$('bucle').onclick = () => { bucleModo(!R.elige); if (R.elige) toast('toca la primera línea y luego la última'); };
-function tocarLinea(i) {
-  if (getSelection().toString()) return;
-  if (R.elige && R.b == null) { if (R.a == null) R.a = i; else { [R.a, R.b] = [Math.min(R.a, i), Math.max(R.a, i)]; ir(tiempos[R.a]); toast('se repetirá esta parte'); } return marcarBucle(); }
-  ir(tiempos[i]);
-}
-function quitarAudio() { au.pause(); if (au.src) { URL.revokeObjectURL(au.src); au.removeAttribute('src'); au.load(); } }
-function ponerAudio(blob) { quitarAudio(); au.src = URL.createObjectURL(blob); au.preservesPitch = true; au.playbackRate = R.vel; au.onloadedmetadata = () => { if (C) { pintar(); } }; }
-document.addEventListener('visibilitychange', () => { if (document.hidden && G.on) pararRasgueo(); });
+$('vel').onclick = () => { const v = [1, .9, .8, .7, .6, .5, 1.1, 1.25], p = ahora(); R.vel = v[(v.indexOf(R.vel) + 1) % v.length]; R.pos = p; R.ini = performance.now(); $('vel').textContent = String(R.vel).replace('.', ',') + '×'; };
+const tocarLinea = i => { if (!getSelection().toString()) ir(tiempos[i]); };
 
 /* ================= Tono y cejilla ================= */
-const alCambiar = () => { if (guardada()) guardar(); };
 const cambiarTono = d => { C.sube = M.mod(C.sube + d + 5, 12) - 5; pintar(); alCambiar(); };
 const cambiarCapo = d => { C.capo = Math.max(0, Math.min(11, C.capo + d)); pintar(); alCambiar(); };
 $('tonoMenos').onclick = () => cambiarTono(-1); $('tonoMas').onclick = () => cambiarTono(1); $('capoMenos').onclick = () => cambiarCapo(-1); $('capoMas').onclick = () => cambiarCapo(1);
@@ -370,12 +370,12 @@ function aplicar(m) { C.editada = false; C.sube = 0; sencillos = false; recalcul
 
 function hojaPegar() {
   const ta = h('textarea', {class: 'campo', 'aria-label': 'Letra con acordes', placeholder: 'Am              G\nPega aquí la letra con los acordes encima,\no con los acordes [Am]entre corchetes.'});
-  const lista = C.versiones.map(v => h('div', {class: 'op'}, h('span', {}, v.nombre, h('small', {}, v.acordes ? `${v.acordes.length} cambios de acorde` : `${M.acordesDe(M.leerPegado(v.texto).lineas).length} acordes`)), h('button', {class: 'red', 'aria-label': 'Quitar ' + v.nombre, onclick: () => { if (!seguro()) return; C.versiones = C.versiones.filter(x => x !== v); aplicar(); hojaPegar(); }}, '✕')));
+  const lista = C.versiones.map(v => h('div', {class: 'op'}, h('span', {}, v.nombre, h('small', {}, `${M.acordesDe(M.leerPegado(v.texto).lineas).length} acordes`)), h('button', {class: 'red', 'aria-label': 'Quitar ' + v.nombre, onclick: () => { if (!seguro()) return; C.versiones = C.versiones.filter(x => x !== v); aplicar(); hojaPegar(); }}, '✕')));
   ventana('Pegar versión', ta, h('button', {class: 'bt lleno', onclick: () => {
     const r = M.leerPegado(ta.value), n = M.acordesDe(r.lineas).length;
     if (!n && !r.tabs.length) return toast('no encontré acordes en ese texto');
     const k = t => M.plano(M.aTexto(M.leerPegado(t).lineas)) + M.leerPegado(t).tabs.join();
-    if (C.versiones.some(v => v.texto && k(v.texto) === k(ta.value))) return toast('esa versión ya la tienes');
+    if (C.versiones.some(v => k(v.texto) === k(ta.value))) return toast('esa versión ya la tienes');
     if (!seguro()) return;
     let i = 1; while (C.versiones.some(v => v.nombre === 'Versión ' + i)) i++;
     C.versiones.push({nombre: 'Versión ' + i, texto: ta.value}); aplicar(`leí ${n} acordes` + (r.tabs.length ? ` y ${r.tabs.length} tablaturas` : '')); dlg.close();
@@ -388,58 +388,10 @@ function hojaEditar() {
     h('button', {class: 'bt lleno', onclick: () => { C.lineas = M.conservarTiempos(M.leerPegado(ta.value).lineas, C.lineas); C.editada = true; guardar(); pintar(); dlg.close(); toast('corregida y guardada'); }}, 'guardar'));
 }
 function hojaOtras() {
-  ventana('Otras letras', C.opciones.map((o, i) => h('button', {class: 'op' + (i === C.op ? ' on' : ''), onclick: () => { if (!seguro()) return; C.op = i; C.dur = o.dur || C.dur; const g = guardada(); C.editada = false; recalcular(); if (g) guardar(); pintar(); dlg.close(); }},
+  ventana('Otras letras', C.opciones.map((o, i) => h('button', {class: 'op' + (i === C.op ? ' on' : ''), onclick: () => { if (!seguro()) return; C.op = i; const g = guardada(); C.editada = false; recalcular(); if (g) guardar(); pintar(); dlg.close(); }},
     h('span', {}, o.letra.split('\n').filter(l => l.trim()).slice(0, 2).join(' / '), h('small', {}, `se repite ${o.veces} ${o.veces === 1 ? 'vez' : 'veces'}${o.lrc ? ' · sincronizada' : ''}`)))));
 }
-$('pegar').onclick = hojaPegar; $('editar').onclick = hojaEditar; $('otras').onclick = hojaOtras; $('oir').onclick = () => hojaAudio();
-
-/* ================= Acordes desde el audio ================= */
-function hojaAudio() {
-  const f = h('input', {type: 'file', accept: 'audio/*,video/mp4,video/webm', hidden: true, onchange: () => f.files[0] && analizar(f.files[0])});
-  const op = (t, d, fn) => h('button', {class: 'op', onclick: fn}, h('span', {}, t, h('small', {}, d)));
-  const pest = navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia && !/Firefox|Mobi|Android|iPhone|iPad/.test(navigator.userAgent), a = C.versiones.find(v => v.acordes), sinc = C.opciones[C.op] && C.opciones[C.op].lrc;
-  const mover = d => { if (!seguro()) return; C.desfase = +(C.desfase + d).toFixed(1); aplicar(); hojaAudio(); };
-  ventana('Sacar del audio', f, op('Un archivo', 'MP3, M4A, WAV… Es lo que mejor funciona, y además suena mientras tocas.', () => f.click()),
-    op('El micrófono', 'Pon la canción cerca y empieza a grabar justo cuando arranque.', () => grabar(false)),
-    pest ? op('Otra pestaña', 'Elige la pestaña donde suena y marca «compartir audio».', () => grabar(true)) : null,
-    a && sinc ? h('div', {class: 'op'}, h('span', {}, 'Letra ' + (C.desfase ? `movida ${String(C.desfase).replace('.', ',')} s` : 'en su sitio'), h('small', {}, 'si va antes o después que el audio')), h('div', {class: 'fila'}, h('button', {class: 'bt', onclick: () => mover(-.5)}, 'antes'), h('button', {class: 'bt', onclick: () => mover(.5)}, 'después'))) : null,
-    h('p', {class: 'nota'}, 'El audio no sale de tu equipo ni se guarda. Los acordes son aproximados: distingue mayores y menores, y puedes corregirlos.'));
-}
-async function grabar(pestana) {
-  let st;
-  try {
-    if (!navigator.mediaDevices) throw Object.assign(new Error(), {name: 'https'});
-    const limpio = {echoCancellation: false, noiseSuppression: false, autoGainControl: false};
-    st = pestana ? await navigator.mediaDevices.getDisplayMedia({video: true, audio: {...limpio, suppressLocalAudioPlayback: false}}) : await navigator.mediaDevices.getUserMedia({audio: limpio});
-  } catch (e) { return toast(e.name === 'NotAllowedError' ? 'no diste permiso' : e.name === 'https' ? 'el micrófono solo funciona en páginas https' : e.name === 'NotFoundError' ? 'no encontré un micrófono' : 'no pude abrir el sonido'); }
-  if (!st.getAudioTracks().length) { st.getTracks().forEach(t => t.stop()); return toast('esa pestaña no compartió su audio'); }
-  const trozos = [], rec = new MediaRecorder(new MediaStream(st.getAudioTracks())), t0 = performance.now(), v = h('div', {class: 'reloj'}, '0:00');
-  let vale = false; const tic = setInterval(() => { const s = (performance.now() - t0) / 1000; v.textContent = mmss(s); if (s > 600) fin(true); }, 250);
-  const fin = ok => { vale = ok; if (rec.state !== 'inactive') rec.stop(); };
-  rec.ondataavailable = e => e.data.size && trozos.push(e.data);
-  rec.onstop = () => { clearInterval(tic); st.getTracks().forEach(t => t.stop()); alCerrar = null; if (vale && trozos.length) analizar(new Blob(trozos, {type: rec.mimeType})); };
-  st.getAudioTracks()[0].onended = () => fin(true); rec.start(1000);
-  ventana('Escuchando…', v, h('p', {class: 'nota'}, 'Deja sonar la canción completa, o la parte que quieras tocar.'), h('button', {class: 'bt lleno', onclick: () => fin(true)}, 'listo'));
-  alCerrar = () => fin(false);
-}
-async function analizar(blob) {
-  const cancion = C, barra = h('progress', {max: 1, value: 0}), txt = h('p', {}, 'Leyendo el audio…'); let w = null, cancelado = false;
-  ventana('Buscando los acordes', txt, barra); alCerrar = () => { cancelado = true; if (w) w.terminate(); };
-  try {
-    const datos = await blob.arrayBuffer(); let b;
-    // 11 kHz basta para los acordes y gasta cuatro veces menos memoria
-    try { b = await new OfflineAudioContext(1, 1, 11025).decodeAudioData(datos.slice(0)); } catch (e) { b = await new OfflineAudioContext(1, 1, 44100).decodeAudioData(datos); }
-    if (cancelado) return;
-    const x = new Float32Array(b.length); for (let c = 0; c < b.numberOfChannels; c++) { const d = b.getChannelData(c); for (let i = 0; i < x.length; i++) x[i] += d[i] / b.numberOfChannels; }
-    txt.textContent = 'Escuchando nota por nota…';
-    const r = await new Promise((ok, mal) => { w = new Worker('trabajador.js'); w.onerror = mal; w.onmessage = e => e.data.avance != null ? barra.value = e.data.avance : ok(e.data); w.postMessage({x, sr: b.sampleRate}, [x.buffer]); });
-    w.terminate(); if (cancelado || C !== cancion) return; alCerrar = null;
-    if (r.acordes.length < 2) { dlg.close(); return toast('no distinguí acordes en ese audio'); }
-    if (!seguro()) return dlg.close();
-    C.versiones = C.versiones.filter(v => !v.acordes); C.versiones.push({nombre: 'Del audio', acordes: r.acordes, dur: +r.dur.toFixed(1)}); C.bpm = r.bpm;
-    dlg.close(); ponerAudio(blob); aplicar(`listo: ${r.acordes.length} cambios de acorde, ${r.bpm} bpm`);
-  } catch (e) { alCerrar = null; if (dlg.open) dlg.close(); if (!cancelado) toast('no pude leer ese audio'); }
-}
+$('pegar').onclick = hojaPegar; $('editar').onclick = hojaEditar; $('otras').onclick = hojaOtras;
 
 /* ================= Inicio ================= */
 function pintarGuardadas() {
@@ -453,18 +405,17 @@ $('buscador').onsubmit = e => { e.preventDefault(); clearTimeout(espera); $('q')
 $('nueva').onclick = () => {
   const t = h('input', {class: 'campo', maxlength: 120}), a = h('input', {class: 'campo', maxlength: 120}); t.value = $('q').value;
   ventana('Escribir una', h('label', {}, 'Canción', t), h('label', {}, 'Artista', a), h('button', {class: 'bt lleno', onclick: () => {
-    const ti = t.value.trim(); if (!ti) return t.focus(); const id = M.plano(ti) + '|' + M.claveArtista(a.value); dlg.close(); abrir(mias[id] || nueva(id, ti, a.value.trim())); if (!C.versiones.length) hojaPegar();
+    const ti = t.value.trim(); if (!ti) return t.focus(); const id = idDe(ti, a.value); dlg.close(); abrir(mias[id] || nueva(id, ti, a.value.trim())); if (!C.versiones.length) hojaPegar();
   }}, 'seguir'));
 };
 $('ajustes').onclick = () => {
   const cambia = () => { escribirL('garabato.ajustes', S); aplicarAjustes(); };
-  const si = (k, t) => h('button', {class: 'op' + (S[k] ? ' on' : ''), role: 'switch', 'aria-checked': S[k], onclick: e => { S[k] = !S[k]; e.currentTarget.classList.toggle('on', S[k]); e.currentTarget.setAttribute('aria-checked', S[k]); e.currentTarget.lastChild.textContent = S[k] ? 'sí' : 'no'; cambia(); }}, h('span', {}, t), h('span', {}, S[k] ? 'sí' : 'no'));
   const f = h('input', {type: 'file', accept: '.json,application/json', hidden: true, onchange: () => f.files[0] && importar(f.files[0])});
   const tam = h('input', {type: 'range', min: 16, max: 34, value: S.letra, oninput: e => { S.letra = +e.target.value; cambia(); }});
   const nt = h('select', {onchange: e => { S.notas = e.target.value; cambia(); }}, h('option', {value: 'en', selected: S.notas === 'en'}, 'C D E F G A B'), h('option', {value: 'es', selected: S.notas === 'es'}, 'Do Re Mi Fa Sol La Si'));
-  ventana('Ajustes', h('label', {}, 'Nombres de las notas', h('br'), nt), h('label', {}, 'Tamaño de la letra', tam), si('clic', 'Metrónomo al practicar'), si('cuerda', 'Oír la guitarra al practicar'), f,
+  ventana('Ajustes', h('label', {}, 'Nombres de las notas', h('br'), nt), h('label', {}, 'Tamaño de la letra', tam), f,
     h('div', {class: 'fila'}, h('button', {class: 'bt', onclick: exportar}, 'exportar canciones'), h('button', {class: 'bt', onclick: () => f.click()}, 'importar')), h('p', {class: 'nota'}, 'Exporta en la laptop e importa en el celular para llevar tus canciones.'),
-    h('p', {class: 'nota'}, 'Letras: LRCLIB y lyrics.ovh. Diagramas: chords-db, de David Rubert (MIT). En la laptop: espacio toca o pausa, ← → cambian el tono.'));
+    h('p', {class: 'nota'}, 'Acordes: Chordonomicon, de Kantarelis y otros (CC BY-NC 4.0). Letras: LRCLIB y lyrics.ovh. Diagramas: chords-db, de David Rubert (MIT).'));
 };
 function exportar() { const a = h('a', {download: 'garabato-canciones.json', href: URL.createObjectURL(new Blob([JSON.stringify({garabato: 1, canciones: mias})], {type: 'application/json'}))}); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
 /* Reconstruye cada canción campo por campo: un archivo dañado no debe romper la app */
@@ -472,11 +423,15 @@ function limpiarCancion(c) {
   if (!c || typeof c !== 'object' || typeof c.titulo !== 'string' || !c.titulo) return null;
   const t = x => typeof x === 'string' ? x : '', n = (x, d) => Number.isFinite(x) ? x : d, l = x => Array.isArray(x) ? x.filter(y => y && typeof y === 'object') : [];
   const ac = x => l(x).filter(a => M.acorde(t(a.n))).map(a => ({p: Math.max(0, n(a.p, 0)), n: a.n, ...(Number.isFinite(a.t) ? {t: a.t} : {})}));
-  const o = nueva(M.plano(c.titulo) + '|' + M.claveArtista(t(c.artista)), c.titulo, t(c.artista), l(c.opciones).map(o => ({letra: t(o.letra), lrc: t(o.lrc), dur: n(o.dur, 0), veces: n(o.veces, 1)})), n(c.dur, 0));
-  o.op = o.opciones[c.op] ? c.op : 0; o.lineas = l(c.lineas).map(x => ({letra: t(x.letra), ac: ac(x.ac), ...(Number.isFinite(x.t) ? {t: x.t} : {}), ...(t(x.sec) ? {sec: x.sec} : {})}));
-  o.versiones = l(c.versiones).filter(v => t(v.texto) || Array.isArray(v.acordes)).map(v => v.texto ? {nombre: t(v.nombre), texto: v.texto} : {nombre: t(v.nombre), acordes: ac(v.acordes).filter(a => a.t != null), dur: n(v.dur, 0)});
-  o.tabs = (Array.isArray(c.tabs) ? c.tabs : []).filter(x => typeof x === 'string'); o.editada = !!c.editada; o.patron = t(c.patron);
-  ['bpm', 'sube', 'capo', 'capoV', 'coinciden', 'desfase'].forEach(k => { o[k] = n(c[k], 0); }); return o;
+  const o = nueva(idDe(c.titulo, t(c.artista)), c.titulo, t(c.artista)); o.dur = n(c.dur, 0); o.opciones = l(c.opciones).map(o => ({letra: t(o.letra), lrc: t(o.lrc), dur: n(o.dur, 0), veces: n(o.veces, 1)}));
+  o.op = o.opciones[c.op] ? c.op : 0; o.lineas = l(c.lineas).map(x => ({letra: t(x.letra), ac: ac(x.ac), ...(Number.isFinite(x.t) ? {t: x.t} : {}), ...(t(x.sec) ? {sec: x.sec} : {}), ...(x.veces > 1 ? {veces: n(x.veces, 1)} : {})}));
+  o.versiones = l(c.versiones).filter(v => t(v.texto)).map(v => ({nombre: t(v.nombre), texto: v.texto}));
+  const f = c.ficha; if (f && typeof f === 'object') {
+    const sec = l(f.sec).map(s => ({z: t(s.z)[0] || 'x', ac: (Array.isArray(s.ac) ? s.ac : []).filter(a => M.acorde(t(a)))})).filter(s => s.ac.length).map(s => ({...s, txt: s.ac.join(' ')})), tx = x => Array.isArray(x) && x.every(y => typeof y === 'string');
+    if (sec.length) o.ficha = {sec, dur: n(f.dur, 0), bpm: n(f.bpm, 0), capo: n(f.capo, 0), seg: n(f.seg, 0), ...(tx(f.riff) && f.riff.length === 3 && /^[\d.+| -]+$/.test(f.riff[2]) ? {riff: f.riff} : {}), ...(tx(f.ras) && /^[DU-]+$/.test(f.ras[0]) ? {ras: f.ras} : {})};
+  }
+  o.tabs = (Array.isArray(c.tabs) ? c.tabs : []).filter(x => typeof x === 'string'); o.editada = !!c.editada;
+  ['dif', 'sube', 'capo', 'capoV', 'coinciden'].forEach(k => { o[k] = n(c[k], 0); }); return o;
 }
 async function importar(f) {
   try {
@@ -495,5 +450,10 @@ addEventListener('keydown', e => {
   else if (e.key === 'ArrowLeft') cambiarTono(-1); else if (e.key === 'ArrowRight') cambiarTono(1); else if (e.key === 'Escape') history.back();
 });
 if (history.state && history.state.c) history.replaceState(null, '');
-aplicarAjustes(); pintarGuardadas();
+$('cats').replaceChildren(...CATEGORIAS.map(([c, n]) => h('button', {class: 'bt', 'data-c': c, onclick: () => { cat = c; pintarCategoria(); }}, n)));
+$('otrasCat').onclick = pintarCategoria; $('sorpresa').onclick = sorpresa;
+const pintarNiveles = () => $('niveles').replaceChildren(...['?', 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n, i) => h('button', {class: 'niv', 'aria-pressed': String(nivel === i), 'aria-label': i ? `Dificultad ${i}` : 'Cualquier dificultad', onclick: () => { nivel = i; pintarNiveles(); }}, n)));
+pintarNiveles();
+mias = Object.fromEntries(Object.values(mias).map(limpiarCancion).filter(Boolean).map(c => [c.id, c]));
+aplicarAjustes(); pintarGuardadas(); pintarCategoria();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
