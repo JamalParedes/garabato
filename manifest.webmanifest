@@ -1,0 +1,15 @@
+{
+  "name": "Garabato",
+  "short_name": "Garabato",
+  "description": "Busca una canción y tócala: letra, acordes, diagramas y rasgueo.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {"src": "icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icono-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
