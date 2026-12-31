@@ -330,163 +330,129 @@ function conservarTiempos(nuevas, viejas) {
   return nuevas;
 }
 
-/* Acordes del audio [{t, n}] -> "versión" sobre la letra sincronizada */
-function audioAVersion(acs, base, dur) {
-  const porTiempo = (a, b) => acs.filter(c => c.t >= a && c.t < b);
-  const con = base.filter(l => l.t != null);
-  const bloques = lista => { const o = []; for (let i = 0; i < lista.length; i += 4) o.push({letra: '', t: lista[i].t, ac: lista.slice(i, i + 4).map((c, k) => ({p: k * 6, n: c.n, t: c.t}))}); return o; };
-  if (!con.length) return bloques(acs);
-  const out = bloques(porTiempo(0, con[0].t - .3));
-  con.forEach((l, i) => {
-    const fin = con[i + 1] ? con[i + 1].t : dur, a = l.t - .3, z = fin - .3;
-    const suyos = porTiempo(a, z).map(c => ({...c}));
-    const previo = [...acs].reverse().find(c => c.t < a);
-    if (previo && (!suyos.length || suyos[0].t > l.t + .5)) suyos.unshift({n: previo.n, t: l.t});
-    if (!l.letra) { out.push(...bloques(suyos)); return; }
-    // nadie canta una línea corta durante 20 s: lo que sobra va después de la letra
-    const canto = Math.min(fin - l.t, Math.max(2, l.letra.length * .14)), n = l.letra.length;
-    let resto = 0;
-    out.push({letra: l.letra, t: l.t, ac: suyos.map(c => {
-      const f = (c.t - l.t) / canto; if (f >= 1) return {p: n + 2 + 5 * resto++, n: c.n, t: c.t};
-      let p = Math.max(0, Math.round(f * n)); while (p > 0 && l.letra[p - 1] !== ' ') p--;
-      return {p, n: c.n, t: c.t};
-    }).filter((c, k, v) => !k || c.p !== v[k - 1].p)});
-  });
+/* ================= Fichas de la base de acordes ================= */
+/* "(Bm G D A)2 Em" -> [Bm,G,D,A,Bm,G,D,A,Em] */
+const desdoblar = s => { const o = []; for (const m of s.matchAll(/\(([^)]*)\)(\d+)|(\S+)/g)) m[3] ? o.push(m[3]) : [...Array(+m[2])].forEach(() => o.push(...m[1].split(' '))); return o; };
+/* Línea de datos/c/*.txt. z: v verso, c coro, b puente, i intro, n instrumental, s solo, o final, x sin nombre */
+function leerFicha(l) {
+  const [titulo, artista, anio, dur, bpm, capo, dif, seg, ac] = l.split('\t');
+  return {titulo, artista, anio, dur: +dur, bpm: +bpm, capo: +capo, dif: +dif, seg: +seg,
+    sec: ac.split('|').map(x => ({z: x[0], ac: desdoblar(x.slice(2)), txt: x.slice(2)}))};
+}
+const NOMSEC = {v: 'verso', c: 'coro', b: 'puente', i: 'intro', n: 'instrumental', s: 'solo', o: 'final', x: ''};
+/* Línea de acordes sin letra; "(Bm G D A)4" se muestra una vez con ×4 */
+function sueltas(txt, sec) {
+  const out = [], trozos = [...txt.matchAll(/\(([^)]*)\)(\d+)|([^()]+)/g)];
+  trozos.forEach(m => { const a = (m[1] || m[3]).trim().split(' ').filter(Boolean); for (let i = 0; i < a.length; i += 8) out.push({letra: '', ac: a.slice(i, i + 8).map((n, k) => ({p: k * 5, n})), ...(m[2] ? {veces: +m[2]} : {})}); });
+  if (out[0] && sec) out[0].sec = sec;
   return out;
 }
-
-/* ================= Rasgueos ================= */
-// D abajo, U arriba, x golpe apagado, - silencio. Un signo por corchea.
-const PATRONES = [
-  {id:'pop', n:'Pop de siempre', c:4, p:'D-DU-UDU'}, {id:'balada', n:'Balada', c:4, p:'D---D-DU'},
-  {id:'negras', n:'Solo abajo', c:4, p:'D-D-D-D-'}, {id:'rock', n:'Rock', c:4, p:'D-DUD-DU'},
-  {id:'bachata', n:'Latino con golpe', c:4, p:'D-xU-UxU'}, {id:'contra', n:'Contratiempo (ska, reggae)', c:4, p:'-U-U-U-U'},
-  {id:'vals', n:'Vals', c:3, p:'D-D-D-'}, {id:'vals2', n:'Vals con vuelta', c:3, p:'D-DUDU'},
-  {id:'seis', n:'6/8 balada', c:6, p:'D-DUDU'}, {id:'seis2', n:'6/8 marcado', c:6, p:'D--D-U'},
-];
-const sugerir = (compas, bpm) => compas === 3 ? 'vals' : compas === 6 ? 'seis' : bpm < 80 ? 'balada' : bpm > 145 ? 'negras' : 'pop';
-
-/* ================= Acordes desde el audio ================= */
-function crearFFT(n) {
-  const cos = new Float64Array(n / 2), sen = new Float64Array(n / 2), inv = new Uint32Array(n), b = Math.log2(n);
-  for (let i = 0; i < n / 2; i++) { cos[i] = Math.cos(2 * Math.PI * i / n); sen[i] = Math.sin(2 * Math.PI * i / n); }
-  for (let i = 0; i < n; i++) { let r = 0; for (let j = 0; j < b; j++) r |= ((i >> j) & 1) << (b - 1 - j); inv[i] = r; }
-  return (re, im) => {
-    for (let i = 0; i < n; i++) { const j = inv[i]; if (j > i) { let t = re[i]; re[i] = re[j]; re[j] = t; t = im[i]; im[i] = im[j]; im[j] = t; } }
-    for (let s = 2; s <= n; s <<= 1) {
-      const h = s >> 1, paso = n / s;
-      for (let i = 0; i < n; i += s) for (let j = 0, k = 0; j < h; j++, k += paso) {
-        const c = cos[k], d = -sen[k], p = i + j, q = p + h, x = re[q] * c - im[q] * d, y = re[q] * d + im[q] * c;
-        re[q] = re[p] - x; im[q] = im[p] - y; re[p] += x; im[p] += y;
-      }
-    }
-  };
+/* Cada cuántos acordes se repite una sección; 0 si no es un ciclo */
+function ciclo(a) {
+  for (let p = 1; p <= 8 && p * 2 <= a.length; p++) { let n = 0; for (let j = p; j < a.length; j++) if (a[j] === a[j - p]) n++; if (n >= .85 * (a.length - p)) return p; }
+  return 0;
 }
-const LO = 28, HI = 96, B3 = (HI - LO + 1) * 3;               // de Mi1 a Do7, tres bandas por semitono
-
-/* Espectro en escala musical de cada instante */
-function espectro(x, sr, hop, avisar) {
-  const N = sr > 16000 ? 16384 : 8192, fft = crearFFT(N), re = new Float64Array(N), im = new Float64Array(N), v = new Float64Array(N);
-  for (let i = 0; i < N; i++) v[i] = .5 - .5 * Math.cos(2 * Math.PI * i / N);
-  const banda = new Int16Array(N / 2).fill(-1);
-  for (let k = 1; k < N / 2; k++) { const b = Math.round((69 + 12 * Math.log2(k * sr / N / 440) - LO) * 3) + 1; if (b >= 0 && b < B3) banda[k] = b; }
-  // en los graves hay menos rayas que bandas: cada banda vacía toma la raya más cercana
-  const vacias = []; for (let b = 0; b < B3; b++) { const k = 440 * 2 ** (((b - 1) / 3 + LO - 69) / 12) * N / sr; if (k < 60) vacias.push([b, k]); }
-  const F = Math.max(1, Math.floor(x.length / hop)), S = [];
-  for (let f = 0; f < F; f++) {
-    const ini = f * hop - N / 2 + (hop >> 1);
-    for (let i = 0; i < N; i++) { const s = x[ini + i]; re[i] = s ? s * v[i] : 0; im[i] = 0; }
-    fft(re, im);
-    const s = new Float32Array(B3);
-    for (let k = 1; k < N / 2; k++) if (banda[k] >= 0) s[banda[k]] = Math.max(s[banda[k]], Math.hypot(re[k], im[k]));
-    vacias.forEach(([b, k]) => { const a = Math.floor(k), r = k - a; s[b] = Math.hypot(re[a], im[a]) * (1 - r) + Math.hypot(re[a + 1], im[a + 1]) * r; });
-    S.push(s);
-    if (avisar && f % 100 === 0) avisar(.75 * f / F);
+/* La letra sincronizada suele venir sin separar estrofas; la normal sí las separa */
+function separarEstrofas(sinc, letra) {
+  const cortes = new Set(); let j = 0, blanco = false;
+  (letra || '').split('\n').forEach(l => {
+    const k = plano(l); if (!k) { blanco = true; return; }
+    for (let q = j; q < Math.min(sinc.length, j + 6); q++) if (plano(sinc[q].letra) === k) { if (blanco) cortes.add(q); j = q + 1; break; }
+    blanco = false;
+  });
+  return sinc.flatMap((l, i) => cortes.has(i) && i && sinc[i - 1].letra ? [{letra: '', ac: []}, l] : [l]);
+}
+/* Reparte los acordes de la ficha sobre la letra. El orden y las secciones son los de la ficha;
+   el lugar exacto dentro de cada línea es aproximado, según el tiempo que dura cada una. */
+function repartir(base, f) {
+  const cantan = base.filter(l => l.letra);
+  if (!cantan.length) return f.sec.flatMap(s => sueltas(s.txt, NOMSEC[s.z]));
+  const L = base.map(l => ({...l, ac: []})), dur = f.dur || 210;
+  // tiempo de cada línea: el real o, si la letra no está sincronizada, uno proporcional a su largo
+  const real = cantan.every(l => l.t != null), T = [];
+  if (real) L.forEach((l, i) => T.push(l.t != null ? l.t : null)); else { let s = 0; const w = L.map(l => l.letra ? 12 + l.letra.length : 14), tot = w.reduce((a, b) => a + b, 0); w.forEach(x => { T.push(dur * (.07 + .86 * s / tot)); s += x; }); }
+  const idx = L.map((l, i) => i).filter(i => L[i].letra), durs = idx.slice(1).map((i, k) => T[i] - T[idx[k]]).sort((a, b) => a - b), med = durs[durs.length >> 1] || 4;
+  // estrofas: por renglón en blanco, por silencio largo o donde empieza algo que se repite
+  const cuenta = new Map(); idx.forEach(i => { const k = plano(L[i].letra); cuenta.set(k, (cuenta.get(k) || 0) + 1); });
+  const rep = i => cuenta.get(plano(L[i].letra)) > 1, E = [];
+  idx.forEach((i, k) => {
+    const a = idx[k - 1], u = E[E.length - 1];
+    if (!u || a !== i - 1 || T[i] - T[a] > med * 2.4 || (u.length >= 4 && rep(i) !== rep(a)) || u.length >= 12) E.push([i]); else u.push(i);
+  });
+  const txt = E.map(e => e.map(i => L[i].letra).join(' ')), igual = E.map((_, i) => E.map((_, j) => j).filter(j => j !== i && parecido(txt[j], txt[i]) > .74));
+  // la primera estrofa repetida una sola vez es un verso que vuelve, no un coro
+  const vuelve = igual[0].length === 1 ? [0, igual[0][0]] : [], coro = E.map((e, i) => igual[i].length > 0 && !vuelve.includes(i));
+  // Qué sección le toca a cada grupo de estrofas y cuánto dura cada acorde. Las fichas suelen abreviar:
+  // un ciclo se puede alargar o acortar, y un coro o verso ya usado se puede volver a usar.
+  const Q = f.sec.map((s, i) => ({...s, i, p: ciclo(s.ac)})).filter(s => 'vcbxo'.includes(s.z)); if (!Q.length) { const u = f.sec.reduce((a, b) => b.ac.length > a.ac.length ? b : a); Q.push({z: 'x', ac: u.ac, i: 0, p: ciclo(u.ac), unica: true}); }
+  const finDe = k => { const u = E[k][E[k].length - 1]; return Math.min(E[k + 1] ? T[E[k + 1][0]] : Infinity, T[u] + med * 1.6); };
+  const gusto = (c, z, k) => z === 'x' ? 0 : z === 'c' ? (c ? (k ? -1.6 : -.2) : .6) : z === 'v' ? (c ? .5 : -.8) : z === 'b' ? (c ? .3 : -.3) : k > E.length - 3 ? 0 : 1;
+  const largo = (q, seg, cd) => f.seg ? Math.max(1, Math.round(seg / cd)) : q.p ? Math.max(q.p, Math.round(seg / cd / q.p) * q.p) : q.ac.length;
+  const solo = Q.length === 1 && Q[0].z === 'x', beat = f.bpm ? 60 / (f.bpm > 150 ? f.bpm / 2 : f.bpm < 65 ? f.bpm * 2 : f.bpm) : .55;
+  let g = [], cd = f.seg;
+  if (solo && !f.seg) {
+    const q = Q[0], t0 = real ? 0 : T[idx[0]] * .5, t1 = f.dur || T[idx[idx.length - 1]] + med * 4; cd = (t1 - t0) / q.ac.length;
+    if (cd > 5 && q.p) { cd = beat * 4; q.ac = Array.from({length: largo(q, t1 - t0, cd)}, (_, i) => q.ac[i % q.p]); }
+    g = [{q, l: E.flat(), t0, t1, ac: q.ac}];
+  } else {
+    let mejor = Infinity;
+    for (const c of f.seg ? [f.seg] : [1, 2, 3, 4, 6, 8, 16].map(n => n * beat)) {
+      const D = [], de = [];
+      E.forEach((e, k) => { D.push(Q.map(() => Infinity)); de.push([]);
+        Q.forEach((q, j) => {
+          for (let a = k; a >= Math.max(0, k - 3); a--) {        // el grupo son las estrofas a..k
+            let v = 0; for (let y = a; y <= k; y++) v += gusto(coro[y], q.z, y) + (y > a && coro[y] !== coro[y - 1] ? 1 : 0);
+            const seg = Math.max(.5, finDe(k) - T[E[a][0]]), n = largo(q, seg, c);
+            v += q.p ? .3 * Math.abs(Math.log2(n / q.ac.length)) + .8 * Math.abs(Math.log(seg / (n * c))) : 1.3 * Math.abs(Math.log(seg / (n * c)));
+            v += f.seg ? (n % q.ac.length ? .5 : 0) : .25 * (k - a);
+            if (a === 0) { const w = v + (f.seg ? 0 : .35 * j); if (w < D[k][j]) { D[k][j] = w; de[k][j] = [a, -1]; } continue; }
+            Q.forEach((_, b) => { const u = D[a - 1][b] + v + (f.seg ? (j === b ? .2 : 0) : j > b ? .35 * (j - b - 1) : .75); if (u < D[k][j]) { D[k][j] = u; de[k][j] = [a, b]; } });
+          }
+        }); });
+      const u = E.length - 1; let j = 0; for (let b = 1; b < Q.length; b++) if (D[u][b] < D[u][j]) j = b;
+      if (D[u][j] < mejor - 1e-6) { mejor = D[u][j]; cd = c; g = []; for (let k = u; k >= 0;) { const [a, b] = de[k][j]; g.unshift({q: Q[j], l: E.slice(a, k + 1).flat(), t0: T[E[a][0]], t1: finDe(k)}); k = a - 1; j = b; } }
+    }
+    g.forEach(x => { const n = largo(x.q, x.t1 - x.t0, cd), p = f.seg ? x.q.ac.length : x.q.p || x.q.ac.length; x.ac = Array.from({length: n}, (_, i) => x.q.ac[i % p]); });
   }
-  return S;
-}
-
-function acordesDeAudio(x, sr, avisar) {
-  const hop = Math.round(sr * .186), S = espectro(x, sr, hop, avisar), F = S.length;
-  // Afinación general de la grabación, en tercios de semitono
-  let sx = 0, sy = 0;
-  S.forEach(s => s.forEach((e, b) => { const a = 2 * Math.PI * (b % 3) / 3; sx += e * Math.cos(a); sy += e * Math.sin(a); }));
-  const desv = Math.atan2(sy, sx) / (2 * Math.PI) * 3 - 1;    // 0 si está afinada a La 440
-  // Notas presentes: cada nota explica sus armónicos (mínimos cuadrados no negativos)
-  const K = HI - LO + 1, dic = [];
-  for (let n = 0; n < K; n++) { const d = []; for (let h = 1; h <= 8; h++) { const b = (n + 12 * Math.log2(h)) * 3 + 1 + desv, e = .7 ** (h - 1), i = Math.floor(b), r = b - i; if (i >= 0 && i < B3) d.push([i, e * (1 - r)]); if (i + 1 >= 0 && i + 1 < B3) d.push([i + 1, e * r]); } dic.push(d); }
-  const alto = [], bajo = [], fuerza = new Float32Array(F);
-  S.forEach((s, f) => {
-    // blanqueo: cada banda frente a lo que la rodea
-    const y = new Float32Array(B3); let e = 0;
-    for (let b = 0; b < B3; b++) { let m = 0, q = 0, c = 0; for (let j = Math.max(0, b - 18); j <= Math.min(B3 - 1, b + 18); j++) { m += s[j]; q += s[j] * s[j]; c++; } m /= c; const de = Math.sqrt(Math.max(1e-12, q / c - m * m)); y[b] = s[b] > m ? (s[b] - m) / Math.sqrt(de) : 0; e += s[b]; }
-    fuerza[f] = e;
-    const a = new Float32Array(K).fill(1), num = new Float32Array(K);
-    for (let n = 0; n < K; n++) for (const [i, w] of dic[n]) num[n] += w * y[i];
-    for (let it = 0; it < 14; it++) {
-      const r = new Float32Array(B3);
-      for (let n = 0; n < K; n++) if (a[n] > 1e-4) for (const [i, w] of dic[n]) r[i] += a[n] * w;
-      for (let n = 0; n < K; n++) { let d = 1e-6; for (const [i, w] of dic[n]) d += w * r[i]; a[n] *= num[n] / d; }
-    }
-    const A = new Float32Array(12), B = new Float32Array(12);
-    for (let n = 0; n < K; n++) { const m = n + LO, w = m < 52 ? (m - 40) / 12 : m > 76 ? (96 - m) / 20 : 1; if (w > 0) A[m % 12] += a[n] * w; if (m <= 55) B[m % 12] += a[n] * (m <= 45 ? 1 : (55 - m) / 10); }
-    alto.push(A); bajo.push(B);
-    if (avisar && f % 200 === 0) avisar(.75 + .2 * f / F);
-  });
-  // Suavizado corto y normalización
-  const suave = C => C.map((_, f) => { const o = new Float32Array(12); for (let j = Math.max(0, f - 2); j <= Math.min(F - 1, f + 2); j++) for (let k = 0; k < 12; k++) o[k] += Math.sqrt(C[j][k]) * (3 - Math.abs(j - f)); let m = 0; for (const z of o) m += z * z; m = Math.sqrt(m) || 1; return o.map(z => z / m); });
-  const A = suave(alto), B = suave(bajo);
-  const ord = [...fuerza].sort((a, b) => a - b), silencio = ord[Math.floor(F * .9)] * .04;
-  const emite = A.map((a, f) => {
-    const e = new Float32Array(25);
-    for (let c = 0; c < 24; c++) { const r = c >> 1, t = r + (c & 1 ? 3 : 4), otra = r + (c & 1 ? 4 : 3); e[c] = (a[r] + a[t % 12] + a[(r + 7) % 12]) / 1.732 - .35 * a[otra % 12] + .28 * B[f][r] + .08 * B[f][(r + 7) % 12]; }
-    e[24] = fuerza[f] < silencio ? 3 : .45;
-    return e;
-  });
-  // Viterbi: dos pasadas; la segunda favorece los acordes de la tonalidad encontrada
-  const recorrer = bono => {
-    const CAMBIO = 1.5, D = []; let v = new Float32Array(25);
-    emite.forEach(e => {
-      let m = 0; for (let c = 1; c < 25; c++) if (v[c] > v[m]) m = c;
-      const n = new Float32Array(25), d = new Uint8Array(25);
-      for (let c = 0; c < 25; c++) { const salta = v[m] - CAMBIO > v[c]; d[c] = salta ? m : c; n[c] = (salta ? v[m] - CAMBIO : v[c]) + 1.6 * e[c] + (bono ? bono[c] : 0); }
-      D.push(d); v = n;
+  const antes = new Map(), fin = [];                       // líneas de intro, solo... que van delante de cada línea
+  g.forEach((x, n) => {
+    const ls = x.l, {t0, t1, ac} = x;
+    const N = ac.length, p = ciclo(ac), m = ls.length, esc = Math.max(.6, N / m * .6);
+    const fase = j => j >= N ? .6 : !p ? .25 : j % p === 0 ? 0 : p % 2 === 0 && j % (p / 2) === 0 ? .35 : p === 1 ? 0 : .9;
+    // en qué acorde empieza cada línea: cerca de su tiempo y, si se puede, al empezar el ciclo
+    const D = [], de = [];
+    ls.forEach((i, k) => { const e = N * (T[i] - t0) / (t1 - t0 || 1); D.push(new Float64Array(N + 1)); de.push(new Int32Array(N + 1));
+      for (let j = 0; j <= N; j++) {
+        const c = ((j - e) / esc) ** 2 + fase(j) + (k === 0 && !solo ? j * 3 : 0);
+        if (!k) { D[0][j] = c; continue; }
+        let b = 0, v = Infinity; for (let a = Math.max(0, j - 12); a <= j; a++) { const u = D[k - 1][a] + (a === j ? .5 : 0); if (u < v) { v = u; b = a; } }
+        D[k][j] = v + c; de[k][j] = b;
+      } });
+    let j = 0; for (let a = 1; a <= N; a++) if (D[m - 1][a] < D[m - 1][j]) j = a;
+    const st = []; for (let k = m - 1; k >= 0; k--) { st[k] = j; j = de[k][j]; }
+    if (st[0] > 0) antes.set(ls[0], [...(antes.get(ls[0]) || []), ...sueltas(ac.slice(0, st[0]).join(' '), 'intro')]);
+    ls.forEach((i, k) => {
+      let mio = ac.slice(st[k], k + 1 < m ? st[k + 1] : N);
+      const tope = Math.max(4, Math.ceil(N / m * 2)), sobra = mio.slice(tope); mio = mio.slice(0, tope);
+      if (sobra.length) { const s = sueltas(sobra.join(' '), ''); if (k + 1 < m) antes.set(ls[k + 1], [...(antes.get(ls[k + 1]) || []), ...s]); else if (g[n + 1]) antes.set(g[n + 1].l[0], [...(antes.get(g[n + 1].l[0]) || []), ...s]); else fin.push(...s); }
+      const s = L[i].letra, w = [0, ...[...s.matchAll(/\s+\S/g)].map(z => z.index + z[0].length - 1)]; let u = -1;
+      L[i].ac = mio.map((n, q) => { const d = q / mio.length * s.length; let c = w.filter(z => z > u).reduce((a, b) => a == null || Math.abs(b - d) < Math.abs(a - d) ? b : a, null); if (c == null) c = Math.max(s.length + 1, u + 5); u = c; return {p: c, n}; });
     });
-    let c = 0; for (let k = 1; k < 25; k++) if (v[k] > v[c]) c = k;
-    const r = new Uint8Array(F); for (let f = F - 1; f >= 0; f--) { r[f] = c; c = D[f][c]; }
-    return r;
-  };
-  let est = recorrer();
-  const cuenta = []; est.forEach(c => { if (c < 24) cuenta.push({r: c >> 1, q: c & 1 ? 'm' : '', b: null}); });
-  const tono = tonalidad(cuenta);
-  if (tono) {
-    const base = tono.m ? mod(tono.r + 3, 12) : tono.r, dentro = new Set([0, 5, 9, 10, 14, 19].map(t => mod(t + base * 2, 24)));
-    const bono = new Float32Array(25); for (let c = 0; c < 24; c++) bono[c] = dentro.has(c) ? .12 : c === mod(8 + base * 2, 24) || c === mod(20 + base * 2, 24) ? .06 : 0;
-    est = recorrer(bono);
-  }
+    if (NOMSEC[x.q.z]) L[ls[0]].sec = NOMSEC[x.q.z];
+    // lo instrumental que la ficha pone justo antes de esta sección
+    if (!f.seg && !x.q.unica) { const des = n ? g[n - 1].q.i + 1 : 0, ins = f.sec.slice(des, x.q.i).filter(s => 'ins'.includes(s.z)).flatMap(s => sueltas(s.txt, NOMSEC[s.z])); if (ins.length) antes.set(ls[0], [...ins, ...(antes.get(ls[0]) || [])]); }
+  });
+  if (!f.seg && !Q[0].unica) fin.push(...f.sec.slice(g[g.length - 1].q.i + 1).filter(s => 'inso'.includes(s.z)).flatMap(s => sueltas(s.txt, NOMSEC[s.z])));
   const out = [];
-  est.forEach((c, f) => { if (c === 24) { if (out.length) out[out.length - 1].mudo = true; return; } const n = NOTAS.en[0][c >> 1] + (c & 1 ? 'm' : ''), u = out[out.length - 1]; if (!u || u.n !== n) out.push({t: Math.max(0, f * hop / sr), n}); });
-  return {acordes: out.map(({t, n}) => ({t: +t.toFixed(2), n})), tono, dur: x.length / sr};
+  L.forEach((l, i) => {
+    const x = antes.get(i);
+    if (x) { const prev = [...out].reverse().find(q => q.t != null), a = prev ? (real ? Math.min(prev.t + med, l.t) : null) : 0; x.forEach((s, k) => { if (real) s.t = a + (l.t - a) * k / x.length; out.push(s); }); if (out[out.length - 1].letra === '' && !l.sec) l.sec = ''; }
+    out.push(l);
+  });
+  return [...out, ...fin.map(s => ({...s}))];
 }
 
-/* Pulso: cada cuánto se repiten los golpes */
-function tempo(x, sr) {
-  const h = Math.round(sr / 100), n = Math.floor(x.length / h), N = 512, fft = crearFFT(N), re = new Float64Array(N), im = new Float64Array(N);
-  let ant = new Float32Array(N / 2); const g = new Float32Array(n);
-  for (let f = 0; f < n; f++) {
-    for (let i = 0; i < N; i++) { re[i] = (x[f * h + i] || 0) * (.5 - .5 * Math.cos(2 * Math.PI * i / N)); im[i] = 0; }
-    fft(re, im); const a = new Float32Array(N / 2);
-    for (let k = 1; k < N / 2; k++) { a[k] = Math.log1p(50 * Math.hypot(re[k], im[k])); if (a[k] > ant[k]) g[f] += a[k] - ant[k]; }
-    ant = a;
-  }
-  const y = g.map((v, i) => { let m = 0, c = 0; for (let j = Math.max(0, i - 25); j < Math.min(n, i + 25); j++) { m += g[j]; c++; } return Math.max(0, v - m / c); });
-  const ac = lag => { let s = 0; const a = Math.floor(lag), r = lag - a; for (let i = 0; i + a + 1 < n; i++) s += y[i] * (y[i + a] * (1 - r) + y[i + a + 1] * r); return s; };
-  let mejor = 100, max = 0;
-  for (let b = 55; b <= 190; b += .5) { const l = 6000 / b, v = (ac(l) + .5 * ac(l * 2) + .25 * ac(l * 4)) * Math.exp(-.5 * (Math.log2(b / 110) / .75) ** 2); if (v > max) { max = v; mejor = b; } }
-  return Math.round(mejor);
-}
-
-return {acorde, escribir, mover, menor, triada, sencillo, acordesDe, tonalidad, usaBemoles, capoFacil, plano, titulo, claveArtista, parecido, agrupar, leerLRC, leerLetra,
-        leerPegado, aTexto, votar, conservarTiempos, audioAVersion, PATRONES, sugerir, acordesDeAudio, tempo, mod};
+return {acorde, escribir, mover, menor, triada, sencillo, acordesDe, tonalidad, usaBemoles, capoFacil, plano, titulo, claveArtista, parecido, agrupar, masRepetido, leerLRC, leerLetra,
+        leerPegado, aTexto, votar, conservarTiempos, leerFicha, desdoblar, separarEstrofas, repartir, mod};
 })();
 if (typeof module !== 'undefined') module.exports = M;

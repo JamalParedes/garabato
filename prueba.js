@@ -69,18 +69,24 @@ assert.equal(r.coinciden, 3); assert.equal(r.lineas[0].sec, 'Intro'); assert.equ
 assert.equal(de('La casa')[0].t, 10); assert.equal(de('Vuelve')[0].sec, 'Chorus');
 console.log('bien  votación entre versiones');
 
-// Audio: coloca los acordes en la letra y descubre la cejilla
-const sonido = [[0, 'F#m'], [2.5, 'A'], [5, 'E'], [7.5, 'B'], [10, 'F#m'], [12.5, 'A'], [15, 'E'], [17.5, 'B'], [30, 'D'], [31.5, 'A'], [32.5, 'E'], [34, 'F#m'], [35, 'D'], [37, 'A'], [38.5, 'B'],
-  [40, 'F#m'], [42.5, 'A'], [45, 'E'], [47.5, 'B'], [50, 'D'], [51.5, 'A'], [52.5, 'E'], [54, 'F#m'], [55, 'D'], [57, 'A'], [58.5, 'B']].map(([t, n]) => ({t, n}));
-const va = {lineas: M.audioAVersion(sonido, base, 60), audio: true};
-r = M.votar(base, [va]);
-assert.equal(n(de('La casa'), 0), 'F#m A'); assert.equal(n(r.lineas, 0), 'F#m A E B');
-r = M.votar(base, [va, {...v1, capo: 0}]);
-assert.equal(n(de('La casa'), 0), 'Em G'); assert.equal(r.capo, 2, 'suena en F#m y está escrita en Em');
-const sinLetra = M.audioAVersion(sonido, [{letra: 'hola', ac: []}], 60); assert.equal(sinLetra.length, 7);
 const nuevas = M.conservarTiempos(M.leerPegado(M.aTexto(r.lineas).replace('casa azul', 'casa gris')).lineas, r.lineas);
 assert.equal(nuevas.find(l => /viento/.test(l.letra)).t, 15);
-console.log('bien  audio, cejilla y edición');
+
+// Ficha de la base sobre la letra: secciones en su sitio, ciclos al empezar cada línea, coro reutilizado
+assert.deepEqual(M.desdoblar('C (G Am)2 F/A'), ['C', 'G', 'Am', 'G', 'Am', 'F/A']);
+const ficha = M.leerFicha('Inventada\tNadie\t2000\t64\t120\t2\t3\t\ti:G D|v:(Em C G D)2|c:(C D G G)2|s:Am D|v:(Em C G D)2');
+assert.deepEqual([ficha.dif, ficha.capo, ficha.sec.length, ficha.sec[1].ac.length], [3, 2, 5, 8]);
+const estrofa = (t, ls) => [...ls.map((l, i) => ({t: t + i * 4, letra: l, ac: []})), {t: t + ls.length * 4, letra: '', ac: []}];
+const Vs = ['La casa azul se queda sola', 'y el viento canta en la ventana', 'cuento las horas de la noche', 'con un reloj que nunca para'], Co = ['Vuelve pronto que la luna', 'se cansa ya de preguntar', 'deja la puerta sin llave', 'que yo te salgo a buscar'], V2 = ['La calle guarda tus zapatos', 'y un perro ladra a las estrellas', 'nadie contesta en la cocina', 'el pan se enfría sobre el plato'];
+r = {lineas: M.repartir([...estrofa(4, Vs), ...estrofa(20, Co), ...estrofa(40, V2), ...estrofa(56, Co)], ficha)};
+assert.equal(n(r.lineas, 0), 'G D'); assert.equal(r.lineas[0].sec, 'intro');
+assert.deepEqual(Vs.map(l => n(de(l), 0)), ['Em C', 'G D', 'Em C', 'G D']); assert.equal(de(Vs[0])[0].sec, 'verso');
+assert.deepEqual(de(Co[0]).map(l => n([l], 0) + l.sec), ['C Dcoro', 'C Dcoro'], 'el último coro, que la ficha no repite, también lleva acordes');
+assert.ok(r.lineas.some(l => l.sec === 'solo' && n([l], 0) === 'Am D')); assert.equal(n(de(V2[0]), 0), 'Em C');
+assert.ok(r.lineas.every(l => l.ac.every(c => M.acorde(c.n))));
+r = M.repartir([], ficha); assert.deepEqual([r[1].sec, n(r, 1), r[1].veces], ['verso', 'Em C G D', 2]);
+assert.ok(M.repartir(Vs.map(letra => ({letra, ac: []})), {...ficha, sec: [ficha.sec[0]]}).length >= 4, 'letra sin sincronizar y ficha corta');
+console.log('bien  fichas sobre la letra');
 
 // Buscador: una entrada por canción, con la letra que más se repite
 const L = 'uno dos tres cuatro cinco seis siete ocho nueve diez', otra = 'nada que ver con lo de antes es una letra distinta';
@@ -96,13 +102,3 @@ assert.equal(g.length, 3);
 assert.deepEqual([g[0].titulo, g[0].artista, g[0].regs.length, g[0].opciones.length], ['Canción', 'Los Falsos', 5, 2]);
 assert.deepEqual([g[0].opciones[0].veces, g[0].opciones[0].lrc], [3, 'estudio']);
 console.log('bien  agrupación de resultados');
-
-// Reconocimiento: cuatro acordes sintetizados y pulso a 120
-const sr = 11025, x = new Float32Array(sr * 16), prog = [[48, 52, 55, 60, 64], [43, 50, 55, 59, 67], [45, 52, 57, 60, 64], [41, 48, 53, 57, 65]];
-for (let golpe = 0; golpe < 32; golpe++) for (const m of prog[(golpe >> 2) % 4]) for (let i = 0; i < sr / 2; i++) { let s = 0; for (let h = 1; h < 6; h++) s += Math.sin(2 * Math.PI * h * 440 * 2 ** ((m - 69) / 12) * i / sr) / h; x[golpe * sr / 2 + i] += s * Math.exp(-i / sr * 5) * .1; }
-const au = M.acordesDeAudio(x, sr);
-assert.equal(au.acordes.map(c => c.n).join(' '), 'C G Am F C G Am F'); assert.ok(Math.abs(au.acordes[1].t - 2) < .4);
-assert.ok(Math.abs(M.tempo(x, sr) - 120) <= 2);
-assert.equal(M.acordesDeAudio(new Float32Array(sr * 3), sr).acordes.length, 0, 'silencio');
-M.PATRONES.forEach(p => assert.equal(p.p.length, p.c === 6 ? 6 : p.c * 2));
-console.log('bien  acordes y tempo desde el audio');
