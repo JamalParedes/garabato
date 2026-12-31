@@ -22,6 +22,9 @@ SOFTWARE.
 
 ---
 
+Esta licencia cubre el código. Los datos de la carpeta datos/ tienen otra, CC BY-NC 4.0
+(sin uso comercial): ver datos/LICENCIA.md.
+
 acordes.json proviene de chords-db (https://github.com/tombatossals/chords-db),
 con la misma licencia MIT: Copyright (c) 2016 David Rubert.
 Las fuentes de la carpeta letra/ tienen sus propias licencias, incluidas allí.
