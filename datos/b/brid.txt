@@ -3,554 +3,561 @@
 962	1	Texas Sun	Khruangbin, Leon Bridges
 1454	2	Ghost in the Machine	Phoebe Bridgers, SZA
 1608	4	Waiting Room	Phoebe Bridgers
-1897	1	The Gold	Manchester Orchestra, Phoebe Bridgers
-2462	2	Mariella	Khruangbin, Leon Bridges
-2494	3	Nothing New	Phoebe Bridgers, Taylor Swift
-2798	3	Hurricane	Bridgit Mendler
-2820	6	In The End	Black Veil Brides
-3875	2	Metalingus	Alter Bridge
-5086	3	Look On Down From The Bridge	Mazzy Star
-5494	7	Bad Bad News	Leon Bridges
-5689	3	Garden Song	Phoebe Bridgers
-7124	3	Brooklyn Bridge To Chorus	The Strokes
-8235	3	Emily I'm Sorry	Julien Baker, Lucy Dacus, Phoebe Bridgers
-9353	2	Georgia	Phoebe Bridgers
-9731	4	Phantom Bride	Deftones
-10162	5	Across The Room	Leon Bridges, ODESZA
-10267	5	Bite The Hand	Julien Baker, Lucy Dacus, Phoebe Bridgers
-11115	2	Souvenir	Julien Baker, Lucy Dacus, Phoebe Bridgers
-11576	4	Chocolate Hills	Khruangbin, Leon Bridges
-12134	3	Me & My Dog	Julien Baker, Lucy Dacus, Phoebe Bridgers
-12408	2	Seven Bridges Road	Eagles
-12658	5	Wake Up	Black Veil Brides
-13746	4	Open Your Eyes	Alter Bridge
-13930	6	Shy	Leon Bridges
-13955	3	Smooth Sailin'	Leon Bridges
-14784	2	Friday I’m In Love	Phoebe Bridgers
-14849	3	Halloween	Phoebe Bridgers
-15509	2	Salt In The Wound	Julien Baker, Lucy Dacus, Phoebe Bridgers
-15530	3	Scarlet Cross	Black Veil Brides
-15594	2	So Much Wine	Phoebe Bridgers
-16444	3	Fallen Angels	Black Veil Brides
-17743	2	You Missed My Heart	Phoebe Bridgers
-18619	7	If It Feels Good (Then It Must Be)	Leon Bridges
-18643	6	Inside Friend	John Mayer, Leon Bridges
-18930	3	More Than a Band	Adam Hicks, Blake Michael, Bridgit Mendler
-19110	1	Perfect Weapon	Black Veil Brides
-19179	2	Rebel Love Song	Black Veil Brides
-19251	4	Saviour II	Black Veil Brides
-19951	6	Bridge Burning	Foo Fighters
-19959	2	Broken Wings	Alter Bridge
-20212	2	Dylan Thomas	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-20652	2	It'll All Work Out	Phoebe Bridgers
-20971	3	Motorbike	Leon Bridges
-20977	6	Mrs.	Leon Bridges
-21536	1	That Was Yesterday	Leon Bridges
-21765	1	Water Under The Bridge	Sam Hunt
-22163	8	Bridge Over Troubled Water	Elvis Presley
-22887	2	Ketchum, ID	Julien Baker, Lucy Dacus, Phoebe Bridgers
-24452	2	Brown Skin Girl	Leon Bridges
-24532	2	Chelsea	Phoebe Bridgers
-27696	5	Here In My Arms	Leon Bridges
-28882	2	Stay Down	Julien Baker, Lucy Dacus, Phoebe Bridgers
-29102	2	This Must Be The Place	Ben Bridwell, Iron & Wine
-29737	4	Blackbird	Alter Bridge
-30290	3	Forgive You	Leon Bridges
-30426	3	Heart Of Fire	Black Veil Brides
-30911	5	Love Can Build A Bridge	The Judds
-31690	4	Steam	Leon Bridges
-32511	3	Atlantis	Noah Gundersen, Phoebe Bridgers
-32667	2	Bridesmaids	Kylie Morgan
-32668	4	Bridge Over Troubled Water	Johnny Cash
-32824	7	Conversion	Khruangbin, Leon Bridges
-32931	4	Devil Like You	The Bridge City Sinners
-33129	2	Everything	Bridge to Grace
-34699	6	Sho Nuff	Leon Bridges
-35803	2	Born Again	Black Veil Brides
-35820	2	Bridges	BROODS
-35821	2	Bridges	Woven Hearts
-36022	4	Crimson Skies	Black Veil Brides
-36834	6	If Your Presence	Bridge Worship
-37712	5	Pony	Leon Bridges
-38453	5	Torch	Black Veil Brides
-39211	3	Bridge of Sighs	Robin Trower
-39454	3	Day After Tomorrow	Phoebe Bridgers
-39760	4	Fields of Bone	Black Veil Brides
-40581	3	Lisa Sawyer	Leon Bridges
-42799	5	Burning Bridges	Pink Floyd
-43368	4	Faithless	Black Veil Brides
-45236	2	Shine	Leon Bridges
-45526	3	Take Me to the Bridge	Vera
-45996	5	We Have The Name	Bridge Worship
-46718	4	Bridge over Troubled Water	Aretha Franklin
-46719	5	Bridge Over Troubled Water	Katie Melua
-47016	2	Daisy Mae	Leon Bridges
-47142	6	Do You Miss Me at All	Bridgit Mendler
-47391	2	Find The Real	Alter Bridge
-47914	5	If We Make It Through December	Phoebe Bridgers
-47969	4	Isolation	Alter Bridge
-49385	5	Silver Tongue	Alter Bridge
-49421	5	Sleepwalkin'	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-50863	4	Bridge to Your Heart	Wax
-50864	5	Bridged By A Lightwave	Kiesza, deadmau5
-51046	3	Coffin	Black Veil Brides
-53084	2	Only Name	Bridge Worship
-53300	3	Pull Away	Leon Bridges
-53459	3	Runaway Bride	Hov1
-54091	5	The Mortician's Daughter	Black Veil Brides
-54506	5	We Stitch These Wounds	Black Veil Brides
-54644	2	Wretched And Divine	Black Veil Brides
-54798	2	A Bridge (That Carries Us Over)	Clannad
-55188	3	Bet Ain't Worth the Hand	Leon Bridges
-55252	4	Blue Hole Bridge	Boy Named Banjo
-55253	3	Blue Mesas	Leon Bridges
-55307	2	Bridges	Tracy Chapman
-55308	5	Bridges	Aisha Badru
-55332	5	Burning Bridges	Sigrid
-55443	2	Chesapeake	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-57813	4	Pick Your Poison	The Bridge City Sinners
-58394	2	St. James Infirmary	The Bridge City Sinners
-58627	5	The Devil's Swing	The Bridge City Sinners
-59941	5	Bridges Burn	NEEDTOBREATHE
-59967	3	Burnin' Bridges	Slaughter
-60074	6	Chattan	Bridge Music, Prakruthi Angelina, Samarth Shukla
-60789	4	Forgot to Laugh	Bridgit Mendler
-60894	3	Glass Bridge	Savina & Drones
-61607	3	Kevin	Leon Bridges, Macklemore, Macklemore & Ryan Lewis
-61631	5	Kiss The Bride	Elton John
-62207	2	My City	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-62311	3	No More Fatherless	Bridge Worship
-62364	4	Nothing Else Matters	Phoebe Bridgers
-62852	2	Rise Today	Alter Bridge
-63410	3	That's My King	Bridge Worship, Lloyd Nicks
-63512	7	The Outsider	Black Veil Brides
-63608	2	Through and Through	The Bridge City Sinners
-63944	3	When They Call My Name	Black Veil Brides
-64131	5	Young Bride	Midlake
-64643	4	Blackbird	Black Veil Brides
-65050	6	Cry Of Achilles	Alter Bridge
-66756	3	Little Trouble	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-67302	6	Nobody's Hero	Black Veil Brides
-67828	6	Ritual	Black Veil Brides
-68226	4	Song of the Siren	The Bridge City Sinners
-68287	4	Stay	Alter Bridge
-69525	2	All About You	Leon Bridges, Lucky Daye
-69679	1	Ashes	The Bridge City Sinners
-69790	2	Beautiful Bride	Flyleaf
-69795	2	Beautiful Remains	Black Veil Brides
-69870	2	Bixby Canyon Bridge	Death Cab for Cutie
-69896	2	Blonde	Bridgit Mendler
-69968	2	Bridges	Johnnyswim
-70007	5	Burning Bridges	Mike Curb Congregation
-70225	3	Come To Life	Alter Bridge
-71131	2	Haath Uthakar Gaunga	Bridge Music
-71442	2	I Knew the Bride (When She Used to Rock and Roll)	Nick Lowe
-71874	5	Kyoto	Phoebe Bridgers, Rob Moose
-72617	3	New Years Day	Black Veil Brides
-73235	1	Rock Bottom	The Bridge City Sinners
-73423	3	Service Road	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-73963	1	The Bride & The Bachelor	Magnolian, Tselmuun
-74534	2	We'll Burn That Bridge	Brooks & Dunn
-74647	3	Whiskey Under the Bridge	Brooks & Dunn
-74940	2	Across the Bridge	Jim Reeves
-75310	1	Before Tomorrow Comes	Alter Bridge
-75460	5	Bought A Bride	Brand New
-75480	3	Bridge Back to Your Heart	The Beach
-75481	4	Bridge Over Troubled Water	Eva Cassidy
-75482	3	Bridges	Amy Macdonald
-75483	3	Bridges	Calum Scott
-75813	2	Crown Of Thorns	Black Veil Brides
-76492	2	Free Me	Bridge Music, Sewa
-76661	4	Goodbye To Love	Phoebe Bridgers
-77754	3	Love Can Build a Bridge	Westlife
-78928	4	Saints of the Blood	Black Veil Brides
-79317	4	Spirit and the Bride	Joshua Aaron
-79677	3	The Last One	Black Veil Brides
-80288	5	Why Don't You Touch Me	Leon Bridges
-81018	3	Big Black Heart	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-81144	2	Bridge Over Troubled Water	Artists for Grenfell
-81195	1	burning bridges	Bea Miller
-81780	3	Drag Me To The Grave	Black Veil Brides
-82288	3	Godspeed	Alter Bridge
-82451	2	Have Yourself a Merry Little Christmas	Phoebe Bridgers
-82799	2	I See You	Phoebe Bridgers
-84204	3	Our Destiny	Black Veil Brides
-85347	3	The Bridge	Casting Crowns
-85771	2	Unholy Hymns	The Bridge City Sinners
-85940	5	We Don't Belong	Black Veil Brides
-86767	3	Before the Bridge	Future Islands
-86973	9	Bridges (Travessia)	Sérgio Mendes
-87013	4	Burnin' Bridges	Remy Shand
-87014	2	Burning Bridges	OneRepublic
-87293	3	Corpse Bride	Teenage Disaster
-87487	6	Devil's Choir	Black Veil Brides
-87505	2	Die For You	Black Veil Brides
-89355	1	Liberated	DeJ Loaf, Leon Bridges
-90448	3	Polyester Bride	Liz Phair
-90918	5	Shadows Die	Black Veil Brides
-90919	4	Shadows Rise	Black Veil Brides
-90925	1	Shaky Bridges	Sean McConnell, The McCrary Sisters
-91499	2	Teri Aaradhana Ho	Allen Ganta, Bridge Music, Philemon Anand
-91539	10	The Ancient Magus Bride's Main Theme	Junichi Matsumoto
-91633	3	The King Of Pain	Black Veil Brides
-91687	2	The Risen Lamb Of God	Bridge Worship, Matthews Ntlele, The Church Will Sing
-92841	2	All Your Hate	Black Veil Brides
-93086	3	Ballad Of The Lonely Hearts	Black Veil Brides
-93347	3	Bridges	Meg Mac
-93348	4	Bridges	Rise Against
-93823	3	Days Are Numbered	Black Veil Brides
-93997	3	Dominos	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-94216	2	Enough for Now	Ethan Gruska, Phoebe Bridgers
-94286	3	Exception To The Rule	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
-94609	3	Godmanchester Chinese Bridge	The Howl & The Hum
-94795	1	Heart Full of Black	Burning Brides
-95533	5	Kill The Hero	Black Veil Brides
-95960	4	Love Is A Bridge	Little River Band
-96402	5	Native Son	Alter Bridge
-96782	6	Papa	Bridge Music, Prince Mulla, Sam Alex Pasula
-97139	4	Resurrect The Sun	Black Veil Brides
-97767	2	Stonecatcher	Marcus Mumford, Phoebe Bridgers
-98029	3	The Bridegroom	Rivers & Robots
-98832	2	Which Bridge To Cross (Which Bridge To Burn)	Vince Gill
-99940	2	By The Bridge	Logic
-100410	7	Departed	The Bridge City Sinners
-100436	4	Dhanyawad	Bridge Music, Hemant Sharma, Rachel Francis
-100869	4	Fall Eternal	Black Veil Brides
-101030	3	Forever Falling	Alter Bridge
-101200	5	God Bless You	Black Veil Brides
-101428	5	Heaven's Calling	Black Veil Brides
-102650	2	Love Isn't Always Fair	Black Veil Brides
-103139	6	Nee - Namah	Niladri Kumar, Thaikkudam Bridge
-103164	2	Never Give In	Black Veil Brides
-103848	5	Revelation	Black Veil Brides
-104174	3	Show Me A Leader	Alter Bridge
-105424	5	Vespertine (My Crimson Bride)	Kamelot
-106773	5	Bridge To Nowhere	Sam Roberts Band
-106774	3	Bridges Burn	Paul Otten
-108844	2	I Wan'na Be Like You	The Bridge City Sinners
-108870	5	I Wish Somebody Would Build a Bridge	Thirsty Merc
-108981	7	In the Deep	Alter Bridge
-109727	1	Love Song for the Bride	Brother Isaiah
-110100	5	My Champion	Alter Bridge
-111797	4	Take the Crown	Alter Bridge
-112240	3	Throw The First Stone	Black Veil Brides
-112526	2	Vale (This Is Where It Ends)	Black Veil Brides
-112629	3	Wafadar	Abeyson Job, Bridge Music, John Erry
-113221	3	Aadi Aur Anth	Bridge Music, Narsinga Bobbili, Sheenu Mariam
-113345	3	All My Fears	BridgeCity
-113527	2	Ask Me No Questions	Bridget St John
-113704	3	Bedlam Bridge	Midnight Oil
-113946	4	Bridge over Troubled Water	Josh Groban
-114520	6	Dead Man Walking (Overture II)	Black Veil Brides
-114630	4	Dil Ki Gehraai	Bridge Music, Deepika Kotecha, Hemant Sharma
-114731	2	Done For You	Black Veil Brides
-116031	2	I Will Be Your Bride	The Kelly Family
-116595	4	Last Rites	Black Veil Brides
-116702	2	Life Must Go On	Alter Bridge
-118054	2	Pussy Cat	The Bridge City Sinners
-118444	2	Season of Promise	Alter Bridge
-118473	5	Seize The Day	Paul McCartney, Phoebe Bridgers
-119396	6	The Pebble and the Man	Bridget St John
-119970	5	Walk Away	Black Veil Brides
-121074	1	Bellevue Bridge Club	Andrew Bird
-121271	3	Bridge Over Troubled Water	Stephen Stanley
-121272	4	Bridges	Courage My Love
-121273	3	Bridges	Boy & Bear
-121274	3	Bridges	FJØRA, Generdyn
-124352	5	London Bridge	Bread
-126853	3	The Bridge	The Loved Ones
-127472	2	Until We Both Get Bored	Phoebe Bridgers, Zander Hawley
-127674	5	Wayward One	Alter Bridge
-128367	2	All Hope Is Gone	Alter Bridge
-128987	3	Bridges Burn	Thorsteinn Einarsson
-129101	3	Calm The Fire	Alter Bridge
-130989	1	Horizon	Diplo, Leon Bridges
-131126	3	I felt a Funeral, in my Brain	Andrew Bird, Phoebe Bridgers
-131158	3	I Know It Hurts	Alter Bridge
-133105	6	One By One	Alter Bridge
-133856	3	Sam Bridges	Buck Meek
-134751	5	Tera Pyaar	Bridge Music, Hemant Sharma, Philemon Anand
-134804	4	The Bridge	Dolly Parton
-135144	1	Throw Aggi Off the Bridge	Black Tambourine
-135902	8	Words Darker Than Their Wings	Alter Bridge
-136144	3	7 O'Clock News / Silent Night	Fiona Apple, Matt Berninger, Phoebe Bridgers
-137030	4	Break Me Down	Alter Bridge
-137048	1	Bridges	A Thousand Horses
-137096	2	Bull Mountain Bridge	Paul Thorn
-137182	2	Can't Bring This Down	Bridgit Mendler, Pell
-137993	5	Dying Light	Alter Bridge
-138503	2	Funky Ceili (Bridie's Song)	Black 47
-139747	2	Jim Bridger	Johnny Horton
-140477	2	Maa Ke Samaan	Abeyson Job, Bridge Music, Rachel Francis
-141510	5	Pay No Mind	Alter Bridge
-142247	2	Shame	Lukas Frank, Phoebe Bridgers
-142430	6	Snap My Fingers	Bridgit Mendler
-142687	4	Stray Cat Strut	The Bridge City Sinners
-143749	3	Victory Call	Black Veil Brides
-145275	5	Born Again	Leon Bridges, Robert Glasper
-145329	5	Bridge	Ellie Holcomb
-145330	2	Bridge to Hawaii	Tacocat
-145360	3	Building the Bridge	REO Speedwagon
-145601	7	Christmas Bride	The Ray Conniff Singers
-146065	2	Didn't I	Bridget Cady, Rod Stewart
-146961	3	Gold Rush Brides	10,000 Maniacs
-147338	2	Hold On for Dear Love	Bridgit Mendler
-150022	4	Putney bridge - Edición 35 aniversario	Ramoncin
-151332	6	The Brooklyn Bridge	Frank Sinatra
-151654	4	This Is My Paradise	Bridgit Mendler
-151962	4	Under The Bridge	Gym Class Heroes
-153395	5	Big Wheel	The Bridge
-153568	3	Bridge over Troubled Water	Susan Boyle
-153569	3	Bridges	DISPATCH
-153616	2	Burning Bridges	Chromatics
-155345	2	Harry Bridges	Rancid
-156490	3	Lady's Bridge	Richard Hawley
-157395	1	My Song For You	Bridgit Mendler, Shane Harper
-158483	5	Ruiter Van Die Windjie	Bles Bridges
-158845	6	Silver Bride	Amorphis
-159474	2	The Bitter End	Alter Bridge
-159487	2	The Bridge	Lauren Duski
-159488	1	The Bridge Washed Out	Warner Mack
-159593	5	The Last Hero	Alter Bridge
-160992	6	Adrenaline	Bridge to Grace
-161720	2	Bride & Groom	The Airborne Toxic Event
-161721	2	Bridge and Tunnel	The Honorary Title
-161722	4	Bridge Of Spies	T'Pau
-161747	2	Brothers Under The Bridge	Bruce Springsteen
-161771	2	Burning Bridges	Bon Jovi
-162375	4	Desh	Aneesh Daniel, Bridge Music, Prakruthi Angelina
-162892	4	Fallout	Alter Bridge
-163989	5	I Miss The Rain	Bride
-164755	4	Library	Bridgit Mendler
-166261	4	Pt. 1: Broken Bride	Ludo
-167561	3	The Bridge	Sting
-167743	5	The Pirate's Bride	Sting
-168537	5	Welcome Me Love	Brooklyn Bridge
-169164	1	Across the Bridge Where Angels Dwell	Van Morrison
-170014	3	Build A Bridge	Mavis Staples
-170028	4	Burning Bridges	Collective Soul
-170560	2	Daylight	Phoebe Bridgers, Zander Hawley
-171447	2	Freedom Bridge	The Menzingers
-171798	2	Guinea Pig Bridge	Parry Gripp
-174070	2	Neapolitan Bridesmaid	Tarkio
-175430	4	Show Me A Sign	Alter Bridge
-176246	2	The Damned	The Bridge City Sinners
-176342	2	The Legend of Olog-hai, Pt. 1	The Bridge City Sinners
-176343	2	The Legend of Olog-hai, Pt. 2	The Bridge City Sinners
-176721	4	Too Many Bridges To Cross Over	Merle Haggard & The Strangers
-177043	6	View from the Bridge	Etta Marcus
-177145	2	Water Under the Bridge	Olivia Newton-John
-177838	4	Above The Bridge	AFI
-178563	2	Blood Under the Bridge	Frightened Rabbit
-178686	5	Bridge to Your Heart	Blue Blot
-178756	2	Burning Bridges	Lucinda Williams
-184239	3	Seven Bridge Road	Jake Bugg
-185121	2	The Bride Wore Black	Flogging Molly
-185122	2	The Bridge Came Tumblin' Down	Stompin' Tom Connors
-185781	5	Unbroken	Black Veil Brides
-187096	3	Another Bridge	Everything But The Girl
-187303	4	Barefoot Bride	The Badloves
-187527	7	Blessed Is the Rain	Brooklyn Bridge
-187646	4	Bridges	John Legend, Rebecca Ferguson
-187647	3	Bridges & Balloons	The Decemberists
-187671	3	Brooklyn Bridge	Anaïs Mitchell
-188157	5	Cross That Bridge	Home Free
-189095	1	Floating Bridge	Gregg Allman
-189266	8	Geh mit mir durch den Regenbogen (Bridge Over Troubled Water)	Art Garfunkel, Art Garfunkel jr., Eloy de Jong
-190076	3	I'm Gonna Run To You	Bridgit Mendler
-191136	3	London Bridge	Dogs
-192825	4	Roads	My Dying Bride
-194698	3	Underwater Bride	Passenger
-196623	3	Burn The Bridges	Seether
-196646	2	By The Light Of A Burning Bridge	George Strait
-198874	3	I'd Build A Bridge	Glen Campbell
-202842	2	THE BRIDGE	Cactus World News
-202843	4	The Bridge Song	Dishwalla
-203584	4	Under the Bridges of Paris	Eartha Kitt
-204321	2	You Will Be Remembered	Alter Bridge
-205379	2	Bridges Burn	Tenille Arts
-205380	1	Bridle On A Bull	Chris Knight
-205417	2	Brothers Under The Bridges ('83)	Bruce Springsteen
-205429	4	Building Bridges	Milow
-205446	5	Burning Bridges	Willis Earl Beal
-205907	3	Covered Bridges	Kitchen Dwellers
-210400	4	Pure Bride	Leeland
-211529	2	Summertime	Bridgit Mendler
-213324	2	A Better Bridge	Thrice
-213511	3	Ale Brider	Les Miserables Brass Band, The Klezmatics
-214246	5	Bridge of the Blind	Candlemass
-214247	6	Bridges	Lifehouse
-214248	2	Bridges Burning	Wild Child
-214307	5	Burn That Bridge When We Get to It	Lagwagon
-217640	2	Little Bridget Flynn	The Irish Rovers
-217837	2	Lower Down the Bridge	Nathalie Hedin, Yara Meyers
-220584	5	The Ice Bridge	Yes
-222973	2	Burn That Bridge	Jimmy Buffett
-227045	3	Nice	Bridget St John
-228412	5	Singing Bridges (We All Fall)	Matchbook Romance
-229110	3	The Burning of Bridges (Reimagined)	Dayseeker
-229424	1	There Goes The Bride	The Derailers
-229991	3	Walk Me to the Bridge	Manic Street Preachers
-230032	3	Water Under The Bridge	Guy Clark
-231591	4	Brooklyn Bridge	Lee DeWyze
-233837	2	I Knew the Bride	Dave Edmunds
-234741	2	Less of Me	Bridge Worship
-235407	3	Mood to Burn Bridges	Neko Case
-236080	4	Parallel	BRIDGE
-236699	2	Saigon Bride	Joan Baez
-236972	3	Silta yli synkän virran -Bridge Over Troubled Water-	Kirka
-239550	3	Another Bridge to Burn	Waylon Jennings
-240080	4	Brides Have Hit Glass	Guided By Voices
-240081	3	Bridgebuilder	JD McPherson
-240082	2	Bridges	Mickey Guyton
-240158	5	Burning Bridges	The Wandering Hearts
-240618	2	Crossing Lines	Low Water Bridge Band
-240786	2	Devil's Bride	Matt Andersen
-241595	3	Gauley Bridge	Jason Molina, Songs: Ohia
-245241	5	Selkie Bride	Frank Black
-245528	2	Some Bridges	Jackson Browne
-246080	4	The Bride	Trick Pony
-246081	2	The Bridegroom	Jake Scott
-246082	3	The Bridge You Burn	Reba McEntire
-248509	3	Bridget O'Malley	Silly Wizard
-248552	5	Building Bridges	INXS
-248565	1	Burning Bride	Shilpa Ray
-248566	3	Burning Bridges	Mest
-251292	6	Kahit Na	Bridge
-252255	4	Mountain Crystals	Luminous Kid, Phoebe Bridgers
-254687	2	The Well	BridgeCity
-255018	2	Two Bridges	Bwani Junction
-255702	2	Yoko	Pegasus Bridge
-256661	2	Blue Car	Jeff Bridges
-256757	2	Bridal Train	The Waifs
-256818	1	Burning Bridges	Jack Scott, Ron Furmanek, Sweet
-257260	5	Cross Over The Bridge	Patti Page
-258314	5	God of Mercy	Catherine Bridge, Kevin Walsh, Ricky Manalo, CSP
-259429	1	Jesus Built a Bridge to Heaven	Rhonda Vincent
-260906	2	Old Bridges Burn Slow	Billy Joe Royal
-262599	3	The Bridge	Candlebox
-263179	3	Tsen brider	Zupfgeigenhansel
-264107	2	AB Bride	The Rural Alberta Advantage
-264815	4	Bridge To Nowhere	The Like
-264866	3	Build A Bridge	The Redwalls
-265192	4	Come Home Johnny Bridie	Bee Gees
-269662	2	Ruby Bridges	Ferocious Dog
-270045	1	Skinny	Pegasus Bridge
-270617	2	The Bridges That You've Burnt	The Baboon Show
-272812	5	Bridge	Orange Juice
-272813	4	Bridge of Bones	Crystal Fighters
-272814	6	Bridle Passion	Northward
-272860	6	Burning Bridges	Crippled Black Phoenix
-278120	2	Sweet Bride	Kate Rusby
-278325	3	The Bridge	Scott Walker
-279161	3	Water Under the Bridge	Tow'rs
-280546	3	Burnin' Bridges	Jessie James Decker
-281565	3	Falling Short	Jeff Bridges
-281598	3	February Bride	The Maes
-283231	2	Last Minute Morels	Low Water Bridge Band
-283909	2	Mother of the Bride	Billy Bragg
-285932	1	The Bridge	Elliott BROOD
-287670	2	Another Bridge to Burn	Loretta Lynn
-288109	4	Bridge to the Other Side	Oliver Boyd and the Remembralls
-288110	4	Bridges, Squares	Ted Leo and the Pharmacists
-290076	1	I Knew the Bride	Status Quo
-290229	2	I Will Change Your Name	Eden's Bridge
-290377	3	Incident on a Bridge	Kansas
-291117	3	Love Builds the Bridges (Pride Builds the Walls)	Patty Loveless
-292501	2	Roosterspur Bridge	Tori Amos
-293456	6	The Bridge	Pentimento
-293648	2	The Quest	Jeff Bridges
-294280	3	Water Under The Bridge	Jars Of Clay
-294832	3	A Bridge That Just Won't Burn	Conway Twitty
-295573	3	Bridge City Rose	Kyle Craft
-295574	2	Bridge of Sorrow	Luka Bloom
-295788	1	Child Bride	Cymbals Eat Guitars
-295998	4	Crystal Meth Blues (About Forgiveness)	Patron Saint of Bridge Burners
-296278	2	Don't Burn Down That Bridge	Joe Bonamassa
-300005	1	Seven Bridges Road	Jeffrey Shurtleff, Joan Baez
-300284	3	Song of the Beautiful Bride	Paul Wilbur
-300954	5	The Worst That Could Happen	Johnny Maestro & Brooklyn Bridge
-301612	3	White Bridge	Holly Macve
-304088	3	Goodbaby Goodbye	Bridget St John
-304663	3	I Stole A Bride	Hefner
-308687	2	World of Wonders	Beyond the Bridge
-310627	2	Ghost Of Days Gone By	Alter Bridge
-311192	2	I'm Wearing the Device (Bridge, Water)	Mixtapes
-312479	3	New Bridge over Deadman's Creek	Keegan Joyce
-312674	5	On A Little Bamboo Bridge	Andy Iona & His Islanders, Louis Armstrong
-312841	2	Paris	Pegasus Bridge
-313982	3	The Bridge	Taylor Leonhardt
-313983	2	The Bridge Builders	Bob Schneider
-314481	3	Under The Bridge	Merle Haggard
-314663	4	Water Under The Bridge	Dan Seals
-317716	4	Just the Same	The June Brides
-319820	2	Sweet Louise	Bride
-321694	3	Bridge Burning	ZOX
-321695	3	Bridge Of Silence	LeRoux
-321696	1	Bridges	Ringo Starr
-323117	3	Grampa Built Bridges	Danny Schmidt
-324367	2	Let Faith Arise	BridgeCity
-324509	2	London Bridges	This Is Ivy League
-324935	2	My Best Unforgotten Friend	Patron Saint of Bridge Burners
-326085	3	Silver Coin	Bridget St John
-327121	1	Trouble Comes in Threes	Bridget Davis and the Viking Kings
-327549	4	Which Way to Nowhere	Brooklyn Bridge
-328211	4	Anderson Bridge	Cash Stevens
-331752	2	Love Can Build A Bridge - The Voice Performance	Sundance Head
-334100	2	The Bridge	The Stray Birds
-334101	4	The Bridge	Chris de Burgh
-334102	1	The Bridge That Wouldn't Burn	Kinky Friedman
-334861	1	Violence	Pegasus Bridge
-334893	3	Vrbana Bridge	Jill Sobule
-335331	2	You Burned the Bridge	Patty Loveless
-335502	2	A Bridge That's Burning	Julie Roberts
-335727	3	All The Words	The Bridges
-335898	5	As One Bride	Citipointe Worship
-336301	2	Bridge Divine	Roby Duke
-336302	3	Bridge of Gold	Tim Timebomb
-336303	4	Bridge to Nowhere	Calexico
-336594	3	Ciudad Sin Sueño (Nocturno De Brooklyn Bridge)	Enrique Morente
-339526	2	Love Doctor	Bridget Kearney
-339968	2	My Beautiful Bride	The Handsome Family
-340308	2	Old Age Killed My Teenage Bride	Half Man Half Biscuit
-341122	1	Search Me	The Bridge Band
-341780	2	Take a City Bride	Gene Parsons
-342499	2	Two Bridges	The Wedding Present
-344203	4	Bridge To Nowhere	Matt the Electrician
-345757	2	Golden Gate Bridge	Ocean Colour Scene
-347979	5	My Stunning Bride	Moments In Grace
-349861	1	Tears On Her Bridal Bouquet	Stonewall Jackson
-349946	3	The Bride of Christ	Saviour Machine
-351447	2	A Rose From the Bride's Bouquet	Little Jimmy Dickens
-352206	2	Build A Bridge	James Coffey
-352221	2	Burning Bridges	Jason Mraz
-354725	3	Joy	BridgeCity
-355218	3	London Bridges	Josh Rouse
-356282	2	Part I - Foggy Blossom (Mechanical Bride)	The Gourds
-356519	4	Queensboro Bridge	David Mead
-357690	2	The Bridge I'm Still Building On	Vern Gosdin
-357691	2	The Brooklyn Bridge	Mel Tillis
-357737	3	The False Bride	Alasdair Roberts
-357932	1	The Swelling of the Organ, and the Coming of the Bride	Faye Richmonde
-358492	2	Walk Softly On the Bridges	Tammy Wynette
-358814	3	Willis Avenue Bridge	David Berkeley
-360026	3	Brooklyn Bridge	Candy Hearts
-360058	4	Burning Bridges	Status Quo
-360475	5	Curtain Bridge	Andrew Adkins
-360536	2	Dash Between The Dates	Austins Bridge
-361711	3	Hallelujah (Bride In White)	Newsong
-362259	2	I'm The Man That Built The Bridges	Tom Paxton
-362279	3	I See a Bridge	The Louvin Brothers
-362280	2	I See Daylight	Austins Bridge
-363101	2	Life's Too Short	Austins Bridge
-364914	1	Selkie Bride	Kate Suhr
-365714	4	The Bridge Is Burning	The Jitters
-366092	1	This Is Love	Austins Bridge
-368114	2	Bride's Farewell	Steeleye Span
-368115	3	Bridge of Time	Rie fu
-369446	2	Finding it Hard	The Bridges
-370392	2	I'll Be Your Bridge (Just Lay Me Down)	Tammy Wynette
-371241	3	Lay of the Bridgeburners	Kit Soden
-371873	3	Mirabeau Bridge	Sam Larkin
-373323	8	Serenity	Bridget Kearney
-373556	2	Smoke Under the Bridge	Paul Kelly
+1935	1	The Gold	Manchester Orchestra, Phoebe Bridgers
+2538	2	Mariella	Khruangbin, Leon Bridges
+2573	3	Nothing New	Phoebe Bridgers, Taylor Swift
+2902	3	Hurricane	Bridgit Mendler
+2926	6	In The End	Black Veil Brides
+4235	2	Metalingus	Alter Bridge
+5446	3	Look On Down From The Bridge	Mazzy Star
+5863	7	Bad Bad News	Leon Bridges
+6103	3	Garden Song	Phoebe Bridgers
+7677	3	Brooklyn Bridge To Chorus	The Strokes
+8792	3	Emily I'm Sorry	Julien Baker, Lucy Dacus, Phoebe Bridgers
+9972	2	Georgia	Phoebe Bridgers
+10410	4	Phantom Bride	Deftones
+10884	5	Across The Room	Leon Bridges, ODESZA
+10994	5	Bite The Hand	Julien Baker, Lucy Dacus, Phoebe Bridgers
+11876	2	Souvenir	Julien Baker, Lucy Dacus, Phoebe Bridgers
+12342	4	Chocolate Hills	Khruangbin, Leon Bridges
+12900	3	Me & My Dog	Julien Baker, Lucy Dacus, Phoebe Bridgers
+13174	2	Seven Bridges Road	Eagles
+13424	5	Wake Up	Black Veil Brides
+14552	4	Open Your Eyes	Alter Bridge
+14745	6	Shy	Leon Bridges
+14771	3	Smooth Sailin'	Leon Bridges
+15651	2	Friday I’m In Love	Phoebe Bridgers
+15721	3	Halloween	Phoebe Bridgers
+16443	2	Salt In The Wound	Julien Baker, Lucy Dacus, Phoebe Bridgers
+16464	3	Scarlet Cross	Black Veil Brides
+16536	2	So Much Wine	Phoebe Bridgers
+17463	3	Fallen Angels	Black Veil Brides
+18847	2	You Missed My Heart	Phoebe Bridgers
+19774	7	If It Feels Good (Then It Must Be)	Leon Bridges
+19800	6	Inside Friend	John Mayer, Leon Bridges
+20105	3	More Than a Band	Adam Hicks, Blake Michael, Bridgit Mendler
+20299	1	Perfect Weapon	Black Veil Brides
+20373	2	Rebel Love Song	Black Veil Brides
+20452	4	Saviour II	Black Veil Brides
+21198	6	Bridge Burning	Foo Fighters
+21206	2	Broken Wings	Alter Bridge
+21475	2	Dylan Thomas	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+21951	2	It'll All Work Out	Phoebe Bridgers
+22293	3	Motorbike	Leon Bridges
+22299	6	Mrs.	Leon Bridges
+22899	1	That Was Yesterday	Leon Bridges
+23146	1	Water Under The Bridge	Sam Hunt
+23582	8	Bridge Over Troubled Water	Elvis Presley
+24387	2	Ketchum, ID	Julien Baker, Lucy Dacus, Phoebe Bridgers
+26082	2	Brown Skin Girl	Leon Bridges
+26169	2	Chelsea	Phoebe Bridgers
+29486	5	Here In My Arms	Leon Bridges
+30712	2	Stay Down	Julien Baker, Lucy Dacus, Phoebe Bridgers
+30934	2	This Must Be The Place	Ben Bridwell, Iron & Wine
+31620	4	Blackbird	Alter Bridge
+31672	8	Bridges	Milton Nascimento
+32246	3	Forgive You	Leon Bridges
+32396	3	Heart Of Fire	Black Veil Brides
+32924	5	Love Can Build A Bridge	The Judds
+33784	4	Steam	Leon Bridges
+34670	3	Atlantis	Noah Gundersen, Phoebe Bridgers
+34827	2	Bridesmaids	Kylie Morgan
+34828	4	Bridge Over Troubled Water	Johnny Cash
+34984	7	Conversion	Khruangbin, Leon Bridges
+35091	4	Devil Like You	The Bridge City Sinners
+35290	2	Everything	Bridge to Grace
+36862	6	Sho Nuff	Leon Bridges
+37985	2	Born Again	Black Veil Brides
+38003	2	Bridges	BROODS
+38004	2	Bridges	Woven Hearts
+38216	4	Crimson Skies	Black Veil Brides
+39063	6	If Your Presence	Bridge Worship
+39973	5	Pony	Leon Bridges
+40738	5	Torch	Black Veil Brides
+41541	3	Bridge of Sighs	Robin Trower
+41823	3	Day After Tomorrow	Phoebe Bridgers
+42165	4	Fields of Bone	Black Veil Brides
+43024	3	Lisa Sawyer	Leon Bridges
+45422	5	Burning Bridges	Pink Floyd
+46100	4	Faithless	Black Veil Brides
+48208	2	Shine	Leon Bridges
+48518	3	Take Me to the Bridge	Vera
+49038	5	We Have The Name	Bridge Worship
+49785	4	Bridge over Troubled Water	Aretha Franklin
+49786	5	Bridge Over Troubled Water	Katie Melua
+50094	2	Daisy Mae	Leon Bridges
+50227	6	Do You Miss Me at All	Bridgit Mendler
+50489	2	Find The Real	Alter Bridge
+51019	5	If We Make It Through December	Phoebe Bridgers
+51075	4	Isolation	Alter Bridge
+52551	5	Silver Tongue	Alter Bridge
+52589	5	Sleepwalkin'	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+54060	4	Bridge to Your Heart	Wax
+54061	5	Bridged By A Lightwave	Kiesza, deadmau5
+54249	3	Coffin	Black Veil Brides
+56314	2	Only Name	Bridge Worship
+56533	3	Pull Away	Leon Bridges
+56694	3	Runaway Bride	Hov1
+57335	5	The Mortician's Daughter	Black Veil Brides
+57757	5	We Stitch These Wounds	Black Veil Brides
+57897	2	Wretched And Divine	Black Veil Brides
+58056	2	A Bridge (That Carries Us Over)	Clannad
+58469	3	Bet Ain't Worth the Hand	Leon Bridges
+58534	4	Blue Hole Bridge	Boy Named Banjo
+58535	3	Blue Mesas	Leon Bridges
+58595	2	Bridges	Tracy Chapman
+58596	5	Bridges	Aisha Badru
+58620	5	Burning Bridges	Sigrid
+58746	2	Chesapeake	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+61293	4	Pick Your Poison	The Bridge City Sinners
+61911	2	St. James Infirmary	The Bridge City Sinners
+62152	5	The Devil's Swing	The Bridge City Sinners
+63526	5	Bridges Burn	NEEDTOBREATHE
+63553	3	Burnin' Bridges	Slaughter
+63662	6	Chattan	Bridge Music, Prakruthi Angelina, Samarth Shukla
+64415	4	Forgot to Laugh	Bridgit Mendler
+64522	3	Glass Bridge	Savina & Drones
+65258	3	Kevin	Leon Bridges, Macklemore, Macklemore & Ryan Lewis
+65282	5	Kiss The Bride	Elton John
+65881	2	My City	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+65988	3	No More Fatherless	Bridge Worship
+66045	4	Nothing Else Matters	Phoebe Bridgers
+66552	2	Rise Today	Alter Bridge
+67129	3	That's My King	Bridge Worship, Lloyd Nicks
+67235	7	The Outsider	Black Veil Brides
+67332	2	Through and Through	The Bridge City Sinners
+67684	3	When They Call My Name	Black Veil Brides
+67874	5	Young Bride	Midlake
+68484	4	Blackbird	Black Veil Brides
+68984	6	Cry Of Achilles	Alter Bridge
+70997	3	Little Trouble	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+71653	6	Nobody's Hero	Black Veil Brides
+72322	6	Ritual	Black Veil Brides
+72791	4	Song of the Siren	The Bridge City Sinners
+72861	4	Stay	Alter Bridge
+74296	2	All About You	Leon Bridges, Lucky Daye
+74482	1	Ashes	The Bridge City Sinners
+74610	2	Beautiful Bride	Flyleaf
+74615	2	Beautiful Remains	Black Veil Brides
+74695	2	Bixby Canyon Bridge	Death Cab for Cutie
+74721	2	Blonde	Bridgit Mendler
+74802	2	Bridges	Johnnyswim
+74843	5	Burning Bridges	Mike Curb Congregation
+75092	3	Come To Life	Alter Bridge
+76111	2	Haath Uthakar Gaunga	Bridge Music
+76438	2	I Knew the Bride (When She Used to Rock and Roll)	Nick Lowe
+76895	5	Kyoto	Phoebe Bridgers, Rob Moose
+77741	3	New Years Day	Black Veil Brides
+78455	1	Rock Bottom	The Bridge City Sinners
+78670	3	Service Road	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+79263	1	The Bride & The Bachelor	Magnolian, Tselmuun
+79900	2	We'll Burn That Bridge	Brooks & Dunn
+80016	3	Whiskey Under the Bridge	Brooks & Dunn
+80361	2	Across the Bridge	Jim Reeves
+80800	1	Before Tomorrow Comes	Alter Bridge
+80961	5	Bought A Bride	Brand New
+80982	3	Bridge Back to Your Heart	The Beach
+80983	4	Bridge Over Troubled Water	Eva Cassidy
+80984	3	Bridges	Amy Macdonald
+80985	3	Bridges	Calum Scott
+81426	2	Crown Of Thorns	Black Veil Brides
+82340	2	Free Me	Bridge Music, Sewa
+82524	4	Goodbye To Love	Phoebe Bridgers
+83812	3	Love Can Build a Bridge	Westlife
+85281	4	Saints of the Blood	Black Veil Brides
+85736	4	Spirit and the Bride	Joshua Aaron
+86111	3	The Last One	Black Veil Brides
+86466	1	Un Tal bridgitte Bardot	Los Redonditos De Ricota
+86814	5	Why Don't You Touch Me	Leon Bridges
+87576	3	Big Black Heart	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+87703	2	Bridge Over Troubled Water	Artists for Grenfell
+87754	1	burning bridges	Bea Miller
+88366	3	Drag Me To The Grave	Black Veil Brides
+88888	3	Godspeed	Alter Bridge
+89054	2	Have Yourself a Merry Little Christmas	Phoebe Bridgers
+89408	2	I See You	Phoebe Bridgers
+90845	3	Our Destiny	Black Veil Brides
+92016	3	The Bridge	Casting Crowns
+92452	2	Unholy Hymns	The Bridge City Sinners
+92624	5	We Don't Belong	Black Veil Brides
+93505	3	Before the Bridge	Future Islands
+93721	9	Bridges (Travessia)	Sérgio Mendes
+93765	4	Burnin' Bridges	Remy Shand
+93766	2	Burning Bridges	OneRepublic
+94076	3	Corpse Bride	Teenage Disaster
+94304	6	Devil's Choir	Black Veil Brides
+94323	2	Die For You	Black Veil Brides
+96355	1	Liberated	DeJ Loaf, Leon Bridges
+97559	3	Polyester Bride	Liz Phair
+98086	5	Shadows Die	Black Veil Brides
+98087	4	Shadows Rise	Black Veil Brides
+98093	1	Shaky Bridges	Sean McConnell, The McCrary Sisters
+98717	2	Teri Aaradhana Ho	Allen Ganta, Bridge Music, Philemon Anand
+98757	10	The Ancient Magus Bride's Main Theme	Junichi Matsumoto
+98851	3	The King Of Pain	Black Veil Brides
+98905	2	The Risen Lamb Of God	Bridge Worship, Matthews Ntlele, The Church Will Sing
+100146	2	All Your Hate	Black Veil Brides
+100399	3	Ballad Of The Lonely Hearts	Black Veil Brides
+100663	3	Bridges	Meg Mac
+100664	4	Bridges	Rise Against
+101149	3	Days Are Numbered	Black Veil Brides
+101329	3	Dominos	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+101553	2	Enough for Now	Ethan Gruska, Phoebe Bridgers
+101626	3	Exception To The Rule	Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers
+101954	3	Godmanchester Chinese Bridge	The Howl & The Hum
+102142	1	Heart Full of Black	Burning Brides
+102885	5	Kill The Hero	Black Veil Brides
+103319	4	Love Is A Bridge	Little River Band
+103765	5	Native Son	Alter Bridge
+104152	6	Papa	Bridge Music, Prince Mulla, Sam Alex Pasula
+104513	4	Resurrect The Sun	Black Veil Brides
+105151	2	Stonecatcher	Marcus Mumford, Phoebe Bridgers
+105420	3	The Bridegroom	Rivers & Robots
+106238	2	Which Bridge To Cross (Which Bridge To Burn)	Vince Gill
+107467	2	By The Bridge	Logic
+108030	7	Departed	The Bridge City Sinners
+108064	4	Dhanyawad	Bridge Music, Hemant Sharma, Rachel Francis
+108565	4	Fall Eternal	Black Veil Brides
+108740	3	Forever Falling	Alter Bridge
+108927	5	God Bless You	Black Veil Brides
+109169	5	Heaven's Calling	Black Veil Brides
+110538	2	Love Isn't Always Fair	Black Veil Brides
+111118	6	Nee - Namah	Niladri Kumar, Thaikkudam Bridge
+111146	2	Never Give In	Black Veil Brides
+111957	5	Revelation	Black Veil Brides
+112313	3	Show Me A Leader	Alter Bridge
+113698	5	Vespertine (My Crimson Bride)	Kamelot
+115123	5	Bridge To Nowhere	Sam Roberts Band
+115124	3	Bridges Burn	Paul Otten
+117243	2	I Wan'na Be Like You	The Bridge City Sinners
+117269	5	I Wish Somebody Would Build a Bridge	Thirsty Merc
+117383	7	In the Deep	Alter Bridge
+118143	1	Love Song for the Bride	Brother Isaiah
+118526	5	My Champion	Alter Bridge
+120247	4	Take the Crown	Alter Bridge
+120697	3	Throw The First Stone	Black Veil Brides
+120995	2	Vale (This Is Where It Ends)	Black Veil Brides
+121101	3	Wafadar	Abeyson Job, Bridge Music, John Erry
+121704	3	Aadi Aur Anth	Bridge Music, Narsinga Bobbili, Sheenu Mariam
+121830	3	All My Fears	BridgeCity
+122025	2	Ask Me No Questions	Bridget St John
+122205	3	Bedlam Bridge	Midnight Oil
+122457	4	Bridge over Troubled Water	Josh Groban
+123050	6	Dead Man Walking (Overture II)	Black Veil Brides
+123163	4	Dil Ki Gehraai	Bridge Music, Deepika Kotecha, Hemant Sharma
+123267	2	Done For You	Black Veil Brides
+124620	2	I Will Be Your Bride	The Kelly Family
+125087	2	Kiss The Bride	Bon Jovi
+125215	4	Last Rites	Black Veil Brides
+125330	2	Life Must Go On	Alter Bridge
+126741	2	Pussy Cat	The Bridge City Sinners
+127152	2	Season of Promise	Alter Bridge
+127183	5	Seize The Day	Paul McCartney, Phoebe Bridgers
+128143	6	The Pebble and the Man	Bridget St John
+128742	5	Walk Away	Black Veil Brides
+129939	1	Bellevue Bridge Club	Andrew Bird
+130161	3	Bridge Over Troubled Water	Stephen Stanley
+130162	4	Bridges	Courage My Love
+130163	3	Bridges	Boy & Bear
+130164	3	Bridges	FJØRA, Generdyn
+130424	1	Child Bride	Bruce Springsteen
+133477	5	London Bridge	Bread
+136180	3	The Bridge	The Loved Ones
+136845	2	Until We Both Get Bored	Phoebe Bridgers, Zander Hawley
+137059	5	Wayward One	Alter Bridge
+137801	2	All Hope Is Gone	Alter Bridge
+138456	3	Bridges Burn	Thorsteinn Einarsson
+138572	3	Calm The Fire	Alter Bridge
+140573	1	Horizon	Diplo, Leon Bridges
+140720	3	I felt a Funeral, in my Brain	Andrew Bird, Phoebe Bridgers
+140753	3	I Know It Hurts	Alter Bridge
+142798	6	One By One	Alter Bridge
+143593	3	Sam Bridges	Buck Meek
+144523	5	Tera Pyaar	Bridge Music, Hemant Sharma, Philemon Anand
+144577	4	The Bridge	Dolly Parton
+144929	1	Throw Aggi Off the Bridge	Black Tambourine
+145720	8	Words Darker Than Their Wings	Alter Bridge
+145979	3	7 O'Clock News / Silent Night	Fiona Apple, Matt Berninger, Phoebe Bridgers
+146872	4	Break Me Down	Alter Bridge
+146890	1	Bridges	A Thousand Horses
+146938	2	Bull Mountain Bridge	Paul Thorn
+147027	2	Can't Bring This Down	Bridgit Mendler, Pell
+147844	5	Dying Light	Alter Bridge
+148363	2	Funky Ceili (Bridie's Song)	Black 47
+149608	2	Jim Bridger	Johnny Horton
+150341	2	Maa Ke Samaan	Abeyson Job, Bridge Music, Rachel Francis
+151383	5	Pay No Mind	Alter Bridge
+152130	2	Shame	Lukas Frank, Phoebe Bridgers
+152314	6	Snap My Fingers	Bridgit Mendler
+152575	4	Stray Cat Strut	The Bridge City Sinners
+153645	3	Victory Call	Black Veil Brides
+155242	5	Born Again	Leon Bridges, Robert Glasper
+155299	5	Bridge	Ellie Holcomb
+155300	2	Bridge to Hawaii	Tacocat
+155334	3	Building the Bridge	REO Speedwagon
+155597	7	Christmas Bride	The Ray Conniff Singers
+156087	2	Didn't I	Bridget Cady, Rod Stewart
+157044	3	Gold Rush Brides	10,000 Maniacs
+157450	2	Hold On for Dear Love	Bridgit Mendler
+158454	5	Kiss The Bridge	Elton John
+160414	4	Putney bridge - Edición 35 aniversario	Ramoncin
+161790	6	The Bridge	Elton John
+161791	6	The Brooklyn Bridge	Frank Sinatra
+162140	4	This Is My Paradise	Bridgit Mendler
+162467	4	Under The Bridge	Gym Class Heroes
+164013	5	Big Wheel	The Bridge
+164188	3	Bridge over Troubled Water	Susan Boyle
+164189	3	Bridges	DISPATCH
+164236	2	Burning Bridges	Chromatics
+166074	2	Harry Bridges	Rancid
+167271	3	Lady's Bridge	Richard Hawley
+168210	1	My Song For You	Bridgit Mendler, Shane Harper
+169354	5	Ruiter Van Die Windjie	Bles Bridges
+169727	6	Silver Bride	Amorphis
+170371	2	The Bitter End	Alter Bridge
+170384	2	The Bridge	Lauren Duski
+170385	1	The Bridge Washed Out	Warner Mack
+170490	5	The Last Hero	Alter Bridge
+171932	6	Adrenaline	Bridge to Grace
+172674	2	Bride & Groom	The Airborne Toxic Event
+172675	2	Bridge and Tunnel	The Honorary Title
+172676	4	Bridge Of Spies	T'Pau
+172701	2	Brothers Under The Bridge	Bruce Springsteen
+172725	2	Burning Bridges	Bon Jovi
+173025	4	Come Home Johnny Bride	Bee Gees
+173336	4	Desh	Aneesh Daniel, Bridge Music, Prakruthi Angelina
+173867	4	Fallout	Alter Bridge
+174985	5	I Miss The Rain	Bride
+175773	4	Library	Bridgit Mendler
+177298	4	Pt. 1: Broken Bride	Ludo
+178615	3	The Bridge	Sting
+178799	5	The Pirate's Bride	Sting
+179598	5	Welcome Me Love	Brooklyn Bridge
+180245	1	Across the Bridge Where Angels Dwell	Van Morrison
+181110	3	Build A Bridge	Mavis Staples
+181124	4	Burning Bridges	Collective Soul
+181675	2	Daylight	Phoebe Bridgers, Zander Hawley
+182596	2	Freedom Bridge	The Menzingers
+182949	2	Guinea Pig Bridge	Parry Gripp
+185260	2	Neapolitan Bridesmaid	Tarkio
+186654	4	Show Me A Sign	Alter Bridge
+187479	2	The Damned	The Bridge City Sinners
+187575	2	The Legend of Olog-hai, Pt. 1	The Bridge City Sinners
+187576	2	The Legend of Olog-hai, Pt. 2	The Bridge City Sinners
+187960	4	Too Many Bridges To Cross Over	Merle Haggard & The Strangers
+188292	6	View from the Bridge	Etta Marcus
+188395	2	Water Under the Bridge	Olivia Newton-John
+189099	4	Above The Bridge	AFI
+189852	2	Blood Under the Bridge	Frightened Rabbit
+189979	5	Bridge to Your Heart	Blue Blot
+190052	2	Burning Bridges	Lucinda Williams
+195734	3	Seven Bridge Road	Jake Bugg
+196637	2	The Bride Wore Black	Flogging Molly
+196638	2	The Bridge Came Tumblin' Down	Stompin' Tom Connors
+197322	5	Unbroken	Black Veil Brides
+198693	3	Another Bridge	Everything But The Girl
+198908	4	Barefoot Bride	The Badloves
+199134	7	Blessed Is the Rain	Brooklyn Bridge
+199253	4	Bridges	John Legend, Rebecca Ferguson
+199254	3	Bridges & Balloons	The Decemberists
+199278	3	Brooklyn Bridge	Anaïs Mitchell
+199797	5	Cross That Bridge	Home Free
+200791	1	Floating Bridge	Gregg Allman
+200965	8	Geh mit mir durch den Regenbogen (Bridge Over Troubled Water)	Art Garfunkel, Art Garfunkel jr., Eloy de Jong
+201781	3	I'm Gonna Run To You	Bridgit Mendler
+202887	3	London Bridge	Dogs
+204615	4	Roads	My Dying Bride
+206512	3	Underwater Bride	Passenger
+208468	3	Burn The Bridges	Seether
+208491	2	By The Light Of A Burning Bridge	George Strait
+210747	3	I'd Build A Bridge	Glen Campbell
+214741	2	THE BRIDGE	Cactus World News
+214742	4	The Bridge Song	Dishwalla
+215483	4	Under the Bridges of Paris	Eartha Kitt
+216221	2	You Will Be Remembered	Alter Bridge
+217303	2	Bridges Burn	Tenille Arts
+217304	1	Bridle On A Bull	Chris Knight
+217341	2	Brothers Under The Bridges ('83)	Bruce Springsteen
+217354	4	Building Bridges	Milow
+217372	5	Burning Bridges	Willis Earl Beal
+217848	3	Covered Bridges	Kitchen Dwellers
+222457	4	Pure Bride	Leeland
+223616	2	Summertime	Bridgit Mendler
+225448	2	A Better Bridge	Thrice
+225635	3	Ale Brider	Les Miserables Brass Band, The Klezmatics
+226373	5	Bridge of the Blind	Candlemass
+226374	6	Bridges	Lifehouse
+226375	2	Bridges Burning	Wild Child
+226434	5	Burn That Bridge When We Get to It	Lagwagon
+229784	2	Little Bridget Flynn	The Irish Rovers
+229981	2	Lower Down the Bridge	Nathalie Hedin, Yara Meyers
+232739	5	The Ice Bridge	Yes
+235143	2	Burn That Bridge	Jimmy Buffett
+239256	3	Nice	Bridget St John
+240633	5	Singing Bridges (We All Fall)	Matchbook Romance
+241336	3	The Burning of Bridges (Reimagined)	Dayseeker
+241650	1	There Goes The Bride	The Derailers
+242220	3	Walk Me to the Bridge	Manic Street Preachers
+242261	3	Water Under The Bridge	Guy Clark
+243864	4	Brooklyn Bridge	Lee DeWyze
+246226	2	I Knew the Bride	Dave Edmunds
+247168	2	Less of Me	Bridge Worship
+247874	3	Mood to Burn Bridges	Neko Case
+248576	4	Parallel	BRIDGE
+249229	2	Saigon Bride	Joan Baez
+249512	3	Silta yli synkän virran -Bridge Over Troubled Water-	Kirka
+252139	3	Another Bridge to Burn	Waylon Jennings
+252672	4	Brides Have Hit Glass	Guided By Voices
+252673	3	Bridgebuilder	JD McPherson
+252674	2	Bridges	Mickey Guyton
+252750	5	Burning Bridges	The Wandering Hearts
+253216	2	Crossing Lines	Low Water Bridge Band
+253387	2	Devil's Bride	Matt Andersen
+254201	3	Gauley Bridge	Jason Molina, Songs: Ohia
+257862	5	Selkie Bride	Frank Black
+258149	2	Some Bridges	Jackson Browne
+258701	4	The Bride	Trick Pony
+258702	2	The Bridegroom	Jake Scott
+258703	3	The Bridge You Burn	Reba McEntire
+261141	3	Bridget O'Malley	Silly Wizard
+261184	5	Building Bridges	INXS
+261197	1	Burning Bride	Shilpa Ray
+261198	3	Burning Bridges	Mest
+263980	6	Kahit Na	Bridge
+264988	4	Mountain Crystals	Luminous Kid, Phoebe Bridgers
+267447	2	The Well	BridgeCity
+267782	2	Two Bridges	Bwani Junction
+268478	2	Yoko	Pegasus Bridge
+269438	2	Blue Car	Jeff Bridges
+269534	2	Bridal Train	The Waifs
+269595	1	Burning Bridges	Jack Scott, Ron Furmanek, Sweet
+270037	5	Cross Over The Bridge	Patti Page
+271091	5	God of Mercy	Catherine Bridge, Kevin Walsh, Ricky Manalo, CSP
+272207	1	Jesus Built a Bridge to Heaven	Rhonda Vincent
+273686	2	Old Bridges Burn Slow	Billy Joe Royal
+275379	3	The Bridge	Candlebox
+275960	3	Tsen brider	Zupfgeigenhansel
+276889	2	AB Bride	The Rural Alberta Advantage
+277597	4	Bridge To Nowhere	The Like
+277648	3	Build A Bridge	The Redwalls
+277974	4	Come Home Johnny Bridie	Bee Gees
+282444	2	Ruby Bridges	Ferocious Dog
+282827	1	Skinny	Pegasus Bridge
+283399	2	The Bridges That You've Burnt	The Baboon Show
+285594	5	Bridge	Orange Juice
+285595	4	Bridge of Bones	Crystal Fighters
+285596	6	Bridle Passion	Northward
+285642	6	Burning Bridges	Crippled Black Phoenix
+290902	2	Sweet Bride	Kate Rusby
+291107	3	The Bridge	Scott Walker
+291943	3	Water Under the Bridge	Tow'rs
+293328	3	Burnin' Bridges	Jessie James Decker
+294347	3	Falling Short	Jeff Bridges
+294380	3	February Bride	The Maes
+296013	2	Last Minute Morels	Low Water Bridge Band
+296691	2	Mother of the Bride	Billy Bragg
+298714	1	The Bridge	Elliott BROOD
+300457	2	Another Bridge to Burn	Loretta Lynn
+300901	4	Bridge to the Other Side	Oliver Boyd and the Remembralls
+300902	4	Bridges, Squares	Ted Leo and the Pharmacists
+302917	1	I Knew the Bride	Status Quo
+303070	2	I Will Change Your Name	Eden's Bridge
+303219	3	Incident on a Bridge	Kansas
+303986	3	Love Builds the Bridges (Pride Builds the Walls)	Patty Loveless
+305406	2	Roosterspur Bridge	Tori Amos
+306375	6	The Bridge	Pentimento
+306567	2	The Quest	Jeff Bridges
+307210	3	Water Under The Bridge	Jars Of Clay
+307763	3	A Bridge That Just Won't Burn	Conway Twitty
+308504	3	Bridge City Rose	Kyle Craft
+308505	2	Bridge of Sorrow	Luka Bloom
+308719	1	Child Bride	Cymbals Eat Guitars
+308929	4	Crystal Meth Blues (About Forgiveness)	Patron Saint of Bridge Burners
+309209	2	Don't Burn Down That Bridge	Joe Bonamassa
+312936	1	Seven Bridges Road	Jeffrey Shurtleff, Joan Baez
+313215	3	Song of the Beautiful Bride	Paul Wilbur
+313885	5	The Worst That Could Happen	Johnny Maestro & Brooklyn Bridge
+314543	3	White Bridge	Holly Macve
+317019	3	Goodbaby Goodbye	Bridget St John
+317594	3	I Stole A Bride	Hefner
+321618	2	World of Wonders	Beyond the Bridge
+323558	2	Ghost Of Days Gone By	Alter Bridge
+324123	2	I'm Wearing the Device (Bridge, Water)	Mixtapes
+325410	3	New Bridge over Deadman's Creek	Keegan Joyce
+325605	5	On A Little Bamboo Bridge	Andy Iona & His Islanders, Louis Armstrong
+325772	2	Paris	Pegasus Bridge
+326913	3	The Bridge	Taylor Leonhardt
+326914	2	The Bridge Builders	Bob Schneider
+327412	3	Under The Bridge	Merle Haggard
+327594	4	Water Under The Bridge	Dan Seals
+330647	4	Just the Same	The June Brides
+332751	2	Sweet Louise	Bride
+334625	3	Bridge Burning	ZOX
+334626	3	Bridge Of Silence	LeRoux
+334627	1	Bridges	Ringo Starr
+336048	3	Grampa Built Bridges	Danny Schmidt
+337298	2	Let Faith Arise	BridgeCity
+337440	2	London Bridges	This Is Ivy League
+337866	2	My Best Unforgotten Friend	Patron Saint of Bridge Burners
+339016	3	Silver Coin	Bridget St John
+340052	1	Trouble Comes in Threes	Bridget Davis and the Viking Kings
+340480	4	Which Way to Nowhere	Brooklyn Bridge
+341142	4	Anderson Bridge	Cash Stevens
+344683	2	Love Can Build A Bridge - The Voice Performance	Sundance Head
+347031	2	The Bridge	The Stray Birds
+347032	4	The Bridge	Chris de Burgh
+347033	1	The Bridge That Wouldn't Burn	Kinky Friedman
+347792	1	Violence	Pegasus Bridge
+347824	3	Vrbana Bridge	Jill Sobule
+348262	2	You Burned the Bridge	Patty Loveless
+348433	2	A Bridge That's Burning	Julie Roberts
+348658	3	All The Words	The Bridges
+348829	5	As One Bride	Citipointe Worship
+349232	2	Bridge Divine	Roby Duke
+349233	3	Bridge of Gold	Tim Timebomb
+349234	4	Bridge to Nowhere	Calexico
+349525	3	Ciudad Sin Sueño (Nocturno De Brooklyn Bridge)	Enrique Morente
+352457	2	Love Doctor	Bridget Kearney
+352899	2	My Beautiful Bride	The Handsome Family
+353239	2	Old Age Killed My Teenage Bride	Half Man Half Biscuit
+354053	1	Search Me	The Bridge Band
+354711	2	Take a City Bride	Gene Parsons
+355430	2	Two Bridges	The Wedding Present
+357134	4	Bridge To Nowhere	Matt the Electrician
+358688	2	Golden Gate Bridge	Ocean Colour Scene
+360910	5	My Stunning Bride	Moments In Grace
+362792	1	Tears On Her Bridal Bouquet	Stonewall Jackson
+362877	3	The Bride of Christ	Saviour Machine
+364378	2	A Rose From the Bride's Bouquet	Little Jimmy Dickens
+365137	2	Build A Bridge	James Coffey
+365152	2	Burning Bridges	Jason Mraz
+367656	3	Joy	BridgeCity
+368149	3	London Bridges	Josh Rouse
+369213	2	Part I - Foggy Blossom (Mechanical Bride)	The Gourds
+369450	4	Queensboro Bridge	David Mead
+370621	2	The Bridge I'm Still Building On	Vern Gosdin
+370622	2	The Brooklyn Bridge	Mel Tillis
+370668	3	The False Bride	Alasdair Roberts
+370863	1	The Swelling of the Organ, and the Coming of the Bride	Faye Richmonde
+371423	2	Walk Softly On the Bridges	Tammy Wynette
+371745	3	Willis Avenue Bridge	David Berkeley
+372957	3	Brooklyn Bridge	Candy Hearts
+372989	4	Burning Bridges	Status Quo
+373406	5	Curtain Bridge	Andrew Adkins
+373467	2	Dash Between The Dates	Austins Bridge
+374642	3	Hallelujah (Bride In White)	Newsong
+375190	2	I'm The Man That Built The Bridges	Tom Paxton
+375210	3	I See a Bridge	The Louvin Brothers
+375211	2	I See Daylight	Austins Bridge
+376032	2	Life's Too Short	Austins Bridge
+377845	1	Selkie Bride	Kate Suhr
+378645	4	The Bridge Is Burning	The Jitters
+379023	1	This Is Love	Austins Bridge
+381045	2	Bride's Farewell	Steeleye Span
+381046	3	Bridge of Time	Rie fu
+382377	2	Finding it Hard	The Bridges
+383323	2	I'll Be Your Bridge (Just Lay Me Down)	Tammy Wynette
+384172	3	Lay of the Bridgeburners	Kit Soden
+384804	3	Mirabeau Bridge	Sam Larkin
+386254	8	Serenity	Bridget Kearney
+386487	2	Smoke Under the Bridge	Paul Kelly

@@ -1,38 +1,38 @@
-62816	6	Rentun ruusu	Irwin Goodman
-90298	5	Paitsioon	Jukka Ruusumaa
-98570	3	Valkoinen ruusu	Saija Tuupanen
-111947	5	The Call	Ruu Campbell
-117269	5	Mut en sillee	Ruusut
-134122	5	Siamilaiset	Ruusut
-151813	6	Toyota Celica	Ruusut
-160870	5	555	Paperi T, Ruusut
-178728	6	Bubo Bubo	Ruusut
-197801	3	Everybody Falls In Love Again	Ruud Hermans
-200630	5	Muuttolinnut	Neljä Ruusua
-202586	5	Sun Täytyy Mennä	Neljä Ruusua
-209043	4	Luotsivene	Neljä Ruusua
-213892	4	Bailar, Bailar (Dansen met jou)	Ben & Ruurd
-225097	3	Hunningolla	Neljä Ruusua
-242896	4	Juppihippipunkkari	Neljä Ruusua
-251415	2	Kyklooppi	Ruusut
-255170	5	Viimeinen valssi	Neljä Ruusua
-259929	5	Lilja, ruusu, kirsikkapuu	Jarkko Ahola
-261815	5	Seuraan sua	Neljä Ruusua
-270994	4	Tie Ajatuksiin	Neljä Ruusua
-283052	3	Kauneimmat Ruusut	Lasse Hoikka & Souvarit
-299454	3	Pieni kalmistosarja (Kuollut mies, ex-vainajan muistelmat, ruumishuone goodbye)	Juice Leskinen Slam
-323970	5	Itkupilli	Neljä Ruusua
-341008	4	Ruusu joka vuodesta	Reijo Taipale
-342469	4	Tummat ruusut	Reijo Taipale
-343103	4	Yksi ruusu on kasvanut laaksossa	Tapio Rautavaara
-344854	3	Der Tag, als Birger Ruud starb	Christoph & Lollo
-349029	3	Ruusuja lurjukselta	Tapio Rautavaara
-349692	2	Suikki	Neljä Ruusua
-354790	3	Kaksi Ruusua	Olavi Virta
-354882	4	Kuljeta ja johda	Pekka Ruuska
-366477	5	Valkea ruusu	Reijo Taipale
-369126	4	Ei tämän pojan haudalla ruusut kasva	Finntrio
-372479	4	Onnen ruusut	Reijo Taipale
-372485	2	Op De Fiets	JW Roy, Ruud van den Boogaard
-373232	3	Satulinna	Mikko Alatalo, Tiina Ruuska
-374211	3	The Greenlands	Ruud Fieten
+66515	6	Rentun ruusu	Irwin Goodman
+97387	5	Paitsioon	Jukka Ruusumaa
+105968	3	Valkoinen ruusu	Saija Tuupanen
+120402	5	The Call	Ruu Campbell
+125933	5	Mut en sillee	Ruusut
+143871	5	Siamilaiset	Ruusut
+162310	6	Toyota Celica	Ruusut
+171808	5	555	Paperi T, Ruusut
+190024	6	Bubo Bubo	Ruusut
+209672	3	Everybody Falls In Love Again	Ruud Hermans
+212516	5	Muuttolinnut	Neljä Ruusua
+214485	5	Sun Täytyy Mennä	Neljä Ruusua
+221060	4	Luotsivene	Neljä Ruusua
+226017	4	Bailar, Bailar (Dansen met jou)	Ben & Ruurd
+237300	3	Hunningolla	Neljä Ruusua
+255505	4	Juppihippipunkkari	Neljä Ruusua
+264103	2	Kyklooppi	Ruusut
+267940	5	Viimeinen valssi	Neljä Ruusua
+272708	5	Lilja, ruusu, kirsikkapuu	Jarkko Ahola
+274595	5	Seuraan sua	Neljä Ruusua
+283776	4	Tie Ajatuksiin	Neljä Ruusua
+295834	3	Kauneimmat Ruusut	Lasse Hoikka & Souvarit
+312385	3	Pieni kalmistosarja (Kuollut mies, ex-vainajan muistelmat, ruumishuone goodbye)	Juice Leskinen Slam
+336901	5	Itkupilli	Neljä Ruusua
+353939	4	Ruusu joka vuodesta	Reijo Taipale
+355400	4	Tummat ruusut	Reijo Taipale
+356034	4	Yksi ruusu on kasvanut laaksossa	Tapio Rautavaara
+357785	3	Der Tag, als Birger Ruud starb	Christoph & Lollo
+361960	3	Ruusuja lurjukselta	Tapio Rautavaara
+362623	2	Suikki	Neljä Ruusua
+367721	3	Kaksi Ruusua	Olavi Virta
+367813	4	Kuljeta ja johda	Pekka Ruuska
+379408	5	Valkea ruusu	Reijo Taipale
+382057	4	Ei tämän pojan haudalla ruusut kasva	Finntrio
+385410	4	Onnen ruusut	Reijo Taipale
+385416	2	Op De Fiets	JW Roy, Ruud van den Boogaard
+386163	3	Satulinna	Mikko Alatalo, Tiina Ruuska
+387142	3	The Greenlands	Ruud Fieten

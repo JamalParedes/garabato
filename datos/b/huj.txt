@@ -1,58 +1,58 @@
-6250	4	Angin Pujaan Hujan	Payung Teduh
-30979	3	Mantra Hujan	Kobo Kanaeru
-31015	3	Mendung Tak Bererti Hujan	Deddy Dores, Ella
-31363	4	Puan Bermain Hujan	Payung Teduh
-33475	5	Hujan di Mimpi	Banda Neira
-33759	2	Kotak Hati	Hujan
-35548	2	Aku Skandal	Hujan
-42700	2	Bila Aku Sudah Tiada	Hujan
-51991	3	Hujan	Life Is My Soundtrack
-53133	2	Pagi Yang Gelap	Hujan
-57783	3	Pelangi Sehabis Hujan	Nikita
-67126	6	Musim Hujan	Hivi!
-75956	3	Di Kala Bulan Bermain Biola	Hujan
-77339	7	Jika Sempat	Hujan
-82638	5	Hujan Jangan Marah	Efek Rumah Kaca
-92878	3	Ame No Doubutsuen - Kebun Binatang Saat Hujan	JKT48
-94997	2	Hujan	Dato' Sudirman
-94998	3	Hujan Sepi	Ippo Hafiz
-95648	1	Lagu Hujan	Koil
-101603	3	Hujan	Armada
-102075	4	Jiwa Kelajuan	Hujan
-110085	4	Muda	Hujan
-113303	6	Aku Yang Asing	Hujan
-116415	4	Kau Harus Ada	Hujan
-117101	6	Mesin Penenun Hujan	Frau
-117879	6	Perindu Kalbu	Hujan
-128314	3	Ahmoi Chantek	Hujan
-133020	4	Obsesi	Hujan
-139819	4	Kamar Sepi	Hujan
-144970	4	Bagaikan Matahari	Hujan
-147446	3	Hujan Bulan Juni	Ari Malibu, Reda Gaudiamo
-156608	4	Lepaskan Aku	Hujan
-165560	3	Neon	Hujan
-181698	8	Kau Umpama	Hujan
-192362	3	Pelangi Dan Kau	Hujan
-198798	2	Hujawiak	Maria Peszek
-201973	3	Sekejab Sahaja	Hujan
-208449	6	Kuala Lumpur Oh Kuala Lumpur	Hujan
-210786	4	Sangkar Besi Di Hatiku	Hujan
-213438	4	Ada Di Sini	Hujan
-213500	6	Aku Janji	Hujan
-214054	1	Biarkan Hujan	Franky & Jane
-216431	2	Hujan	Erie Suzan
-220249	4	Suria	Hujan
-227461	6	Papa Mama	Hujan
-227525	4	Pemicu Gila	Hujan
-234519	5	Kita Tak Peduli	Hujan
-244347	6	Oh No!	Hujan
-248283	4	Benci	Hujan
-253442	3	Saat Hujan	Audrey Tapiheru, Fade2Black
-274758	5	Hujan Menjadi Cerah	Valerie Pola
-278190	3	Tangisan Di Hujung Galaksi	M. Nasir
-282400	4	Hujan Ini	Rabithah
-298535	3	Ludah Amerika	Hujan
-330591	3	Hujan Pun Menangis	Anang
-330592	3	Hujan Tentangmu	Brotherhood
-338297	7	Hujan	Meltic
-340548	4	Pelangi Usai Hujan	Abbey, Baim, Zoe
+6732	4	Angin Pujaan Hujan	Payung Teduh
+32997	3	Mantra Hujan	Kobo Kanaeru
+33039	3	Mendung Tak Bererti Hujan	Deddy Dores, Ella
+33437	4	Puan Bermain Hujan	Payung Teduh
+35636	5	Hujan di Mimpi	Banda Neira
+35920	2	Kotak Hati	Hujan
+37717	2	Aku Skandal	Hujan
+45317	2	Bila Aku Sudah Tiada	Hujan
+55205	3	Hujan	Life Is My Soundtrack
+56365	2	Pagi Yang Gelap	Hujan
+61258	3	Pelangi Sehabis Hujan	Nikita
+71444	6	Musim Hujan	Hivi!
+81636	3	Di Kala Bulan Bermain Biola	Hujan
+83253	7	Jika Sempat	Hujan
+89246	5	Hujan Jangan Marah	Efek Rumah Kaca
+100184	3	Ame No Doubutsuen - Kebun Binatang Saat Hujan	JKT48
+102344	2	Hujan	Dato' Sudirman
+102345	3	Hujan Sepi	Ippo Hafiz
+103003	1	Lagu Hujan	Koil
+109359	3	Hujan	Armada
+109898	4	Jiwa Kelajuan	Hujan
+118509	4	Muda	Hujan
+121786	6	Aku Yang Asing	Hujan
+125027	4	Kau Harus Ada	Hujan
+125753	6	Mesin Penenun Hujan	Frau
+126562	6	Perindu Kalbu	Hujan
+137742	3	Ahmoi Chantek	Hujan
+142712	4	Obsesi	Hujan
+149680	4	Kamar Sepi	Hujan
+154916	4	Bagaikan Matahari	Hujan
+157569	3	Hujan Bulan Juni	Ari Malibu, Reda Gaudiamo
+167393	4	Lepaskan Aku	Hujan
+176587	3	Neon	Hujan
+193101	8	Kau Umpama	Hujan
+204132	3	Pelangi Dan Kau	Hujan
+210671	2	Hujawiak	Maria Peszek
+213871	3	Sekejab Sahaja	Hujan
+220450	6	Kuala Lumpur Oh Kuala Lumpur	Hujan
+222858	4	Sangkar Besi Di Hatiku	Hujan
+225562	4	Ada Di Sini	Hujan
+225624	6	Aku Janji	Hujan
+226181	1	Biarkan Hujan	Franky & Jane
+228569	2	Hujan	Erie Suzan
+232403	4	Suria	Hujan
+239673	6	Papa Mama	Hujan
+239737	4	Pemicu Gila	Hujan
+246914	5	Kita Tak Peduli	Hujan
+256967	6	Oh No!	Hujan
+260914	4	Benci	Hujan
+266192	3	Saat Hujan	Audrey Tapiheru, Fade2Black
+287540	5	Hujan Menjadi Cerah	Valerie Pola
+290972	3	Tangisan Di Hujung Galaksi	M. Nasir
+295182	4	Hujan Ini	Rabithah
+311466	3	Ludah Amerika	Hujan
+343522	3	Hujan Pun Menangis	Anang
+343523	3	Hujan Tentangmu	Brotherhood
+351228	7	Hujan	Meltic
+353479	4	Pelangi Usai Hujan	Abbey, Baim, Zoe

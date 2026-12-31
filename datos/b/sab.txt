@@ -7,784 +7,1015 @@
 1527	5	On My Way	Alan Walker, Farruko, Sabrina Carpenter
 1551	5	Sabotage	Beastie Boys
 1566	2	Slow Down	Jorja Smith, Maverick Sabre, Slow Motion
-1937	1	You Make Me Feel...	Cobra Starship, Sabi
-2052	4	Hakuna Matata	Ernie Sabella, Jason Weaver, Joseph Williams
-2192	6	Sabes Una Cosa	Luis Miguel
-3207	2	Fast Times	Sabrina Carpenter
-3483	7	The Last Stand	Sabaton
-3502	5	Tumse Milke Dil Ka	Sabri Brothers, Sonu Nigam
-3563	3	Already Over	Sabrina Carpenter
-3804	3	Iron Man	Black Sabbath
-3962	2	Sabes	Reik
-4062	2	To Hell and Back	Sabaton
-4064	2	Tornado Warnings	Sabrina Carpenter
-4088	2	War Pigs / Luke's Wall	Black Sabbath
-5230	1	Quisiera Saber	Carin Leon
-5254	5	Sabor a Mí	Eydie Gormé, Los Panchos
-5292	2	Skin	Sabrina Carpenter
-5380	2	Tú Sí Sabes Quererme	Los Macorinos, Natalia Lafourcade
-5397	2	Vicious	Sabrina Carpenter
-5511	3	bet u wanna	Sabrina Carpenter
-5597	1	decode	Sabrina Carpenter
-5718	1	Habits (Stay High)	Hippie Sabotage, Tove Lo
-5906	5	Night Witches	Sabaton
-5954	5	Paris	Sabrina Carpenter
-5970	4	Primo Victoria	Sabaton
-6055	4	Stormtroopers	Sabaton
-6290	3	Bismarck	Sabaton
-6936	2	Tú Sabes Quien	Joan Sebastian
-6992	3	Y Nos Dieron las Diez	Joaquín Sabina
-7019	4	19 Dias y 500 Noches	Joaquín Sabina
-7135	5	Can You Feel the Love Tonight	Ernie Sabella, Joseph Williams, Kristle Edwards
-7317	3	Ghost Division	Sabaton
-7758	5	Soldier of Heaven	Sabaton
-7833	3	That's Why I Love You	Sabrina Claudio, SiR
-7835	4	The Attack of the Dead Men	Sabaton
-7854	6	The Red Baron	Sabaton
-7950	4	Y Sin Embargo	Joaquín Sabina
-8061	4	Bad for Business	Sabrina Carpenter
-8183	4	Deewani Mastani	Altamash Faridi, Farhan Sabri, Ganesh Chandanshive
-8667	3	Quisiera Saber	Los Daniels, Natalia Lafourcade
-8950	3	Why	Sabrina Carpenter
-8958	4	Winged Hussars	Sabaton
-8963	4	WOW	Sabrina Carpenter, Zara Larsson
-9327	4	Fields of Verdun	Sabaton
-9780	2	Resist and Bite	Sabaton
-9853	1	skinny dipping	Sabrina Carpenter
-10708	4	La Canción Más Hermosa del Mundo	Joaquín Sabina
-10713	5	La luna me sabe a poco	Marea
-10966	3	Peor para el Sol	Joaquín Sabina
-11007	4	Quién Me Ha Robado el Mes de Abril	Joaquín Sabina
-11041	2	Sab Tera	Armaan Malik, Shraddha Kapoor
-11042	3	Sabes	Los del Fuego
-11070	3	Shiroyama	Sabaton
-11382	6	82nd All the Way	Sabaton
-11889	2	how many things	Sabrina Carpenter
-12040	3	Let Me Move You	Sabrina Carpenter
-12379	3	Sabali	Amadou & Mariam
-12635	3	Unravel Me	Sabrina Claudio
-12771	3	A Nonsense Christmas	Sabrina Carpenter
-12795	2	Alien	Jonas Blue, Sabrina Carpenter
-12914	4	Brigadier Sabari	Alpha Blondy
-13194	4	Frozen	Sabrina Claudio
-13235	6	Great War	Sabaton
-13300	3	Honeymoon Fades	Sabrina Carpenter
-13626	2	Mona Lisa	Sabrina Carpenter
-13687	3	No Sabes Como Duele	Marc Anthony
-13730	4	On Purpose	Sabrina Carpenter
-13768	4	Panzerkampf	Sabaton
-13779	3	Peces de Ciudad	Joaquín Sabina
-13994	3	Stand Still	Sabrina Claudio
-14082	3	The Last Battle	Sabaton
-14098	5	The Unkillable Soldier	Sabaton
-14309	3	A la Orilla de la Chimenea	Joaquín Sabina
-14322	3	Aaj Ro Len De	Sharib Sabri
-14369	3	Almost Love	Sabrina Carpenter
-14449	5	Belong to You	6LACK, Sabrina Claudio
-14616	3	Defence of Moscow	Sabaton
-14725	3	Extraños (Cómo Poder Saber Si Te Amo)	Karina, Leo Dan
-14977	2	In My Bed	Sabrina Carpenter
-14985	2	Inner Peace	Sabrina McGregor
-15126	3	Live or Die	Apocalyptica, Joakim Brodén, Sabaton
-15415	2	Planet Caravan	Black Sabbath
-15727	6	The Lost Battalion	Sabaton
-15846	6	Você Não Sabe o Que é Amor	Luan Santana
-16378	5	Dreadnought	Sabaton
-16449	6	Father	Sabaton
-17250	5	Sabbath Bloody Sabbath	Black Sabbath
-17379	3	Sparta	Sabaton
-17888	5	Asi Estoy Yo Sin Ti	Joaquín Sabina
-18586	2	I'm Fakin	Sabrina Carpenter
-18809	1	Lo Que No Sabes Tú	Baroni, Chino & Nacho, El Potro Alvarez
-18992	3	No Bullets Fly	Sabaton
-19069	2	Orion's Belt	Sabrina Claudio
-19148	7	prfct	Sabrina Carpenter
-19156	3	Pushing 20	Sabrina Carpenter
-19170	5	Race to the Sea	Sabaton
-19229	5	Sabré Olvidar	Silvana Estrada
-19230	5	Sabrina (i am a party)	Fred again..
-19370	3	Steel Commanders	Sabaton, Tina Guo
-19405	3	Swedish Pagans	Sabaton
-19992	3	Calle Melancolia	Joaquín Sabina
-20009	3	Carry Me Home	Jorja Smith, Maverick Sabre
-20074	5	Confidently Lost	Sabrina Claudio
-20125	1	Debes de saber	MC Davo
-20156	2	Dios sabe lo que hace	Samuel Hernández
-20436	2	Hari Ng Sablay	Sugarfree
-20748	4	La del Pirata Cojo	Joaquín Sabina
-21127	2	Pacto Entre Caballeros	Joaquín Sabina
-21284	3	Rumors	Sabrina Claudio, ZAYN
-21333	4	Seven Pillars of Wisdom	Sabaton
-21390	4	Soldier of 3 Armies	Sabaton
-21556	4	The Final Solution	Sabaton
-21569	4	The Lion From The North	Sabaton
-21749	5	Waiting Too Long	Hippie Sabotage
-21964	7	All to You	Sabrina Claudio
-22315	2	De Haber Sabido	Diego Lorenzini, Rosario Alfonso
-22439	5	Electric Funeral	Black Sabbath
-23002	7	Llueve Sobre Mojado	Fito Paez, Joaquín Sabina
-23350	4	Partido a Partido	Joaquín Sabina, Leiva
-23404	4	Problem With You	Sabrina Claudio
-23549	3	Screaming Eagles	Sabaton
-23594	3	Si Lo Hubiera Sabido	Industria del Amor
-23834	3	The Price of a Mile	Sabaton
-23853	5	The Wizard	Black Sabbath
-23958	4	Uprising	Sabaton
-24167	5	7734	Sabaton
-24403	3	Black Sabbath	Black Sabbath
-25564	3	Midway	Sabaton
-25948	5	Rorke's Drift	Sabaton
-26084	5	Sin Saber Que Me Espera	Diomedes Diaz, Ivan Zuleta
-26599	6	Wildside	Sabrina Carpenter, Sofia Carson
-26861	5	Attero Dominatus	Sabaton
-27194	5	Cross Your Mind	Sabrina Claudio
-27272	3	Diamonds Are Forever	Sabrina Carpenter
-27622	2	Gott Mit Uns	Sabaton
-28374	5	Nicotine	Bruhnice, Pretty Boy Aaron, Sabz
-28683	1	Sabato	Jovanotti
-28684	5	Sabor a Mi	Monsieur Periné
-28821	4	Snowblind	Black Sabbath
-28827	4	Solitude	Black Sabbath
-29321	2	Whiskey	Hippie Sabotage
-29324	5	White Death	Sabaton
-29466	4	A Ghost in the Trenches	Sabaton
-29718	4	Better Version	Sabrina Claudio
-29743	4	Blood of Bannockburn	Sabaton
-29908	5	Coat of Arms	Sabaton
-30023	5	De Qué Te Vale	Sabroso
-30102	3	Donde Habita el Olvido - Directo	Joaquín Sabina
-30368	2	Good Habits (and Bad)	Saba Lou
-30651	5	Inmate 4859	Sabaton
-31469	3	Saber Perder	Los Caligaris
-31470	4	Sabihin Mo Na	Top Suzara
-31471	2	Sabor de amor	Danza Invisible
-31472	1	Sabotage	Thousand Below
-31473	4	Sabotaje	Carlos Rivera, Los Baby's
-31622	6	Smoking Snakes	Sabaton
-32219	4	Y Si Amanece por Fin	Joaquín Sabina
-32356	4	Aces in Exile	Sabaton
-32396	4	Al Wabaa'	Sabyan
-32765	3	Children of the Sea	Black Sabbath
-33613	7	In-between	Lily Moore, Maverick Sabre
-34895	4	Syukran Lillah	Sabyan
-35030	5	The Valley of Death	Sabaton
-35503	5	A National Acrobat	Black Sabbath
-35539	4	Aisyah Istri Rasulullah	Sabyan
-35672	3	Aves de Paso	Joaquín Sabina
-35698	3	Bad Time	Sabrina Carpenter
-36106	6	Devil Dogs	Sabaton
-36121	4	Dieguitos y Mafaldas	Joaquín Sabina
-36660	3	Hold Tight	Sabrina Carpenter, UHMEER
-36737	3	I Can't Stop Me	Sabrina Carpenter, Saweetie
-37880	2	Saba Dalam Panantian	Ovhi Firsty
-37881	3	Sabes una Cosa	Guidman Camposeco
-38565	5	Vos sabés	Los Cafres
-38624	3	Wehrmacht	Sabaton
-38856	3	A Lifetime Of War	Sabaton
-39330	2	Clouds	Fin Argus, Sabrina Carpenter
-39685	3	Eva Tomando el Sol	Joaquín Sabina
-40289	5	In the Name of God	Sabaton
-40706	4	Man of War	Sabaton
-40765	2	Messages From Her	Sabrina Claudio
-40920	5	Nite Eye	Jimmy Whoo, Loubenski, Sabrina Bellaouel
-41076	3	Panzer Battalion	Sabaton
-41192	1	Put On Repeat	Sabrina Claudio
-41310	2	Run and Hide	Sabrina Carpenter
-41323	5	Sabbia	Ultimo
-41393	3	SELF-SABOTAGE	Waterparks
-41426	3	Shadows	Sabrina Carpenter
-41715	2	Tell Em	Sabrina Carpenter
-41752	3	The Art of War	Sabaton
-42661	3	Bella Idiota	Sabroso
-42907	4	Christmas Truce	Sabaton
-42981	3	Consejo de Sabios	Vetusta Morla
-43377	4	Far from the Fame	Sabaton
-43420	4	First Love	Lost Kings, Sabrina Carpenter
-43974	4	IOU	Sabrina Claudio
-44431	3	Metal Machine	Sabaton
-44625	3	No Sabes Cuanto Te Quiero	Camilo Sesto
-45069	3	Ruina Imperii	Sabaton
-45157	2	Seamless	Sabrina Carpenter
-45528	3	Take Off All Your Cool	Sabrina Carpenter
-45535	4	Take You Back	Sabrina Carpenter
-45616	4	The End of the War to End All Wars	Sabaton
-45779	2	Too Young	Sabrina Carpenter
-45937	3	Você Sabia	Victor & Leo
-46180	4	You’re A Mean One, Mr. Grinch	Lindsey Stirling, Sabrina Carpenter
-46294	4	Ace	Noname, Saba, Smino
-46372	2	All We Have Is Love	Sabrina Carpenter
-46700	5	Boys Boys Boys	Sabrina
-47174	3	Don't Want It Back	Sabrina Carpenter
-47257	3	El Sabor Del Loco	Grupo Kvrass
-47378	2	Feels Like Loneliness	Sabrina Carpenter
-47958	5	Into the Fire	Sabaton
-48077	2	Karolinens Bön	Sabaton
-48128	3	Kongen på havet	Kaptein Sabeltann, Terje Formoe
-48598	2	Moj E Mira E Diasporës	Sabri Fejzullahu
-48676	5	Naked	Sabrina Claudio
-49178	3	Rise of Evil	Sabaton
-49636	5	Take One to the Head	Sabrina Claudio
-49714	2	The Carolean's Prayer	Sabaton
-50259	2	Wir versaufen unser Geld	Deejay Biene, Sabbotage
-50968	3	casual sabotage	YUNGBLUD
-51321	3	Don’t Make Me Wait	Sabrina Claudio
-51604	1	Fix Me Up	Fin Argus, Sabrina Carpenter
-52380	4	Kingdom Come	Sabaton
-52594	4	Long Live The King	Sabaton
-52608	1	Los Sabanales	Calixto Ochoa, Los Corraleros De Majagual
-52782	2	Mirage	Sabrina Carpenter
-52963	2	No Sabemos Amar	El Gran Silencio
-52971	4	No Words	Sabrina Carpenter
-53100	3	Original Sabahan	Atmosfera, Floor 88
-53243	2	Poltava	Sabaton
-53246	3	Pongamos Que Hablo de Madrid	Joaquín Sabina
-53471	7	Sabbath Bloody Sabbath	The Cardigans
-53472	2	Sabel	Ben&Ben, KZ Tandingan
-53473	5	Sabes Bem	Os Quatro e Meia
-53474	5	Sabor, Sabor	Rosario
-53475	2	Sabotage	JAWNY
-53476	5	Saboteurs	Sabaton
-53505	4	Sapu Jagat	Sabyan
-53934	3	Talvisota	Sabaton
-53968	4	Tell Me - Acoustic	Sabrina Claudio
-53998	6	The Ballad of Bull	Sabaton
-54323	2	Two Young Hearts	Sabrina Carpenter
-54475	2	Wanna Know	Sabrina Claudio
-54485	4	Wasp / Behind the Wall of Sleep / Bassically / N.I.B.	Black Sabbath
-54729	6	Zeitgeist	Black Sabbath
-54804	7	A Dream is a Wish Your Heart Makes/So This is Love	Sabrina Carpenter
-55186	3	Best Thing I Got	Sabrina Carpenter
-55477	5	Cliffs of Gallipoli	Sabaton
-55754	5	Don't Let Me Down	Devault, Sabrina Claudio
-55861	2	El Oum	Sabyan
-55998	3	Favorite Part	Sabrina Claudio
-56814	3	Killing Ground	Sabaton
-57059	4	Livgardet	Sabaton
-57446	5	Never Say Die	Black Sabbath
-57496	5	No Hago Otra Cosa Que Pensar en Ti	Joan Manuel Serrat, Joaquín Sabina
-57804	2	Perro Ajeno	Sabroso
-57864	2	Porque Nadie Sabe	Fonseca, Nahuel Pennisi
-58030	3	Ritmo Sabroso	Sonido Mazter
-58180	2	self sabotage	Lexi Jayde
-58371	2	Space	Sabrina Carpenter
-58680	3	The Mob Rules	Black Sabbath
-58902	5	Tu No Sabes	Don Omar
-58956	6	Union (Slopes of St.Benedict)	Sabaton
-59077	2	Wave	Meghan Trainor, Mike Sabath
-60285	3	Darling I'm a Mess	Sabrina Carpenter
-60744	4	Firestorm	Sabaton
-60955	3	Grain de sable	Booba, Elia
-61144	2	Holding the Gun	Sabrina Claudio
-61663	3	La Amo	Sabroso
-61764	3	Les sables émouvants	Arcadian
-62376	4	Nuclear Attack	Sabaton
-62532	2	Para Saber Como es la Soledad	Leonardo Favio
-62747	2	Quiero Yo Saber	Leo Mattioli
-62821	3	Rescue Me	Sabrina Carpenter
-62889	5	Sabor A Miel	Paulina Rubio
-62890	4	Sabor A Nada	Vicentico
-63648	3	Todo me sabe a poco	Alizzz
-63728	2	Un pugno di sabbia	Nomadi
-63729	4	Un sabato italiano	Sergio Caputo
-63730	8	Una Canción para la Magdalena - Directo	Joaquín Sabina
-63795	5	Veneno Sabor Miel	El Soldado, Sergio Dawi
-63977	2	White Flag	Sabrina Carpenter
-65352	3	El Campanero	Onda Sabanera
-65912	7	Have Yourself a Merry Little Christmas	Sabrina Carpenter
-66128	2	I Don't	Sabrina Claudio
-66477	4	Kahit Na Anong Sabihin Ng Iba	Unit 406
-66717	5	Light in the Black	Sabaton
-66970	4	Me Caso el Sábado	Vicente Fernández
-66972	3	Me Da Pena	Sabroso
-67018	4	Metal Crüe	Sabaton
-67358	2	Nurture	Sabrina Claudio
-67892	3	Sabado Nights	Rizal Underground
-67893	7	Sabato pomeriggio	Claudio Baglioni
-67894	2	Sabes Amor	Los Garcia Bros.
-68190	2	Social Jungle	Herizen, Hippie Sabotage
-68776	3	Timi Nai Hau	Sabin Rai & The Pharaoh
-68911	4	Unbreakable	Sabaton
-69411	3	A Bit of Finger / Sleeping Village / Warning	Black Sabbath
-70944	2	Fshatarja Ime	Sabri Fejzullahu
-72595	4	Neon Knights	Black Sabbath
-73106	3	Purple Heart	Sabaton
-73297	2	Sabbia	Erin, JXN, Piccolo
-73298	3	Sabes A Chocolate	A.B. Quintanilla III, Kumbia Kings, Pee Wee Gonzalez
-73299	3	Sabi Niya	Donnalyn
-73300	5	Sabik	The Juans
-73301	6	Sabotage	Bebe Rexha
-73302	4	Sabrás Que Te Quiero	Javier Solís
-73303	4	Sabrina	Einstürzende Neubauten
-73742	1	Straight To Hell	LVCRFT, Sabrina Spellman
-74907	4	A Mis Cuarenta y Diez - Directo	Joaquín Sabina
-75976	2	Die Young	Black Sabbath
-76112	4	Drifting	Maverick Sabre
-76924	1	Homem Que Sabia Demais	Skank
-77209	3	In Flanders Fields	Sabaton
-77774	4	Love Me That Way	Sabrina Sterling
-78649	2	Power Rangers Zeo Theme	C. Seban, H Saban, S. Levy
-78718	4	Que Se Llama Soledad	Joaquín Sabina
-78910	5	Sabes una Cosa ....	Mariachi Vargas De Tecalitlán
-78911	3	Sabi ng Lola	Moira Dela Torre
-78912	2	Sabi-sabi	Moira Dela Torre
-78913	3	Sable on Blond	Stevie Nicks
-79722	3	The Sign of the Southern Cross	Black Sabbath
-79929	5	Tu Sabes Bien	Ednita Nazario, La Ley
-80048	4	Vaquerer?	Sabino
-80927	3	Barbi Superestar - Directo	Joaquín Sabina
-82005	5	Evil Woman	Black Sabbath
-82654	1	Hurt People	Sabrina Claudio
-84398	7	Princesa	Joan Manuel Serrat, Joaquín Sabina
-84591	3	Roads We Wander	Sabine McCalla
-84652	4	Saban's Mystic Knights Of Tir Na Nog	The Kelly Family
-84653	2	Sabas López	Los Tigres Del Norte
-84654	3	Sabik	Jireh Lim
-84655	4	Sabor a Mí	Francisco Céspedes, José José
-84656	4	Sabrás Que Te Quiero	José José
-86109	3	Wishing Well	Black Sabbath
-86154	2	Ya Lo Sabes	Antonio Orozco, Luis Fonsi
-86464	5	All of Me	Sabrina
-86826	2	Bien Sabe Dios	El Arrebato
-87033	3	C'era una volta il Sabato sera (prod. Matt Joe)	Amedeo Preziosi, DJ Matrix, Greta Menchi
-87245	5	Come Fly Away	KANT, Maverick Sabre
-87644	3	Du lurer meg aldri	Julie Bergan, Kaptein Sabeltann
-88333	3	Hay Que Saber Perder	Antonio Aguilar
-89655	4	Masters of the World	Sabaton
-89679	6	Me in Her	Sabrina Claudio
-89941	3	Natural	Sabrina Claudio
-90614	1	Red Moon Rising	Hippie Sabotage
-90763	2	Sabbath Prayer	"Fiddler On The Roof” Motion Picture Chorus, "Fiddler On The Roof” Motion Picture Orchestra, Chaim Topol
-90764	2	Sabik Sa Presensya Mo	Jesus One Generation
-90765	4	Sabotage	Chisu
-90766	4	Sabse Uncha	Yeshua Ministries
-90767	4	Sabtu Minggu	Sandy Canester
-91033	3	Sin Saber	Ray Sepulveda
-91874	7	Top Again	AUDREY NUNA, Saba
-92602	2	2010	Roy Borland, daniel sabater
-93199	3	Bien Sabes Tú	Sur 16
-94142	4	El Blues de Lo Que Pasa en Mi Escalera	Joaquín Sabina
-94773	3	Hay Que Saber	Salta La Banca
-95630	4	La strega - La diva del sabato sera	Vasco Rossi
-95640	5	Lady Evil	Black Sabbath
-97247	7	Sabado por la Tarde	Claudio Baglioni
-97248	4	SABATO SERA	Achille Lauro
-97249	2	Sabda Cinta	Erie Suzan, Iyeth Bustami
-97588	1	Solo dios sabe si vuelvo	Coral Rojo
-98999	3	Yo Me Bajo en Atocha	Joaquín Sabina
-99003	6	Yo Quiero Ser una Chica Almodovar	Joaquín Sabina
-100098	4	Christmas Blues	Sabrina Claudio, The Weeknd
-100364	3	De Purísima y Oro	Joaquín Sabina
-100880	3	Falling Off the Edge of the World	Black Sabbath
-101393	3	He Sabido Que Te Amaba (Ho Capito Che Ti Amo)	Javier Solís
-102288	2	La Mentira	Dani Martín, Joaquín Sabina
-102902	3	Mi Burrito Sabanero - Tuki Tuki Tuki Tuki	Los Villancicos
-103258	2	No Sabes Chupar	Vago
-103321	5	Nunca Lo Sabré, Nunca Lo Sabrás	Juan Gabriel
-103751	7	Quiero Saber	Gipsy Kings
-103938	5	Rubber Bands, Rubber Balls	Uncle Sabu & Co.
-103967	4	Sabato Bestiale	Brunori Sas
-103968	3	Sabay Sabay Tayo	Marian Rivera
-103969	6	Sabda Rindu	Lyodra
-103970	2	Saben	Las Pelotas
-103971	4	Saber Tornar	Adala
-103972	3	Sabes Que Te Quiero	Los Yonic's
-103973	3	Sabihin Mo	Hemp Republic
-105354	5	Una de Romanos	Joaquín Sabina
-105468	1	Voodoo	Black Sabbath
-106251	6	Angel Boy	Sabrina
-106573	2	Besos de Judas	Joaquín Sabina
-107135	3	Corre, Dijo la Tortuga	Joaquín Sabina
-107404	4	Did It for the Fame	Sabina Ddumba
-107633	3	El Burrito Sabanero	Villancicos de Navidad y Canciones de Navidad
-107644	4	El Joven Aprendiz de Pintor	Joaquin Sabina y Viceversa
-108636	3	Hoy Por Ti, Mañana Por Mi	Joan Manuel Serrat, Joaquín Sabina
-108888	1	Icebreaker	Agnete Saba
-109327	3	Kung Sabagay	Anna Aquino
-109842	3	Mansit	Sabry Mosbah
-110874	3	Quiero Saber	El Puchero Del Hortelano
-111101	3	Sabahek	Massar Egbari
-111102	2	Sabato nel parco	Frah Quintale
-111103	3	Sabbie Mobili	Mahmood
-111104	4	Saber Amar	Os Paralamas Do Sucesso
-111105	3	Sabi Mong... Ako Lamang	Men Oppose
-111106	1	Sabiendo Quien Era Yo	Los Alegres de la Sierra
-111107	6	Sabor A Mi	Los Lobos
-111108	3	Sabotatge	Manel
-111109	1	Saboteurs	Days N Daze
-111286	6	Shadows	Sabaton
-111361	5	Silver Nights	Sabrina Carpenter
-112470	5	Una Rosa Lo Sabe / Para Siempre	La Barra
-113185	2	A Hard Road	Black Sabbath
-113997	5	Burning Fire	Camino, Hippie Sabotage
-114363	4	Country Girl	Black Sabbath
-114439	7	Cycle	Sabrina Claudio
-116797	2	Lonely Is the Word	Black Sabbath
-117135	6	Mighty Polish Tank	Sabadu
-117476	4	No Stranger to Love	Black Sabbath
-117566	2	O Conto Do Sábio Chinês	Raul Seixas
-117614	4	Oiga, Doctor	Joaquín Sabina
-118086	4	Quién sabe	Sidecars
-118328	1	Sabes: Tonta Canción De Amor No. 14	El Gran Silencio
-118329	6	Sabor a Nada	Palito Ortega
-119767	4	Turn up the Night	Black Sabbath
-120314	2	Ya lo sabes	Marta Soto
-120773	2	Amiga del Alma	Sabroso
-121847	7	Das Bin Ich	Christoph Jilo, Dennis Martin, Sabrina Weckerlin
-123016	3	Har någon sett Sabina?	Stefan Sundström
-123616	3	Il funambolo	I Ratti Della Sabina
-124245	3	Lie for Love	Sabrina Carpenter
-125833	3	Rock & Roll Star - Bec 05	Loquillo, Loquillo Y Los Trogloditas, Sabino Méndez
-125912	3	Saber que tu	La Pegatina
-125913	4	Sabes Que...	Los Bunkers
-125914	3	Sabihin Mo Na	Yeng Constantino
-125991	5	Scarred for Life	Sabina Ddumba
-126171	2	Si Sabessis	Txarango
-127278	1	Todo Lo Sabe El Señor	Manuel Bonilla
-127469	3	Until the End	Saba Lou
-127492	3	Usted No Sabe	Chili Fernandez
-127994	4	Ya Tienes Que Saber	Majua
-129073	4	Caballo de Cartón	Joaquín Sabina
-129296	4	Ciudadano Cero	Joaquin Sabina y Viceversa
-130460	2	Get A Grip	Sabrina Sterling
-131265	5	I Used To Have It All	Maverick Sabre
-131873	2	Landslide	Sabrina Sterling
-132506	5	Mi Manera de Amarte	Sabroso
-133065	5	Oktobersong	Sabine, Jörn und Lutz vom Oktoberklub Berlin
-133762	3	Roma	Dan Solo, Sabino
-133823	5	Sabertooth	Lil Gray
-133824	5	Sabertooth Tiger	Cage The Elephant
-133825	5	Sabrina the Teenage Bitch	Seaway
-133826	1	Sabu Visits the Twin Cities Alone	John Prine
-134404	2	Stand Out	Sabrina Carpenter
-134731	4	Tema de Pototo (Para Saber Como Es la Soledad)	Almendra
-134876	4	The Hammer Has Fallen - Fist for Fight Compilation of Demos	Sabaton
-135580	3	Walk Away	Black Sabbath
-138443	2	Fra le braccia della luna	I Ratti Della Sabina
-139855	5	Keranamu Kekasih 2012	Illa Sabry
-140611	3	Me Basta Con Saber	Jairo
-141201	2	Nunca Sabrás	Mi Sobrino Memo
-141789	2	Quiero Saber	Area 69
-142060	2	Sabah Wu Masaa	Fairuz
-142061	4	SABLIER	Dajak
-142062	3	Sabor a Mí	Javier Solís
-142063	2	Saboteurs	Dave Hause
-143613	2	Una Rosa Lo Sabe	Los Leales
-144981	5	Balada de Tolito	Joaquin Sabina y Viceversa
-147116	3	Hanya Sabar Senjataku	Dhyo Haw
-147930	3	Isaiah 40:31 - They That Wait	Sabrina Hew
-148607	4	Lo Que Tu Y Yo Sabemos	Nacha Pop
-150062	1	Quisiera Amarte	Sabroso
-150302	2	Sab Bhula Kai	Call
-150303	4	Sabra Dios	Los Tres Ases
-150304	4	Sabroso	Fito Olivares
-151824	5	Trashed	Black Sabbath
-152638	5	Zero the Hero	Black Sabbath
-153083	3	Aquello	Jaime Roos, José Carbajal "El Sabalero"
-154052	3	Cuando Grita la Piel / Amiga del Alma	Sabroso
-154123	5	Dancing in the Dark	SAB
-154591	3	El Matador/en la Orilla de Mi Cama	La Contra, Onda Sabanera
-155603	4	Hotel, Dulce Hotel	Joaquín Sabina
-157376	2	My Little Corner of the World	Sabrina Haskett
-157876	2	Over and Over	Black Sabbath
-158524	5	Sabana	Simón Díaz
-158525	3	Sabato sera	CIMINI
-158526	2	Sabor Salao	La Verbena Popular
-158905	2	Slipping Away	Black Sabbath
-159368	2	Te Amo	Los Sabrosos Del Merengue
-160169	3	Verujem U Ljubav	Šaban Šaulić
-161223	4	Animals	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-161327	2	Atado a Tu Amor	Sabroso
-161676	4	Born Again	Black Sabbath
-164142	5	Il giocoliere - A Gianni Rodari	I Ratti Della Sabina
-164456	2	Kati San Asteri	Giorgos Sabanis
-165520	3	Nadie Sabe	Laguna Pai
-166188	2	Por Si Tú Quieres Saber	Jairo
-166338	4	Quisiera Saberlo	Ritual Viviente
-166603	6	Sabbath Bloody Sabbath	Anthrax
-168207	3	Umbrella	Sabrina
-168446	5	Warm December	Sabrina Claudio
-168889	4	You Give Me Love	IDRIS, Maverick Sabre
-171021	3	Ella Lo Sabe	Expulsados
-171908	4	Hazme Saber	Bratty
-172631	3	Incompatibilidad de Caracteres	Joaquin Sabina y Viceversa
-174210	2	No One	Maverick Sabre
-174225	5	No Sabes Amar	Intocable
-174261	3	nosotros 2	KICKBOMBO, daniel sabater
-174893	2	Quédate a Dormir	Joaquín Sabina
-175014	10	Rendez-vous sous la pluie	Jean Sablon
-175168	2	Sadhai Timi Mero - Remake	Sabin Rai & The Pharaoh
-175352	6	Sexy tango	Fabio Concato, Paolo Di Sabatino Trio
-176125	5	Telespañolito	Joaquín Sabina
-176628	3	Tienen Que Saber	Steve Green
-176807	5	Tu No Sabes	KEVIN ROLDAN
-177896	3	¡Al Ladrón, al Ladrón!	Joaquín Sabina
-178073	3	Amigo Tu Sabes	Los Simples
-178964	3	Chi Arriva Prima Aspetta	I Ratti Della Sabina
-181046	7	I Just Melt	Sabrina Claudio
-182952	2	Nissa Sabiyan I Love You So Much	Aldi Taher
-183389	1	Para Dar Sabor Al Caldo	El Gran Silencio
-183733	2	Quiero Saber	Odyssey
-183773	4	Rap del Optimista	Joaquín Sabina
-183822	2	Red Sabbath	Kid Cudi
-184040	3	Sabato Sera	Gemello, Peter White
-184041	2	Saben A Miel	Vaquero's Musical
-184042	5	Sabor A Mi	Pepe Jara
-184043	5	Saboteur Blues	Gogol Bordello
-184044	2	Sabrina	The Stray Birds
-184565	1	Somos Costeros	Los Gofiones, Los Sabandeños
-185661	4	Trein	Sabien Tiels
-186193	6	When the music dies	Sabina Babayeva
-188186	3	Cuenta Conmigo - En El Luna Park - Argentina	Joan Manuel Serrat, Joaquín Sabina
-188187	4	Cuernos	Joaquín Sabina
-188735	2	El sabor de las cosas	Los Piratas
-188745	4	Elemental	Princewhateverer, SableSymphony
-191610	4	Mónica	Joaquín Sabina
-191793	4	Negra Noche	Joaquín Sabina
-192925	3	Sábes Que Te Quiero	Los Rancheros
-192926	3	Sabor a Prohibido	Leo Dan
-192927	5	Sabotage	Mob Rich
-192928	2	Sabra Girl	Nickel Creek
-193207	2	Si Sabes lo que quieres	Los 33
-193219	4	Sid Lassyed	Sabry Mosbah
-194604	4	Tú sabes que te amo	Hermana Glenda
-195333	4	Y Que Saben Ellos	Tamara Castro
-195653	2	A Thousand Miles	Sabrina
-196136	1	Babel	Santa Sabina
-196813	10	Ces petites choses [These Foolish Things]	Jean Sablon
-197712	4	En Las Nubes Vendrá	Cuarteto Vocal Sabbath, Grupo Angel
-198398	2	Guerra Mundial	Joaquín Sabina
-199416	6	Jardin Du Luxembourg	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-200456	2	Mi Amigo Satan	Joaquín Sabina
-200865	2	No Sabes Amar	Chila Jatun
-200996	4	O Mundo Sabe Porque...	Juventude Leonina
-201197	4	Out Of Reach	Sabrina
-201820	4	Sabaneta	Paula Cendejas
-201821	5	Sabbie Mobili - prod. thasup	Mara Sattei
-201822	4	Sabda Rindu	Manjakani
-202164	2	Sin saber de vos	Sin Ley
-202165	3	Sin Saber Que Decir	Andrés Calamaro
-203633	1	Uthe Sabke Kadam Dekho Ram Pam Pam	Amit Kumar, Lata Mangeshkar, Pearl Padamse
-204367	2	Zindagi Mein To Sabhi	Mehdi Hassan
-206239	4	Digital Bitch	Black Sabbath
-208098	2	Intro / Hemos	Sabroso
-208736	3	Ligados (Legata a) [Un granello di sabbia]	Dyango
-210725	5	Sabes	Mazz
-210897	5	Selling My Soul	Black Sabbath
-213986	2	Begehren	Sabrina Weckerlin, Thomas Borchert
-214638	4	Como Hacer Saber el Camino	Antidoping
-215656	4	Footfalls	Lollia, RichaadEB, Sab Irene
-219440	3	Sabar Menanti	Slam
-219441	1	Sabay Natin	Daniel Padilla
-219442	4	Sabia Lui Zorro	Ultimu Nivel
-219443	3	Sabinal	Jake Houlsby
-219444	3	Sabotage	Desmond Dekker
-219991	4	Sorcery & Sabotage	Church of the Cosmic Skull
-221194	3	Una Rosa Lo Sabe	Los Playeros
-221788	3	Ya Lo Sabes	Lori Meyers
-222354	4	Amar,Sabiendo Perdonar - Ranchera	Leo Dan
-224674	3	Guerra Fría / Ya No Vives en Mí / Blanco y Negro / La Nena / Espérame / En Carne Viva	Sabroso
-225941	6	La Festa	Luna Sabella
-226731	3	Miriams sang	Kaptein Sabeltann, Terje Formoe
-227583	5	Pisa El Acelerador	Joaquín Sabina
-227638	3	Por El Tunel	Joaquín Sabina
-228067	2	Sabay	Never The Strangers
-228068	4	Sabla Fin - Akustisk	Anna Kajander
-228069	4	Saboreando	Peret
-229116	7	The Christmas Song	Sabrina Claudio
-229924	1	Viento	Onda Sabanera
-230416	2	Y Tú No Sabes	El Perro
-230421	3	Ya No Saben Que Decir	Buitres
-231889	4	Clandestino	I Ratti Della Sabina
-233069	5	FRIENDSHIP	Princewhateverer, Sable Symphony
-233167	9	Gigi	Fabio Concato, Paolo Di Sabatino Trio
-233560	2	Herido	Sabroso
-235810	2	Numb	Sabrina Claudio, TWO LANES
-236098	2	Pasandolo Bien	Joaquín Sabina
-236677	5	Sabemos Lo Real	Dread Mar I
-236678	4	Sabik Na Sabik	Callalily
-236679	5	Sabor a Nada	Los Locos Del Ritmo
-236680	1	Sabroso	Compay Segundo
-236811	2	Self Sabotage	Rebecca Black
-237146	2	Something I Know	SABRI
-238593	2	Way Back Into Love	Sabrina
-239989	2	Blue and Red	SAB
-240273	2	Carguen, Apunten, Fuego	Joaquín Sabina
-240645	2	Cumbia Sabrosa	Diablos Locos
-241084	2	El aire sabe a veneno	Revolver
-241146	3	En Cambio No	Sabroso
-241848	4	Håfa Adai	Johnny Sablan
-242870	2	Joshua 1:9 - Have Not I Commanded Thee	Sabrina Hew
-243080	3	La morale dei briganti	I Ratti Della Sabina
-243137	3	Langemanns sang	Håvard Bakke, Kaptein Sabeltann
-243381	3	Lo sabemos (parte1/parte2)	Gatillazo
-243446	2	Los sabios idiotas	Nacho Vegas
-243623	3	Mala Mujer (Sólo Dios Sabe)	Industria del Amor
-244342	6	Oh Holy Night	Sabrina Claudio
-244827	5	Quiero Saberlo	Eros Ramazzotti
-245081	3	Sabato	I miei migliori complimenti
-245082	3	Sabor a juventud	Abracadabra CR
-245312	1	She Will Be Loved	Sabrina
-245525	2	Solo Dios Sabe	Chaqueño Palavecino
-245804	5	Sukh Ke Sab Saathi	Mohammed Rafi
-246530	2	Tipo Sabio	La Mocosa
-247981	1	An Sabhal Aig Neill	Runrig
-248191	7	Bari grande amore (Inno Ufficiale Bari Calcio)	I Ragazzi della Curva Nord Bari Calcio, Sabino Bartoli
-249498	4	Ella Sabe (Salsa)	Leoni Torres
-252395	4	Necesito Saber	Leo Mattioli
-253443	1	Sabe Que Sufro	Los Temerarios
-253444	3	Sabine	Freude
-253445	4	Sabores	Yahir
-253446	2	Saboteur - Kleine Liebe	Annett Louisan
-253447	3	Sabse Uncha	Amit Kamble
-255232	2	Wake Me Up When September Ends	Sabrina
-255759	2	You're Beautiful	Sabrina
-256183	3	Amor De Mi Sabana	Kaleth Morales
-257677	3	Du og jeg	Janne Formoe, Kaptein Sabeltann, Terje Formoe
-257948	3	Fácil Saber	Cueio Limão
-258384	5	Gran Canaria	Los Gofiones, Los Sabandeños
-259574	5	Kilmarnock	Sabrina Weckerlin, Spotlight Musicals
-259635	3	Kung Pwede Lang	Sabrina
-260727	5	no me da la gana	daniel sabater
-261616	2	Sabai To Sukhi Hote Chay	Manna Dey
-262377	3	Superman	Sabrina
-265790	5	El Ruido / El Mundo / Blanco y Negro	Sabroso
-267366	3	Intro	Sabroso
-267607	4	Kahit Walang Sabihin	Rico Blanco
-267742	3	La de Siempre / Dime Quién / A Escondidas	Sabroso
-268964	2	Ojos Sin Luz	Sabroso
-269697	2	Sabor A Bossa	Iskander
-271602	3	Where They Do That At	Sabi, Wale
-272035	2	A la Orilla del Sol	Santa Sabina
-272055	3	A New Heart - Ezekiel 36:26-28	Sabrina Hew
-275159	6	Inspector Gadget	Haim Saban, Shuki Levy
-275539	7	La Valse Au Village	Jean Sablon
-276291	2	Munga Yu' Ma Fino Inglesi	Johnny Sablan
-276873	4	Para Saber Como Es la Soledad	Almendra
-277050	2	Pretty Love Songs	Marco Sabiu, Perry Blake
-277781	3	So Sick	Sabrina
-278955	3	Uno Nunca Sabe	Alicastro
-281420	2	Encontré la Salida	Cuarteto Vocal Sabbath
-282109	4	Hassan I Sabbah	Hawkwind
-283247	4	Lavender Road	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-283447	4	Lo scemo del villaggio	I Ratti Della Sabina
-283469	4	Lonely Side of Life (acoustic)	Maverick Sabre
-284140	5	No Sabes a Dónde Vas	Canseco
-284141	4	No Sabes Amar	La Rondalla De Saltillo
-284272	3	Oh Que Hermoso Es Saber	Coros Unidos
-284591	3	Pikit	Sabu
-284769	6	Que Sabes De Amor	Pandora
-285035	3	Sabes Mentir	Melon Diesel
-285036	6	Sabrás Que No Me Quieres	Victor Yturbe "El Piruli"
-287510	2	Alguien como yo / Abrazame otra vez / No vuelvas a intentar / Sabes como te quiero / Como pienso yo / Tu por mi Yo por ella	Los Del Maranaho
-291037	5	Lo Sabes Bien	Adammo
-291381	2	Mi Desierto (Sólo Sabe Dios)	Seguimos Perdiendo
-291746	2	Non Fa Paura La Notte	I Ratti Della Sabina
-292323	4	Quiero Saber De Ti	Vera Pedro
-292540	1	Sabi Nila	Rice Lucido
-292813	3	Si Sabes	Jerry Demara
-294635	2	Yeshu Tu Hai Sabse Pyara	Kenneth Silway
-297764	3	Intro / Ahora Vete	Sabroso
-297947	5	Kahit Na Anong Sablay	Maris Racal
-298362	4	Llegaste Sin Saber	La Rondalla De Saltillo
-298657	2	Me Duele Que Te Vas	Sabroso
-299616	2	Quiero Saber	Jaime Kohen
-299849	3	Sabbie mobili	Gianna Nannini
-299850	5	Saber-Tooth & Bone	Surfer Blood
-303412	7	Dos Horas	Sabroso
-304155	2	Hago saber	Rosana
-304468	3	Hur Sabina gör en konst utav att gå	Stefan Sundström
-305395	2	LINDA	Los De Akino, Los ZAURIOS Del Sabor
-306343	3	Otro Sabor	Transfer
-306533	4	Poor Paul Getty	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-306651	2	Quiero Saberme Tuyo	Los Lamas
-306764	7	Robot Boy	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-306825	5	Sab Kuch Seekha Humne	Mukesh, Shailendra
-307101	3	Sin Saber Que Te Has Marchado	Los Lamas
-308250	7	Usted Sabe	Drogatones
-308668	1	Woh Zinda Hai (Indian Edition)	Sabi Thankachan
-309414	2	Bien Sabes que Te Quiero	Tupay
-311380	1	Intro / The Victory / Loco por Tí	Sabroso
-311499	2	Johnny, No Sabe Porque (Johnny, Don't You Know Why?)	Noel Nicola
-311656	2	La Ciucca (Monologhi di Paolo "James" Masci)	I Ratti Della Sabina
-311788	5	Legata ad un granello di sabbia	Nico Fidenco
-312834	2	Para Saber de Amor	José Luis Perales
-313238	1	Sabeinu	Eitan Katz
-313239	3	Sabi ko Na Nga Ba	Sandara Park
-313240	2	Sabi Mo	Moonstar88
-314423	2	Tu Simple Sabor	Saiko
-315942	3	Cierto sabor amargo	M-Clan
-317868	5	La Tormenta	Joaquín Sabina
-318615	3	No sabes hacerlo bien	M-Clan
-319300	2	Sabai Behoshi Nasha	Bhakta Raj Acharya
-319301	2	Sabes Que Te Quiero	Jach'a Mallku
-319302	3	Sabtu Mendatang	Hello
-320113	4	The Saboteur	The Kooks
-320350	3	Tu Me Sabes Amar	Nenito Vargas y los Plumas Negras
-320389	2	Un Cigarrillo y Te Vas / Velocidad Ayúdame / Si Yo Fuera él / Te Quiero Tanto / Como Vos No Hay Dos / Elizabeth	Sabroso
-321230	5	Always Stays the Same	SAB
-321950	2	Cinta Harus Dimengerti	Sabian
-322281	4	Die ewige Sabine	Fortuna Ehrenfeld
-323844	4	Ilfil (Ilang Feeling)	Sabila
-325866	3	Sabda Rindu	Glenn Fredly, The Bakucakar
-326890	5	The World Was Made For Men	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-329000	4	Come Fossi Neve	I Ratti Della Sabina
-329062	3	Convenceme	Carlos Sabillón
-331386	4	La rivoluzione	I Ratti Della Sabina
-332223	6	Nadie sabe	Deborah De Corral
-332376	4	Nobia Nene	Johnny Sablan
-332656	1	Oye Mi Dios	Grupo Caneo, Grupo La Libertad, La Sabrosura
-333191	3	Sabihin Mo	Steph
-333192	2	Sabor Almendra	Conjunto Arco Iris
-335769	2	Als jij het niet meer weet	Sabien Tiels, Westelinck
-337232	4	El Cuarto Más Sabroso	Pedro Sandoval
-338197	5	Hold Tight	Sabrina Kennedy
-339160	2	La tarantella del serpente	I Ratti Della Sabina
-339161	4	La Tarde, Tus Ojos y Quien Sabe	LA MISMA GENTE
-340057	3	Necesito Saber	Jach'a Mallku
-340778	4	Quiero Saber	Dolly Principe, Kenty José
-340779	10	Quiero Saber	Emilio Navaira
-341013	2	Saba Mananti	Aprilian
-341014	4	Sabato pomeriggio	Ufo Piemontesi
-341015	2	Sabes Como Olvidarme	Adicta
-342459	4	Tu No Sabes Amiga	Los Altamirano
-342460	2	Tu Sabes	Trio Matamoros
-342666	3	Vos No Sabes Mentir	Pez
-343440	2	Adelaar	Sabien Tiels
-344189	4	Breaking and Shaking	Hippie Sabotage, Linnea Olsson
-345096	5	È sabato	Giorgio Gaber
-345525	3	Follow the Light	Aeon Sable
-346120	2	Ho! For California!	Matthew Sabatella and the Rambling String Band
-346674	6	India	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-348455	3	Our Stars Are Crying	Sabrina Weckerlin
-349032	3	Sabor A Ti	Zucchero
-349033	5	Sabotage	The London Suede
-351436	3	A Oriente	I Ratti Della Sabina
-351897	3	Ballerina del sabato sera	Moonage
-351914	3	Basta Vos Sabes	La Mezzkla
-355028	4	Lebih Berarti	Sabumi
-356401	4	Popurrí 4: Hay Que Saber Perder, Gritenme Piedras del Campo, Fallaste Corazon	Cuco Sánchez
-356508	2	Quand vous mourrez de nos amours (Arr. by Yvan Sabourin)	Ensemble Ganymède, Gilles Vigneault, Yvan Sabourin
-356521	2	Quem Sabe	Foge Foge Bandido
-356743	3	Sabay Tayo	Mayonnaise
-356744	2	Sabes Que Soy Un Borracho	Los Titanes De Durango
-356745	5	Sabinchen war ein Frauenzimmer	Vicky Leandros
-356746	1	Sabrina - Once More and Again	Inkubus Sukkubus
-359079	2	Zoo Sab Kawg Lug Ntseeg Tswv Yexus	Kb Xiong
-359986	6	Break Your Heartbreaker	DJ Sabrina The Teenage DJ
-363938	2	No Sabés Lo Que Es Tener un Amigo	Marcelo San Juan
-365091	2	Sin Saber a Dónde Va	Ray Morteo
-366883	2	Wildste ritme	Sabien Tiels
-368667	3	Dans	Sabien Tiels
-368845	5	Dhanyavaad	Sabin Rai & The Pharaoh
-369521	2	For Now And Forever	DJ Sabrina The Teenage DJ
-370213	4	Hou Je Morgen Nog Van Mij	Sabien Tiels
-370272	2	Hypnotized	Sabrina
-370579	4	Iemand Die Om Je Geeft	Sabien Tiels
-370984	3	Just The Way You Are	Sabrina
-372084	5	Nakalimutan Kong Sabihin	Christian Bautista
-372973	3	Recuerdos	No Sabe No Opina
-373103	2	Roots & Wings	Sabrina Piggott
-373156	2	Sabes Que Te Amo	La Rama
-373157	2	Sabré Como Llegar	El Parque
-373465	3	Sin Saber Que Hacer	Blues Motel
-374736	2	Tu sabes bien	El Polaco
+1982	1	You Make Me Feel...	Cobra Starship, Sabi
+2107	4	Hakuna Matata	Ernie Sabella, Jason Weaver, Joseph Williams
+2253	6	Sabes Una Cosa	Luis Miguel
+3406	2	Fast Times	Sabrina Carpenter
+3803	7	The Last Stand	Sabaton
+3842	5	Tumse Milke Dil Ka	Sabri Brothers, Sonu Nigam
+3923	3	Already Over	Sabrina Carpenter
+4164	3	Iron Man	Black Sabbath
+4322	2	Sabes	Reik
+4422	2	To Hell and Back	Sabaton
+4424	2	Tornado Warnings	Sabrina Carpenter
+4448	2	War Pigs / Luke's Wall	Black Sabbath
+5590	1	Quisiera Saber	Carin Leon
+5614	5	Sabor a Mí	Eydie Gormé, Los Panchos
+5652	2	Skin	Sabrina Carpenter
+5740	2	Tú Sí Sabes Quererme	Los Macorinos, Natalia Lafourcade
+5757	2	Vicious	Sabrina Carpenter
+5884	3	bet u wanna	Sabrina Carpenter
+5984	1	decode	Sabrina Carpenter
+6133	1	Habits (Stay High)	Hippie Sabotage, Tove Lo
+6298	3	Mi Corazón no Sabe Olvidar	Maná
+6345	5	Night Witches	Sabaton
+6404	5	Paris	Sabrina Carpenter
+6425	4	Primo Victoria	Sabaton
+6463	3	Sabanas Frías	Maná
+6523	4	Stormtroopers	Sabaton
+6773	3	Bismarck	Sabaton
+7482	2	Tú Sabes Quien	Joan Sebastian
+7544	3	Y Nos Dieron las Diez	Joaquín Sabina
+7572	4	19 Dias y 500 Noches	Joaquín Sabina
+7688	5	Can You Feel the Love Tonight	Ernie Sabella, Joseph Williams, Kristle Edwards
+7870	3	Ghost Division	Sabaton
+8311	5	Soldier of Heaven	Sabaton
+8386	3	That's Why I Love You	Sabrina Claudio, SiR
+8388	4	The Attack of the Dead Men	Sabaton
+8407	6	The Red Baron	Sabaton
+8503	4	Y Sin Embargo	Joaquín Sabina
+8615	4	Bad for Business	Sabrina Carpenter
+8739	4	Deewani Mastani	Altamash Faridi, Farhan Sabri, Ganesh Chandanshive
+9235	3	Quisiera Saber	Los Daniels, Natalia Lafourcade
+9521	3	Why	Sabrina Carpenter
+9529	4	Winged Hussars	Sabaton
+9535	4	WOW	Sabrina Carpenter, Zara Larsson
+9939	4	Fields of Verdun	Sabaton
+10468	2	Resist and Bite	Sabaton
+10550	1	skinny dipping	Sabrina Carpenter
+11451	4	La Canción Más Hermosa del Mundo	Joaquín Sabina
+11456	5	La luna me sabe a poco	Marea
+11723	3	Peor para el Sol	Joaquín Sabina
+11764	4	Quién Me Ha Robado el Mes de Abril	Joaquín Sabina
+11799	2	Sab Tera	Armaan Malik, Shraddha Kapoor
+11800	3	Sabes	Los del Fuego
+11829	3	Shiroyama	Sabaton
+12148	6	82nd All the Way	Sabaton
+12655	2	how many things	Sabrina Carpenter
+12806	3	Let Me Move You	Sabrina Carpenter
+13145	3	Sabali	Amadou & Mariam
+13401	3	Unravel Me	Sabrina Claudio
+13538	3	A Nonsense Christmas	Sabrina Carpenter
+13562	2	Alien	Jonas Blue, Sabrina Carpenter
+13684	4	Brigadier Sabari	Alpha Blondy
+13980	4	Frozen	Sabrina Claudio
+14021	6	Great War	Sabaton
+14088	3	Honeymoon Fades	Sabrina Carpenter
+14424	2	Mona Lisa	Sabrina Carpenter
+14490	3	No Sabes Como Duele	Marc Anthony
+14536	4	On Purpose	Sabrina Carpenter
+14574	4	Panzerkampf	Sabaton
+14587	3	Peces de Ciudad	Joaquín Sabina
+14810	3	Stand Still	Sabrina Claudio
+14899	3	The Last Battle	Sabaton
+14915	5	The Unkillable Soldier	Sabaton
+15132	3	A la Orilla de la Chimenea	Joaquín Sabina
+15146	3	Aaj Ro Len De	Sharib Sabri
+15195	3	Almost Love	Sabrina Carpenter
+15283	5	Belong to You	6LACK, Sabrina Claudio
+15468	3	Defence of Moscow	Sabaton
+15588	3	Extraños (Cómo Poder Saber Si Te Amo)	Karina, Leo Dan
+15854	2	In My Bed	Sabrina Carpenter
+15863	2	Inner Peace	Sabrina McGregor
+16017	3	Live or Die	Apocalyptica, Joakim Brodén, Sabaton
+16338	2	Planet Caravan	Black Sabbath
+16366	5	Que Sabes tu	Luis Miguel
+16438	7	Saber Quem Sou	Disney
+16677	6	The Lost Battalion	Sabaton
+16812	6	Você Não Sabe o Que é Amor	Luan Santana
+17391	5	Dreadnought	Sabaton
+17469	6	Father	Sabaton
+18331	5	Sabbath Bloody Sabbath	Black Sabbath
+18466	3	Sparta	Sabaton
+18999	5	Asi Estoy Yo Sin Ti	Joaquín Sabina
+19737	2	I'm Fakin	Sabrina Carpenter
+19978	1	Lo Que No Sabes Tú	Baroni, Chino & Nacho, El Potro Alvarez
+20174	3	No Bullets Fly	Sabaton
+20257	2	Orion's Belt	Sabrina Claudio
+20341	7	prfct	Sabrina Carpenter
+20350	3	Pushing 20	Sabrina Carpenter
+20364	5	Race to the Sea	Sabaton
+20428	5	Sabré Olvidar	Silvana Estrada
+20429	5	Sabrina (i am a party)	Fred again..
+20578	3	Steel Commanders	Sabaton, Tina Guo
+20614	3	Swedish Pagans	Sabaton
+20840	2	Vos Sabes	Los Fabulosos Cadillacs
+21241	3	Calle Melancolia	Joaquín Sabina
+21261	3	Carry Me Home	Jorja Smith, Maverick Sabre
+21327	5	Confidently Lost	Sabrina Claudio
+21381	1	Debes de saber	MC Davo
+21413	2	Dios sabe lo que hace	Samuel Hernández
+21718	2	Hari Ng Sablay	Sugarfree
+22049	4	La del Pirata Cojo	Joaquín Sabina
+22455	2	Pacto Entre Caballeros	Joaquín Sabina
+22627	3	Rumors	Sabrina Claudio, ZAYN
+22683	4	Seven Pillars of Wisdom	Sabaton
+22747	4	Soldier of 3 Armies	Sabaton
+22919	4	The Final Solution	Sabaton
+22933	4	The Lion From The North	Sabaton
+23129	5	Waiting Too Long	Hippie Sabotage
+23366	7	All to You	Sabrina Claudio
+23751	2	De Haber Sabido	Diego Lorenzini, Rosario Alfonso
+23887	5	Electric Funeral	Black Sabbath
+24509	7	Llueve Sobre Mojado	Fito Paez, Joaquín Sabina
+24889	4	Partido a Partido	Joaquín Sabina, Leiva
+24947	4	Problem With You	Sabrina Claudio
+25103	3	Screaming Eagles	Sabaton
+25154	3	Si Lo Hubiera Sabido	Industria del Amor
+25409	3	The Price of a Mile	Sabaton
+25429	5	The Wizard	Black Sabbath
+25551	4	Uprising	Sabaton
+25779	5	7734	Sabaton
+26028	3	Black Sabbath	Black Sabbath
+27247	3	Midway	Sabaton
+27654	5	Rorke's Drift	Sabaton
+27798	5	Sin Saber Que Me Espera	Diomedes Diaz, Ivan Zuleta
+28348	6	Wildside	Sabrina Carpenter, Sofia Carson
+28621	5	Attero Dominatus	Sabaton
+28967	5	Cross Your Mind	Sabrina Claudio
+29049	3	Diamonds Are Forever	Sabrina Carpenter
+29412	2	Gott Mit Uns	Sabaton
+30184	5	Nicotine	Bruhnice, Pretty Boy Aaron, Sabz
+30508	1	Sabato	Jovanotti
+30509	5	Sabor a Mi	Monsieur Periné
+30648	4	Snowblind	Black Sabbath
+30654	4	Solitude	Black Sabbath
+31167	2	Whiskey	Hippie Sabotage
+31170	5	White Death	Sabaton
+31319	4	A Ghost in the Trenches	Sabaton
+31601	4	Better Version	Sabrina Claudio
+31626	4	Blood of Bannockburn	Sabaton
+31821	5	Coat of Arms	Sabaton
+31951	5	De Qué Te Vale	Sabroso
+32037	3	Donde Habita el Olvido - Directo	Joaquín Sabina
+32331	2	Good Habits (and Bad)	Saba Lou
+32654	5	Inmate 4859	Sabaton
+33454	8	Quem Sabe Isso Quer Dizer Amor	Milton Nascimento
+33552	3	Saber Perder	Los Caligaris
+33553	4	Sabihin Mo Na	Top Suzara
+33554	2	Sabor de amor	Danza Invisible
+33555	1	Sabotage	Thousand Below
+33556	4	Sabotaje	Carlos Rivera, Los Baby's
+33712	6	Smoking Snakes	Sabaton
+34367	4	Y Si Amanece por Fin	Joaquín Sabina
+34515	4	Aces in Exile	Sabaton
+34555	4	Al Wabaa'	Sabyan
+34925	3	Children of the Sea	Black Sabbath
+35774	7	In-between	Lily Moore, Maverick Sabre
+37059	4	Syukran Lillah	Sabyan
+37194	5	The Valley of Death	Sabaton
+37670	5	A National Acrobat	Black Sabbath
+37708	4	Aisyah Istri Rasulullah	Sabyan
+37847	3	Aves de Paso	Joaquín Sabina
+37874	3	Bad Time	Sabrina Carpenter
+38302	6	Devil Dogs	Sabaton
+38317	4	Dieguitos y Mafaldas	Joaquín Sabina
+38887	3	Hold Tight	Sabrina Carpenter, UHMEER
+38966	3	I Can't Stop Me	Sabrina Carpenter, Saweetie
+40150	2	Saba Dalam Panantian	Ovhi Firsty
+40151	3	Sabes una Cosa	Guidman Camposeco
+40859	5	Vos sabés	Los Cafres
+40920	3	Wehrmacht	Sabaton
+41125	6	1968	Joaquín Sabina
+41140	5	40 Orsett Terrace	Joaquín Sabina
+41143	3	69 Punto G	Joaquín Sabina
+41156	3	A la Sombra de un Leon	Joaquín Sabina
+41160	3	A Lifetime Of War	Sabaton
+41163	2	A Mis Cuarenta y Diez	Joaquín Sabina
+41175	3	A Ti que te lo Haces	Joaquín Sabina
+41189	2	Acuérdate de mí	Joaquín Sabina, Joan Manuel Serrat
+41195	3	Adiós Adiós	Joaquín Sabina
+41197	3	Adivina Adivinanza	Joaquín Sabina
+41206	4	Agua Pasada	Joaquín Sabina
+41210	2	Ahora que	Joaquín Sabina
+41285	3	Amor se Llama el Juego	Joaquín Sabina
+41286	4	Amor se Llama Juego	Joaquín Sabina
+41288	2	Amores Eternos	Joaquín Sabina
+41328	3	Arenas movedizas	Joaquín Sabina
+41342	1	Ataque de Tos	Joaquín Sabina
+41358	4	Ay Carmela	Joaquín Sabina
+41360	2	Ay Gorrión	Joaquín Sabina
+41364	2	Ay Rocío	Joaquín Sabina
+41389	4	Balada de Tolito	Joaquín Sabina
+41411	3	Barbi Superestar	Joaquín Sabina
+41412	4	Barbi superstar	Joaquín Sabina
+41447	4	Beso con Sal	Joaquín Sabina
+41448	1	Beso de Judas	Joaquín Sabina
+41449	6	Besos con sal	Joaquín Sabina
+41450	4	Besos en la frente	Joaquín Sabina, Pancho Varona
+41469	4	Bien Paga	Joaquín Sabina
+41557	3	Bruja	Joaquín Sabina
+41589	4	Camas Vacías	Joaquín Sabina
+41605	3	Canción de Cuna de la Noche y los tejados	Joaquín Sabina
+41606	3	Canción de Primavera	Joaquín Sabina
+41632	4	Cecilia	Joaquín Sabina
+41634	5	Cerrado por derribo	Joaquín Sabina
+41664	3	Circulos viciosos	Joaquín Sabina
+41665	2	Circulos viociosos	Joaquín Sabina
+41668	4	Ciudadano Cero	Joaquín Sabina
+41674	2	Clouds	Fin Argus, Sabrina Carpenter
+41709	1	Como Decirte como contarte	Joaquín Sabina
+41710	2	Como en Chicago	Joaquín Sabina
+41711	5	Como la Lluvia en Buenos Aires	Joaquín Sabina
+41715	3	Como un Dolor de muelas	Joaquín Sabina
+41716	2	Como un explorador	Joaquín Sabina
+41718	4	Con Dos camas Vacías	Joaquín Sabina
+41719	4	Con la Frente Marchita	Joaquín Sabina
+41720	3	Con la Manos en la Masa	Joaquín Sabina
+41721	3	Con las Manos en la Masa	Joaquín Sabina
+41722	1	Con lo que Eso Duele	Joaquín Sabina
+41723	3	Con un Par	Joaquín Sabina
+41724	4	Conductores Suicidas	Joaquín Sabina
+41731	5	Contigo	Joaquín Sabina
+41732	4	Contra todo pronóstico	Joaquín Sabina
+41738	2	Corazón de Neon	Joaquín Sabina
+41766	2	Crisis	Joaquín Sabina
+41767	2	Cristales de Bohemia	Joaquín Sabina
+41768	3	Cristina	Joaquín Sabina
+41783	2	Cuando Aprieta el Frio	Joaquín Sabina
+41785	3	Cuando Era Más Joven	Joaquín Sabina
+41786	3	Cuando me Hablan del Destino	Joaquín Sabina
+41793	5	Culpable	Joaquín Sabina
+41847	2	Delirium Tremens	Joaquín Sabina
+41859	4	Desnuda la Mañana	Joaquín Sabina
+41874	3	Dicen que lo Dijo Adela	Joaquín Sabina
+41879	2	Dieguitos y mafalfas	Joaquín Sabina
+41932	3	Donde Habita el Olvido	Joaquín Sabina
+41936	4	Dos Horas Después	Joaquín Sabina
+41994	5	Eclipse de mar	Joaquín Sabina, Luis Eduardo Aute
+41999	3	Eh, Sabina	Joaquín Sabina
+42000	2	Ehhh Sabina	Joaquín Sabina
+42010	4	El Amor se Llama Juego	Joaquín Sabina
+42013	4	El Blues del Autobus	Joaquín Sabina
+42014	1	El Cafe de nicanor	Joaquín Sabina
+42016	3	El Capitan de su Calle	Joaquín Sabina
+42018	2	El caso de la rubia platino	Joaquín Sabina, Alejo Stivel
+42027	3	El Hombre Puso Nombre a los Animales	Joaquín Sabina
+42030	3	El Joven Aprendiz de Pintor	Joaquín Sabina
+42031	4	El Muerto Vivo	Joaquín Sabina
+42033	1	El que Ama a una Mujer	Joaquín Sabina
+42035	3	El Rocanrol de los Idiotas	Joaquín Sabina
+42047	2	Embustera	Joaquín Sabina
+42075	3	Es Mentira	Joaquín Sabina
+42078	2	Ese no Soy Yo	Joaquín Sabina
+42082	3	Esta Boca es Mia	Joaquín Sabina
+42083	4	Esta Noche Contigo	Joaquín Sabina
+42086	4	Estravagario	Joaquín Sabina
+42090	3	Eva Tomando el Sol	Joaquín Sabina
+42201	3	Flores en la Tumba de un vasquito	Joaquín Sabina
+42266	2	Ganas de	Joaquín Sabina
+42359	3	Gulliver	Joaquín Sabina
+42410	3	Hay Mujeres	Joaquín Sabina
+42503	4	Homenaje a Jesus de la Rosa	Joaquín Sabina
+42710	5	In the Name of God	Sabaton
+42716	6	Incluso en estos tiempos	Joaquín Sabina
+42717	3	Incompatibilidad de caracteres	Joaquín Sabina
+42796	2	Juana la Loca	Joaquín Sabina
+42799	4	Juegos de azar	Joaquín Sabina
+42800	6	Jugar por jugar	Joaquín Sabina
+42887	5	La Biblia y el calefon	Joaquín Sabina
+42890	6	La Canción de las Noches Perdidas	Joaquín Sabina
+42891	1	La Canción de los Buenos Borrachos	Joaquín Sabina
+42893	5	La casa por la ventana	Joaquín Sabina
+42905	2	La Flaca	Joaquín Sabina
+42921	4	La Torre de Babel	Joaquín Sabina
+42931	4	Lágrimas de mármol	Joaquín Sabina
+42932	3	Lágrimas de plástico azul	Joaquín Sabina
+42942	3	Las churumbelas	Joaquín Sabina
+42945	2	Las Noches de Domingo Acaban Mal	Joaquín Sabina
+42971	5	Leningrado	Joaquín Sabina
+43035	4	Lo Niego Todo	Joaquín Sabina
+43042	3	Lolita	Joaquín Sabina
+43065	6	Los Cuentos que Yo Cuento	Joaquín Sabina
+43066	3	Los Perros del Amanecer	Joaquín Sabina
+43157	4	Man of War	Sabaton
+43163	3	Mano a Mano	Joaquín Sabina
+43165	3	Manual para héroes o canallas	Joaquín Sabina
+43168	5	Maria la Portuguesa	Joaquín Sabina
+43177	5	Más de cien mentiras	Joaquín Sabina
+43178	3	Más Larga que Pinocho	Joaquín Sabina
+43179	3	Más me Hubiera valido	Joaquín Sabina
+43194	3	Me pido primer	Joaquín Sabina
+43203	2	Medias negras	Joaquín Sabina
+43212	3	Menos Dos Alas	Joaquín Sabina
+43214	3	Mentiras piadosas	Joaquín Sabina
+43226	2	Messages From Her	Sabrina Claudio
+43232	2	Mi Vecino de Arriba	Joaquín Sabina
+43304	5	Mujeres Fatal	Joaquín Sabina
+43307	2	Muro de Berlin	Joaquín Sabina
+43328	2	Nacidos para Perder	Joaquín Sabina
+43389	5	Nite Eye	Jimmy Whoo, Loubenski, Sabrina Bellaouel
+43398	3	No me importa nada	Joaquín Sabina, Luz Casal, Pancho Varona
+43406	3	No permita la Virgen	Joaquín Sabina
+43407	3	No Puedo Enamorarme de Ti	Joaquín Sabina
+43417	4	No Soporto el Rap	Joaquín Sabina
+43419	3	No Tan deprisa	Joaquín Sabina
+43428	2	Noches de Boda	Joaquín Sabina
+43434	5	Nombres impropios	Joaquín Sabina
+43441	3	Nos Sobran los Motivos	Joaquín Sabina
+43443	3	Nosotros	Joaquín Sabina
+43454	3	Nube negra	Joaquín Sabina
+43458	6	Números rojos	Joaquín Sabina
+43475	3	Ocupen su localidad	Joaquín Sabina
+43488	1	Ojo al Gorila	Joaquín Sabina
+43542	3	Otro Jueves Cobarde	Joaquín Sabina
+43562	2	Paisanaje	Joaquín Sabina
+43563	5	Pájaros de Portugal	Joaquín Sabina
+43568	3	Panzer Battalion	Sabaton
+43580	3	Parte meteorológico	Joaquín Sabina
+43585	2	Pastillas para no Soar	Joaquín Sabina
+43586	2	Pastillas para no soñar	Joaquín Sabina, Pancho Varona, Antonio García de Diego
+43605	6	Pero qué hermosas eran	Joaquín Sabina
+43612	3	Pie de guerra	Joaquín Sabina
+43647	3	Por Delicadeza	Joaquín Sabina
+43648	2	Por el Boulevard de los sueos Rotos	Joaquín Sabina
+43649	4	Por el bulevar de los sueños rotos	Joaquín Sabina
+43657	5	Postales desde la Habana	Joaquín Sabina
+43658	5	Postdata	Joaquín Sabina
+43695	1	Put On Repeat	Sabrina Claudio
+43700	4	Que demasiao	Joaquín Sabina
+43701	2	Qué estoy haciendo aquí	Joaquín Sabina
+43708	2	Quien más, quien menos	Joaquín Sabina
+43726	3	Ratones Coloraos	Joaquín Sabina
+43740	1	Rebajas de Enero	Joaquín Sabina
+43769	2	Resumiendo	Joaquín Sabina
+43784	1	Ring, ring, ring	Joaquín Sabina
+43807	2	Rosa de Lima	Joaquín Sabina
+43816	3	Rubia de la cuarta Fila	Joaquín Sabina
+43817	3	Ruido	Joaquín Sabina
+43824	2	Run and Hide	Sabrina Carpenter
+43837	5	Sabbia	Ultimo
+43908	3	Seis de la mañana	Joaquín Sabina
+43909	4	Seis Tequilas	Joaquín Sabina
+43911	3	SELF-SABOTAGE	Waterparks
+43916	2	Semos Diferentes	Joaquín Sabina
+43945	3	Shadows	Sabrina Carpenter
+43980	4	Si volvieran los Dragones	Joaquín Sabina
+43986	4	Siete crisantemos	Joaquín Sabina
+43996	3	Sin Pena Ni Gloria	Joaquín Sabina
+44006	2	Sintiéndolo mucho	Joaquín Sabina
+44227	4	Tan joven y tan viejo	Joaquín Sabina
+44245	2	Tell Em	Sabrina Carpenter
+44283	3	The Art of War	Sabaton
+44448	5	Tiramisú de limón	Joaquín Sabina, Pereza
+44459	4	Todavía una canción de amor	Joaquín Sabina, Los Rodríguez
+44464	5	Todos menos tú	Joaquín Sabina, Pancho Varona, Antonio García de Diego, Jaime Asúa
+44487	4	Tratado de impaciencia no 10	Joaquín Sabina
+44548	5	Una canción para la Magdalena	Joaquín Sabina, Pablo Milanés
+44593	4	Vámonos pal sur	Joaquín Sabina
+44611	2	Vinagre y Rosas	Joaquín Sabina
+44614	3	Virgen de la Amargura	Joaquín Sabina
+44615	4	Viridiana	Joaquín Sabina
+44616	4	Viudita de clicquot	Joaquín Sabina
+44732	4	Whisky sin Soda	Joaquín Sabina
+44804	3	Y se Llama Soledad	Joaquín Sabina
+44805	3	Y sin embargo (intro)	Joaquín Sabina
+44806	4	Y sin Embargo te Quiero	Joaquín Sabina
+44818	7	Yo también sé jugarme la boca	Joaquín Sabina
+45277	3	Bella Idiota	Sabroso
+45553	4	Christmas Truce	Sabaton
+45635	3	Consejo de Sabios	Vetusta Morla
+46008	6	Ella Sabe Todo de mi	Fito Paez
+46109	4	Far from the Fame	Sabaton
+46156	4	First Love	Lost Kings, Sabrina Carpenter
+46748	4	IOU	Sabrina Claudio
+47291	3	Metal Machine	Sabaton
+47513	3	No Sabes Cuanto Te Quiero	Camilo Sesto
+47895	9	Queremos Saber	Gilberto Gil
+48024	3	Ruina Imperii	Sabaton
+48121	2	Seamless	Sabrina Carpenter
+48315	2	Solo lo Sabe la Luna	Miranda!
+48520	3	Take Off All Your Cool	Sabrina Carpenter
+48527	4	Take You Back	Sabrina Carpenter
+48620	4	The End of the War to End All Wars	Sabaton
+48786	2	Too Young	Sabrina Carpenter
+48972	3	Você Sabia	Victor & Leo
+49230	4	You’re A Mean One, Mr. Grinch	Lindsey Stirling, Sabrina Carpenter
+49351	4	Ace	Noname, Saba, Smino
+49431	2	All We Have Is Love	Sabrina Carpenter
+49767	5	Boys Boys Boys	Sabrina
+50260	3	Don't Want It Back	Sabrina Carpenter
+50346	3	El Sabor Del Loco	Grupo Kvrass
+50475	2	Feels Like Loneliness	Sabrina Carpenter
+51063	5	Into the Fire	Sabaton
+51184	2	Karolinens Bön	Sabaton
+51235	3	Kongen på havet	Kaptein Sabeltann, Terje Formoe
+51720	2	Moj E Mira E Diasporës	Sabri Fejzullahu
+51803	5	Naked	Sabrina Claudio
+51931	5	O Amor Não Sabe Esperar	Os Paralamas Do Sucesso
+52334	3	Rise of Evil	Sabaton
+52388	4	Sabado	Os Paralamas Do Sucesso
+52808	5	Take One to the Head	Sabrina Claudio
+52891	2	The Carolean's Prayer	Sabaton
+53449	2	Wir versaufen unser Geld	Deejay Biene, Sabbotage
+54169	3	casual sabotage	YUNGBLUD
+54528	3	Don’t Make Me Wait	Sabrina Claudio
+54814	1	Fix Me Up	Fin Argus, Sabrina Carpenter
+55596	4	Kingdom Come	Sabaton
+55814	4	Long Live The King	Sabaton
+55830	1	Los Sabanales	Calixto Ochoa, Los Corraleros De Majagual
+56007	2	Mirage	Sabrina Carpenter
+56190	2	No Sabemos Amar	El Gran Silencio
+56201	4	No Words	Sabrina Carpenter
+56330	3	Original Sabahan	Atmosfera, Floor 88
+56476	2	Poltava	Sabaton
+56479	3	Pongamos Que Hablo de Madrid	Joaquín Sabina
+56706	7	Sabbath Bloody Sabbath	The Cardigans
+56707	2	Sabel	Ben&Ben, KZ Tandingan
+56708	5	Sabes Bem	Os Quatro e Meia
+56709	5	Sabor, Sabor	Rosario
+56710	2	Sabotage	JAWNY
+56711	5	Saboteurs	Sabaton
+56740	4	Sapu Jagat	Sabyan
+57177	3	Talvisota	Sabaton
+57211	4	Tell Me - Acoustic	Sabrina Claudio
+57241	6	The Ballad of Bull	Sabaton
+57570	2	Two Young Hearts	Sabrina Carpenter
+57726	2	Wanna Know	Sabrina Claudio
+57736	4	Wasp / Behind the Wall of Sleep / Bassically / N.I.B.	Black Sabbath
+57985	6	Zeitgeist	Black Sabbath
+58065	7	A Dream is a Wish Your Heart Makes/So This is Love	Sabrina Carpenter
+58467	3	Best Thing I Got	Sabrina Carpenter
+58783	5	Cliffs of Gallipoli	Sabaton
+59078	5	Don't Let Me Down	Devault, Sabrina Claudio
+59197	2	El Oum	Sabyan
+59352	3	Favorite Part	Sabrina Claudio
+60202	3	Killing Ground	Sabaton
+60465	4	Livgardet	Sabaton
+60899	5	Never Say Die	Black Sabbath
+60950	5	No Hago Otra Cosa Que Pensar en Ti	Joan Manuel Serrat, Joaquín Sabina
+61283	2	Perro Ajeno	Sabroso
+61348	2	Porque Nadie Sabe	Fonseca, Nahuel Pennisi
+61525	3	Ritmo Sabroso	Sonido Mazter
+61680	2	self sabotage	Lexi Jayde
+61887	2	Space	Sabrina Carpenter
+62206	3	The Mob Rules	Black Sabbath
+62441	5	Tu No Sabes	Don Omar
+62503	6	Union (Slopes of St.Benedict)	Sabaton
+62635	2	Wave	Meghan Trainor, Mike Sabath
+63886	3	Darling I'm a Mess	Sabrina Carpenter
+64369	4	Firestorm	Sabaton
+64585	3	Grain de sable	Booba, Elia
+64777	2	Holding the Gun	Sabrina Claudio
+65314	3	La Amo	Sabroso
+65420	3	Les sables émouvants	Arcadian
+66058	4	Nuclear Attack	Sabaton
+66222	2	Para Saber Como es la Soledad	Leonardo Favio
+66445	2	Quiero Yo Saber	Leo Mattioli
+66520	3	Rescue Me	Sabrina Carpenter
+66589	5	Sabor A Miel	Paulina Rubio
+66590	4	Sabor A Nada	Vicentico
+67373	3	Todo me sabe a poco	Alizzz
+67458	2	Un pugno di sabbia	Nomadi
+67459	4	Un sabato italiano	Sergio Caputo
+67460	8	Una Canción para la Magdalena - Directo	Joaquín Sabina
+67527	5	Veneno Sabor Miel	El Soldado, Sergio Dawi
+67718	2	White Flag	Sabrina Carpenter
+69320	5	E Preciso Saber Viver	Roberto Carlos
+69362	3	El Campanero	Onda Sabanera
+70053	7	Have Yourself a Merry Little Christmas	Sabrina Carpenter
+70284	2	I Don't	Sabrina Claudio
+70663	4	Kahit Na Anong Sabihin Ng Iba	Unit 406
+70954	5	Light in the Black	Sabaton
+71244	4	Me Caso el Sábado	Vicente Fernández
+71246	3	Me Da Pena	Sabroso
+71303	4	Metal Crüe	Sabaton
+71721	2	Nurture	Sabrina Claudio
+72177	4	Que Sabemos Nosotros	Silvio Rodríguez
+72398	3	Sabado	Silvio Rodríguez
+72399	3	Sabado Nights	Rizal Underground
+72400	7	Sabato pomeriggio	Claudio Baglioni
+72401	2	Sabes Amor	Los Garcia Bros.
+72402	6	Sabores	Roberto Carlos
+72749	2	Social Jungle	Herizen, Hippie Sabotage
+73390	3	Timi Nai Hau	Sabin Rai & The Pharaoh
+73503	6	Tu no Sabes	Roberto Carlos
+73581	4	Unbreakable	Sabaton
+73683	2	Você Não Sabe o que Vai Perder	Roberto Carlos
+74146	3	A Bit of Finger / Sleeping Village / Warning	Black Sabbath
+74358	8	Amanhã Ninguém Sabe	Chico Buarque
+75300	2	Deberias Saber por que	Charly García
+75910	2	Fshatarja Ime	Sabri Fejzullahu
+77718	4	Neon Knights	Black Sabbath
+78302	3	Purple Heart	Sabaton
+78526	2	Sabbia	Erin, JXN, Piccolo
+78527	3	Sabes A Chocolate	A.B. Quintanilla III, Kumbia Kings, Pee Wee Gonzalez
+78528	3	Sabi Niya	Donnalyn
+78529	10	Sabia	Chico Buarque
+78530	5	Sabik	The Juans
+78531	6	Sabotage	Bebe Rexha
+78532	4	Sabrás Que Te Quiero	Javier Solís
+78533	4	Sabrina	Einstürzende Neubauten
+78856	4	Solo Dios Sabe	Charly García
+78928	4	Soy Sabalero	Los Palmeras
+79019	1	Straight To Hell	LVCRFT, Sabrina Spellman
+79792	8	Você Não Sabe Amar	Chico Buarque
+80316	4	A Mis Cuarenta y Diez - Directo	Joaquín Sabina
+81545	1	De Tanto Saber Tan Poco	José Larralde
+81660	2	Die Young	Black Sabbath
+81810	4	Drifting	Maverick Sabre
+82809	1	Homem Que Sabia Demais	Skank
+83111	3	In Flanders Fields	Sabaton
+83832	4	Love Me That Way	Sabrina Sterling
+83940	2	Malhaya dirlo Sabiendo	José Larralde
+84321	4	Nadie Sabe donde	Ivan Noble
+84420	3	No sabes cuánto te he querido	Paco Bello
+84933	2	Power Rangers Zeo Theme	C. Seban, H Saban, S. Levy
+85021	4	Que Se Llama Soledad	Joaquín Sabina
+85261	1	Sabado	El Mató a un Policía Motorizado
+85262	5	Sabes una Cosa ....	Mariachi Vargas De Tecalitlán
+85263	3	Sabi ng Lola	Moira Dela Torre
+85264	2	Sabi-sabi	Moira Dela Torre
+85265	3	Sable on Blond	Stevie Nicks
+86156	3	The Sign of the Southern Cross	Black Sabbath
+86392	5	Tu Sabes Bien	Ednita Nazario, La Ley
+86546	4	Vaquerer?	Sabino
+87484	3	Barbi Superestar - Directo	Joaquín Sabina
+88598	5	Evil Woman	Black Sabbath
+89262	1	Hurt People	Sabrina Claudio
+91043	7	Princesa	Joan Manuel Serrat, Joaquín Sabina
+91240	3	Roads We Wander	Sabine McCalla
+91302	4	Saban's Mystic Knights Of Tir Na Nog	The Kelly Family
+91303	2	Sabas López	Los Tigres Del Norte
+91304	3	Sabik	Jireh Lim
+91305	4	Sabor a Mí	Francisco Céspedes, José José
+91306	4	Sabrás Que Te Quiero	José José
+92798	3	Wishing Well	Black Sabbath
+92843	2	Ya Lo Sabes	Antonio Orozco, Luis Fonsi
+93173	5	All of Me	Sabrina
+93568	2	Bien Sabe Dios	El Arrebato
+93786	3	C'era una volta il Sabato sera (prod. Matt Joe)	Amedeo Preziosi, DJ Matrix, Greta Menchi
+94019	5	Come Fly Away	KANT, Maverick Sabre
+94473	3	Du lurer meg aldri	Julie Bergan, Kaptein Sabeltann
+94696	5	Eso de saber	Revólver
+95262	3	Hay Que Saber Perder	Antonio Aguilar
+96683	4	Masters of the World	Sabaton
+96713	6	Me in Her	Sabrina Claudio
+96999	3	Natural	Sabrina Claudio
+97760	1	Red Moon Rising	Hippie Sabotage
+97918	2	Sabbath Prayer	"Fiddler On The Roof” Motion Picture Chorus, "Fiddler On The Roof” Motion Picture Orchestra, Chaim Topol
+97919	2	Sabik Sa Presensya Mo	Jesus One Generation
+97920	4	Sabotage	Chisu
+97921	4	Sabse Uncha	Yeshua Ministries
+97922	4	Sabtu Minggu	Sandy Canester
+98214	3	Sin Saber	Ray Sepulveda
+99108	7	Top Again	AUDREY NUNA, Saba
+99898	2	2010	Roy Borland, daniel sabater
+100514	3	Bien Sabes Tú	Sur 16
+101476	4	El Blues de Lo Que Pasa en Mi Escalera	Joaquín Sabina
+102120	3	Hay Que Saber	Salta La Banca
+102984	4	La strega - La diva del sabato sera	Vasco Rossi
+102995	5	Lady Evil	Black Sabbath
+103865	4	No saben de ti	Andrés Suárez
+104623	7	Sabado por la Tarde	Claudio Baglioni
+104624	4	SABATO SERA	Achille Lauro
+104625	2	Sabda Cinta	Erie Suzan, Iyeth Bustami
+104969	1	Solo dios sabe si vuelvo	Coral Rojo
+106039	3	Vos Sabes	Vicentico
+106379	1	Y sigas sin saber lo que es amor	Andrés Suárez
+106406	3	Yo Me Bajo en Atocha	Joaquín Sabina
+106410	6	Yo Quiero Ser una Chica Almodovar	Joaquín Sabina
+107664	4	Christmas Blues	Sabrina Claudio, The Weeknd
+107978	3	De Purísima y Oro	Joaquín Sabina
+108576	3	Falling Off the Edge of the World	Black Sabbath
+109133	3	He Sabido Que Te Amaba (Ho Capito Che Ti Amo)	Javier Solís
+110127	2	La Mentira	Dani Martín, Joaquín Sabina
+110838	3	Mi Burrito Sabanero - Tuki Tuki Tuki Tuki	Los Villancicos
+111094	5	Nadie Sabe a donde Va	Ricardo Arjona
+111254	2	No Sabes Chupar	Vago
+111331	5	Nunca Lo Sabré, Nunca Lo Sabrás	Juan Gabriel
+111849	7	Quiero Saber	Gipsy Kings
+111850	2	Quiero Saber como te Va	Palito Ortega
+112049	5	Rubber Bands, Rubber Balls	Uncle Sabu & Co.
+112081	4	Sabato Bestiale	Brunori Sas
+112082	3	Sabay Sabay Tayo	Marian Rivera
+112083	6	Sabda Rindu	Lyodra
+112084	2	Saben	Las Pelotas
+112085	4	Saber Tornar	Adala
+112086	3	Sabes Que Te Quiero	Los Yonic's
+112087	3	Sabihin Mo	Hemp Republic
+112573	10	Sou Seu Sabia	Caetano Veloso
+113618	5	Una de Romanos	Joaquín Sabina
+113757	1	Voodoo	Black Sabbath
+114592	6	Angel Boy	Sabrina
+114921	2	Besos de Judas	Joaquín Sabina
+115499	3	Corre, Dijo la Tortuga	Joaquín Sabina
+115778	4	Did It for the Fame	Sabina Ddumba
+116015	3	El Burrito Sabanero	Villancicos de Navidad y Canciones de Navidad
+116028	4	El Joven Aprendiz de Pintor	Joaquin Sabina y Viceversa
+117034	3	Hoy Por Ti, Mañana Por Mi	Joan Manuel Serrat, Joaquín Sabina
+117287	1	Icebreaker	Agnete Saba
+117732	3	Kung Sabagay	Anna Aquino
+118259	3	Mansit	Sabry Mosbah
+119311	3	Quiero Saber	El Puchero Del Hortelano
+119541	3	Sabahek	Massar Egbari
+119542	2	Sabato nel parco	Frah Quintale
+119543	3	Sabbie Mobili	Mahmood
+119544	4	Saber Amar	Os Paralamas Do Sucesso
+119545	3	Sabi Mong... Ako Lamang	Men Oppose
+119546	1	Sabiendo Quien Era Yo	Los Alegres de la Sierra
+119547	6	Sabor A Mi	Los Lobos
+119548	3	Sabotatge	Manel
+119549	1	Saboteurs	Days N Daze
+119732	6	Shadows	Sabaton
+119808	5	Silver Nights	Sabrina Carpenter
+120936	5	Una Rosa Lo Sabe / Para Siempre	La Barra
+121665	2	A Hard Road	Black Sabbath
+122510	5	Burning Fire	Camino, Hippie Sabotage
+122888	4	Country Girl	Black Sabbath
+122966	7	Cycle	Sabrina Claudio
+125433	2	Lonely Is the Word	Black Sabbath
+125789	6	Mighty Polish Tank	Sabadu
+126145	2	No sabe adónde va	Amaral
+126151	4	No Stranger to Love	Black Sabbath
+126243	2	O Conto Do Sábio Chinês	Raul Seixas
+126292	4	Oiga, Doctor	Joaquín Sabina
+126778	4	Quién sabe	Sidecars
+127033	1	Sabes: Tonta Canción De Amor No. 14	El Gran Silencio
+127034	6	Sabor a Nada	Palito Ortega
+128528	4	Turn up the Night	Black Sabbath
+129105	2	Ya lo sabes	Marta Soto
+129602	2	Amiga del Alma	Sabroso
+130785	7	Das Bin Ich	Christoph Jilo, Dennis Martin, Sabrina Weckerlin
+132046	3	Har någon sett Sabina?	Stefan Sundström
+132678	3	Il funambolo	I Ratti Della Sabina
+133361	3	Lie for Love	Sabrina Carpenter
+135083	3	Rock & Roll Star - Bec 05	Loquillo, Loquillo Y Los Trogloditas, Sabino Méndez
+135172	3	Saber que tu	La Pegatina
+135173	4	Sabes Que...	Los Bunkers
+135174	3	Sabihin Mo Na	Yeng Constantino
+135259	5	Scarred for Life	Sabina Ddumba
+135452	2	Si Sabessis	Txarango
+136641	1	Todo Lo Sabe El Señor	Manuel Bonilla
+136842	3	Until the End	Saba Lou
+136868	3	Usted No Sabe	Chili Fernandez
+137404	4	Ya Tienes Que Saber	Majua
+138544	4	Caballo de Cartón	Joaquín Sabina
+138774	4	Ciudadano Cero	Joaquin Sabina y Viceversa
+140024	2	Get A Grip	Sabrina Sterling
+140862	5	I Used To Have It All	Maverick Sabre
+141504	2	Landslide	Sabrina Sterling
+142170	5	Mi Manera de Amarte	Sabroso
+142758	5	Oktobersong	Sabine, Jörn und Lutz vom Oktoberklub Berlin
+143497	3	Roma	Dan Solo, Sabino
+143558	5	Sabertooth	Lil Gray
+143559	5	Sabertooth Tiger	Cage The Elephant
+143560	1	Sabes que	La Renga
+143561	5	Sabrina the Teenage Bitch	Seaway
+143562	1	Sabu Visits the Twin Cities Alone	John Prine
+144164	2	Stand Out	Sabrina Carpenter
+144502	4	Tema de Pototo (Para Saber Como Es la Soledad)	Almendra
+144651	4	The Hammer Has Fallen - Fist for Fight Compilation of Demos	Sabaton
+145387	3	Walk Away	Black Sabbath
+147927	1	El Sabor del Mar	Abel Pintos
+148303	2	Fra le braccia della luna	I Ratti Della Sabina
+149716	5	Keranamu Kekasih 2012	Illa Sabry
+150475	3	Me Basta Con Saber	Jairo
+151069	2	Nunca Sabrás	Mi Sobrino Memo
+151335	3	Para Saber	Abel Pintos
+151670	2	Quiero Saber	Area 69
+151943	2	Sabah Wu Masaa	Fairuz
+151944	4	SABLIER	Dajak
+151945	3	Sabor a Mí	Javier Solís
+151946	2	Saboteurs	Dave Hause
+153509	2	Una Rosa Lo Sabe	Los Leales
+154928	5	Balada de Tolito	Joaquin Sabina y Viceversa
+157212	3	Hanya Sabar Senjataku	Dhyo Haw
+158146	3	Isaiah 40:31 - They That Wait	Sabrina Hew
+158907	4	Lo Que Tu Y Yo Sabemos	Nacha Pop
+160456	1	Quisiera Amarte	Sabroso
+160708	2	Sab Bhula Kai	Call
+160709	4	Sabra Dios	Los Tres Ases
+160710	4	Sabroso	Fito Olivares
+162321	5	Trashed	Black Sabbath
+163213	5	Zero the Hero	Black Sabbath
+163690	3	Aquello	Jaime Roos, José Carbajal "El Sabalero"
+164581	3	Como Saber	Los Nocheros
+164721	3	Cuando Grita la Piel / Amiga del Alma	Sabroso
+164798	5	Dancing in the Dark	SAB
+165293	3	El Matador/en la Orilla de Mi Cama	La Contra, Onda Sabanera
+166339	4	Hotel, Dulce Hotel	Joaquín Sabina
+168191	2	My Little Corner of the World	Sabrina Haskett
+168377	2	No Saber de Ti	Los Nocheros
+168705	2	Over and Over	Black Sabbath
+169395	5	Sabana	Simón Díaz
+169396	3	Sabato sera	CIMINI
+169397	2	Sabor Salao	La Verbena Popular
+169788	2	Slipping Away	Black Sabbath
+170261	2	Te Amo	Los Sabrosos Del Merengue
+171091	3	Verujem U Ljubav	Šaban Šaulić
+172174	4	Animals	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+172278	2	Atado a Tu Amor	Sabroso
+172630	4	Born Again	Black Sabbath
+175142	5	Il giocoliere - A Gianni Rodari	I Ratti Della Sabina
+175473	2	Kati San Asteri	Giorgos Sabanis
+176547	3	Nadie Sabe	Laguna Pai
+177225	2	Por Si Tú Quieres Saber	Jairo
+177375	4	Quisiera Saberlo	Ritual Viviente
+177642	6	Sabbath Bloody Sabbath	Anthrax
+179267	3	Umbrella	Sabrina
+179506	5	Warm December	Sabrina Claudio
+179962	4	You Give Me Love	IDRIS, Maverick Sabre
+182156	3	Ella Lo Sabe	Expulsados
+182157	2	Els sabates	Joan Manuel Serrat
+182433	2	Fiebre de Sabado	Attaque 77
+183060	4	Hazme Saber	Bratty
+183790	3	Incompatibilidad de Caracteres	Joaquin Sabina y Viceversa
+185404	2	No One	Maverick Sabre
+185419	5	No Sabes Amar	Intocable
+185456	3	nosotros 2	KICKBOMBO, daniel sabater
+186108	2	Quédate a Dormir	Joaquín Sabina
+186231	10	Rendez-vous sous la pluie	Jean Sablon
+186388	2	Sadhai Timi Mero - Remake	Sabin Rai & The Pharaoh
+186576	6	Sexy tango	Fabio Concato, Paolo Di Sabatino Trio
+187358	5	Telespañolito	Joaquín Sabina
+187862	3	Tienen Que Saber	Steve Green
+188049	5	Tu No Sabes	KEVIN ROLDAN
+189159	3	¡Al Ladrón, al Ladrón!	Joaquín Sabina
+189338	3	Amigo Tu Sabes	Los Simples
+190269	3	Chi Arriva Prima Aspetta	I Ratti Della Sabina
+192431	7	I Just Melt	Sabrina Claudio
+194401	2	Nissa Sabiyan I Love You So Much	Aldi Taher
+194855	1	Para Dar Sabor Al Caldo	El Gran Silencio
+195216	2	Quiero Saber	Odyssey
+195258	4	Rap del Optimista	Joaquín Sabina
+195307	2	Red Sabbath	Kid Cudi
+195529	3	Sabato Sera	Gemello, Peter White
+195530	2	Saben A Miel	Vaquero's Musical
+195531	5	Sabor A Mi	Pepe Jara
+195532	5	Saboteur Blues	Gogol Bordello
+195533	2	Sabrina	The Stray Birds
+196071	1	Somos Costeros	Los Gofiones, Los Sabandeños
+197202	4	Trein	Sabien Tiels
+197750	6	When the music dies	Sabina Babayeva
+199830	3	Cuenta Conmigo - En El Luna Park - Argentina	Joan Manuel Serrat, Joaquín Sabina
+199833	4	Cuernos	Joaquín Sabina
+200403	2	El sabor de las cosas	Los Piratas
+200422	4	Elemental	Princewhateverer, SableSymphony
+201289	7	Has de saber	Ismael Serrano
+203369	4	Mónica	Joaquín Sabina
+203554	4	Negra Noche	Joaquín Sabina
+204715	3	Sábes Que Te Quiero	Los Rancheros
+204716	3	Sabor a Prohibido	Leo Dan
+204717	5	Sabotage	Mob Rich
+204718	2	Sabra Girl	Nickel Creek
+205003	2	Si Sabes lo que quieres	Los 33
+205016	4	Sid Lassyed	Sabry Mosbah
+206415	4	Tú sabes que te amo	Hermana Glenda
+207153	4	Y Que Saben Ellos	Tamara Castro
+207494	2	A Thousand Miles	Sabrina
+207981	1	Babel	Santa Sabina
+208663	10	Ces petites choses [These Foolish Things]	Jean Sablon
+209579	4	En Las Nubes Vendrá	Cuarteto Vocal Sabbath, Grupo Angel
+210270	2	Guerra Mundial	Joaquín Sabina
+211289	6	Jardin Du Luxembourg	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+212340	2	Mi Amigo Satan	Joaquín Sabina
+212753	2	No Sabes Amar	Chila Jatun
+212884	4	O Mundo Sabe Porque...	Juventude Leonina
+213085	4	Out Of Reach	Sabrina
+213717	4	Sabaneta	Paula Cendejas
+213718	5	Sabbie Mobili - prod. thasup	Mara Sattei
+213719	4	Sabda Rindu	Manjakani
+214063	2	Sin saber de vos	Sin Ley
+214064	3	Sin Saber Que Decir	Andrés Calamaro
+215532	1	Uthe Sabke Kadam Dekho Ram Pam Pam	Amit Kumar, Lata Mangeshkar, Pearl Padamse
+216269	2	Zindagi Mein To Sabhi	Mehdi Hassan
+218193	4	Digital Bitch	Black Sabbath
+220097	2	Intro / Hemos	Sabroso
+220747	3	Ligados (Legata a) [Un granello di sabbia]	Dyango
+222794	5	Sabes	Mazz
+222795	4	Sabrosito y dulzon	Natalia Oreiro
+222972	5	Selling My Soul	Black Sabbath
+226113	2	Begehren	Sabrina Weckerlin, Thomas Borchert
+226770	4	Como Hacer Saber el Camino	Antidoping
+226981	3	De haberlo sabido	Quique González
+227793	4	Footfalls	Lollia, RichaadEB, Sab Irene
+231589	3	Sabar Menanti	Slam
+231590	1	Sabay Natin	Daniel Padilla
+231591	4	Sabia Lui Zorro	Ultimu Nivel
+231592	3	Sabinal	Jake Houlsby
+231593	3	Sabotage	Desmond Dekker
+232143	4	Sorcery & Sabotage	Church of the Cosmic Skull
+233351	3	Una Rosa Lo Sabe	Los Playeros
+233949	3	Ya Lo Sabes	Lori Meyers
+234520	4	Amar,Sabiendo Perdonar - Ranchera	Leo Dan
+236875	3	Guerra Fría / Ya No Vives en Mí / Blanco y Negro / La Nena / Espérame / En Carne Viva	Sabroso
+238146	6	La Festa	Luna Sabella
+238942	3	Miriams sang	Kaptein Sabeltann, Terje Formoe
+239795	5	Pisa El Acelerador	Joaquín Sabina
+239851	3	Por El Tunel	Joaquín Sabina
+240282	4	Sabado Corto	Pablo Milanés
+240283	2	Sabay	Never The Strangers
+240284	4	Sabla Fin - Akustisk	Anna Kajander
+240285	4	Saboreando	Peret
+241342	7	The Christmas Song	Sabrina Claudio
+241911	4	Tu no Sabe ingle	Pablo Milanés
+242153	1	Viento	Onda Sabanera
+242645	2	Y Tú No Sabes	El Perro
+242650	3	Ya No Saben Que Decir	Buitres
+244191	4	Clandestino	I Ratti Della Sabina
+245446	5	FRIENDSHIP	Princewhateverer, Sable Symphony
+245545	9	Gigi	Fabio Concato, Paolo Di Sabatino Trio
+245944	2	Herido	Sabroso
+248292	2	Numb	Sabrina Claudio, TWO LANES
+248596	2	Pasandolo Bien	Joaquín Sabina
+249205	5	Sabemos Lo Real	Dread Mar I
+249206	4	Sabik Na Sabik	Callalily
+249207	8	Sabor a mi	Trio Los Panchos
+249208	5	Sabor a Nada	Los Locos Del Ritmo
+249209	7	Sabra Dios	Trio Los Panchos
+249210	1	Sabroso	Compay Segundo
+249344	2	Self Sabotage	Rebecca Black
+249693	2	Something I Know	SABRI
+251169	2	Way Back Into Love	Sabrina
+252581	2	Blue and Red	SAB
+252868	2	Carguen, Apunten, Fuego	Joaquín Sabina
+253243	2	Cumbia Sabrosa	Diablos Locos
+253687	2	El aire sabe a veneno	Revolver
+253749	3	En Cambio No	Sabroso
+254455	4	Håfa Adai	Johnny Sablan
+255479	2	Joshua 1:9 - Have Not I Commanded Thee	Sabrina Hew
+255690	3	La morale dei briganti	I Ratti Della Sabina
+255747	3	Langemanns sang	Håvard Bakke, Kaptein Sabeltann
+255993	3	Lo sabemos (parte1/parte2)	Gatillazo
+256059	2	Los sabios idiotas	Nacho Vegas
+256237	3	Mala Mujer (Sólo Dios Sabe)	Industria del Amor
+256962	6	Oh Holy Night	Sabrina Claudio
+257448	5	Quiero Saberlo	Eros Ramazzotti
+257702	3	Sabato	I miei migliori complimenti
+257703	3	Sabor a juventud	Abracadabra CR
+257933	1	She Will Be Loved	Sabrina
+258146	2	Solo Dios Sabe	Chaqueño Palavecino
+258425	5	Sukh Ke Sab Saathi	Mohammed Rafi
+259151	2	Tipo Sabio	La Mocosa
+260608	1	An Sabhal Aig Neill	Runrig
+260820	7	Bari grande amore (Inno Ufficiale Bari Calcio)	I Ragazzi della Curva Nord Bari Calcio, Sabino Bartoli
+262166	4	Ella Sabe (Salsa)	Leoni Torres
+265129	4	Necesito Saber	Leo Mattioli
+266193	1	Sabe Que Sufro	Los Temerarios
+266194	3	Sabine	Freude
+266195	4	Sabores	Yahir
+266196	2	Saboteur - Kleine Liebe	Annett Louisan
+266197	3	Sabse Uncha	Amit Kamble
+268006	2	Wake Me Up When September Ends	Sabrina
+268535	2	You're Beautiful	Sabrina
+268960	3	Amor De Mi Sabana	Kaleth Morales
+270454	3	Du og jeg	Janne Formoe, Kaptein Sabeltann, Terje Formoe
+270725	3	Fácil Saber	Cueio Limão
+271161	5	Gran Canaria	Los Gofiones, Los Sabandeños
+272353	5	Kilmarnock	Sabrina Weckerlin, Spotlight Musicals
+272414	3	Kung Pwede Lang	Sabrina
+273506	5	no me da la gana	daniel sabater
+274396	2	Sabai To Sukhi Hote Chay	Manna Dey
+275157	3	Superman	Sabrina
+278572	5	El Ruido / El Mundo / Blanco y Negro	Sabroso
+280148	3	Intro	Sabroso
+280389	4	Kahit Walang Sabihin	Rico Blanco
+280524	3	La de Siempre / Dime Quién / A Escondidas	Sabroso
+281746	2	Ojos Sin Luz	Sabroso
+282479	2	Sabor A Bossa	Iskander
+284384	3	Where They Do That At	Sabi, Wale
+284817	2	A la Orilla del Sol	Santa Sabina
+284837	3	A New Heart - Ezekiel 36:26-28	Sabrina Hew
+287941	6	Inspector Gadget	Haim Saban, Shuki Levy
+288321	7	La Valse Au Village	Jean Sablon
+289073	2	Munga Yu' Ma Fino Inglesi	Johnny Sablan
+289655	4	Para Saber Como Es la Soledad	Almendra
+289832	2	Pretty Love Songs	Marco Sabiu, Perry Blake
+290563	3	So Sick	Sabrina
+291737	3	Uno Nunca Sabe	Alicastro
+294202	2	Encontré la Salida	Cuarteto Vocal Sabbath
+294891	4	Hassan I Sabbah	Hawkwind
+296029	4	Lavender Road	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+296229	4	Lo scemo del villaggio	I Ratti Della Sabina
+296251	4	Lonely Side of Life (acoustic)	Maverick Sabre
+296922	5	No Sabes a Dónde Vas	Canseco
+296923	4	No Sabes Amar	La Rondalla De Saltillo
+297054	3	Oh Que Hermoso Es Saber	Coros Unidos
+297373	3	Pikit	Sabu
+297551	6	Que Sabes De Amor	Pandora
+297817	3	Sabes Mentir	Melon Diesel
+297818	6	Sabrás Que No Me Quieres	Victor Yturbe "El Piruli"
+300296	2	Alguien como yo / Abrazame otra vez / No vuelvas a intentar / Sabes como te quiero / Como pienso yo / Tu por mi Yo por ella	Los Del Maranaho
+303902	5	Lo Sabes Bien	Adammo
+304256	2	Mi Desierto (Sólo Sabe Dios)	Seguimos Perdiendo
+304632	2	Non Fa Paura La Notte	I Ratti Della Sabina
+305223	4	Quiero Saber De Ti	Vera Pedro
+305445	1	Sabi Nila	Rice Lucido
+305725	3	Si Sabes	Jerry Demara
+307565	2	Yeshu Tu Hai Sabse Pyara	Kenneth Silway
+310695	3	Intro / Ahora Vete	Sabroso
+310878	5	Kahit Na Anong Sablay	Maris Racal
+311293	4	Llegaste Sin Saber	La Rondalla De Saltillo
+311588	2	Me Duele Que Te Vas	Sabroso
+312547	2	Quiero Saber	Jaime Kohen
+312780	3	Sabbie mobili	Gianna Nannini
+312781	5	Saber-Tooth & Bone	Surfer Blood
+316343	7	Dos Horas	Sabroso
+317086	2	Hago saber	Rosana
+317399	3	Hur Sabina gör en konst utav att gå	Stefan Sundström
+318326	2	LINDA	Los De Akino, Los ZAURIOS Del Sabor
+319274	3	Otro Sabor	Transfer
+319464	4	Poor Paul Getty	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+319582	2	Quiero Saberme Tuyo	Los Lamas
+319695	7	Robot Boy	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+319756	5	Sab Kuch Seekha Humne	Mukesh, Shailendra
+320032	3	Sin Saber Que Te Has Marchado	Los Lamas
+321181	7	Usted Sabe	Drogatones
+321599	1	Woh Zinda Hai (Indian Edition)	Sabi Thankachan
+322345	2	Bien Sabes que Te Quiero	Tupay
+324311	1	Intro / The Victory / Loco por Tí	Sabroso
+324430	2	Johnny, No Sabe Porque (Johnny, Don't You Know Why?)	Noel Nicola
+324587	2	La Ciucca (Monologhi di Paolo "James" Masci)	I Ratti Della Sabina
+324719	5	Legata ad un granello di sabbia	Nico Fidenco
+325765	2	Para Saber de Amor	José Luis Perales
+326169	1	Sabeinu	Eitan Katz
+326170	3	Sabi ko Na Nga Ba	Sandara Park
+326171	2	Sabi Mo	Moonstar88
+327354	2	Tu Simple Sabor	Saiko
+328873	3	Cierto sabor amargo	M-Clan
+330799	5	La Tormenta	Joaquín Sabina
+331546	3	No sabes hacerlo bien	M-Clan
+332231	2	Sabai Behoshi Nasha	Bhakta Raj Acharya
+332232	2	Sabes Que Te Quiero	Jach'a Mallku
+332233	3	Sabtu Mendatang	Hello
+333044	4	The Saboteur	The Kooks
+333281	3	Tu Me Sabes Amar	Nenito Vargas y los Plumas Negras
+333320	2	Un Cigarrillo y Te Vas / Velocidad Ayúdame / Si Yo Fuera él / Te Quiero Tanto / Como Vos No Hay Dos / Elizabeth	Sabroso
+334161	5	Always Stays the Same	SAB
+334881	2	Cinta Harus Dimengerti	Sabian
+335212	4	Die ewige Sabine	Fortuna Ehrenfeld
+336775	4	Ilfil (Ilang Feeling)	Sabila
+338797	3	Sabda Rindu	Glenn Fredly, The Bakucakar
+339821	5	The World Was Made For Men	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+341931	4	Come Fossi Neve	I Ratti Della Sabina
+341993	3	Convenceme	Carlos Sabillón
+344317	4	La rivoluzione	I Ratti Della Sabina
+345154	6	Nadie sabe	Deborah De Corral
+345307	4	Nobia Nene	Johnny Sablan
+345587	1	Oye Mi Dios	Grupo Caneo, Grupo La Libertad, La Sabrosura
+346122	3	Sabihin Mo	Steph
+346123	2	Sabor Almendra	Conjunto Arco Iris
+348700	2	Als jij het niet meer weet	Sabien Tiels, Westelinck
+350163	4	El Cuarto Más Sabroso	Pedro Sandoval
+351128	5	Hold Tight	Sabrina Kennedy
+352091	2	La tarantella del serpente	I Ratti Della Sabina
+352092	4	La Tarde, Tus Ojos y Quien Sabe	LA MISMA GENTE
+352988	3	Necesito Saber	Jach'a Mallku
+353709	4	Quiero Saber	Dolly Principe, Kenty José
+353710	10	Quiero Saber	Emilio Navaira
+353944	2	Saba Mananti	Aprilian
+353945	4	Sabato pomeriggio	Ufo Piemontesi
+353946	2	Sabes Como Olvidarme	Adicta
+355390	4	Tu No Sabes Amiga	Los Altamirano
+355391	2	Tu Sabes	Trio Matamoros
+355597	3	Vos No Sabes Mentir	Pez
+356371	2	Adelaar	Sabien Tiels
+357120	4	Breaking and Shaking	Hippie Sabotage, Linnea Olsson
+358027	5	È sabato	Giorgio Gaber
+358456	3	Follow the Light	Aeon Sable
+359051	2	Ho! For California!	Matthew Sabatella and the Rambling String Band
+359605	6	India	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+361386	3	Our Stars Are Crying	Sabrina Weckerlin
+361963	3	Sabor A Ti	Zucchero
+361964	5	Sabotage	The London Suede
+364367	3	A Oriente	I Ratti Della Sabina
+364828	3	Ballerina del sabato sera	Moonage
+364845	3	Basta Vos Sabes	La Mezzkla
+367959	4	Lebih Berarti	Sabumi
+369332	4	Popurrí 4: Hay Que Saber Perder, Gritenme Piedras del Campo, Fallaste Corazon	Cuco Sánchez
+369439	2	Quand vous mourrez de nos amours (Arr. by Yvan Sabourin)	Ensemble Ganymède, Gilles Vigneault, Yvan Sabourin
+369452	2	Quem Sabe	Foge Foge Bandido
+369674	3	Sabay Tayo	Mayonnaise
+369675	2	Sabes Que Soy Un Borracho	Los Titanes De Durango
+369676	5	Sabinchen war ein Frauenzimmer	Vicky Leandros
+369677	1	Sabrina - Once More and Again	Inkubus Sukkubus
+372010	2	Zoo Sab Kawg Lug Ntseeg Tswv Yexus	Kb Xiong
+372917	6	Break Your Heartbreaker	DJ Sabrina The Teenage DJ
+376869	2	No Sabés Lo Que Es Tener un Amigo	Marcelo San Juan
+378022	2	Sin Saber a Dónde Va	Ray Morteo
+379814	2	Wildste ritme	Sabien Tiels
+381598	3	Dans	Sabien Tiels
+381776	5	Dhanyavaad	Sabin Rai & The Pharaoh
+382452	2	For Now And Forever	DJ Sabrina The Teenage DJ
+383144	4	Hou Je Morgen Nog Van Mij	Sabien Tiels
+383203	2	Hypnotized	Sabrina
+383510	4	Iemand Die Om Je Geeft	Sabien Tiels
+383915	3	Just The Way You Are	Sabrina
+385015	5	Nakalimutan Kong Sabihin	Christian Bautista
+385904	3	Recuerdos	No Sabe No Opina
+386034	2	Roots & Wings	Sabrina Piggott
+386087	2	Sabes Que Te Amo	La Rama
+386088	2	Sabré Como Llegar	El Parque
+386396	3	Sin Saber Que Hacer	Blues Motel
+387667	2	Tu sabes bien	El Polaco

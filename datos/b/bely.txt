@@ -1,18 +1,28 @@
-33239	6	Gabriel	Najoua Belyzel
-102035	5	Je ferme les yeux	Najoua Belyzel
-102810	3	Mariposas	Bely Basarte
-124485	3	Ma vie n'est pas la tienne	Najoua Belyzel
-132403	2	Matemática de la Carne	Bely Basarte
-137453	3	Comme toi	Najoua Belyzel
-200052	4	Lo que quedaba del invierno	Bely Basarte, Despistaos
-200242	5	Ma sainte-nitouche	Najoua Belyzel
-203485	3	Tu me laisses aller	Najoua Belyzel
-219492	5	San Pedro	Bely Basarte
-219968	2	Somos Fuego	Bely Basarte
-240177	6	C'est la vie	Bely Basarte
-241438	5	Flores y vino	Bely Basarte
-247638	2	42 Gramos	Bely Basarte, JPelirrojo
-249180	3	Diciembre Y No Estás	Bely Basarte
-252067	2	Me va a doler	Bely Basarte
-273389	3	De Haber sido en Madrid	Bely Basarte
-301144	6	Tout va bien	Najoua Belyzel
+35400	6	Gabriel	Najoua Belyzel
+109854	5	Je ferme les yeux	Najoua Belyzel
+110727	3	Mariposas	Bely Basarte
+133631	3	Ma vie n'est pas la tienne	Najoua Belyzel
+142060	2	Matemática de la Carne	Bely Basarte
+147301	3	Comme toi	Najoua Belyzel
+211933	4	Lo que quedaba del invierno	Bely Basarte, Despistaos
+212124	5	Ma sainte-nitouche	Najoua Belyzel
+215384	3	Tu me laisses aller	Najoua Belyzel
+231642	5	San Pedro	Bely Basarte
+232120	2	Somos Fuego	Bely Basarte
+252769	6	C'est la vie	Bely Basarte
+254044	5	Flores y vino	Bely Basarte
+260261	2	42 Gramos	Bely Basarte, JPelirrojo
+261538	3	Consúmeme	Bely Basarte
+261541	3	Contigo aprenderé	Bely Basarte
+261831	3	Diciembre Y No Estás	Bely Basarte
+262235	3	Entre Tirso y Benavente	Bely Basarte
+262871	3	Gris oscuro	Bely Basarte
+263083	1	Heridas	Bely Basarte
+264692	5	Malditas ganas	Bely Basarte
+264795	2	Me va a doler	Bely Basarte
+264862	3	Mientras tanto	Bely Basarte
+266134	3	Roma	Bely Basarte
+266496	3	Sin venganza	Bely Basarte
+268449	3	Y cuando no	Bely Basarte
+286171	3	De Haber sido en Madrid	Bely Basarte
+314075	6	Tout va bien	Najoua Belyzel

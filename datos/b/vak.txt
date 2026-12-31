@@ -1,35 +1,35 @@
-43496	3	Gece Vakti	Hardal
-53721	4	Solomanum Shoshannayum	Preeti Pillai, Shreekumar Vakkiyil
-54429	1	Vill, Vakker & Våt	CC Cowboys
-55677	7	Det vakreste Som Fins	Jahn Teigen
-84746	1	Seher Vakti	Barış Manço
-98567	3	Vakuum	Chinaski
-110906	2	Raudoni Vakarai	Ieva Narkutė
-114668	3	Do Naina Male	Prashant Pillai, Shreekumar Vakkiyil
-126724	2	Tamahana	Te Vaka
-127504	4	Vakna nu Anneli	Magnus Johansson
-160137	2	Vakuum	LEA
-190362	4	Innan staden vaknar	Joel Alme
-194761	2	Vakker og vill	Rotlaus
-199475	3	Jongensdroom Vakantie	Snelle
-221259	3	Vaksin	Slank
-236366	2	Purpurinis vakaras	Vytautas Kernagis
-244042	1	Naar School - Vakantie Voorbij	Kinderen voor Kinderen
-250266	4	Hareket Vakti - Akustik	Batu Akdeniz
-251146	8	Jag hatar att vakna utan dig	Lena Philipsson, Orup
-259930	2	Lille Vakre Anna	Alf Prøysen
-263325	2	Vaken i natt	Hellbillies
-275628	6	Leider nur ein Vakuum	Das Panik-Orchester, Udo Lindenberg
-294138	6	Vakskes	Het Zesde Metaal
-294823	2	7x da Vakehrte	Ostbahn-Kurti & Die Chefpartie
-297958	4	Kapeeta vakoo, leveetä tietä	Kari Tapio
-320454	2	Vakantie in de Lier	3 meter Peter
-320455	5	Vakna igen	Panda Da Panda
-329675	1	En Vakker Dag	Raga Rockers
-332234	6	Naturen har vaknat	Galenskaparna & After Shave
-342594	4	Vakar Buvo Rytoj	Kristijonas Ribaitis
-350616	4	Vakantie in mijn straat	Johan Verminnen
-358364	3	Vak Meg	Páll Finnur Páll
-366474	4	Vakavana vie	Jippu
-374884	5	Vakantie In Overschie	The Amazing Stroopwafels
-374885	4	Vakoilijat	Ville Leinonen & Valumo
+46241	3	Gece Vakti	Hardal
+56961	4	Solomanum Shoshannayum	Preeti Pillai, Shreekumar Vakkiyil
+57679	1	Vill, Vakker & Våt	CC Cowboys
+58998	7	Det vakreste Som Fins	Jahn Teigen
+91399	1	Seher Vakti	Barış Manço
+105965	3	Vakuum	Chinaski
+119343	2	Raudoni Vakarai	Ieva Narkutė
+123202	3	Do Naina Male	Prashant Pillai, Shreekumar Vakkiyil
+136037	2	Tamahana	Te Vaka
+136880	4	Vakna nu Anneli	Magnus Johansson
+171058	2	Vakuum	LEA
+202067	4	Innan staden vaknar	Joel Alme
+206575	2	Vakker og vill	Rotlaus
+211349	3	Jongensdroom Vakantie	Snelle
+233416	3	Vaksin	Slank
+248881	2	Purpurinis vakaras	Vytautas Kernagis
+256660	1	Naar School - Vakantie Voorbij	Kinderen voor Kinderen
+262951	4	Hareket Vakti - Akustik	Batu Akdeniz
+263834	8	Jag hatar att vakna utan dig	Lena Philipsson, Orup
+272709	2	Lille Vakre Anna	Alf Prøysen
+276107	2	Vaken i natt	Hellbillies
+288410	6	Leider nur ein Vakuum	Das Panik-Orchester, Udo Lindenberg
+307064	6	Vakskes	Het Zesde Metaal
+307754	2	7x da Vakehrte	Ostbahn-Kurti & Die Chefpartie
+310889	4	Kapeeta vakoo, leveetä tietä	Kari Tapio
+333385	2	Vakantie in de Lier	3 meter Peter
+333386	5	Vakna igen	Panda Da Panda
+342606	1	En Vakker Dag	Raga Rockers
+345165	6	Naturen har vaknat	Galenskaparna & After Shave
+355525	4	Vakar Buvo Rytoj	Kristijonas Ribaitis
+363547	4	Vakantie in mijn straat	Johan Verminnen
+371295	3	Vak Meg	Páll Finnur Páll
+379405	4	Vakavana vie	Jippu
+387815	5	Vakantie In Overschie	The Amazing Stroopwafels
+387816	4	Vakoilijat	Ville Leinonen & Valumo

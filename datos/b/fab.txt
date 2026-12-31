@@ -1,506 +1,640 @@
 752	3	Language	Brent Faiyaz, Paperboy Fabe
-2614	1	Vasos Vacíos	Los Fabulosos Cadillacs
-6853	3	Stavo Pensando A Te	Fabri Fibra
-8411	2	Into You	Fabolous, Tamia
-9315	10	Fabulous	Disney, Ryan, Sharpay Evans
-9603	1	Matador	Los Fabulosos Cadillacs
-9717	2	Padre Nuestro	Los Fabulosos Cadillacs
-12902	4	Bocca di rosa	Fabrizio De André
-12934	5	Calipso	Charlie Charles, Fabri Fibra, Mahmood
-13876	2	Safe	Isa Fabregas, Victory Worship
-13914	1	Set You Free	Maur, FABER
-16358	3	Don Raffaè	Fabrizio De André
-16742	3	Je Suis Malade	Lara Fabian
-17580	2	Tu Es Mon Autre	Lara Fabian
-17615	5	Via del campo	Fabrizio De André
-19138	6	Portami via	Fabrizio Moro
-19988	2	Calaveras y Diablitos	Los Fabulosos Cadillacs
-20462	2	Heave Away	The Fables
-20608	3	Il senso di ogni cosa	Fabrizio Moro
-21969	1	Alles Gute	Faber
-21987	2	Amore che vieni, amore che vai	Fabrizio De André
-22208	3	Carnaval Toda la Vida	Los Fabulosos Cadillacs
-22379	8	Domenica Bestiale	Fabio Concato
-22542	3	Fotografia	Carl Brave, Fabri Fibra, Francesca Michielin
-22909	2	La guerra di Piero	Fabrizio De André
-23580	4	She Got Her Own	Fabolous, Jamie Foxx, Ne-Yo
-23903	8	Tout	Lara Fabian
-24852	3	Flor De Plástico	Fred & Fabrício, Jorge & Mateus
-25031	10	hjem fra fabrikken	andreas odbjerg
-25208	2	Irgendjemand wie du	Fabian Wegerer
-26482	2	Vivaldi	Faber
-26485	4	Volta la carta	Fabrizio De André
-26534	3	Wem du's heute kannst besorgen	Faber
-26536	1	Wenn ich von Liebe rede	Fabian Wegerer
-27878	2	Il fabbricante di chiavi	Chris Nolan, Tedua
-28521	2	Pensa	Fabrizio Moro
-28579	4	Propaganda	Colapesce, Dimartino, Fabri Fibra
-29844	5	Caos	Fabri Fibra, Lazza, Madame
-30790	6	La canzone di Marinella	Fabrizio De André
-30820	3	Laisse tomber les filles	Fabienne DelSol
-30910	4	Love by Grace	Lara Fabian
-30986	5	Mary Poppins y el deshollinador	Fabiana Cantilo
-31719	1	Such nicht bei mir	Fabian Wegerer
-31973	3	Top	Faber
-33140	3	Fable	Robert Miles
-33782	6	La Différence	Lara Fabian
-33980	4	M'Innamoro Davvero	Fabio Concato
-34165	3	Nada es para siempre	Eduardo Bergallo, Fabiana Cantilo
-35162	3	Un giudice	Fabrizio De André
-35844	3	Busy Being Fabulous	Eagles
-36143	5	Dolcenera	Fabrizio De André
-36460	3	Geordie	Fabrizio De André
-36815	3	I Will Love Again	Lara Fabian
-37015	3	La Canzone Dell'Amore Perduto	Fabrizio De André
-39789	2	Fiume Sand Creek	Fabrizio De André
-40266	4	Il bombarolo	Fabrizio De André
-40270	3	Il testamento di Tito	Fabrizio De André
-40913	3	Nie Genug	Fabian Wegerer
-41077	3	Papa	Bigflo & Oli, Fabian Ordonez
-41402	3	Senza Pensieri	Fabio Rovazzi, J-AX, Loredana Bertè
-41975	2	Tuff Enuff	The Fabulous Thunderbirds
-42866	3	Caruso	Lara Fabian
-43067	5	Das Boot ist voll	Faber
-43362	3	Faccio Quello Che Voglio	Fabio Rovazzi
-43501	3	Generation YouPorn	Faber
-43761	2	Hotel Supramonte	Fabrizio De André
-44082	4	Kein Happy End	Fabian Wegerer
-45168	4	Sei tu	Fabrizio Moro
-46794	1	Candy Store feat. Ish	Faber Drive, iSH
-48026	5	Johnny Angel	Shelley Fabares
-48141	5	La ballata del Miché	Fabrizio De André
-48149	5	La Citta' Vecchia	Fabrizio De André
-48792	2	Nro. 2 En Tu Lista (Número Dos En Tu Lista)	Los Fabulosos Cadillacs
-49556	2	Strawberry Fields Forever	Los Fabulosos Cadillacs
-49593	5	Surrender To Me	Lara Fabian, Richard Marx
-49649	5	Tausendfrankenlang	Faber
-50009	4	Un chimico	Fabrizio De André
-50091	4	Volare	Fabio Rovazzi, Gianni Morandi
-50781	4	Big Bang	Bibi und Tina, Fabian Buch, Lina Larissa Strahl
-51108	3	Costruire	Niccolò Fabi
-52928	2	Nichts	Faber
-53272	4	Preghiera in Gennaio	Fabrizio De André
-54337	6	Un matto - Dietro Ogni Scemo C'è Un Villaggio	Fabrizio De André
-54414	3	Verranno a chiederti del nostro amore	Fabrizio De André
-54508	5	We Will Go	Isa Fabregas, Teri Sambajon-Ho, Victor Asuncion
-56639	1	Il gorilla	Fabrizio De André
-56657	2	In Paris brennen Autos	Faber
-56666	3	In Your Name	Isa Fabregas, Victory Worship
-56765	2	Jung und dumm	Faber
-57545	5	Non mi avete fatto niente	Ermal Meta, Fabrizio Moro
-58159	2	Se ti tagliassero a pezzetti	Fabrizio De André
-58386	5	Spiritual	Fabrizio De André
-60188	2	Contrabbando	Cesare Cremonini, Fabri Fibra, TROPICO
-60673	3	Fábula de Los Tres Hermanos	Silvio Rodríguez
-61188	5	Humana	Lara Fabian
-61297	4	I'm Gonna Haunt You	Fabienne DelSol
-61391	4	Il suonatore Jones	Fabrizio De André
-62349	6	Non smetto di aspettarti	Fabio Concato
-62737	4	Quello che non ho	Fabrizio De André
-62903	3	Sally	Fabrizio De André
-64065	6	Wrap It Up	The Fabulous Thunderbirds
-65045	4	Cross My Heart Reimagined	Fabvl
-65496	2	FAB.	JoJo, Remy Ma
-66290	5	IL MIO AMICO	Fabri Fibra, Madame
-66576	7	La Lettre	Lara Fabian
-66615	2	Lass mich nicht los	Faber
-66701	2	Libero	Fabrizio Moro
-67524	3	Pas Sans Toi	Lara Fabian
-68087	2	Siguiendo La Luna	Los Fabulosos Cadillacs
-69072	3	We Stand In Awe	Every Nation Music, Isa Fabregas
-70219	3	Come Mai	Fabri Fibra, Franco126
-71349	2	House Party	Fabolous, Mac Miller, Meek Mill
-71662	3	Inverno	Fabrizio De André
-72307	2	Marcha de la Bronca	Alejandro Lerner, Andrés Calamaro, Fabiana Cantilo
-72590	5	Nella Mia Ora Di Libertà	Fabrizio De André
-73314	5	Sag mir wie du heisst	Faber
-75569	7	Cantico dei drogati	Fabrizio De André
-75687	3	Coda di Lupo	Fabrizio De André
-76144	5	Dulce Condena	Fabiana Cantilo
-77195	3	Il sogno di Maria	Fabrizio De André
-78825	4	Rimini	Fabrizio De André
-79025	2	Sei ein Faber im Wind	Faber
-79983	5	Un medico	Fabrizio De André
-81444	9	Complainte de la serveuse automate	Fabienne Thibeault, Starmania
-81849	2	Een Echte	Faberyayo
-82023	3	Faithful	Isa Fabregas, Victor Asuncion, Victory Worship
-82935	5	Inconsciente Colectivo	Fabiana Cantilo
-83282	5	Lay It Down	Isa Fabregas, Victory Worship
-85056	4	Speriamo Che Piova	Fabio Concato
-86193	1	You Have My Heart	Every Nation Music, Isa Fabregas
-86211	6	You're Not From Here	Lara Fabian
-86822	5	Bibi & Tina (Voll verhext)	Bibi und Tina, Fabian Buch, Peter Plate
-87277	2	Connection	Davo, Fabolous, Paloma Ford
-87404	5	Das Letzte	Faber
-87859	3	Ewe	Airto Moreira, Fabiano do Nascimento, Kana Shimanuki
-88439	3	Highlight	Faber
-88831	4	Il Negozio Di Antiquariato	Niccolò Fabi
-88979	7	Je t'aime encore	Lara Fabian
-89156	2	La Canzone Del Padre	Fabrizio De André
-90737	4	Ruleta	Technicolor Fabrics
-90986	5	Si chiamava Gesù	Fabrizio De André
-91210	2	Spanish Lady	The Fables
-91455	3	Tango	Lara Fabian
-91998	5	Un malato di cuore	Fabrizio De André
-92120	4	Voglio stare con te	Fabrizio Moro
-92355	2	Widerstand	Faber
-93033	3	Ave Maria	Fabrizio De André
-93936	2	Die Tram ist leer	Faber
-94224	2	Eppure mi hai cambiato la vita	Fabrizio Moro
-94506	3	G-Get Up and Dance!	Faber Drive
-95414	3	Jesus My Savior	Isa Fabregas, Victory Worship
-95592	4	La cattiva strada	Fabrizio De André
-96584	4	O Bella Bionda	Fabio Concato
-96795	5	Parce Que Tu Pars	Lara Fabian
-96971	3	Prisoner	Fabrizio Moretti, Har Mar Superstar
-98650	7	Wait On Time	The Fabulous Thunderbirds
-100852	3	Facciamo Finta	Niccolò Fabi
-102265	5	La collina	Fabrizio De André
-102876	2	Melodia di giugno	Fabrizio Moro
-103212	3	Nie wieder	Faber
-104076	3	Seeräuber-Opa Fabian	Georg Riedel, TV Friends Forever
-105275	5	Tu non esisti	Fabrizio Moro, Marco Masini
-105349	2	Un peu plus haut, un peu plus loin	Jean-Pierre Ferland, Lara Fabian
-106224	2	Amor Cinza	Fabiana Aleluia, Mateus Aleluia
-106267	2	Anni 90	Fabri Fibra, Mahmood
-106754	4	Bratislava	Faber
-106778	7	Brillante Sobre el Mic	Fabiana Cantilo
-107281	2	Das Leben sei nur eine Zahl	Faber
-107814	4	Fabricante De Mentiras	Sui Generis
-108120	3	Give Him Up	Faber Drive
-108934	3	Ihr habt meinen Segen	Faber
-109142	3	Jesus of Suburbia (I. Jesus of Suburbia / II. City of the Damned / III. I Don't Care / IV. Dearly Beloved / V. Tales of Another Broken Home (feat. John Gallagher Jr., Michael Esper, Stark Sands, Mary Faber, The American Idiot Broadway Compa	Green Day
-109534	2	Life Is A Lie	Fabian Secon
-112536	5	Van Noten	Faber
-113201	7	A Paz (Heal The World)	Padre Fábio De Melo, Roupa Nova
-113838	3	Bleib dir nicht treu	Faber
-114730	5	Donde Manda Marinero	Fabiana Cantilo
-115046	3	Fabrice Bouchard	Orloge Simard
-115251	2	Freak Out	2 Fabiola
-116164	7	In Trattoria	Anna Oxa, Fabio Concato
-116511	4	La Bestia Pop	Fabiana Cantilo
-116550	3	La stagione del tuo amore	Fabrizio De André
-117152	2	Minha Ciranda	Airto Moreira, Fabiano do Nascimento, Kana Shimanuki
-117320	8	Mystery	Fabiana Palladino
-117997	4	Prendi La Luna	Fabio Concato
-118817	1	Sornione	Daniele Silvestri, Niccolò Fabi
-120733	2	Alone	Fabvl
-121008	6	Barracuda	Boomdabash, Fabri Fibra, Jake La Furia
-124023	6	L'infanzia di Maria	Fabrizio De André
-124026	3	La ballata dell'eroe	Fabrizio De André
-124267	2	Lift U Up	2 Fabiola
-125164	3	Oceano	Fabrizio De André
-126439	3	Spaghetti del Rock	Fabiana Cantilo
-127338	5	Tre madri	Fabrizio De André
-127439	4	Un ottico	Fabrizio De André
-127791	3	When I'm With You	Faber Drive
-128469	1	Andrea	Fabrizio De André
-128677	3	Ballata degli impiccati	Fabrizio De André
-128838	3	Bisto Gravy	Dan Fable
-130265	4	Figli di nessuno (Amianto)	Anastasio, Fabrizio Moro
-130922	4	Ho bisogno di credere	Fabrizio Moro
-131797	6	La Bomba In Testa	Fabrizio De André
-132855	5	Nimrod Fábera	Kabát
-133007	3	Nunca Nada	Technicolor Fabrics
-133034	3	Offeso	Fiorella Mannoia, Niccolò Fabi
-133993	2	Senza di te	Fabrizio Moro
-136260	3	Aeropuerto	2 minutos, Los Fabulosos Cadillacs
-136438	3	Amico fragile	Fabrizio De André
-136464	2	Andare oltre	Niccolò Fabi
-137797	3	Disamistade	Fabrizio De André
-138521	4	Gallo Rojo	Los Fabulosos Cadillacs
-138595	7	Girotondo	Fabrizio De André
-139513	3	Il Fabbricante Dei Sogni	Modena City Ramblers
-139519	2	Il ritorno di Giuseppe	Fabrizio De André
-139911	4	Komm her	Faber
-139962	4	La Fabula Del Grillo Y El Mar	Alux Nahual
-139965	5	La fiera della Maddalena	Fabrizio De André, Max Manfredi
-139979	4	La Morte	Fabrizio De André
-141658	1	Powerful Stuff	The Fabulous Thunderbirds
-143338	2	Ti amo anche se sei di Milano	Fabrizio Moro
-143340	9	Ti Muovi Sempre	Fabio Concato
-143694	6	Valzer per un amore	Fabrizio De André
-144160	6	Wolke 7	Fabian Wegerer
-144785	4	Anime salve	Fabrizio De André
-145458	3	Canto del servo pastore	Fabrizio De André
-146544	7	Fabricando Fantasías	Mojito Lite
-146545	1	Fabulous Muscles	Xiu Xiu
-146766	2	Franziska	Fabrizio De André
-147093	3	Hallo meneer de Uil	De Fabeltjeskrant, Meneer de Uil
-147479	3	I Am Who I Am	Lara Fabian
-147755	5	Ici	Lara Fabian
-147816	6	Il pescatore	Fabrizio De André
-148251	5	La Canzone Di Barbara	Fabrizio De André
-148385	3	Le acciughe fanno il pallone	Fabrizio De André
-148871	3	Marcia Nuziale	Fabrizio De André
-148903	4	Matador	Bent Fabricius-Bjerre
-149421	3	Norwegian Sunset - Reodors Ballade	Bent Fabricius-Bjerre
-149818	4	Per I Tuoi Larghi Occhi	Fabrizio De André
-151894	1	Turn Me Loose	Fabian
-152378	1	Why Get Up	The Fabulous Thunderbirds
-152760	3	'A pittima	Fabrizio De André
-153163	1	Avventura a Durango	Fabrizio De André
-153978	3	Costumbres Argentinas	Fabiana Cantilo
-154449	4	Dragonfire	Fabvl
-154775	3	Fabled World	Anti-Flag
-155117	4	Givin' Up On You	Lara Fabian
-156000	3	Il re fa rullare i tamburi	Fabrizio De André
-156357	4	Khorakhané (a forza di essere vento)	Fabrizio De André
-156433	5	La domenica delle salme	Fabrizio De André
-156595	4	Leggenda di Natale	Fabrizio De André
-157449	2	Nell'acqua della chiara fontana	Fabrizio De André
-157850	6	Ottocento	Fabrizio De André
-157987	4	Per me	Fabrizio Moro
-158926	8	Smisurata preghiera	Fabrizio De André
-160895	5	A Fabricated Life	Nothing
-161026	6	Aimer Déjà	Lara Fabian
-161286	3	Arcos	Fabiana Cantilo
-161291	3	Arm in Arm	Fabian Wegerer
-161889	2	Cartas Sin Marcar	Fabiana Cantilo
-161892	3	Caruso	Faber
-162229	2	Da a me riva	Fabrizio De André
-163214	2	Giocattoli	Fabrizio Moro
-163381	5	Guido Piano	Fabio Concato
-163541	5	Heiligabig ich bin bsoffe	Faber
-163642	4	Ho visto Nina volare	Fabrizio De André
-163890	4	I Guess I Loved You	Lara Fabian
-164922	3	Look to the Moon (Inspired by "Hunter X Hunter")	Fabvl
-165119	4	Mal Di Testa	Elodie, Fabri Fibra
-165706	4	Non importa	Fabrizio Moro
-169030	2	21 anni	Fabrizio Moro
-169163	3	Acqua	Fabrizio Moro
-170050	3	Ca Cést La Vie	Danny Fabry
-170122	3	Canzone per l'estate	Fabrizio De André
-170923	5	E' Festa	Fabio Concato
-170925	4	È solo amore	Fabrizio Moro
-171602	3	Giugno '73	Fabrizio De André
-172360	3	I'll Be There	Faber Drive
-172964	3	Kitty	Fabiana Cantilo
-173200	5	Legokastelen	Faberyayo
-175352	6	Sexy tango	Fabio Concato, Paolo Di Sabatino Trio
-175981	4	Surrender	Faber Drive
-175989	7	Suzanne	Fabrizio De André
-176808	2	Tu Norte Soy Yo	Fabian Corrales, Juan José Granados
-177731	3	501	Fabian Wegerer
-177749	1	'Â çimma	Fabrizio De André
-177753	1	A cumba	Fabrizio De André
-178853	6	canopy	fabeats, very noise person, zad.collective
-179157	7	Cose Che Dimentico	Cristiano De André, Fabrizio De André
-180064	5	Filo d'erba	Fabrizio Moro
-180180	3	Forever	Faber Drive
-181085	4	I Lost Someone	Fabian Secon
-181681	3	Kalte Welt	Faber
-181832	5	La Fabbrica Di Plastica	Gianluca Grignani
-182655	3	Monti di mola	Fabrizio De André
-182834	5	Nancy	Fabrizio De André
-185885	2	Verdi pascoli	Fabrizio De André
-186272	2	Whole Lotta Highway	Marty Stuart And His Fabulous Superlatives
-187811	3	Canzone giusta	Fabrizio Moro
-189761	4	Hija del Rigor	Fabiana Cantilo
-190273	6	Il Fannullone	Fabrizio De André
-190281	5	Il venait d’avoir 18 Ans	Lara Fabian
-190915	6	Le storie di ieri	Fabrizio De André
-190949	4	Les Amoureux De L’an Deux Mille	Lara Fabian
-192075	4	Oggi	Fabrizio Moro
-192871	7	Rosalina	Fabio Concato
-193435	2	Somos los Dos	Chema Ramos Jr., Fabian Corrales
-194396	6	Ti Ricordo Ancora	Fabio Concato
-195597	3	A Dean Martin	Fabio Concato
-195691	2	Acta Est Fabula, Plaudite!	A Verbal Equinox
-196058	3	Arrancacorazones	Fabiana Cantilo
-197143	1	Cuarteto Rockero	Los Caligaris, Martín "Mono" Fabio
-197421	3	Dolce luna	Fabrizio De André
-197959	3	Fila La Lana - Da Una Canzone Popolare Francese del XV Secolo	Fabrizio De André
-198686	4	Hold On	Fabich, Josh Barry, Sonny Fodera
-198856	2	I Can't Even Walk (Without You Holding My Hand)	Brother Brian, Marty Stuart And His Fabulous Superlatives
-199941	3	Liberi	Danti, Fabio Rovazzi, Raf
-200582	5	Morire per delle idee	Fabrizio De André
-200788	2	Ni de Aquí a la Esquina	Fabian Corrales, Juan José Granados
-201054	1	Old Mexico	Marty Stuart And His Fabulous Superlatives
-202111	3	Si No Me Importaras	Chema Ramos Jr., Fabian Corrales
-202275	2	Soleil Soleil	Lara Fabian
-202568	5	Summer Body	Fabolous, The-Dream
-203385	10	Tornando A Casa	Fabio Concato
-204623	4	Algo mejor	Fabiana Cantilo
-205370	7	Breaking Up Is Hard to Do	Shelley Fabares
-206148	4	Delitto di paese	Fabrizio De André
-206685	3	Faber's Theme (Verdwaald In De Wereld)	Faberyayo, Stippenlift
-206957	2	Fuego	Fabiana Cantilo
-207047	2	Giovanna d'arco	Fabrizio De André
-208187	8	J'y crois encore	Lara Fabian
-210608	5	Rime Per Un Sogno	Fabio Concato
-211512	5	Sulla Strada Romagnola	Fabio Concato
-212106	4	These Are The Fables	The New Pornographers
-213186	2	You're Gonna Miss Me	The Fabulous Thunderbirds
-213474	3	Agua Caliente	Fabian Corrales
-214383	5	Canzone Di Laura	Fabio Concato
-215472	2	Fabulous Friend	The Field Mice
-215532	2	Farsi male	AlmaLibre, Niccolò Fabi, Zibba
-216031	3	Hada Naranja	Fabiana Cantilo
-217503	2	Les ballons rouges	Lara Fabian, Serge Lama
-218638	2	Oceans	Dave Faber, Faber Drive
-220929	3	Time Don't Wait	Marty Stuart And His Fabulous Superlatives
-221195	3	Una storia sbagliata	Fabrizio De André
-222007	3	3 Kings	DJ Khaled, Fabolous, Yo Gotti
-223368	3	Cosas que pasan	Fabiana Cantilo, Mariano Lopez
-227751	3	Quando ti stringo forte	Fabrizio Moro
-228117	2	Sangue nelle vene	Fabrizio Moro
-228373	1	Silence - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
-229305	5	The Payoff	Faber Drive
-229966	3	Vuelvete a Ir	Fabian Corrales
-230213	3	When The Lights Go Down - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
-230848	2	All I'm After	Every Nation Music, Isa Fabregas
-231857	4	Choose What You Love Most (Let It Kill You)	Lara Fabian
-233167	9	Gigi	Fabio Concato, Paolo Di Sabatino Trio
-234632	6	Laguna	Fabiancito
-235499	1	My Babe	The Fabulous Thunderbirds
-237739	2	The Fabrizio Palumbo Retaliation	Xiu Xiu
-238159	3	Titti	Fabrizio De André
-239165	2	9 Deep Breaths	Fabian Secon
-239342	2	Album	Technicolor Fabrics
-240823	4	Dimmi cosa pensi di me	Olmo (Fabio De Luigi), Paola Cortellesi
-241283	4	Fabulously Lazy	Franz Ferdinand
-242097	1	Holding on	Divide, Fabvl
-242595	2	Il Existe Un Endroit	Lara Fabian
-243652	2	Mar de Secretos	Eclipse Rock, Fabien Liendo (Kyosko)
-245358	3	Si No Te Tengo	Fabian Corrales
-245955	4	Te Quiero y Te Pienso	Fabian Corrales, Juan José Granados
-246500	5	Tienimi Dentro Te	Fabio Concato
-246678	7	True Love	Shelley Fabares
-246731	4	Twist of the Knife	The Fabulous Thunderbirds
-246740	2	Two Time My Lovin	The Fabulous Thunderbirds
-247725	4	Aanjekumme	Fabi
-249401	6	Duerne Flyver	Bent Fabricius-Bjerre, Daimi
-249669	3	Fabricoh	Archers Of Loaf
-250192	2	Growing Wings	Lara Fabian
-250717	2	I Hear You Knocking	The Fabulous Thunderbirds
-251175	3	Je Suis La - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
-251561	3	Leave Me Alone	Fabvl, Tryhardninja
-252878	4	Pamplona	Fabri Fibra, Thegiornalisti
-253587	5	See You in September	Shelley Fabares
-253784	3	Sleepless Nights (Never Let Her Go)	Faber Drive
-255155	2	Via Paolo Fabbri 43	Francesco Guccini
-257002	2	Chico Fabuloso	Zahara
-261553	1	Rock This Place	The Fabulous Thunderbirds
-263536	2	Week 73: The End of Fables	Max García Conover
-263857	3	You	Fabio Canu
-265734	1	Een Meisje Voor Altijd	Danny Fabry
-267273	4	Il ritmo della sala prove	Elio e le Storie Tese, Fabio Treves
-272592	4	Believe In Me - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
-273250	2	Cowboys - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
-273479	2	Desde El Norte Hasta El Sur	Fabian Gallardo
-273494	4	Di Aratro e Di Arena	Niccolò Fabi
-275933	3	Lucky Ones	Faber Drive
-276189	3	Mirror Star	Fabulous Poodles
-277649	5	Sigaretten	Faberyayo, Stippenlift
-277719	2	Skyward - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
-278362	6	The Fabulous Baker Boy	Eraserheads
-279737	4	A Fabulosa Jornada de Stuart Rigby	Cueio Limão
-280627	2	Cantorcito De Contramano	León Gieco, Los Fabulosos Cadillacs
-281541	2	Fable of the Urban Fox	Arab Strap
-283162	2	La fabrique - Public	Francis Cabrel
-283777	2	Meteoritos	Fabiana Cantilo
-284700	5	Primavera - Vocal	Daniele Benati, Fabio Di Bari, Gianni Fantoni
-286269	3	This Friendly World	Fabian
-286672	3	Vete	Fabian Corrales
-289144	3	Fable of a Failed Race	Hawkwind
-290775	2	La vela	Andy Heermans, Fabiana Cantilo
-291040	7	Loca Tuca de Dios	Eduardo Bergallo, Fabiana Cantilo
-291211	2	Mago en Prosa	Fabiana Cantilo
-291452	3	Modi di fare	Federico Fabi
-292060	5	Papillon	Lara Fabian
-292234	4	Pray The Power Down	Apostle Paul Martin, Marty Stuart And His Fabulous Superlatives
-294330	3	We Will Meet Again - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
-294845	6	A Fable with No Moral	Quasi
-295321	3	Bares río arriba	Fabiana Cantilo
-295917	1	Con La Misma Indiferencia	Fabian Corrales
-295937	2	Cookie Trip	Fabiana Cantilo
-297829	5	J’ai douze ans	Lara Fabian
-298787	5	Modelos Fabricados	Shaila
-303067	7	Conquered	Lara Fabian
-303286	2	Destino Marcado	Fabiana Cantilo
-303688	4	Fabio & Liberace	Paul Thorn
-305752	2	Micrón de Segundo	Fabiana Cantilo
-305824	2	Modern Fables	Julia Deans
-305938	2	My World	Fabiana Cantilo
-305948	3	Nada Malo	Fabiana Cantilo
-306070	2	No Me Hallo Sin Ti	Fabian Corrales, Juan José Granados
-306967	3	Senza Capelli	Niccolò Fabi
-307468	3	` T Is Weer Voorbij Die Vuile Winter	Stafke Fabri
-307909	3	There's A Rainbow At The End Of Every Storm	Marty Stuart And His Fabulous Superlatives
-308983	4	Acuarela	Gabriel Sivak, Maurizio Fabrizio, Ophélie Gaillard
-310277	3	Enloquecerte	Eduardo Bergallo, Fabiana Cantilo
-311044	5	Hyperwinkelcentrum	Faberyayo, Stippenlift
-312108	5	Make Me Happy	Herman's Hermits, Shelley Fabares
-314336	3	Tongue Tied	Faber Drive
-317539	3	Indian Fables	Guided By Voices
-317623	2	Jailhouse	Marty Stuart And His Fabulous Superlatives
-318909	5	Patrick Sway	Faberyayo, Stippenlift
-319988	4	The Fabulist	Nathan Johnson
-321400	3	Baby Love	Eduardo Bergallo, Fabiana Cantilo
-322054	2	Coramare	Fabrizio Bosso, Francesco Di Bella, Setak
-322113	4	Cuidado	Fabiana Cantilo
-322715	4	Fabio	APICE
-323330	5	Het is stil in Amsterdam (Arr. Bram Faber)	Nieuw Amsterdams Klarinet Kwartet, Ramses Shaffy, Remco Menting
-324220	4	La arena del amor	Eduardo Bergallo, Fabiana Cantilo
-325197	3	Nunca Digas Nunca	Fabiana Cantilo
-325989	5	Sex and Love	Faber Drive
-327224	2	Unbreakable	Lara Fabian
-327293	3	Vento D'Estate	Max Gazzè, Niccolò Fabi
-327645	5	Wish	Fabiosa, Guilherme Held, José Aurélio
-327837	2	Your Apocalypse Was Fab	Emily Wells
-328228	3	Ángulo Recto	Fabiana Cantilo
-330377	6	Heaven	Marty Stuart And His Fabulous Superlatives
-332352	5	No Quiero Ser Tu Amiga	Fabiana Cantilo
-334520	3	Time Bomb	Faber Drive
-335372	2	You'll Make It	Faber Drive
-336899	2	De una vez	Fabiana Cantilo
-337182	8	E Fu La Notte	Fabrizio De André
-337594	5	Fool in Love	Fabianossa
-338666	7	Il est Lune	Lara Fabian
-339930	3	Moviestar	Danny Fabry
-342297	3	Tijd Wist Alles Uit	Faberyayo, Stippenlift
-343729	2	Any Port in a Storm	Fabulous Poodles
-343982	3	Bendita Marca	Fabiana Cantilo
-344087	3	Blijf Je Bij Mij?	Danny Fabry
-344472	2	Choque de Brujos	Fabiana Cantilo
-344676	4	Crazy Baby	Kid Ramos, Los Fabulocos
-344876	10	Deux "Ils" Deux "Elles"	Lara Fabian
-346718	2	Irish Blessing	Bob Fabing, S.J.
-347273	2	Licks Off Of Records	Fabulous Furniture, Martin Mull
-347417	2	Long Walk to Heaven	Marty Stuart And His Fabulous Superlatives
-348258	5	Nuvole Barocche	Fabrizio De André
-350958	6	Where's It Gonna Get Me?	Shelley Fabares
-352702	3	De Telefoon Huilt Mee	Danny Fabry, Silvy Melodie
-353018	4	Duende	Fabiana Cantilo
-353783	2	Half as Good	The Young Fables
-354093	4	House Carpenter	Faun Fables
-354672	2	Je mens	Fabrice Mauss
-356262	4	Palisades Park	Shelley Fabares
-356420	2	Pour la durée des temps	Fabienne Pons
-358794	5	Wie Weet	Danny Fabry
-359414	2	Alles Gaat Over	Danny Fabry
-359914	2	Blue Christmas (In a Fab Four Style)	The Fab Four
-360487	3	Daddy's Girl	The Young Fables
-361158	3	Fable	Ryan Spendlove
-361211	4	Federico & Marcello	Corrado Terzi, Daniele Benati, Fabio Di Bari
-362715	2	Just A Little Smile	Danny Fabry
-362777	3	Keeping Me Alive	The Young Fables
-362985	2	Le chat	Fabrice Mauss
-362989	3	Le dernier train	Fabrice Mauss
-364134	1	One Night Stand	The Fabulous Thunderbirds
-364678	2	Rips In The Fabric	Vic Chesnutt
-365598	3	Target Practice	Fable Cry, Sky White
-365854	7	The Loco-Motion	Shelley Fabares
-366073	4	They Don't Make 'em Like You	The Young Fables
-367689	3	Au paradis	Fabrice Mauss
-367956	3	Bij Jou Voel Ik Me Nooit Alleen	Danny Fabry
-370216	1	Hound Dog Man	Fabian
-370793	2	It Keeps Right on A-Hurting	Shelley Fabares
-371106	5	L'eau des roses	Fabrice Mauss
-371432	2	Live Old	Faun Fables
-371663	3	Mademoiselle	Fabrice Mauss
-372563	4	Palabras Del Alma	Claudia Puyó, Fabian Gallardo
-373694	5	Soyons beaux	Fabrice Mauss
-374733	3	Tú Mi Loquita	Fabian Corrales
-375323	4	Winter Wonderland (In a Fab Four Style)	The Fab Four
+2701	1	Vasos Vacíos	Los Fabulosos Cadillacs
+7394	3	Stavo Pensando A Te	Fabri Fibra
+8975	2	Into You	Fabolous, Tamia
+9927	10	Fabulous	Disney, Ryan, Sharpay Evans
+10260	1	Matador	Los Fabulosos Cadillacs
+10394	2	Padre Nuestro	Los Fabulosos Cadillacs
+13672	4	Bocca di rosa	Fabrizio De André
+13704	5	Calipso	Charlie Charles, Fabri Fibra, Mahmood
+14687	2	Safe	Isa Fabregas, Victory Worship
+14729	1	Set You Free	Maur, FABER
+17370	3	Don Raffaè	Fabrizio De André
+17782	3	Je Suis Malade	Lara Fabian
+18678	2	Tu Es Mon Autre	Lara Fabian
+18715	5	Via del campo	Fabrizio De André
+18868	3	1987	Los Fabulosos Cadillacs
+18960	2	Amnesia	Los Fabulosos Cadillacs
+18989	2	Arde Buenos Aires	Los Fabulosos Cadillacs
+19002	2	Aún los escuchamos Cantar	Los Fabulosos Cadillacs
+19038	1	Basta de Llamarme Así	Los Fabulosos Cadillacs
+19134	2	Caballo de Madera	Los Fabulosos Cadillacs
+19182	2	Ciego de Amor	Los Fabulosos Cadillacs
+19218	3	Conversacion Nocturna	Los Fabulosos Cadillacs
+19281	2	Demasiada presion	Los Fabulosos Cadillacs
+19287	2	Desaparecidos	Los Fabulosos Cadillacs
+19288	3	Desapariciones	Los Fabulosos Cadillacs
+19293	2	Destino de Paria	Los Fabulosos Cadillacs
+19367	4	El aguijon	Los Fabulosos Cadillacs
+19378	3	El Crucero del Amor	Los Fabulosos Cadillacs
+19382	2	El Fin del Amor	Los Fabulosos Cadillacs
+19383	2	El Genio del Dub	Los Fabulosos Cadillacs
+19385	1	El Leon	Los Fabulosos Cadillacs
+19386	2	El Matador	Los Fabulosos Cadillacs
+19387	3	El Muerto	Los Fabulosos Cadillacs
+19391	3	El Satanico Dr Cadillac	Los Fabulosos Cadillacs
+19395	4	El Toro y la Luna	Los Fabulosos Cadillacs
+19420	3	Estoy harto de Verte con Otros	Los Fabulosos Cadillacs
+19519	2	Galapagos	Los Fabulosos Cadillacs
+19683	1	Hora Cero	Los Fabulosos Cadillacs
+19777	4	Igual a Quien	Los Fabulosos Cadillacs
+19897	3	La Luz del Ritmo	Los Fabulosos Cadillacs
+19901	5	La Parte de Adelante	Los Fabulosos Cadillacs
+19907	1	La Vida	Los Fabulosos Cadillacs
+19992	2	Los Caminos de la Vida	Los Fabulosos Cadillacs
+19993	4	Los condenaditos	Los Fabulosos Cadillacs
+20035	2	Mal Bicho	Los Fabulosos Cadillacs
+20042	4	Manuel santillan el Leon	Los Fabulosos Cadillacs
+20070	2	Mi Novia se Cayo en un Pozo Ciego	Los Fabulosos Cadillacs
+20073	4	Miami	Los Fabulosos Cadillacs
+20117	2	Muerte Querida	Los Fabulosos Cadillacs
+20120	2	Muy Muy Temprano	Los Fabulosos Cadillacs
+20171	4	Nino Diamante	Los Fabulosos Cadillacs
+20200	2	Nosotros egoistas	Los Fabulosos Cadillacs
+20214	3	Número 2 en tu lista	Los Fabulosos Cadillacs
+20293	2	Perdí mi Oportunidad	Los Fabulosos Cadillacs
+20330	4	Porque Yo te Amo	Los Fabulosos Cadillacs
+20331	6	Portami via	Fabrizio Moro
+20391	2	Revolution Rock	Los Fabulosos Cadillacs
+20398	3	Rios de Lágrimas	Los Fabulosos Cadillacs
+20402	2	Roble	Los Fabulosos Cadillacs
+20431	4	Saco Azul	Los Fabulosos Cadillacs
+20438	5	Salvador y los cordones flojos	Los Fabulosos Cadillacs
+20501	1	Should I Stay or Should I Go	Los Fabulosos Cadillacs
+20509	4	Siempre me hablaste de Ella	Los Fabulosos Cadillacs
+20512	2	Siguiendo a la Luna	Los Fabulosos Cadillacs
+20513	3	Silencio Hospital	Los Fabulosos Cadillacs
+20539	1	Soledad	Los Fabulosos Cadillacs
+20631	2	Tanto como un Dios	Los Fabulosos Cadillacs
+20640	2	Te tirare del Altar	Los Fabulosos Cadillacs
+20743	2	Todas las Cosas que Ella me Dio	Los Fabulosos Cadillacs
+20789	3	Un Beso y una Flor	Los Fabulosos Cadillacs
+20810	3	V centenario	Los Fabulosos Cadillacs
+20816	1	Vavos Vacíos	Los Fabulosos Cadillacs
+20818	3	Venganza	Los Fabulosos Cadillacs
+20840	2	Vos Sabes	Los Fabulosos Cadillacs
+20925	2	Yo no me sentaria en tu Mesa	Los Fabulosos Cadillacs
+20927	3	Yo te Amo	Los Fabulosos Cadillacs
+21236	2	Calaveras y Diablitos	Los Fabulosos Cadillacs
+21746	2	Heave Away	The Fables
+21904	3	Il senso di ogni cosa	Fabrizio Moro
+23372	1	Alles Gute	Faber
+23391	2	Amore che vieni, amore che vai	Fabrizio De André
+23632	3	Carnaval Toda la Vida	Los Fabulosos Cadillacs
+23819	8	Domenica Bestiale	Fabio Concato
+24002	3	Fotografia	Carl Brave, Fabri Fibra, Francesca Michielin
+24409	2	La guerra di Piero	Fabrizio De André
+25137	4	She Got Her Own	Fabolous, Jamie Foxx, Ne-Yo
+25487	8	Tout	Lara Fabian
+26498	3	Flor De Plástico	Fred & Fabrício, Jorge & Mateus
+26690	10	hjem fra fabrikken	andreas odbjerg
+26879	2	Irgendjemand wie du	Fabian Wegerer
+28224	2	Vivaldi	Faber
+28228	4	Volta la carta	Fabrizio De André
+28278	3	Wem du's heute kannst besorgen	Faber
+28280	1	Wenn ich von Liebe rede	Fabian Wegerer
+29668	2	Il fabbricante di chiavi	Chris Nolan, Tedua
+30336	2	Pensa	Fabrizio Moro
+30399	4	Propaganda	Colapesce, Dimartino, Fabri Fibra
+31743	5	Caos	Fabri Fibra, Lazza, Madame
+32800	6	La canzone di Marinella	Fabrizio De André
+32830	3	Laisse tomber les filles	Fabienne DelSol
+32923	4	Love by Grace	Lara Fabian
+33008	5	Mary Poppins y el deshollinador	Fabiana Cantilo
+33814	1	Such nicht bei mir	Fabian Wegerer
+34093	3	Top	Faber
+35301	3	Fable	Robert Miles
+35943	6	La Différence	Lara Fabian
+36142	4	M'Innamoro Davvero	Fabio Concato
+36327	3	Nada es para siempre	Eduardo Bergallo, Fabiana Cantilo
+37326	3	Un giudice	Fabrizio De André
+38027	3	Busy Being Fabulous	Eagles
+38341	5	Dolcenera	Fabrizio De André
+38684	3	Geordie	Fabrizio De André
+39044	3	I Will Love Again	Lara Fabian
+39251	3	La Canzone Dell'Amore Perduto	Fabrizio De André
+42195	2	Fiume Sand Creek	Fabrizio De André
+42686	4	Il bombarolo	Fabrizio De André
+42690	3	Il testamento di Tito	Fabrizio De André
+43381	3	Nie Genug	Fabian Wegerer
+43569	3	Papa	Bigflo & Oli, Fabian Ordonez
+43921	3	Senza Pensieri	Fabio Rovazzi, J-AX, Loredana Bertè
+44517	2	Tuff Enuff	The Fabulous Thunderbirds
+45504	3	Caruso	Lara Fabian
+45733	5	Das Boot ist voll	Faber
+46094	3	Faccio Quello Che Voglio	Fabio Rovazzi
+46247	3	Generation YouPorn	Faber
+46525	2	Hotel Supramonte	Fabrizio De André
+46862	4	Kein Happy End	Fabian Wegerer
+48134	4	Sei tu	Fabrizio Moro
+49867	1	Candy Store feat. Ish	Faber Drive, iSH
+51132	5	Johnny Angel	Shelley Fabares
+51248	5	La ballata del Miché	Fabrizio De André
+51256	5	La Citta' Vecchia	Fabrizio De André
+51920	2	Nro. 2 En Tu Lista (Número Dos En Tu Lista)	Los Fabulosos Cadillacs
+52728	2	Strawberry Fields Forever	Los Fabulosos Cadillacs
+52765	5	Surrender To Me	Lara Fabian, Richard Marx
+52822	5	Tausendfrankenlang	Faber
+53193	4	Un chimico	Fabrizio De André
+53281	4	Volare	Fabio Rovazzi, Gianni Morandi
+53978	4	Big Bang	Bibi und Tina, Fabian Buch, Lina Larissa Strahl
+54312	3	Costruire	Niccolò Fabi
+56154	2	Nichts	Faber
+56505	4	Preghiera in Gennaio	Fabrizio De André
+57584	6	Un matto - Dietro Ogni Scemo C'è Un Villaggio	Fabrizio De André
+57664	3	Verranno a chiederti del nostro amore	Fabrizio De André
+57759	5	We Will Go	Isa Fabregas, Teri Sambajon-Ho, Victor Asuncion
+60016	1	Il gorilla	Fabrizio De André
+60038	2	In Paris brennen Autos	Faber
+60047	3	In Your Name	Isa Fabregas, Victory Worship
+60151	2	Jung und dumm	Faber
+61004	5	Non mi avete fatto niente	Ermal Meta, Fabrizio Moro
+61658	2	Se ti tagliassero a pezzetti	Fabrizio De André
+61903	5	Spiritual	Fabrizio De André
+63785	2	Contrabbando	Cesare Cremonini, Fabri Fibra, TROPICO
+64296	3	Fábula de Los Tres Hermanos	Silvio Rodríguez
+64824	5	Humana	Lara Fabian
+64933	4	I'm Gonna Haunt You	Fabienne DelSol
+65032	4	Il suonatore Jones	Fabrizio De André
+66030	6	Non smetto di aspettarti	Fabio Concato
+66434	4	Quello che non ho	Fabrizio De André
+66605	3	Sally	Fabrizio De André
+67806	6	Wrap It Up	The Fabulous Thunderbirds
+68978	4	Cross My Heart Reimagined	Fabvl
+69596	2	FAB.	JoJo, Remy Ma
+69597	3	Fabula de los 3 Hermanos	Silvio Rodríguez
+70453	5	IL MIO AMICO	Fabri Fibra, Madame
+70782	7	La Lettre	Lara Fabian
+70845	2	Lass mich nicht los	Faber
+70937	2	Libero	Fabrizio Moro
+71937	3	Pas Sans Toi	Lara Fabian
+72635	2	Siguiendo La Luna	Los Fabulosos Cadillacs
+73777	3	We Stand In Awe	Every Nation Music, Isa Fabregas
+75086	3	Come Mai	Fabri Fibra, Franco126
+75699	3	Fabricante de Mentiras	Charly García
+76339	2	House Party	Fabolous, Mac Miller, Meek Mill
+76668	3	Inverno	Fabrizio De André
+77378	2	Marcha de la Bronca	Alejandro Lerner, Andrés Calamaro, Fabiana Cantilo
+77713	5	Nella Mia Ora Di Libertà	Fabrizio De André
+78544	5	Sag mir wie du heisst	Faber
+81102	7	Cantico dei drogati	Fabrizio De André
+81265	3	Coda di Lupo	Fabrizio De André
+81846	5	Dulce Condena	Fabiana Cantilo
+82380	4	Gallo Rojo	Los Fabolosos Cadillacs
+83095	3	Il sogno di Maria	Fabrizio De André
+85150	4	Rimini	Fabrizio De André
+85389	2	Sei ein Faber im Wind	Faber
+86454	5	Un medico	Fabrizio De André
+88014	9	Complainte de la serveuse automate	Fabienne Thibeault, Starmania
+88436	2	Een Echte	Faberyayo
+88616	3	Faithful	Isa Fabregas, Victor Asuncion, Victory Worship
+89548	5	Inconsciente Colectivo	Fabiana Cantilo
+89902	5	Lay It Down	Isa Fabregas, Victory Worship
+91716	4	Speriamo Che Piova	Fabio Concato
+92883	1	You Have My Heart	Every Nation Music, Isa Fabregas
+92901	6	You're Not From Here	Lara Fabian
+93564	5	Bibi & Tina (Voll verhext)	Bibi und Tina, Fabian Buch, Peter Plate
+94057	2	Connection	Davo, Fabolous, Paloma Ford
+94209	5	Das Letzte	Faber
+94766	3	Ewe	Airto Moreira, Fabiano do Nascimento, Kana Shimanuki
+95377	3	Highlight	Faber
+95776	4	Il Negozio Di Antiquariato	Niccolò Fabi
+95932	7	Je t'aime encore	Lara Fabian
+96116	2	La Canzone Del Padre	Fabrizio De André
+97892	4	Ruleta	Technicolor Fabrics
+98154	5	Si chiamava Gesù	Fabrizio De André
+98403	2	Spanish Lady	The Fables
+98656	3	Tango	Lara Fabian
+99252	5	Un malato di cuore	Fabrizio De André
+99393	4	Voglio stare con te	Fabrizio Moro
+99632	2	Widerstand	Faber
+100344	3	Ave Maria	Fabrizio De André
+101267	2	Die Tram ist leer	Faber
+101561	2	Eppure mi hai cambiato la vita	Fabrizio Moro
+101850	3	G-Get Up and Dance!	Faber Drive
+102765	3	Jesus My Savior	Isa Fabregas, Victory Worship
+102945	4	La cattiva strada	Fabrizio De André
+103953	4	O Bella Bionda	Fabio Concato
+104165	5	Parce Que Tu Pars	Lara Fabian
+104344	3	Prisoner	Fabrizio Moretti, Har Mar Superstar
+106054	7	Wait On Time	The Fabulous Thunderbirds
+108546	3	Facciamo Finta	Niccolò Fabi
+110102	5	La collina	Fabrizio De André
+110802	2	Melodia di giugno	Fabrizio Moro
+111198	3	Nie wieder	Faber
+112201	3	Seeräuber-Opa Fabian	Georg Riedel, TV Friends Forever
+113526	5	Tu non esisti	Fabrizio Moro, Marco Masini
+113613	2	Un peu plus haut, un peu plus loin	Jean-Pierre Ferland, Lara Fabian
+114564	2	Amor Cinza	Fabiana Aleluia, Mateus Aleluia
+114608	2	Anni 90	Fabri Fibra, Mahmood
+115104	4	Bratislava	Faber
+115128	7	Brillante Sobre el Mic	Fabiana Cantilo
+115649	2	Das Leben sei nur eine Zahl	Faber
+116206	4	Fabricante De Mentiras	Sui Generis
+116514	3	Give Him Up	Faber Drive
+117334	3	Ihr habt meinen Segen	Faber
+117547	3	Jesus of Suburbia (I. Jesus of Suburbia / II. City of the Damned / III. I Don't Care / IV. Dearly Beloved / V. Tales of Another Broken Home (feat. John Gallagher Jr., Michael Esper, Stark Sands, Mary Faber, The American Idiot Broadway Compa	Green Day
+117946	2	Life Is A Lie	Fabian Secon
+121005	5	Van Noten	Faber
+121683	7	A Paz (Heal The World)	Padre Fábio De Melo, Roupa Nova
+122344	3	Bleib dir nicht treu	Faber
+123266	5	Donde Manda Marinero	Fabiana Cantilo
+123602	3	Fables	R.E.M.
+123603	3	Fabrice Bouchard	Orloge Simard
+123816	2	Freak Out	2 Fabiola
+124767	7	In Trattoria	Anna Oxa, Fabio Concato
+125127	4	La Bestia Pop	Fabiana Cantilo
+125167	3	La stagione del tuo amore	Fabrizio De André
+125807	2	Minha Ciranda	Airto Moreira, Fabiano do Nascimento, Kana Shimanuki
+125985	8	Mystery	Fabiana Palladino
+126684	4	Prendi La Luna	Fabio Concato
+127537	1	Sornione	Daniele Silvestri, Niccolò Fabi
+129557	2	Alone	Fabvl
+129867	6	Barracuda	Boomdabash, Fabri Fibra, Jake La Furia
+133120	6	L'infanzia di Maria	Fabrizio De André
+133124	3	La ballata dell'eroe	Fabrizio De André
+133385	2	Lift U Up	2 Fabiola
+134362	3	Oceano	Fabrizio De André
+135739	3	Spaghetti del Rock	Fabiana Cantilo
+136704	5	Tre madri	Fabrizio De André
+136811	4	Un ottico	Fabrizio De André
+137184	3	When I'm With You	Faber Drive
+137197	6	When We Was Fab	George Harrison
+137911	1	Andrea	Fabrizio De André
+138130	3	Ballata degli impiccati	Fabrizio De André
+138296	3	Bisto Gravy	Dan Fable
+139820	4	Figli di nessuno (Amianto)	Anastasio, Fabrizio Moro
+140506	4	Ho bisogno di credere	Fabrizio Moro
+141420	6	La Bomba In Testa	Fabrizio De André
+142541	5	Nimrod Fábera	Kabát
+142699	3	Nunca Nada	Technicolor Fabrics
+142726	3	Offeso	Fiorella Mannoia, Niccolò Fabi
+143735	2	Senza di te	Fabrizio Moro
+146097	3	Aeropuerto	2 minutos, Los Fabulosos Cadillacs
+146275	3	Amico fragile	Fabrizio De André
+146301	2	Andare oltre	Niccolò Fabi
+147647	3	Disamistade	Fabrizio De André
+148381	4	Gallo Rojo	Los Fabulosos Cadillacs
+148455	7	Girotondo	Fabrizio De André
+149374	3	Il Fabbricante Dei Sogni	Modena City Ramblers
+149380	2	Il ritorno di Giuseppe	Fabrizio De André
+149772	4	Komm her	Faber
+149823	4	La Fabula Del Grillo Y El Mar	Alux Nahual
+149826	5	La fiera della Maddalena	Fabrizio De André, Max Manfredi
+149841	4	La Morte	Fabrizio De André
+151537	1	Powerful Stuff	The Fabulous Thunderbirds
+153228	2	Ti amo anche se sei di Milano	Fabrizio Moro
+153230	9	Ti Muovi Sempre	Fabio Concato
+153590	6	Valzer per un amore	Fabrizio De André
+154056	6	Wolke 7	Fabian Wegerer
+154718	4	Anime salve	Fabrizio De André
+155445	3	Canto del servo pastore	Fabrizio De André
+156603	7	Fabricando Fantasías	Mojito Lite
+156604	1	Fabulous Muscles	Xiu Xiu
+156838	2	Franziska	Fabrizio De André
+157189	3	Hallo meneer de Uil	De Fabeltjeskrant, Meneer de Uil
+157603	3	I Am Who I Am	Lara Fabian
+157925	5	Ici	Lara Fabian
+157994	6	Il pescatore	Fabrizio De André
+158518	5	La Canzone Di Barbara	Fabrizio De André
+158665	3	Le acciughe fanno il pallone	Fabrizio De André
+159192	3	Marcia Nuziale	Fabrizio De André
+159227	4	Matador	Bent Fabricius-Bjerre
+159776	3	Norwegian Sunset - Reodors Ballade	Bent Fabricius-Bjerre
+160194	4	Per I Tuoi Larghi Occhi	Fabrizio De André
+162396	1	Turn Me Loose	Fabian
+162911	1	Why Get Up	The Fabulous Thunderbirds
+163342	3	'A pittima	Fabrizio De André
+163775	1	Avventura a Durango	Fabrizio De André
+164641	3	Costumbres Argentinas	Fabiana Cantilo
+165144	4	Dragonfire	Fabvl
+165492	3	Fabled World	Anti-Flag
+165841	4	Givin' Up On You	Lara Fabian
+166737	3	Il re fa rullare i tamburi	Fabrizio De André
+167101	4	Khorakhané (a forza di essere vento)	Fabrizio De André
+167187	5	La domenica delle salme	Fabrizio De André
+167379	4	Leggenda di Natale	Fabrizio De André
+168265	2	Nell'acqua della chiara fontana	Fabrizio De André
+168679	6	Ottocento	Fabrizio De André
+168827	4	Per me	Fabrizio Moro
+169809	8	Smisurata preghiera	Fabrizio De André
+171834	5	A Fabricated Life	Nothing
+171966	6	Aimer Déjà	Lara Fabian
+172237	3	Arcos	Fabiana Cantilo
+172242	3	Arm in Arm	Fabian Wegerer
+172844	2	Cartas Sin Marcar	Fabiana Cantilo
+172847	3	Caruso	Faber
+173189	2	Da a me riva	Fabrizio De André
+174191	2	Giocattoli	Fabrizio Moro
+174361	5	Guido Piano	Fabio Concato
+174523	5	Heiligabig ich bin bsoffe	Faber
+174625	4	Ho visto Nina volare	Fabrizio De André
+174885	4	I Guess I Loved You	Lara Fabian
+175942	3	Look to the Moon (Inspired by "Hunter X Hunter")	Fabvl
+176141	4	Mal Di Testa	Elodie, Fabri Fibra
+176736	4	Non importa	Fabrizio Moro
+180108	2	21 anni	Fabrizio Moro
+180244	3	Acqua	Fabrizio Moro
+181146	3	Ca Cést La Vie	Danny Fabry
+181225	3	Canzone per l'estate	Fabrizio De André
+182049	5	E' Festa	Fabio Concato
+182051	4	È solo amore	Fabrizio Moro
+182317	2	Fabrica	Attaque 77
+182753	3	Giugno '73	Fabrizio De André
+183518	3	I'll Be There	Faber Drive
+184130	3	Kitty	Fabiana Cantilo
+184373	5	Legokastelen	Faberyayo
+186576	6	Sexy tango	Fabio Concato, Paolo Di Sabatino Trio
+187214	4	Surrender	Faber Drive
+187222	7	Suzanne	Fabrizio De André
+188050	2	Tu Norte Soy Yo	Fabian Corrales, Juan José Granados
+188988	3	501	Fabian Wegerer
+189006	1	'Â çimma	Fabrizio De André
+189010	1	A cumba	Fabrizio De André
+190150	6	canopy	fabeats, very noise person, zad.collective
+190471	7	Cose Che Dimentico	Cristiano De André, Fabrizio De André
+191417	5	Filo d'erba	Fabrizio Moro
+191534	3	Forever	Faber Drive
+192471	4	I Lost Someone	Fabian Secon
+193084	3	Kalte Welt	Faber
+193236	5	La Fabbrica Di Plastica	Gianluca Grignani
+194090	3	Monti di mola	Fabrizio De André
+194280	5	Nancy	Fabrizio De André
+197429	2	Verdi pascoli	Fabrizio De André
+197830	2	Whole Lotta Highway	Marty Stuart And His Fabulous Superlatives
+199429	3	Canzone giusta	Fabrizio Moro
+201466	4	Hija del Rigor	Fabiana Cantilo
+201978	6	Il Fannullone	Fabrizio De André
+201986	5	Il venait d’avoir 18 Ans	Lara Fabian
+202663	6	Le storie di ieri	Fabrizio De André
+202698	4	Les Amoureux De L’an Deux Mille	Lara Fabian
+203838	4	Oggi	Fabrizio Moro
+204661	7	Rosalina	Fabio Concato
+205234	2	Somos los Dos	Chema Ramos Jr., Fabian Corrales
+206202	6	Ti Ricordo Ancora	Fabio Concato
+207438	3	A Dean Martin	Fabio Concato
+207532	2	Acta Est Fabula, Plaudite!	A Verbal Equinox
+207903	3	Arrancacorazones	Fabiana Cantilo
+209000	1	Cuarteto Rockero	Los Caligaris, Martín "Mono" Fabio
+209282	3	Dolce luna	Fabrizio De André
+209830	3	Fila La Lana - Da Una Canzone Popolare Francese del XV Secolo	Fabrizio De André
+210559	4	Hold On	Fabich, Josh Barry, Sonny Fodera
+210729	2	I Can't Even Walk (Without You Holding My Hand)	Brother Brian, Marty Stuart And His Fabulous Superlatives
+211819	3	Liberi	Danti, Fabio Rovazzi, Raf
+212467	5	Morire per delle idee	Fabrizio De André
+212675	2	Ni de Aquí a la Esquina	Fabian Corrales, Juan José Granados
+212942	1	Old Mexico	Marty Stuart And His Fabulous Superlatives
+214010	3	Si No Me Importaras	Chema Ramos Jr., Fabian Corrales
+214174	2	Soleil Soleil	Lara Fabian
+214467	5	Summer Body	Fabolous, The-Dream
+215284	10	Tornando A Casa	Fabio Concato
+216319	4	4 Brazos 4 Piernas	Fabiana Cantilo
+216340	2	A Aonde Quiera que Voy	Fabiana Cantilo
+216408	5	A Punto de Caer	Fabiana Cantilo
+216536	4	Algo mejor	Fabiana Cantilo
+216663	2	Amanece en la Ruta	Fabiana Cantilo
+216689	3	Amor Equivocado	Fabiana Cantilo
+216883	4	Ayer Soñé con Walter	Fabiana Cantilo
+217294	7	Breaking Up Is Hard to Do	Shelley Fabares
+217345	2	Brujos	Fabiana Cantilo
+217378	5	Buscando Siempre	Fabiana Cantilo
+217452	5	Canción para Carito	Fabiana Cantilo
+217932	4	Curiosidad	Fabiana Cantilo
+218040	2	De que se rien	Fabiana Cantilo
+218089	3	Deja que Suba	Fabiana Cantilo
+218098	4	Delitto di paese	Fabrizio De André
+218120	2	Desde el Cielo	Fabiana Cantilo
+218137	5	Detectives	Fabiana Cantilo
+218296	5	Donde Manda el Marinero	Fabiana Cantilo
+218307	3	Dos Veinte a tu Amor	Fabiana Cantilo
+218437	5	Eiti Leda	Fabiana Cantilo
+218468	7	El Mundo Contra mi	Fabiana Cantilo
+218480	3	El Tiempo no para	Fabiana Cantilo
+218499	3	Ella me Toca y se Va	Fabiana Cantilo
+218516	3	Empire State	Fabiana Cantilo
+218586	6	Estás Perdido	Fabiana Cantilo
+218664	3	Faber's Theme (Verdwaald In De Wereld)	Faberyayo, Stippenlift
+218936	3	Fue Amor	Fabiana Cantilo
+218938	2	Fuego	Fabiana Cantilo
+219030	2	Giovanna d'arco	Fabrizio De André
+219218	3	Guapas	Fabiana Cantilo
+219219	6	Guarden mi Secreto	Fabiana Cantilo
+219251	4	Hagamos Algo	Fabiana Cantilo
+219473	3	Hija	Fabiana Cantilo
+220187	8	J'y crois encore	Lara Fabian
+220300	2	Jupiter	Fabiana Cantilo
+220476	1	La Carta	Fabiana Cantilo
+220835	5	Llaves	Fabiana Cantilo
+220839	3	Llego Tarde	Fabiana Cantilo
+221059	4	Lunes y no Estás	Fabiana Cantilo
+221163	2	Marciel	Fabiana Cantilo
+221187	5	Mary Poppins y el desollinador	Fabiana Cantilo
+221295	2	Mi Enfermedad	Fabiana Cantilo
+221495	3	Mujer Problema	Fabiana Cantilo
+221496	3	Mujeres	Fabiana Cantilo
+221594	3	Nada	Fabiana Cantilo
+222248	2	Persiana Americana	Fabiana Cantilo
+222280	3	Piojos del submundo	Fabiana Cantilo
+222349	2	Por que	Fabiana Cantilo
+222413	3	Prófugos	Fabiana Cantilo
+222454	3	Pupilas Lejanas	Fabiana Cantilo
+222494	3	Querida Toto	Fabiana Cantilo
+222548	2	Rayo de Luz	Fabiana Cantilo
+222675	5	Rime Per Un Sogno	Fabio Concato
+222837	5	Saludo a la Bandera	Fabiana Cantilo
+222963	3	Seguime si queres	Fabiana Cantilo
+223138	3	Siento Llegar	Fabiana Cantilo
+223282	4	Sobredosis de Amor	Fabiana Cantilo
+223313	3	Solo Dame un Poco	Fabiana Cantilo
+223314	3	Solo me Tengo a mi	Fabiana Cantilo
+223599	5	Sulla Strada Romagnola	Fabio Concato
+223646	3	Superamor	Fabiana Cantilo
+223759	6	Te amare sin Flores	Fabiana Cantilo
+224198	4	These Are The Fables	The New Pornographers
+224327	2	Tiro de Gracia	Fabiana Cantilo
+224380	4	Tontos Pies	Fabiana Cantilo
+224486	4	Tu Arma en el Sur	Fabiana Cantilo
+224574	2	Ultimamente	Fabiana Cantilo
+224585	2	Un Pasaje hasta Ahi	Fabiana Cantilo
+224592	5	Una Canción Diferente	Fabiana Cantilo
+224600	3	Una Tregua	Fabiana Cantilo
+224601	2	Una Vez Más	Fabiana Cantilo
+224727	3	Viento del Oeste	Fabiana Cantilo
+225218	3	Ya Fue	Fabiana Cantilo
+225220	2	Ya no Creo en tu Amor	Fabiana Cantilo
+225245	4	Yo Vivo en una cuidad	Fabiana Cantilo
+225309	2	You're Gonna Miss Me	The Fabulous Thunderbirds
+225394	3	Zona de Promesas	Fabiana Cantilo
+225598	3	Agua Caliente	Fabian Corrales
+226511	5	Canzone Di Laura	Fabio Concato
+227608	2	Fabulous Friend	The Field Mice
+227669	2	Farsi male	AlmaLibre, Niccolò Fabi, Zibba
+228169	3	Hada Naranja	Fabiana Cantilo
+229479	2	La fábrica	Quique González
+229647	2	Les ballons rouges	Lara Fabian, Serge Lama
+230786	2	Oceans	Dave Faber, Faber Drive
+233084	3	Time Don't Wait	Marty Stuart And His Fabulous Superlatives
+233352	3	Una storia sbagliata	Fabrizio De André
+234169	3	3 Kings	DJ Khaled, Fabolous, Yo Gotti
+235549	3	Cosas que pasan	Fabiana Cantilo, Mariano Lopez
+239965	3	Quando ti stringo forte	Fabrizio Moro
+240334	2	Sangue nelle vene	Fabrizio Moro
+240593	1	Silence - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
+241531	5	The Payoff	Faber Drive
+242195	3	Vuelvete a Ir	Fabian Corrales
+242442	3	When The Lights Go Down - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
+243099	2	All I'm After	Every Nation Music, Isa Fabregas
+244154	4	Choose What You Love Most (Let It Kill You)	Lara Fabian
+245545	9	Gigi	Fabio Concato, Paolo Di Sabatino Trio
+247052	6	Laguna	Fabiancito
+247969	1	My Babe	The Fabulous Thunderbirds
+250292	2	The Fabrizio Palumbo Retaliation	Xiu Xiu
+250712	3	Titti	Fabrizio De André
+251753	2	9 Deep Breaths	Fabian Secon
+251931	2	Album	Technicolor Fabrics
+253424	4	Dimmi cosa pensi di me	Olmo (Fabio De Luigi), Paola Cortellesi
+253888	4	Fabulously Lazy	Franz Ferdinand
+254705	1	Holding on	Divide, Fabvl
+255203	2	Il Existe Un Endroit	Lara Fabian
+256266	2	Mar de Secretos	Eclipse Rock, Fabien Liendo (Kyosko)
+257979	3	Si No Te Tengo	Fabian Corrales
+258576	4	Te Quiero y Te Pienso	Fabian Corrales, Juan José Granados
+259121	5	Tienimi Dentro Te	Fabio Concato
+259299	7	True Love	Shelley Fabares
+259352	4	Twist of the Knife	The Fabulous Thunderbirds
+259361	2	Two Time My Lovin	The Fabulous Thunderbirds
+260351	4	Aanjekumme	Fabi
+262054	6	Duerne Flyver	Bent Fabricius-Bjerre, Daimi
+262344	3	Fabricoh	Archers Of Loaf
+262876	2	Growing Wings	Lara Fabian
+263403	2	I Hear You Knocking	The Fabulous Thunderbirds
+263863	3	Je Suis La - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
+264272	3	Leave Me Alone	Fabvl, Tryhardninja
+265618	4	Pamplona	Fabri Fibra, Thegiornalisti
+266338	5	See You in September	Shelley Fabares
+266537	3	Sleepless Nights (Never Let Her Go)	Faber Drive
+267925	2	Via Paolo Fabbri 43	Francesco Guccini
+269779	2	Chico Fabuloso	Zahara
+274333	1	Rock This Place	The Fabulous Thunderbirds
+276318	2	Week 73: The End of Fables	Max García Conover
+276639	3	You	Fabio Canu
+278516	1	Een Meisje Voor Altijd	Danny Fabry
+280055	4	Il ritmo della sala prove	Elio e le Storie Tese, Fabio Treves
+285374	4	Believe In Me - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
+286032	2	Cowboys - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
+286261	2	Desde El Norte Hasta El Sur	Fabian Gallardo
+286276	4	Di Aratro e Di Arena	Niccolò Fabi
+288715	3	Lucky Ones	Faber Drive
+288971	3	Mirror Star	Fabulous Poodles
+290431	5	Sigaretten	Faberyayo, Stippenlift
+290501	2	Skyward - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
+291144	6	The Fabulous Baker Boy	Eraserheads
+292519	4	A Fabulosa Jornada de Stuart Rigby	Cueio Limão
+293409	2	Cantorcito De Contramano	León Gieco, Los Fabulosos Cadillacs
+294323	2	Fable of the Urban Fox	Arab Strap
+295944	2	La fabrique - Public	Francis Cabrel
+296559	2	Meteoritos	Fabiana Cantilo
+297482	5	Primavera - Vocal	Daniele Benati, Fabio Di Bari, Gianni Fantoni
+299051	3	This Friendly World	Fabian
+299454	3	Vete	Fabian Corrales
+301979	3	Fable of a Failed Race	Hawkwind
+303637	2	La vela	Andy Heermans, Fabiana Cantilo
+303905	7	Loca Tuca de Dios	Eduardo Bergallo, Fabiana Cantilo
+304081	2	Mago en Prosa	Fabiana Cantilo
+304329	3	Modi di fare	Federico Fabi
+304950	5	Papillon	Lara Fabian
+305128	4	Pray The Power Down	Apostle Paul Martin, Marty Stuart And His Fabulous Superlatives
+307260	3	We Will Meet Again - Uit Liefde Voor Muziek	2 Fabiola, Loredana, Pat Krimson
+307776	6	A Fable with No Moral	Quasi
+308252	3	Bares río arriba	Fabiana Cantilo
+308848	1	Con La Misma Indiferencia	Fabian Corrales
+308868	2	Cookie Trip	Fabiana Cantilo
+310760	5	J’ai douze ans	Lara Fabian
+311718	5	Modelos Fabricados	Shaila
+315998	7	Conquered	Lara Fabian
+316217	2	Destino Marcado	Fabiana Cantilo
+316619	4	Fabio & Liberace	Paul Thorn
+318683	2	Micrón de Segundo	Fabiana Cantilo
+318755	2	Modern Fables	Julia Deans
+318869	2	My World	Fabiana Cantilo
+318879	3	Nada Malo	Fabiana Cantilo
+319001	2	No Me Hallo Sin Ti	Fabian Corrales, Juan José Granados
+319898	3	Senza Capelli	Niccolò Fabi
+320399	3	` T Is Weer Voorbij Die Vuile Winter	Stafke Fabri
+320840	3	There's A Rainbow At The End Of Every Storm	Marty Stuart And His Fabulous Superlatives
+321914	4	Acuarela	Gabriel Sivak, Maurizio Fabrizio, Ophélie Gaillard
+323208	3	Enloquecerte	Eduardo Bergallo, Fabiana Cantilo
+323975	5	Hyperwinkelcentrum	Faberyayo, Stippenlift
+325039	5	Make Me Happy	Herman's Hermits, Shelley Fabares
+327267	3	Tongue Tied	Faber Drive
+330470	3	Indian Fables	Guided By Voices
+330554	2	Jailhouse	Marty Stuart And His Fabulous Superlatives
+331840	5	Patrick Sway	Faberyayo, Stippenlift
+332919	4	The Fabulist	Nathan Johnson
+334331	3	Baby Love	Eduardo Bergallo, Fabiana Cantilo
+334985	2	Coramare	Fabrizio Bosso, Francesco Di Bella, Setak
+335044	4	Cuidado	Fabiana Cantilo
+335646	4	Fabio	APICE
+336261	5	Het is stil in Amsterdam (Arr. Bram Faber)	Nieuw Amsterdams Klarinet Kwartet, Ramses Shaffy, Remco Menting
+337151	4	La arena del amor	Eduardo Bergallo, Fabiana Cantilo
+338128	3	Nunca Digas Nunca	Fabiana Cantilo
+338920	5	Sex and Love	Faber Drive
+340155	2	Unbreakable	Lara Fabian
+340224	3	Vento D'Estate	Max Gazzè, Niccolò Fabi
+340576	5	Wish	Fabiosa, Guilherme Held, José Aurélio
+340768	2	Your Apocalypse Was Fab	Emily Wells
+341159	3	Ángulo Recto	Fabiana Cantilo
+343308	6	Heaven	Marty Stuart And His Fabulous Superlatives
+345283	5	No Quiero Ser Tu Amiga	Fabiana Cantilo
+347451	3	Time Bomb	Faber Drive
+348303	2	You'll Make It	Faber Drive
+349830	2	De una vez	Fabiana Cantilo
+350113	8	E Fu La Notte	Fabrizio De André
+350525	5	Fool in Love	Fabianossa
+351597	7	Il est Lune	Lara Fabian
+352861	3	Moviestar	Danny Fabry
+355228	3	Tijd Wist Alles Uit	Faberyayo, Stippenlift
+356660	2	Any Port in a Storm	Fabulous Poodles
+356913	3	Bendita Marca	Fabiana Cantilo
+357018	3	Blijf Je Bij Mij?	Danny Fabry
+357403	2	Choque de Brujos	Fabiana Cantilo
+357607	4	Crazy Baby	Kid Ramos, Los Fabulocos
+357807	10	Deux "Ils" Deux "Elles"	Lara Fabian
+359649	2	Irish Blessing	Bob Fabing, S.J.
+360204	2	Licks Off Of Records	Fabulous Furniture, Martin Mull
+360348	2	Long Walk to Heaven	Marty Stuart And His Fabulous Superlatives
+361189	5	Nuvole Barocche	Fabrizio De André
+363889	6	Where's It Gonna Get Me?	Shelley Fabares
+365633	3	De Telefoon Huilt Mee	Danny Fabry, Silvy Melodie
+365949	4	Duende	Fabiana Cantilo
+366714	2	Half as Good	The Young Fables
+367024	4	House Carpenter	Faun Fables
+367603	2	Je mens	Fabrice Mauss
+369193	4	Palisades Park	Shelley Fabares
+369351	2	Pour la durée des temps	Fabienne Pons
+371725	5	Wie Weet	Danny Fabry
+372345	2	Alles Gaat Over	Danny Fabry
+372845	2	Blue Christmas (In a Fab Four Style)	The Fab Four
+373418	3	Daddy's Girl	The Young Fables
+374089	3	Fable	Ryan Spendlove
+374142	4	Federico & Marcello	Corrado Terzi, Daniele Benati, Fabio Di Bari
+375646	2	Just A Little Smile	Danny Fabry
+375708	3	Keeping Me Alive	The Young Fables
+375916	2	Le chat	Fabrice Mauss
+375920	3	Le dernier train	Fabrice Mauss
+377065	1	One Night Stand	The Fabulous Thunderbirds
+377609	2	Rips In The Fabric	Vic Chesnutt
+378529	3	Target Practice	Fable Cry, Sky White
+378785	7	The Loco-Motion	Shelley Fabares
+379004	4	They Don't Make 'em Like You	The Young Fables
+380620	3	Au paradis	Fabrice Mauss
+380887	3	Bij Jou Voel Ik Me Nooit Alleen	Danny Fabry
+383147	1	Hound Dog Man	Fabian
+383724	2	It Keeps Right on A-Hurting	Shelley Fabares
+384037	5	L'eau des roses	Fabrice Mauss
+384363	2	Live Old	Faun Fables
+384594	3	Mademoiselle	Fabrice Mauss
+385494	4	Palabras Del Alma	Claudia Puyó, Fabian Gallardo
+386625	5	Soyons beaux	Fabrice Mauss
+387664	3	Tú Mi Loquita	Fabian Corrales
+388254	4	Winter Wonderland (In a Fab Four Style)	The Fab Four

@@ -1,72 +1,73 @@
-4278	5	Entre la Playa Ella y Yo	Big Yamo, Vato 18k
-28826	4	Sol, vind och vatten	Ted Gärdestad
-38541	1	Vat 'n Bietjie	Riaan Benadé
-54429	1	Vill, Vakker & Våt	CC Cowboys
-63354	2	Tango	Vatra
-85815	3	Vater unser	DMMK, Timo Langner
-85816	3	Vatten	Robert Broberg
-91138	5	Som vatten	kent
-97577	4	Socker Och Vatten	Laleh
-119699	2	Tremolo	Vatra
-119889	3	Vatten	Laleh
-127522	3	Vatra	Senidah
-127523	4	Vattenlilja	Laleh
-147058	2	Guete Vater	ICF Bern Worship
-152020	2	Vater unser im Himmel	Glaubenszentrum Family Worship, Simon Wilhelm
-176997	5	Vater	Mine
-194770	2	Vater Staat	Band ohne Anspruch
-199117	3	Ich will nicht werden wie mein Vater	David Nádvornik, Peter Plate, Ulf Leo Sommer
-203660	3	Vaters Nachtlied	Reinhard Mey
-212588	1	Vater im Himmel	Juri Friesen, Outbreakband, Samuel Harfst
-220192	4	Suden vatsa	Jarkko Martikainen
-221227	4	Unser Vater	Christoph Zehendner
-235602	2	Ne pitaj me	Vatreni poljubac
-236750	2	Saturn	Vatra
-238433	2	Vater und Sohn	Julian Reim, Matthias Reim
-241840	3	Guter Vater	Feiert Jesus!, Michael Janz
-242859	1	Jis Din Tum	Garima Yadav, Soham Naik, Vatsal Seth
-246850	2	vater	Gundermann & Seilschaft
-246851	4	Vaterlands Bru	Trond Granlund
-256125	4	Allein vor deinem Haus oder dein Vater der Boxer	Die Toten Hosen
-259390	2	Jantar	Vatra
-259518	4	Kaldt vatn	Odd Nordstoga
-268386	5	Mein Vater und ich	Haudegen
-271304	3	Vatten, sol och ängar	Olle Ljungström
-278957	2	Unser Vater	ICF Worship, Luca Aprile
-283755	1	Mein Vater wird gesucht	Zupfgeigenhansel
-286647	2	Vaterland	Nordwind
-286648	1	Vaterland	ROME
-301333	2	Vater, ich danke dir	Albert Frey
-323420	5	Hop in the Vat	Sycamore Smith
-323828	3	Igle	Vatra
-325961	1	Sekvoje	Vatra
-327284	2	Vater segne uns	Albert Frey
-329710	3	Eskim	Vatra
-335673	2	Alkohol	Vatra
-339341	7	Lieb Vaterland	Udo Jürgens
-341691	2	Sunce	Vatra
-346862	3	John Travolta	Vatra
-350635	2	Vaterland	Funny Van Dannen
-353030	5	Dva Akrobata	Vatra
-353792	2	Hande Vat	Douvoordag
-354037	1	Holdings & VAT	Nicolas Ker
-354859	3	Knark eller vatten	Babian
-355152	4	Limunova Kora	Vatra
-356450	3	Privatni Pakao	Vatra
-358442	4	Vojska Od Terakote	Vatra
-361929	3	Hladan	Vatra
-362839	2	Kraj Predstave	Vatra
-364461	7	Privremeno Nedostupan	Vatra
-365514	3	Svjetla i sirene	Vatra
-366496	3	Vaterland	Silly
-366498	6	Vedro	Vatra
-368645	2	Daleko Je Raj	Vatra
-369565	1	Franska vattnet	Robert Broberg
-369728	4	Glupost	Vatra
-370855	6	Java	Vatra
-371191	3	Lak Za Nokte	Vatra
-371941	6	Mornarska Majica - Akustik	Vatra
-372484	4	Oot Sie Ollu Vatsatauis?	Sig
-372553	2	Pablito el Grande	Juan Vattuone, Roberto Segret
-374820	4	Und Als Mein Vater Die Mutter Nahm	Roy Black
-374901	2	Vatis Argumente	Franz Josef Degenhardt
+4638	5	Entre la Playa Ella y Yo	Big Yamo, Vato 18k
+30653	4	Sol, vind och vatten	Ted Gärdestad
+40834	1	Vat 'n Bietjie	Riaan Benadé
+57679	1	Vill, Vakker & Våt	CC Cowboys
+67070	2	Tango	Vatra
+92497	3	Vater unser	DMMK, Timo Langner
+92498	3	Vatten	Robert Broberg
+98325	5	Som vatten	kent
+104958	4	Socker Och Vatten	Laleh
+128460	2	Tremolo	Vatra
+128658	3	Vatten	Laleh
+134563	4	P2 vatican Blues Last Saturday Night	George Harrison
+136899	3	Vatra	Senidah
+136900	4	Vattenlilja	Laleh
+157149	2	Guete Vater	ICF Bern Worship
+162527	2	Vater unser im Himmel	Glaubenszentrum Family Worship, Simon Wilhelm
+188245	5	Vater	Mine
+206584	2	Vater Staat	Band ohne Anspruch
+210990	3	Ich will nicht werden wie mein Vater	David Nádvornik, Peter Plate, Ulf Leo Sommer
+215559	3	Vaters Nachtlied	Reinhard Mey
+224696	1	Vater im Himmel	Juri Friesen, Outbreakband, Samuel Harfst
+232344	4	Suden vatsa	Jarkko Martikainen
+233384	4	Unser Vater	Christoph Zehendner
+248074	2	Ne pitaj me	Vatreni poljubac
+249281	2	Saturn	Vatra
+251003	2	Vater und Sohn	Julian Reim, Matthias Reim
+254447	3	Guter Vater	Feiert Jesus!, Michael Janz
+255468	1	Jis Din Tum	Garima Yadav, Soham Naik, Vatsal Seth
+259471	2	vater	Gundermann & Seilschaft
+259472	4	Vaterlands Bru	Trond Granlund
+268902	4	Allein vor deinem Haus oder dein Vater der Boxer	Die Toten Hosen
+272168	2	Jantar	Vatra
+272297	4	Kaldt vatn	Odd Nordstoga
+281168	5	Mein Vater und ich	Haudegen
+284086	3	Vatten, sol och ängar	Olle Ljungström
+291739	2	Unser Vater	ICF Worship, Luca Aprile
+296537	1	Mein Vater wird gesucht	Zupfgeigenhansel
+299429	2	Vaterland	Nordwind
+299430	1	Vaterland	ROME
+314264	2	Vater, ich danke dir	Albert Frey
+336351	5	Hop in the Vat	Sycamore Smith
+336759	3	Igle	Vatra
+338892	1	Sekvoje	Vatra
+340215	2	Vater segne uns	Albert Frey
+342641	3	Eskim	Vatra
+348604	2	Alkohol	Vatra
+352272	7	Lieb Vaterland	Udo Jürgens
+354622	2	Sunce	Vatra
+359793	3	John Travolta	Vatra
+363566	2	Vaterland	Funny Van Dannen
+365961	5	Dva Akrobata	Vatra
+366723	2	Hande Vat	Douvoordag
+366968	1	Holdings & VAT	Nicolas Ker
+367790	3	Knark eller vatten	Babian
+368083	4	Limunova Kora	Vatra
+369381	3	Privatni Pakao	Vatra
+371373	4	Vojska Od Terakote	Vatra
+374860	3	Hladan	Vatra
+375770	2	Kraj Predstave	Vatra
+377392	7	Privremeno Nedostupan	Vatra
+378445	3	Svjetla i sirene	Vatra
+379427	3	Vaterland	Silly
+379429	6	Vedro	Vatra
+381576	2	Daleko Je Raj	Vatra
+382496	1	Franska vattnet	Robert Broberg
+382659	4	Glupost	Vatra
+383786	6	Java	Vatra
+384122	3	Lak Za Nokte	Vatra
+384872	6	Mornarska Majica - Akustik	Vatra
+385415	4	Oot Sie Ollu Vatsatauis?	Sig
+385484	2	Pablito el Grande	Juan Vattuone, Roberto Segret
+387751	4	Und Als Mein Vater Die Mutter Nahm	Roy Black
+387832	2	Vatis Argumente	Franz Josef Degenhardt

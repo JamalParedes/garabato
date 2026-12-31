@@ -1,915 +1,1208 @@
 384	5	Can't Help Falling in Love	Elvis Presley
 838	2	Burning Love	Elvis Presley
 1340	2	Suspicious Minds	Elvis Presley
-2086	3	Jailhouse Rock	Elvis Presley
-3754	4	Hound Dog	Elvis Presley
-5742	3	Hit Sale	Roméo Elvis, Therapie TAXI
-5782	2	In the Ghetto	Elvis Presley
-7011	3	(You're The) Devil in Disguise	Elvis Presley
-7298	6	Fooled Around And Fell In Love	Elvin Bishop
-8095	3	Blue Christmas	Elvis Presley
-8850	3	The Wonder of You	Elvis Presley
-8878	4	Tout oublier	Angèle, Roméo Elvis
-9577	5	Love Me	Elvis Presley
-9783	3	Return to Sender	Elvis Presley
-10060	4	Viva Las Vegas	Elvis Presley
-11323	4	Where Are You?	Avivian, Elvis Drew
-13117	2	Elvira	The Oak Ridge Boys
-13364	5	If I Can Dream	Elvis Presley
-13812	4	Pump It Up	Elvis Costello & The Attractions
-16592	4	Here Comes Santa Claus (Right Down Santa Claus Lane)	Elvis Presley
-17838	2	All Shook Up	Elvis Presley
-18668	3	It's Now or Never	Elvis Presley
-18779	3	(Let Me Be Your) Teddy Bear	Elvis Presley
-18850	4	Luna Llena	Elvis Crespo
-19385	3	Such a Night	Elvis Presley
-19450	2	That's All Right	Elvis Presley
-20306	3	Fever	Elvis Presley
-20892	2	(Marie's The Name) His Latest Flame	Elvis Presley
-21194	5	POW	Elvana Gjata
-21207	1	Promised Land	Elvis Presley
-21690	3	Unchained Melody	Elvis Presley
-22163	8	Bridge Over Troubled Water	Elvis Presley
-22276	1	County Roads	Elvie Shane
-22711	6	Hurt	Elvis Presley
-22735	4	I Got Lucky	Elvis Presley
-23723	3	Suspicion	Elvis Presley
-23809	4	The Girl of My Best Friend	Elvis Presley
-23970	4	Velvet Elvis	Kacey Musgraves
-25118	3	I'll Never Fall In Love Again	Elvis Presley
-25624	4	My Boy	Elvis Presley
-26124	2	Soleil	Roméo Elvis
-26425	3	Tutti Frutti	Elvis Presley
-28290	2	Mike	Elvana Gjata, John Shahu, Ledri Vula
-30980	5	Marguerita	Elvis Presley
-31665	2	Spanish Eyes	Elvis Presley
-32631	3	Blue Moon	Elvis Presley
-34575	3	Rubberneckin'	Elvis Presley
-35213	6	Veronica	Elvis Costello
-37242	3	Malade	Roméo Elvis
-37518	3	O Little Town of Bethlehem	Elvis Presley
-38241	3	Tavolina e mërzisë	Elvana Gjata
-39579	3	Drôle de question	Le Motel, Roméo Elvis
-41352	7	Santa Claus Is Back In Town	Elvis Presley
-41663	4	Sweet Caroline	Elvis Presley
-42355	2	A Cloak Of Elvenkind	Marcy Playground
-42495	4	An American Trilogy	Elvis Presley
-43582	2	Good Year For The Roses	Elvis Costello & The Attractions
-43641	4	Hard Headed Woman	Elvis Presley
-43671	3	Heartbreak Hotel	Elvis Presley
-43882	6	I Want You, I Need You, I Love You	Elvis Presley
-44488	2	Morning Elvis	Florence + The Machine
-44510	2	My Boy	Elvie Shane
-46674	2	Blue Moon Revisited (Song For Elvis)	Cowboy Junkies
-47156	3	Don't Fly Away	Elvis Presley, PNAU
-47576	2	Good Rockin' Tonight	Elvis Presley
-48503	2	Me vs. Maradona vs. Elvis	Brand New
-51805	5	Guitar Man	Elvis Presley
-52381	2	Kiss Me Quick	Elvis Presley
-53232	2	Pledging My Love	Elvis Presley
-53576	6	Separate Ways	Elvis Presley
-54628	6	Wooden Heart	Elvis Presley
-54815	3	A Mess of Blues	Elvis Presley
-55734	2	Doin' the Best I Can	Elvis Presley
-55883	3	Elvis Song	Maisie Peters
-57437	1	Never Been To Spain	Elvis Presley
-58039	5	Rock-A-Hula Baby	Elvis Presley
-58744	3	(There'll Be) Peace In the Valley (For Me)	Elvis Presley
-59680	2	Baby, Let's Play House	Elvis Presley
-60197	3	Cotton Candy Skies	Elvia, Eyedress
-60579	4	Elvis is in the Freezer	Ratboys
-61106	5	Hey Jude	Elvis Presley
-61280	7	I'll Remember You	Elvis Presley
-61768	3	Let It Be Me	Elvis Presley, Royal Philharmonic Orchestra
-62068	2	Memphis Tennessee	Elvis Presley
-62175	2	Morrison, Dylan Og Elvis	Poul Krebs
-62847	4	Rip It Up	Elvis Presley
-63010	5	Shipbuilding	Elvis Costello & The Attractions
-63682	5	Treat Me Nice	Elvis Presley
-63955	3	Where Could I Go But to the Lord	Elvis Presley
-63962	2	Where No One Stands Alone	Elvis Presley, Lisa Marie Presley
-64603	3	Beyond Belief	Elvis Costello & The Attractions
-65601	8	Fool	Elvis Presley
-65973	2	Help Me Make It Through the Night	Elvis Presley, The Imperials Quartet
-66144	5	I Got A Feelin' In My Body	Elvis Presley, Stuart Price
-66378	2	It's A Matter of Time	Elvis Presley
-66385	2	It's Midnight	Elvis Presley
-66627	2	Lawdy, Miss Clawdy	Elvis Presley
-66915	4	Make The World Go Away	Elvis Presley
-67550	2	Pepsi/Coke Suicide	Elvis Depressedly
-67683	4	Proud Mary	Elvis Presley
-68090	5	Silent Night	Elvis Presley
-68701	2	There Goes My Everything	Elvis Presley, The Imperials Quartet
-69152	5	White Christmas	Elvis Presley
-69653	5	Any Day Now	Elvis Presley
-70631	4	El Baile de Elvis	Las Ligas Menores
-70777	6	Fame and Fortune	Elvis Presley
-70878	7	Follow That Dream	Elvis Presley
-70987	4	Gentle On My Mind	Elvis Presley
-71393	4	I Can't Stand Up For Falling Down	Elvis Costello & The Attractions
-71422	3	I elven finnes alt	Christine Hals
-71563	5	If Every Day Was Like Christmas	Elvis Presley
-72143	2	Long Tall Sally	Elvis Presley
-73789	2	Sundress	Elvie Shane
-73850	3	Take My Hand, Precious Lord	Elvis Presley
-73957	3	The Beat	Elvis Costello & The Attractions
-74767	3	You Gave Me A Mountain	Elvis Presley
-75218	2	Baby What You Want Me to Do	Elvis Presley
-76050	3	Don't Leave Me Now	Elvis Presley
-76053	3	Don't Let Me Be Misunderstood	Elvis Costello
-76773	3	Hawaiian Wedding Song	Elvis Presley
-77605	5	Less Than Zero	Elvis Costello
-77756	3	Love, Cold Beer, Cheap Smoke	Elvie Shane
-77949	6	Memories	Elvis Presley, Royal Philharmonic Orchestra
-78624	2	Polk Salad Annie	Elvis Presley
-80396	8	You Don't Know Me	Elvis Presley
-80523	3	'68 Comeback Special (Medley)	Elvis Presley
-80958	2	Bébé aime la drogue	Le Motel, Roméo Elvis
-81230	4	Calling Elvis	Dire Straits
-81900	4	Elves At The Mercy Of Man	EA Games Soundtrack
-82314	2	Good Luck Charm	Elvis Presley
-83832	2	My Baby Left Me	Elvis Presley
-85555	8	This House Is Empty Now	Burt Bacharach, Elvis Costello
-85569	4	This Year's Girl	Elvis Costello & The Attractions
-85623	7	Toledo	Burt Bacharach, Elvis Costello
-85957	3	Wear My Ring Around Your Neck	Elvis Presley
-85970	4	Welcome To The Working Week	Elvis Costello
-86188	7	You Don't Have To Say You Love Me	Elvis Presley
-86490	5	Almost Always True	Elvis Presley
-86555	2	And the Grass Won't Pay No Mind	Elvis Presley, Royal Philharmonic Orchestra
-86975	3	Brilliant Mistake	Elvis Costello
-87026	4	By and By	Elvis Presley
-87174	3	Chocolat	Roméo Elvis
-87746	4	Elvenpath	Nightwish
-87899	2	Farther Along	Elvis Presley
-88448	2	His Hand in Mine	Elvis Presley
-89277	4	Lead Me, Guide Me	Elvis Presley
-89544	2	Loving Arms	Elvis Presley
-89805	2	Money Honey	Elvis Presley
-90210	2	One-Sided Love Affair	Elvis Presley
-90594	3	Ready Teddy	Elvis Presley
-90620	3	Rede Om Te Glo	Elvis Blue
-90951	2	She Thinks I Still Care	Elvis Presley
-91402	3	Swing Down Sweet Chariot	Elvis Presley
-91846	2	Toe Ons Jonk Was	Elvis Blue
-91966	7	Twenty Days and Twenty Nights	Elvis Presley
-92229	4	Weird Honey	Elvis Depressedly
-92251	1	What'd I Say	Elvis Presley
-92851	9	Almost Blue	Elvis Costello & The Attractions
-92854	1	Aloha Oe	Elvis Presley
-92961	2	Anything That's Part of You	Elvis Presley
-93123	6	Beach Boy Blues	Elvis Presley
-94527	6	Gently	Elvis Presley, The Jordanaires
-95609	2	La Luz De Mis Ojos	Elvis Martinez
-95717	4	Lenita	Le Motel, Roméo Elvis
-96688	3	Only the Strong Survive	Elvis Presley
-96791	3	Paralyzed	Elvis Presley
-97226	4	Run On	Elvis Presley
-98003	3	That's Someone You Never Forget	Elvis Presley
-98093	5	The Impossible Dream (The Quest)	Elvis Presley
-98453	5	True Love Travels On a Gravel Road	Elvis Presley
-98549	4	Until It's Time For You To Go	Elvis Presley
-98913	2	Without Him	Elvis Presley
-100334	5	Danny Boy	Elvis Presley
-101383	5	Hawaiian Sunset	Elvis Presley
-101682	1	I Got Stung	Elvis Presley
-101763	9	I Miss You	Elvis Presley
-101777	4	I Really Don't Want to Know	Elvis Presley
-101819	2	I Will Run	Elvie Shane
-101855	3	If The Lord Wasn't Walking By My Side	Elvis Presley
-101859	4	If We Never Meet Again	Elvis Presley
-101994	4	It's Easy for You	Elvis Presley
-102082	3	Joshua Fit the Battle	Elvis Presley
-102574	5	Long Black Limousine	Elvis Presley
-103225	5	No Action	Elvis Costello & The Attractions
-104114	2	Shake, Rattle and Roll	Elvis Presley
-104256	2	Slicin' Sand	Elvis Presley
-104286	2	Snowbird	Elvis Presley
-104314	3	Solitaire	Elvis Presley
-104544	3	Stranger In the Crowd	Elvis Presley
-104594	6	Summer Kisses, Winter Tears	Elvis Presley
-105484	3	Waiting For The End Of The World	Elvis Costello
-105562	6	We Can Make the Morning	Elvis Presley
-106290	4	Any Way You Want Me (That's How I Will Be)	Elvis Presley
-106691	1	Blue Eyes Crying In the Rain	Elvis Presley
-107674	1	Elvis Presley Blues	Gillian Welch
-107965	3	For Ol' Times Sake	Elvis Presley
-108496	5	High Fidelity	Elvis Costello & The Attractions
-108811	4	I Remember Elvis Presley	Danny Mirror
-108825	7	I Still Have That Other Girl	Burt Bacharach, Elvis Costello
-109048	2	Island of Love	Elvis Presley
-109712	4	Love Me, Love The Life I Lead	Elvis Presley
-109825	3	Mama Liked the Roses	Elvis Presley
-109988	4	Miracle Man	Elvis Costello
-110610	5	Parano	-M-, Roméo Elvis
-111329	4	Shoppin' Around	Elvis Presley
-111495	5	Something	Elvis Presley
-111497	6	Something Blue	Elvis Presley
-111582	2	Spore	Elvis Blue
-111600	3	Starting Today	Elvis Presley, Royal Philharmonic Orchestra
-111622	2	Steamroller Blues	Elvis Presley
-111765	8	Sylvia	Elvis Presley
-112312	3	Tomorrow Is a Long Time	Elvis Presley
-112352	4	Travelin' Shoes	Elvin Bishop
-112429	5	Turn Off The Light	Elvira, Mistress of theDark, Kim Petras
-112678	4	Watch Your Step	Elvis Costello & The Attractions
-112826	2	Where Do I Go from Here	Elvis Presley
-112868	3	Who Can Be Loved In This World?	Elvis Depressedly
-113188	7	A Little Bit of Green	Elvis Presley
-113438	2	Angel Cum Clean	Elvis Depressedly
-114643	4	Dirty Elvis	Upchurch
-114841	4	Edge of Reality	Elvis Presley, Tame Impala
-115165	5	First in Line	Elvis Presley
-115207	3	Fools Rush In (Where Angels Fear to Tread)	Elvis Presley
-115576	3	He'll Have to Go	Elvis Presley
-115750	3	Home Is Where the Heart Is	Elvis Presley
-116089	1	If That Isn't Love	Elvis Presley
-116235	3	It Is No Secret (What God Can Do)	Elvis Presley
-116481	4	Known Only to Him	Elvis Presley
-116752	4	Little Darlin'	Elvis Presley
-116892	4	Love Me Tonight	Elvis Presley
-117695	3	One Night	Elvis Presley
-117979	2	Power of My Love	Elvis Presley, Jack White
-118057	3	Put Your Hand In the Hand	Elvis Presley
-118103	3	Rags to Riches	Elvis Presley
-118318	3	Runaway	Elvis Presley
-118556	3	She Wears My Ring	Elvis Presley
-119382	6	The Next Step Is Love	Elvis Presley
-120269	2	Words	Elvis Presley
-120337	3	Yesterday	Elvis Presley
-120557	4	A Thing Called Love	Elvis Presley
-120732	10	Almost In Love	Elvis Presley
-121323	2	Buon compleanno, Elvis!	Ligabue
-121590	4	Clubland	Elvis Costello & The Attractions
-123047	5	He Knows Just What I Need	Elvis Presley
-123341	2	I Beg of You	Elvis Presley
-123427	4	I'll Never Let You Go (Little Darlin')	Elvis Presley
-123451	6	I'm Gonna Walk Dem Golden Stairs	Elvis Presley
-123598	2	If You Love Me (Let Me Know)	Elvis Presley
-123647	4	In My Way	Elvis Presley
-123761	2	Ito Eats	Elvis Presley
-123762	3	Ito Ito Bonito	Elvis Crespo
-124562	2	Mansion over the Hilltop	Elvis Presley
-125135	2	(Now and Then There's) A Fool Such as I	Elvis Presley
-125201	5	Old Shep	Elvis Presley
-125737	2	Reconsider Baby	Elvis Presley
-126906	2	The Fool	Elvis Presley
-127004	5	The Other Side of Summer	Elvis Costello
-127292	7	Tomorrow Never Comes	Elvis Presley
-127737	3	What a Wonderful Life	Elvis Presley
-127832	5	Wherefore Art Thou, Elvis?	The Gaslight Anthem
-128084	4	(You're so Square) Baby I Don't Care	Elvis Presley
-129697	4	Didja' Ever	Elvis Presley
-129996	3	El Secreto Es Adorarle	Elvin Perez
-130770	5	He Is My Everything	Elvis Presley
-131233	5	I Need Somebody to Lean On	Elvis Presley
-131519	2	It's Still Here	Elvis Presley
-131628	2	Judy	Elvis Presley
-132339	1	Make Me Know It	Elvis Presley
-132368	2	Mandul	Elvy Sukaesih, Rhoma Irama
-132450	2	Meer As Genoeg	Elvis Blue
-132532	2	Miles	Elvie Shane
-134141	2	Silver Bells	Elvis Presley
-134568	2	Sundays In The South	Elvie Shane
-134646	2	Take Good Care of Her	Elvis Presley
-134772	2	(That's What You Get) For Lovin' Me	Elvis Presley
-135078	5	There Is No God But God	Elvis Presley
-135927	3	Xheloz	Elvana Gjata
-136236	7	Accidents Will Happen	Elvis Costello & The Attractions
-136513	4	Anyplace Is Paradise	Elvis Presley
-137281	4	Charro!	Elvis Presley
-137823	5	Do the Clam	Elvis Presley
-137827	6	Do You Know Who I Am	Elvis Presley
-137847	9	Don't Ask Me Why	Elvis Presley
-138001	4	Earth Angel	Elvis Presley
-138092	2	Elvis and Andy	Confederate Railroad
-138093	4	Elvis' Flaming Star	Pond
-138094	3	Elvis//Frag. "Love Me Tender & Inspector Closeau"	Kapanga
-138314	5	Fimbulwinter	Erdling, Julie Elven
-138404	2	For the Heart	Elvis Presley
-138448	5	Frankfort Special	Elvis Presley
-138603	3	Give Me the Right	Elvis Presley
-139204	4	I Believe in the Man in the Sky	Elvis Presley
-139220	2	I Can't Stop Loving You	Elvis Presley
-139585	3	Indoor Fireworks	Elvis Costello
-141009	4	New Amsterdam	Elvis Costello & The Attractions
-141042	3	Night Rider	Elvis Presley
-141276	1	On Elvis Presley's Birthday	Elliott Murphy
-141427	3	Padre	Elvis Presley
-141603	2	Please Don't Stop Loving Me	Elvis Presley
-141741	5	Put the Blame on Me	Elvis Presley
-142191	3	Seeing Is Believing	Elvis Presley
-142437	2	So Glad You're Mine	Elvis Presley
-143208	2	The Thrill is Gone	Anton Forsberg, Ellen Andersson, Erik Elvkull
-144288	3	You'll Think of Me	Elvis Presley
-144871	4	Ask Me	Elvis Presley
-145138	5	Big Boss Man	Elvis Presley
-146797	4	From a Jack to a King	Elvis Presley
-146815	3	Funny How Time Slips Away	Elvis Presley
-147552	5	I, John	Elvis Presley
-147591	3	I'll Take You Home Again Kathleen	Elvis Presley
-147693	3	I've Got a Thing About You Baby	Elvis Presley
-147721	3	I Will Be True	Elvis Presley
-147775	2	If I Were You	Elvis Presley
-148482	3	Let Yourself Go	Elvis Presley
-148561	5	Lip Service	Elvis Costello & The Attractions
-148588	4	Little Triggers	Elvis Costello & The Attractions
-148838	4	Malam Terakhir	Elvy Sukaesih, Rhoma Irama
-148995	4	Mexico	Elvis Presley
-149212	3	My Kinda Trouble	Elvie Shane
-149285	2	Never Again	Elvis Presley
-149732	10	Painted From Memory	Burt Bacharach, Elvis Costello
-151024	4	(Such An) Easy Question	Elvis Presley
-151629	5	They Remind Me Too Much of You	Elvis Presley
-151650	3	This Is Hell	Elvis Costello
-151781	5	Tonight Is So Right for Love	Elvis Presley
-152260	4	What's She Really Like	Elvis Presley
-152281	4	When I'm Over You	Elvis Presley
-152428	1	Witchcraft	Elvis Presley
-152443	3	Without Love (There Is Nothing)	Elvis Presley
-152530	2	You Asked Me To	Elvis Presley
-152531	3	You Belong To Me	Elvis Costello & The Attractions
-153388	4	Big Boots	Elvis Presley
-153415	6	Bitter They Are, Harder They Fall	Elvis Presley
-154630	2	Elvis	Annie Eve
-155144	3	God's Comic	Elvis Costello
-155700	2	I Don't Care If the Sun Don't Shine	Elvis Presley
-155842	2	I'm Yours	Elvis Presley
-155865	2	I Slipped, I Stumbled, I Fell	Elvis Presley
-156141	2	It's a Sin	Elvis Presley
-156171	3	It's Your Baby, You Rock It	Elvis Presley
-156405	5	Kunadhe	Elvana Gjata
-156687	2	Like a Baby	Elvis Presley
-156732	7	Little Egypt	Elvis Presley
-156914	4	Lover Doll - Undubbed	Elvis Presley
-157407	3	Mystery Dance	Elvis Costello
-157489	3	New Orleans	Elvis Presley
-158025	3	Pieces of My Life	Elvis Presley
-158602	4	Saved	Elvis Presley
-158934	3	Sneaky Feelings	Elvis Costello
-159561	3	The Girl Next Door Went A'Walking	Elvis Presley
-159608	7	The Long Honeymoon	Elvis Costello & The Attractions
-159691	5	The Sound of Your Cry	Elvis Presley
-159797	5	This Is Our Dance	Elvis Presley
-160537	2	Why Me Lord	Elvis Presley
-160790	1	Your Love's Been a Long Time Coming	Elvis Presley
-161560	3	Big Tears	Elvis Costello & The Attractions
-161934	4	Change of Habit	Elvis Presley
-162110	3	Con Elvira Es Otra Cosa	Adrián Otero, Pappo
-163378	3	Guadalajara	Elvis Presley
-163421	3	Hand In Hand	Elvis Costello & The Attractions
-163512	4	Heart of Rome	Elvis Presley
-163849	5	I Can't Wait for You to Die	Elvis Depressedly
-163900	6	I Hope You're Happy Now	Elvis Costello & The Attractions
-164055	1	I Washed My Hands In Muddy Water	Elvis Presley
-164128	2	If You Talk in Your Sleep	Elvis Presley
-164220	3	Inherit the Wind	Elvis Presley
-164359	2	Jesus and Elvis	Kenny Chesney
-164436	3	Just Tell Her Jim Said Hello	Elvis Presley
-164829	2	Little Cabin On the Hill	Elvis Presley
-164856	3	Living In Paradise	Elvis Costello & The Attractions
-164892	1	Lonely Man	Elvis Presley
-165220	3	Medley of Elvis Hits	Waylon Jennings
-165327	4	Miracle of the Rosary	Elvis Presley
-165391	2	Mos u ngut	Elvana Gjata
-165424	4	Mr. Songman	Elvis Presley
-165600	5	New Lace Sleeves	Elvis Costello & The Attractions
-165654	4	No Dancing	Elvis Costello
-166014	2	Pantun Cinta	Elvy Sukaesih, Rhoma Irama
-166154	3	Playing for Keeps	Elvis Presley
-167143	3	Spring Fever	Elvis Presley
-167254	2	Stranger In My Own Home Town	Elvis Presley
-167907	4	This Is the Story	Elvis Presley
-168015	8	Today, Tomorrow and Forever	Elvis Presley
-168082	3	Tramp the Dirt Down	Elvis Costello
-168651	3	Where Did They Go, Lord	Elvis Presley
-168950	2	Your Cheatin' Heart	Elvis Presley
-169077	4	A Dog's Life	Elvis Presley
-169365	2	American Without Tears	Elvis Costello
-169475	3	Anyone	Elvis Presley
-170256	3	Cinta Abadi	Elvy Sukaesih, Rhoma Irama
-170366	1	Complicated Shadows	Elvis Costello & The Attractions
-170667	1	Die Hemel	Elvis Blue
-171023	3	Elveda Meyhaneci	Kenan Doğulu
-171024	6	Elvis Impersonator: Blackpool Pier	Manic Street Preachers
-171413	2	Forget Me Never	Elvis Presley
-171596	6	Girl of Mine	Elvis Presley
-172302	3	I Don't Wanna Be Tied	Elvis Presley, The Jordanaires
-172311	3	I Feel so Bad	Elvis Presley
-172372	9	I'll Never Know	Elvis Presley
-172404	5	I'm Not Angry	Elvis Costello
-172531	3	If I'm a Fool (For Loving You)	Elvis Presley
-172626	3	In Your Arms	Elvis Presley
-172837	2	Just A Little Talk With Jesus	Carl Perkins, Elvis Presley, Jerry Lee Lewis
-174163	3	Night Rally	Elvis Costello & The Attractions
-174932	1	Raised On Rock	Elvis Presley
-176129	3	Tell Me Why	Elvis Presley
-176225	4	The Bullfighter Was a Lady	Elvis Presley
-176275	4	The First Time Ever I Saw Your Face	Elvis Presley
-176705	3	Tomorrow Night	Elvis Presley
-176867	2	U.S. Male	Elvis Presley
-177596	1	You're a Heartbreaker	Elvis Presley
-177650	3	Your Time Hasn't Come Yet, Baby	Elvis Presley
-178193	4	Are You Sincere	Elvis Presley
-178387	5	Because of Love	Elvis Presley
-179590	2	Doncha' Think It's Time	Elvis Presley
-179951	2	Faded Love	Elvis Presley
-180512	4	Green Shirt	Elvis Costello & The Attractions
-180832	3	Holly Leaves and Christmas Trees	Elvis Presley
-181026	3	I Feel That I've Known You Forever	Elvis Presley
-181181	5	I Think I'm Gonna Like It Here	Elvis Presley
-181218	2	I Was Born About Ten Thousand Years Ago	Elvis Presley
-181301	4	If You Think I Don't Need You	Elvis Presley
-181478	3	(It's A) Long Lonely Highway	Elvis Presley
-181505	5	It Won't Seem Like Christmas (Without You)	Elvis Presley
-182010	4	Let's Forget About the Stars	Elvis Presley
-182768	3	My Happiness	Elvis Presley
-182882	6	Never Ending	Elvis Presley
-184246	3	Shabby Doll	Elvis Costello & The Attractions
-184891	2	Sympathy for the Devil	Elvie Shane
-184950	3	Talk About the Good Times	Elvis Presley
-185161	3	The Fair's Moving On	Elvis Presley
-185407	6	The Walls Have Ears	Elvis Presley, The Jordanaires
-185593	3	Tokyo Storm Warning	Elvis Costello & The Attractions
-185715	2	Turn Your Eyes Upon Jesus / Nearer My God To Thee	Elvis Presley
-185909	3	Vino, Dinero Y Amor	Elvis Presley
-186304	3	Wild In the Country	Elvis Presley
-186378	6	Wonderful World	Elvis Presley
-186693	8	A Boy Like Me, A Girl Like You	Elvis Presley
-186765	6	A Whistling Tune	Elvis Presley
-186769	4	A World of Our Own	Elvis Presley
-187556	2	Blue Elvis	Yucky Duster
-187776	2	Can't Even Do Wrong Right	Elvin Bishop
-188738	3	El Toro	Elvis Presley
-189053	3	Finders Keepers, Losers Weepers	Elvis Presley
-189161	8	Fountain of Love	Elvis Presley
-189319	2	Girls Talk	Elvis Costello & The Attractions
-189410	2	Gonna Get Back Home Somehow	Elvis Presley
-190042	5	I'll Never Stand In Your Way	Elvis Presley
-190074	5	I'm Falling in Love Tonight	Elvis Presley
-190087	2	I'm Not the Marrying Kind	Elvis Presley
-190616	2	Just Call Me Lonesome	Elvis Presley
-191620	3	Mooi	Elvis Blue
-191689	1	My Babe	Elvis Presley
-191724	2	My Mississippi	Elvie Shane
-191869	6	Night Life	Elvis Presley
-192045	3	O Come, All Ye Faithful	Elvis Presley
-192343	2	Pay It Back	Elvis Costello
-193134	2	Shampoo	Elvis Perkins In Dearland
-193326	3	Slowly but Surely	Elvis Presley
-193566	4	Stealing Babies (Featuring Elvin Jones)	Our Lady Peace
-193670	5	Sulky Girl	Elvis Costello
-193730	4	Susan When She Tried	Elvis Presley
-193906	4	Tender Feeling	Elvis Presley
-194133	3	The Love Machine	Elvis Presley, The Jordanaires
-194321	6	(There's) No Room to Rhumba in a Sports Car	Elvis Presley
-194918	3	Wastes of Time	Elvis Depressedly
-195051	3	What Now, What Next, Where To	Elvis Presley
-195836	4	All This Useless Beauty	Elvis Costello & The Attractions
-196906	5	Cindy, Cindy	Elvis Presley
-197566	1	Drums of the Islands	Elvis Presley
-197694	2	Elvis	Drake White
-197985	2	Five Sleepy Heads	Elvis Presley
-198075	7	Frankie and Johnny	Elvis Presley
-198104	4	From A Whisper To A Scream	Elvis Costello & The Attractions
-198344	1	Got My Mojo Working / Keep Your Hands Off of It	Elvis Presley
-198849	4	I Can See Elvis	The Waterboys
-198955	4	I'll Be There	Elvis Presley
-199493	3	Juke Joint Jump	Elvin Bishop
-199509	4	Just a Little Bit	Elvis Presley
-199516	4	Just for Old Time Sake	Elvis Presley
-199596	3	Kicker Of Elves	Guided By Voices
-199950	5	Life	Elvis Presley
-200022	2	Little Palaces	Elvis Costello
-200399	5	Medley: Nothingville / Big Boss Man / Guitar Man / Little Egypt / Trouble/Guitar Man	Elvis Presley
-200473	2	Mickey Yr a Fuck Up	Elvis Depressedly
-200516	7	Mine	Elvis Presley
-200683	5	My Wish Came True	Elvis Presley
-201188	3	Our Little Angel	Elvis Costello
-201267	5	Paradise, Hawaiian Style	Elvis Presley
-201645	3	Relax	Elvis Presley
-201886	1	Santa Lucia	Elvis Presley
-201993	5	Senior Service	Elvis Costello & The Attractions
-202919	4	The Girl I Never Loved	Elvis Presley
-202959	2	The Imposter	Elvis Costello & The Attractions
-203114	6	The Sweetest Punch	Burt Bacharach, Elvis Costello
-203221	2	This Is My Heaven	Elvis Presley
-203488	3	Tu Presencia	Elvin Perez
-204550	3	Adam and Evil	Elvis Presley
-204668	2	All the Night Without Love	Elvis Perkins
-205294	6	Blue Chair	Elvis Costello & The Attractions
-205311	1	Bodil	Elvis Depressedly
-205712	4	Clambake	Elvis Presley
-205939	6	Cross My Heart and Hope to Die	Elvis Presley
-206438	2	Earth Boy	Elvis Presley, The Jordanaires
-206533	3	Elvis Went To Hollywood	Counting Crows
-207114	3	Goin' Home	Elvis Presley
-207301	4	Happy Ending	Elvis Presley
-207309	5	Harbor Lights	Elvis Presley
-207640	4	Human Hands	Elvis Costello & The Attractions
-208128	2	It Ain't No Big Thing (But It's Growing)	Elvis Presley
-208485	2	La Foto Se Me Borró - Bachata	Elvis Crespo, Ryan Milo
-209515	1	My Little Friend	Elvis Presley
-209902	2	Okay	Elvis Depressedly
-210143	4	Party Girl	Elvis Costello & The Attractions
-210643	2	Rock My Soul	Elvin Bishop
-210875	5	Secondary Modern	Elvis Costello & The Attractions
-210948	4	Shake a Hand	Elvis Presley
-211173	3	So Close, Yet So Far	Elvis Presley
-211291	2	Song of the Shrimp	Elvis Presley
-211353	2	Speedway	Elvis Presley
-211400	4	Stay Away	Elvis Presley
-211441	3	Stop, Look and Listen	Elvis Presley
-211566	5	Suppose	Elvis Presley
-211581	2	Sweet Angeline	Elvis Presley
-211727	2	Tennessee Waltz	Elvis Presley
-211932	4	The Loved Ones	Elvis Costello & The Attractions
-212145	3	This Is Living	Elvis Presley
-212546	3	Unwanted Number	Elvis Costello & The Imposters
-212754	2	We'll Be Together	Elvis Presley, The Amigos
-212807	2	Western Union	Elvis Presley
-213157	3	You Gotta Stop	Elvis Presley, The Jordanaires
-213208	7	You Shouldn’t Look At Me That Way	Elvis Costello
-213284	1	10 Little Elves	Super Simple Songs
-213350	8	A House That Has Everything	Elvis Presley
-213788	2	Ash Wednesday	Elvis Perkins
-214058	3	Big Boys	Elvis Costello & The Attractions
-214486	4	Cheer For The Elves	Gwen Stefani
-215027	5	Do Not Disturb	Elvis Presley
-215234	2	Easy Come, Easy Go	Elvis Presley
-215444	3	Everything it Takes	Elvis Costello, Loretta Lynn
-215953	2	Goon Squad	Elvis Costello & The Attractions
-216422	2	How Would You Like to Be	Elvis Presley
-216578	4	I'll Be Back	Elvis Presley
-216833	4	If You Don't Come Back	Elvis Presley
-217517	2	Let Him Dangle	Elvis Costello
-217534	8	Let's Be Friends	Elvis Presley
-217714	3	Long Tall Sally / Whole Lotta Shakin' Goin' On / Your Mama Don't Dance / Flip Flop and Fly / Jailhouse Rock / Hound Dog	Elvis Presley
-218186	3	Monkey To Man	Elvis Costello & The Imposters
-218566	1	Nothin’ Lasts Forever	Elvie Shane
-219779	4	Sing You Children	Elvis Presley
-220110	3	Steppin' out of Line	Elvis Presley
-220269	2	Sweet Dreams	Elvis Costello & The Attractions
-220814	7	There's a Brand New Day on the Horizon	Elvis Presley
-221042	4	Town Cryer	Elvis Costello & The Attractions
-221160	2	Two Little Hitlers	Elvis Costello & The Attractions
-221315	3	Visiting Angels	Elvis Depressedly
-221558	5	Wheels On My Heels	Elvis Presley
-221601	4	Where Do You Come From	Elvis Presley, The Jordanaires
-221742	6	Woman Without Love	Elvis Presley
-221883	4	You Little Fool	Elvis Costello & The Attractions
-221904	2	You're the Boss	Ann-Margret, Elvis Presley
-222257	2	All I Needed Was the Rain	Elvis Presley
-222394	4	...And In Every Home	Elvis Costello & The Attractions
-223308	3	Come What May	Elvis Presley, The Jordanaires
-223515	4	Datin'	Elvis Presley
-224002	2	Elva (It's Alright)	Unwritten Law
-224343	2	Fort Lauderdale Chamber of Commerce	Elvis Presley
-224751	5	Hard Luck	Elvis Presley
-224774	2	Have a Happy	Elvis Presley
-224907	5	Hey Little Girl	Elvis Presley
-225204	2	I Just Can't Make It By Myself	Carl Perkins, Elvis Presley, Jerry Lee Lewis
-225242	2	I'll Wear It Proudly	Elvis Costello
-225848	5	Kid About It	Elvis Costello & The Attractions
-227165	4	Not Here to Pray	Elvis Jackson
-227319	3	On The Jericho Road	Carl Perkins, Elvis Presley, Jerry Lee Lewis
-227331	6	Once Is Enough	Elvis Presley
-227796	7	Radio Elvis	Juanes
-228112	5	Sand Castles	Elvis Presley
-228707	5	Stay Away, Joe	Elvis Presley
-228791	1	Strict Time	Elvis Costello & The Attractions
-228930	3	Take Me to the Fair	Elvis Presley
-229490	2	Three Corn Patches	Elvis Presley
-229785	3	Uncomplicated	Elvis Costello & The Attractions
-230077	3	We're Coming In Loaded	Elvis Presley
-230263	3	Who Are You? (Who Am I?)	Elvis Presley
-230361	5	Wolf Call	Elvis Presley
-230500	3	You'll Be Gone	Elvis Presley
-230501	4	You'll Never Be A Man	Elvis Costello & The Attractions
-230656	3	A Bible in a Bath of Bleach	Elvis Depressedly
-230673	3	A Hundred Years from Now	Elvis Presley
-231258	3	Beach Shack	Elvis Presley
-231456	3	Blowin' In the Wind	Elvis Presley
-231469	3	Blue River	Elvis Presley
-231640	4	Busy Bodies	Elvis Costello & The Attractions
-232081	2	Crazier With You	Elvis Depressedly
-232198	1	Daughter of a Cop	Elvis Depressedly
-232206	4	Days	Elvis Costello
-232585	3	Echoes of Love	Elvis Presley
-232678	5	Elvis Porn	Lemon Demon
-233498	2	Heartbreaks & Headaches	Elvie Shane
-233632	2	Holo Pleasures (California Dreamin')	Elvis Depressedly
-233867	2	I'll Take Love	Elvis Presley
-233925	4	I'm Your Toy	Elvis Costello & The Attractions
-233932	5	I Ran Down Every Dream	Elvis Costello, Tommy McLain
-234551	3	Kuda Lumping	Elvy Sukaesih
-234947	3	Long Legged Girl	Elvis Presley
-235588	2	Nakamura	Elvis Depressedly
-235900	3	On a Snowy Christmas Night	Elvis Presley
-235955	2	One Night Of Sin	Elvis Presley
-236393	6	Queenie Wahine's Papaya	Elvis Presley
-236412	4	Radio Sweetheart - Outtake	Elvis Costello
-236859	2	Shaking Hands With Elvis	Allison Ponthier
-237038	3	Sleep Of The Just	Elvis Costello
-237263	3	St. Stephen's Day Murders	Elvis Costello, The Chieftains
-237623	4	Thanks to the Rolling Sea	Elvis Presley
-237727	5	The Element Within Her	Elvis Costello & The Attractions
-237970	6	The Twelfth of Never (Rehearsal)	Elvis Presley
-237983	4	The Wanderer	Elvenking
-238027	4	There's Gold In the Mountains	Elvis Presley
-238052	1	Thinning Out	Elvis Depressedly
-238106	4	Through Wolf's Eyes	Elvenking
-238600	3	We, Animals	Elvenking
-238714	5	When I Was Cruel No. 2	Elvis Costello
-238795	8	Who Needs Money?	Elvis Presley
-239852	10	Beginner's Luck	Elvis Presley
-240347	2	Chemistry Class	Elvis Costello & The Attractions
-240432	3	Clowntime Is Over	Elvis Costello & The Attractions
-240517	5	Confidence	Elvis Presley
-240608	4	Crimes Of Paris	Elvis Costello & The Attractions
-241040	1	Ease	Elvis Depressedly
-241132	2	Elvis & Dolly	Roxeanne Hazes
-241717	3	Golden Coins	Elvis Presley
-242370	6	I Love Only One Girl	Elvis Presley
-242447	3	I Shall Not Be Moved	Carl Perkins, Elvis Presley, Jerry Lee Lewis
-242463	3	I Throw My Toys Around	Elvis Costello, No Doubt, Tom Lord-Alge
-243011	4	Kissin' Cousins (No. 2)	Elvis Presley
-243344	3	Little Savage	Elvis Costello & The Attractions
-243543	1	Lover's Walk	Elvis Costello & The Attractions
-243808	1	Mickey's Dead	Elvis Depressedly
-243910	5	Moods For Moderns	Elvis Costello & The Attractions
-243911	1	Moon Woman II	Elvis Perkins
-243932	3	Motel Matches	Elvis Costello & The Attractions
-244117	2	Never Say Yes	Elvis Presley
-244402	6	One Boy, Two Little Girls	Elvis Presley
-244644	3	Pidgin English	Elvis Costello & The Attractions
-244695	8	Poisoned Rose	Elvis Costello
-245153	5	Satellite	Elvis Costello
-245193	3	Scratch My Back	Elvis Presley
-245472	2	Smokey Mountain Boy	Elvis Presley
-245476	4	Smorgasbord	Elvis Presley
-245689	2	Startin' Tonight	Elvis Presley
-245736	3	Stop Where You Are	Elvis Presley
-245763	3	Street 45	Elvis Jackson
-245826	2	Sunday's Best	Elvis Costello & The Attractions
-245985	3	Temptation	Elvis Costello & The Attractions
-246001	2	Tercapai	Elvy Sukaesih, Rhoma Irama
-246154	3	The First Noel	Elvis Presley
-246403	3	There Ain't Nothing Like a Song	Elvis Presley
-246473	5	Thou Shall Not Murder	Elvis Depressedly
-247443	2	Yoga Is as Yoga Does	Elvis Presley, The Jordanaires
-248007	5	Animal Instinct	Elvis Presley
-248226	4	Beaten To The Punch	Elvis Costello & The Attractions
-248781	5	City by Night	Elvis Presley
-248904	2	Cop Poet	Elvis Depressedly
-249230	1	Disillusion's Reel	Elvenking
-249505	2	Elvis Has Just Left The Building	Frank Zappa
-250552	3	House of Sand	Elvis Presley
-250559	3	How Can You Lose What You Never Had	Elvis Presley
-250743	4	I'll Be Home On Christmas Day	Elvis Presley
-250858	7	I Want to Vanish	Elvis Costello & The Attractions
-251122	4	It's Only Me	Elvis Perkins
-251141	3	Jack Of All Parades	Elvis Costello
-251157	2	Jane, Don't You Know Me?	Elvis Depressedly
-251365	3	Kinder Murder	Elvis Costello
-252454	3	Next Time Round	Elvis Costello & The Attractions
-253102	3	Pretty Words	Elvis Costello & The Attractions
-254065	2	Still Crazy 'Bout Elvis	Patricia Vonne, The BossHoss
-254093	2	Stranger In The House - Outtake	Elvis Costello
-254251	2	Talking In The Dark	Elvis Costello & The Attractions
-254476	4	The Invisible Man	Elvis Costello & The Attractions
-255411	3	What Every Woman Lives For	Elvis Presley
-255884	3	45	Elvis Costello
-256081	7	All Grown Up	Elvis Costello
-256171	5	America The Beautiful	Elvis Presley
-256458	2	Barefoot Ballad	Elvis Presley
-256566	4	Better Than Cocaine	Red Elvises
-256579	6	Beyond The Reef	Elvis Presley
-256590	4	Big Sister's Clothes	Elvis Costello & The Attractions
-256792	2	Brown To Blue	Elvis Costello & The Attractions
-256981	3	Charm School	Elvis Costello & The Attractions
-256993	5	Chesay	Elvis Presley
-257040	3	Cinta Rahasia	Elvy Sukaesih
-257108	5	Come Along	Elvis Presley
-257558	2	Dominick	Elvis Presley
-257742	2	El Cuerpo Me Pide	Elvis Crespo, Víctor Manuelle
-257799	4	Elvis & Me	Dance Hall Crashers
-258240	2	Ghost Riders In the Sky - MGM Rehearsal 2	Elvis Presley
-258282	2	Glitter Gulch	Elvis Costello
-258300	4	Go East, Young Man	Elvis Presley
-258500	4	Harem Holiday	Elvis Presley
-258534	5	He's Your Uncle Not Your Dad	Elvis Presley
-258799	6	Human Touch	Elvis Costello & The Attractions
-260103	6	Love Went Mad	Elvis Costello & The Attractions
-260532	3	My Desert Serenade	Elvis Presley
-260874	3	Oh Happy Day - Rehearsal	Elvis Presley
-261067	2	Pads, Paws and Claws	Elvis Costello
-261242	3	Pony St.	Elvis Costello
-261548	2	Rock 'N'Roll	Elvis Depressedly
-261837	5	Shake That Tambourine	Elvis Presley
-261905	3	Shout It Out	Elvis Presley
-261991	2	Sittin' And Thinkin'	Elvis Costello & The Attractions
-262071	2	Softly And Tenderly	Carl Perkins, Elvis Presley, Jerry Lee Lewis
-262335	1	Success	Elvis Costello & The Attractions
-262350	5	Suit Of Lights	Elvis Costello
-263037	5	TKO (Boxing Day)	Elvis Costello & The Attractions
-263272	6	Under Lime	Elvis Costello & The Imposters
-263785	2	With ELVIS	AOA
-264328	4	An Evening Prayer	Elvis Presley
-264380	2	Any King's Shilling	Elvis Costello
-264829	4	Bringing It Back	Elvis Presley
-265517	4	Different Finger	Elvis Costello & The Attractions
-265750	1	Eisenhower Blues	Elvis Costello
-265769	2	El fantasma de Elvis	Loquillo Y Los Trogloditas
-265808	6	Elvis	The Smith Street Band
-265809	5	Elvis Presley Boulevard	Billy Joel
-265911	5	Everybody Come Aboard	Elvis Presley
-266076	3	Fish 'N' Chip Paper	Elvis Costello & The Attractions
-266799	3	Honey Are You Straight Or Are You Blind	Elvis Costello & The Attractions
-266918	1	I Bought a Gun	Elvis Depressedly
-267051	3	I'm A Roustabout	Elvis Presley, The Jordanaires
-267055	2	I'm Beginning to Forget You	Elvis Presley
-267452	3	It Won't Be Long	Elvis Presley
-267792	3	Lady Madonna (Informal Recording)	Elvis Presley
-268214	4	Luxembourg	Elvis Costello & The Attractions
-268527	3	Mona Lisa	Elvis Presley
-268570	3	Mouth Almighty	Elvis Costello & The Attractions
-269192	4	Party Till the Cows Come Home	Elvin Bishop Group
-269255	4	Petunia, the Gardener's Daughter	Elvis Presley
-269334	5	Poor Napoleon	Elvis Costello & The Attractions
-269955	5	Shot With His Own Gun	Elvis Costello & The Attractions
-270601	2	The Big Light	Elvis Costello
-270779	4	The Other End of the Telescope	Elvis Costello & The Attractions
-271415	3	Warm Wolves (Milking Mary)	Elvis Depressedly
-271425	2	Wat Zou Elvis Doen	Guus Meeuwis
-271617	5	White Knuckles	Elvis Costello & The Attractions
-271694	6	Wisdom of the Ages	Elvis Presley
-271896	6	You Tripped at Every Step	Elvis Costello
-272222	3	All the Rage	Elvis Costello
-272865	4	Burnt Sugar Is So Bitter	Elvis Costello & The Imposters
-273119	3	Clown Strike	Elvis Costello
-273121	3	Coal-Train Robberies	Elvis Costello
-273191	3	Como Yo	Elvis Crespo
-273806	3	Elvis Fué Un Vampiro	Los Prisioneros
-273809	1	Emile's Vietnam in the Sky	Elvis Perkins
-274610	2	Hey	Elvis Perkins In Dearland
-274749	3	How to Be Dumb	Elvis Costello
-275243	3	It Wouldn't Be the Same Without You	Elvis Presley
-275571	4	Last Boat Leaving	Elvis Costello
-275827	5	Look Out, Broadway	Elvis Presley
-276047	5	May Day!	Elvis Perkins
-276654	3	Okay Okay I'm Wrong I'm Sorry	Ourselves the Elves
-276976	4	Plantation Rock	Elvis Presley, The Jordanaires
-277720	2	Skywards	Elvenking
-278113	7	Suspect My Tears	Elvis Costello & The Imposters
-278335	5	The Comedians	Elvis Costello & The Attractions
-279613	4	You Stole My Bell	Elvis Costello
-280752	1	Cinta Yang Pudar	Elvy Sukaesih
-280869	3	Couldn't Call It Unexpected No. 4	Elvis Costello
-280987	4	Dark Moon	Elvis Presley
-281224	2	Doomsday	Elvis Perkins In Dearland
-281398	2	Elvis	Prima Vera
-281399	2	Elvis is Dead	Peter and the Test Tube Babies
-281526	2	Exhaustion Prevails	Elvis Depressedly
-281690	3	Force Field	Ourselves the Elves
-281741	3	Froggy Went A Courtin' (Informal Rehearsal)	Elvis Presley
-282466	1	I Don't Want To Go Home	Elvis Costello
-282493	5	I Hear A Melody	Elvis Costello
-282512	7	I Let The Sun Go Down	Elvis Costello & The Imposters
-282562	2	I'm Left, You're Right, She's Gone	Elvis Presley
-284643	3	Poor Fractured Atlas	Elvis Costello & The Attractions
-284706	3	Prison Line (So Lovely)	Elvis Depressedly
-285563	4	Spooky Girlfriend	Elvis Costello
-286287	4	This Time / I Can't Stop Loving You	Elvis Presley
-286536	4	Twenty Fine Fingers	Elvis Costello, Paul McCartney
-287957	4	Big Break	Elvis Depressedly
-288487	1	Cottonfields - Rehearsal	Elvis Presley
-288800	2	Don't Forbid Me	Carl Perkins, Elvis Presley, Jerry Lee Lewis
-289679	5	Harpies Bizarre	Elvis Costello
-289820	1	Hey Elvis	Billy Ray Cyrus, Bryan Adams, Glenn Hughes
-289921	6	Hoover Factory	Elvis Costello
-290585	2	Just About Glad	Elvis Costello
-290996	2	Little Atoms	Elvis Costello & The Attractions
-291260	3	Mannen I Elva	Me and the Julios
-291340	3	Medley: Blue Moon/Young Love/Oh, Happy Day - First Rehearsal	Elvis Presley
-291413	2	Min Kille Liknar Inte Elvis	Eva Eastwood, The Major Keys
-292101	5	Peace In Our Time	Elvis Costello & The Attractions
-292483	3	Rocking Horse Road	Elvis Costello
-292700	1	Send My Fond Regards to Lonelyville	Elvis Perkins In Dearland
-293149	2	Still Too Soon to Know	Elvis Costello
-293669	2	The Scarlet Tide	Elvis Costello & The Imposters
-293757	2	There's A Story In Your Voice	Elvis Costello & The Imposters
-294990	3	Alibi	Elvis Costello
-296490	3	Elverum	Ole Paus
-296655	6	Favourite Hour	Elvis Costello
-296861	9	Georgie and Her Rival	Elvis Costello
-296880	2	Getting Mighty Crowded	Elvis Costello
-297662	3	If You Love Me	Elvis Costello, The Imposters
-297741	5	Inch By Inch	Elvis Costello & The Attractions
-297834	7	Jacksons, Monk and Rowe	Elvis Costello And The Brodsky Quartet
-298474	3	Love Field	Elvis Costello & The Attractions
-300497	5	Sweet Pear	Elvis Costello
-300663	2	The Blackest of My Hearts	Elvenking
-301087	4	Tiny Steps	Elvis Costello & The Attractions
-301525	2	(What's So Funny 'Bout) Peace, Love And Understanding	Elvis Costello & The Imposters
-301748	4	Worthless Thing	Elvis Costello & The Attractions
-302561	6	Bigger Than Elvis	Chicago
-302815	1	Can You Hear My Guitar Rotting?	Elvis Depressedly
-303563	2	Elvira	Rodney Crowell
-303564	2	Elvis	Big Head Todd and The Monsters
-304074	2	Good Friday	Elvis Perkins
-304227	1	Have A Good Time	Elvin Bishop
-304264	1	Hearts of Stone	Elvis Presley
-304550	3	I Heard Your Voice in Dresden	Elvis Perkins In Dearland
-304862	4	Invasion Hit Parade	Elvis Costello
-304897	2	It's a Sad World After All	Elvis Perkins
-305033	6	Just A Memory	Elvis Costello
-306061	3	No Hiding Place	Elvis Costello & The Imposters
-306446	2	Perawan Desa	Elvy Sukaesih, Mansyur S
-306532	3	Poor Man's Gold	Elvis Presley
-306815	4	Running Out Of Angels	Elvis Costello
-307400	3	Sulphur To Sugarcane	Elvis Costello
-307431	2	Surrender To The Rhythm	Elvis Costello, Rusty
-307658	4	The Deportees Club	Elvis Costello & The Attractions
-308107	3	TRIPWIRE	Elvis Costello And The Roots
-309664	3	Chains, Chains, Chains	Elvis Perkins In Dearland
-310044	7	Dishonor The Stars	Elvis Costello & The Imposters
-310166	1	Dust 2 ...	Elvis Costello
-310249	2	Elvis Has Left the Building	Old Dogs
-310250	1	Elvis Imitators	Steve Goodman
-310666	2	God & Elvis	Shane Nicholson
-311091	5	I Do (Zula’s Song)	Elvis Costello
-311447	2	Jam 3 (I Didn't Make It On Playing Guitar)	Elvis Presley
-311902	1	Little Mama	Elvis Presley
-312940	2	Playboy To A Man	Elvis Costello, Paul McCartney
-313703	2	Starting to Come to Me	Elvis Costello & The Attractions
-314443	3	Tweedle Dee	Elvis Presley
-316480	4	Elvis and Marilyn	Jason Gutierrez, Jimmy Angel, Jon Biggs
-316481	2	Elvis Decanter	The Vandals
-316566	2	Everybody Knows This Is Nowhere / Dance Dance Dance - Medley	Elvis Costello, Rusty
-317213	4	Hours Last Stand	Elvis Perkins In Dearland
-317667	4	Joe Porterhouse	Elvis Costello & The Attractions
-318454	1	My Dog	Elvin Bishop
-319254	3	Rompiendo Cadenas	Elvin Perez
-321755	6	Byline	Elvis Costello
-323425	4	Horison	Elvis Blue
-323720	6	I Understand Just How You Feel	Elvis Presley
-324024	8	Jimmie Standing In The Rain	Elvis Costello
-325369	1	Out Of Time	Elvis Costello & The Imposters
-325567	3	Pouring Water on a Drowning Man	Elvis Costello
-326530	10	Taking My Life in Your Hands	Elvis Costello And The Brodsky Quartet
-326673	2	The Crooked Line	Elvis Costello
-327660	3	Withered And Died	Elvis Costello & The Imposters
-327998	4	A Slow Drag With Josephine	Elvis Costello
-328036	2	Ace In The Hole	Elvin Bishop
-328599	2	Blue Christmas	Elvie Shane
-329449	5	Doncha Go 'Way Mad	Debbie Harry, Elvis Costello, The Jazz Passengers
-330376	3	Heathen Town	Elvis Costello & The Attractions
-330420	5	Here, There And Everywhere	Elvis Costello, The Imposters
-330679	3	I Dreamed Of My Old Lover	Elvis Costello
-332637	4	Outdoor Elvis	The Swirling Eddies
-332723	2	Peace On Earth	Elvis Depressedly
-333046	4	Remove This Doubt	Elvis Costello
-333385	3	Seujung Kuku	Elvy Sukaesih
-333656	7	Someone Took The Words Away	Elvis Costello
-333796	2	Stella Hurt	Elvis Costello & The Imposters
-334218	7	The Last Confession Of Vivian Whip	Elvis Costello
-334820	2	Velvet Elvis	Stir
-335068	4	What Is It That I Need That I Don’t Already Have?	Elvis Costello
-335174	4	Who Do You Think You Are?	Elvis Costello And The Brodsky Quartet
-335208	2	Wide River	Elvin Bishop
-337281	6	Elviksen Kuolema	Eppu Normaali
-338471	5	I'm In The Mood Again	Elvis Costello
-340855	3	Red Cotton	Elvis Costello
-343706	5	Anonymous	Elvis Perkins
-343851	3	Baby's Got A Brand New Hairdo	Elvis Costello & The Attractions
-344239	5	Bullets For The New-Born King	Elvis Costello
-345932	2	Hasrat Murni	Elvy Sukaesih
-346423	2	I’m Ahead If I Can Quit While I’m Behind	Elvis Costello, Rusty
-349536	4	Song With Rose	Elvis Costello & The Imposters
-349622	5	Stations Of The Cross	Elvis Costello
-352918	3	Don’t Lose Your Grip On Love	Elvis Costello, Rusty
-352964	3	Dr. Watson, I Presume	Elvis Costello
-353384	3	Five Small Words	Elvis Costello
-353705	3	Goodbye Elvis	Will Tura
-353810	2	Happy Birthday Elvis	Loudon Wainwright III
-353889	2	Heart Shaped Bruise	Elvis Costello & The Imposters
-354803	3	Kauko	Elvis-osasto, Jope Ruonansuu
-357911	3	The Smile of Elvis	JIM LEA
-358696	6	When It Sings	Elvis Costello
-359235	5	A Voice In The Dark	Elvis Costello
-359394	3	All These Strangers	Elvis Costello
-360250	5	Church Underground	Elvis Costello
-360994	4	Elvis Istuu Oikealla	Olavi Uusivirta
-361936	2	Hogus Pogus	Elvis Perkins
-362217	2	I Lost You	Elvis Costello
-362819	1	Kissing In The Dark	Elvin Bishop
-362822	2	Klein Ventje Van Elverdinge	Willem Vermandere
-363463	3	Maureen & Sam	Elvis Costello, Rusty
-363734	1	My Kind	Elvis Perkins
-364109	4	One Bell Ringing	Elvis Costello
-365977	6	The Spell That You Cast	Elvis Costello
-366613	3	Warm House (And An Hour Of Joy)	Elvis Costello, Rusty
-369087	4	E, Da Mi Je	Elvis Stanic, Sandi Cenov
-373453	2	Simon Elvis	Gino
-374115	2	The Butcher's Boy	Elvis Costello
+2142	3	Jailhouse Rock	Elvis Presley
+4114	4	Hound Dog	Elvis Presley
+6159	3	Hit Sale	Roméo Elvis, Therapie TAXI
+6200	2	In the Ghetto	Elvis Presley
+7564	3	(You're The) Devil in Disguise	Elvis Presley
+7851	6	Fooled Around And Fell In Love	Elvin Bishop
+8649	3	Blue Christmas	Elvis Presley
+9420	3	The Wonder of You	Elvis Presley
+9448	4	Tout oublier	Angèle, Roméo Elvis
+10231	5	Love Me	Elvis Presley
+10471	3	Return to Sender	Elvis Presley
+10773	4	Viva Las Vegas	Elvis Presley
+12089	4	Where Are You?	Avivian, Elvis Drew
+13898	2	Elvira	The Oak Ridge Boys
+14153	5	If I Can Dream	Elvis Presley
+14622	4	Pump It Up	Elvis Costello & The Attractions
+17623	4	Here Comes Santa Claus (Right Down Santa Claus Lane)	Elvis Presley
+18946	2	All Shook Up	Elvis Presley
+19825	3	It's Now or Never	Elvis Presley
+19946	3	(Let Me Be Your) Teddy Bear	Elvis Presley
+20021	4	Luna Llena	Elvis Crespo
+20593	3	Such a Night	Elvis Presley
+20662	2	That's All Right	Elvis Presley
+21583	3	Fever	Elvis Presley
+22209	2	(Marie's The Name) His Latest Flame	Elvis Presley
+22528	5	POW	Elvana Gjata
+22542	1	Promised Land	Elvis Presley
+23066	3	Unchained Melody	Elvis Presley
+23582	8	Bridge Over Troubled Water	Elvis Presley
+23709	1	County Roads	Elvie Shane
+24190	6	Hurt	Elvis Presley
+24215	4	I Got Lucky	Elvis Presley
+25293	3	Suspicion	Elvis Presley
+25382	4	The Girl of My Best Friend	Elvis Presley
+25565	4	Velvet Elvis	Kacey Musgraves
+26783	3	I'll Never Fall In Love Again	Elvis Presley
+27307	4	My Boy	Elvis Presley
+27843	2	Soleil	Roméo Elvis
+28166	3	Tutti Frutti	Elvis Presley
+30098	2	Mike	Elvana Gjata, John Shahu, Ledri Vula
+32999	5	Marguerita	Elvis Presley
+33758	2	Spanish Eyes	Elvis Presley
+34790	3	Blue Moon	Elvis Presley
+36738	3	Rubberneckin'	Elvis Presley
+37377	6	Veronica	Elvis Costello
+39485	3	Malade	Roméo Elvis
+39772	3	O Little Town of Bethlehem	Elvis Presley
+40522	3	Tavolina e mërzisë	Elvana Gjata
+41959	3	Drôle de question	Le Motel, Roméo Elvis
+43868	7	Santa Claus Is Back In Town	Elvis Presley
+44192	4	Sweet Caroline	Elvis Presley
+44919	2	A Cloak Of Elvenkind	Marcy Playground
+45084	4	An American Trilogy	Elvis Presley
+46330	2	Good Year For The Roses	Elvis Costello & The Attractions
+46395	4	Hard Headed Woman	Elvis Presley
+46430	3	Heartbreak Hotel	Elvis Presley
+46650	6	I Want You, I Need You, I Love You	Elvis Presley
+47358	2	Morning Elvis	Florence + The Machine
+47384	2	My Boy	Elvie Shane
+49740	2	Blue Moon Revisited (Song For Elvis)	Cowboy Junkies
+50242	3	Don't Fly Away	Elvis Presley, PNAU
+50678	2	Good Rockin' Tonight	Elvis Presley
+51621	2	Me vs. Maradona vs. Elvis	Brand New
+55018	5	Guitar Man	Elvis Presley
+55597	2	Kiss Me Quick	Elvis Presley
+56465	2	Pledging My Love	Elvis Presley
+56813	6	Separate Ways	Elvis Presley
+57880	6	Wooden Heart	Elvis Presley
+58076	3	A Mess of Blues	Elvis Presley
+59058	2	Doin' the Best I Can	Elvis Presley
+59226	3	Elvis Song	Maisie Peters
+60889	1	Never Been To Spain	Elvis Presley
+61534	5	Rock-A-Hula Baby	Elvis Presley
+62274	3	(There'll Be) Peace In the Valley (For Me)	Elvis Presley
+63260	2	Baby, Let's Play House	Elvis Presley
+63797	3	Cotton Candy Skies	Elvia, Eyedress
+64197	4	Elvis is in the Freezer	Ratboys
+64739	5	Hey Jude	Elvis Presley
+64916	7	I'll Remember You	Elvis Presley
+65424	3	Let It Be Me	Elvis Presley, Royal Philharmonic Orchestra
+65738	2	Memphis Tennessee	Elvis Presley
+65848	2	Morrison, Dylan Og Elvis	Poul Krebs
+66547	4	Rip It Up	Elvis Presley
+66717	5	Shipbuilding	Elvis Costello & The Attractions
+67407	5	Treat Me Nice	Elvis Presley
+67695	3	Where Could I Go But to the Lord	Elvis Presley
+67703	2	Where No One Stands Alone	Elvis Presley, Lisa Marie Presley
+68444	3	Beyond Belief	Elvis Costello & The Attractions
+69714	8	Fool	Elvis Presley
+70118	2	Help Me Make It Through the Night	Elvis Presley, The Imperials Quartet
+70300	5	I Got A Feelin' In My Body	Elvis Presley, Stuart Price
+70548	2	It's A Matter of Time	Elvis Presley
+70555	2	It's Midnight	Elvis Presley
+70857	2	Lawdy, Miss Clawdy	Elvis Presley
+71181	4	Make The World Go Away	Elvis Presley
+71971	2	Pepsi/Coke Suicide	Elvis Depressedly
+72132	4	Proud Mary	Elvis Presley
+72639	5	Silent Night	Elvis Presley
+73313	2	There Goes My Everything	Elvis Presley, The Imperials Quartet
+73861	5	White Christmas	Elvis Presley
+74445	5	Any Day Now	Elvis Presley
+75546	4	El Baile de Elvis	Las Ligas Menores
+75723	6	Fame and Fortune	Elvis Presley
+75840	7	Follow That Dream	Elvis Presley
+75956	4	Gentle On My Mind	Elvis Presley
+76385	4	I Can't Stand Up For Falling Down	Elvis Costello & The Attractions
+76417	3	I elven finnes alt	Christine Hals
+76560	5	If Every Day Was Like Christmas	Elvis Presley
+77199	2	Long Tall Sally	Elvis Presley
+79072	2	Sundress	Elvie Shane
+79135	3	Take My Hand, Precious Lord	Elvis Presley
+79257	3	The Beat	Elvis Costello & The Attractions
+80148	3	You Gave Me A Mountain	Elvis Presley
+80696	2	Baby What You Want Me to Do	Elvis Presley
+81741	3	Don't Leave Me Now	Elvis Presley
+81744	3	Don't Let Me Be Misunderstood	Elvis Costello
+82649	3	Hawaiian Wedding Song	Elvis Presley
+83636	5	Less Than Zero	Elvis Costello
+83814	3	Love, Cold Beer, Cheap Smoke	Elvie Shane
+84066	6	Memories	Elvis Presley, Royal Philharmonic Orchestra
+84895	2	Polk Salad Annie	Elvis Presley
+86937	8	You Don't Know Me	Elvis Presley
+87068	3	'68 Comeback Special (Medley)	Elvis Presley
+87516	2	Bébé aime la drogue	Le Motel, Roméo Elvis
+87791	4	Calling Elvis	Dire Straits
+88488	4	Elves At The Mercy Of Man	EA Games Soundtrack
+88914	2	Good Luck Charm	Elvis Presley
+90465	2	My Baby Left Me	Elvis Presley
+92228	8	This House Is Empty Now	Burt Bacharach, Elvis Costello
+92243	4	This Year's Girl	Elvis Costello & The Attractions
+92300	7	Toledo	Burt Bacharach, Elvis Costello
+92641	3	Wear My Ring Around Your Neck	Elvis Presley
+92654	4	Welcome To The Working Week	Elvis Costello
+92878	7	You Don't Have To Say You Love Me	Elvis Presley
+93201	5	Almost Always True	Elvis Presley
+93269	2	And the Grass Won't Pay No Mind	Elvis Presley, Royal Philharmonic Orchestra
+93724	3	Brilliant Mistake	Elvis Costello
+93779	4	By and By	Elvis Presley
+93945	3	Chocolat	Roméo Elvis
+94627	4	Elvenpath	Nightwish
+94810	2	Farther Along	Elvis Presley
+95386	2	His Hand in Mine	Elvis Presley
+96276	4	Lead Me, Guide Me	Elvis Presley
+96556	2	Loving Arms	Elvis Presley
+96850	2	Money Honey	Elvis Presley
+97296	2	One-Sided Love Affair	Elvis Presley
+97737	3	Ready Teddy	Elvis Presley
+97766	3	Rede Om Te Glo	Elvis Blue
+98119	2	She Thinks I Still Care	Elvis Presley
+98603	3	Swing Down Sweet Chariot	Elvis Presley
+99079	2	Toe Ons Jonk Was	Elvis Blue
+99218	7	Twenty Days and Twenty Nights	Elvis Presley
+99505	4	Weird Honey	Elvis Depressedly
+99527	1	What'd I Say	Elvis Presley
+100156	9	Almost Blue	Elvis Costello & The Attractions
+100159	1	Aloha Oe	Elvis Presley
+100269	2	Anything That's Part of You	Elvis Presley
+100437	6	Beach Boy Blues	Elvis Presley
+101871	6	Gently	Elvis Presley, The Jordanaires
+102962	2	La Luz De Mis Ojos	Elvis Martinez
+103074	4	Lenita	Le Motel, Roméo Elvis
+104057	3	Only the Strong Survive	Elvis Presley
+104161	3	Paralyzed	Elvis Presley
+104602	4	Run On	Elvis Presley
+105394	3	That's Someone You Never Forget	Elvis Presley
+105485	5	The Impossible Dream (The Quest)	Elvis Presley
+105847	5	True Love Travels On a Gravel Road	Elvis Presley
+105946	4	Until It's Time For You To Go	Elvis Presley
+106319	2	Without Him	Elvis Presley
+107943	5	Danny Boy	Elvis Presley
+109121	5	Hawaiian Sunset	Elvis Presley
+109447	1	I Got Stung	Elvis Presley
+109532	9	I Miss You	Elvis Presley
+109548	4	I Really Don't Want to Know	Elvis Presley
+109592	2	I Will Run	Elvie Shane
+109633	3	If The Lord Wasn't Walking By My Side	Elvis Presley
+109637	4	If We Never Meet Again	Elvis Presley
+109798	4	It's Easy for You	Elvis Presley
+109908	3	Joshua Fit the Battle	Elvis Presley
+110457	5	Long Black Limousine	Elvis Presley
+111215	5	No Action	Elvis Costello & The Attractions
+112247	2	Shake, Rattle and Roll	Elvis Presley
+112404	2	Slicin' Sand	Elvis Presley
+112438	2	Snowbird	Elvis Presley
+112475	3	Solitaire	Elvis Presley
+112722	3	Stranger In the Crowd	Elvis Presley
+112777	6	Summer Kisses, Winter Tears	Elvis Presley
+113777	3	Waiting For The End Of The World	Elvis Costello
+113857	6	We Can Make the Morning	Elvis Presley
+114631	4	Any Way You Want Me (That's How I Will Be)	Elvis Presley
+115040	1	Blue Eyes Crying In the Rain	Elvis Presley
+116059	1	Elvis Presley Blues	Gillian Welch
+116357	3	For Ol' Times Sake	Elvis Presley
+116893	5	High Fidelity	Elvis Costello & The Attractions
+117210	4	I Remember Elvis Presley	Danny Mirror
+117224	7	I Still Have That Other Girl	Burt Bacharach, Elvis Costello
+117452	2	Island of Love	Elvis Presley
+118128	4	Love Me, Love The Life I Lead	Elvis Presley
+118241	3	Mama Liked the Roses	Elvis Presley
+118410	4	Miracle Man	Elvis Costello
+119041	5	Parano	-M-, Roméo Elvis
+119775	4	Shoppin' Around	Elvis Presley
+119942	5	Something	Elvis Presley
+119944	6	Something Blue	Elvis Presley
+120030	2	Spore	Elvis Blue
+120048	3	Starting Today	Elvis Presley, Royal Philharmonic Orchestra
+120070	2	Steamroller Blues	Elvis Presley
+120215	8	Sylvia	Elvis Presley
+120770	3	Tomorrow Is a Long Time	Elvis Presley
+120811	4	Travelin' Shoes	Elvin Bishop
+120893	5	Turn Off The Light	Elvira, Mistress of theDark, Kim Petras
+121150	4	Watch Your Step	Elvis Costello & The Attractions
+121298	2	Where Do I Go from Here	Elvis Presley
+121340	3	Who Can Be Loved In This World?	Elvis Depressedly
+121670	7	A Little Bit of Green	Elvis Presley
+121926	2	Angel Cum Clean	Elvis Depressedly
+123176	4	Dirty Elvis	Upchurch
+123382	4	Edge of Reality	Elvis Presley, Tame Impala
+123728	5	First in Line	Elvis Presley
+123772	3	Fools Rush In (Where Angels Fear to Tread)	Elvis Presley
+124153	3	He'll Have to Go	Elvis Presley
+124332	3	Home Is Where the Heart Is	Elvis Presley
+124681	1	If That Isn't Love	Elvis Presley
+124839	3	It Is No Secret (What God Can Do)	Elvis Presley
+125095	4	Known Only to Him	Elvis Presley
+125382	4	Little Darlin'	Elvis Presley
+125533	4	Love Me Tonight	Elvis Presley
+126374	3	One Night	Elvis Presley
+126666	2	Power of My Love	Elvis Presley, Jack White
+126745	3	Put Your Hand In the Hand	Elvis Presley
+126797	3	Rags to Riches	Elvis Presley
+127021	3	Runaway	Elvis Presley
+127266	3	She Wears My Ring	Elvis Presley
+128128	6	The Next Step Is Love	Elvis Presley
+129058	2	Words	Elvis Presley
+129129	3	Yesterday	Elvis Presley
+129367	4	A Thing Called Love	Elvis Presley
+129556	10	Almost In Love	Elvis Presley
+130217	2	Buon compleanno, Elvis!	Ligabue
+130504	4	Clubland	Elvis Costello & The Attractions
+132077	5	He Knows Just What I Need	Elvis Presley
+132388	2	I Beg of You	Elvis Presley
+132482	4	I'll Never Let You Go (Little Darlin')	Elvis Presley
+132506	6	I'm Gonna Walk Dem Golden Stairs	Elvis Presley
+132660	2	If You Love Me (Let Me Know)	Elvis Presley
+132719	4	In My Way	Elvis Presley
+132842	2	Ito Eats	Elvis Presley
+132843	3	Ito Ito Bonito	Elvis Crespo
+133710	2	Mansion over the Hilltop	Elvis Presley
+134331	2	(Now and Then There's) A Fool Such as I	Elvis Presley
+134402	5	Old Shep	Elvis Presley
+134982	2	Reconsider Baby	Elvis Presley
+136236	2	The Fool	Elvis Presley
+136349	5	The Other Side of Summer	Elvis Costello
+136656	7	Tomorrow Never Comes	Elvis Presley
+137126	3	What a Wonderful Life	Elvis Presley
+137227	5	Wherefore Art Thou, Elvis?	The Gaslight Anthem
+137499	4	(You're so Square) Baby I Don't Care	Elvis Presley
+139211	4	Didja' Ever	Elvis Presley
+139532	3	El Secreto Es Adorarle	Elvin Perez
+140349	5	He Is My Everything	Elvis Presley
+140828	5	I Need Somebody to Lean On	Elvis Presley
+141131	2	It's Still Here	Elvis Presley
+141247	2	Judy	Elvis Presley
+141991	1	Make Me Know It	Elvis Presley
+142023	2	Mandul	Elvy Sukaesih, Rhoma Irama
+142111	2	Meer As Genoeg	Elvis Blue
+142198	2	Miles	Elvie Shane
+143891	2	Silver Bells	Elvis Presley
+144329	2	Sundays In The South	Elvie Shane
+144408	2	Take Good Care of Her	Elvis Presley
+144544	2	(That's What You Get) For Lovin' Me	Elvis Presley
+144859	5	There Is No God But God	Elvis Presley
+145746	3	Xheloz	Elvana Gjata
+146072	7	Accidents Will Happen	Elvis Costello & The Attractions
+146350	4	Anyplace Is Paradise	Elvis Presley
+147128	4	Charro!	Elvis Presley
+147673	5	Do the Clam	Elvis Presley
+147677	6	Do You Know Who I Am	Elvis Presley
+147697	9	Don't Ask Me Why	Elvis Presley
+147852	4	Earth Angel	Elvis Presley
+147949	2	Elvis and Andy	Confederate Railroad
+147950	4	Elvis' Flaming Star	Pond
+147951	3	Elvis//Frag. "Love Me Tender & Inspector Closeau"	Kapanga
+148173	5	Fimbulwinter	Erdling, Julie Elven
+148264	2	For the Heart	Elvis Presley
+148308	5	Frankfort Special	Elvis Presley
+148463	3	Give Me the Right	Elvis Presley
+149065	4	I Believe in the Man in the Sky	Elvis Presley
+149081	2	I Can't Stop Loving You	Elvis Presley
+149446	3	Indoor Fireworks	Elvis Costello
+150877	4	New Amsterdam	Elvis Costello & The Attractions
+150910	3	Night Rider	Elvis Presley
+151145	1	On Elvis Presley's Birthday	Elliott Murphy
+151297	3	Padre	Elvis Presley
+151477	2	Please Don't Stop Loving Me	Elvis Presley
+151621	5	Put the Blame on Me	Elvis Presley
+152074	3	Seeing Is Believing	Elvis Presley
+152321	2	So Glad You're Mine	Elvis Presley
+153098	2	The Thrill is Gone	Anton Forsberg, Ellen Andersson, Erik Elvkull
+154185	3	You'll Think of Me	Elvis Presley
+154341	3	A Big hunk o Love	Elvis Presley
+154357	3	A Dogs Life	Elvis Presley
+154364	3	A Fool Such As I	Elvis Presley
+154379	3	A Little Less Conversation	Elvis Presley
+154470	1	After Loving You	Elvis Presley
+154502	3	Aint That Loving You Baby	Elvis Presley
+154613	4	Allison	Elvis Presley
+154617	7	Almost	Elvis Presley
+154635	3	Always On My Mind	Elvis Presley
+154643	7	Am I Ready	Elvis Presley
+154652	3	Amen	Elvis Presley
+154689	7	And I Love You So	Elvis Presley
+154691	5	And The Grass Wont Pay no Mind	Elvis Presley
+154700	2	Angel	Elvis Presley
+154744	4	Anyone Could Fall In Love With You	Elvis Presley
+154747	1	Anything Thats Part of You	Elvis Presley
+154754	3	Anyway You Want me	Elvis Presley
+154778	3	Are You Lonesome Tonight	Elvis Presley
+154813	4	Ask Me	Elvis Presley
+154878	2	Baby Lets Play House	Elvis Presley
+155083	3	Beyond The Bend	Elvis Presley
+155092	5	Big Boss Man	Elvis Presley
+155149	3	Black Star	Elvis Presley
+155166	2	Blessed Jesus Hold My Hand	Elvis Presley
+155187	2	Blowing In The Wind	Elvis Presley
+155197	3	Blue Hawaii	Elvis Presley
+155200	2	Blue Moon of Kentucky	Elvis Presley
+155204	6	Blue Suede Shoes	Elvis Presley
+155205	3	Blueberry Hill	Elvis Presley
+155249	2	Bosom of Abraham	Elvis Presley
+155250	2	Bossa Nova Baby	Elvis Presley
+155310	4	Britches	Elvis Presley
+155320	2	Brown Eyed Handsome Man	Elvis Presley
+155349	2	Burnin Love	Elvis Presley
+155484	2	Catchin On Fast	Elvis Presley
+155632	2	Clean Up Your Own Backyard	Elvis Presley
+155654	2	Cmon Everybody	Elvis Presley
+155789	3	Cotton Candy Land	Elvis Presley
+155791	1	Cottonfields	Elvis Presley
+155860	4	Crying In The Chapel	Elvis Presley
+155932	4	Danny	Elvis Presley
+156122	2	Dirty Dirty Feeling	Elvis Presley
+156146	5	Dixieland Rock	Elvis Presley
+156184	2	Dominic	Elvis Presley
+156230	3	Doncha Think Its Time	Elvis Presley
+156238	3	Dont	Elvis Presley
+156239	6	Dont Ask me Why	Elvis Presley
+156240	2	Dont Be Cruel	Elvis Presley
+156243	3	Dont Cry Daddy	Elvis Presley
+156245	4	Dont Leave me Now	Elvis Presley
+156254	5	Double Trouble	Elvis Presley
+156263	1	Down In The Alley	Elvis Presley
+156341	1	Early Morning Rain	Elvis Presley
+156661	2	Fayrtale	Elvis Presley
+156707	3	Find Out Whats Happening	Elvis Presley
+156749	3	Flaming Star	Elvis Presley
+156780	1	Fool Fool Fool	Elvis Presley
+156786	3	Fools Fall In Love	Elvis Presley
+156787	4	Fools Rush In	Elvis Presley
+156793	4	For Old Times Sake	Elvis Presley
+156795	4	For The Good Times	Elvis Presley
+156796	2	For The millionth and Last Time	Elvis Presley
+156797	3	For The millionth and The Last Time	Elvis Presley
+156870	4	From a Jack to a King	Elvis Presley
+156888	3	Fun In Acapulco	Elvis Presley
+156889	3	Funny How Time Slips Away	Elvis Presley
+156962	5	Girl Happy	Elvis Presley
+156965	3	Girl Next Door Went a Walking	Elvis Presley
+156967	3	Girl of My Best Friend	Elvis Presley
+156972	4	Girls Girls Girls	Elvis Presley
+157081	1	Good Time Charlies Got The Blues	Elvis Presley
+157099	4	Got a Lot of Livin To Do	Elvis Presley
+157129	2	Green Green Grass of Home	Elvis Presley
+157225	2	Harbour Lights	Elvis Presley
+157269	2	He Touched me	Elvis Presley
+157329	1	Hell Have To Go	Elvis Presley
+157340	1	Help me	Elvis Presley
+157343	2	Help me Make It throught The Night	Elvis Presley
+157378	5	Hes Your Uncle Not Your Dad	Elvis Presley
+157396	1	Hi Heel Sneakers	Elvis Presley
+157433	2	His Hands In Mine	Elvis Presley
+157434	1	His Latest Flame	Elvis Presley
+157509	6	Hot Dog	Elvis Presley
+157535	3	How Do You Think I Feel	Elvis Presley
+157555	3	How The Web Was Woven	Elvis Presley
+157562	2	Hows The World Treating You	Elvis Presley
+157605	3	I Believe	Elvis Presley
+157630	2	I Cant Stop Loving You	Elvis Presley
+157670	2	I Dont Wanna Be Tied	Elvis Presley
+157674	3	I Dont Want To	Elvis Presley
+157683	3	I Feel That ive Known You Forever	Elvis Presley
+157684	1	I Forgot To Remember To Forget	Elvis Presley
+157700	5	I, John	Elvis Presley
+157701	5	I Just Cant Help Believing	Elvis Presley
+157742	3	I'll Take You Home Again Kathleen	Elvis Presley
+157752	3	I Love You Because	Elvis Presley
+157800	2	I Met Her Today	Elvis Presley
+157809	4	I Need You So	Elvis Presley
+157811	2	I Need Your Love Tonight	Elvis Presley
+157823	3	I Really Dont Want To Know	Elvis Presley
+157843	5	I Swear	Elvis Presley
+157845	6	I Think im Gonna Like It Here	Elvis Presley
+157855	3	I've Got a Thing About You Baby	Elvis Presley
+157868	5	I Want To Be Free	Elvis Presley
+157877	4	I Want You With me	Elvis Presley
+157887	4	I Was The One	Elvis Presley
+157889	1	I Will Be Home Again	Elvis Presley
+157890	3	I Will Be True	Elvis Presley
+157945	2	If I Were You	Elvis Presley
+157947	3	If im a Fool For Loving You	Elvis Presley
+157957	4	If That isnt Love	Elvis Presley
+157959	2	If The Lord wasnt Walking By My Side	Elvis Presley
+157972	4	If You Dont Come Back	Elvis Presley
+157976	2	If You Love me	Elvis Presley
+157980	3	If You Think I Dont Need You	Elvis Presley
+158000	4	Ill Be Back	Elvis Presley
+158001	4	Ill Be Home For Christmas	Elvis Presley
+158002	4	Ill Be Home On Christmas Day	Elvis Presley
+158003	2	Ill Be There	Elvis Presley
+158004	2	Ill Hold You In My Heart Till I Can Hold You In My Arms	Elvis Presley
+158005	2	Ill Never Fall In Love Again	Elvis Presley
+158006	2	Ill Never Let You Go Little Darlin	Elvis Presley
+158007	2	Ill Never Stand In Your Way	Elvis Presley
+158008	5	Ill Remember You	Elvis Presley
+158009	1	Ill Take Love	Elvis Presley
+158010	3	Ill Take You Home Again Kathleen	Elvis Presley
+158015	2	Im Beginning To Forget You	Elvis Presley
+158016	5	Im Comin Home	Elvis Presley
+158017	5	Im Coming Home	Elvis Presley
+158018	2	Im Counting On You	Elvis Presley
+158019	2	Im Falling In Love Tonight	Elvis Presley
+158023	2	Im Gonna Sit Right Down and Cry Over You	Elvis Presley
+158024	5	Im Gonna Walk dem Golden Stairs	Elvis Presley
+158026	4	Im Leavin	Elvis Presley
+158027	1	Im Left Youre Right Shes Gone	Elvis Presley
+158028	4	Im Movin On	Elvis Presley
+158031	2	Im Not The Marrying Kind	Elvis Presley
+158034	5	Im So Lonesome I Could Cry	Elvis Presley
+158037	2	Im Yours	Elvis Presley
+158058	7	In My Fathers House	Elvis Presley
+158065	2	In The Garden	Elvis Presley
+158087	2	Indescribably Blue	Elvis Presley
+158133	3	Is It So Strange	Elvis Presley
+158159	2	It Aint no Big Thing	Elvis Presley
+158160	1	It Aint no Big Thing But Its Growing	Elvis Presley
+158165	5	It Feels So Right	Elvis Presley
+158166	6	It Hurts me	Elvis Presley
+158170	1	It Keeps Right On a Hurtin	Elvis Presley
+158196	2	It Wont Be Long	Elvis Presley
+158197	5	It Wont Seem Like Christmas Without You	Elvis Presley
+158198	3	It wouldnt Be The Same Without You	Elvis Presley
+158199	1	Its a Matter of Time	Elvis Presley
+158200	2	Its Christmas Time Pretty Baby	Elvis Presley
+158201	3	Its Easy For You	Elvis Presley
+158205	3	Its Impossible	Elvis Presley
+158208	2	Its Midnight	Elvis Presley
+158212	3	Its Now or Never	Elvis Presley
+158213	1	Its Only Love	Elvis Presley
+158214	4	Its Over	Elvis Presley
+158215	4	Its Still Here	Elvis Presley
+158217	3	Its Your Baby You Rock It	Elvis Presley
+158218	4	Ive Got Confidence	Elvis Presley
+158219	5	Ive Got To Find My Baby	Elvis Presley
+158220	6	Ive Lost You	Elvis Presley
+158252	1	Jambalaya	Elvis Presley
+158303	1	Johnny B Goode	Elvis Presley
+158315	3	Joshua Fit The Battle of Jericho	Elvis Presley
+158339	3	Just Because	Elvis Presley
+158357	6	Just Pretend	Elvis Presley
+158408	5	Kentucky Rain	Elvis Presley
+158444	4	Kismet	Elvis Presley
+158456	5	Kissin Cousins	Elvis Presley
+158457	4	Kissin Cousins Number 2	Elvis Presley
+158488	3	Ku U I Po	Elvis Presley
+158740	2	Let me	Elvis Presley
+158741	3	Let me Be There	Elvis Presley
+158763	4	Let Us Pray	Elvis Presley
+158768	3	Let Yourself Go	Elvis Presley
+158771	6	Lets Be Friends	Elvis Presley
+158773	4	Lets Forget About The Stars	Elvis Presley
+158857	5	Lip Service	Elvis Costello & The Attractions
+158866	3	Litle Sister	Elvis Presley
+158884	2	Little Sister	Elvis Presley
+158887	4	Little Triggers	Elvis Costello & The Attractions
+158927	6	Lonesome Cowboy	Elvis Presley
+158934	3	Long Legged Girl With The Short Dress On	Elvis Presley
+158936	3	Long Lonely Highway	Elvis Presley
+159000	4	Love Coming Down	Elvis Presley
+159018	5	Love Letters	Elvis Presley
+159023	5	Love me Tender	Elvis Presley
+159052	5	Lover Doll	Elvis Presley
+159063	5	Loving You	Elvis Presley
+159152	4	Malam Terakhir	Elvy Sukaesih, Rhoma Irama
+159162	3	Mama	Elvis Presley
+159185	2	Mansion Just Over The Top	Elvis Presley
+159201	1	Maries The Name His Latest Flame	Elvis Presley
+159213	4	Mary In The Morning	Elvis Presley
+159245	2	Maybellene	Elvis Presley
+159273	2	Mean Woman Blues	Elvis Presley
+159308	4	Merry Christmas Baby	Elvis Presley
+159325	4	Mexico	Elvis Presley
+159382	3	Mirage	Elvis Presley
+159461	2	Moody Blue	Elvis Presley
+159466	2	Moonlight Swim	Elvis Presley
+159529	1	My Babys Gone	Elvis Presley
+159556	3	My Kinda Trouble	Elvie Shane
+159580	1	Mystery Train	Elvis Presley
+159629	6	Nerver Ending	Elvis Presley
+159632	2	Never Again	Elvis Presley
+159723	4	No More	Elvis Presley
+159738	6	No Room To Rumba In a Sports Car	Elvis Presley
+159811	3	Nothingville	Elvis Presley
+159819	3	Now and Then Theres a Fool Such As I	Elvis Presley
+159950	3	One Broken Heart For Sale	Elvis Presley
+159985	3	One Track Heart	Elvis Presley
+159988	2	Only Believe	Elvis Presley
+160102	10	Painted From Memory	Burt Bacharach, Elvis Costello
+160139	3	Party	Elvis Presley
+160158	2	Patch It Up	Elvis Presley
+160212	4	Petunia The gardeners Daughter	Elvis Presley
+160268	5	Please Dont Drag That String Around	Elvis Presley
+160271	1	Please Release me	Elvis Presley
+160280	3	Pocketful of Rainbows	Elvis Presley
+160292	2	Poor Boy	Elvis Presley
+160343	3	Pretty Woman	Elvis Presley
+160413	2	Put Your Hand	Elvis Presley
+160440	6	Queenie wahines Papaya	Elvis Presley
+160507	6	Reach Out To Jesus	Elvis Presley
+160556	2	Release me	Elvis Presley
+160593	2	Riding The Rainbow	Elvis Presley
+160670	6	Roustabout	Elvis Presley
+160767	2	Santa Bring My Baby Back To me	Elvis Presley
+160888	3	Send Some Lovin	Elvis Presley
+160891	2	Sentimental me	Elvis Presley
+160961	4	Shes a Machine	Elvis Presley
+161056	1	Singing Tree	Elvis Presley
+161143	5	So Close Yet So Far From Paradise	Elvis Presley
+161148	1	So High	Elvis Presley
+161184	3	Soldier Boy	Elvis Presley
+161208	4	Somebody Bigger Than You and I	Elvis Presley
+161241	6	Somethings Blue	Elvis Presley
+161286	2	Sound Advice	Elvis Presley
+161329	3	Spinout	Elvis Presley
+161351	2	Stand By me	Elvis Presley
+161391	2	Steadfast Loyal and True	Elvis Presley
+161455	1	Stuck On You	Elvis Presley
+161465	4	(Such An) Easy Question	Elvis Presley
+161525	2	Surrender	Elvis Presley
+161682	2	Teddy Bear	Elvis Presley
+161753	2	Thats All Right	Elvis Presley
+161754	2	Thats Alright Mama	Elvis Presley
+161755	3	Thats Someone You Never Forget	Elvis Presley
+161756	2	Thats What You Get For Lovin me	Elvis Presley
+161757	3	Thats When Your Heartaches Begin	Elvis Presley
+161842	3	The fairs Moving On	Elvis Presley
+161856	2	The Getto	Elvis Presley
+161897	7	The Lady Loves me	Elvis Presley
+161903	5	The Last Farewell	Elvis Presley
+161938	4	The Meanest Girl In Town	Elvis Presley
+162060	3	The Twelfth of Never	Elvis Presley
+162074	6	The Wonderful World of Christmas	Elvis Presley
+162104	2	Theres a Honky Tonk Angel	Elvis Presley
+162105	3	Theres Always me	Elvis Presley
+162113	5	They Remind Me Too Much of You	Elvis Presley
+162128	4	Thinking About You	Elvis Presley
+162136	3	This Is Hell	Elvis Costello
+162170	2	Thrill of Your Love	Elvis Presley
+162199	1	Tiger Man	Elvis Presley
+162274	5	Tonight Is So Right for Love	Elvis Presley
+162282	1	Too Much	Elvis Presley
+162345	2	Trouble	Elvis Presley
+162357	5	True Love	Elvis Presley
+162368	2	Tryin To Get To You	Elvis Presley
+162369	2	Trying To Get To You	Elvis Presley
+162403	4	Turn Your Eyes Upon Jesus	Elvis Presley
+162508	3	Us Male	Elvis Presley
+162669	2	Way Down	Elvis Presley
+162679	2	We Call On Him	Elvis Presley
+162683	3	We Cant Go On Living Like This	Elvis Presley
+162715	4	Wearin That Loved On Look	Elvis Presley
+162726	3	Welcome To My World	Elvis Presley
+162730	2	Well Be Together	Elvis Presley
+162740	1	Were Coming In Loaded	Elvis Presley
+162741	1	Were Gonna Move	Elvis Presley
+162779	4	What Now My Love	Elvis Presley
+162782	4	What's She Really Like	Elvis Presley
+162792	1	Whatd I Say	Elvis Presley
+162795	3	Whats She Really Like	Elvis Presley
+162805	4	When I'm Over You	Elvis Presley
+162811	2	When It Rains It Really Pours	Elvis Presley
+162814	1	When My Blue Moon Turns To Gold Again	Elvis Presley
+162853	2	Where no One Stand Alone	Elvis Presley
+162883	2	Who Am I	Elvis Presley
+162886	3	Who Are You	Elvis Presley
+162905	3	Whole Lotta Shakin Going On	Elvis Presley
+162930	2	Wild ithe Country	Elvis Presley
+162953	3	Winter Wonderland	Elvis Presley
+162965	1	Witchcraft	Elvis Presley
+162980	2	Without Love	Elvis Presley
+162981	3	Without Love (There Is Nothing)	Elvis Presley
+163054	2	Yes You Know me	Elvis Presley
+163077	2	You Asked Me To	Elvis Presley
+163078	3	You Belong To Me	Elvis Costello & The Attractions
+163087	3	You Cant Say no In Acapulco	Elvis Presley
+163093	5	You Dont Have To Say You Love	Elvis Presley
+163094	5	You Dont Have To Say You Love me	Elvis Presley
+163153	2	Youll Be Gone	Elvis Presley
+163154	4	Youll Never Walk Alone	Elvis Presley
+163155	3	Youll Think of me	Elvis Presley
+163157	3	Young and Beautiful	Elvis Presley
+163161	6	Young Dreams	Elvis Presley
+163165	3	Young Love	Elvis Presley
+163180	1	Your Love Been a Long Time Coming	Elvis Presley
+163183	5	Your Loves Been a Long Time Coming	Elvis Presley
+163190	3	Your Time hasnt Come Yet	Elvis Presley
+163195	1	Youre a Heartbreaker	Elvis Presley
+163197	4	Youre So Square Baby I Dont Care	Elvis Presley
+163199	2	Youre The Boss	Elvis Presley
+163200	3	Youre The Devil In Disguise	Elvis Presley
+163201	4	Youve Lost That Lovin Feelin	Elvis Presley
+164006	4	Big Boots	Elvis Presley
+164033	6	Bitter They Are, Harder They Fall	Elvis Presley
+165339	2	Elvis	Annie Eve
+165868	3	God's Comic	Elvis Costello
+166436	2	I Don't Care If the Sun Don't Shine	Elvis Presley
+166578	2	I'm Yours	Elvis Presley
+166601	2	I Slipped, I Stumbled, I Fell	Elvis Presley
+166879	2	It's a Sin	Elvis Presley
+166909	3	It's Your Baby, You Rock It	Elvis Presley
+167149	5	Kunadhe	Elvana Gjata
+167473	2	Like a Baby	Elvis Presley
+167518	7	Little Egypt	Elvis Presley
+167708	4	Lover Doll - Undubbed	Elvis Presley
+168222	3	Mystery Dance	Elvis Costello
+168305	3	New Orleans	Elvis Presley
+168867	3	Pieces of My Life	Elvis Presley
+169475	4	Saved	Elvis Presley
+169817	3	Sneaky Feelings	Elvis Costello
+170458	3	The Girl Next Door Went A'Walking	Elvis Presley
+170505	7	The Long Honeymoon	Elvis Costello & The Attractions
+170588	5	The Sound of Your Cry	Elvis Presley
+170694	5	This Is Our Dance	Elvis Presley
+171463	2	Why Me Lord	Elvis Presley
+171722	1	Your Love's Been a Long Time Coming	Elvis Presley
+172512	3	Big Tears	Elvis Costello & The Attractions
+172890	4	Change of Habit	Elvis Presley
+173069	3	Con Elvira Es Otra Cosa	Adrián Otero, Pappo
+174358	3	Guadalajara	Elvis Presley
+174401	3	Hand In Hand	Elvis Costello & The Attractions
+174494	4	Heart of Rome	Elvis Presley
+174838	5	I Can't Wait for You to Die	Elvis Depressedly
+174895	6	I Hope You're Happy Now	Elvis Costello & The Attractions
+175053	1	I Washed My Hands In Muddy Water	Elvis Presley
+175128	2	If You Talk in Your Sleep	Elvis Presley
+175227	3	Inherit the Wind	Elvis Presley
+175372	2	Jesus and Elvis	Kenny Chesney
+175453	3	Just Tell Her Jim Said Hello	Elvis Presley
+175849	2	Little Cabin On the Hill	Elvis Presley
+175876	3	Living In Paradise	Elvis Costello & The Attractions
+175912	1	Lonely Man	Elvis Presley
+176244	3	Medley of Elvis Hits	Waylon Jennings
+176351	4	Miracle of the Rosary	Elvis Presley
+176416	2	Mos u ngut	Elvana Gjata
+176449	4	Mr. Songman	Elvis Presley
+176627	5	New Lace Sleeves	Elvis Costello & The Attractions
+176683	4	No Dancing	Elvis Costello
+177049	2	Pantun Cinta	Elvy Sukaesih, Rhoma Irama
+177191	3	Playing for Keeps	Elvis Presley
+178190	3	Spring Fever	Elvis Presley
+178305	2	Stranger In My Own Home Town	Elvis Presley
+178963	4	This Is the Story	Elvis Presley
+179075	8	Today, Tomorrow and Forever	Elvis Presley
+179142	3	Tramp the Dirt Down	Elvis Costello
+179715	3	Where Did They Go, Lord	Elvis Presley
+180027	2	Your Cheatin' Heart	Elvis Presley
+180156	4	A Dog's Life	Elvis Presley
+180448	2	American Without Tears	Elvis Costello
+180562	3	Anyone	Elvis Presley
+181363	3	Cinta Abadi	Elvy Sukaesih, Rhoma Irama
+181474	1	Complicated Shadows	Elvis Costello & The Attractions
+181791	1	Die Hemel	Elvis Blue
+182160	3	Elveda Meyhaneci	Kenan Doğulu
+182161	6	Elvis Impersonator: Blackpool Pier	Manic Street Preachers
+182562	2	Forget Me Never	Elvis Presley
+182747	6	Girl of Mine	Elvis Presley
+183460	3	I Don't Wanna Be Tied	Elvis Presley, The Jordanaires
+183469	3	I Feel so Bad	Elvis Presley
+183530	9	I'll Never Know	Elvis Presley
+183562	5	I'm Not Angry	Elvis Costello
+183690	3	If I'm a Fool (For Loving You)	Elvis Presley
+183785	3	In Your Arms	Elvis Presley
+184001	2	Just A Little Talk With Jesus	Carl Perkins, Elvis Presley, Jerry Lee Lewis
+185355	3	Night Rally	Elvis Costello & The Attractions
+186147	1	Raised On Rock	Elvis Presley
+187362	3	Tell Me Why	Elvis Presley
+187458	4	The Bullfighter Was a Lady	Elvis Presley
+187508	4	The First Time Ever I Saw Your Face	Elvis Presley
+187943	3	Tomorrow Night	Elvis Presley
+188110	2	U.S. Male	Elvis Presley
+188850	1	You're a Heartbreaker	Elvis Presley
+188904	3	Your Time Hasn't Come Yet, Baby	Elvis Presley
+189463	4	Are You Sincere	Elvis Presley
+189668	5	Because of Love	Elvis Presley
+190920	2	Doncha' Think It's Time	Elvis Presley
+191304	2	Faded Love	Elvis Presley
+191882	4	Green Shirt	Elvis Costello & The Attractions
+192207	3	Holly Leaves and Christmas Trees	Elvis Presley
+192411	3	I Feel That I've Known You Forever	Elvis Presley
+192569	5	I Think I'm Gonna Like It Here	Elvis Presley
+192608	2	I Was Born About Ten Thousand Years Ago	Elvis Presley
+192692	4	If You Think I Don't Need You	Elvis Presley
+192872	3	(It's A) Long Lonely Highway	Elvis Presley
+192899	5	It Won't Seem Like Christmas (Without You)	Elvis Presley
+193426	4	Let's Forget About the Stars	Elvis Presley
+194208	3	My Happiness	Elvis Presley
+194328	6	Never Ending	Elvis Presley
+195741	3	Shabby Doll	Elvis Costello & The Attractions
+196401	2	Sympathy for the Devil	Elvie Shane
+196461	3	Talk About the Good Times	Elvis Presley
+196680	3	The Fair's Moving On	Elvis Presley
+196938	6	The Walls Have Ears	Elvis Presley, The Jordanaires
+197130	3	Tokyo Storm Warning	Elvis Costello & The Attractions
+197256	2	Turn Your Eyes Upon Jesus / Nearer My God To Thee	Elvis Presley
+197455	3	Vino, Dinero Y Amor	Elvis Presley
+197863	3	Wild In the Country	Elvis Presley
+197941	6	Wonderful World	Elvis Presley
+198262	8	A Boy Like Me, A Girl Like You	Elvis Presley
+198346	6	A Whistling Tune	Elvis Presley
+198350	4	A World of Our Own	Elvis Presley
+199163	2	Blue Elvis	Yucky Duster
+199387	2	Can't Even Do Wrong Right	Elvin Bishop
+200409	3	El Toro	Elvis Presley
+200748	3	Finders Keepers, Losers Weepers	Elvis Presley
+200858	8	Fountain of Love	Elvis Presley
+201018	2	Girls Talk	Elvis Costello & The Attractions
+201109	2	Gonna Get Back Home Somehow	Elvis Presley
+201747	5	I'll Never Stand In Your Way	Elvis Presley
+201779	5	I'm Falling in Love Tonight	Elvis Presley
+201792	2	I'm Not the Marrying Kind	Elvis Presley
+202326	2	Just Call Me Lonesome	Elvis Presley
+203379	3	Mooi	Elvis Blue
+203449	1	My Babe	Elvis Presley
+203484	2	My Mississippi	Elvie Shane
+203631	6	Night Life	Elvis Presley
+203808	3	O Come, All Ye Faithful	Elvis Presley
+204113	2	Pay It Back	Elvis Costello
+204928	2	Shampoo	Elvis Perkins In Dearland
+205125	3	Slowly but Surely	Elvis Presley
+205365	4	Stealing Babies (Featuring Elvin Jones)	Our Lady Peace
+205470	5	Sulky Girl	Elvis Costello
+205530	4	Susan When She Tried	Elvis Presley
+205712	4	Tender Feeling	Elvis Presley
+205939	3	The Love Machine	Elvis Presley, The Jordanaires
+206127	6	(There's) No Room to Rhumba in a Sports Car	Elvis Presley
+206738	3	Wastes of Time	Elvis Depressedly
+206871	3	What Now, What Next, Where To	Elvis Presley
+207678	4	All This Useless Beauty	Elvis Costello & The Attractions
+208757	5	Cindy, Cindy	Elvis Presley
+209429	1	Drums of the Islands	Elvis Presley
+209561	2	Elvis	Drake White
+209856	2	Five Sleepy Heads	Elvis Presley
+209946	7	Frankie and Johnny	Elvis Presley
+209975	4	From A Whisper To A Scream	Elvis Costello & The Attractions
+210215	1	Got My Mojo Working / Keep Your Hands Off of It	Elvis Presley
+210722	4	I Can See Elvis	The Waterboys
+210828	4	I'll Be There	Elvis Presley
+211368	3	Juke Joint Jump	Elvin Bishop
+211384	4	Just a Little Bit	Elvis Presley
+211391	4	Just for Old Time Sake	Elvis Presley
+211471	3	Kicker Of Elves	Guided By Voices
+211828	5	Life	Elvis Presley
+211900	2	Little Palaces	Elvis Costello
+212282	5	Medley: Nothingville / Big Boss Man / Guitar Man / Little Egypt / Trouble/Guitar Man	Elvis Presley
+212358	2	Mickey Yr a Fuck Up	Elvis Depressedly
+212401	7	Mine	Elvis Presley
+212569	5	My Wish Came True	Elvis Presley
+213076	3	Our Little Angel	Elvis Costello
+213156	5	Paradise, Hawaiian Style	Elvis Presley
+213542	3	Relax	Elvis Presley
+213784	1	Santa Lucia	Elvis Presley
+213891	5	Senior Service	Elvis Costello & The Attractions
+214818	4	The Girl I Never Loved	Elvis Presley
+214858	2	The Imposter	Elvis Costello & The Attractions
+215013	6	The Sweetest Punch	Burt Bacharach, Elvis Costello
+215120	2	This Is My Heaven	Elvis Presley
+215387	3	Tu Presencia	Elvin Perez
+216458	3	Adam and Evil	Elvis Presley
+216581	2	All the Night Without Love	Elvis Perkins
+217218	6	Blue Chair	Elvis Costello & The Attractions
+217235	1	Bodil	Elvis Depressedly
+217647	4	Clambake	Elvis Presley
+217881	6	Cross My Heart and Hope to Die	Elvis Presley
+218397	2	Earth Boy	Elvis Presley, The Jordanaires
+218506	3	Elvis Went To Hollywood	Counting Crows
+219098	3	Goin' Home	Elvis Presley
+219290	4	Happy Ending	Elvis Presley
+219298	5	Harbor Lights	Elvis Presley
+219637	4	Human Hands	Elvis Costello & The Attractions
+220127	2	It Ain't No Big Thing (But It's Growing)	Elvis Presley
+220489	2	La Foto Se Me Borró - Bachata	Elvis Crespo, Ryan Milo
+221550	1	My Little Friend	Elvis Presley
+221945	2	Okay	Elvis Depressedly
+222188	4	Party Girl	Elvis Costello & The Attractions
+222711	2	Rock My Soul	Elvin Bishop
+222948	5	Secondary Modern	Elvis Costello & The Attractions
+223024	4	Shake a Hand	Elvis Presley
+223252	3	So Close, Yet So Far	Elvis Presley
+223373	2	Song of the Shrimp	Elvis Presley
+223438	2	Speedway	Elvis Presley
+223485	4	Stay Away	Elvis Presley
+223526	3	Stop, Look and Listen	Elvis Presley
+223655	5	Suppose	Elvis Presley
+223671	2	Sweet Angeline	Elvis Presley
+223819	2	Tennessee Waltz	Elvis Presley
+224024	4	The Loved Ones	Elvis Costello & The Attractions
+224237	3	This Is Living	Elvis Presley
+224653	3	Unwanted Number	Elvis Costello & The Imposters
+224870	2	We'll Be Together	Elvis Presley, The Amigos
+224923	2	Western Union	Elvis Presley
+225280	3	You Gotta Stop	Elvis Presley, The Jordanaires
+225331	7	You Shouldn’t Look At Me That Way	Elvis Costello
+225408	1	10 Little Elves	Super Simple Songs
+225474	8	A House That Has Everything	Elvis Presley
+225913	2	Ash Wednesday	Elvis Perkins
+226185	3	Big Boys	Elvis Costello & The Attractions
+226617	4	Cheer For The Elves	Gwen Stefani
+227162	5	Do Not Disturb	Elvis Presley
+227369	2	Easy Come, Easy Go	Elvis Presley
+227580	3	Everything it Takes	Elvis Costello, Loretta Lynn
+228091	2	Goon Squad	Elvis Costello & The Attractions
+228560	2	How Would You Like to Be	Elvis Presley
+228716	4	I'll Be Back	Elvis Presley
+228971	4	If You Don't Come Back	Elvis Presley
+229661	2	Let Him Dangle	Elvis Costello
+229678	8	Let's Be Friends	Elvis Presley
+229858	3	Long Tall Sally / Whole Lotta Shakin' Goin' On / Your Mama Don't Dance / Flip Flop and Fly / Jailhouse Rock / Hound Dog	Elvis Presley
+230332	3	Monkey To Man	Elvis Costello & The Imposters
+230714	1	Nothin’ Lasts Forever	Elvie Shane
+231930	4	Sing You Children	Elvis Presley
+232262	3	Steppin' out of Line	Elvis Presley
+232423	2	Sweet Dreams	Elvis Costello & The Attractions
+232969	7	There's a Brand New Day on the Horizon	Elvis Presley
+233199	4	Town Cryer	Elvis Costello & The Attractions
+233317	2	Two Little Hitlers	Elvis Costello & The Attractions
+233474	3	Visiting Angels	Elvis Depressedly
+233718	5	Wheels On My Heels	Elvis Presley
+233761	4	Where Do You Come From	Elvis Presley, The Jordanaires
+233902	6	Woman Without Love	Elvis Presley
+234045	4	You Little Fool	Elvis Costello & The Attractions
+234066	2	You're the Boss	Ann-Margret, Elvis Presley
+234422	2	All I Needed Was the Rain	Elvis Presley
+234562	4	...And In Every Home	Elvis Costello & The Attractions
+235487	3	Come What May	Elvis Presley, The Jordanaires
+235699	4	Datin'	Elvis Presley
+236199	2	Elva (It's Alright)	Unwritten Law
+236544	2	Fort Lauderdale Chamber of Commerce	Elvis Presley
+236952	5	Hard Luck	Elvis Presley
+236975	2	Have a Happy	Elvis Presley
+237108	5	Hey Little Girl	Elvis Presley
+237407	2	I Just Can't Make It By Myself	Carl Perkins, Elvis Presley, Jerry Lee Lewis
+237445	2	I'll Wear It Proudly	Elvis Costello
+238052	5	Kid About It	Elvis Costello & The Attractions
+239377	4	Not Here to Pray	Elvis Jackson
+239531	3	On The Jericho Road	Carl Perkins, Elvis Presley, Jerry Lee Lewis
+239543	6	Once Is Enough	Elvis Presley
+240010	7	Radio Elvis	Juanes
+240328	5	Sand Castles	Elvis Presley
+240929	5	Stay Away, Joe	Elvis Presley
+241013	1	Strict Time	Elvis Costello & The Attractions
+241154	3	Take Me to the Fair	Elvis Presley
+241716	2	Three Corn Patches	Elvis Presley
+242013	3	Uncomplicated	Elvis Costello & The Attractions
+242306	3	We're Coming In Loaded	Elvis Presley
+242492	3	Who Are You? (Who Am I?)	Elvis Presley
+242590	5	Wolf Call	Elvis Presley
+242734	3	You'll Be Gone	Elvis Presley
+242735	4	You'll Never Be A Man	Elvis Costello & The Attractions
+242891	3	A Bible in a Bath of Bleach	Elvis Depressedly
+242909	3	A Hundred Years from Now	Elvis Presley
+243526	3	Beach Shack	Elvis Presley
+243727	3	Blowin' In the Wind	Elvis Presley
+243740	3	Blue River	Elvis Presley
+243913	4	Busy Bodies	Elvis Costello & The Attractions
+244394	2	Crazier With You	Elvis Depressedly
+244519	1	Daughter of a Cop	Elvis Depressedly
+244527	4	Days	Elvis Costello
+244923	3	Echoes of Love	Elvis Presley
+245036	5	Elvis Porn	Lemon Demon
+245882	2	Heartbreaks & Headaches	Elvie Shane
+246018	2	Holo Pleasures (California Dreamin')	Elvis Depressedly
+246256	2	I'll Take Love	Elvis Presley
+246314	4	I'm Your Toy	Elvis Costello & The Attractions
+246321	5	I Ran Down Every Dream	Elvis Costello, Tommy McLain
+246946	3	Kuda Lumping	Elvy Sukaesih
+247380	3	Long Legged Girl	Elvis Presley
+248059	2	Nakamura	Elvis Depressedly
+248391	3	On a Snowy Christmas Night	Elvis Presley
+248446	2	One Night Of Sin	Elvis Presley
+248908	6	Queenie Wahine's Papaya	Elvis Presley
+248931	4	Radio Sweetheart - Outtake	Elvis Costello
+249392	2	Shaking Hands With Elvis	Allison Ponthier
+249582	3	Sleep Of The Just	Elvis Costello
+249810	3	St. Stephen's Day Murders	Elvis Costello, The Chieftains
+250176	4	Thanks to the Rolling Sea	Elvis Presley
+250280	5	The Element Within Her	Elvis Costello & The Attractions
+250523	6	The Twelfth of Never (Rehearsal)	Elvis Presley
+250536	4	The Wanderer	Elvenking
+250580	4	There's Gold In the Mountains	Elvis Presley
+250605	1	Thinning Out	Elvis Depressedly
+250659	4	Through Wolf's Eyes	Elvenking
+251176	3	We, Animals	Elvenking
+251290	5	When I Was Cruel No. 2	Elvis Costello
+251371	8	Who Needs Money?	Elvis Presley
+252444	10	Beginner's Luck	Elvis Presley
+252943	2	Chemistry Class	Elvis Costello & The Attractions
+253028	3	Clowntime Is Over	Elvis Costello & The Attractions
+253114	5	Confidence	Elvis Presley
+253206	4	Crimes Of Paris	Elvis Costello & The Attractions
+253643	1	Ease	Elvis Depressedly
+253735	2	Elvis & Dolly	Roxeanne Hazes
+254323	3	Golden Coins	Elvis Presley
+254978	6	I Love Only One Girl	Elvis Presley
+255055	3	I Shall Not Be Moved	Carl Perkins, Elvis Presley, Jerry Lee Lewis
+255071	3	I Throw My Toys Around	Elvis Costello, No Doubt, Tom Lord-Alge
+255620	4	Kissin' Cousins (No. 2)	Elvis Presley
+255956	3	Little Savage	Elvis Costello & The Attractions
+256156	1	Lover's Walk	Elvis Costello & The Attractions
+256424	1	Mickey's Dead	Elvis Depressedly
+256527	5	Moods For Moderns	Elvis Costello & The Attractions
+256528	1	Moon Woman II	Elvis Perkins
+256549	3	Motel Matches	Elvis Costello & The Attractions
+256735	2	Never Say Yes	Elvis Presley
+257023	6	One Boy, Two Little Girls	Elvis Presley
+257265	3	Pidgin English	Elvis Costello & The Attractions
+257316	8	Poisoned Rose	Elvis Costello
+257774	5	Satellite	Elvis Costello
+257814	3	Scratch My Back	Elvis Presley
+258093	2	Smokey Mountain Boy	Elvis Presley
+258097	4	Smorgasbord	Elvis Presley
+258310	2	Startin' Tonight	Elvis Presley
+258357	3	Stop Where You Are	Elvis Presley
+258384	3	Street 45	Elvis Jackson
+258447	2	Sunday's Best	Elvis Costello & The Attractions
+258606	3	Temptation	Elvis Costello & The Attractions
+258622	2	Tercapai	Elvy Sukaesih, Rhoma Irama
+258775	3	The First Noel	Elvis Presley
+259024	3	There Ain't Nothing Like a Song	Elvis Presley
+259094	5	Thou Shall Not Murder	Elvis Depressedly
+260064	2	Yoga Is as Yoga Does	Elvis Presley, The Jordanaires
+260634	5	Animal Instinct	Elvis Presley
+260857	4	Beaten To The Punch	Elvis Costello & The Attractions
+261419	5	City by Night	Elvis Presley
+261549	2	Cop Poet	Elvis Depressedly
+261881	1	Disillusion's Reel	Elvenking
+262173	2	Elvis Has Just Left The Building	Frank Zappa
+263238	3	House of Sand	Elvis Presley
+263245	3	How Can You Lose What You Never Had	Elvis Presley
+263429	4	I'll Be Home On Christmas Day	Elvis Presley
+263544	7	I Want to Vanish	Elvis Costello & The Attractions
+263809	4	It's Only Me	Elvis Perkins
+263829	3	Jack Of All Parades	Elvis Costello
+263845	2	Jane, Don't You Know Me?	Elvis Depressedly
+264053	3	Kinder Murder	Elvis Costello
+265188	3	Next Time Round	Elvis Costello & The Attractions
+265849	3	Pretty Words	Elvis Costello & The Attractions
+266820	2	Still Crazy 'Bout Elvis	Patricia Vonne, The BossHoss
+266848	2	Stranger In The House - Outtake	Elvis Costello
+267007	2	Talking In The Dark	Elvis Costello & The Attractions
+267236	4	The Invisible Man	Elvis Costello & The Attractions
+268185	3	What Every Woman Lives For	Elvis Presley
+268661	3	45	Elvis Costello
+268858	7	All Grown Up	Elvis Costello
+268948	5	America The Beautiful	Elvis Presley
+269235	2	Barefoot Ballad	Elvis Presley
+269343	4	Better Than Cocaine	Red Elvises
+269356	6	Beyond The Reef	Elvis Presley
+269367	4	Big Sister's Clothes	Elvis Costello & The Attractions
+269569	2	Brown To Blue	Elvis Costello & The Attractions
+269758	3	Charm School	Elvis Costello & The Attractions
+269770	5	Chesay	Elvis Presley
+269817	3	Cinta Rahasia	Elvy Sukaesih
+269885	5	Come Along	Elvis Presley
+270335	2	Dominick	Elvis Presley
+270519	2	El Cuerpo Me Pide	Elvis Crespo, Víctor Manuelle
+270576	4	Elvis & Me	Dance Hall Crashers
+271017	2	Ghost Riders In the Sky - MGM Rehearsal 2	Elvis Presley
+271059	2	Glitter Gulch	Elvis Costello
+271077	4	Go East, Young Man	Elvis Presley
+271277	4	Harem Holiday	Elvis Presley
+271311	5	He's Your Uncle Not Your Dad	Elvis Presley
+271576	6	Human Touch	Elvis Costello & The Attractions
+272882	6	Love Went Mad	Elvis Costello & The Attractions
+273311	3	My Desert Serenade	Elvis Presley
+273654	3	Oh Happy Day - Rehearsal	Elvis Presley
+273847	2	Pads, Paws and Claws	Elvis Costello
+274022	3	Pony St.	Elvis Costello
+274328	2	Rock 'N'Roll	Elvis Depressedly
+274617	5	Shake That Tambourine	Elvis Presley
+274685	3	Shout It Out	Elvis Presley
+274771	2	Sittin' And Thinkin'	Elvis Costello & The Attractions
+274851	2	Softly And Tenderly	Carl Perkins, Elvis Presley, Jerry Lee Lewis
+275115	1	Success	Elvis Costello & The Attractions
+275130	5	Suit Of Lights	Elvis Costello
+275817	5	TKO (Boxing Day)	Elvis Costello & The Attractions
+276054	6	Under Lime	Elvis Costello & The Imposters
+276567	2	With ELVIS	AOA
+277110	4	An Evening Prayer	Elvis Presley
+277162	2	Any King's Shilling	Elvis Costello
+277611	4	Bringing It Back	Elvis Presley
+278299	4	Different Finger	Elvis Costello & The Attractions
+278532	1	Eisenhower Blues	Elvis Costello
+278551	2	El fantasma de Elvis	Loquillo Y Los Trogloditas
+278590	6	Elvis	The Smith Street Band
+278591	5	Elvis Presley Boulevard	Billy Joel
+278693	5	Everybody Come Aboard	Elvis Presley
+278858	3	Fish 'N' Chip Paper	Elvis Costello & The Attractions
+279581	3	Honey Are You Straight Or Are You Blind	Elvis Costello & The Attractions
+279700	1	I Bought a Gun	Elvis Depressedly
+279833	3	I'm A Roustabout	Elvis Presley, The Jordanaires
+279837	2	I'm Beginning to Forget You	Elvis Presley
+280234	3	It Won't Be Long	Elvis Presley
+280574	3	Lady Madonna (Informal Recording)	Elvis Presley
+280996	4	Luxembourg	Elvis Costello & The Attractions
+281309	3	Mona Lisa	Elvis Presley
+281352	3	Mouth Almighty	Elvis Costello & The Attractions
+281974	4	Party Till the Cows Come Home	Elvin Bishop Group
+282037	4	Petunia, the Gardener's Daughter	Elvis Presley
+282116	5	Poor Napoleon	Elvis Costello & The Attractions
+282737	5	Shot With His Own Gun	Elvis Costello & The Attractions
+283383	2	The Big Light	Elvis Costello
+283561	4	The Other End of the Telescope	Elvis Costello & The Attractions
+284197	3	Warm Wolves (Milking Mary)	Elvis Depressedly
+284207	2	Wat Zou Elvis Doen	Guus Meeuwis
+284399	5	White Knuckles	Elvis Costello & The Attractions
+284476	6	Wisdom of the Ages	Elvis Presley
+284678	6	You Tripped at Every Step	Elvis Costello
+285004	3	All the Rage	Elvis Costello
+285647	4	Burnt Sugar Is So Bitter	Elvis Costello & The Imposters
+285901	3	Clown Strike	Elvis Costello
+285903	3	Coal-Train Robberies	Elvis Costello
+285973	3	Como Yo	Elvis Crespo
+286588	3	Elvis Fué Un Vampiro	Los Prisioneros
+286591	1	Emile's Vietnam in the Sky	Elvis Perkins
+287392	2	Hey	Elvis Perkins In Dearland
+287531	3	How to Be Dumb	Elvis Costello
+288025	3	It Wouldn't Be the Same Without You	Elvis Presley
+288353	4	Last Boat Leaving	Elvis Costello
+288609	5	Look Out, Broadway	Elvis Presley
+288829	5	May Day!	Elvis Perkins
+289436	3	Okay Okay I'm Wrong I'm Sorry	Ourselves the Elves
+289758	4	Plantation Rock	Elvis Presley, The Jordanaires
+290502	2	Skywards	Elvenking
+290895	7	Suspect My Tears	Elvis Costello & The Imposters
+291117	5	The Comedians	Elvis Costello & The Attractions
+292395	4	You Stole My Bell	Elvis Costello
+293534	1	Cinta Yang Pudar	Elvy Sukaesih
+293651	3	Couldn't Call It Unexpected No. 4	Elvis Costello
+293769	4	Dark Moon	Elvis Presley
+294006	2	Doomsday	Elvis Perkins In Dearland
+294180	2	Elvis	Prima Vera
+294181	2	Elvis is Dead	Peter and the Test Tube Babies
+294308	2	Exhaustion Prevails	Elvis Depressedly
+294472	3	Force Field	Ourselves the Elves
+294523	3	Froggy Went A Courtin' (Informal Rehearsal)	Elvis Presley
+295248	1	I Don't Want To Go Home	Elvis Costello
+295275	5	I Hear A Melody	Elvis Costello
+295294	7	I Let The Sun Go Down	Elvis Costello & The Imposters
+295344	2	I'm Left, You're Right, She's Gone	Elvis Presley
+297425	3	Poor Fractured Atlas	Elvis Costello & The Attractions
+297488	3	Prison Line (So Lovely)	Elvis Depressedly
+298345	4	Spooky Girlfriend	Elvis Costello
+299069	4	This Time / I Can't Stop Loving You	Elvis Presley
+299318	4	Twenty Fine Fingers	Elvis Costello, Paul McCartney
+300749	4	Big Break	Elvis Depressedly
+301297	1	Cottonfields - Rehearsal	Elvis Presley
+301616	2	Don't Forbid Me	Carl Perkins, Elvis Presley, Jerry Lee Lewis
+302517	5	Harpies Bizarre	Elvis Costello
+302658	1	Hey Elvis	Billy Ray Cyrus, Bryan Adams, Glenn Hughes
+302759	6	Hoover Factory	Elvis Costello
+303429	2	Just About Glad	Elvis Costello
+303861	2	Little Atoms	Elvis Costello & The Attractions
+304132	3	Mannen I Elva	Me and the Julios
+304215	3	Medley: Blue Moon/Young Love/Oh, Happy Day - First Rehearsal	Elvis Presley
+304290	2	Min Kille Liknar Inte Elvis	Eva Eastwood, The Major Keys
+304992	5	Peace In Our Time	Elvis Costello & The Attractions
+305386	3	Rocking Horse Road	Elvis Costello
+305608	1	Send My Fond Regards to Lonelyville	Elvis Perkins In Dearland
+306062	2	Still Too Soon to Know	Elvis Costello
+306588	2	The Scarlet Tide	Elvis Costello & The Imposters
+306676	2	There's A Story In Your Voice	Elvis Costello & The Imposters
+307921	3	Alibi	Elvis Costello
+309421	3	Elverum	Ole Paus
+309586	6	Favourite Hour	Elvis Costello
+309792	9	Georgie and Her Rival	Elvis Costello
+309811	2	Getting Mighty Crowded	Elvis Costello
+310593	3	If You Love Me	Elvis Costello, The Imposters
+310672	5	Inch By Inch	Elvis Costello & The Attractions
+310765	7	Jacksons, Monk and Rowe	Elvis Costello And The Brodsky Quartet
+311405	3	Love Field	Elvis Costello & The Attractions
+313428	5	Sweet Pear	Elvis Costello
+313594	2	The Blackest of My Hearts	Elvenking
+314018	4	Tiny Steps	Elvis Costello & The Attractions
+314456	2	(What's So Funny 'Bout) Peace, Love And Understanding	Elvis Costello & The Imposters
+314679	4	Worthless Thing	Elvis Costello & The Attractions
+315492	6	Bigger Than Elvis	Chicago
+315746	1	Can You Hear My Guitar Rotting?	Elvis Depressedly
+316494	2	Elvira	Rodney Crowell
+316495	2	Elvis	Big Head Todd and The Monsters
+317005	2	Good Friday	Elvis Perkins
+317158	1	Have A Good Time	Elvin Bishop
+317195	1	Hearts of Stone	Elvis Presley
+317481	3	I Heard Your Voice in Dresden	Elvis Perkins In Dearland
+317793	4	Invasion Hit Parade	Elvis Costello
+317828	2	It's a Sad World After All	Elvis Perkins
+317964	6	Just A Memory	Elvis Costello
+318992	3	No Hiding Place	Elvis Costello & The Imposters
+319377	2	Perawan Desa	Elvy Sukaesih, Mansyur S
+319463	3	Poor Man's Gold	Elvis Presley
+319746	4	Running Out Of Angels	Elvis Costello
+320331	3	Sulphur To Sugarcane	Elvis Costello
+320362	2	Surrender To The Rhythm	Elvis Costello, Rusty
+320589	4	The Deportees Club	Elvis Costello & The Attractions
+321038	3	TRIPWIRE	Elvis Costello And The Roots
+322595	3	Chains, Chains, Chains	Elvis Perkins In Dearland
+322975	7	Dishonor The Stars	Elvis Costello & The Imposters
+323097	1	Dust 2 ...	Elvis Costello
+323180	2	Elvis Has Left the Building	Old Dogs
+323181	1	Elvis Imitators	Steve Goodman
+323597	2	God & Elvis	Shane Nicholson
+324022	5	I Do (Zula’s Song)	Elvis Costello
+324378	2	Jam 3 (I Didn't Make It On Playing Guitar)	Elvis Presley
+324833	1	Little Mama	Elvis Presley
+325871	2	Playboy To A Man	Elvis Costello, Paul McCartney
+326634	2	Starting to Come to Me	Elvis Costello & The Attractions
+327374	3	Tweedle Dee	Elvis Presley
+329411	4	Elvis and Marilyn	Jason Gutierrez, Jimmy Angel, Jon Biggs
+329412	2	Elvis Decanter	The Vandals
+329497	2	Everybody Knows This Is Nowhere / Dance Dance Dance - Medley	Elvis Costello, Rusty
+330144	4	Hours Last Stand	Elvis Perkins In Dearland
+330598	4	Joe Porterhouse	Elvis Costello & The Attractions
+331385	1	My Dog	Elvin Bishop
+332185	3	Rompiendo Cadenas	Elvin Perez
+334686	6	Byline	Elvis Costello
+336356	4	Horison	Elvis Blue
+336651	6	I Understand Just How You Feel	Elvis Presley
+336955	8	Jimmie Standing In The Rain	Elvis Costello
+338300	1	Out Of Time	Elvis Costello & The Imposters
+338498	3	Pouring Water on a Drowning Man	Elvis Costello
+339461	10	Taking My Life in Your Hands	Elvis Costello And The Brodsky Quartet
+339604	2	The Crooked Line	Elvis Costello
+340591	3	Withered And Died	Elvis Costello & The Imposters
+340929	4	A Slow Drag With Josephine	Elvis Costello
+340967	2	Ace In The Hole	Elvin Bishop
+341530	2	Blue Christmas	Elvie Shane
+342380	5	Doncha Go 'Way Mad	Debbie Harry, Elvis Costello, The Jazz Passengers
+343307	3	Heathen Town	Elvis Costello & The Attractions
+343351	5	Here, There And Everywhere	Elvis Costello, The Imposters
+343610	3	I Dreamed Of My Old Lover	Elvis Costello
+345568	4	Outdoor Elvis	The Swirling Eddies
+345654	2	Peace On Earth	Elvis Depressedly
+345977	4	Remove This Doubt	Elvis Costello
+346316	3	Seujung Kuku	Elvy Sukaesih
+346587	7	Someone Took The Words Away	Elvis Costello
+346727	2	Stella Hurt	Elvis Costello & The Imposters
+347149	7	The Last Confession Of Vivian Whip	Elvis Costello
+347751	2	Velvet Elvis	Stir
+347999	4	What Is It That I Need That I Don’t Already Have?	Elvis Costello
+348105	4	Who Do You Think You Are?	Elvis Costello And The Brodsky Quartet
+348139	2	Wide River	Elvin Bishop
+350212	6	Elviksen Kuolema	Eppu Normaali
+351402	5	I'm In The Mood Again	Elvis Costello
+353786	3	Red Cotton	Elvis Costello
+356637	5	Anonymous	Elvis Perkins
+356782	3	Baby's Got A Brand New Hairdo	Elvis Costello & The Attractions
+357170	5	Bullets For The New-Born King	Elvis Costello
+358863	2	Hasrat Murni	Elvy Sukaesih
+359354	2	I’m Ahead If I Can Quit While I’m Behind	Elvis Costello, Rusty
+362467	4	Song With Rose	Elvis Costello & The Imposters
+362553	5	Stations Of The Cross	Elvis Costello
+365849	3	Don’t Lose Your Grip On Love	Elvis Costello, Rusty
+365895	3	Dr. Watson, I Presume	Elvis Costello
+366315	3	Five Small Words	Elvis Costello
+366636	3	Goodbye Elvis	Will Tura
+366741	2	Happy Birthday Elvis	Loudon Wainwright III
+366820	2	Heart Shaped Bruise	Elvis Costello & The Imposters
+367734	3	Kauko	Elvis-osasto, Jope Ruonansuu
+370842	3	The Smile of Elvis	JIM LEA
+371627	6	When It Sings	Elvis Costello
+372166	5	A Voice In The Dark	Elvis Costello
+372325	3	All These Strangers	Elvis Costello
+373181	5	Church Underground	Elvis Costello
+373925	4	Elvis Istuu Oikealla	Olavi Uusivirta
+374867	2	Hogus Pogus	Elvis Perkins
+375148	2	I Lost You	Elvis Costello
+375750	1	Kissing In The Dark	Elvin Bishop
+375753	2	Klein Ventje Van Elverdinge	Willem Vermandere
+376394	3	Maureen & Sam	Elvis Costello, Rusty
+376665	1	My Kind	Elvis Perkins
+377040	4	One Bell Ringing	Elvis Costello
+378908	6	The Spell That You Cast	Elvis Costello
+379544	3	Warm House (And An Hour Of Joy)	Elvis Costello, Rusty
+382018	4	E, Da Mi Je	Elvis Stanic, Sandi Cenov
+386384	2	Simon Elvis	Gino
+387046	2	The Butcher's Boy	Elvis Costello

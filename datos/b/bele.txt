@@ -1,29 +1,31 @@
-7529	3	Maluco beleza	Raul Seixas
-44443	4	Mía	Belén Aguilera
-64434	1	Arratsalde Honetan	Sorotan Bele
-64566	5	Belenggu	Amigdala
-64567	3	Beleza Pura	Caetano Veloso
-102808	3	Mariñelaren Zai	Sorotan Bele
-106544	1	Bele ruže	Aca Lukas
-113399	2	Amaren Besoetan	Sorotan Bele
-128432	2	Am I That Easy to Forget	Carl Belew
-128754	3	Belenggu Irama	Wings
-132196	1	Los Pastores a Belén	Alabanza Musical
-157411	5	Na vrhu nebotičnika	Bele Vrane
-179810	4	En El Portal De Belen	Villancicos de Navidad y Canciones de Navidad
-224816	2	Heartbeat	Adrian Belew
-272646	4	Big Blue Sun	Adrian Belew
-273977	5	Fais beleck	Bilal Hassani
-275833	5	Looking for a U.F.O.	Adrian Belew
-276108	2	Men in Helicopters	Adrian Belew
-283042	6	Kam si namenjen	Bele Vrane
-293038	1	Sorbito De Amor	Belen Dreik
-302572	3	Birds	Adrian Belew
-311031	2	How Long is Forever This Time	Carl Belew
-317488	3	IK BELEEF GEEN LOL AAN TOPSPORT	Hang Youth
-320055	4	The Lone Rhinoceros	Adrian Belew
-321428	3	Bad Days	Adrian Belew
-328478	2	Belembete (L'arroseur arrosé)	Henri Dikongué
-334390	4	The War in the Gulf Between Us	Adrian Belew
-347167	2	Le Belem	Stetrice
-374053	2	That's What I Get For Loving You	Carl Belew
+8082	3	Maluco beleza	Raul Seixas
+44935	3	A las Piedras de Belén	Fito Paez
+47305	4	Mía	Belén Aguilera
+52038	2	Outra beleza	Os Paralamas Do Sucesso
+68255	1	Arratsalde Honetan	Sorotan Bele
+68405	5	Belenggu	Amigdala
+68406	3	Beleza Pura	Caetano Veloso
+110724	3	Mariñelaren Zai	Sorotan Bele
+114892	1	Bele ruže	Aca Lukas
+121886	2	Amaren Besoetan	Sorotan Bele
+137871	2	Am I That Easy to Forget	Carl Belew
+138210	3	Belenggu Irama	Wings
+141843	1	Los Pastores a Belén	Alabanza Musical
+168226	5	Na vrhu nebotičnika	Bele Vrane
+191159	4	En El Portal De Belen	Villancicos de Navidad y Canciones de Navidad
+237017	2	Heartbeat	Adrian Belew
+285428	4	Big Blue Sun	Adrian Belew
+286759	5	Fais beleck	Bilal Hassani
+288615	5	Looking for a U.F.O.	Adrian Belew
+288890	2	Men in Helicopters	Adrian Belew
+295824	6	Kam si namenjen	Bele Vrane
+305951	1	Sorbito De Amor	Belen Dreik
+315503	3	Birds	Adrian Belew
+323962	2	How Long is Forever This Time	Carl Belew
+330419	3	IK BELEEF GEEN LOL AAN TOPSPORT	Hang Youth
+332986	4	The Lone Rhinoceros	Adrian Belew
+334359	3	Bad Days	Adrian Belew
+341409	2	Belembete (L'arroseur arrosé)	Henri Dikongué
+347321	4	The War in the Gulf Between Us	Adrian Belew
+360098	2	Le Belem	Stetrice
+386984	2	That's What I Get For Loving You	Carl Belew

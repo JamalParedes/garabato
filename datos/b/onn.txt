@@ -1,33 +1,33 @@
-48420	5	Maailman onnellisin maa	Pasi ja Anssi
-69104	3	What Is Love	Dwin, Gavin Moss, Nito-Onna
-69330	4	Yuki Onna	Adrianne Lenker, Buck Meek
-75102	2	Angekkal Vere Onnineyum	Wilson Piravom
-78412	3	Onnellinen mies	Vesterinen Yhtyeineen
-78413	3	Onnelliset	Leevi and the leavings
-96692	2	Onnellinen loppu	Kaija Koo
-133155	2	Onni	Lili & Luna, Tuure Kilpeläinen
-141355	3	Onnen kaava	Teleks
-141356	4	Onno Aloy	The Tree
-148059	4	Jos jäisin onnibussin alle	Maustetytöt
-157807	6	Onnen kulkuri	Esa Kaartamo
-165934	3	Onnen kukkuloilla	Simo Silmu, Suurimaa
-165935	4	Onni	Chisu
-190687	2	Kellä kulta sillä onni - Everybody Loves A Lover	Laila Kinnunen
-192203	3	Onnen Kerjäläinen	Jaakko Teppo
-201144	2	Onni	Ellinoora
-218782	5	Onnela	kls.
-225819	2	Kaunis rietas onnellinen	Kaija Koo
-226466	1	Maailman onnellisin kansa	Tuomari Nurmio
-227374	7	Onnen Kyyneleet	Sami Saari
-244459	5	Onnensirpale	Joel Hallikainen
-252765	3	Onni on	Diandra
-276757	3	Onnellinen hullu	Lasten Hautausmaa
-288361	3	Cincin Emas	A.Rahman Onn
-291967	6	Onnen viipaleet	Anna Puu
-306849	7	Samanlainen onni	Paula Koivuniemi
-312743	4	Onneksi jouluun on aikaa	Leevi and the leavings
-323363	2	Hilma ja onni	Turnusband
-356186	2	Onni	Irwin Goodman
-372478	1	Onnelliset	S.E.X.
-372479	4	Onnen ruusut	Reijo Taipale
-374898	4	Varjo seuraa onneain	Pelle Miljoona Oy
+51535	5	Maailman onnellisin maa	Pasi ja Anssi
+73809	3	What Is Love	Dwin, Gavin Moss, Nito-Onna
+74062	4	Yuki Onna	Adrianne Lenker, Buck Meek
+80558	2	Angekkal Vere Onnineyum	Wilson Piravom
+84633	3	Onnellinen mies	Vesterinen Yhtyeineen
+84634	3	Onnelliset	Leevi and the leavings
+104061	2	Onnellinen loppu	Kaija Koo
+142853	2	Onni	Lili & Luna, Tuure Kilpeläinen
+151225	3	Onnen kaava	Teleks
+151226	4	Onno Aloy	The Tree
+158312	4	Jos jäisin onnibussin alle	Maustetytöt
+168635	6	Onnen kulkuri	Esa Kaartamo
+176969	3	Onnen kukkuloilla	Simo Silmu, Suurimaa
+176970	4	Onni	Chisu
+202398	2	Kellä kulta sillä onni - Everybody Loves A Lover	Laila Kinnunen
+203967	3	Onnen Kerjäläinen	Jaakko Teppo
+213032	2	Onni	Ellinoora
+230930	5	Onnela	kls.
+238023	2	Kaunis rietas onnellinen	Kaija Koo
+238676	1	Maailman onnellisin kansa	Tuomari Nurmio
+239586	7	Onnen Kyyneleet	Sami Saari
+257080	5	Onnensirpale	Joel Hallikainen
+265503	3	Onni on	Diandra
+289539	3	Onnellinen hullu	Lasten Hautausmaa
+301168	3	Cincin Emas	A.Rahman Onn
+304856	6	Onnen viipaleet	Anna Puu
+319780	7	Samanlainen onni	Paula Koivuniemi
+325674	4	Onneksi jouluun on aikaa	Leevi and the leavings
+336294	2	Hilma ja onni	Turnusband
+369117	2	Onni	Irwin Goodman
+385409	1	Onnelliset	S.E.X.
+385410	4	Onnen ruusut	Reijo Taipale
+387829	4	Varjo seuraa onneain	Pelle Miljoona Oy

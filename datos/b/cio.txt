@@ -1,10 +1,12 @@
-43499	2	Gelato Al Cioccolato	Pupo
-103325	3	O Cio Da Terra	Milton Nascimento
-131368	5	Il mio cuore fa ciock!	Luca Carboni
-150755	4	Sol Bareoto Del Mas-cio	Rumatera
-168170	4	Tutto Ciò Che Abbiamo	Ex-Otago
-209697	5	No More Blue	Roberto Ciotti
-226076	1	Le prisonnier	Antoine Ciosi
-278918	2	Una ciocca di capelli	Salvatore Adamo
-332862	2	Preghiera Semplice	Giuseppe Cionfoli
-374786	2	UAW-CIO	The Union Boys
+31803	4	Cio Da Terra	Milton Nascimento
+46244	2	Gelato Al Cioccolato	Pupo
+77894	3	O cio Da Terra	Chico Buarque
+111336	3	O Cio Da Terra	Milton Nascimento
+140970	5	Il mio cuore fa ciock!	Luca Carboni
+161176	4	Sol Bareoto Del Mas-cio	Rumatera
+179230	4	Tutto Ciò Che Abbiamo	Ex-Otago
+221738	5	No More Blue	Roberto Ciotti
+238285	1	Le prisonnier	Antoine Ciosi
+291700	2	Una ciocca di capelli	Salvatore Adamo
+345793	2	Preghiera Semplice	Giuseppe Cionfoli
+387717	2	UAW-CIO	The Union Boys

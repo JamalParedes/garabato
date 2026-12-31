@@ -1,196 +1,339 @@
 45	2	LA CANCIÓN	Bad Bunny, J Balvin
 1270	4	La Última Canción	Rels B
-4507	6	Nuestra Canción	Monsieur Periné, Vicente Garcia
-9149	2	Canción Bonita	Carlos Vives, Ricky Martin
-10305	4	Cancer	Twenty One Pilots
-10708	4	La Canción Más Hermosa del Mundo	Joaquín Sabina
-12156	2	Mis Canciones De Amor	Pancho Barraza
-15813	3	Una Cancion	Los De Adentro
-16784	1	La Copa de la Vida (La Cancion Oficial de la Copa Mundial, Francia '98)	Ricky Martin
-20001	7	Canção do Céu	Anderson Freire
-24496	5	Cancionero	Junior Klan
-25351	3	Las Canciones De Juanita	Carolina Durante
-29838	5	Canção do Apocalipse	Ana Paula Valadão, Diante do Trono
-29839	2	Cancel Me	Dominic Fike
-30808	2	La Típica Canción	Ginebras
-34466	3	Que Dios Te Bendiga (Cancion De Cumpleaños)	Peter Manjarrés, Sergio Luis Rodríguez
-35881	2	Canción De Amor	Don Omar
-39272	2	Canção Noturna	Skank
-39273	6	Cancionero	José José
-42851	3	Canción De Bañar La Luna	María Elena Walsh
-42852	6	Cancion para los Días de la Vida	Luis Alberto Spinetta
-45248	5	Si Bastasen un Par de Canciones	Eros Ramazzotti
-45337	4	Solo Tus Canciones	Daniela Herrero
-46793	2	Canción Con Todos	Mercedes Sosa
-48563	2	Mil Canciones	La 25
-51485	4	Escribiré Mil Canciones	Jesús Adrián Romero
-51662	5	French Cancan	Inna MODJA
-55379	2	Canciones y Almas	Callejeros
-55457	6	Christmas Isn't Canceled (Just You)	Kelly Clarkson
-57277	5	Mil Canciones	La Muza
-60011	6	Cancelled	Born Without Bones
-60012	3	Canción a Dios	Marcos Witt
-60013	6	Canción de las simples cosas	Buika
-61669	2	La Canción Del Yuta	Yerba Brava
-63730	8	Una Canción para la Magdalena - Directo	Joaquín Sabina
-64823	5	Cancer	The Devil Wears Prada
-64824	2	Canción Para Una Decepción De Amor	Rigo Tovar
-64825	3	Canciones Lejanas	Eros Ramazzotti
-70068	2	Canción 187	Juan Gabriel
-73880	2	Te Dedico Esta Canción	Rocío Dúrcal
-75563	4	Canção de engate	António Variações
-75564	3	Canción de Amor	Simon Grossmann, Viniloversus
-75565	1	Canción Mixteca	Antonio Aguilar
-75566	3	Canción Para Carito	León Gieco, Mercedes Sosa
-81249	1	Canción De Boda	Demis Roussos
-81250	2	Cancion del Adios	Horacio Guarany
-81251	5	Canción para Soltar	Salvapantallas
-81252	6	Canción para Ti	Frank Quintero
-87078	4	Canción de Invierno	Silvio Rodríguez
-87079	1	Canción De Títeres	María Elena Walsh
-87080	2	Canción Del Ultimo Tranvía	María Elena Walsh
-87081	2	Canción Sin Nombre	Jósean Log
-88761	3	I Was Gonna Cancel	Kylie Minogue
-89683	3	Me Rindo a Ti: Canción Lema Mujer Verdadera '15	Jonathan & Sarah Jerez
-90243	2	Otra Canción / Con el Mar	Mar de Copas
-93455	2	Campana Sobre Campana	Villancicos de Navidad y Canciones de Navidad
-93470	1	Canción Del Pescador	María Elena Walsh
-95628	2	La stagione del cancro e del leone	Tommaso Paradiso
-96458	2	Ni una Canción	Las Ligas Menores
-99987	4	Canción De Juan	Bersuit Vergarabat
-105265	3	Tu Canción	Bratty
-106882	6	Canción Con Vos	Alejandro Balbis
-106883	1	Canción de Barrios Bajos	La 25
-107633	3	El Burrito Sabanero	Villancicos de Navidad y Canciones de Navidad
-109944	4	Mi nueva canción	Pesado
-112465	4	Una Canción De Dolor Para Ti	Rigo Tovar
-114070	3	Cancel On Me	Bombay Bicycle Club
-114071	4	Canción De Titina	María Elena Walsh
-114072	2	Canción Del Estornudo	María Elena Walsh
-114416	2	Cuando Escuches Mi Canción	Juan Gabriel
-116512	4	La canción de los deseos	Mägo de Oz
-118328	1	Sabes: Tonta Canción De Amor No. 14	El Gran Silencio
-121417	3	Canção De Embalar	José Afonso
-121418	2	Canciones al Viento	La Trampa
-124647	2	Memorias De Una Vieja Canción	Horacio Guarany
-125738	4	Recordamos Hoy (Cancion de Comunion)	Jonathan & Sarah Jerez
-126237	2	Sin miedo a la profundidad	Cancamusa
-129125	4	Cancelleria	Pinguini Tattici Nucleari
-129126	3	Cancer	SICK PUPPIES
-129127	4	Cancion Bonita	Diana Fuentes, El Micha
-129128	3	Canción en Harapos	Silvio Rodríguez
-132929	2	Noche De Paz	Villancicos de Navidad y Canciones de Navidad
-133550	1	Que Llueva	Canciones Para Niños
-139949	3	La canción del desamor	Jarabe De Palo
-145452	9	Cancion Sobre Cancion	Fito Paez
-145453	5	Cancionero	Alvaro Carrillo
-153712	4	Cantar una Canción	José Luis Perales
-154706	2	Estaba el Señor Don Gato	Canciones Para Niños
-157645	5	Nuestras Canciones	Tranzas
-158968	3	Sola en la Cancha (Pasion de Multitudes)	Attaque 77
-159963	1	Triste canción / Renuncio / Oye cantinero	El Tri
-161854	1	Canco de Matinada	Joan Manuel Serrat
-170115	3	Cancellami	Francesco Gabbani
-170116	2	Canción Pendeja	Armando Palomas
-173982	3	My Bro Cancervive Cancer	NOFX
-179810	4	En El Portal De Belen	Villancicos de Navidad y Canciones de Navidad
-181209	2	I Want Cancer For Christmas	JOHNNY HOBO AND THE FREIGHT TRAINS
-182747	4	My Black Angel	Cancerslug
-187796	3	Canceled Check	Beck
-188894	3	Everything	Cancerslug
-190772	2	La Canción de las Bestias	Fito Paez
-190773	1	La Canción del Espantapájaros	091
-193201	2	Si Esta Canción	Viento Y Sol
-193989	5	The Beyond	Cancerslug
-195199	6	Wicked Heart	Cancerslug
-196719	5	Canción de la Leña	31 Minutos, Juan Osvaldo
-196720	9	Canción De Noche	Luis Alberto Spinetta
-197277	2	Dear Peter - Te debo esta canción	Luis Eduardo Aute
-197962	5	Fim Da Canção	Ornatos Violeta
-203546	3	Uma Cancao	Alfonso Herrera, Anahí, Christian Chávez
-205520	3	cancer and birth defects	Disco Inc., fredo disco
-205521	1	Cancion de los Soldados	Rolando Alarcon
-205522	3	Canço de Bressol	Joan Manuel Serrat
-206618	3	Evening of Swing (Has Been Cancelled)	Half Man Half Biscuit
-208474	3	La canción del sol	Rata Blanca
-209293	3	Mientras Tenga Yo	Canciones Catolicas, Musica Catolica
-214373	2	Cancion del Dolor	La Sonora Matancera, Leo Marini
-214374	3	Canción hecha piel	Tata Barahona
-214426	1	Cascabeles	Villancicos de Navidad y Canciones de Navidad
-216476	4	I Am the Cancer	Sloan
-223064	1	Canção Dos Abraços	Sergio Godinho
-223065	5	Canción para Carito	Antonio Tarragó Ros
-223071	4	Canta Una Canción De Amor	Cristian Castro
-231720	2	Cancel Everything	Ronnie Wood
-231721	3	Cancer Of Everything	Lisa Germano
-231722	5	Canción Cuatro	Cadáver Exquisito
-231723	3	Canción del Pasado	Silvio Rodríguez
-234990	4	Lost, Dropped and Cancelled	Rainer Maria
-235733	2	No Toquen Esa Cancion	Yordano
-240242	6	Câncer Overdrive	Aditive
-240243	2	Canción Normal	Smitten
-240244	5	Canción Que Acuna	Abel Pintos
-241282	2	F U Cancer	Beccy Cole, Catherine Britt, Josh Pyke
-248300	4	Betrayed	Cancerslug
-248643	5	Cancellarti per sempre	Francesco Renga
-256315	1	Arre Borriquito	Villancicos de Navidad y Canciones de Navidad
-256887	2	Canción para Despertar a Un Negrito	Amparo Ochoa, Los Folkloristas
-256888	4	Canción para Mis Viejos	Arturo Giraldo Jr.
-259643	4	L'Amour aux temps du cancer	Philippe Brach
-263349	2	Ven a Cantar	Villancicos de Navidad y Canciones de Navidad
-263418	6	Waist Deep In Blood	Cancerslug
-266085	4	Fiz Esta Canção	Zeca Baleiro
-268265	6	Making Of de Canción Beatle	Ella Es Tan Cargosa
-268670	3	Nadia	Cancerslug
-272930	4	Canção da Canção da Lua	Foge Foge Bandido
-272931	3	Canção da Canção Triste	Foge Foge Bandido
-272932	4	Canción de Cuna para un Gitano	José Luis Perales
-277613	3	Ship In A Bottle (I Hate Cancer)	Nick Helm
-278830	3	Tropic of Cancer	Minor Poet
-280618	5	Canción De Caminantes	María Elena Walsh
-280619	5	Canción Que Ya No Puedo Dedicar	Jean Paul Medroa
-281027	5	Dead Childrens Playground	Cancerslug
-281669	2	Follow Me Down	Cancerslug
-283285	2	Les Cançons De Les Balances	Ovidi Montllor
-283784	1	Mi Cancion 7	Russian Red
-284970	1	Rodolfo El Reno	Villancicos de Navidad y Canciones de Navidad
-286683	2	Viejas Canciones	La Colosa
-289484	3	Gloria, in Excelsis Deo	Villancicos de Navidad y Canciones de Navidad
-291385	3	Mi Primera Canción de Amor	Anxolotes
-292099	3	Payaso (Cancion por Bulerias)	Bambino
-295684	1	Canción De Palacio #7	Nacho Vegas
-295685	5	Canciones Son Canciones	Cacho Castaña
-295689	5	Canta Una Canción De Amor	Alejandro Lerner
-297061	3	Hablan Canciones de Vos	Cretinos Punk Rock
-297984	2	Kevin's Cancer	WHY?
-309619	2	Canción De Cuna Para Una Niña Grande	Pablo Milanés
-311654	2	La Canción de la Noche	Rolando Alarcon
-311678	2	La Misma Canción	Buitres
-313743	3	Straight Razor Rape	Cancerslug
-315823	3	Canción de Navidad (Recuerdas a Franz Kromer?)	Buitres
-315824	3	Canción para Aleida	Carlos Arellano
-315825	2	Cançó de Nadal Per a Ningú	Lluis Llach
-321809	2	Canción de los Horneros	Atahualpa Yupanqui
-321810	4	Cancion del pescador	La Mississippi
-321811	4	Cancion Del Poder Popular	Inti-Illimani
-328780	3	Cancion con Todos	Los Calchakis
-336355	4	Busco una cancion	La Mississippi
-341714	2	Supongamos - Canción de amor y anarquía	Luis Eduardo Aute
-341816	1	Talking Cancer Blues	Dave Van Ronk
-342392	6	Total Cancellation of the Future	Martha
-345415	3	Fear of Cancer	Ghost Cassette
-347104	3	La Tarara - Canción	Camaron De La Isla
-352289	3	Cancellando ogni distanza	Federico Poggipollini
-352290	5	Canción a Víctor	Inti-Illimani
-352291	5	Cancion de Todos	Lucecita Benitez
-352292	4	Cancionero	La Rondalla De Saltillo
-353561	2	Gemini-Cancer Cusp	Rayne Blakeman
-357030	3	Sin Canciones	La Casa Azul
-359887	3	Blanca Navidad	Música Navideña, Navideñas, Villancicos de Navidad y Canciones de Navidad
-360129	3	Canciones que no hablan de amor	Diego Vasallo
-361071	4	Esta Canción	Danny Rivera, José Nogueras
-367069	2	You're Cancelled And We're Done	Jim Bob
-368257	2	Cancion Del Despertar	Alejandro Lerner
-368258	3	Canciones Nuevas	Barbarita Palacios, Semilla
-368788	4	Dejame una canción	Raul Porchetto
-374190	5	The Future is Cancelled	Down By Law
+4867	6	Nuestra Canción	Monsieur Periné, Vicente Garcia
+9745	2	Canción Bonita	Carlos Vives, Ricky Martin
+11035	4	Cancer	Twenty One Pilots
+11451	4	La Canción Más Hermosa del Mundo	Joaquín Sabina
+11990	3	Todavía una Canción de Amor	Los Rodríguez
+12922	2	Mis Canciones De Amor	Pancho Barraza
+13710	4	Canción de Alicia en el País	Serú Girán
+13711	4	Canción de hollywwod	Serú Girán
+14250	4	La Canción de Hollywood	Serú Girán
+16775	3	Una Cancion	Los De Adentro
+17199	5	Canción de Mierda	Mon Laferte
+17200	5	Canción Feliz	Mon Laferte
+17826	1	La Copa de la Vida (La Cancion Oficial de la Copa Mundial, Francia '98)	Ricky Martin
+21251	7	Canção do Céu	Anderson Freire
+21252	5	Canción sin Emoción	Alejandro Sanz
+22244	3	Mi Primera Canción	Alejandro Sanz
+26128	5	Cancionero	Junior Klan
+27028	3	Las Canciones De Juanita	Carolina Durante
+31730	8	Canção Amiga	Milton Nascimento
+31731	4	Canção Da America	Milton Nascimento
+31732	5	Canção do Apocalipse	Ana Paula Valadão, Diante do Trono
+31733	2	Cancel Me	Dominic Fike
+31734	7	Canción por la Unidad de Latino America	Milton Nascimento
+31735	8	Cancoes E Momentos	Milton Nascimento
+31773	9	Certas cancoes	Milton Nascimento
+32818	2	La Típica Canción	Ginebras
+36628	3	Que Dios Te Bendiga (Cancion De Cumpleaños)	Peter Manjarrés, Sergio Luis Rodríguez
+38065	2	Canción De Amor	Don Omar
+38066	2	Canción para un Terrorista Bonito	Indio Solari
+41604	2	Canção Noturna	Skank
+41605	3	Canción de Cuna de la Noche y los tejados	Joaquín Sabina
+41606	3	Canción de Primavera	Joaquín Sabina
+41607	6	Cancionero	José José
+42890	6	La Canción de las Noches Perdidas	Joaquín Sabina
+42891	1	La Canción de los Buenos Borrachos	Joaquín Sabina
+44459	4	Todavía una canción de amor	Joaquín Sabina, Los Rodríguez
+44548	5	Una canción para la Magdalena	Joaquín Sabina, Pablo Milanés
+45481	3	Canción de Amor Mientras Tanto	Fito Paez
+45482	3	Canción De Bañar La Luna	María Elena Walsh
+45483	6	Cancion para los Días de la Vida	Luis Alberto Spinetta
+45484	3	Canción para nadie	Izal
+45485	3	Canciones	Conociendo Rusia
+45486	2	Canciones	El Canto del Loco
+46072	3	Esto Podría Haber Sido una Canción	Fito Paez
+46408	5	Hay Otra Canción	Fito Paez
+46903	1	La Canción de los Buenos Borrachos	Fito Paez
+46904	5	La Canción de sibyl Vane	Fito Paez
+46905	3	La Canción del Soldado y Rosita pazos	Fito Paez
+48220	5	Si Bastasen un Par de Canciones	Eros Ramazzotti
+48318	4	Solo Tus Canciones	Daniela Herrero
+49865	6	Canção Pra Quando Você Voltar	Os Paralamas Do Sucesso
+49866	2	Canción Con Todos	Mercedes Sosa
+51685	2	Mil Canciones	La 25
+54694	4	Escribiré Mil Canciones	Jesús Adrián Romero
+54873	5	French Cancan	Inna MODJA
+56334	3	Otra Canción	Vilma Palma e Vampiros
+56335	4	Otra Canción de Amor	Vilma Palma e Vampiros
+57484	4	Todo por Esta Canción	Vilma Palma e Vampiros
+58673	4	Cancheros	Los Piojos
+58674	2	Canción de Amor para Francisca	Bersuit Vergarabat
+58675	3	Canción de Cuna	Los Piojos
+58676	4	Canción desesperada	La Oreja de Van Gogh
+58677	2	Canciones y Almas	Callejeros
+58761	6	Christmas Isn't Canceled (Just You)	Kelly Clarkson
+60718	5	Mil Canciones	La Muza
+63598	6	Cancelled	Born Without Bones
+63599	3	Canción a Dios	Marcos Witt
+63600	6	Canción de las simples cosas	Buika
+65320	2	La Canción Del Yuta	Yerba Brava
+67460	8	Una Canción para la Magdalena - Directo	Joaquín Sabina
+68267	4	As cancoes que Você Fez Pra Mim	Roberto Carlos
+68685	8	Canção Do Sonho Bom	Roberto Carlos
+68686	5	Cancer	The Devil Wears Prada
+68687	3	Canción a maiakovski	Silvio Rodríguez
+68688	4	Canción de la Nueva Escuela	Silvio Rodríguez
+68689	3	Canción de Le Columna Juvenil del centenario	Silvio Rodríguez
+68690	3	Canción de Navidad	Silvio Rodríguez
+68691	2	Canción del Cazador	Silvio Rodríguez
+68692	5	Canción del Trovador Errante	Silvio Rodríguez
+68693	4	Canción final	El Kanka
+68694	2	Canción para Dormir a un Viejo	Silvio Rodríguez
+68695	4	Canción para Recordar a Maria	Silvio Rodríguez
+68696	2	Canción Para Una Decepción De Amor	Rigo Tovar
+68697	3	Canción Urgente para Nicaragua	Silvio Rodríguez
+68698	3	Canciones Lejanas	Eros Ramazzotti
+69512	4	Esta Canción	Silvio Rodríguez
+70753	3	La Canción de la Trova	Silvio Rodríguez
+70816	3	La Ultima Canción	Roberto Carlos
+71674	6	Nossa Canção	Roberto Carlos
+73053	4	Te Doy Esta Canción	Silvio Rodríguez
+73054	4	Te Doy una Canción	Silvio Rodríguez
+73569	7	Una Canción de Amor	Silvio Rodríguez
+73570	1	Una Canción de Amor Esta Noche	Silvio Rodríguez
+73571	3	Una canción que destrozar	El Kanka, Dani Tejedor
+73986	3	Yo Llevo una Casa en mi Canción	Silvio Rodríguez
+74907	6	Canção de Natal	Chico Buarque
+74908	10	Canção de pedroca	Chico Buarque
+74909	7	Canção Dos Olhos	Chico Buarque
+74910	2	Canción 187	Juan Gabriel
+74911	4	Canción del Dos por Tres	Charly García
+74912	4	Canción para mi Muerte	Charly García
+74913	3	Canción para mi Muerte	Leo García
+77527	4	Minha Canção	Chico Buarque
+78314	10	Qualquer Canção	Chico Buarque
+79172	2	Te Dedico Esta Canción	Rocío Dúrcal
+79655	10	Uma Canção desnaturada	Chico Buarque
+81085	4	Canção de engate	António Variações
+81086	3	Canción de Amor	Simon Grossmann, Viniloversus
+81087	2	Canción de Cuna para un Nino Vago	Victor Jara
+81088	4	Canción del Árbol del Olvido	Victor Jara
+81089	2	Canción del fantoche	Popular
+81090	1	Canción Escondida	La Mosca
+81091	4	Canción Llévame Lejos	Babasonicos
+81092	1	Canción Mixteca	Antonio Aguilar
+81093	2	Canción Mixteca	Popular
+81094	3	Canción Para Carito	León Gieco, Mercedes Sosa
+81095	2	Canción para Sentir	José Larralde
+81096	6	Canción para un Nino en la Calle	Victor Jara
+81097	1	Canción para un Sueño de Cristal	José Larralde
+81098	2	Canción Secreta	José Larralde
+81099	3	Cançó de bres Per a una Princesa Negra	Popular
+81661	2	Diego Armando Canciones	Andrés Calamaro
+86278	3	Todavía una Canción de Amor	Andrés Calamaro
+86468	4	Una Canción me Trajo hasta Aquí	Jorge Drexler
+87810	1	Canción De Boda	Demis Roussos
+87811	2	Cancion del Adios	Horacio Guarany
+87812	5	Canción para Soltar	Salvapantallas
+87813	6	Canción para Ti	Frank Quintero
+87814	4	Canciones prohibidas	Sidecars
+93842	4	Canción de Invierno	Silvio Rodríguez
+93843	1	Canción De Títeres	María Elena Walsh
+93844	2	Canción Del Ultimo Tranvía	María Elena Walsh
+93845	2	Canción Sin Nombre	Jósean Log
+95702	3	I Was Gonna Cancel	Kylie Minogue
+96719	3	Me Rindo a Ti: Canción Lema Mujer Verdadera '15	Jonathan & Sarah Jerez
+97252	2	Olvidé nuestra canción	Revólver
+97329	2	Otra Canción / Con el Mar	Mar de Copas
+99165	3	Tu canción	Revólver
+99259	3	Una Absurda Canción de Amor	Los Enanitos Verdes
+100771	2	Campana Sobre Campana	Villancicos de Navidad y Canciones de Navidad
+100786	2	Canción de Cuna	Vicentico
+100787	1	Canción Del Pescador	María Elena Walsh
+102982	2	La stagione del cancro e del leone	Tommaso Paradiso
+103822	2	Ni una Canción	Las Ligas Menores
+107527	10	Canção de Amor	Caetano Veloso
+107528	4	Canción De Juan	Bersuit Vergarabat
+107529	6	Canción para mi Muerte	Sui Generis
+107530	3	Canción para un Amigo	Palito Ortega
+113515	3	Tu Canción	Bratty
+115235	6	Canción Con Vos	Alejandro Balbis
+115236	1	Canción de Barrios Bajos	La 25
+116015	3	El Burrito Sabanero	Villancicos de Navidad y Canciones de Navidad
+118366	4	Mi nueva canción	Pesado
+120929	4	Una Canción De Dolor Para Ti	Rigo Tovar
+122586	3	Cancel On Me	Bombay Bicycle Club
+122587	4	Canción De Titina	María Elena Walsh
+122588	2	Canción Del Estornudo	María Elena Walsh
+122943	2	Cuando Escuches Mi Canción	Juan Gabriel
+123494	2	Es sólo una canción	Amaral
+125128	4	La canción de los deseos	Mägo de Oz
+127033	1	Sabes: Tonta Canción De Amor No. 14	El Gran Silencio
+130176	4	Brillo Triste de un canchero	Divididos
+130316	3	Canção De Embalar	José Afonso
+130317	2	Canciones al Viento	La Trampa
+133132	3	La canción de Ana	Maldita Nerea
+133133	1	La canción que no termina	Maldita Nerea
+133803	2	Memorias De Una Vieja Canción	Horacio Guarany
+134983	4	Recordamos Hoy (Cancion de Comunion)	Jonathan & Sarah Jerez
+135522	2	Sin miedo a la profundidad	Cancamusa
+138596	4	Cancelleria	Pinguini Tattici Nucleari
+138597	3	Cancer	SICK PUPPIES
+138598	4	Cancion Bonita	Diana Fuentes, El Micha
+138599	3	Canción en Harapos	Silvio Rodríguez
+142090	2	Me Hice Canción	La Renga
+142618	2	Noche De Paz	Villancicos de Navidad y Canciones de Navidad
+143273	1	Que Llueva	Canciones Para Niños
+145081	2	Triste Canción de Amor	La Renga
+149810	3	La canción del desamor	Jarabe De Palo
+152357	3	Solo Soy una Canción	Abel Pintos
+155431	2	Canción de Luna y Carnaval	Jorge Cafrune
+155432	9	Cancion Sobre Cancion	Fito Paez
+155433	5	Cancionero	Alvaro Carrillo
+158517	3	La cancionera	Jorge Cafrune
+164329	2	Canción de Amor para mi Patria	Mercedes Sosa
+164330	2	Canción de las Cantinas	Mercedes Sosa
+164331	4	Canción de las Simples Cosas	Mercedes Sosa
+164332	3	Canción para mi America	Mercedes Sosa
+164333	2	Canciones y Momentos	Mercedes Sosa
+164342	8	Canta tu Canción	Mercedes Sosa
+164345	4	Cantar una Canción	José Luis Perales
+165422	2	Estaba el Señor Don Gato	Canciones Para Niños
+167175	2	La Canción del Adiós	Los Nocheros
+168468	5	Nuestras Canciones	Tranzas
+169587	3	Sera que la Canción Llego hasta el Sol	Luis Alberto Spinetta
+169853	3	Sola en la Cancha (Pasion de Multitudes)	Attaque 77
+170872	1	Triste canción / Renuncio / Oye cantinero	El Tri
+172809	1	Canco de Matinada	Joan Manuel Serrat
+181216	3	Cancellami	Francesco Gabbani
+181217	3	Canción Inutil	Attaque 77
+181218	2	Canción Pendeja	Armando Palomas
+185170	3	My Bro Cancervive Cancer	NOFX
+185702	3	Otras Canciones	Attaque 77
+188134	3	Una Canción	Attaque 77
+191159	4	En El Portal De Belen	Villancicos de Navidad y Canciones de Navidad
+192598	2	I Want Cancer For Christmas	JOHNNY HOBO AND THE FREIGHT TRAINS
+194186	4	My Black Angel	Cancerslug
+199407	3	Canceled Check	Beck
+199408	4	Canción de amor propio	Ismael Serrano
+199409	8	Canción de amor y oficina	Ismael Serrano
+199410	6	Canción para un viejo amigo	Ismael Serrano
+200588	3	Everything	Cancerslug
+202493	2	La Canción de las Bestias	Fito Paez
+202494	1	La Canción del Espantapájaros	091
+204766	3	Sapo Cancionero	Los Chalchaleros
+204996	2	Si Esta Canción	Viento Y Sol
+205660	2	Te debo una canción	Ismael Serrano
+205795	5	The Beyond	Cancerslug
+207019	6	Wicked Heart	Cancerslug
+208565	5	Canción de la Leña	31 Minutos, Juan Osvaldo
+208566	9	Canción De Noche	Luis Alberto Spinetta
+208567	2	Canción del Perdón	Horacio Guarany
+208568	4	Canción para un Nino hachero	Horacio Guarany
+209137	2	Dear Peter - Te debo esta canción	Luis Eduardo Aute
+209833	5	Fim Da Canção	Ornatos Violeta
+212301	2	Memoria de una Vieja Canción	Horacio Guarany
+215445	3	Uma Cancao	Alfonso Herrera, Anahí, Christian Chávez
+217450	3	cancer and birth defects	Disco Inc., fredo disco
+217451	1	Cancion de los Soldados	Rolando Alarcon
+217452	5	Canción para Carito	Fabiana Cantilo
+217453	3	Canción para mi Muerte	Los Tekis
+217454	3	Canço de Bressol	Joan Manuel Serrat
+218596	3	Evening of Swing (Has Been Cancelled)	Half Man Half Biscuit
+220475	3	La canción del sol	Rata Blanca
+220577	3	Las tremulas Canciones	Estelares
+221322	3	Mientras Tenga Yo	Canciones Catolicas, Musica Catolica
+224592	5	Una Canción Diferente	Fabiana Cantilo
+226501	2	Cancion del Dolor	La Sonora Matancera, Leo Marini
+226502	3	Canción hecha piel	Tata Barahona
+226554	1	Cascabeles	Villancicos de Navidad y Canciones de Navidad
+228614	4	I Am the Cancer	Sloan
+235235	1	Canção Dos Abraços	Sergio Godinho
+235236	2	Canción de Amor en Zapatillas	Eduardo Falú
+235237	3	Canción de Luna y Cosecha	Eduardo Falú
+235238	3	Canción del parana	Eduardo Falú
+235239	4	Canción para Angela Davis	Pablo Milanés
+235240	5	Canción para Carito	Antonio Tarragó Ros
+235241	3	Canción para la Unidad latinoamericana	Pablo Milanés
+235242	5	Canción por la Unidad latinoamericana	Pablo Milanés
+235248	4	Canta Una Canción De Amor	Cristian Castro
+244000	2	Cancel Everything	Ronnie Wood
+244001	3	Cancer Of Everything	Lisa Germano
+244002	1	Canción al Árbol del Olvido	Alfredo Zitarrosa
+244003	5	Canción Cuatro	Cadáver Exquisito
+244004	2	Canción de Amor para Francisca	León Gieco
+244005	3	Canción de los Horneros	Alfredo Zitarrosa
+244006	2	Canción del bicentenario	León Gieco
+244007	3	Canción del Pasado	Silvio Rodríguez
+244008	4	Canción del Silencio	León Gieco
+244009	4	Canción para Luchar	León Gieco
+244010	4	Cancionero	Trio Los Panchos
+246970	1	La Canción del Cantor	Alfredo Zitarrosa
+247429	4	Lost, Dropped and Cancelled	Rainer Maria
+248211	2	No Toquen Esa Cancion	Yordano
+252835	6	Câncer Overdrive	Aditive
+252836	3	Canción de invierno	M Clan
+252837	2	Canción Normal	Smitten
+252838	5	Canción Que Acuna	Abel Pintos
+252839	2	Canción sin retorno	M Clan
+253887	2	F U Cancer	Beccy Cole, Catherine Britt, Josh Pyke
+260931	4	Betrayed	Cancerslug
+261278	5	Cancellarti per sempre	Francesco Renga
+261279	3	Canción ambigua para que te rias	Zambayonny
+264129	2	La Canción Más pelotuda del Mundo	Zambayonny
+269092	1	Arre Borriquito	Villancicos de Navidad y Canciones de Navidad
+269664	2	Canción para Despertar a Un Negrito	Amparo Ochoa, Los Folkloristas
+269665	4	Canción para Mis Viejos	Arturo Giraldo Jr.
+272422	4	L'Amour aux temps du cancer	Philippe Brach
+276131	2	Ven a Cantar	Villancicos de Navidad y Canciones de Navidad
+276200	6	Waist Deep In Blood	Cancerslug
+278867	4	Fiz Esta Canção	Zeca Baleiro
+281047	6	Making Of de Canción Beatle	Ella Es Tan Cargosa
+281452	3	Nadia	Cancerslug
+285712	4	Canção da Canção da Lua	Foge Foge Bandido
+285713	3	Canção da Canção Triste	Foge Foge Bandido
+285714	4	Canción de Cuna para un Gitano	José Luis Perales
+290395	3	Ship In A Bottle (I Hate Cancer)	Nick Helm
+291612	3	Tropic of Cancer	Minor Poet
+293400	5	Canción De Caminantes	María Elena Walsh
+293401	5	Canción Que Ya No Puedo Dedicar	Jean Paul Medroa
+293809	5	Dead Childrens Playground	Cancerslug
+294451	2	Follow Me Down	Cancerslug
+296067	2	Les Cançons De Les Balances	Ovidi Montllor
+296566	1	Mi Cancion 7	Russian Red
+297752	1	Rodolfo El Reno	Villancicos de Navidad y Canciones de Navidad
+299465	2	Viejas Canciones	La Colosa
+301036	2	Canción del canaveral	Atahualpa Yupanqui
+302320	3	Gloria, in Excelsis Deo	Villancicos de Navidad y Canciones de Navidad
+303578	3	La canción del cotilla	Tontxu, Víctor Manuel
+303586	3	La diosa que inspira esta canción	Rafa Pons
+304260	3	Mi Primera Canción de Amor	Anxolotes
+304990	3	Payaso (Cancion por Bulerias)	Bambino
+308615	1	Canción De Palacio #7	Nacho Vegas
+308616	5	Canciones Son Canciones	Cacho Castaña
+308620	5	Canta Una Canción De Amor	Alejandro Lerner
+309992	3	Hablan Canciones de Vos	Cretinos Punk Rock
+310915	2	Kevin's Cancer	WHY?
+322550	2	Canción De Cuna Para Una Niña Grande	Pablo Milanés
+324585	2	La Canción de la Noche	Rolando Alarcon
+324609	2	La Misma Canción	Buitres
+326674	3	Straight Razor Rape	Cancerslug
+328754	3	Canción de Navidad (Recuerdas a Franz Kromer?)	Buitres
+328755	3	Canción para Aleida	Carlos Arellano
+328756	2	Cançó de Nadal Per a Ningú	Lluis Llach
+334740	2	Canción de los Horneros	Atahualpa Yupanqui
+334741	4	Cancion del pescador	La Mississippi
+334742	4	Cancion Del Poder Popular	Inti-Illimani
+341711	3	Cancion con Todos	Los Calchakis
+349286	4	Busco una cancion	La Mississippi
+354645	2	Supongamos - Canción de amor y anarquía	Luis Eduardo Aute
+354747	1	Talking Cancer Blues	Dave Van Ronk
+355323	6	Total Cancellation of the Future	Martha
+358346	3	Fear of Cancer	Ghost Cassette
+360035	3	La Tarara - Canción	Camaron De La Isla
+365220	3	Cancellando ogni distanza	Federico Poggipollini
+365221	5	Canción a Víctor	Inti-Illimani
+365222	5	Cancion de Todos	Lucecita Benitez
+365223	4	Cancionero	La Rondalla De Saltillo
+366492	2	Gemini-Cancer Cusp	Rayne Blakeman
+369961	3	Sin Canciones	La Casa Azul
+372818	3	Blanca Navidad	Música Navideña, Navideñas, Villancicos de Navidad y Canciones de Navidad
+373060	3	Canciones que no hablan de amor	Diego Vasallo
+374002	4	Esta Canción	Danny Rivera, José Nogueras
+380000	2	You're Cancelled And We're Done	Jim Bob
+381188	2	Cancion Del Despertar	Alejandro Lerner
+381189	3	Canciones Nuevas	Barbarita Palacios, Semilla
+381719	4	Dejame una canción	Raul Porchetto
+387121	5	The Future is Cancelled	Down By Law

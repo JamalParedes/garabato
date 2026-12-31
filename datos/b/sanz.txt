@@ -1,57 +1,139 @@
 613	3	La Tortura	Alejandro Sanz, Shakira
 997	7	Amiga mía	Alejandro Sanz
-2889	3	Mi soledad y yo	Alejandro Sanz
-3532	3	Y sólo se me ocurre amarte	Alejandro Sanz
-4037	6	Te lo agradezco, pero no	Alejandro Sanz, Shakira
-4244	2	Deja Que Te Bese	Alejandro Sanz, Marc Anthony
-5157	3	No Me Compares	Alejandro Sanz
-5809	7	La fuerza del corazón	Alejandro Sanz
-6377	3	Desde cuando	Alejandro Sanz
-7179	6	Cuando nadie me ve	Alejandro Sanz
-7193	2	Déjala Que Baile	Alejandro Sanz, Arkano, Melendi
-7600	6	No soy una de esas	Alejandro Sanz, Jesse & Joy
-8901	2	Un Beso en Madrid	Alejandro Sanz, TINI
-10216	4	Aquello que me diste	Alejandro Sanz
-10977	4	Pisando fuerte	Alejandro Sanz
-13606	4	Mi Marciana	Alejandro Sanz
-16606	3	Himno A La Alegría	Aitana, Alejandro Lerner, Alejandro Sanz
-19306	5	Siempre es de noche	Alejandro Sanz
-21041	7	No es lo mismo	Alejandro Sanz
-27448	4	Ese último momento	Alejandro Sanz
-29132	2	Toca para mí	Alejandro Sanz
-34705	6	Si hay Dios...	Alejandro Sanz
-37930	3	Se le apagó la luz	Alejandro Sanz
-38852	3	A la primera persona	Alejandro Sanz
-39624	5	El aprendiz	Alejandro Sanz
-44133	3	La margarita dijo no	Alejandro Sanz
-45852	3	Un charquito de estrellas	Alejandro Sanz
-45863	3	Una noche	Alejandro Sanz, The Corrs
-48152	3	La Despedida	Alejandro Sanz
-48940	4	Para que me quieras	Alejandro Sanz
-51634	6	For Sale	Alejandro Sanz, Carlos Vives
-54340	4	Un Zombie A La Intemperie	Alejandro Sanz
-55543	5	Contigo	Alejandro Sanz
-60171	5	Cómo te echo de menos	Alejandro Sanz
-68861	6	Tú no tienes alma	Alejandro Sanz
-70550	3	Donde convergemos	Alejandro Sanz
-78800	2	Respirar	Alejandro Sanz, Gian Marco
-80535	3	A golpes contra el calendario	Alejandro Sanz
-82544	3	Hicimos un trato	Alejandro Sanz
-83440	4	Lola Soledad	Alejandro Sanz
-89612	5	Mala	Alejandro Sanz
-89685	9	Me Sumerjo	Alejandro Sanz
-90372	3	Pero esta tarde no te vas	Alejandro Sanz
-118811	5	Sono	Alejandro Sanz, Eros Ramazzotti
-128669	6	Bailo Con Vos	Alejandro Sanz
-129389	4	Completamente loca	Alejandro Sanz
-143347	3	Tiene que ser pecado	Alejandro Sanz
-150366	5	Sanzen	Dredg
-150623	2	Sin que se note	Alejandro Sanz
-151764	1	Todo sigue igual	Alejandro Sanz
-165276	7	Mi Peter Punk	Alejandro Sanz
-170359	3	Cómo Decir Sin Andar Diciendo -	Alejandro Sanz
-179867	6	Este pobre mortal	Alejandro Sanz
-193863	4	Te quiero y te temo	Alejandro Sanz
-211066	4	Sigo	Ana Sanz
-228645	5	Sozinho	Alejandro Sanz
-286653	5	Veleno	Alejandro Sanz
+3003	3	Mi soledad y yo	Alejandro Sanz
+3885	3	Y sólo se me ocurre amarte	Alejandro Sanz
+4397	6	Te lo agradezco, pero no	Alejandro Sanz, Shakira
+4604	2	Deja Que Te Bese	Alejandro Sanz, Marc Anthony
+5517	3	No Me Compares	Alejandro Sanz
+6231	7	La fuerza del corazón	Alejandro Sanz
+6867	3	Desde cuando	Alejandro Sanz
+7732	6	Cuando nadie me ve	Alejandro Sanz
+7746	2	Déjala Que Baile	Alejandro Sanz, Arkano, Melendi
+8153	6	No soy una de esas	Alejandro Sanz, Jesse & Joy
+9471	2	Un Beso en Madrid	Alejandro Sanz, TINI
+10942	4	Aquello que me diste	Alejandro Sanz
+11734	4	Pisando fuerte	Alejandro Sanz
+14403	4	Mi Marciana	Alejandro Sanz
+17638	3	Himno A La Alegría	Aitana, Alejandro Lerner, Alejandro Sanz
+20508	5	Siempre es de noche	Alejandro Sanz
+20978	4	A mi no me Importa	Alejandro Sanz
+20980	3	A que no me Dejas	Alejandro Sanz
+20990	4	Adoro	Alejandro Sanz
+21005	6	Al Olvido Invito Yo	Alejandro Sanz
+21066	3	Aprendiz	Alejandro Sanz
+21244	5	Camino de Rosas	Alejandro Sanz
+21252	5	Canción sin Emoción	Alejandro Sanz
+21255	4	Capitan tapon	Alejandro Sanz
+21332	6	Corazón partio	Alejandro Sanz
+21351	5	Cuando acabas tu	Alejandro Sanz
+21411	3	Dimentico	Alejandro Sanz
+21426	6	Doce por Ocho	Alejandro Sanz
+21470	3	Duelo al Amanecer	Alejandro Sanz
+21488	9	El Alma al Aire	Alejandro Sanz
+21495	9	El escaparate	Alejandro Sanz
+21502	6	El Trato	Alejandro Sanz
+21509	6	Ellos Son Así	Alejandro Sanz
+21512	4	En la Planta de Tus Pies	Alejandro Sanz
+21526	4	Eres Mia	Alejandro Sanz
+21528	2	Es Algo Personal	Alejandro Sanz
+21531	6	Ese que me Dio la Vida	Alejandro Sanz
+21532	4	Ese que me Dio Vida	Alejandro Sanz
+21533	4	Eso	Alejandro Sanz
+21691	4	Grande	Alejandro Sanz
+21808	6	Hoy Llueve Hoy Duele	Alejandro Sanz
+21809	10	Hoy que no Estás	Alejandro Sanz
+21883	3	Iba	Alejandro Sanz
+22055	4	La Música no se Toca	Alejandro Sanz
+22074	2	Las Caderas no Mienten	Alejandro Sanz
+22123	3	Llamando a la Mujer accion	Alejandro Sanz
+22124	10	Llega Llego Soledad	Alejandro Sanz
+22130	4	Lo Dire bajito	Alejandro Sanz
+22131	2	Lo que Fui es lo que Soy	Alejandro Sanz
+22133	7	Lo Ves	Alejandro Sanz
+22144	6	Looking For Paradise	Alejandro Sanz
+22146	8	Los Dos codigos de Mano	Alejandro Sanz
+22147	5	Los Dos cogidos de la Mano	Alejandro Sanz
+22207	7	Mares de Miel	Alejandro Sanz
+22223	5	Me Ire	Alejandro Sanz
+22243	3	Mi Persona favorita	Alejandro Sanz
+22244	3	Mi Primera Canción	Alejandro Sanz
+22286	3	Morir en tu Veneno	Alejandro Sanz
+22364	7	No es lo mismo	Alejandro Sanz
+22379	9	No Tengo Nada	Alejandro Sanz
+22386	3	Non E Per me Per te	Alejandro Sanz
+22401	3	Nuestro Amor Sera Leyenda	Alejandro Sanz
+22460	5	Palmeras en el jardin	Alejandro Sanz
+22467	8	Para Decirle Adiós	Alejandro Sanz
+22487	5	Per Bandiera	Alejandro Sanz
+22493	2	Pero tu	Alejandro Sanz
+22518	4	Por Bandera	Alejandro Sanz
+22539	3	Princesa	Alejandro Sanz
+22557	3	Que no te Daria Yo	Alejandro Sanz
+22560	5	Quero Morrer Com Teu Veneno	Alejandro Sanz
+22561	4	Quiero Morir en tu Veneno	Alejandro Sanz
+22563	7	Quisiera Ser	Alejandro Sanz
+22588	4	Regálame la sillä donde te Esperé	Alejandro Sanz
+22656	3	Se Le apag la Luz	Alejandro Sanz
+22657	3	Se lo Dices tu	Alejandro Sanz
+22658	3	Se me esqueci	Alejandro Sanz
+22659	6	Se me Ocurre Amarte	Alejandro Sanz
+22660	7	Se me Olvido Todo al Verte	Alejandro Sanz
+22662	5	Se Vende	Alejandro Sanz
+22684	4	Sevilla	Alejandro Sanz
+22705	10	Si tu me miras	Alejandro Sanz
+22706	4	Si tu no Vuelves	Alejandro Sanz
+22712	6	Silencio	Alejandro Sanz
+22748	5	Solo que me Falta	Alejandro Sanz
+22828	3	Suena la Pelota	Alejandro Sanz
+23014	5	Todo es de Color	Alejandro Sanz
+23037	8	Tu Corazón	Alejandro Sanz
+23039	5	Tu la Necesitas	Alejandro Sanz
+23040	3	Tu Letra Podré Acariciar	Alejandro Sanz
+23042	3	Tu no Tiene la Culpa	Alejandro Sanz
+23043	4	Tu no Tienes la Culpa	Alejandro Sanz
+23104	6	Vida Loca	Alejandro Sanz
+23111	3	Víveme	Alejandro Sanz
+23113	3	Viviendo de Prisa	Alejandro Sanz
+23120	4	Volverá	Alejandro Sanz
+23237	8	Y si Fuera Ella	Alejandro Sanz
+23238	5	Y Solo se Ocurre Amarte	Alejandro Sanz
+23240	4	Y Ya te Queria	Alejandro Sanz
+23247	6	Yo no Quiero Suerte	Alejandro Sanz
+29236	4	Ese último momento	Alejandro Sanz
+30964	2	Toca para mí	Alejandro Sanz
+36868	6	Si hay Dios...	Alejandro Sanz
+40201	3	Se le apagó la luz	Alejandro Sanz
+41155	3	A la primera persona	Alejandro Sanz
+42011	5	El aprendiz	Alejandro Sanz
+46927	3	La margarita dijo no	Alejandro Sanz
+48870	3	Un charquito de estrellas	Alejandro Sanz
+48882	3	Una noche	Alejandro Sanz, The Corrs
+51259	3	La Despedida	Alejandro Sanz
+52084	4	Para que me quieras	Alejandro Sanz
+54845	6	For Sale	Alejandro Sanz, Carlos Vives
+57587	4	Un Zombie A La Intemperie	Alejandro Sanz
+58850	5	Contigo	Alejandro Sanz
+63767	5	Cómo te echo de menos	Alejandro Sanz
+73504	6	Tú no tienes alma	Alejandro Sanz
+75454	3	Donde convergemos	Alejandro Sanz
+85124	2	Respirar	Alejandro Sanz, Gian Marco
+87081	3	A golpes contra el calendario	Alejandro Sanz
+89148	3	Hicimos un trato	Alejandro Sanz
+90062	4	Lola Soledad	Alejandro Sanz
+96631	5	Mala	Alejandro Sanz
+96721	9	Me Sumerjo	Alejandro Sanz
+97475	3	Pero esta tarde no te vas	Alejandro Sanz
+127531	5	Sono	Alejandro Sanz, Eros Ramazzotti
+138119	6	Bailo Con Vos	Alejandro Sanz
+138874	4	Completamente loca	Alejandro Sanz
+153238	3	Tiene que ser pecado	Alejandro Sanz
+160774	5	Sanzen	Dredg
+161040	2	Sin que se note	Alejandro Sanz
+162256	1	Todo sigue igual	Alejandro Sanz
+176300	7	Mi Peter Punk	Alejandro Sanz
+181467	3	Cómo Decir Sin Andar Diciendo -	Alejandro Sanz
+191218	6	Este pobre mortal	Alejandro Sanz
+205667	4	Te quiero y te temo	Alejandro Sanz
+223144	4	Sigo	Ana Sanz
+240867	5	Sozinho	Alejandro Sanz
+299435	5	Veleno	Alejandro Sanz

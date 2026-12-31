@@ -1,45 +1,55 @@
-6995	4	Ya Es Muy Tarde	Yuridia
-16423	4	Es Muy Difícil	Virlan Garcia
-19160	2	Que Seas Muy Feliz	Alejandro Fernández
-25623	2	Muy despacito	Pedro Infante
-26488	3	Vuela Muy Alto	Jerry Rivera
-44508	5	Muy Personal	J Balvin, Yandel
-59028	2	Vuela Muy Alto	Duelo
-69251	3	Ya Es Muy Tarde	Los Pasteles Verdes
-96345	3	Muy Bien	Miguel Balboa
-101384	4	Hay muy poca gente	Bunbury
-107750	3	Estoy muy bien	Extremoduro
-114880	4	El Tiempo Es Muy Malvado	Dread Mar I
-122343	3	Eres una Chica Muy Bonita	El Cuarteto De Nos
-135484	3	Vamos Muy Bien	Siniestro Total
-149185	4	Muy peligroso	Amistades Peligrosas
-149186	1	Muy Punk	La Polla Records
-182742	1	Muy A Tu Manera	Intocable
-182743	5	Muy Sucio para Vos	Attaque 77
-204803	1	Ando muy borracho	Pedro Infante
-213100	3	Ya es Muy Tarde	Peor es Nada
-218490	3	No Me Digas Que Es Muy Tarde	Ismael Miranda
-226277	4	Lo Estamos Pasando Muy Mal	Los Prisioneros
-226855	2	Muy Despacito	José Alfredo Jimenez
-232296	2	Desde Muy Lejos	Max Castro
-232705	2	En Muy Mal Estado	Vantroi
-238968	2	Yo Quiero Ser Muy Promiscuo	Ismael Serrano
-260522	3	Muy Tarde	Cirse
-261745	2	Se va a poner muy lindo	Zambayonny
-276441	1	Ni Muy Muy Muy, Ni Tan Tan Tan	Armando Palomas
-284229	3	Nunca Es Muy Tarde	Contagious
-291527	3	Muy Christoso	Davila 666
-294200	4	Volviste muy, muy puta de Gesell	Zambayonny
-298871	3	Muy Cerca de Ti	Marco Barrientos
-298872	2	Muy Lejos De Ti (Elmer)	Latidos
-310292	3	Es muy raro	Albertucho
-318598	3	No Me Fue Muy Bien en el Extranjero	Riff
-331373	2	La Misa Es una Fiesta Muy Alegre	Coro Juvenil a Ti Señor
-331939	2	Me Pone Muy Bien	Espantosas X
-344411	4	Cerca Muy Cerca	Palabra Miel
-345308	1	Esta Muy Buena	Sioux
-347892	4	Muy Lejos Te Vas	Ruben Rada
-351146	3	Ya Es Muy Tarde	Topos
-353499	3	From A Window	Bas Muys
-369267	5	Es muy difícil	Bruno Lomas
-371992	2	Muy Cerca	Esas Cosas
+7547	4	Ya Es Muy Tarde	Yuridia
+17440	4	Es Muy Difícil	Virlan Garcia
+20120	2	Muy Muy Temprano	Los Fabulosos Cadillacs
+20354	2	Que Seas Muy Feliz	Alejandro Fernández
+27306	2	Muy despacito	Pedro Infante
+28231	3	Vuela Muy Alto	Jerry Rivera
+47382	5	Muy Personal	J Balvin, Yandel
+62584	2	Vuela Muy Alto	Duelo
+72627	2	Siempre Muy de Mañana	Silvio Rodríguez
+73674	3	Viven Muy Felices	Silvio Rodríguez
+73967	3	Ya Es Muy Tarde	Los Pasteles Verdes
+84265	3	Muy putita	Babasonicos
+88556	3	Eso lo se Muy Bien	Dread Mar I
+90464	3	Muy bien	Sidecars
+94690	1	Es Muy Nina	José Alfredo Jiménez
+103708	3	Muy Bien	Miguel Balboa
+109124	4	Hay muy poca gente	Bunbury
+116140	3	Estoy muy bien	Extremoduro
+123423	4	El Tiempo Es Muy Malvado	Dread Mar I
+125414	2	Llévame muy lejos	Amaral
+131321	3	Eres una Chica Muy Bonita	El Cuarteto De Nos
+145284	3	Vamos Muy Bien	Siniestro Total
+159526	4	Muy peligroso	Amistades Peligrosas
+159527	1	Muy Punk	La Polla Records
+194181	1	Muy A Tu Manera	Intocable
+194182	5	Muy Sucio para Vos	Attaque 77
+216722	1	Ando muy borracho	Pedro Infante
+225217	3	Ya es Muy Tarde	Peor es Nada
+230637	3	No Me Digas Que Es Muy Tarde	Ismael Miranda
+238486	4	Lo Estamos Pasando Muy Mal	Los Prisioneros
+239066	2	Muy Despacito	José Alfredo Jimenez
+244624	2	Desde Muy Lejos	Max Castro
+245066	2	En Muy Mal Estado	Vantroi
+251518	2	Ya es Muy Tarde	Trio Los Panchos
+251550	2	Yo Quiero Ser Muy Promiscuo	Ismael Serrano
+267971	4	Volviste Muy Puta de Gesell	Zambayonny
+273301	3	Muy Tarde	Cirse
+274525	2	Se va a poner muy lindo	Zambayonny
+289223	1	Ni Muy Muy Muy, Ni Tan Tan Tan	Armando Palomas
+297011	3	Nunca Es Muy Tarde	Contagious
+304406	3	Muy Christoso	Davila 666
+307129	4	Volviste muy, muy puta de Gesell	Zambayonny
+311802	3	Muy Cerca de Ti	Marco Barrientos
+311803	2	Muy Lejos De Ti (Elmer)	Latidos
+323223	3	Es muy raro	Albertucho
+331529	3	No Me Fue Muy Bien en el Extranjero	Riff
+344304	2	La Misa Es una Fiesta Muy Alegre	Coro Juvenil a Ti Señor
+344870	2	Me Pone Muy Bien	Espantosas X
+357342	4	Cerca Muy Cerca	Palabra Miel
+358239	1	Esta Muy Buena	Sioux
+360823	4	Muy Lejos Te Vas	Ruben Rada
+364077	3	Ya Es Muy Tarde	Topos
+366430	3	From A Window	Bas Muys
+382198	5	Es muy difícil	Bruno Lomas
+384923	2	Muy Cerca	Esas Cosas

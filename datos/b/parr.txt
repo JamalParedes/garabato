@@ -1,149 +1,206 @@
-5985	3	Raining Tacos	Parry Gripp
-6849	5	St. Elmos Fire (Man in Motion)	John Parr
-13878	7	Samba saravah	Dave Chamberlain, Jim Tomlinson, John Parricelli
-16147	4	Bluey Theme Tune	Bluey, Craig Parry, Joff Bush
-16790	2	La Parranda Va a Empezar	Alta Consigna
-18552	2	Hug a Turtle	Parry Gripp
-19013	1	Nom Nom Nom Nom Nom Nom Nom	Parry Gripp
-24029	9	What a Wonderful World	Dave Chamberlain, John Parricelli, Matt Skelton
-25912	3	Remember me	Leslie Parrish
-31275	2	Pancake Robot	Parry Gripp
-34471	9	Que reste-t-il de nos amours ?	John Parricelli, Stacey Kent
-36241	4	El parrandero	Los Palmeras
-36247	2	El Vino Y La Parranda	Carlos Y Jose
-36521	2	Gracias a la Vida	Violeta Parra
-38812	2	Yum Yum Breakfast Burrito	Parry Gripp
-41000	2	Oh Potato Dog	Parry Gripp
-49835	2	There's a Cat Licking Your Birthday Cake	Parry Gripp
-50324	4	Yo Tengo un Nuevo Amor	Coros Parroquia San Miguel
-53763	2	Soy Parrandero	Los Tucanes De Tijuana
-54759	3	1922 Blues	Charlie Parr
-55637	1	De Parranda	Gerardo Ortiz
-58006	3	Restless Heart	John Parr
-65857	1	Hail to Victory	Peyton Parrish
-69668	4	Arauco Tiene una Pena	Violeta Parra
-70124	3	Chanson légère	Graham Harvey, Jeremy Brown, John Parricelli
-78458	2	Over the Red Cedar	Charlie Parr
-79947	2	Turtle	Parry Gripp
-80354	2	Y No Pasa Nada	Parrita
-81329	1	Chica parrandera	La Cumbia
-83229	1	La Parrandera	La Nueva Luna
-86668	2	Baby Yoda (Floating in a Pod)	Parry Gripp
-88246	2	Guinea Pig Olympics	Parry Gripp
-93132	5	Beautiful City	Hunter Parrish
-95590	1	La Carta	Violeta Parra
-95820	5	Lily and Parrots	Sun Kil Moon
-95871	2	Lo que Ves es lo que Soy	Mane de la Parra
-97882	3	Tacocat	Parry Gripp
-99309	2	Al Centro De La Injusticia	Isabel Parra
-101350	2	Happy Muffin	Parry Gripp
-105101	1	This Is the Best Burrito I've Ever Eaten	Parry Gripp
-110619	5	Parranda De Navidad	Tania
-125407	2	Parrandas Inolvidables	Los Betos
-128851	4	Black Hamster	Parry Gripp
-128929	2	Boogie Boogie Hedgehog	Parry Gripp
-129239	3	Cheap Wine	Charlie Parr
-130923	2	HoBo	Charlie Parr
-132775	2	Neon Pegasus	Parry Gripp
-134364	3	Soy Tu Agua	Javiera Parra, Los Imposibles
-135528	2	Violeta Ausente	Violeta Parra
-141111	5	No Te Escondas	Angel Parra Trio, Julian Peña
-144435	1	817 Oakland Avenue	Charlie Parr
-148840	2	Maldito	C. Tangana, The Parrots
-157939	2	Parrot	Stepdad
-158687	2	Según el Favor del Viento	Violeta Parra
-161096	2	All the Nachos You Can Eat	Parry Gripp
-161977	2	Chimpanzee Riding a Segway	Parry Gripp
-163400	2	Hailing Taquitos	Parry Gripp
-171634	3	Glow	Hero DeLano, Jason Parris, Peter Barker
-171798	2	Guinea Pig Bridge	Parry Gripp
-173125	4	Last of the Better Days Ahead	Charlie Parr
-173714	3	Me Fascina La Parrilla	Virus
-175209	2	Sandwich	Parry Gripp
-178269	1	Ayúdame Valentina	Isabel Parra
-182154	4	Lloro	Chiara Parravicini
-183754	4	Rainy Day	Janel Parrish
-192168	3	One Donut a Day	Parry Gripp
-192643	5	Quiero Que Sepas	Mane de la Parra
-197007	1	Como Dice el Dicho	Mane de la Parra
-208599	1	Lazy Harp Seal Has No Job	Parry Gripp
-210394	2	Punk Rock Parranda	Gogol Bordello
-212067	2	The Whole World's Laughing at Me	Parry Gripp
-214146	5	Blue Parrot	Gorgon City
-219721	2	Shut up and Cheer	Sydney Parra
-224928	4	High Sheriff of Calhoun Parrish	Tony Joe White
-229906	1	Versos para Gladys	Isabel Parra
-232644	4	El Parrandero	La Migra
-237275	3	Star Cat With the Sparkles in Its Eyes	Parry Gripp
-240162	3	Burrito Van	Parry Gripp
-240299	2	Catherine Parr	Rick Wakeman
-249212	3	Dime	La Alta, Santiago Parra
-249816	2	Flores Como Gatos	Colombina Parra
-253016	3	Planet of Nachos	Parry Gripp
-253199	5	Quisiera Ser Yo	Mane de la Parra
-255167	3	Vientos del Pueblo	Isabel Parra
-258439	1	Hace Falta un Guerrillero	Violeta Parra
-259426	2	Jesus.	Darren Parrish, Mike Marshall
-261371	4	Quiero Estar Contigo	Hoja de Parra
-262898	1	Theme from a Wiener Dog Riding a Skateboard	Parry Gripp
-265262	4	Corazón Maldito	Inti-Illimani, Isabel Parra
-266090	2	Flap Like a Parrot	Monkey Rock Music
-266670	1	Here Comes Bowling for Soup	Parry Gripp
-269290	4	Pirate Snail on Broccoli Island	Parry Gripp
-272968	3	Casamiento De Negros	Violeta Parra
-273545	2	Disco Christmas in Hamster Land	Parry Gripp
-277760	2	Snacky Snacktime	Parry Gripp
-278921	3	Una Nueva Historia	Hoja de Parra
-280167	2	Backwards Rabbit	Parry Gripp
-281417	1	En la Frontera	Isabel Parra, Tita Parra, Ángel Parra
-282954	1	Jesus at the Kenmore	Charlie Parr
-284502	6	Parle plus bas - Thème du film "Le Parrain"	Dalida
-287062	3	Wish Me Luck As You Wave Me Goodbye	Harry Parr-Davies, Vera Lynn
-288197	3	California	Hero DeLano, Jason Parris, Peter Barker
-288355	3	Chwarae'N Troi'N Chwerw	Caryl Parry Jones
-290912	3	Let's Do It Again	The Parrots
-291320	2	Me and You and Pikachu	Parry Gripp
-292076	2	Parranda Larga	Jorge Negrete
-295090	1	Amazing Cat You Won't Believe What He Does	Parry Gripp
-298084	1	La Petaquita	Violeta Parra
-299375	1	Parabienes Al Reves	Violeta Parra
-301092	2	To a Scrapyard Bus Stop	Charlie Parr
-302656	4	Boppity Bunny	Parry Gripp
-303574	3	En Esta Tierra Que Tanto Quiero	Isabel Parra
-303963	1	Get up It's Presidents' day	Parry Gripp
-305211	1	La Parranda	Danny Rivera
-306408	5	Parrot, Goat and Rooster	Moddi
-307753	2	The Limerick Soviet	Alun Parry
-308261	2	Vamos a Almorzar	Colombina Parra
-310050	5	Divididos	Hoja de Parra
-311085	3	I Did Something Wrong	The Parrots
-311684	2	La Perra Con el Perro	Angel Parra, Roberto Parra
-312304	4	Moonbeam Song	Parry Gripp
-312534	3	No puedes ser real	Mane de la Parra
-318319	3	Mi Casa Ideal	Colombina Parra
-319253	2	Rompecabezas	Colombina Parra
-319803	4	Superheroe	Hoja de Parra
-320199	4	this house	Thomas Parrish
-323732	3	I Wanna Be A Magician	Parry Gripp
-327286	1	Veintiuno Son los Dolores	Violeta Parra
-328416	2	Barlovento	Angel Parra, Isabel Parra
-329550	2	Easy	Hunter Parrish
-329599	2	El Chuico y la Damajuana	Violeta Parra
-333706	3	Sortir per la Finestra	Marc Parrot
-340510	2	Parry Sound	The Redhill Valleys
-342677	4	Vuelves a Aparecer	Danilo Parra
-343638	4	Amigos	The Parrots
-343989	1	Berlines para los Dos	Colombina Parra
-345190	6	El Picaflor	Angel Parra, Pablo Neruda
-347092	4	La Parrandera	Chanchi, Grupo Cali
-348514	1	Paramientrastanto	Isabel Parra, Piero
-360039	2	Buffett Night (Tonight, I'm a Parrothead)	Paul & Storm
-360571	2	De Mis Pagos	Angel Parra, Isabel Parra
-360946	2	El Circo	Angel Parra
-362902	1	La parranda larga	Los Cantores del Alba
-363782	2	My Wife Left Me	Charlie Parr
-364537	3	Quiero Tenerte	Danilo Parra, José Daniel Parra
-371142	1	La Juana Rosa	Violeta Parra
-371162	1	La Pericona Dice	Violeta Parra
-372559	1	Paimiti	Violeta Parra
-372917	1	Quisiera Ser la Muralla	Angel Parra
+6441	3	Raining Tacos	Parry Gripp
+7390	5	St. Elmos Fire (Man in Motion)	John Parr
+14690	7	Samba saravah	Dave Chamberlain, Jim Tomlinson, John Parricelli
+17142	4	Bluey Theme Tune	Bluey, Craig Parry, Joff Bush
+17834	2	La Parranda Va a Empezar	Alta Consigna
+19702	2	Hug a Turtle	Parry Gripp
+20196	1	Nom Nom Nom Nom Nom Nom Nom	Parry Gripp
+25628	9	What a Wonderful World	Dave Chamberlain, John Parricelli, Matt Skelton
+27609	3	Remember me	Leslie Parrish
+33338	2	Pancake Robot	Parry Gripp
+36633	9	Que reste-t-il de nos amours ?	John Parricelli, Stacey Kent
+38446	4	El parrandero	Los Palmeras
+38456	2	El Vino Y La Parranda	Carlos Y Jose
+38746	2	Gracias a la Vida	Violeta Parra
+41109	2	Yum Yum Breakfast Burrito	Parry Gripp
+43485	2	Oh Potato Dog	Parry Gripp
+53012	2	There's a Cat Licking Your Birthday Cake	Parry Gripp
+53515	4	Yo Tengo un Nuevo Amor	Coros Parroquia San Miguel
+57005	2	Soy Parrandero	Los Tucanes De Tijuana
+58015	3	1922 Blues	Charlie Parr
+58955	1	De Parranda	Gerardo Ortiz
+61501	3	Restless Heart	John Parr
+69994	1	Hail to Victory	Peyton Parrish
+74463	4	Arauco Tiene una Pena	Violeta Parra
+74982	3	Chanson légère	Graham Harvey, Jeremy Brown, John Parricelli
+78093	2	Parrandero	Los Palmeras
+84683	2	Over the Red Cedar	Charlie Parr
+86410	2	Turtle	Parry Gripp
+86882	2	Y No Pasa Nada	Parrita
+87896	1	Chica parrandera	La Cumbia
+89848	1	La Parrandera	La Nueva Luna
+93400	2	Baby Yoda (Floating in a Pod)	Parry Gripp
+95171	2	Guinea Pig Olympics	Parry Gripp
+100446	5	Beautiful City	Hunter Parrish
+102943	1	La Carta	Violeta Parra
+103177	5	Lily and Parrots	Sun Kil Moon
+103229	2	Lo que Ves es lo que Soy	Mane de la Parra
+105267	3	Tacocat	Parry Gripp
+106752	2	Al Centro De La Injusticia	Isabel Parra
+109086	2	Happy Muffin	Parry Gripp
+113329	1	This Is the Best Burrito I've Ever Eaten	Parry Gripp
+119050	5	Parranda De Navidad	Tania
+134616	2	Parrandas Inolvidables	Los Betos
+138310	4	Black Hamster	Parry Gripp
+138396	2	Boogie Boogie Hedgehog	Parry Gripp
+138717	3	Cheap Wine	Charlie Parr
+140507	2	HoBo	Charlie Parr
+142460	2	Neon Pegasus	Parry Gripp
+144124	3	Soy Tu Agua	Javiera Parra, Los Imposibles
+145329	2	Violeta Ausente	Violeta Parra
+150979	5	No Te Escondas	Angel Parra Trio, Julian Peña
+154336	1	817 Oakland Avenue	Charlie Parr
+159154	2	Maldito	C. Tangana, The Parrots
+168775	2	Parrot	Stepdad
+169562	2	Según el Favor del Viento	Violeta Parra
+172040	2	All the Nachos You Can Eat	Parry Gripp
+172934	2	Chimpanzee Riding a Segway	Parry Gripp
+174380	2	Hailing Taquitos	Parry Gripp
+182785	3	Glow	Hero DeLano, Jason Parris, Peter Barker
+182949	2	Guinea Pig Bridge	Parry Gripp
+184298	4	Last of the Better Days Ahead	Charlie Parr
+184895	3	Me Fascina La Parrilla	Virus
+186430	2	Sandwich	Parry Gripp
+189037	1	A la una	Violeta Parra
+189158	3	Al Centro de la Injusticia	Violeta Parra
+189469	1	Arranca Arranca	Violeta Parra
+189470	1	Arriba Quemando el Sol	Violeta Parra
+189519	2	Ausencia	Violeta Parra
+189545	1	Ayúdame Valentina	Isabel Parra
+189546	1	Ayúdame Valentina	Violeta Parra
+190156	2	Cantores que reflexionan	Violeta Parra
+190458	2	Coplas del yopo	Violeta Parra
+190462	3	Corazón Maldito	Violeta Parra
+190555	1	Cueca de los poetas	Violeta Parra
+190556	3	Cueca Larga de los Meneses	Violeta Parra
+190647	1	De Cuerpo Entero	Violeta Parra
+190689	2	Décimas venezolanas	Violeta Parra
+190700	2	Del Norte Vengo maruca	Violeta Parra
+191067	3	El Amor	Violeta Parra
+191082	3	El Dia de tu Cumpleaños	Violeta Parra
+191086	1	El Gallo de mi Vecina	Violeta Parra
+191087	2	El Gavilan	Violeta Parra
+191092	1	El guillatun	Violeta Parra
+191093	1	El Hijo Arrepentido	Violeta Parra
+191106	3	El Rin del Angelito	Violeta Parra
+193021	1	Juana Rosa	Violeta Parra
+193246	1	La inhumana	Violeta Parra
+193247	3	La Jardinera	Violeta Parra
+193255	1	La Mariposa	Violeta Parra
+193259	2	La Muerte con Anteojos	Violeta Parra
+193264	1	La Pericona	Violeta Parra
+193281	3	La Violeta y la Parra	Violeta Parra
+193574	4	Lloro	Chiara Parravicini
+193580	2	Lo que Más Quiero	Violeta Parra
+193647	3	Los Pueblos Americanos	Violeta Parra
+193826	2	Maldigo del Alto Cielo	Violeta Parra
+193840	2	Mañana me Voy Pal Norte	Violeta Parra
+193896	2	Mazurquica modernica	Violeta Parra
+194039	3	Miren como sonrien	Violeta Parra
+194837	3	Paloma Ausente	Violeta Parra
+194839	2	Paloma Ingrata	Violeta Parra
+194895	1	Pastelero a Tus Pasteles	Violeta Parra
+195075	1	Por pasarmelo tomado	Violeta Parra
+195157	5	Puerto Mont Esta Temblando	Violeta Parra
+195160	1	Pupila de Águila	Violeta Parra
+195186	1	Que dira el Santo Padre	Violeta Parra
+195188	2	Que He Sacado con Quererte	Violeta Parra
+195192	4	Que Palabra te Dijera	Violeta Parra
+195193	2	Que Pena Siente el Alma	Violeta Parra
+195195	2	Que Tanto Sera	Violeta Parra
+195197	1	Que Vivan los Estudiantes	Violeta Parra
+195220	1	Quisiera Ser Palomita	Violeta Parra
+195238	4	Rainy Day	Janel Parrish
+195501	2	Run Run de Fue Pal Norte	Violeta Parra
+195502	3	Run Run se Fue Pal Norte	Violeta Parra
+197433	1	Verso por la Nina Muerta	Violeta Parra
+197434	2	Verso por Saludo	Violeta Parra
+197468	1	Viva la Luz de Don creador	Violeta Parra
+197485	5	Volver a los 17	Violeta Parra
+197486	2	Volver a los deciesiete	Violeta Parra
+197487	2	Volver a los diecisiete	Violeta Parra
+198006	4	Yo Canto a la Indiferencia	Violeta Parra
+203932	3	One Donut a Day	Parry Gripp
+204431	5	Quiero Que Sepas	Mane de la Parra
+208859	1	Como Dice el Dicho	Mane de la Parra
+220610	1	Lazy Harp Seal Has No Job	Parry Gripp
+222449	2	Punk Rock Parranda	Gogol Bordello
+224159	2	The Whole World's Laughing at Me	Parry Gripp
+226273	5	Blue Parrot	Gorgon City
+231872	2	Shut up and Cheer	Sydney Parra
+237129	4	High Sheriff of Calhoun Parrish	Tony Joe White
+242134	1	Versos para Gladys	Isabel Parra
+244998	4	El Parrandero	La Migra
+249822	3	Star Cat With the Sparkles in Its Eyes	Parry Gripp
+252754	3	Burrito Van	Parry Gripp
+252895	2	Catherine Parr	Rick Wakeman
+261863	3	Dime	La Alta, Santiago Parra
+262494	2	Flores Como Gatos	Colombina Parra
+265760	3	Planet of Nachos	Parry Gripp
+265948	5	Quisiera Ser Yo	Mane de la Parra
+267937	3	Vientos del Pueblo	Isabel Parra
+271216	1	Hace Falta un Guerrillero	Violeta Parra
+272204	2	Jesus.	Darren Parrish, Mike Marshall
+274151	4	Quiero Estar Contigo	Hoja de Parra
+275678	1	Theme from a Wiener Dog Riding a Skateboard	Parry Gripp
+278044	4	Corazón Maldito	Inti-Illimani, Isabel Parra
+278872	2	Flap Like a Parrot	Monkey Rock Music
+279452	1	Here Comes Bowling for Soup	Parry Gripp
+282072	4	Pirate Snail on Broccoli Island	Parry Gripp
+285750	3	Casamiento De Negros	Violeta Parra
+286327	2	Disco Christmas in Hamster Land	Parry Gripp
+290542	2	Snacky Snacktime	Parry Gripp
+291703	3	Una Nueva Historia	Hoja de Parra
+292949	2	Backwards Rabbit	Parry Gripp
+294199	1	En la Frontera	Isabel Parra, Tita Parra, Ángel Parra
+295736	1	Jesus at the Kenmore	Charlie Parr
+297284	6	Parle plus bas - Thème du film "Le Parrain"	Dalida
+299844	3	Wish Me Luck As You Wave Me Goodbye	Harry Parr-Davies, Vera Lynn
+300992	3	California	Hero DeLano, Jason Parris, Peter Barker
+301162	3	Chwarae'N Troi'N Chwerw	Caryl Parry Jones
+303777	3	Let's Do It Again	The Parrots
+304194	2	Me and You and Pikachu	Parry Gripp
+304967	2	Parranda Larga	Jorge Negrete
+308021	1	Amazing Cat You Won't Believe What He Does	Parry Gripp
+311015	1	La Petaquita	Violeta Parra
+312306	1	Parabienes Al Reves	Violeta Parra
+314023	2	To a Scrapyard Bus Stop	Charlie Parr
+315587	4	Boppity Bunny	Parry Gripp
+316505	3	En Esta Tierra Que Tanto Quiero	Isabel Parra
+316894	1	Get up It's Presidents' day	Parry Gripp
+318142	1	La Parranda	Danny Rivera
+319339	5	Parrot, Goat and Rooster	Moddi
+320684	2	The Limerick Soviet	Alun Parry
+321192	2	Vamos a Almorzar	Colombina Parra
+322981	5	Divididos	Hoja de Parra
+324016	3	I Did Something Wrong	The Parrots
+324615	2	La Perra Con el Perro	Angel Parra, Roberto Parra
+325235	4	Moonbeam Song	Parry Gripp
+325465	3	No puedes ser real	Mane de la Parra
+331250	3	Mi Casa Ideal	Colombina Parra
+332184	2	Rompecabezas	Colombina Parra
+332734	4	Superheroe	Hoja de Parra
+333130	4	this house	Thomas Parrish
+336663	3	I Wanna Be A Magician	Parry Gripp
+340217	1	Veintiuno Son los Dolores	Violeta Parra
+341347	2	Barlovento	Angel Parra, Isabel Parra
+342481	2	Easy	Hunter Parrish
+342530	2	El Chuico y la Damajuana	Violeta Parra
+346637	3	Sortir per la Finestra	Marc Parrot
+353441	2	Parry Sound	The Redhill Valleys
+355608	4	Vuelves a Aparecer	Danilo Parra
+356569	4	Amigos	The Parrots
+356920	1	Berlines para los Dos	Colombina Parra
+358121	6	El Picaflor	Angel Parra, Pablo Neruda
+360023	4	La Parrandera	Chanchi, Grupo Cali
+361445	1	Paramientrastanto	Isabel Parra, Piero
+372970	2	Buffett Night (Tonight, I'm a Parrothead)	Paul & Storm
+373502	2	De Mis Pagos	Angel Parra, Isabel Parra
+373877	2	El Circo	Angel Parra
+375833	1	La parranda larga	Los Cantores del Alba
+376713	2	My Wife Left Me	Charlie Parr
+377468	3	Quiero Tenerte	Danilo Parra, José Daniel Parra
+384073	1	La Juana Rosa	Violeta Parra
+384093	1	La Pericona Dice	Violeta Parra
+385490	1	Paimiti	Violeta Parra
+385848	1	Quisiera Ser la Muralla	Angel Parra

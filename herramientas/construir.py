@@ -116,7 +116,7 @@ for (tp, ap), l in gr.items():
     cats = [n for n, r in RC if r.search(gs)] or ([C[k][2]] if C[k][2] in ('pop', 'rock', 'country', 'metal', 'punk', 'reggae') else [])
     if 'rock-espanol' in cats and 'latina' not in cats: cats.append('latina')
     art = ', '.join(i[1][:3]); dur = i[3] or 0
-    S.append(dict(t=t, a=art, tp=tp, ap=ap, pop=pop, y=min([y for y in (G[x[0]][4] for x in l) if y.isdigit() and int(y) > 1900] or ['']), dur=round(dur), bpm=round(i[5] or 0), dif=dificultad(s, dur, i[5]), cap=cejilla(ac, i[7], i[8]) if i[7] is not None else 0, cats=cats, s=s, n=len(l)))
+    S.append(dict(t=t, a=art, tp=tp, ap=ap, pop=pop, y=min([y for y in (G[x[0]][4] for x in l) if y.isdigit() and int(y) > 1900] or ['']), dur=round(dur), bpm=round(i[5] or 0), dif=dificultad(s, dur, i[5]), cap=cejilla(ac, i[7], i[8]) if i[7] is not None else 0, cats=cats, s=s, n=len(l), gs=gs, ts=next((J[x[0]][1].get('c') for x in l if x[0] in J), '')))
 S.sort(key=lambda x: (-x['pop'], x['tp']))
 pickle.dump(S, open('S.pkl', 'wb'))
 print(len(S), 'canciones; dificultad', sorted(collections.Counter(x['dif'] for x in S).items())); print('cejilla', collections.Counter(x['cap'] for x in S[:20000]).most_common(8)); print({n: sum(n in x['cats'] for x in S) for n, _ in CATS})

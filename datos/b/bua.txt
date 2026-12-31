@@ -1,67 +1,336 @@
-6351	9	Construção	Chico Buarque
-8155	8	Cotidiano	Chico Buarque
-11533	1	Buat Aku Tersenyum	Sheila On 7
-13709	10	O Que Será (A Flor Da Terra)	Chico Buarque, Milton Nascimento
-14187	5	Valsinha	Chico Buarque
-20680	4	Jorge Maravilha	Chico Buarque
-21305	2	say you're done with me	Arash Buana
-21433	3	stars	Arash Buana
-24393	2	Bila Takbir Bergema	Rafeah Buang
-27249	2	Demi Kau Dan Si Buah Hati	Pance Pondaag
-30546	4	i'll be friend's with you	Arash Buana
-34011	2	Maniac 2000	Ruaile Buaile
-40527	3	Lelaki Buaya Darat	Ratu
-44676	8	O Caderno	Chico Buarque
-45104	7	Samba Pra Vinícius	Chico Buarque, Toquinho
-48720	2	Niemals geht man so ganz	Ella Endlich, Florian Silbereisen, Patrizio Buanne
-48831	10	Olhos Nos Olhos	Chico Buarque
-50882	2	Buah Hati	Armada
-51068	5	Comerte a Besos	Cande Buasso, Pijama Party
-53487	7	Samba De Orly	Chico Buarque
-57288	5	Minha Historia (Gesubambino)	Chico Buarque
-59953	3	Buat Apa Susah	Koes Plus
-61018	1	Hantu Atau Buaya	Nanasheme
-62559	3	Pedaço De Mim	Chico Buarque, Zizi Possi
-62584	2	Pesanan Buat Kekasih	Spring
-64741	10	Buat Apa Mencoba	Lalahuta
-69447	5	A Rita	Chico Buarque
-78457	4	over the moon	Arash Buana
-81171	4	Buat Sang Puteri	Spider
-97014	4	Quarantine Love	Arash Buana
-100393	10	Deixe A Menina	Chico Buarque
-100413	3	Der Bua	Buntspecht
-107914	4	Fiona	Arash Buana
-118846	4	Special Buat Kamu	Shaggydog
-124838	7	Mungkin Ini Adalah Lagu Yang Paling Sedih Pernah Ku Buat	DOLLA, Naim Daniel
-136792	2	Bei uns in Bayern	Rockaholixs Buam
-138501	1	Funeral de um Lavrador	Chico Buarque
-143419	10	Todo o Sentimento	Chico Buarque
-149411	7	Noite Dos Mascarados	Chico Buarque
-150470	5	Sem Fantasia	Chico Buarque
-152758	10	A Noiva Da Cidade	Chico Buarque
-162652	2	Einfacher Bua	Wanda
-178052	4	Amanda, tua die Hand da weg	Die Pagger Buam
-179665	3	Dua di ned obe	Lenze & De Buam
-181593	10	Joana Francesa	Chico Buarque
-182319	1	Lu rusciu te lu mare	Alla Bua
-187680	1	Bubi, Bubi noch einmal	Die Pagger Buam
-196592	2	Buat Seorang Kekasih	Slam
-200997	10	O Que Será (À Flor da Pele)	Chico Buarque
-215683	3	Forever Begins Tonight	Patrizio Buanne
-219603	4	Selasih Ku Sayang	Ahmad Jais, Datin Rafeah Buang
-234455	4	Kau Buatku Berarti	Tiket
-234548	3	Kubersyukur Buat KasihMu	Welyar Kauntu
-235326	10	Mil Perdões	Chico Buarque
-236628	1	Rose von Südtirol	Alpenfrieden Buam
-244581	3	Parla Piu Piano	Patrizio Buanne
-253236	2	Ratok Buaian	Ipank
-260134	5	Ludo Real	Chico Buarque, Vinicius Cantuaria
-260841	10	O Meu Amor	Chico Buarque
-264857	4	Buaya Angkatan Darat	The Panasdalam
-271225	6	Un Angelo	Patrizio Buanne
-288137	3	Buah Hati	Ihsan
-302724	2	Buachaill on Eirne	The Corrs
-327020	2	Titip Rindu Buat Ayah	Ebiet G. Ade
-351766	6	Apa Yang Kan Kau Buat?	Adon
-353222	10	Eu Te Amo	Antônio Carlos Jobim, Chico Buarque, Roberto Taufic
-370763	5	Io che amo solo te	Chiara Civello, Chico Buarque
+6839	9	Construção	Chico Buarque
+8710	8	Cotidiano	Chico Buarque
+12299	1	Buat Aku Tersenyum	Sheila On 7
+14514	10	O Que Será (A Flor Da Terra)	Chico Buarque, Milton Nascimento
+15005	5	Valsinha	Chico Buarque
+21980	4	Jorge Maravilha	Chico Buarque
+22649	2	say you're done with me	Arash Buana
+22793	3	stars	Arash Buana
+26016	2	Bila Takbir Bergema	Rafeah Buang
+29024	2	Demi Kau Dan Si Buah Hati	Pance Pondaag
+32528	4	i'll be friend's with you	Arash Buana
+36173	2	Maniac 2000	Ruaile Buaile
+42969	3	Lelaki Buaya Darat	Ratu
+47571	8	O Caderno	Chico Buarque
+48063	7	Samba Pra Vinícius	Chico Buarque, Toquinho
+51848	2	Niemals geht man so ganz	Ella Endlich, Florian Silbereisen, Patrizio Buanne
+51974	10	Olhos Nos Olhos	Chico Buarque
+54080	2	Buah Hati	Armada
+54271	5	Comerte a Besos	Cande Buasso, Pijama Party
+56722	7	Samba De Orly	Chico Buarque
+60731	5	Minha Historia (Gesubambino)	Chico Buarque
+63539	3	Buat Apa Susah	Koes Plus
+64649	1	Hantu Atau Buaya	Nanasheme
+66249	3	Pedaço De Mim	Chico Buarque, Zizi Possi
+66275	2	Pesanan Buat Kekasih	Spring
+68590	10	Buat Apa Mencoba	Lalahuta
+74145	7	A Banda	Chico Buarque
+74149	7	A Cidade Ideal	Chico Buarque
+74159	9	A Foto Da Capa	Chico Buarque
+74160	3	A Galinha	Chico Buarque
+74163	10	A Historia de Lily Braun	Chico Buarque
+74173	10	A Mais Bonita	Chico Buarque
+74181	10	A Moça Do Sonho	Chico Buarque
+74183	10	A Mulher de Cada Porto	Chico Buarque
+74187	9	A permuta Dos Santos	Chico Buarque
+74194	5	A Rita	Chico Buarque
+74195	10	A Rosa	Chico Buarque
+74200	7	A televisao	Chico Buarque
+74206	9	A Valsa Dos clows	Chico Buarque
+74207	9	A violeira	Chico Buarque
+74208	9	A Volta Do malandro	Chico Buarque
+74215	2	Abandono	Chico Buarque
+74224	3	Acalanto	Chico Buarque
+74228	9	Acorda Amor	Chico Buarque
+74249	3	Agora Falando Serio	Chico Buarque
+74256	9	Ai se Eles me pegam Agora	Chico Buarque
+74344	7	Almanaque	Chico Buarque
+74347	5	Alo Liberdade	Chico Buarque
+74357	10	Amando sobre Os jornais	Chico Buarque
+74358	8	Amanhã Ninguém Sabe	Chico Buarque
+74376	10	Amor Barato	Chico Buarque
+74408	10	Angelica	Chico Buarque
+74430	5	Ano Novo	Chico Buarque
+74432	10	Años dourados	Chico Buarque
+74462	10	Aquela Mulher	Chico Buarque
+74472	10	As atrizes	Chico Buarque
+74473	10	As Caravanas	Chico Buarque
+74474	8	As Cartas	Chico Buarque
+74475	10	As minhas Meninas	Chico Buarque
+74477	10	As Vitrines	Chico Buarque
+74486	10	Assentamento	Chico Buarque
+74492	10	Ate pensei	Chico Buarque
+74493	10	Ate Segunda Feira	Chico Buarque
+74497	10	Atrás Da Porta	Chico Buarque
+74561	5	Baioque	Chico Buarque
+74571	10	Bancarrota Blues	Chico Buarque
+74577	9	Barafunda	Chico Buarque
+74578	10	Barbara	Chico Buarque
+74582	10	Basta um Dia	Chico Buarque
+74583	10	Bastidores	Chico Buarque
+74586	7	Baticum	Chico Buarque
+74607	10	Beatriz	Chico Buarque
+74640	9	Bem Querer	Chico Buarque
+74643	10	Benvinda	Chico Buarque
+74672	4	Bicharia	Chico Buarque
+74688	10	Biscate	Chico Buarque
+74741	10	Blues Pra Bia	Chico Buarque
+74745	8	Boi Voador Não Pode	Chico Buarque
+74747	10	Bolero Blues	Chico Buarque
+74748	8	Bom conselho	Chico Buarque
+74749	10	Bom Tempo	Chico Buarque
+74799	10	Brejo Da Cruz	Chico Buarque
+74855	7	Bye Bye Brasil	Chico Buarque
+74867	8	Calice	Chico Buarque
+74907	6	Canção de Natal	Chico Buarque
+74908	10	Canção de pedroca	Chico Buarque
+74909	7	Canção Dos Olhos	Chico Buarque
+74919	10	Cantando no Toro	Chico Buarque
+74925	6	Capital Do Samba	Chico Buarque
+74926	10	Cara a Cara	Chico Buarque
+74927	2	Carcara	Chico Buarque
+74931	10	Carioca	Chico Buarque
+74933	10	Carolina	Chico Buarque
+74935	10	Carta Ao Tom 74	Chico Buarque
+74942	10	Casualmente	Chico Buarque
+74955	10	Cecilia	Chico Buarque
+74983	10	Chao de esmeraldas	Chico Buarque
+74993	10	Chega de Saudade	Chico Buarque
+75013	10	Choro Bandido	Chico Buarque
+75037	5	Ciranda Da Bailarina	Chico Buarque
+75075	9	Com Açúcar Com Afeto	Chico Buarque
+75138	7	Copo vazio	Chico Buarque
+75143	10	Cordao	Chico Buarque
+75146	10	Corrente	Chico Buarque
+75284	9	De Todas As maneiras	Chico Buarque
+75287	10	De Volta Ao Samba	Chico Buarque
+75325	5	Desafío Do malandro	Chico Buarque
+75326	10	Desaforos	Chico Buarque
+75327	10	Desalento	Chico Buarque
+75331	10	Desencontro	Chico Buarque
+75348	4	Deus Lhe Pague	Chico Buarque
+75395	5	Divina Dama	Chico Buarque
+75478	7	Doze Años	Chico Buarque
+75515	10	Dueto	Chico Buarque
+75520	10	Dura Na Queda	Chico Buarque
+75528	5	E se	Chico Buarque
+75576	9	Ela desatinou	Chico Buarque
+75577	10	Ela Faz Cinema	Chico Buarque
+75590	10	Embarcacao	Chico Buarque
+75632	8	Essa Moça Ta Diferente	Chico Buarque
+75633	10	Essa Pequeña	Chico Buarque
+75635	9	Estacao derradeira	Chico Buarque
+75686	7	Exaltacao a tiradentes	Chico Buarque
+75705	4	Fado Tropical	Chico Buarque
+75731	10	Fantasia	Chico Buarque
+75769	9	Feijoada completa	Chico Buarque
+75776	8	Festa imodesta	Chico Buarque
+75780	10	Fica	Chico Buarque
+75788	9	Filosofía	Chico Buarque
+75825	6	Flor Da idade	Chico Buarque
+75837	10	Folhetim	Chico Buarque
+75863	4	Formosa	Chico Buarque
+75866	7	Fortaleza	Chico Buarque
+75927	10	Futuros Amantes	Chico Buarque
+75951	9	Gente Humilde	Chico Buarque
+76077	10	Grande Hotel	Chico Buarque
+76277	5	Hino de Duran	Chico Buarque
+76279	5	Historia de Uma Gata	Chico Buarque
+76312	10	Homenagem Ao malandro	Chico Buarque
+76607	9	Il Nome Di Maria	Chico Buarque
+76610	9	Ilmo Sr Ciro Monteiro	Chico Buarque
+76611	10	Imagina	Chico Buarque
+76650	10	Injuriado	Chico Buarque
+76665	8	Introducao para a turma Do funil	Chico Buarque
+76672	2	Iolanda	Chico Buarque
+76675	10	Iracema voou	Chico Buarque
+76720	10	Ja Passou	Chico Buarque
+76737	9	Januaria	Chico Buarque
+76765	10	Jogo de Bola	Chico Buarque
+76776	7	Juca	Chico Buarque
+76937	10	La nuit des masques	Chico Buarque
+76955	9	Labareda	Chico Buarque
+76956	10	Labia	Chico Buarque
+76962	4	Lágrima	Chico Buarque
+77037	7	Leo	Chico Buarque
+77079	10	Leve	Chico Buarque
+77097	10	Ligia	Chico Buarque
+77113	8	Linguagem Do Morro	Chico Buarque
+77176	5	Logo Eu	Chico Buarque
+77179	10	Lola	Chico Buarque
+77303	7	Lua Cheia	Chico Buarque
+77311	10	Luiza	Chico Buarque
+77327	8	Madalena Foi Pro Mar	Chico Buarque
+77351	10	Malandro Quando morre	Chico Buarque
+77361	9	Mambembe	Chico Buarque
+77369	10	Maninha	Chico Buarque
+77397	10	Massarandupio	Chico Buarque
+77418	2	Me Deixe Mudo	Chico Buarque
+77438	10	Medo de Amar	Chico Buarque
+77457	10	Meninos Eu Vi	Chico Buarque
+77476	8	Meu Caro Amigo	Chico Buarque
+77477	2	Meu Caro barao	Chico Buarque
+77478	6	Meu Namorado	Chico Buarque
+77479	6	Meu Refrão	Chico Buarque
+77527	4	Minha Canção	Chico Buarque
+77528	5	Minha Historia	Chico Buarque
+77589	9	Morena de Angola	Chico Buarque
+77592	10	Morro Dois Irmãos	Chico Buarque
+77593	1	Morte E Vida Severina	Chico Buarque
+77602	10	Moto continuo	Chico Buarque
+77629	6	Mulher faladeira	Chico Buarque
+77630	10	Mulher Vou Dizer Quanto Eu te Amo	Chico Buarque
+77631	4	Mulheres de atenas	Chico Buarque
+77675	9	Na Carreira	Chico Buarque
+77676	9	Na Ilha de Lia no Barco de Rosa	Chico Buarque
+77690	9	Não Existe Pecado Ao Sul Do equador	Chico Buarque
+77691	10	Não Fala de Maria	Chico Buarque
+77692	8	Não Sonho Mais	Chico Buarque
+77752	10	Nicanor	Chico Buarque
+77766	10	Nina	Chico Buarque
+77828	7	Non vuoi AsCoLTare	Chico Buarque
+77835	10	Nosso Bolero	Chico Buarque
+77865	6	Notícia de jornal	Chico Buarque
+77870	10	Novo Amor	Chico Buarque
+77886	10	Nuvem Negra	Chico Buarque
+77893	3	O casamento Dos pequenos Burgueses	Chico Buarque
+77894	3	O cio Da Terra	Chico Buarque
+77895	10	O Circo Místico	Chico Buarque
+77897	10	O Filho que Eu Quero ter	Chico Buarque
+77898	10	O futebol	Chico Buarque
+77899	1	O Jumento	Chico Buarque
+77900	10	O malandro	Chico Buarque
+77901	10	O Meu Guri	Chico Buarque
+77904	10	O Ultimo Blues	Chico Buarque
+77905	9	O Velho	Chico Buarque
+77906	6	O Velho Francisco	Chico Buarque
+77914	5	Ode Aos ratos	Chico Buarque
+77940	8	Ole Ola	Chico Buarque
+77941	10	Olha Maria	Chico Buarque
+78014	4	Os inconfidentes	Chico Buarque
+78032	10	Outros Sonhos	Chico Buarque
+78059	8	Palavra de Mulher	Chico Buarque
+78081	10	Paratodos	Chico Buarque
+78097	4	Partido Alto	Chico Buarque
+78102	10	Passará	Chico Buarque
+78103	10	Passaredo	Chico Buarque
+78120	5	Pedro pedreiro	Chico Buarque
+78124	7	Pelas tabelas	Chico Buarque
+78168	10	Piano Na mangueira	Chico Buarque
+78183	6	Piruetas	Chico Buarque
+78186	10	Pivete	Chico Buarque
+78208	10	Pois E	Chico Buarque
+78314	10	Qualquer Canção	Chico Buarque
+78325	10	Que Sera	Chico Buarque
+78327	3	Que Tal um Samba	Chico Buarque
+78333	10	Quem te viu Quem te ve	Chico Buarque
+78334	7	Querido Diario	Chico Buarque
+78335	10	Queste E Quelle	Chico Buarque
+78365	4	Realejo	Chico Buarque
+78373	9	Receita Pra Virar casaca de nenem	Chico Buarque
+78374	8	Recife Cidade lendaria	Chico Buarque
+78405	10	Renata Maria	Chico Buarque
+78438	10	Rio 42	Chico Buarque
+78465	6	Roda Viva	Chico Buarque
+78471	10	Romance	Chico Buarque
+78482	9	Rosa Dos Ventos	Chico Buarque
+78493	10	Rubato	Chico Buarque
+78529	10	Sabia	Chico Buarque
+78554	10	Samba Do Grande Amor	Chico Buarque
+78555	10	Samba E amore	Chico Buarque
+78556	4	Samba erudito	Chico Buarque
+78557	9	Samba para Vinícius	Chico Buarque
+78616	10	Se Eu Soubesse	Chico Buarque
+78642	7	Sem Açúcar	Chico Buarque
+78643	9	Sem Compromisso	Chico Buarque
+78644	10	Sem Você	Chico Buarque
+78645	10	Sem Você 2	Chico Buarque
+78649	10	Sempre	Chico Buarque
+78658	8	Sentimental	Chico Buarque
+78665	5	Sera que Cristina Volta	Chico Buarque
+78777	10	Sinal Fechado	Chico Buarque
+78785	8	Sinha	Chico Buarque
+78839	10	Sob Medida	Chico Buarque
+78842	10	Sobre Todas As Coisas	Chico Buarque
+78903	10	Soneto	Chico Buarque
+78909	8	Sonho de um Carnaval	Chico Buarque
+78910	10	Sonhos Sonhos São	Chico Buarque
+78920	9	Sou Eu	Chico Buarque
+79045	10	Suburbano Coração	Chico Buarque
+79046	8	Suburbio	Chico Buarque
+79154	10	Tango de Nancy	Chico Buarque
+79158	6	Tanta Saudade	Chico Buarque
+79160	10	Tantas Palavras	Chico Buarque
+79161	6	Tanto Amar	Chico Buarque
+79163	3	Tanto Mar	Chico Buarque
+79169	9	Tatuagem	Chico Buarque
+79203	9	Tem Mais Samba	Chico Buarque
+79212	8	Teresinha	Chico Buarque
+79213	6	Terezinha	Chico Buarque
+79501	10	Tipo um Baião	Chico Buarque
+79503	10	Tira As Maos de Mim	Chico Buarque
+79514	10	To voltando	Chico Buarque
+79521	10	Todo Sentimento	Chico Buarque
+79522	4	Todos Juntos	Chico Buarque
+79563	7	Traduzir se	Chico Buarque
+79569	10	Trapacas	Chico Buarque
+79585	9	Trocando Em miudos	Chico Buarque
+79618	9	Tua Cantiga	Chico Buarque
+79653	10	Um Chorinho	Chico Buarque
+79654	4	Um Dia de Cão	Chico Buarque
+79655	10	Uma Canção desnaturada	Chico Buarque
+79656	10	Uma Menina	Chico Buarque
+79657	10	Uma Palavra	Chico Buarque
+79727	8	Vai levando	Chico Buarque
+79728	10	Vai Passar	Chico Buarque
+79729	7	Vai trabalhar Vagabundo	Chico Buarque
+79736	10	Valsa brasileira	Chico Buarque
+79749	4	Vence Na Vida Quem Diz Sim	Chico Buarque
+79767	9	Vida	Chico Buarque
+79786	10	Viver Do Amor	Chico Buarque
+79791	6	Você Não Ouviu	Chico Buarque
+79792	8	Você Não Sabe Amar	Chico Buarque
+79793	10	Você Vai me Seguir	Chico Buarque
+79799	10	Voltei a Cantar	Chico Buarque
+80088	10	Xote de navegacao	Chico Buarque
+80123	1	Yolanda	Chico Buarque
+84682	4	over the moon	Arash Buana
+87730	4	Buat Sang Puteri	Spider
+104387	4	Quarantine Love	Arash Buana
+108012	10	Deixe A Menina	Chico Buarque
+108035	3	Der Bua	Buntspecht
+116306	4	Fiona	Arash Buana
+127568	4	Special Buat Kamu	Shaggydog
+134012	7	Mungkin Ini Adalah Lagu Yang Paling Sedih Pernah Ku Buat	DOLLA, Naim Daniel
+146632	2	Bei uns in Bayern	Rockaholixs Buam
+148361	1	Funeral de um Lavrador	Chico Buarque
+153311	10	Todo o Sentimento	Chico Buarque
+159766	7	Noite Dos Mascarados	Chico Buarque
+160881	5	Sem Fantasia	Chico Buarque
+163340	10	A Noiva Da Cidade	Chico Buarque
+173620	2	Einfacher Bua	Wanda
+189317	4	Amanda, tua die Hand da weg	Die Pagger Buam
+191003	3	Dua di ned obe	Lenze & De Buam
+192994	10	Joana Francesa	Chico Buarque
+193744	1	Lu rusciu te lu mare	Alla Bua
+199287	1	Bubi, Bubi noch einmal	Die Pagger Buam
+208437	2	Buat Seorang Kekasih	Slam
+212885	10	O Que Será (À Flor da Pele)	Chico Buarque
+227820	3	Forever Begins Tonight	Patrizio Buanne
+231754	4	Selasih Ku Sayang	Ahmad Jais, Datin Rafeah Buang
+246850	4	Kau Buatku Berarti	Tiket
+246943	3	Kubersyukur Buat KasihMu	Welyar Kauntu
+247785	10	Mil Perdões	Chico Buarque
+249156	1	Rose von Südtirol	Alpenfrieden Buam
+257202	3	Parla Piu Piano	Patrizio Buanne
+265985	2	Ratok Buaian	Ipank
+272913	5	Ludo Real	Chico Buarque, Vinicius Cantuaria
+273621	10	O Meu Amor	Chico Buarque
+277639	4	Buaya Angkatan Darat	The Panasdalam
+284007	6	Un Angelo	Patrizio Buanne
+300929	3	Buah Hati	Ihsan
+315655	2	Buachaill on Eirne	The Corrs
+339951	2	Titip Rindu Buat Ayah	Ebiet G. Ade
+364697	6	Apa Yang Kan Kau Buat?	Adon
+366153	10	Eu Te Amo	Antônio Carlos Jobim, Chico Buarque, Roberto Taufic
+383694	5	Io che amo solo te	Chiara Civello, Chico Buarque

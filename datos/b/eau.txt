@@ -1,25 +1,25 @@
-4318	5	Goutte d'eau	Ninho
-8470	7	Les eaux de mars	Graham Harvey, Jeremy Brown, Jim Tomlinson
-44710	2	Oiseau	Bertrand Belin, Laurent Bardainne, Tigre d'Eau Douce
-55343	2	C'est de l'eau	Les Enfantastiques
-66669	8	Les eaux de Mars	Georges Moustaki
-93792	3	Dans la lune au fond de l'eau	Tri Yann
-102246	1	L'âme dans l'eau	Mylène Farmer
-121488	3	Chanson d'eau douce	Tire Le Coyote
-127346	2	Trou d'eau	Gab Bouchard
-170410	4	Couleur menthe à l'eau	Eddy Mitchell
-206038	4	Dans l'eau de vie de l'arbre	Le Vent du Nord
-223490	4	Dans l'eau de la claire fontaine	Georges Brassens
-251422	2	L'eau des bayous	Soldat Louis
-251423	2	L'eau vive	Guy Béart
-251589	1	Les mains dans l'eau frette	Quimorucru
-252984	4	Piano dans l'eau	Dick Annegarn
-264462	3	Au bord de l'eau	De Palmas
-276221	3	Mon village au fond de l'eau	Marie Laforêt
-311796	3	Les artistes d'eau douce	Pierre Rapsat
-324212	2	L'eau entre mes doigts	P'tit Belliveau
-353046	5	Eau salée	Stéphanie Lapointe
-362891	1	La menthe à l'eau	Renaud
-364418	1	Porteurs d'eau	Richard Séguin
-371106	5	L'eau des roses	Fabrice Mauss
-372781	3	Porteuse d'eau	Anne Sylvestre
+4678	5	Goutte d'eau	Ninho
+9034	7	Les eaux de mars	Graham Harvey, Jeremy Brown, Jim Tomlinson
+47615	2	Oiseau	Bertrand Belin, Laurent Bardainne, Tigre d'Eau Douce
+58633	2	C'est de l'eau	Les Enfantastiques
+70900	8	Les eaux de Mars	Georges Moustaki
+101118	3	Dans la lune au fond de l'eau	Tri Yann
+110081	1	L'âme dans l'eau	Mylène Farmer
+130392	3	Chanson d'eau douce	Tire Le Coyote
+136712	2	Trou d'eau	Gab Bouchard
+181520	4	Couleur menthe à l'eau	Eddy Mitchell
+217982	4	Dans l'eau de vie de l'arbre	Le Vent du Nord
+235674	4	Dans l'eau de la claire fontaine	Georges Brassens
+264110	2	L'eau des bayous	Soldat Louis
+264111	2	L'eau vive	Guy Béart
+264300	1	Les mains dans l'eau frette	Quimorucru
+265726	4	Piano dans l'eau	Dick Annegarn
+277244	3	Au bord de l'eau	De Palmas
+289003	3	Mon village au fond de l'eau	Marie Laforêt
+324727	3	Les artistes d'eau douce	Pierre Rapsat
+337143	2	L'eau entre mes doigts	P'tit Belliveau
+365977	5	Eau salée	Stéphanie Lapointe
+375822	1	La menthe à l'eau	Renaud
+377349	1	Porteurs d'eau	Richard Séguin
+384037	5	L'eau des roses	Fabrice Mauss
+385712	3	Porteuse d'eau	Anne Sylvestre

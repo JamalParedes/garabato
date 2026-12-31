@@ -1,75 +1,75 @@
-26007	2	Scott Pilgrim vs. the World Ruined a Whole Generation of Women	Negative XP
-33404	5	Hentian Ini	Xpdc
-38431	3	Titian Perjalanan	Xpdc
-48669	2	Nafisa	Xpdc
-52790	2	Mkultra Victim	Negative XP
-62968	2	Semangat Yang Hilang	Xpdc
-69506	2	Aku Masih Disini	Xpdc
-77636	1	Life is An RPG and I Fucked Up My Build	Negative XP
-81527	5	Ct Cinta Kenangan Silam	Xpdc
-86221	3	You Shouldn't Be Allowed to Listen to Music If You Watch the Needle Drop	Negative XP
-88432	2	Hidup Bersama	Xpdc
-92677	4	A Punk Song	Negative XP
-100671	3	Egirl	Negative XP
-106502	4	Beamer Boy	Negative XP
-109467	3	Left On Read	Negative XP
-113453	4	Anime	Negative XP
-113623	3	Bahalol	Xpdc
-114341	4	Cops Beating Down on Hippie Scum at the 1968 Democratic National Convention	Negative XP
-118343	2	Sakinah	Xpdc
-122662	2	FPS	Negative XP
-126247	5	Sink into the Ground	Negative XP
-131671	4	Kabus Semalam	Xpdc
-132577	5	Mkultra Support Group	Negative XP
-139219	4	I Can't Sleep	Negative XP
-140869	5	Murder on My Mind	Negative XP
-144396	4	1965	Negative XP
-151248	2	Teman	Xpdc
-154278	2	Die Alone	Negative XP
-155197	4	Goodbye	Negative XP
-164544	2	Kurt Cobain Says I Don't Have a God in Come As You Are Because the Song is About Selling Your Soul	Negative XP
-164954	4	Lost and Found	Negative XP
-167235	4	Stop Talking	Negative XP
-168461	5	Watch Me Bleed	Negative XP
-172915	4	Khilaf	Xpdc
-175304	2	Sedekah	Xpdc
-177832	2	Abadikah Tragedi	Xpdc
-179243	5	Curahan Rasa	Xpdc
-180363	4	Girls Are Dumb	Negative XP
-187684	2	Bukan Milik Aku	Xpdc
-187868	4	Cekal	Xpdc
-202435	4	Stare at the Floor	Negative XP
-210393	4	Punch the Wall	Negative XP
-213737	3	Apa Lagi Nak Dikenang	Xpdc
-213738	2	Apa Nak Dikata ((Unmetal))	Xpdc
-216430	3	Hugs Not Drugs	Negative XP
-217405	3	Langsung Tak Faham (Unmetal)	Xpdc
-220881	5	Thotiana	Negative XP
-220948	2	Tired of Living and Scared of Dying	Negative XP
-221034	3	Torpor	Negative XP
-225133	4	I Can't Count or Read	Negative XP
-228338	2	Shutdown	Negative XP
-229072	2	The Angels in Heaven Sigh My Name	Negative XP
-231188	5	Bad Guy	Negative XP
-233827	2	I Hate Myself and Everybody Else	Negative XP
-234630	4	Lagu Dari Aku	Xpdc
-237622	3	Thanks for Nothing	Negative XP
-238264	3	True	Negative XP
-238270	2	Trust Issues	Negative XP
-246979	3	Wasting My Time	Negative XP
-249149	3	Detective Conan Main Theme	Xpresso
-253608	3	Senapang Patah	Xpdc
-254684	3	The Way I Feel	XPTL
-257942	4	F Minus	Negative XP
-258257	1	Girlfriend	Negative XP
-261414	2	Raja Kertas	Xpdc
-262260	1	Steel Chair Headshot	Negative XP
-263910	3	You Put My Head in a Noose	Negative XP
-265105	4	Cinta Abadi	Xpdc
-267309	1	In My Dreams	Negative XP
-268127	4	Lost Within	Xplore Yesterday
-268900	2	Nowhere, USA	Negative XP
-269736	3	Same Way	Blaxx, XplicitMevon
-273381	3	Daydream	Negative XP
-285673	5	Student Loans	Negative XP
-327718	1	xplodineyez	Field Medic
+27715	2	Scott Pilgrim vs. the World Ruined a Whole Generation of Women	Negative XP
+35565	5	Hentian Ini	Xpdc
+40715	3	Titian Perjalanan	Xpdc
+51796	2	Nafisa	Xpdc
+56015	2	Mkultra Victim	Negative XP
+66671	2	Semangat Yang Hilang	Xpdc
+74271	2	Aku Masih Disini	Xpdc
+83671	1	Life is An RPG and I Fucked Up My Build	Negative XP
+88101	5	Ct Cinta Kenangan Silam	Xpdc
+92911	3	You Shouldn't Be Allowed to Listen to Music If You Watch the Needle Drop	Negative XP
+95369	2	Hidup Bersama	Xpdc
+99976	4	A Punk Song	Negative XP
+108329	3	Egirl	Negative XP
+114850	4	Beamer Boy	Negative XP
+117878	3	Left On Read	Negative XP
+121942	4	Anime	Negative XP
+122122	3	Bahalol	Xpdc
+122866	4	Cops Beating Down on Hippie Scum at the 1968 Democratic National Convention	Negative XP
+127048	2	Sakinah	Xpdc
+131657	2	FPS	Negative XP
+135532	5	Sink into the Ground	Negative XP
+141292	4	Kabus Semalam	Xpdc
+142245	5	Mkultra Support Group	Negative XP
+149080	4	I Can't Sleep	Negative XP
+150737	5	Murder on My Mind	Negative XP
+154295	4	1965	Negative XP
+161700	2	Teman	Xpdc
+164970	2	Die Alone	Negative XP
+165921	4	Goodbye	Negative XP
+175561	2	Kurt Cobain Says I Don't Have a God in Come As You Are Because the Song is About Selling Your Soul	Negative XP
+175975	4	Lost and Found	Negative XP
+178285	4	Stop Talking	Negative XP
+179521	5	Watch Me Bleed	Negative XP
+184081	4	Khilaf	Xpdc
+186526	2	Sedekah	Xpdc
+189092	2	Abadikah Tragedi	Xpdc
+190561	5	Curahan Rasa	Xpdc
+191726	4	Girls Are Dumb	Negative XP
+199292	2	Bukan Milik Aku	Xpdc
+199488	4	Cekal	Xpdc
+214334	4	Stare at the Floor	Negative XP
+222448	4	Punch the Wall	Negative XP
+225862	3	Apa Lagi Nak Dikenang	Xpdc
+225863	2	Apa Nak Dikata ((Unmetal))	Xpdc
+228568	3	Hugs Not Drugs	Negative XP
+229549	3	Langsung Tak Faham (Unmetal)	Xpdc
+233036	5	Thotiana	Negative XP
+233104	2	Tired of Living and Scared of Dying	Negative XP
+233190	3	Torpor	Negative XP
+237336	4	I Can't Count or Read	Negative XP
+240556	2	Shutdown	Negative XP
+241298	2	The Angels in Heaven Sigh My Name	Negative XP
+243453	5	Bad Guy	Negative XP
+246216	2	I Hate Myself and Everybody Else	Negative XP
+247050	4	Lagu Dari Aku	Xpdc
+250175	3	Thanks for Nothing	Negative XP
+250822	3	True	Negative XP
+250828	2	Trust Issues	Negative XP
+259600	3	Wasting My Time	Negative XP
+261800	3	Detective Conan Main Theme	Xpresso
+266359	3	Senapang Patah	Xpdc
+267444	3	The Way I Feel	XPTL
+270719	4	F Minus	Negative XP
+271034	1	Girlfriend	Negative XP
+274194	2	Raja Kertas	Xpdc
+275040	1	Steel Chair Headshot	Negative XP
+276692	3	You Put My Head in a Noose	Negative XP
+277887	4	Cinta Abadi	Xpdc
+280091	1	In My Dreams	Negative XP
+280909	4	Lost Within	Xplore Yesterday
+281682	2	Nowhere, USA	Negative XP
+282518	3	Same Way	Blaxx, XplicitMevon
+286163	3	Daydream	Negative XP
+298455	5	Student Loans	Negative XP
+340649	1	xplodineyez	Field Medic

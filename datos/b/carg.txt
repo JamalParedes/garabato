@@ -1,45 +1,47 @@
-18267	4	En Redondel	Ella Es Tan Cargosa
-40908	3	Ni Siquiera Entre Tus Brazos	Ella Es Tan Cargosa
-45296	2	Skip a Rope	Henson Cargill
-52578	4	Llueve	Ella Es Tan Cargosa
-56862	2	la carga blanca	Los Alegres De Teran
-60256	2	Dacă ploaia s-ar opri (ploaia)	Cargo
-74823	1	Ziua vrăjitoarelor	Cargo
-81862	2	El Cargo del 5	Revolver Cannabis
-83595	2	Makedo	Cargo Orkestar, Darko Rundek
-84629	2	Ruke	Cargo Orkestar, Darko Rundek
-97101	5	Refugio	Ella Es Tan Cargosa
-126201	3	Siete acordes	Ella Es Tan Cargosa
-129975	1	El cargol treubanya	Lali BeGood
-136532	2	Aproape de voi	Cargo
-137152	2	Ca o stea	Cargo
-141192	1	Nu mai am țigări	Cargo
-154354	3	Doi pași în urma ta	Cargo
-170135	2	Cargill	King Creosote
-178359	3	Batacanda	Cargo
-196049	4	Arma Cargada	Axel Fiks
-200289	2	Mama	Cargo
-213666	1	Anarhia	Cargo
-217959	2	Margo's Cargo	Stompin' Tom Connors
-227044	3	Ni Siquiera Entre Tus Brazos	Coti, Ella Es Tan Cargosa
-230617	2	1989	Cargo
-239953	3	Black Jack County Chain	Henson Cargill
-240273	2	Carguen, Apunten, Fuego	Joaquín Sabina
-243067	3	La Infancia En Un Cargador	Reincidentes
-244711	4	Por Entre los Techos	Ella Es Tan Cargosa
-249104	3	Defensas Bajas	Ella Es Tan Cargosa
-249552	4	Enero	Ella Es Tan Cargosa
-265942	5	Exequias	Ella Es Tan Cargosa
-268265	6	Making Of de Canción Beatle	Ella Es Tan Cargosa
-276481	3	No Lejos	Ella Es Tan Cargosa
-294432	4	When I Sleep I Disappear	Cargo City
-295701	4	Cargo de Conciencia	2 minutos
-305348	4	Libro de Quejas	Ella Es Tan Cargosa
-310634	4	Giras	Ella Es Tan Cargosa
-319598	6	Sol	Ella Es Tan Cargosa
-324285	2	Las Luces	Ella Es Tan Cargosa
-328804	2	Carga Con Su Peso	La KGB
-328805	2	Cargando Tu Cruz	Industria del Amor
-360272	4	Clasa muncitoare	Cargo
-361212	3	Feel Alright	Cargoe
-373554	4	Smoke in Your Eyes	Eliana Cargnelutti
+19403	4	En Redondel	Ella Es Tan Cargosa
+43376	3	Ni Siquiera Entre Tus Brazos	Ella Es Tan Cargosa
+48271	2	Skip a Rope	Henson Cargill
+55798	4	Llueve	Ella Es Tan Cargosa
+58690	4	Cargamos	Bersuit Vergarabat
+60252	2	la carga blanca	Los Alegres De Teran
+63857	2	Dacă ploaia s-ar opri (ploaia)	Cargo
+80206	1	Ziua vrăjitoarelor	Cargo
+88449	2	El Cargo del 5	Revolver Cannabis
+90221	2	Makedo	Cargo Orkestar, Darko Rundek
+91279	2	Ruke	Cargo Orkestar, Darko Rundek
+104475	5	Refugio	Ella Es Tan Cargosa
+135484	3	Siete acordes	Ella Es Tan Cargosa
+137659	3	A la carga mi Rock and Roll	La Renga
+139501	1	El cargol treubanya	Lali BeGood
+146369	2	Aproape de voi	Cargo
+146994	2	Ca o stea	Cargo
+151060	1	Nu mai am țigări	Cargo
+165048	3	Doi pași în urma ta	Cargo
+181238	2	Cargill	King Creosote
+189639	3	Batacanda	Cargo
+207894	4	Arma Cargada	Axel Fiks
+212171	2	Mama	Cargo
+225791	1	Anarhia	Cargo
+230104	2	Margo's Cargo	Stompin' Tom Connors
+239255	3	Ni Siquiera Entre Tus Brazos	Coti, Ella Es Tan Cargosa
+242851	2	1989	Cargo
+252545	3	Black Jack County Chain	Henson Cargill
+252868	2	Carguen, Apunten, Fuego	Joaquín Sabina
+255677	3	La Infancia En Un Cargador	Reincidentes
+257332	4	Por Entre los Techos	Ella Es Tan Cargosa
+261753	3	Defensas Bajas	Ella Es Tan Cargosa
+262221	4	Enero	Ella Es Tan Cargosa
+278724	5	Exequias	Ella Es Tan Cargosa
+281047	6	Making Of de Canción Beatle	Ella Es Tan Cargosa
+289263	3	No Lejos	Ella Es Tan Cargosa
+307362	4	When I Sleep I Disappear	Cargo City
+308632	4	Cargo de Conciencia	2 minutos
+318279	4	Libro de Quejas	Ella Es Tan Cargosa
+323565	4	Giras	Ella Es Tan Cargosa
+332529	6	Sol	Ella Es Tan Cargosa
+337216	2	Las Luces	Ella Es Tan Cargosa
+341735	2	Carga Con Su Peso	La KGB
+341736	2	Cargando Tu Cruz	Industria del Amor
+373203	4	Clasa muncitoare	Cargo
+374143	3	Feel Alright	Cargoe
+386485	4	Smoke in Your Eyes	Eliana Cargnelutti

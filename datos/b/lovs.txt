@@ -1,29 +1,29 @@
-116306	6	Jeg Vil Gi Deg, O Herre, Min Lovsang	Ungfila
-116484	4	Kom og ta Din plass	FBO Lovsang
-130101	3	Ett navn	FBO Lovsang
-138946	3	Hellig Er Ditt Navn	Filadelfia Lovsang, Neteland
-147314	2	Hil Dig, Frelser og Forsoner	Skywalk Lovsang
-156995	4	Majestet	FBO Lovsang
-161432	5	Bare Deg	FBO Lovsang
-163656	5	Holder meg fast	Acta lovsang
-178996	8	Christmas Was a Friend of Mine	Fay Lovsky
-181569	6	Jesus Du er	FBO Lovsang
-191553	5	Miraklenes Gud	Acta lovsang
-203541	2	Uansett	FBO Lovsang
-212606	2	Vi Tilber Jesus	Filadelfia Lovsang
-223616	5	Det er bare	Acta lovsang
-224346	3	Forvent mer	Salt Lovsang
-224409	3	Fullbrakt	Acta lovsang
-232850	3	Fall til Ro	Filadelfia Lovsang
-243777	4	Mer av Deg	Filadelfia Lovsang
-263388	4	Virkelig fri	Acta lovsang
-278261	2	Tett med deg	Acta lovsang
-281175	1	Dobri profesor	Peter Lovšin
-282030	5	Grensesprengende	Acta lovsang
-293848	3	Til deg	Acta lovsang
-301165	5	Trenger ikke mer	FBO Lovsang
-301175	6	Trofast	FBO Lovsang
-301245	2	Ufortjent	FBO Lovsang
-321381	3	Av, ved og til deg	Acta lovsang
-334700	5	Uendelig Takknemlig	FBO Lovsang
-356139	3	Onderweg	Fay Lovsky
+124916	6	Jeg Vil Gi Deg, O Herre, Min Lovsang	Ungfila
+125099	4	Kom og ta Din plass	FBO Lovsang
+139650	3	Ett navn	FBO Lovsang
+148806	3	Hellig Er Ditt Navn	Filadelfia Lovsang, Neteland
+157423	2	Hil Dig, Frelser og Forsoner	Skywalk Lovsang
+167793	4	Majestet	FBO Lovsang
+172383	5	Bare Deg	FBO Lovsang
+174640	5	Holder meg fast	Acta lovsang
+190302	8	Christmas Was a Friend of Mine	Fay Lovsky
+192969	6	Jesus Du er	FBO Lovsang
+203312	5	Miraklenes Gud	Acta lovsang
+215440	2	Uansett	FBO Lovsang
+224716	2	Vi Tilber Jesus	Filadelfia Lovsang
+235802	5	Det er bare	Acta lovsang
+236547	3	Forvent mer	Salt Lovsang
+236610	3	Fullbrakt	Acta lovsang
+245222	3	Fall til Ro	Filadelfia Lovsang
+256393	4	Mer av Deg	Filadelfia Lovsang
+276170	4	Virkelig fri	Acta lovsang
+291043	2	Tett med deg	Acta lovsang
+293957	1	Dobri profesor	Peter Lovšin
+294812	5	Grensesprengende	Acta lovsang
+306768	3	Til deg	Acta lovsang
+314096	5	Trenger ikke mer	FBO Lovsang
+314106	6	Trofast	FBO Lovsang
+314176	2	Ufortjent	FBO Lovsang
+334312	3	Av, ved og til deg	Acta lovsang
+347631	5	Uendelig Takknemlig	FBO Lovsang
+369070	3	Onderweg	Fay Lovsky

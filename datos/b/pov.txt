@@ -1,65 +1,68 @@
 1535	3	pov	Ariana Grande
-5270	2	Sera Porque Te Amo	Ricchi E Poveri
-9269	4	Donde Estaras	Ricchi E Poveri
-12133	6	Me Enamoro De Ti	Ricchi E Poveri
-16903	3	Mamma Maria	Ricchi E Poveri
-29252	5	Voulez-vous danser	Ricchi E Poveri
-34416	2	Poveglia	De:Tune, Degs
-41159	6	POVERO CUORE	Brunori Sas, MOBRICI
-46841	2	Che Sarà	Ricchi E Poveri
-55509	4	Come vorrei	Ricchi E Poveri
-56474	2	I bambini fanno "ooh..."	Povia
-72845	2	Orice Om Are O Poveste	Florin Salam
-92682	5	A sem ti povedal	Joker Out
-96878	1	Pills and Poverty - Acoustic	Tim Goodin
-109788	5	Made in Italy	Ricchi E Poveri
-110775	3	Povo que lavas no rio	Amália Rodrigues
-112613	5	Vorrei avere il becco	Povia
-113415	2	Amore povero	Dutch Nazari
-125579	4	Povedz Mi	No Name
-133459	2	Povej mi Marina	Don Juan
-136950	4	Bohemio Enamorado	Donato Poveda
-141652	2	Povestea unui naufragiat	The Motans
-151168	2	Takin' Care of Things	Dan Povenmire, Danny Jacob
-153714	2	Canto Do Povo De Um Lugar / Um Tom	Caetano Veloso, Moreno Veloso, Tom Veloso
-156950	6	M'innamoro di te	Ricchi E Poveri
-158121	3	Povo Guerreiro	Criolo
-171086	3	Espera Un Momento	Josemi Carmona, Manuel Carrasco, Miguel Poveda
-179683	4	Ê, povo, ê	Gilberto Gil
-189373	3	Godmorgen Lille Land	Den Kongelige Livgardes Musikkorps, Povl Dissing
-192500	3	Povej, povej	Polkaholiki
-210315	7	Povera Patria	Franco Battiato
-210316	3	Poverty's King	Mariachi El Bronx
-223970	4	El Meu Carrer	Joan Manuel Serrat, Miguel Poveda
-244730	2	Poverty Line	Good Boy
-244731	2	Poverty nor Riches	Ghost Ship
-260114	3	Loved and Alive	Jim and The Povolos
-260360	4	Mi Locura (Directo Libertad 8)	Miguel Poveda, Pedro Guerra
-262395	5	Svantes svanesang	Benny Andersen, Povl Dissing
-262747	2	The Miracle Man	The Poverty Plainsmen
-274217	5	Galactic Love	Jim and The Povolos
-277794	3	Solar Eclipse	Jim and The Povolos
-282299	1	Holding You	Jim and The Povolos
-283588	4	Luca era gay	Povia
-283604	7	Ma tu sei scemo	Povia
-288573	1	Dale Que Dale	Joan Manuel Serrat, Miguel Poveda
-291941	1	One Night In New Orleans	Povertyneck Hillbillies
-294572	3	Without You I Don't Know	Jim and The Povolos
-296139	3	Den franska biljetten	Povel Ramel
-299521	5	Povej Mi, Kaj Bi Rada	Jan Plestenjak
-300132	4	Sister Golden Hair	The Poverty Plainsmen
-303566	4	Embrujao por Tu Querer	Chicuelo, Miguel Poveda
-303737	3	Feel the Same	Jim and The Povolos
-307776	1	The Moment	Jim and The Povolos
-318326	2	Mia sorella	Povia
-319072	5	Products of Poverty	Craig Owens
-323980	3	Jade	Jim and The Povolos
-331284	3	Kinda Cool Ain't It	Povertyneck Hillbillies
-332803	3	Please Take Me Home	Jim and The Povolos
-334808	6	Var är tvålen	Povel Ramel
-334867	1	Virus Blues	Povl Dissing, Benny Andersen
-338669	2	Il nostro povero cuore	Massimo Morsello
-340683	6	Povero ragazzo	Roberto Vecchioni
-342079	2	The Night That Changed My Life	Povertyneck Hillbillies
-356424	3	Poveste Despre Poveste (Story About Story)	Mircea Baniciu
-369450	3	Fiori	Povia
+5630	2	Sera Porque Te Amo	Ricchi E Poveri
+9871	4	Donde Estaras	Ricchi E Poveri
+12899	6	Me Enamoro De Ti	Ricchi E Poveri
+17955	3	Mamma Maria	Ricchi E Poveri
+31098	5	Voulez-vous danser	Ricchi E Poveri
+33309	3	Os povos	Milton Nascimento
+36578	2	Poveglia	De:Tune, Degs
+43662	6	POVERO CUORE	Brunori Sas, MOBRICI
+49917	2	Che Sarà	Ricchi E Poveri
+58816	4	Come vorrei	Ricchi E Poveri
+59848	2	I bambini fanno "ooh..."	Povia
+78010	2	Orice Om Are O Poveste	Florin Salam
+99981	5	A sem ti povedal	Joker Out
+104251	1	Pills and Poverty - Acoustic	Tim Goodin
+107537	2	Canto de um Povo de um Lugar	Caetano Veloso
+110868	5	Milagres Do Povo	Caetano Veloso
+118204	5	Made in Italy	Ricchi E Poveri
+119209	3	Povo que lavas no rio	Amália Rodrigues
+121084	5	Vorrei avere il becco	Povia
+121903	2	Amore povero	Dutch Nazari
+134806	4	Povedz Mi	No Name
+143179	2	Povej mi Marina	Don Juan
+146791	4	Bohemio Enamorado	Donato Poveda
+151531	2	Povestea unui naufragiat	The Motans
+161615	2	Takin' Care of Things	Dan Povenmire, Danny Jacob
+164349	2	Canto Do Povo De Um Lugar / Um Tom	Caetano Veloso, Moreno Veloso, Tom Veloso
+167747	6	M'innamoro di te	Ricchi E Poveri
+168971	3	Povo Guerreiro	Criolo
+182227	3	Espera Un Momento	Josemi Carmona, Manuel Carrasco, Miguel Poveda
+191021	4	Ê, povo, ê	Gilberto Gil
+201072	3	Godmorgen Lille Land	Den Kongelige Livgardes Musikkorps, Povl Dissing
+204279	3	Povej, povej	Polkaholiki
+222366	7	Povera Patria	Franco Battiato
+222367	3	Poverty's King	Mariachi El Bronx
+236162	4	El Meu Carrer	Joan Manuel Serrat, Miguel Poveda
+257351	2	Poverty Line	Good Boy
+257352	2	Poverty nor Riches	Ghost Ship
+272893	3	Loved and Alive	Jim and The Povolos
+273139	4	Mi Locura (Directo Libertad 8)	Miguel Poveda, Pedro Guerra
+275175	5	Svantes svanesang	Benny Andersen, Povl Dissing
+275527	2	The Miracle Man	The Poverty Plainsmen
+286999	5	Galactic Love	Jim and The Povolos
+290576	3	Solar Eclipse	Jim and The Povolos
+295081	1	Holding You	Jim and The Povolos
+296370	4	Luca era gay	Povia
+296386	7	Ma tu sei scemo	Povia
+301385	1	Dale Que Dale	Joan Manuel Serrat, Miguel Poveda
+304830	1	One Night In New Orleans	Povertyneck Hillbillies
+307502	3	Without You I Don't Know	Jim and The Povolos
+309070	3	Den franska biljetten	Povel Ramel
+312452	5	Povej Mi, Kaj Bi Rada	Jan Plestenjak
+313063	4	Sister Golden Hair	The Poverty Plainsmen
+316497	4	Embrujao por Tu Querer	Chicuelo, Miguel Poveda
+316668	3	Feel the Same	Jim and The Povolos
+320707	1	The Moment	Jim and The Povolos
+331257	2	Mia sorella	Povia
+332003	5	Products of Poverty	Craig Owens
+336911	3	Jade	Jim and The Povolos
+344215	3	Kinda Cool Ain't It	Povertyneck Hillbillies
+345734	3	Please Take Me Home	Jim and The Povolos
+347739	6	Var är tvålen	Povel Ramel
+347798	1	Virus Blues	Povl Dissing, Benny Andersen
+351600	2	Il nostro povero cuore	Massimo Morsello
+353614	6	Povero ragazzo	Roberto Vecchioni
+355010	2	The Night That Changed My Life	Povertyneck Hillbillies
+369355	3	Poveste Despre Poveste (Story About Story)	Mircea Baniciu
+382381	3	Fiori	Povia

@@ -1,69 +1,70 @@
-5566	2	Com Ou Sem Mim	Gustavo Mioto
-9829	4	Ser Humano Ou Anjo	Matheus & Kauan
-12260	2	Oui ou non	Angèle
-15372	4	Où est ma tête?	China Forbes, Pink Martini
-17785	3	À l’heure où je me couche	Casseurs Flowters
-20606	2	Il est où le bonheur	Christophe Maé
-23321	3	Où est la vraie vie? - De "Raiponce"/Bande Originale Française du Film	Maéva Méline
-23987	6	Vivre ou survivre	Daniel Balavoine
-24620	3	D'amour ou d'amitié	Céline Dion
-26403	2	Tout ou rien	Marie-Flore
-33794	4	Là où je t'emmènerai	Florent Pagny
-34311	2	Où aller	GIMS
-34312	8	Où je vais	Amel Bent
-40762	3	Mesmo Que Mude	Bidê ou Balde, Renato Borghetti
-44340	2	Mais Ou Menos Isto	Rita Rocha
-45330	3	Sol Ou Chuva	Forfun
-45596	3	The Best For You	Nana Ou-Yang
-50598	3	Anjo Ou Mulher	Vitor Kley
-70023	3	C'est quand qu'on va où ?	Renaud
-70911	4	Fous n'importe où	Daniel Bélanger
-72852	7	Où sont les femmes	Patrick Juvet
-83632	2	Marie Ou Marylin	Saez
-84200	3	Où est ton arme	GIMS, Maska
-84201	3	Où et avec qui tu m'aimes	Pascal Obispo
-85603	3	To Be Happy	Nana Ou-Yang
-88830	4	Il est où le SAV ?	Suzane, Témé Tan
-90990	2	Si ou di oui	Dominique Barret
-100327	5	Dance the Way I Feel	Ou Est Le Swimming Pool
-100955	4	Fique Rico ou Moralismo	Froid
-102914	1	Microondas / Ímpares Fantásticos	Bidê ou Balde
-103659	5	Pour moi la vie va commencer - BOF "D'où viens-tu Johnny ?"	Johnny Hallyday
-125320	3	Où va la chance	Françoise Hardy
-132466	5	Menina Linda / Anjo Ou Mulher	Vitor Kley
-133269	6	Par choix ou par hasard	Calogero
-145504	2	Cedo Ou Tarde	NX Zero
-148822	3	Maintenant ou jamais	Evelyne Brochu
-151799	5	Tôt ou tard s'en aller	Francis Cabrel
-154709	5	Estar à Espera ou Procurar	B Fachada
-158378	4	Reviens (ou te caches-tu)	Garou
-171517	5	Ganhar ou Perder	Aditive
-184119	2	Save the Bees ou Deus Salve as Abelhas	Exclusive Os Cabides
-191971	1	Nonne ou putain	Saez
-192231	4	Où vas-tu gitan ?	Ricao
-200814	3	Nino ou rose	Janie
-210917	1	Sera Mentira ou Será Verdade? (Sera Mentira o Sera Verdad?)	Renato e Seus Blue Caps
-217356	5	Là où je pars	Emmanuel Moire
-222368	9	Ami ou ennemi	Maurane
-226953	7	Nashville ou Belleville	Eddy Mitchell, Sanseverino
-227748	2	Quand on avait 7 ou 8 ans	Mickey 3d
-228827	5	Suis ta musique où elle va	Michel Berger
-246704	3	Tu veux ou tu veux pas ?	Marcel Zanini
-251256	3	Jusqu'où tu m'aimes	Kevin Bazinet
-252089	2	Melissa	Bidê ou Balde
-255141	2	Ver In Die Ou Kalahari	Dozi
-262707	2	The Key	Ou Est Le Swimming Pool
-265527	2	Dinda Ou Dindinha	Xuxa
-276794	1	Où Est Le Soleil?	Paul McCartney
-281614	2	Ferm Ou Lizye	Isham Rath
-287714	3	Aqui ou em Lugar Nenhum	Darvin
-301871	3	You Started	Ou Est Le Swimming Pool
-311465	1	Je perds ou bien je gagne	Graeme Allwright
-312786	2	Outside	Ou Est Le Swimming Pool
-312921	5	Pile ou face	Pierre Rapsat
-321532	2	Better	Ou Est Le Swimming Pool
-322319	6	Dis Moi Ou	Stephan Eicher
-336052	3	Beau, beau ou laid	Jacques Higelin
-339927	3	Mourir ou vivre	Hervé Vilard
-347174	5	Le jour où la pluie viendra	Salvatore Adamo
-362986	6	Le chemin du pays où rien n'est impossible	Yves Duteil
+5945	2	Com Ou Sem Mim	Gustavo Mioto
+10522	4	Ser Humano Ou Anjo	Matheus & Kauan
+13026	2	Oui ou non	Angèle
+16292	4	Où est ma tête?	China Forbes, Pink Martini
+18890	3	À l’heure où je me couche	Casseurs Flowters
+21902	2	Il est où le bonheur	Christophe Maé
+24857	3	Où est la vraie vie? - De "Raiponce"/Bande Originale Française du Film	Maéva Méline
+25584	6	Vivre ou survivre	Daniel Balavoine
+26262	3	D'amour ou d'amitié	Céline Dion
+28140	2	Tout ou rien	Marie-Flore
+35955	4	Là où je t'emmènerai	Florent Pagny
+36473	2	Où aller	GIMS
+36474	8	Où je vais	Amel Bent
+43223	3	Mesmo Que Mude	Bidê ou Balde, Renato Borghetti
+47186	2	Mais Ou Menos Isto	Rita Rocha
+48309	3	Sol Ou Chuva	Forfun
+48599	3	The Best For You	Nana Ou-Yang
+52821	6	Taubate ou Santos	Os Paralamas Do Sucesso
+53792	3	Anjo Ou Mulher	Vitor Kley
+74861	3	C'est quand qu'on va où ?	Renaud
+75876	4	Fous n'importe où	Daniel Bélanger
+78018	7	Où sont les femmes	Patrick Juvet
+90258	2	Marie Ou Marylin	Saez
+90841	3	Où est ton arme	GIMS, Maska
+90842	3	Où et avec qui tu m'aimes	Pascal Obispo
+92277	3	To Be Happy	Nana Ou-Yang
+95775	4	Il est où le SAV ?	Suzane, Témé Tan
+98164	2	Si ou di oui	Dominique Barret
+107935	5	Dance the Way I Feel	Ou Est Le Swimming Pool
+108657	4	Fique Rico ou Moralismo	Froid
+110854	1	Microondas / Ímpares Fantásticos	Bidê ou Balde
+111735	5	Pour moi la vie va commencer - BOF "D'où viens-tu Johnny ?"	Johnny Hallyday
+134524	3	Où va la chance	Françoise Hardy
+142128	5	Menina Linda / Anjo Ou Mulher	Vitor Kley
+142972	6	Par choix ou par hasard	Calogero
+155492	2	Cedo Ou Tarde	NX Zero
+159136	3	Maintenant ou jamais	Evelyne Brochu
+162294	5	Tôt ou tard s'en aller	Francis Cabrel
+165425	5	Estar à Espera ou Procurar	B Fachada
+169244	4	Reviens (ou te caches-tu)	Garou
+182667	5	Ganhar ou Perder	Aditive
+195610	2	Save the Bees ou Deus Salve as Abelhas	Exclusive Os Cabides
+203734	1	Nonne ou putain	Saez
+203995	4	Où vas-tu gitan ?	Ricao
+212702	3	Nino ou rose	Janie
+222993	1	Sera Mentira ou Será Verdade? (Sera Mentira o Sera Verdad?)	Renato e Seus Blue Caps
+229499	5	Là où je pars	Emmanuel Moire
+234534	9	Ami ou ennemi	Maurane
+239164	7	Nashville ou Belleville	Eddy Mitchell, Sanseverino
+239962	2	Quand on avait 7 ou 8 ans	Mickey 3d
+241051	5	Suis ta musique où elle va	Michel Berger
+259325	3	Tu veux ou tu veux pas ?	Marcel Zanini
+263944	3	Jusqu'où tu m'aimes	Kevin Bazinet
+264818	2	Melissa	Bidê ou Balde
+267911	2	Ver In Die Ou Kalahari	Dozi
+275487	2	The Key	Ou Est Le Swimming Pool
+278309	2	Dinda Ou Dindinha	Xuxa
+289576	1	Où Est Le Soleil?	Paul McCartney
+294396	2	Ferm Ou Lizye	Isham Rath
+300502	3	Aqui ou em Lugar Nenhum	Darvin
+314802	3	You Started	Ou Est Le Swimming Pool
+324396	1	Je perds ou bien je gagne	Graeme Allwright
+325717	2	Outside	Ou Est Le Swimming Pool
+325852	5	Pile ou face	Pierre Rapsat
+334463	2	Better	Ou Est Le Swimming Pool
+335250	6	Dis Moi Ou	Stephan Eicher
+348983	3	Beau, beau ou laid	Jacques Higelin
+352858	3	Mourir ou vivre	Hervé Vilard
+360105	5	Le jour où la pluie viendra	Salvatore Adamo
+375917	6	Le chemin du pays où rien n'est impossible	Yves Duteil

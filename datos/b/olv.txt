@@ -1,330 +1,384 @@
 1283	4	Me Cuesta Tanto Olvidarte	Mecano
-1706	5	Enseñame a Olvidar	Aventura
-2472	2	Mi Olvido	Banda MS de Sergio Lizárraga
-2511	2	Pa' Olvidarme De Ella	Christian Nodal, Piso 21
-2918	3	Olvídala	Binomio de Oro de América
-3867	2	Me Olvide De Vivir	Julio Iglesias
-3924	6	Para no olvidar	Los Rodriguez
-4499	2	No Llega el Olvido	Jenni Rivera
-4501	1	No Nos Vamos a Olvidar	Bronco
-4866	2	Cuando Casi Te Olvidaba	Los Diablitos
-4910	2	Ella...Ella Ya Me Olvidó, Yo la Recuerdo Ahora	Leonardo Favio
-5167	3	Nunca Te Olvidaré	Enrique Iglesias
-5582	2	Cuestión Olvidada	Los Tigres Del Norte
-5607	3	Dime Como Te Olvido	Binomio de Oro de América
-6685	3	No Pude Olvidarte	Binomio de Oro de América
-6694	2	Nunca Voy A Olvidarte	Cristian Castro
-6961	3	Voy a Olvidarte	Reik
-7490	2	Lo Vas A Olvidar	Billie Eilish, ROSALÍA
-7817	3	Te Voy A Olvidar	Christian Nodal
-8598	6	Nunca Te Olvidé	Morat
-8804	5	Te Olvidé	Alejandro Fernández
-9817	2	Se Me Olvidó Otra Vez	Juan Gabriel
-10354	5	Como Olvidarme	La Beriso
-10357	2	Cómo Te Voy A Olvidar	Los Ángeles Azules
-11600	2	Como Hago para Olvidarte	Makano
-12211	3	No Me Olvides	Abel Pintos
-14046	7	Te Olvidaste	C. Tangana, Omar Apollo
-15311	4	No Me Olvides	La Beriso
-15312	2	No me olvido	Juseph, Quevedo
-16262	2	Cómo Olvidar	Ana Gabriel
-17068	3	Olvidemos Nuestro Orgullo	Grupo Bryndis
-18116	3	Cruz De Olvido	Luis Miguel
-19002	4	No Puedo Olvidarla	Binomio de Oro de América
-19106	4	Perdóname, Olvídalo	Juan Gabriel, Rocío Dúrcal
-19229	5	Sabré Olvidar	Silvana Estrada
-20067	5	¿Cómo Hacer Para Olvidarte?	Manuel Medrano
-21205	4	Procuro Olvidarte	Alejandro Fernández
-21213	2	Pude Olvidarte	Alta Consigna
-21312	3	Se Me Sigue Olvidando	Marc Anthony
-22221	2	Chacarera del Olvido	Chaqueño Palavecino
-22257	2	Cómo Olvidar	Grupo Bryndis
-25542	3	Memorias del Olvido	No Te Va Gustar
-26246	2	Te Quise Olvidar	Montez de Durango
-26682	3	Zamba para Olvidarte	Daniel Toro
-26683	7	Zamba para Olvidarte	Diego Torres, Mercedes Sosa
-26880	2	Ayudame A Olvidarla	Gabriel "Chiche" Maestre, Miguel Morales
-27442	3	Eres Imposible De Olvidar	Cuisillos De Arturo Macias
-28965	3	Te Quise Olvidar	MDO
-28968	2	Te Voy a Olvidar	Juan Gabriel
-29206	4	Un Recuerdo Que Olvidar	Melendi, Taburete
-29253	4	Voy A Olvidarme De Mi	Carlos Vives
-30102	3	Donde Habita el Olvido - Directo	Joaquín Sabina
-30630	4	Imposible Olvidarte	K-Paz De La Sierra
-30807	3	La Tengo Que Olvidar	Jambao
-31793	3	Te Prometo Olvidarte	Grupo 5
-33820	2	Las Puertas del Olvido	Los Iracundos
-33913	2	Lo Olvidó	La Beriso
-34211	1	No Te Olvides Mujer	Amar Azul
-34929	2	Te Quise Olvidar	Alejandro Fernández, Juan Gabriel
-35171	2	Una mona para el olvido	Hazel
-37541	2	Olvidar Así	Los Temerarios
-37989	4	Si Acaso Se Me Olvida	Jacobo Ramos
-38476	2	Tu Me Pides Que Te Olvide	Max Castro
-38747	4	Y No Puedo Olvidarte	Alfonso Herrera, Anahí, Christian Chávez
-38753	3	Ya Te Olvidé	Tony Rosado
-38973	3	Amor para un Rato	Olvidate!
-40936	2	No Puedo Olvidar Tu Voz	El Coyote Y Su Banda Tierra Santa
-40942	4	No Se Olvida	Franco De Vita, Soledad
-41948	3	Tratando de Olvidar	Callejeros
-42969	3	Cómo Olvidar	Joan Sebastian
-43308	1	En El Olvido	Omar Apollo
-43656	4	Házme Olvidarla	Los Reyes Del Camino
-44627	2	No Te Olvidaré	Intocable
-46511	2	Ayúdame a olvidar	Pesado
-46926	3	Como olvidarte	Costumbre
-48686	2	Necesito Olvidarla	Alejandro Fernández
-48751	1	No Puedo Olvidarte	Maluma, Nicky Jam
-48939	3	Para Olvidar	Marcos Llunas
-49679	2	Tengo Que Olvidar	Juan Gabriel
-51084	5	Como Olvidarte	Binomio de Oro de América
-51091	3	Conjunto Pena Y Olvido	Mario Bofill
-52267	2	Jardin del Olvido	Estopa
-52949	2	No Me Pidas Que Te Olvide	Ivan Villazon, Saul Lallemand
-53629	1	Si Te Vas Te Olvido	Diomedes Diaz, El Cocha Molina
-53951	5	Te Me Olvidas	Los Tres Caballeros
-54449	3	Voy A Tener Que Olvidarla	Intocable
-55277	2	Borracho Se Me Olvida	Vicente Fernández
-56886	4	La Mentira "Se Te Olvida"	Alvaro Carrillo
-57628	2	Olvidarte Nunca	Los Golpes
-57803	2	Pero Voy A Olvidar	Joan Sebastian
-58158	6	Se Te Olvida (La Mentira)	Los Panchos
-58551	2	Te estás olvidando de mí	Beret
-60169	4	Como Olvidarla	La Nueva Luna
-62298	2	No Es Tan Fácil Olvidarme	Los Temerarios
-62326	5	No Te Olvidaré	Gloria Estefan
-62428	3	Olvidar	La Ley
-62680	3	Procuro Olvidarte	Pecos Kanvas
-63366	1	Te Olvide	Los Bukis
-64985	4	Cómo Te Olvido	Conjunto Atardecer
-64990	2	Cómo Voy a Olvidarte	Segundo Rosero
-65390	3	Ella Ya Me Olvidó	El Tecla
-66979	4	Me Has Echado Al Olvido	José Feliciano
-67287	1	No Te Puedo Olvidar	Nicky Jam
-68466	3	Te Reto a Que Me Olvides	Galy Galiano
-68467	4	Te Tendré Que Olvidar	Rigo Tovar
-68492	3	Tengo Que Olvidarla - O Me Voy a Morir Alv	Chingadazo de Kung Fu
-70069	1	Candombe del Olvido	Alfredo Zitarrosa
-70238	2	Cómo Olvidarte	Grupo Exterminador
-72351	5	Me olvidé de lo bueno	Paul Alone
-72658	2	No Me Vas A Olvidar	Amanda Miguel
-72661	2	No olvidarme de olvidar	Carlos Rivera, Rosana
-72879	5	Pa Que no me puedas olvidar	Voz Veis
-73380	5	Se Te Olvida	Ramona
-74175	3	Tiempo Pa Olvidar	Abraham Mateo, Becky G
-80372	5	Yo No Te puedo Olvidar (I Never Wanted To Dance)	Nikki Clan
-80769	4	Antes de Que Nos Olviden	Jaguares
-83647	2	Matar Se Me Olvida	Sinkope
-84133	4	Olvídalo	Camilo Sesto
-84260	3	Para olvidar	Colectivo Panamera
-84403	3	Procuro Olvidarte	Aitana
-84441	2	Que Me Olvides Tu	Chaqueño Palavecino
-84879	5	Simplemente Te Olvidé	Nenito Vargas y los Plumas Negras
-87719	3	El Olvidado	Ska-P
-87781	4	Ensename A Olvidarte	Jumbo
-89154	2	La calle del olvido - Las Ventas 08	Los Secretos
-89993	4	Ni Te Tengo, Ni Te Olvido	Julio Iglesias
-90843	1	Se Te Olvidó	Ana Mena, Deorro
-93403	3	Buscando El Olvido	Galy Galiano
-94161	3	El Que Olvida	Ricardo Arjona
-95268	2	Imposible Olvidar	Critika y Saik
-95659	4	Las Mujeres Olvidadas	Joan Sebastian
-98639	3	Voy a Olvidarte	Los Chiches Vallenatos
-100293	2	Cuando Te Olvide	Alejandro Fernández
-100383	3	Debes Olvidarla (Amigo Mío)	Viento Y Sol
-100464	2	Difícil Olvidar	Ozuna
-100853	2	Fácil de olvidar	Pesado
-103261	3	No Te He Podido Olvidar	Bryan Kaarl, Gon Massey
-103262	3	No Te Olvides	Bersuit Vergarabat
-103322	2	Nunca Te Olvidaré	Guaco, Karina
-103370	3	Olvidarte	Mancha De Rolando
-103371	4	Olvido	Rigo Tovar
-103503	4	Para Olvidar	Destino Perdido
-103504	2	Para Olvidarte	Mau y Ricky
-104054	3	Se Te Olvida	Supernova
-104183	3	Si me olvidas	Annalisa, Vanesa Martín
-107099	5	Como Olvidarte	Angel Y Khriz, Divino
-107101	3	¿Como Quieres Que Te Olvide?	Ednita Nazario, Wisin & Yandel
-107102	5	Como Te Olvido	Volumen X
-110307	2	No Te Puedo Olvidar	Grupo Bryndis
-110383	4	Nunca Más Podré Olvidarte	Los Cuatro Soles
-110878	3	Quisiera Olvidarme de Ti	Alejandro Fernández
-114300	5	Cómo Te Olvido?	Karina
-114404	5	Cruz de olvido	Hermanos Zaizar
-114637	3	Dios del Olvido	Beto Orlando y los Cuatro Soles
-116784	4	Lo Que No Se Olvida	NADIE
-117140	2	Mil Versos De Olvido	Los Betos
-117640	4	Olvidarte Nunca / Cuatro Cirios / Con la Mano en la Biblia	Los Golpes
-117994	6	Prefiero Olvidarlo	Daniela Spalla
-118022	2	Procuro Olvidarte	Bambino
-118023	5	Procuro Olvidarte	Ricardo Montaner
-121650	2	Como Olvidarme de Ti	Antologia
-124616	2	Me Dispongo A Olvidarte	Conjunto Primavera
-125030	3	No Me Importará Tu Olvido	Juan Gabriel
-125061	2	No Te Puedo Olvidar	Jorge Cafrune
-128140	4	Zamba del olvido	Jorge Drexler
-129386	2	Como te olvido	Noche de Brujas
-129597	2	De No Olvidar	La Vela Puerca
-131878	4	Las cosas se me olvidan	Arnau Griso, Despistaos
-132896	2	No puedo olvidarte	Airbag
-132909	3	No Te Quiero Olvidar	Reik
-133080	2	Olvidemos el Romance .. Cojamos Ya!	Lost Acapulco
-135317	3	Tu Olvido	Los Impacientes
-137656	2	De No Olvidar	Alfredo Zitarrosa
-138088	1	Ella No Se Me Olvida (Señor Cantinero)	Viento Y Sol
-139531	2	Imposible Olvidarte	Los Hermanos Zuleta
-141097	2	No Puedo Olvidarte	Lali, Mau y Ricky
-141463	6	Para que puedas olvidarme	Pesado
-141613	2	Podré Olvidar	José Luis Perales
-142916	3	Tengo Que Olvidarla	Solido
-145734	3	Como Olvidarte	Comisario Pantera
-145838	1	Cruz de olvido	David Zaizar
-148933	1	Me Cuesta Tanto Olvidarte	Enrique Iglesias
-149553	4	Olvidarme	Malena Villa, Santiago Motorizado
-149554	2	Olvidaste	Duelo
-149555	1	Olvido que nunca llegas	Dúo Hnos. Gaitán Castro
-151215	2	Te Extraño, Te Olvido, Te Amo	Agapornis
-157563	2	No Te Voy a Olvidar	California Blues
-157651	3	Nunca Olvides	Los Puesteros
-158215	3	Que Te Hizo Olvidarme	Los Tigres Del Norte
-164575	2	La Nave Del Olvido (The Ship of Forgetfulness)	Julio Iglesias
-164943	2	Los Olvidados	Sidonie
-165519	2	Nada Se Me Olvida	Joan Sebastian
-165852	10	Olvidado (Otro Momento)	Father John Misty
-166048	3	Pasaje del Olvido	Simón Díaz
-166169	2	Poder Olvidarte - Rematerizado	Los Betos
-166326	2	Queriendo Olvidar	Tres Vallejo
-170458	2	Cruz de Olvido	Hermanas Huerta
-172586	3	Imposible olvidarte	Pesado
-173721	4	Me Tiene Olvidao	Los Acosta
-174392	4	Olvidate de Mi	Man Ray
-174811	4	Procuro Olvidarte	El Cuarteto De Nos
-174884	3	Que el Letrista No Se Olvide	Canario Luna, Jaime Roos
-175287	4	Se Te Olvida	Los Panchos
-179753	3	El Olvidau	Mercedes Sosa
-179857	5	Escenas Olvidadas	Golpes Bajos
-181423	3	Intenta Olvidarme	Hugo Cobo
-182982	7	No Me Olvides	Diego Torres
-183206	3	Olvidas	Horacio Palencia
-183390	3	Para Que No Me Olvides	Los Yonic's
-190295	1	Imposible Olvidarte	Los Caminantes
-192479	2	Por Olvidarte	Letargo
-195621	4	A Merced del Olvido	Arturo Meza
-202766	3	Tengo Que Olvidarte	Grupo Bandy2
-203267	3	Tierra de los Olvidados	Christian Velazquez
-203487	3	Tu Olvido	Los Izkierdos de la Cueva
-203553	3	Un Amor en el Olvido	Marisela
-205836	3	Cómo Olvidarte	Los Alegres de la Sierra
-205842	4	Como te Olvido	Mister T Bolivia
-208830	1	Lo dificil es olvidar	Pasado Verde
-209695	2	No Me Quiero Olvidar	Franco Barrionuevo, Los Changos, Luis Paredes
-209928	2	Olvidada No	Junior Klan
-210445	2	Quise Olvidar	Diego Torres
-214728	1	Cruz De Olvido	Pablo Montero
-215371	1	Esa Noche Te Olvidé	Vicente Fernández
-218522	3	No Te Olvides De Amar	Beto Cuevas
-218609	3	Nunca Olvides	Ritual Viviente
-219729	2	Si Pudieras Olvidar	Juana La Loca
-220986	2	Todo se olvida	Carlos Baute
-221822	3	Yo No Te Olvido	El Stylo
-226606	3	Me Cuesta Tanto Olvidarte	Tommy Torres
-226616	4	Me Olvidé de los Demás	Andrés Calamaro
-226628	5	Medley: A Esa/Ahora Decide/Valiente/Me Hace Falta una Flor/El Amor No Se Puede Olvidar/Hermanos, En Lo Bueno y en Lo Malo	Pimpinela
-227092	3	No Me Quiero Olvidar De Vos	Alvy, Nacho Y Rubin
-227297	3	Olvidarla	Coti
-227298	4	Olvido	Trio Matamoros
-227299	2	Olvido	Amaral
-227691	3	Prohibido Olvidar	Ricardo Montaner
-231436	4	Bleib bei Mir Bis zum Morgen (Para que no me olvides)	Julio Iglesias
-232004	2	Como Poderte Olvidar	Tatuaje Vivo
-232218	3	De Qué Manera Te Olvido	Rocío Dúrcal
-232693	3	En Brazos del Olvido	Tatuaje Vivo
-245994	3	Tengo Que Olvidar	Bertin Gomez Jr Y Su Condesa
-246750	4	Un Amor Que No Se Olvida / Si Quieres Mi Amor / Amor Verdadero / Donde Quieras	Los del Fuego
-247695	2	A que te olvide	Amaury Pérez
-249570	2	Eres Difícil de Olvidar	Juan Gabriel
-252056	3	Me Cuesta Tanto Olvidarte	Pandora
-252525	4	No Te Puedo Olvidar	Los Huayra
-252888	4	Para Olvidar un Amor	José Manuel Soto
-253119	6	Procuro Olvidarte	Los Nocheros
-253191	2	Quien Puede Olvidar Tus Cosas	Los 3 Del Río
-260924	4	olvidarte	La trenza De La Abuela
-265228	3	Cómo Quieres Que Te Olvide	Los Iracundos
-267782	3	La Voz del Olvido	Abel Pintos
-268814	4	No Puedo Olvidar	Aliados
-268987	3	Olvidame muchacha	Amaury Pérez
-269420	3	Puedo Olvidarme de Vos	Aldo Monges
-273186	3	Como Olvidar	Banda Espuela De Oro
-275091	2	Imposible Olvidarte	José Alfonso ''Chiche'' Maestre
-280831	2	Como Olvidarte	California Blues
-282811	3	Intento olvidar	Tragokorto
-283153	3	La clave de tu olvido	El Parque
-284232	2	Nunca Voy a Olvidarte	Grupo Cali
-288983	3	El olvido	Carlos Ann
-292321	3	Quiero Beber y No Olvidar	Manolo Tena
-292322	6	Quiero Olvidar	Kelvis Ochoa
-295914	4	Como Te Voy a Olvidar	Katamaran
-296471	5	El Refran Se Te Olvido	Celina Y Reutilio
-299054	3	No Puedo Olvidarte	6 Voltios
-299682	2	Recordando Lo Que Tengo Que Olvidar	Alejandro Lerner, Nito Mestre
-301262	3	Una Caja Olvidada	Carlos Ann
-303043	3	Como Olvidarte	Tecupae
-303546	3	El Olvidao	Duende Garnica
-306091	3	No Te Olvido	El Coyote Y Su Banda Tierra Santa
-308182	2	Un Gran Querer No Se Olvida	Grupo Trinidad
-308271	2	Veneno para Olvidar	Los Tekis
-308314	3	Voy a Olvidarte	El Adri Music, El Aspirante
-309944	2	De Qué Manera Te Olvido	Los Panchos, Nacho Campillo
-310840	4	Hay que olvidar	Los Tecolines
-311680	2	La Nave Del Olvido (Tu Ya No Estás)	Karatula
-311682	2	La Noche Que Olvidaste	Alvy, Nacho Y Rubin
-312529	4	No Olvidamos	No Relax
-312535	2	No Puedo Olvidarte	La Gusana Ciega
-312672	2	Olvidarte Nunca	Leo Mattioli
-312957	4	Poder Olvidar	BANDA 69
-315419	2	Antes de Que Me Salve el Olvido	Doctor Deseo
-316929	3	Gotas De Dolor... Un Charco De Olvido	Doctor Deseo
-318611	3	No Puedo Olvidarte	Mar de Copas
-318621	3	No Te Olvides de Olvidar	La Colosa
-325475	2	Perdido En El Olvido	Xantos Jorge
-326560	4	Te Voy a Olvidar	Luis Miguel Fuentes
-329032	3	Cómo Me Olvidas	Karatula
-332344	3	No Olvidaremos	Discordia
-332364	5	No Tengo Razones para Olvidarte Ni la Voluntad para Volver a Amarte	Los Tocayos
-332687	2	Para No Olvidar	Alejandro Filio
-332929	5	Que Pronto Olvidas	Emilio Navaira
-334892	5	Voy a olvidarte	El Polaco
-337359	2	Es Imposible Olvidarte	Glenn Monroig
-337361	6	Es Mejor Olvidar	SiDra CL
-338028	3	Hazme Olvidarla	Grupo Cali
-338692	1	Imposible Olvidarte	Hermanos Vega Jr.
-340177	3	No Te Quiero Olvidar	Betzaida
-340329	4	Olvido por Amor	Los Puesteros
-341015	2	Sabes Como Olvidarme	Adicta
-341175	2	Serenata Otoñal / Nuestro Juramento / No Te Olvides de Mí / Te Esperaré Cantando / Por Qué Volviste a Mí? / Pajarillo Pajarillo	Los Cantores del Alba
-343106	3	Yo Me Voy y Tu Te Vas / Ya Ves / Ayudame a Olvidar	Abracadabra
-343811	3	Ausencia, Olvido y Distancia	Natalia Barrionuevo
-344594	6	Como Olvidarte	Banda San Miguel
-349123	4	Se Me Olvida	Max Pizzolante
-349292	5	Si Ella Olvida	Mandingo
-350639	5	Veneno para Olvidar	Daniel Agostini
-351152	1	Ya Olvidé	Leo Dan
-355924	3	No Te Olvidaré	Los Tekis
-355931	5	No voy a olvidarte	Saul Suli
-356104	3	Olvida lo Pasado	Los Panchos
-356105	5	Olvidemos Lo Pasado	Emilio
-356987	2	Si Me Olvidas Te Olvido	Gian Franco Pagliaro
-357574	3	Te He Querido Olvidar	Guardianes Del Amor
-360365	3	Como Olvidarte	La Leyenda De Servando Montalva
-360933	2	El Amor No Se Puede Olvidar	Pimpinela
-363908	2	No Me Olvides	La Yunta
-363943	3	No Te Olvides	Pepe Guerra
-364010	3	Nunca Voy A Olvidarte / Tengo Ganas	Bronco
-364247	4	Para Que No Me Olvides	Santiago Chalar
-369165	4	El Olvido Absurdo	Salvador Miqueri
-369971	3	Hazme olvidar	El Polaco
-371156	3	La Nave del Olvido	Dino Raos, Macha Y El Bloque Depresivo
-372204	2	No La Puedo Olvidar	Industria del Amor
-372214	2	No Me Voy a Olvidar	Celeste Carballo
-372322	3	Nunca me olvides	Debajo Del Promedio
-372323	2	Nunca Te Olvidare (La Botellita)	La Incontenible Banda Astilleros
+1718	5	Enseñame a Olvidar	Aventura
+2548	2	Mi Olvido	Banda MS de Sergio Lizárraga
+2591	2	Pa' Olvidarme De Ella	Christian Nodal, Piso 21
+3038	3	Olvídala	Binomio de Oro de América
+4227	2	Me Olvide De Vivir	Julio Iglesias
+4284	6	Para no olvidar	Los Rodriguez
+4859	2	No Llega el Olvido	Jenni Rivera
+4861	1	No Nos Vamos a Olvidar	Bronco
+5226	2	Cuando Casi Te Olvidaba	Los Diablitos
+5270	2	Ella...Ella Ya Me Olvidó, Yo la Recuerdo Ahora	Leonardo Favio
+5527	3	Nunca Te Olvidaré	Enrique Iglesias
+5969	2	Cuestión Olvidada	Los Tigres Del Norte
+5997	3	Dime Como Te Olvido	Binomio de Oro de América
+6298	3	Mi Corazón no Sabe Olvidar	Maná
+6467	2	Se me Olvido Otra Vez	Maná
+7216	3	No Pude Olvidarte	Binomio de Oro de América
+7225	3	Nunca me Acuerdo de Olvidarte	Shakira
+7226	2	Nunca Voy A Olvidarte	Cristian Castro
+7510	3	Voy a Olvidarte	Reik
+8043	2	Lo Vas A Olvidar	Billie Eilish, ROSALÍA
+8370	3	Te Voy A Olvidar	Christian Nodal
+9165	6	Nunca Te Olvidé	Morat
+9373	5	Te Olvidé	Alejandro Fernández
+10510	2	Se Me Olvidó Otra Vez	Juan Gabriel
+11085	5	Como Olvidarme	La Beriso
+11088	2	Cómo Te Voy A Olvidar	Los Ángeles Azules
+12366	2	Como Hago para Olvidarte	Makano
+12977	3	No Me Olvides	Abel Pintos
+14862	7	Te Olvidaste	C. Tangana, Omar Apollo
+15455	5	De que Manera te Olvido	Luis Miguel
+15735	4	Hasta que me Olvides	Luis Miguel
+16223	4	No Me Olvides	La Beriso
+16224	2	No me olvido	Juseph, Quevedo
+16640	3	Te Voy a Olvidar	Luis Miguel
+17266	2	Cómo Olvidar	Ana Gabriel
+17296	4	Cumbia para Olvidar	Mon Laferte
+18132	3	Olvidemos Nuestro Orgullo	Grupo Bryndis
+19239	3	Cruz De Olvido	Luis Miguel
+20184	4	No Puedo Olvidarla	Binomio de Oro de América
+20295	4	Perdóname, Olvídalo	Juan Gabriel, Rocío Dúrcal
+20428	5	Sabré Olvidar	Silvana Estrada
+21005	6	Al Olvido Invito Yo	Alejandro Sanz
+21320	5	¿Cómo Hacer Para Olvidarte?	Manuel Medrano
+22540	4	Procuro Olvidarte	Alejandro Fernández
+22548	2	Pude Olvidarte	Alta Consigna
+22660	7	Se me Olvido Todo al Verte	Alejandro Sanz
+22661	3	Se Me Sigue Olvidando	Marc Anthony
+23647	2	Chacarera del Olvido	Chaqueño Palavecino
+23688	2	Cómo Olvidar	Grupo Bryndis
+27225	3	Memorias del Olvido	No Te Va Gustar
+27969	2	Te Quise Olvidar	Montez de Durango
+28436	3	Zamba para Olvidarte	Daniel Toro
+28437	7	Zamba para Olvidarte	Diego Torres, Mercedes Sosa
+28641	2	Ayudame A Olvidarla	Gabriel "Chiche" Maestre, Miguel Morales
+29229	3	Eres Imposible De Olvidar	Cuisillos De Arturo Macias
+30797	3	Te Quise Olvidar	MDO
+30800	2	Te Voy a Olvidar	Juan Gabriel
+31046	4	Un Recuerdo Que Olvidar	Melendi, Taburete
+31099	4	Voy A Olvidarme De Mi	Carlos Vives
+32037	3	Donde Habita el Olvido - Directo	Joaquín Sabina
+32632	4	Imposible Olvidarte	K-Paz De La Sierra
+32817	3	La Tengo Que Olvidar	Jambao
+33896	3	Te Prometo Olvidarte	Grupo 5
+35982	2	Las Puertas del Olvido	Los Iracundos
+36075	2	Lo Olvidó	La Beriso
+36373	1	No Te Olvides Mujer	Amar Azul
+37093	2	Te Quise Olvidar	Alejandro Fernández, Juan Gabriel
+37335	2	Una mona para el olvido	Hazel
+39766	5	Nunca lo Olvido	Gilda
+39796	2	Olvidar Así	Los Temerarios
+40264	4	Si Acaso Se Me Olvida	Jacobo Ramos
+40764	2	Tu Me Pides Que Te Olvide	Max Castro
+41044	4	Y No Puedo Olvidarte	Alfonso Herrera, Anahí, Christian Chávez
+41050	3	Ya Te Olvidé	Tony Rosado
+41284	3	Amor para un Rato	Olvidate!
+41932	3	Donde Habita el Olvido	Joaquín Sabina
+43408	2	No Puedo Olvidar Tu Voz	El Coyote Y Su Banda Tierra Santa
+43414	4	No Se Olvida	Franco De Vita, Soledad
+44488	3	Tratando de Olvidar	Callejeros
+45620	3	Cómo Olvidar	Joan Sebastian
+46020	1	En El Olvido	Omar Apollo
+46414	4	Házme Olvidarla	Los Reyes Del Camino
+47515	2	No Te Olvidaré	Intocable
+49576	2	Ayúdame a olvidar	Pesado
+50003	3	Como Olvidarla	Rodrigo
+50004	3	Como olvidarte	Costumbre
+51814	2	Necesito Olvidarla	Alejandro Fernández
+51879	1	No Puedo Olvidarte	Maluma, Nicky Jam
+52083	3	Para Olvidar	Marcos Llunas
+52854	2	Tengo Que Olvidar	Juan Gabriel
+54288	5	Como Olvidarte	Binomio de Oro de América
+54295	3	Conjunto Pena Y Olvido	Mario Bofill
+55483	2	Jardin del Olvido	Estopa
+56176	2	No Me Pidas Que Te Olvide	Ivan Villazon, Saul Lallemand
+56867	1	Si Te Vas Te Olvido	Diomedes Diaz, El Cocha Molina
+57194	5	Te Me Olvidas	Los Tres Caballeros
+57699	3	Voy A Tener Que Olvidarla	Intocable
+58564	2	Borracho Se Me Olvida	Vicente Fernández
+60281	4	La Mentira "Se Te Olvida"	Alvaro Carrillo
+61089	2	Olvidarte Nunca	Los Golpes
+61282	2	Pero Voy A Olvidar	Joan Sebastian
+61657	6	Se Te Olvida (La Mentira)	Los Panchos
+62074	2	Te estás olvidando de mí	Beret
+63764	4	Como Olvidarla	La Nueva Luna
+65975	2	No Es Tan Fácil Olvidarme	Los Temerarios
+66005	5	No Te Olvidaré	Gloria Estefan
+66115	3	Olvidar	La Ley
+66377	3	Procuro Olvidarte	Pecos Kanvas
+67084	1	Te Olvide	Los Bukis
+68896	4	Cómo Te Olvido	Conjunto Atardecer
+68902	2	Cómo Voy a Olvidarte	Segundo Rosero
+69434	3	Ella Ya Me Olvidó	El Tecla
+71255	4	Me Has Echado Al Olvido	José Feliciano
+71634	7	No te Olvides de mi	Roberto Carlos
+71635	1	No Te Puedo Olvidar	Nicky Jam
+71636	4	No te Puedo Olvidar	Roberto Carlos
+71715	3	Nunca lo Olvides	Airbag
+72604	3	Si me Vas a Olvidar	Roberto Carlos
+73061	3	Te Reto a Que Me Olvides	Galy Galiano
+73062	4	Te Tendré Que Olvidar	Rigo Tovar
+73088	3	Tengo que Olvidar	Roberto Carlos
+73089	3	Tengo Que Olvidarla - O Me Voy a Morir Alv	Chingadazo de Kung Fu
+73609	3	Usted Ya me Olvido	Roberto Carlos
+73613	2	Va a Ser Difícil Olvidar	Airbag
+74237	1	Adiós Olvidame	Camilo Sesto
+74914	1	Candombe del Olvido	Alfredo Zitarrosa
+75106	2	Cómo Olvidarte	Grupo Exterminador
+77426	5	Me olvidé de lo bueno	Paul Alone
+77792	2	No Me Vas A Olvidar	Amanda Miguel
+77797	2	No olvidarme de olvidar	Carlos Rivera, Rosana
+78046	5	Pa Que no me puedas olvidar	Voz Veis
+78619	5	Se Te Olvida	Ramona
+78748	5	Siempre Puedes Olvidar	Charly García
+79478	3	Tiempo Pa Olvidar	Abraham Mateo, Becky G
+81088	4	Canción del Árbol del Olvido	Victor Jara
+81377	2	Cosas que me ayudan a Olvidar	Andrés Calamaro
+81966	2	El Novio del Olvido	Andrés Calamaro
+83734	4	Lo que Nunca se Olvida	Andrés Calamaro
+84421	3	No se Olvidar	Andrés Calamaro
+84729	4	Para no Olvidar	Andrés Calamaro
+85495	4	Si Olvidas que Eres Hombre	José Larralde
+86906	5	Yo No Te puedo Olvidar (I Never Wanted To Dance)	Nikki Clan
+87320	4	Antes de Que Nos Olviden	Jaguares
+90273	2	Matar Se Me Olvida	Sinkope
+90772	4	Olvídalo	Camilo Sesto
+90773	3	Olvídame	Sidecars
+90901	3	Para olvidar	Colectivo Panamera
+91048	3	Procuro Olvidarte	Aitana
+91086	2	Que Me Olvides Tu	Chaqueño Palavecino
+91534	5	Simplemente Te Olvidé	Nenito Vargas y los Plumas Negras
+93195	1	Alla tu si me Olvidas	José Alfredo Jiménez
+94579	3	El Olvidado	Ska-P
+94665	4	Ensename A Olvidarte	Jumbo
+96114	2	La calle del olvido - Las Ventas 08	Los Secretos
+96702	3	Me cuesta tanto olvidarte	Revólver, Mecano
+97054	4	Ni Te Tengo, Ni Te Olvido	Julio Iglesias
+97251	3	Olvidate de Todo Menos de mi	José Alfredo Jiménez
+97252	2	Olvidé nuestra canción	Revólver
+97711	3	Quisiera Poder Olvidarme de Ti	Luis Fonsi
+98006	1	Se Te Olvidó	Ana Mena, Deorro
+100719	3	Buscando El Olvido	Galy Galiano
+101497	3	El Que Olvida	Ricardo Arjona
+102618	2	Imposible Olvidar	Critika y Saik
+103015	4	Las Mujeres Olvidadas	Joan Sebastian
+103768	5	Necesitaba un vals para olvidarte	Andrés Suárez
+106041	3	Voy a Olvidarte	Los Chiches Vallenatos
+107789	2	Como Olvidarte	Ricardo Arjona
+107896	2	Cuando Te Olvide	Alejandro Fernández
+108001	3	Debes Olvidarla (Amigo Mío)	Viento Y Sol
+108096	2	Difícil Olvidar	Ozuna
+108547	2	Fácil de olvidar	Pesado
+111261	3	No Te He Podido Olvidar	Bryan Kaarl, Gon Massey
+111262	3	No Te Olvides	Bersuit Vergarabat
+111332	2	Nunca Te Olvidaré	Guaco, Karina
+111399	3	Olvidarte	Mancha De Rolando
+111400	5	Olvidarte	Ricardo Arjona
+111401	4	Olvido	Rigo Tovar
+111550	4	Para Olvidar	Destino Perdido
+111551	2	Para Olvidarte	Mau y Ricky
+112178	3	Se Te Olvida	Supernova
+112325	3	Si me olvidas	Annalisa, Vanesa Martín
+115460	5	Como Olvidarte	Angel Y Khriz, Divino
+115462	3	¿Como Quieres Que Te Olvide?	Ednita Nazario, Wisin & Yandel
+115463	5	Como Te Olvido	Volumen X
+118735	2	No Te Puedo Olvidar	Grupo Bryndis
+118812	4	Nunca Más Podré Olvidarte	Los Cuatro Soles
+119315	3	Quisiera Olvidarme de Ti	Alejandro Fernández
+122823	5	Cómo Te Olvido?	Karina
+122931	5	Cruz de olvido	Hermanos Zaizar
+123170	3	Dios del Olvido	Beto Orlando y los Cuatro Soles
+125418	4	Lo Que No Se Olvida	NADIE
+125794	2	Mil Versos De Olvido	Los Betos
+126319	4	Olvidarte Nunca / Cuatro Cirios / Con la Mano en la Biblia	Los Golpes
+126681	6	Prefiero Olvidarlo	Daniela Spalla
+126709	2	Procuro Olvidarte	Bambino
+126710	5	Procuro Olvidarte	Ricardo Montaner
+130567	2	Como Olvidarme de Ti	Antologia
+133770	2	Me Dispongo A Olvidarte	Conjunto Primavera
+134216	3	No Me Importará Tu Olvido	Juan Gabriel
+134249	2	No Te Puedo Olvidar	Jorge Cafrune
+137560	4	Zamba del olvido	Jorge Drexler
+138871	2	Como te olvido	Noche de Brujas
+138916	4	Cortala y Olvídala	La Renga
+139101	2	De No Olvidar	La Vela Puerca
+139725	3	Fácil de Olvidar	Sandro
+141510	4	Las cosas se me olvidan	Arnau Griso, Despistaos
+142583	2	No puedo olvidarte	Airbag
+142597	3	No Te Quiero Olvidar	Reik
+142773	2	Olvidemos el Romance .. Cojamos Ya!	Lost Acapulco
+145113	3	Tu Olvido	Los Impacientes
+145356	2	Voy a Bailar a la Nave del Olvido	La Renga
+147506	2	De No Olvidar	Alfredo Zitarrosa
+147945	1	Ella No Se Me Olvida (Señor Cantinero)	Viento Y Sol
+149392	2	Imposible Olvidarte	Los Hermanos Zuleta
+150965	2	No Puedo Olvidarte	Lali, Mau y Ricky
+151334	6	Para que puedas olvidarme	Pesado
+151487	2	Podré Olvidar	José Luis Perales
+152806	3	Tengo Que Olvidarla	Solido
+154248	3	Zamba para Olvidar	Abel Pintos
+155736	3	Como Olvidarte	Comisario Pantera
+155847	1	Cruz de olvido	David Zaizar
+159258	1	Me Cuesta Tanto Olvidarte	Enrique Iglesias
+159912	4	Olvidarme	Malena Villa, Santiago Motorizado
+159913	2	Olvidaste	Duelo
+159914	1	Olvido que nunca llegas	Dúo Hnos. Gaitán Castro
+161664	2	Te Extraño, Te Olvido, Te Amo	Agapornis
+168384	2	No Te Voy a Olvidar	California Blues
+168477	3	Nunca Olvides	Los Puesteros
+169072	3	Que Te Hizo Olvidarme	Los Tigres Del Norte
+169704	5	Siempre Puedes Olvidar	Mercedes Sosa
+171597	3	Yo Nunca te He Olvidado	Los Nocheros
+175592	2	La Nave Del Olvido (The Ship of Forgetfulness)	Julio Iglesias
+175964	2	Los Olvidados	Sidonie
+176546	2	Nada Se Me Olvida	Joan Sebastian
+176886	10	Olvidado (Otro Momento)	Father John Misty
+177083	3	Pasaje del Olvido	Simón Díaz
+177206	2	Poder Olvidarte - Rematerizado	Los Betos
+177363	2	Queriendo Olvidar	Tres Vallejo
+181568	2	Cruz de Olvido	Hermanas Huerta
+183745	3	Imposible olvidarte	Pesado
+184902	4	Me Tiene Olvidao	Los Acosta
+185589	4	Olvidate de Mi	Man Ray
+186020	4	Procuro Olvidarte	El Cuarteto De Nos
+186097	3	Que el Letrista No Se Olvide	Canario Luna, Jaime Roos
+186509	4	Se Te Olvida	Los Panchos
+191099	3	El Olvidau	Mercedes Sosa
+191208	5	Escenas Olvidadas	Golpes Bajos
+192817	3	Intenta Olvidarme	Hugo Cobo
+194432	7	No Me Olvides	Diego Torres
+194663	3	Olvidas	Horacio Palencia
+194856	3	Para Que No Me Olvides	Los Yonic's
+199412	3	Candombe para olvidar	Ismael Serrano
+202000	1	Imposible Olvidarte	Los Caminantes
+204258	2	Por Olvidarte	Letargo
+207462	4	A Merced del Olvido	Arturo Meza
+212259	5	Me Piden que la Olvide	Horacio Guarany
+214665	3	Tengo Que Olvidarte	Grupo Bandy2
+215166	3	Tierra de los Olvidados	Christian Velazquez
+215386	3	Tu Olvido	Los Izkierdos de la Cueva
+215452	3	Un Amor en el Olvido	Marisela
+217773	3	Cómo Olvidarte	Los Alegres de la Sierra
+217780	4	Como te Olvido	Mister T Bolivia
+217781	5	Como te Olvido	Natalia Oreiro
+220845	1	Lo dificil es olvidar	Pasado Verde
+221736	2	No Me Quiero Olvidar	Franco Barrionuevo, Los Changos, Luis Paredes
+221769	2	No te Puedo Olvidar	Los Tekis
+221971	2	Olvidada No	Junior Klan
+222508	2	Quise Olvidar	Diego Torres
+226861	1	Cruz De Olvido	Pablo Montero
+227507	1	Esa Noche Te Olvidé	Vicente Fernández
+230669	3	No Te Olvides De Amar	Beto Cuevas
+230757	3	Nunca Olvides	Ritual Viviente
+231880	2	Si Pudieras Olvidar	Juana La Loca
+233142	2	Todo se olvida	Carlos Baute
+233984	3	Yo No Te Olvido	El Stylo
+234648	2	Arañita del Olvido	Eduardo Falú
+238817	3	Me Cuesta Tanto Olvidarte	Tommy Torres
+238827	4	Me Olvidé de los Demás	Andrés Calamaro
+238839	5	Medley: A Esa/Ahora Decide/Valiente/Me Hace Falta una Flor/El Amor No Se Puede Olvidar/Hermanos, En Lo Bueno y en Lo Malo	Pimpinela
+239303	3	No Me Quiero Olvidar De Vos	Alvy, Nacho Y Rubin
+239509	3	Olvidarla	Coti
+239510	4	Olvido	Trio Matamoros
+239511	2	Olvido	Amaral
+239904	3	Prohibido Olvidar	Ricardo Montaner
+243707	4	Bleib bei Mir Bis zum Morgen (Para que no me olvides)	Julio Iglesias
+244002	1	Canción al Árbol del Olvido	Alfredo Zitarrosa
+244308	2	Como Poderte Olvidar	Tatuaje Vivo
+244541	3	De Qué Manera Te Olvido	Rocío Dúrcal
+244542	2	De que Manera te Olvido	Trio Los Panchos
+245052	3	En Brazos del Olvido	Tatuaje Vivo
+247013	5	La Nave del Olvido	Trio Los Panchos
+248389	3	Olvida lo Pasado	Trio Los Panchos
+249317	4	Se te Olvida	Trio Los Panchos
+258615	3	Tengo Que Olvidar	Bertin Gomez Jr Y Su Condesa
+259371	4	Un Amor Que No Se Olvida / Si Quieres Mi Amor / Amor Verdadero / Donde Quieras	Los del Fuego
+260320	2	A que te olvide	Amaury Pérez
+262240	2	Eres Difícil de Olvidar	Juan Gabriel
+264782	3	Me Cuesta Tanto Olvidarte	Pandora
+265261	4	No Te Puedo Olvidar	Los Huayra
+265629	4	Para Olvidar un Amor	José Manuel Soto
+265866	6	Procuro Olvidarte	Los Nocheros
+265940	2	Quien Puede Olvidar Tus Cosas	Los 3 Del Río
+273704	4	olvidarte	La trenza De La Abuela
+278010	3	Cómo Quieres Que Te Olvide	Los Iracundos
+280564	3	La Voz del Olvido	Abel Pintos
+281596	4	No Puedo Olvidar	Aliados
+281769	3	Olvidame muchacha	Amaury Pérez
+282202	3	Puedo Olvidarme de Vos	Aldo Monges
+285968	3	Como Olvidar	Banda Espuela De Oro
+287873	2	Imposible Olvidarte	José Alfonso ''Chiche'' Maestre
+293613	2	Como Olvidarte	California Blues
+295593	3	Intento olvidar	Tragokorto
+295935	3	La clave de tu olvido	El Parque
+297014	2	Nunca Voy a Olvidarte	Grupo Cali
+301805	3	El olvido	Carlos Ann
+304767	2	Olvídate de ti	Rafa Pons
+305221	3	Quiero Beber y No Olvidar	Manolo Tena
+305222	6	Quiero Olvidar	Kelvis Ochoa
+308845	4	Como Te Voy a Olvidar	Katamaran
+309402	5	El Refran Se Te Olvido	Celina Y Reutilio
+311985	3	No Puedo Olvidarte	6 Voltios
+312613	2	Recordando Lo Que Tengo Que Olvidar	Alejandro Lerner, Nito Mestre
+314193	3	Una Caja Olvidada	Carlos Ann
+315974	3	Como Olvidarte	Tecupae
+316477	3	El Olvidao	Duende Garnica
+319022	3	No Te Olvido	El Coyote Y Su Banda Tierra Santa
+321113	2	Un Gran Querer No Se Olvida	Grupo Trinidad
+321202	2	Veneno para Olvidar	Los Tekis
+321245	3	Voy a Olvidarte	El Adri Music, El Aspirante
+322875	2	De Qué Manera Te Olvido	Los Panchos, Nacho Campillo
+323771	4	Hay que olvidar	Los Tecolines
+324611	2	La Nave Del Olvido (Tu Ya No Estás)	Karatula
+324613	2	La Noche Que Olvidaste	Alvy, Nacho Y Rubin
+325460	4	No Olvidamos	No Relax
+325466	2	No Puedo Olvidarte	La Gusana Ciega
+325603	2	Olvidarte Nunca	Leo Mattioli
+325888	4	Poder Olvidar	BANDA 69
+328350	2	Antes de Que Me Salve el Olvido	Doctor Deseo
+329860	3	Gotas De Dolor... Un Charco De Olvido	Doctor Deseo
+331542	3	No Puedo Olvidarte	Mar de Copas
+331552	3	No Te Olvides de Olvidar	La Colosa
+338406	2	Perdido En El Olvido	Xantos Jorge
+339491	4	Te Voy a Olvidar	Luis Miguel Fuentes
+341963	3	Cómo Me Olvidas	Karatula
+345275	3	No Olvidaremos	Discordia
+345295	5	No Tengo Razones para Olvidarte Ni la Voluntad para Volver a Amarte	Los Tocayos
+345618	2	Para No Olvidar	Alejandro Filio
+345860	5	Que Pronto Olvidas	Emilio Navaira
+347823	5	Voy a olvidarte	El Polaco
+350290	2	Es Imposible Olvidarte	Glenn Monroig
+350292	6	Es Mejor Olvidar	SiDra CL
+350959	3	Hazme Olvidarla	Grupo Cali
+351623	1	Imposible Olvidarte	Hermanos Vega Jr.
+353108	3	No Te Quiero Olvidar	Betzaida
+353260	4	Olvido por Amor	Los Puesteros
+353946	2	Sabes Como Olvidarme	Adicta
+354106	2	Serenata Otoñal / Nuestro Juramento / No Te Olvides de Mí / Te Esperaré Cantando / Por Qué Volviste a Mí? / Pajarillo Pajarillo	Los Cantores del Alba
+356037	3	Yo Me Voy y Tu Te Vas / Ya Ves / Ayudame a Olvidar	Abracadabra
+356742	3	Ausencia, Olvido y Distancia	Natalia Barrionuevo
+357525	6	Como Olvidarte	Banda San Miguel
+362054	4	Se Me Olvida	Max Pizzolante
+362223	5	Si Ella Olvida	Mandingo
+363570	5	Veneno para Olvidar	Daniel Agostini
+364083	1	Ya Olvidé	Leo Dan
+368855	3	No Te Olvidaré	Los Tekis
+368862	5	No voy a olvidarte	Saul Suli
+369035	3	Olvida lo Pasado	Los Panchos
+369036	5	Olvidemos Lo Pasado	Emilio
+369918	2	Si Me Olvidas Te Olvido	Gian Franco Pagliaro
+370505	3	Te He Querido Olvidar	Guardianes Del Amor
+373296	3	Como Olvidarte	La Leyenda De Servando Montalva
+373864	2	El Amor No Se Puede Olvidar	Pimpinela
+376839	2	No Me Olvides	La Yunta
+376874	3	No Te Olvides	Pepe Guerra
+376941	3	Nunca Voy A Olvidarte / Tengo Ganas	Bronco
+377178	4	Para Que No Me Olvides	Santiago Chalar
+382096	4	El Olvido Absurdo	Salvador Miqueri
+382902	3	Hazme olvidar	El Polaco
+384087	3	La Nave del Olvido	Dino Raos, Macha Y El Bloque Depresivo
+385135	2	No La Puedo Olvidar	Industria del Amor
+385145	2	No Me Voy a Olvidar	Celeste Carballo
+385253	3	Nunca me olvides	Debajo Del Promedio
+385254	2	Nunca Te Olvidare (La Botellita)	La Incontenible Banda Astilleros

@@ -153,1848 +153,1848 @@
 1528	7	Owner of a Lonely Heart	Yes
 1538	1	Proud Mary	Creedence Clearwater Revival
 1542	5	Ramble On	Led Zeppelin
-1666	4	Breakfast In America	Supertramp
-1731	2	Green River	Creedence Clearwater Revival
-1747	3	Hold Me Closer	Britney Spears, Elton John
-1750	3	House Of The Rising Sun	The Animals
-1755	3	Hysteria	Def Leppard
-1757	3	I'd Love to Change the World	Ten Years After
-1764	4	I'm Coming Out	Diana Ross
-1766	5	I Will Survive	Gloria Gaynor
-1775	5	Is It True	Tame Impala
-1778	2	Jolene	Dolly Parton
-1789	4	Learning To Fly	Tom Petty and the Heartbreakers
-1808	2	Making Love Out of Nothing at All	Air Supply
-1819	3	Missing You	John Waite
-1861	4	Say You, Say Me	Lionel Richie
-1893	2	The Boys Are Back In Town	Thin Lizzy
-1901	2	The Times They Are A-Changin'	Bob Dylan
-1955	8	Alone Again (Naturally)	Gilbert O'Sullivan
-1971	3	Be My Baby	The Ronettes
-1972	5	Beautiful Boy (Darling Boy)	John Lennon
-1975	2	Black Creek	Brent Cobb
-2023	4	Elephant	Tame Impala
-2038	9	Footloose	Kenny Loggins
-2043	1	Glory Days	Bruce Springsteen
-2046	5	Good Vibrations	The Beach Boys
-2053	2	Have a Cigar	Pink Floyd
-2060	3	Hit Me With Your Best Shot	Pat Benatar
-2082	3	INVISIBLE	Duran Duran
-2083	4	Invisible Touch	Genesis
-2086	3	Jailhouse Rock	Elvis Presley
-2091	6	Kashmir	Led Zeppelin
-2121	4	Love Really Hurts Without You	Billy Ocean
-2125	1	Maggie May	Rod Stewart
-2188	4	Roadhouse Blues	The Doors
-2211	4	Space Oddity	David Bowie, David Matthews
-2287	3	Bad To The Bone	George Thorogood & The Destroyers
-2288	5	Band On The Run	Paul McCartney, Wings
-2300	2	Break on Through (To the Other Side)	The Doors
-2303	5	Broken Wings	Mr. Mister
-2313	4	Centerfold	The J. Geils Band
-2362	2	Every Rose Has Its Thorn	Poison
-2363	3	Every Time You Go Away	Paul Young
-2372	4	Fell On Black Days	Soundgarden
-2386	4	Heat Of The Moment	Asia
-2392	7	Holding Back the Years	Simply Red
-2401	3	Hurts So Good	John Mellencamp
-2438	3	Layla	Eric Clapton
-2446	5	Livin' Thing	Electric Light Orchestra
-2462	2	Mariella	Khruangbin, Leon Bridges
-2488	3	Never Going Back Again	Fleetwood Mac
-2528	3	Renegade	Styx
-2546	8	Shine On You Crazy Diamond (Pts. 1-5)	Pink Floyd
-2595	3	Tom Sawyer	Rush
-2596	4	Too Much Heaven	Bee Gees
-2597	5	Tragedy	Bee Gees
-2627	4	While My Guitar Gently Weeps	The Beatles
-2640	5	You Ain't Seen Nothing Yet	Bachman-Turner Overdrive
-2641	3	You Make Loving Fun	Fleetwood Mac
-2644	5	You Should Be Dancing	Bee Gees
-2659	2	Against The Wind	Bob Seger
-2669	1	Annie's Song	John Denver
-2691	3	Breaking the Law	Judas Priest
-2722	2	Don't Let Me Down	The Beatles
-2733	2	End Of The Line	Traveling Wilburys
-2760	5	Get Down On It	Kool & The Gang
-2764	1	Give It Up	KC & The Sunshine Band
-2769	8	Goodbye	Air Supply
-2813	4	I Want To Hold Your Hand	The Beatles
-2814	4	I Will	The Beatles
-2848	2	Light My Fire	The Doors
-2857	2	Lonely East Texas Nights	Whiskey Myers
-2881	6	Me and Bobby McGee	Janis Joplin
-2897	2	Modern Love	David Bowie
-2901	2	Morning Has Broken	Yusuf / Cat Stevens
-2905	2	My Way	Frank Sinatra
-2910	2	Nikita	Elton John
-2913	3	No One Like You	Scorpions
-2931	5	Photograph	Def Leppard
-2956	4	Rebel Rebel	David Bowie
-2961	1	Rock and Roll	Led Zeppelin
-2964	2	Runnin' Down A Dream	Tom Petty
-2972	1	She Sells Sanctuary	The Cult
-2992	4	Still The Same	Bob Seger
-2993	3	Stone	Whiskey Myers
-3034	1	Urgent	Foreigner
-3048	2	We Belong	Pat Benatar
-3049	4	We Belong Together	Ritchie Valens
-3055	4	Why Can't This Be Love	Van Halen
-3067	5	You'll Be In My Heart	Phil Collins
-3095	2	All I Wanna Do Is Make Love To You	Heart
-3096	6	All My Loving	The Beatles
-3138	2	Candle In The Wind	Elton John
-3143	4	Chateau (Feel Alright)	Djo
-3159	4	Crazy Little Thing Called Love	Queen
-3160	4	Crazy Love	Van Morrison
-3161	2	Creep	Stone Temple Pilots
-3183	3	Dude (Looks Like A Lady)	Aerosmith
-3193	3	Eminence Front	The Who
-3200	8	Everything She Wants	Wham!
-3239	3	Hard To Handle	The Black Crowes
-3246	4	Hey Jude	The Beatles
-3251	6	Hot Stuff	Donna Summer
-3266	2	I Wish It Would Rain Down	Phil Collins
-3282	3	Just Another Day	Jon Secada
-3317	3	Little Wing	Jimi Hendrix
-3322	6	Lost In Yesterday	Tame Impala
-3351	3	Moonage Daydream	David Bowie
-3365	1	Nothin' But A Good Time	Poison
-3376	1	Over the Hills and Far Away	Led Zeppelin
-3390	2	Purple Haze	Jimi Hendrix
-3391	4	Put Your Head On My Shoulder	Paul Anka
-3419	5	Runnin' with the Devil	Van Halen
-3443	3	So Lonely	The Police
-3452	6	Still Loving You	Scorpions
-3454	3	Stop Crying Your Heart Out	Oasis
-3458	1	Sugar Sugar	The Archies
-3459	3	Sultans of Swing	Dire Straits
-3464	4	Sussudio	Phil Collins
-3470	3	Talking In Your Sleep	The Romantics
-3474	3	Tell It to My Heart	Taylor Dayne
-3484	5	The Letter	The Box Tops
-3486	6	The Things We Do For Love	10cc
-3497	2	Tin Man	America
-3509	5	Valerie	Steve Winwood
-3511	3	Venus	Bananarama
-3524	3	We Will Rock You	Queen
-3539	3	You Really Got Me	Van Halen
-3556	3	Alive And Kicking	Simple Minds
-3574	6	Animal	Def Leppard
-3613	4	Burnin' for You	Blue Öyster Cult
-3623	7	Changes	David Bowie
-3637	10	Copacabana (At the Copa)	Barry Manilow
-3649	2	Dancing On The Ceiling	Lionel Richie
-3666	4	Do You Really Want To Hurt Me	Culture Club
-3714	2	Fresh	Kool & The Gang
-3726	2	Gimme Three Steps	Lynyrd Skynyrd
-3754	4	Hound Dog	Elvis Presley
-3759	6	How Sweet It Is (To Be Loved By You)	James Taylor
-3781	4	(I've Had) The Time Of My Life	Bill Medley, Jennifer Warnes
-3790	2	If You Could Read My Mind	Gordon Lightfoot
-3804	3	Iron Man	Black Sabbath
-3883	2	Mississippi Queen	Mountain
-3915	2	One More Night	Michael Kiwanuka
-3918	4	Our House	Crosby, Stills, Nash & Young
-3919	2	Oye Como Va	Santana
-3954	4	Ride Like the Wind	Christopher Cross
-3955	3	Rock'n Me	Steve Miller Band
-3957	2	Rocky Mountain High	John Denver
-3970	5	Saturday Night’s Alright (For Fighting)	Elton John
-3981	4	Seven Wonders	Fleetwood Mac
-3984	4	She's Gone	Daryl Hall & John Oates
-4009	3	Spoonman	Soundgarden
-4031	4	Take The Long Way Home	Supertramp
-4054	3	The Stroke	Billy Squier
-4072	6	Two Hearts	Phil Collins
-4088	2	War Pigs / Luke's Wall	Black Sabbath
-4110	2	Wildflowers	Tom Petty
-4113	5	Woman in Love	Barbra Streisand
-4115	4	Working for the Weekend	Loverboy
-4150	3	All I Have to Do Is Dream	The Everly Brothers
-4151	4	All My Love	Led Zeppelin
-4152	4	All the Love in the World	The Outfield
-4174	2	Babe	Styx
-4181	3	Ballad Of A Southern Man	Whiskey Myers
-4207	2	Brown Sugar	The Rolling Stones
-4258	4	Disciples	Tame Impala
-4260	4	Do That To Me One More Time	Captain & Tennille
-4262	3	Do You Remember?	Phil Collins
-4294	1	Fly Like An Eagle	Steve Miller Band
-4320	3	Grease	Frankie Valli
-4321	6	Great Balls Of Fire	Jerry Lee Lewis
-4347	4	Here Comes the Rain Again	Annie Lennox, Dave Stewart, Eurythmics
-4351	3	Higher Love	Steve Winwood
-4356	3	Hold On Loosely	38 Special
-4365	4	Hot for Teacher	Van Halen
-4375	7	I Just Want To Be Your Everything	Andy Gibb
-4383	6	I Saw Her Standing There	The Beatles
-4395	6	It's Sad to Belong	England Dan & John Ford Coley
-4428	3	Learning to Fly	Pink Floyd
-4443	4	Long As I Can See The Light	Creedence Clearwater Revival
-4445	8	Love Bites	Def Leppard
-4478	4	Mony Mony	Billy Idol
-4505	4	Now And Then	The Beatles
-4527	5	Peace Frog	The Doors
-4528	3	Peace of Mind	Boston
-4536	4	Piece of My Heart	Big Brother & The Holding Company, Janis Joplin
-4548	6	Private Eyes	Daryl Hall & John Oates
-4577	6	Roddy	Djo
-4588	4	School's Out	Alice Cooper
-4596	3	Sexbomb	Mousse T., Tom Jones
-4598	2	Sharing The Night Together	Dr. Hook
-4600	5	She's A Lady	Tom Jones
-4601	4	She Talks To Angels	The Black Crowes
-4603	1	Show Me The Way	Peter Frampton
-4607	3	Silver Springs	Fleetwood Mac
-4608	3	Since You Been Gone	Rainbow
-4612	5	So Good At Being in Trouble	Unknown Mortal Orchestra
-4632	4	Take The Money And Run	Steve Miller Band
-4635	3	Tangerine	Led Zeppelin
-4649	3	The Devil Went Down to Georgia	The Charlie Daniels Band
-4692	2	Vasoline	Stone Temple Pilots
-4701	3	Voodoo Child (Slight Return)	Jimi Hendrix
-4706	4	Walk on By	Dionne Warwick
-4731	3	Wrapped Around Your Finger	The Police
-4736	3	You Are So Beautiful	Joe Cocker
-4739	1	(Your Love Keeps Lifting Me) Higher & Higher	Jackie Wilson
-4750	3	Across The Universe	The Beatles
-4784	2	Bad Company	Bad Company
-4820	4	Brick House	Commodores
-4825	2	Bury My Bones	Whiskey Myers
-4859	5	Corazon Espinado	Maná, Santana
-4893	4	Do You Believe in Magic?	The Lovin' Spoonful
-4936	5	Foolish Heart	Steve Perry
-4959	2	Good Times Roll	The Cars
-4972	2	Handle With Care	Traveling Wilburys
-4982	4	Heartbreaker	Led Zeppelin
-5009	5	I’ll Have to Say I Love You in a Song	Jim Croce
-5018	2	If It Hadn't Been For Love	The Steeldrivers
-5052	1	Keep Your Hands to Yourself	The Georgia Satellites
-5076	4	Life's Been Good	Joe Walsh
-5080	4	Limelight	Rush
-5085	5	Lodi	Creedence Clearwater Revival
-5098	4	Lucy In The Sky With Diamonds	The Beatles
-5138	2	My Kinda Lover	Billy Squier
-5179	4	Out of Touch	Daryl Hall & John Oates
-5186	4	Paradise By the Dashboard Light	Meat Loaf
-5191	3	Pay No Rent	Turnpike Troubadours
-5192	4	Peace Train	Yusuf / Cat Stevens
-5195	3	Pepper	Butthole Surfers
-5196	5	Perfect Strangers	Deep Purple
-5244	5	Rock Lobster	The B-52's
-5264	7	Save a Prayer	Duran Duran
-5324	2	Take It to the Limit	Eagles
-5326	3	Take My Hand	Matt Berry
-5341	2	That Smell	Lynyrd Skynyrd
-5344	5	The Flame	Cheap Trick
-5350	5	The River of Dreams	Billy Joel
-5373	3	Touch Me	The Doors
-5414	3	Where Rainbows Never Die	The Steeldrivers
-5416	3	White Gloves	Khruangbin
-5417	2	Who Are You	The Who
-5420	4	With A Little Help From My Friends	Joe Cocker
-5422	2	Won't Get Fooled Again	The Who
-5515	1	Big Love	Fleetwood Mac
-5526	5	Bluer Than Blue	Michael Johnson
-5541	1	Call Me The Breeze	Lynyrd Skynyrd
-5545	4	Can't Stand Losing You	The Police
-5592	6	De Do Do Do, De Da Da Da	The Police
-5615	4	Doctor My Eyes	Jackson Browne
-5679	4	Fool in the Rain	Led Zeppelin
-5699	4	Gold Dust Woman	Fleetwood Mac
-5723	3	Happy Xmas (War Is Over)	John Lennon, Yoko Ono
-5745	1	Hollywood Nights	Bob Seger
-5760	9	I Feel the Earth Move	Carole King
-5782	2	In the Ghetto	Elvis Presley
-5828	3	Lonely Is The Night	Billy Squier
-5885	2	Murió La Flor	Los Angeles Negros
-5886	3	My Best Friend's Girl	The Cars
-5945	6	Outshined	Soundgarden
-5996	4	Rock Of Ages	Def Leppard
-6027	4	Small Town	John Mellencamp
-6028	5	Smoke Gets In Your Eyes	The Platters
-6035	4	Sometimes When We Touch	Dan Hill
-6036	2	Songbird	Fleetwood Mac
-6057	1	Stranglehold	Ted Nugent
-6093	3	The Game of Love	Michelle Branch, Santana
-6100	6	The Long And Winding Road	The Beatles
-6101	3	The Man in Me	Bob Dylan
-6102	7	The Next Time I Fall	Amy Grant, Peter Cetera
-6110	8	(They Long To Be) Close To You	Carpenters
-6130	2	Tutti Frutti	Little Richard
-6152	3	Welcome to the Machine	Pink Floyd
-6158	3	What I Like About You	The Romantics
-6190	3	You've Got To Hide Your Love Away	The Beatles
-6224	3	Agony	Yung Lean
-6233	3	All By Myself	Eric Carmen
-6249	5	Angel Of The Morning	Juice Newton
-6254	4	Any Colour You Like	Pink Floyd
-6314	3	Can't You Hear Me Knocking	The Rolling Stones
-6325	2	Cherry Pie	Warrant
-6352	6	Cool Cat	Queen
-6395	2	Don't Get Me Wrong	Pretenders
-6397	7	Don't Lose My Number	Phil Collins
-6404	7	Dreams	Van Halen
-6405	4	Drive My Car	The Beatles
-6436	10	Every Woman in the World	Air Supply
-6437	1	Everyday People	Sly & The Family Stone
-6440	5	Evil Woman	Electric Light Orchestra
-6481	3	Guilty	Barbra Streisand, Barry Gibb
-6520	5	Hot Blooded	Foreigner
-6545	1	I Need You	Lynyrd Skynyrd
-6546	3	I Need You	America, George Martin
-6551	2	Ice Melt	Crumb
-6552	5	If I Ever Lose My Faith In You	Sting
-6557	5	If You Want Me to Stay	Sly & The Family Stone
-6579	6	King Of Pain	The Police
-6613	2	Lonely Is the Night	Air Supply
-6635	2	Mack the Knife	Bobby Darin
-6639	3	Mainstreet	Bob Seger
-6663	5	Mexico	James Taylor
-6682	3	No Easy Way Out	Robert Tepper
-6684	6	No More "I Love You's"	Annie Lennox
-6736	4	Pink	Aerosmith
-6758	3	Rainy Days And Mondays	Carpenters
-6771	2	Rocky Mountain Way	Joe Walsh
-6777	1	Running on Empty	Jackson Browne
-6780	3	Samba Pa Ti	Santana
-6789	6	School	Supertramp
-6791	2	Second Hand News	Fleetwood Mac
-6792	4	Secret Garden	Bruce Springsteen
-6809	6	Shot in the Dark	Ozzy Osbourne
-6814	3	Silly Love Songs	Wings
-6835	3	Someone Like You	Van Morrison
-6850	3	Stand By Me	Oasis
-6854	2	Stay	Jackson Browne
-6888	3	The Ballad Of Curtis Loew	Lynyrd Skynyrd
-6906	5	The One That You Love	Air Supply
-6907	4	The Spirit Of Radio	Rush
-6973	2	(We're Gonna) Rock Around The Clock	Bill Haley & His Comets
-6984	4	Wish You Were Here	Pink Floyd
-6985	4	With A Little Help From My Friends	The Beatles
-7007	5	You Make Me Feel Like Dancing	Leo Sayer
-7009	2	You're My Best Friend	Queen
-7011	3	(You're The) Devil in Disguise	Elvis Presley
-7012	4	You Win Again	Bee Gees
-7055	2	And It Stoned Me	Van Morrison
-7081	2	Bad Case Of Loving You (Doctor, Doctor)	Robert Palmer
-7110	1	Blue Side Of The Mountain	The Steeldrivers
-7130	5	Burden In My Hand	Soundgarden
-7152	2	Cocaine and Whiskey	Them Dirty Roses
-7162	3	Coming Back to Life	Pink Floyd
-7192	3	Dedicated To The One I Love	The Mamas & The Papas
-7218	6	Dirty Laundry	Don Henley
-7226	4	Don't Do Me Like That	Tom Petty and the Heartbreakers
-7227	7	Don't Know Much	Aaron Neville, Linda Ronstadt
-7234	4	Dreamer	Ozzy Osbourne
-7246	3	Eclipse	Pink Floyd
-7254	2	Elle ne t'aime pas	La Femme
-7264	6	Eruption	Van Halen
-7298	6	Fooled Around And Fell In Love	Elvin Bishop
-7303	6	Foreplay / Long Time	Boston
-7309	2	Friend of the Devil	Grateful Dead
-7334	3	Good Lord Lorrie	Turnpike Troubadours
-7335	7	Good Old-Fashioned Lover Boy	Queen
-7337	4	Goodbye Blue Sky	Pink Floyd
-7340	4	Green Green Grass Of Home	Tom Jones
-7355	5	Have You Ever Seen The Rain	Rod Stewart
-7372	5	Hole In My Soul	Aerosmith
-7389	3	I Don't Wanna Lose You	Tina Turner
-7390	4	I Don't Want to Know	Fleetwood Mac
-7403	4	I Want You (She's So Heavy)	The Beatles
-7416	5	In Too Deep	Genesis
-7427	7	Janie's Got A Gun	Aerosmith
-7463	7	Ladies Night	Kool & The Gang
-7478	5	Lie To Me	Chris Isaak
-7479	2	Life Is A Highway	Tom Cochrane
-7495	4	Lonesome Loser	Little River Band
-7497	1	Long Hot Summer Day	Turnpike Troubadours
-7534	4	Mannish Boy	Muddy Waters
-7570	4	My Generation	The Who
-7621	6	Oh Sherrie	Steve Perry
-7660	2	Please Mr. Postman	Carpenters
-7673	3	Rag Doll	Aerosmith
-7685	4	Right Now	Van Halen
-7701	5	Rusty Cage	Soundgarden
-7728	7	Separate Lives	Marilyn Martin, Phil Collins
-7733	2	Sex Type Thing	Stone Temple Pilots
-7752	3	Slow Ride	Foghat
-7761	9	Solsbury Hill	Peter Gabriel
-7765	3	Song to Woody	Bob Dylan
-7775	3	Spirits In The Material World	The Police
-7790	3	Subterranean Homesick Blues	Bob Dylan
-7800	3	Sweet Talkin' Woman	Electric Light Orchestra
-7813	2	Tangled up in Blue	Bob Dylan
-7849	2	The Old Man Down The Road	John Fogerty
-7855	6	The Wanderer	Dion
-7856	3	Then Came the Last Days of May	Blue Öyster Cult
-7877	5	Turn to Stone	Electric Light Orchestra
-7878	5	Turn! Turn! Turn! (To Everything There Is a Season)	The Byrds
-7884	2	Unchained Melody	The Righteous Brothers
-7931	2	When I See You Smile	Bad English
-7938	5	Wichita Lineman	Glen Campbell
-7966	2	You May Be Right	Billy Joel
-8033	2	Anemone	The Brian Jonestown Massacre
-8037	2	Anybody Seen My Baby?	The Rolling Stones
-8054	4	Baby Blue	Badfinger
-8087	3	Black Water	The Doobie Brothers
-8095	3	Blue Christmas	Elvis Presley
-8137	2	Cold Heart - Acoustic	Dua Lipa, Elton John
-8139	2	Come A Little Bit Closer	Jay & The Americans
-8169	3	Danny's Song	Loggins & Messina
-8202	5	Dogs	Pink Floyd
-8208	5	Don't Let The Sun Go Down On Me	Elton John
-8213	3	Double Vision	Foreigner
-8225	4	El Condor Pasa (If I Could)	Simon & Garfunkel
-8252	5	Feel Like Makin' Love	Roberta Flack
-8259	3	Fire on the Mountain	The Marshall Tucker Band
-8267	5	Follow You Follow Me	Genesis
-8297	5	Go All The Way	Raspberries
-8300	2	God Only Knows	The Beach Boys
-8304	4	Golden Years	David Bowie
-8334	4	Heartache Tonight	Eagles
-8341	3	Hellraiser	Ozzy Osbourne
-8383	8	I Just Wanna Stop	Gino Vannelli
-8423	5	Jaded	Aerosmith
-8488	3	Living After Midnight	Judas Priest
-8490	5	Locket	Crumb
-8498	4	Lost Without Your Love	Bread
-8511	5	Love You Inside Out	Bee Gees
-8516	4	Magic Man	Heart
-8522	4	Mama Told Me (Not To Come)	Three Dog Night
-8580	5	No Quarter	Led Zeppelin
-8640	4	Physical	Olivia Newton-John
-8655	5	Posthumous Forgiveness	Tame Impala
-8677	2	Red Light Spells Danger	Billy Ocean
-8689	2	Rock the Night	Europe
-8710	5	Sara	Fleetwood Mac
-8713	3	Save the Last Dance for Me	The Drifters
-8727	4	She Loves You	The Beatles
-8731	3	Shelter from the Storm	Bob Dylan
-8733	1	Shine On You Crazy Diamond (Pts. 6-9)	Pink Floyd
-8739	1	Simple Man	The Charlie Daniels Band
-8749	5	Smokin'	Boston
-8751	6	So Into You	Atlanta Rhythm Section
-8758	3	Somebody	Bryan Adams
-8767	2	Sound and Vision	David Bowie
-8786	5	Strangers Like Me	Phil Collins
-8799	2	Talk Dirty To Me	Poison
-8819	5	That's the Way (I Like It)	KC & The Sunshine Band
-8831	2	The First Cut Is the Deepest	Rod Stewart
-8848	1	The Twist	Chubby Checker
-8850	3	The Wonder of You	Elvis Presley
-8861	2	Thrown Down	Fleetwood Mac
-8871	4	To Love Somebody	Michael Bolton
-8877	3	Tougher Than the Rest	Bruce Springsteen
-8881	4	Travelin' Band	Creedence Clearwater Revival
-8894	4	Tumbling Dice	The Rolling Stones
-8908	3	Unskinny Bop	Poison
-8917	2	Virginia	Whiskey Myers
-8937	4	We're All Alone	Rita Coolidge
-8945	2	When the Going Gets Tough, The Tough Get Going	Billy Ocean
-8954	3	Wicked Garden	Stone Temple Pilots
-8998	3	7 & 7	Turnpike Troubadours
-9032	3	All Through the Night	Cyndi Lauper
-9034	3	Althea	Grateful Dead
-9075	1	Barbara Ann	The Beach Boys
-9111	5	Blue Hotel	Chris Isaak
-9117	4	Boogie Shoes	KC & The Sunshine Band
-9130	4	Bringin' On The Heartbreak	Def Leppard
-9147	4	Can't Stop Loving You	Phil Collins
-9160	4	Change	Djo
-9164	3	China Girl	David Bowie
-9177	1	Closer To The Heart	Rush
-9182	1	Come On, Let's Go	Ritchie Valens
-9194	2	Cool Change	Little River Band
-9205	4	Crimson and Clover	Tommy James & The Shondells
-9208	3	Cry Baby	Janis Joplin
-9264	2	Don't It Make My Brown Eyes Blue	Crystal Gayle
-9277	4	Dreamer	Supertramp
-9282	2	Drivin' My Life Away	Eddie Rabbitt
-9318	10	Fame	David Bowie
-9336	7	Flesh For Fantasy	Billy Idol
-9337	4	Fly Away From Here	Aerosmith
-9352	2	Gentle On My Mind	Glen Campbell
-9367	2	Going Up The Country	Canned Heat
-9400	1	Heaven Sent	The Steeldrivers
-9409	2	Hey! Baby	Bruce Channel
-9412	4	Hey Tonight	Creedence Clearwater Revival
-9417	8	Hold on My Heart	Genesis
-9419	5	Honey	Bobby Goldsboro
-9423	6	Hunnybee	Unknown Mortal Orchestra
-9432	4	I'd Do Anything For Love (But I Won't Do That)	Meat Loaf
-9437	1	I Feel Love	Donna Summer
-9459	7	I Won't Hold You Back	TOTO
-9465	3	If Not for You	George Harrison
-9492	5	Jesus He Knows Me	Genesis
-9559	3	Little Wing	Stevie Ray Vaughan
-9561	4	Livin' On The Edge	Aerosmith
-9577	5	Love Me	Elvis Presley
-9580	8	Love Will Lead You Back	Taylor Dayne
-9582	4	Lover's Moon	Glenn Frey
-9592	2	Mama	Genesis
-9624	10	Minute by Minute	The Doobie Brothers
-9701	3	One Bourbon, One Scotch, One Beer	George Thorogood & The Destroyers
-9712	6	(Our Love) Don't Throw It All Away	Andy Gibb
-9725	2	Pelota	Khruangbin
-9733	3	Pigs (Three Different Ones)	Pink Floyd
-9756	2	Prometimos No Llorar	Palito Ortega
-9783	3	Return to Sender	Elvis Presley
-9796	2	Roll Over Beethoven	Chuck Berry
-9802	3	Rush Rush	Paula Abdul
-9813	2	Scarborough Fair / Canticle	Simon & Garfunkel
-9862	4	Solid Ground	Michael Kiwanuka
-9883	3	Stay with Me	Faces
-9890	4	Suddenly	Billy Ocean
-9892	7	Suite: Judy Blue Eyes	Crosby, Stills & Nash
-9910	6	Sylvia's Mother	Dr. Hook
-9945	3	The Day I Tried To Live	Soundgarden
-9946	1	The End	The Doors
-9957	3	The Locomotion	Little Eva
-9962	5	The Needle And The Spoon	Lynyrd Skynyrd
-9971	4	The Reflex	Duran Duran
-9974	3	The Temple Of The King	Rainbow
-9997	3	Too Late For Love	Def Leppard
-10016	6	True Colors	Phil Collins
-10026	1	Turn The Page	Bob Seger
-10030	2	Two Out of Three Ain't Bad	Meat Loaf
-10032	1	Two Tickets to Paradise	Eddie Money
-10040	2	Unchain My Heart	Joe Cocker
-10060	4	Viva Las Vegas	Elvis Presley
-10069	3	Waiting On A Friend	The Rolling Stones
-10080	6	We'll Never Have to Say Goodbye Again	England Dan & John Ford Coley
-10085	4	What Do You Want from Me	Pink Floyd
-10122	3	You Got Lucky	Tom Petty and the Heartbreakers
-10124	2	You're All I Need	White Lion
-10170	3	Ain't It The Same	Uncle Lucius
-10210	4	Angelia	Richard Marx
-10218	3	Armageddon It	Def Leppard
-10273	5	Bloody Well Right	Supertramp
-10275	4	Blow Up The Outside World	Soundgarden
-10276	6	Blueberry Hill	Fats Domino
-10285	1	Bright Side of the Road	Van Morrison
-10311	5	Carry That Weight	The Beatles
-10314	3	Castles Made of Sand	Jimi Hendrix
-10336	2	Cigarettes & Alcohol	Oasis
-10394	2	Dear Mr. Fantasy	Traffic
-10405	7	Diary	Bread
-10418	2	Do You Believe In Love	Huey Lewis & The News
-10449	4	Electric Eye	Judas Priest
-10465	7	Europa (Earth's Cry Heaven's Smile)	Santana
-10466	3	Ever Since the World Began	Survivor
-10481	2	Fallen Angel	Poison
-10501	6	Fly By Night	Rush
-10515	5	Freedom	Wham!
-10541	4	Godzilla	Blue Öyster Cult
-10557	3	Gypsy Road	Cinderella
-10568	2	Heard It in a Love Song	The Marshall Tucker Band
-10580	1	Helter Skelter	The Beatles
-10581	2	Here I Am - End Title	Bryan Adams
-10585	5	High Enough	Damn Yankees
-10616	3	I Feel Free	Cream
-10631	1	I Saw the Light	Todd Rundgren
-10649	6	In the Flesh?	Pink Floyd
-10665	2	It's Only Love	Simply Red
-10792	1	Lucky Man	Emerson, Lake & Palmer
-10801	2	Magic	The Cars
-10811	5	Masters of War	Bob Dylan
-10813	5	Maybe	Janis Joplin
-10829	6	Midnight in Harlem	Tedeschi Trucks Band
-10834	5	Mind Mischief	Tame Impala
-10855	3	Morning Glory	Oasis
-10857	4	Morning Train (Nine to Five)	Sheena Easton
-10861	1	Mr. Tambourine Man	The Byrds
-10869	1	My Hometown	Bruce Springsteen
-10875	3	Nada de tu amor	Los Solitarios
-10919	3	Oh! Carol	Neil Sedaka
-10920	3	Oh Very Young	Yusuf / Cat Stevens
-10927	2	On the Turning Away	Pink Floyd
-10980	5	Please Come Home for Christmas	Eagles
-10995	6	Puppy Love	Paul Anka
-11005	4	Queen Of Hearts	Juice Newton
-11012	2	Rain	The Cult
-11015	3	Reality In Motion	Tame Impala
-11021	3	Rhiannon	Fleetwood Mac
-11035	5	Route 66	Chuck Berry
-11046	4	Saturday Night Special	Lynyrd Skynyrd
-11067	5	Shadows Of The Night	Pat Benatar
-11100	2	Somebody's Baby	Jackson Browne
-11114	5	Sour Girl	Stone Temple Pilots
-11119	3	Splish Splash	Bobby Darin
-11120	8	Spooky	Dusty Springfield
-11134	5	Stop Loving You	TOTO
-11154	3	Sweet Little Sixteen	Chuck Berry
-11158	4	Synchronicity II	The Police
-11161	3	Take Me Home	Phil Collins
-11181	3	That Was Yesterday	Foreigner
-11182	4	The Boat I Row	Tame Impala
-11191	1	The Happiest Days of Our Lives	Pink Floyd
-11198	2	The Ocean	Led Zeppelin
-11199	4	The One You Love	Glenn Frey
-11218	6	These Eyes	The Guess Who
-11234	4	Too Much Time On My Hands	Styx
-11245	3	Trippin' on a Hole in a Paper Heart	Stone Temple Pilots
-11253	3	Turn Me Loose	Loverboy
-11309	2	We're An American Band	Grand Funk Railroad
-11332	3	Wild Night	Van Morrison
-11357	2	You Belong To The City	Glenn Frey
-11364	5	You're in My Heart (The Final Acclaim)	Rod Stewart
-11389	3	A Love So Beautiful	Michael Bolton
-11407	2	Alabama	Bishop Gunn
-11424	4	Alone Again	Dokken
-11447	3	Aquarius/Let The Sunshine In (The Flesh Failures)	The 5th Dimension
-11453	6	At The Hop	Danny & The Juniors
-11477	2	Bar, Guitar and a Honky Tonk Crowd	Whiskey Myers
-11490	3	Beryl	Mark Knopfler
-11524	5	Brass in Pocket	Pretenders
-11554	1	Can You Get To That	Funkadelic
-11556	3	Casey Jones	Grateful Dead
-11576	4	Chocolate Hills	Khruangbin, Leon Bridges
-11595	3	Come Together	Aerosmith
-11624	5	Crosstown Traffic	Jimi Hendrix
-11626	3	Crying	Roy Orbison, k.d. lang
-11648	10	Deacon Blues	Steely Dan
-11684	3	Don't Look Back	Boston
-11689	6	Donna	Ritchie Valens
-11698	6	Dream Weaver	Gary Wright
-11713	5	Echoes	Pink Floyd
-11735	3	Endless Summer Nights	Richard Marx
-11796	2	Funk #49	James Gang
-11809	1	Get Down Tonight	KC & The Sunshine Band
-11813	4	Get Outta My Dreams, Get Into My Car	Billy Ocean
-11857	2	Heart And Soul	Huey Lewis & The News
-11861	4	Hello	Lionel Richie
-11863	4	Herida De Amor	Yndio
-11872	2	Highway 61 Revisited	Bob Dylan
-11880	4	Home by the Sea	Genesis
-11890	5	Hypnotized	Fleetwood Mac
-11900	2	I Don't Wanna Live Without Your Love	Chicago
-11903	7	I Fall All over Again	Dan Hill
-11906	2	I Live for You	George Harrison
-11909	4	I'll Never Fall in Love Again	Dionne Warwick
-11918	4	I'm Your Boogie Man	KC & The Sunshine Band
-11919	7	I'm Your Man	Wham!
-11930	5	If This Is It	Huey Lewis & The News
-11935	4	In Dreams	Roy Orbison
-11952	4	Jane	Jefferson Starship
-11954	2	Jeopardy	The Greg Kihn Band
-11960	3	Johnny And Mary	Robert Palmer
-11963	2	Jump (For My Love)	The Pointer Sisters
-11967	6	(Just Like) Starting Over	John Lennon
-11972	8	Keeping the Love Alive	Air Supply
-12018	7	Lady (You Bring Me Up)	Commodores
-12036	2	Let It Ride	Bachman-Turner Overdrive
-12065	2	Locomotive Breath	Jethro Tull
-12126	2	Mary Had a Little Lamb	Stevie Ray Vaughan
-12195	3	Never	Heart
-12197	1	Never Been To Spain	Three Dog Night
-12247	3	On The Hunt	Lynyrd Skynyrd
-12249	6	One Fine Day	The Chiffons
-12253	3	Only the Young	Journey
-12254	3	Only Time Will Tell	Asia
-12255	9	Only Yesterday	Carpenters
-12277	5	Past Life	Tame Impala
-12294	2	Pigs on the Wing 1	Pink Floyd
-12316	2	Pretty Pimpin	Kurt Vile
-12349	4	Remedy	The Black Crowes
-12356	4	Revolution	The Beatles
-12362	3	Rocket	Def Leppard
-12364	3	Roll with the Changes	REO Speedwagon
-12408	2	Seven Bridges Road	Eagles
-12412	1	Shambala	Three Dog Night
-12415	4	She Came In Through The Bathroom Window	The Beatles
-12418	4	Sheep	Pink Floyd
-12459	2	Somewhere in the Middle	Cody Jinks
-12480	2	Step Into Christmas	Elton John
-12498	5	Superstar	Carpenters
-12500	8	Sweet Baby James	James Taylor
-12501	3	Sweet Sixteen	Billy Idol
-12502	4	Swim and Sleep (Like a Shark)	Unknown Mortal Orchestra
-12507	3	Take It Back	Pink Floyd
-12510	5	Take Yo' Praise	Camille Yarbrough
-12521	8	Tell Her About It	Billy Joel
-12532	2	Texas Flood	Stevie Ray Vaughan
-12544	4	The End	The Beatles
-12554	4	The Kiss Of Venus (Dominic Fike)	Dominic Fike, Paul McCartney
-12557	2	The Living Years	Mike + The Mechanics
-12563	3	The Pusher	Steppenwolf
-12564	6	The Rain Song	Led Zeppelin
-12570	3	The Thin Ice	Pink Floyd
-12588	5	Time (Clock Of The Heart)	Culture Club
-12606	4	Tres Regalos	Los Dandys
-12624	4	Tupelo Honey	Van Morrison
-12677	4	What's Your Name	Lynyrd Skynyrd
-12685	4	When Will I Be Loved	Linda Ronstadt
-12721	2	Working Man	Rush
-12731	3	Year of the Cat	Al Stewart
-12741	6	You Can Leave Your Hat On	Joe Cocker
-12747	2	You Wreck Me	Tom Petty
-12787	9	Ain't No Mountain High Enough	Diana Ross
-12806	5	All Night Long (All Night)	Lionel Richie
-12807	2	Almost Cut My Hair	Crosby, Stills, Nash & Young
-12832	3	As The World Falls Down	David Bowie
-12842	1	Baby Did A Bad Bad Thing	Chris Isaak
-12849	2	Bad News	Whitey Morgan and the 78's
-12854	4	Ballad of Sir Frankie Crisp (Let It Roll)	George Harrison
-12882	3	Big City Nights	Scorpions
-12886	5	Bitter Taste	Billy Idol
-12887	3	Black Crow	Brent Cobb
-12889	4	Black Magic Woman / Gypsy Queen	Santana
-12915	1	Bring It on Home	Led Zeppelin
-12932	2	California Dreamin'	The Beach Boys
-12933	4	California Girls	The Beach Boys
-12937	3	Can't Find My Way Home	Blind Faith
-13003	5	Couldn't Get It Right	Climax Blues Band
-13019	3	Dance to the Music	Sly & The Family Stone
-13020	4	Dancing in the Street	David Bowie, Mick Jagger
-13161	5	Figure You Out	Djo
-13164	2	Fire Lake	Bob Seger
-13181	4	For Whom The Bell Tolls	Bee Gees
-13192	4	From the Beginning	Emerson, Lake & Palmer
-13210	1	Gimme Back My Bullets	Lynyrd Skynyrd
-13219	5	Go the Distance	Michael Bolton
-13243	2	Hair Of The Dog	Nazareth
-13274	2	Hennessy & Sailor Moon	Bladee, Yung Lean
-13287	4	Highway Star	Deep Purple
-13295	3	Hold On Tight	Electric Light Orchestra
-13320	5	I Didn't Know	Skinshape
-13341	3	I'm Goin' Down	Bruce Springsteen
-13342	2	I'm Not For Everyone	Brothers Osborne
-13343	3	I'm Only Sleeping	The Beatles
-13353	3	I've Been In Love Before	Cutting Crew
-13357	4	I Will Follow You	Ricky Nelson
-13364	5	If I Can Dream	Elvis Presley
-13365	4	If I Can't Have You	Bee Gees
-13372	5	If You Love Somebody Set Them Free	Sting
-13395	5	Isn't It a Pity	George Harrison
-13397	5	It's A Mistake	Men At Work
-13405	4	Jailbreak	Thin Lizzy
-13448	4	Knock Three Times	Tony Orlando & Dawn
-13453	3	Kyrie	Mr. Mister
-13467	5	Lady Stardust	David Bowie
-13494	4	Let It Go	Def Leppard
-13499	2	Let Me Roll It	Paul McCartney, Wings
-13501	5	Let's Get Rocked	Def Leppard
-13534	2	Long Long Time	Linda Ronstadt
-13537	3	Looking for the Summer	Chris Rea
-13546	6	Love So Right	Bee Gees
-13561	6	Making Plans For Nigel	XTC
-13567	4	Man On The Silver Mountain	Rainbow
-13630	7	More	Bobby Darin
-13634	2	Mr. Soul	Buffalo Springfield
-13649	3	My Old School	Steely Dan
-13688	3	No Son of Mine	Genesis
-13721	6	Oh! You Pretty Things	David Bowie
-13736	3	Once Bitten Twice Shy	Great White
-13741	7	One More Year	Tame Impala
-13794	3	Poles Apart	Pink Floyd
-13807	4	Pretty Noose	Soundgarden
-13810	2	Proud Mary	Ike & Tina Turner
-13855	3	Roam	The B-52's
-13860	6	Rock 'n' Roll Suicide	David Bowie
-13864	3	Roll Me Away	Bob Seger
-13871	3	Run To Me	Bee Gees
-13900	2	Sealed With A Kiss	Brian Hyland
-13901	4	Season of the Witch	Donovan
-13910	10	September Morn	Neil Diamond
-13917	3	Shake Me	Cinderella
-13953	3	Slow Hand	The Pointer Sisters
-13969	2	Some Might Say	Oasis
-13978	3	Song Sung Blue	Neil Diamond
-14004	4	Still of the Night	Whitesnake
-14020	6	Summertime	Big Brother & The Holding Company, Janis Joplin
-14062	5	Thank You	Bonnie Raitt
-14084	3	The Long Run	Eagles
-14093	3	The Seeker	The Who
-14101	3	The Waiting	Tom Petty and the Heartbreakers
-14104	3	The Zoo	Scorpions
-14131	2	Trailer We Call Home	Whiskey Myers
-14132	5	Trampled Under Foot	Led Zeppelin
-14134	5	Travelin' Man	Ricky Nelson
-14155	4	Tusk	Fleetwood Mac
-14156	2	Twice As Hard	The Black Crowes
-14159	2	Two Steps Behind	Def Leppard
-14171	4	Under The Same Sun	Scorpions
-14219	4	Watching The Wheels	John Lennon
-14228	7	What Is and What Should Never Be	Led Zeppelin
-14236	4	When I Need You	Leo Sayer
-14241	2	When You Love a Woman	Journey
-14257	2	Will You Love Me Tomorrow	The Shirelles
-14277	3	You Can't Take Me	Bryan Adams
-14286	4	You Took The Words Right Out of My Mouth (Hot Summer Night)	Meat Loaf
-14290	10	Zanzibar	Billy Joel
-14298	4	21st Century Schizoid Man - Including "Mirrors"	King Crimson
-14320	5	A Whiter Shade of Pale	Annie Lennox
-14342	2	Ain't Even Done With The Night	John Mellencamp
-14346	6	Ain't Wastin' Time No More	Allman Brothers Band
-14360	6	All I Need Is a Miracle	Mike + The Mechanics
-14373	1	Alter Ego	Tame Impala
-14382	5	An Everlasting Love	Andy Gibb
-14416	5	Baby, What a Big Surprise	Chicago
-14419	3	Back In The High Life Again	Steve Winwood
-14420	5	Back In the Saddle	Aerosmith
-14488	7	Broken Hearted Me	England Dan & John Ford Coley
-14530	2	Chapel Of Love	The Dixie Cups
-14552	2	Come Back and Stay	Paul Young
-14554	3	Come Go With Me	The Del-Vikings
-14559	2	Communication Breakdown	Led Zeppelin
-14562	3	Como sufro	Los Baby's
-14606	5	Dead & Bloated	Stone Temple Pilots
-14629	1	Diggin' Holes	Brent Cobb
-14646	8	Don't Take Me Alive	Steely Dan
-14663	3	Driven To Tears	The Police
-14669	1	Early Morning Rain	Gordon Lightfoot
-14705	2	Espejismo	Juanello
-14733	1	Fast Hand	Cody Jinks
-14748	3	Fire on the Mountain	Grateful Dead
-14776	2	Fox On The Run	Sweet
-14780	3	Free Ride	The Edgar Winter Group
-14786	4	Friday On My Mind	The Easybeats
-14810	2	Gin, Smoke, Lies	Turnpike Troubadours
-14815	2	Gloria	Them, Van Morrison
-14825	2	Good Golly Miss Molly	Creedence Clearwater Revival
-14834	4	Gossip	Tame Impala
-14835	5	Got To Get You Into My Life	The Beatles
-14860	2	Harden My Heart	Quarterflash
-14868	3	He's So Fine	The Chiffons
-14876	4	Heavy Metal	Sammy Hagar
-14883	4	Help Is On Its Way	Little River Band
-14888	4	Here Comes My Girl	Tom Petty and the Heartbreakers
-14910	2	Honky Cat	Elton John
-14926	3	I Can't Drive 55	Sammy Hagar
-14927	4	I Can't Quit You Baby	Led Zeppelin
-14931	3	I Drink Alone	George Thorogood & The Destroyers
-14952	3	I Want A New Drug	Huey Lewis & The News
-14957	2	I Wonder Why	Dion & The Belmonts
-14989	1	Into the Night	Chad Kroeger, Santana
-14997	6	It Might Be Time	Tame Impala
-14999	2	It's A Heartache	Rod Stewart
-15003	6	Jackie Blue	The Ozark Mountain Daredevils
-15006	2	Jealous Again	The Black Crowes
-15013	6	Jet City Woman	Queensrÿche
-15019	2	Joy	Chris Stapleton, Santana
-15021	2	Jungle Love	Steve Miller Band
-15023	3	Just a Song Before I Go	Crosby, Stills & Nash
-15024	4	Just as I Am	Air Supply
-15026	3	Just Like Paradise	David Lee Roth
-15079	4	Lea	TOTO
-15098	2	Let's Go	The Cars
-15138	4	Long Haired Country Boy	The Charlie Daniels Band
-15153	4	Love Is the Answer	England Dan & John Ford Coley
-15157	2	Love of the Common People	Paul Young
-15159	3	Love Song	Tesla
-15161	4	Love Walks In	Van Halen
-15174	5	Magic Dance	David Bowie
-15180	3	Make Me Lose Control	Eric Carmen
-15220	4	Mighty Wings	Cheap Trick
-15222	4	Mind Games	John Lennon
-15239	4	Modern Day Cowboy	Tesla
-15257	6	Multi-Love	Unknown Mortal Orchestra
-15289	8	New York Minute	Don Henley
-15364	6	One of My Turns	Pink Floyd
-15369	4	Ophelia	The Band
-15374	1	Over My Head	Fleetwood Mac
-15393	2	Peggy Sue	Buddy Holly, The Crickets
-15407	6	Philadelphia Freedom	Elton John
-15415	2	Planet Caravan	Black Sabbath
-15425	6	Por Muchas Razones Te Quiero	Palito Ortega
-15432	2	Private Idaho	The B-52's
-15463	1	Reckoning	Whiskey Myers
-15487	2	Rock and Roll Girls	John Fogerty
-15489	4	Rock & Roll Band	Boston
-15493	3	Romeo and Juliet	Dire Straits
-15515	4	San Tropez	Pink Floyd
-15523	4	Satellite of Love	Lou Reed
-15529	3	Scarlet Begonias	Grateful Dead
-15543	4	Sentimental Lady	Bob Welch
-15552	3	Shadow Dancing	Andy Gibb
-15555	5	(Shake, Shake, Shake) Shake Your Booty	KC & The Sunshine Band
-15556	3	Shalala	Moses Gunn Collective
-15563	4	Shine	Bishop Gunn
-15617	4	Spanish Moon	Little Feat
-15624	3	Stargazer	Rainbow
-15712	2	The Bitch Is Back	Elton John
-15723	3	The Jean Genie	David Bowie
-15737	4	The Rover	Led Zeppelin
-15757	4	Thorn in My Side	Annie Lennox, Dave Stewart, Eurythmics
-15762	5	Til Death Do Us Part	White Lion
-15768	6	Tin Pan Alley (AKA Roughest Place in Town)	Stevie Ray Vaughan
-15782	9	Too Hot	Kool & The Gang
-15789	2	Train, Train	Blackfoot
-15792	5	Tristes Ojos	Ramona
-15802	4	Turbo Lover	Judas Priest
-15853	3	Walk Like an Egyptian	The Bangles
-15870	7	What's In a Kiss	Gilbert O'Sullivan
-15872	4	What's Love Got to Do with It	Tina Turner
-15887	6	While You See A Chance	Steve Winwood
-15897	3	Why Won't They Talk To Me?	Tame Impala
-15923	10	You Are Everything	Diana Ross, Marvin Gaye
-15978	5	A la Mujer Que Tanto Amé	Los Angeles Negros
-15983	6	A New Flame	Simply Red
-16026	8	All Right	Christopher Cross
-16028	4	All The Things She Said	Simple Minds
-16051	4	Anna (Go To Him)	The Beatles
-16069	9	Arrow Through Me	Wings
-16090	2	Back In Time	Huey Lewis & The News
-16113	8	Beauty School Dropout	Frankie Avalon
-16135	6	Big Shot	Billy Joel
-16138	8	Bitter with the Sweet	Carole King
-16191	6	Call Me Irresponsible	Bobby Darin
-16212	3	Catch the Wind	Donovan
-16217	5	Chances	Air Supply
-16251	4	Come Home Soon	Brent Cobb
-16330	6	Desert Rose	Cheb Mami, Sting
-16351	3	Do Ya	Electric Light Orchestra
-16359	1	Don't Ask Me No Questions	Lynyrd Skynyrd
-16362	1	Don't Call My Name	Skinshape
-16373	5	Down	Stone Temple Pilots
-16427	1	Every Girl	Turnpike Troubadours
-16473	3	Fire	Jimi Hendrix
-16490	6	For Your Eyes Only	Sheena Easton
-16504	2	Frogman	Whiskey Myers
-16512	4	Gallows Pole	Led Zeppelin
-16566	3	Handy Man	James Taylor
-16569	4	Hard Headed Woman	Yusuf / Cat Stevens
-16578	4	Head Games	Foreigner
-16592	4	Here Comes Santa Claus (Right Down Santa Claus Lane)	Elvis Presley
-16602	2	Highway Song	Blackfoot
-16632	2	Human Touch	Bruce Springsteen
-16635	4	Hunted Down	Soundgarden
-16657	3	I'm A Man	Bo Diddley
-16660	3	I'm Into Something Good	Herman's Hermits
-16665	3	I'm So Tired	The Beatles
-16669	6	I Me Mine	The Beatles
-16705	1	In The Dark	Billy Squier
-16714	1	Indian Summer	The Doors
-16747	5	Jingle Bell Rock	Daryl Hall & John Oates
-16751	3	Jumpin' Jack Flash	The Rolling Stones
-16796	2	Lady	Styx
-16804	4	Late in the Evening	Paul Simon
-16808	4	Lazarus	David Bowie
-16816	9	Lenny	Stevie Ray Vaughan
-16824	4	Let's Spend The Night Together	The Rolling Stones
-16835	2	Like A Rock	Bob Seger
-16874	4	Love In An Elevator	Aerosmith
-16880	1	Love Removal Machine	The Cult
-16882	4	Love Will Find A Way	Pablo Cruise
-16892	6	MacArthur Park	Donna Summer
-16941	2	Mi Tierra	Gloria Estefan
-16957	4	Misty Mountain Hop	Led Zeppelin
-16969	2	Morning Is Coming	Shaggy, Sting
-16984	5	My Love	Lionel Richie
-17093	4	Our Town	James Taylor
-17103	9	Pamela	TOTO
-17144	2	Please Mister Postman	The Beatles
-17164	8	Pressure	Billy Joel
-17245	7	Russians	Sting
-17250	5	Sabbath Bloody Sabbath	Black Sabbath
-17307	5	Sexy Eyes	Dr. Hook
-17311	4	Shame On The Moon	Bob Seger
-17330	5	Sideways	Citizen Cope, Santana
-17337	2	Simply Irresistible	Robert Palmer
-17344	2	Six Blade Knife	Dire Straits
-17377	1	Space Child	UFO
-17403	4	Strawberry Letter 23	Shuggie Otis
-17407	4	Subdivisions	Rush
-17415	7	Sundown Syndrome	Tame Impala
-17463	7	Tesselation	Mild High Club
-17467	3	Thank You (Falettinme Be Mice Elf Agin)	Sly & The Family Stone
-17478	3	The Battle of Evermore	Led Zeppelin
-17479	6	The Best Of Times	Styx
-17482	8	The Boss	Diana Ross
-17485	3	The Divine Chord	Johnny Marr, MGMT, The Avalanches
-17486	2	The Final Cut	Pink Floyd
-17487	2	The First Cut Is The Deepest	Yusuf / Cat Stevens
-17510	3	The Show Must Go On	Pink Floyd
-17534	4	This Old Heart of Mine (w/ Ronald Isley)	Rod Stewart
-17537	3	Three Times A Lady	Commodores
-17563	3	Tomorrow Never Knows	The Beatles
-17575	4	Truckin'	Grateful Dead
-17630	3	Wake up Little Susie	The Everly Brothers
-17653	5	We Can Work It Out	The Beatles
-17664	2	(What This World Needs Is) A Few More Rednecks	The Charlie Daniels Band
-17689	4	Wish You Were Here	Bee Gees
-17736	7	You Don't Have To Say You Love Me	Dusty Springfield
-17745	3	You're Dead	Norma Tanega
-17746	5	You're My World	Tom Jones
-17766	2	29 Palms	Robert Plant
-17790	2	A Matter of Feeling	Duran Duran
-17793	4	A Pillow of Winds	Pink Floyd
-17804	6	Achilles Last Stand	Led Zeppelin
-17833	1	All Fired Up	Pat Benatar
-17838	2	All Shook Up	Elvis Presley
-17857	5	An Innocent Man	Billy Joel
-17874	2	Apache	The Shadows
-17975	2	Blowin' in the Wind	Peter, Paul and Mary
-17981	2	Blue Spanish Sky	Chris Isaak
-18017	4	Calendar Girl	Neil Sedaka
-18057	8	Child Of Vision	Supertramp
-18089	5	Coming Around Again	Carly Simon
-18099	6	Cool Night	Paul Davis
-18104	4	Cover Me	Bruce Springsteen
-18105	5	Cradle Of Love	Billy Idol
-18109	2	Crazy Love	Poco
-18123	1	Daddy Never Was the Cadillac Kind	Confederate Railroad
-18137	4	Day After Day	Badfinger
-18200	5	Don't Tell Me You Love Me	Night Ranger
-18205	2	Down In The Gulley	Brent Cobb
-18206	5	Down to the Waterline	Dire Straits
-18217	2	Drinkin' My Baby Goodbye	The Charlie Daniels Band
-18264	3	Emotional Rescue	The Rolling Stones
-18341	3	Five to One	The Doors
-18349	4	Fool	Djo
-18361	5	Freewill	Rush
-18363	2	Friends	levitation room
-18365	2	From a Distance	Bette Midler
-18485	5	Heaven	Bob Clearmountain, The Rolling Stones
-18496	4	Her Strut	Bob Seger
-18529	2	Home Again	Michael Kiwanuka
-18544	2	How Can I Tell You	Yusuf / Cat Stevens
-18545	6	How Can We Be Lovers	Michael Bolton
-18564	2	I Call It Love	Lionel Richie
-18572	3	I Don't Wanna Go On With You Like That	Elton John
-18576	6	I Just Fall In Love Again	Carpenters
-18577	2	I Know A Little	Lynyrd Skynyrd
-18579	6	I'll Never Get Enough of You	Air Supply
-18584	6	I Love You	Climax Blues Band
-18588	5	I'm Happy Just To Dance With You	The Beatles
-18591	3	I Need You	The Beatles
-18592	5	I Put a Spell on You	Jeff Beck, Joss Stone
-18595	3	I Talk To The Wind	King Crimson
-18598	4	I've Gotta Get A Message To You	Bee Gees
-18615	2	If I'd Been The One	38 Special
-18661	1	It Came Out Of The Sky	Creedence Clearwater Revival
-18666	2	It's All over Now, Baby Blue	The Animals
-18668	3	It's Now or Never	Elvis Presley
-18669	1	Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini	Brian Hyland
-18679	2	Jessica	Allman Brothers Band
-18703	2	Keep Talking	Pink Floyd
-18707	8	Kid Charlemagne	Steely Dan
-18719	4	Kozmic Blues	Janis Joplin
-18745	5	Lady Grinning Soul	David Bowie
-18749	4	Lady Writer	Dire Straits
-18779	3	(Let Me Be Your) Teddy Bear	Elvis Presley
-18781	3	Let Me Hear You Scream	Ozzy Osbourne
-18784	4	Let's Stay Together	Tina Turner
-18798	5	List Of People (To Try And Forget About)	Tame Impala
-18830	2	Love Is Alive	Gary Wright
-18843	2	Loverboy	Billy Ocean
-18844	6	Loves Me Like a Rock	Paul Simon
-18875	1	Me and the Whiskey	Whitey Morgan and the 78's
-18900	6	Midnight Blue	Lou Gramm
-18902	4	Midnite Cruiser	Steely Dan
-18931	5	More Than I Can Say	Leo Sayer
-18969	5	Never Can Say Goodbye	Gloria Gaynor
-19051	4	On the Beach	Chris Rea
-19052	1	On The Run	The Jompson Brothers
-19078	5	Over the Mountain	Ozzy Osbourne
-19100	1	Peace Blossom Boogy	Babe Rainbow
-19121	8	Plants	Crumb
-19123	2	Please Don't Go	KC & The Sunshine Band
-19128	2	Polythene Pam	The Beatles
-19130	4	Poor Little Fool	Ricky Nelson
-19162	5	Queen Jane Approximately	Bob Dylan
-19171	4	Radar Love	Golden Earring
-19180	2	Recuerdos de una Noche	Los Pasteles Verdes
-19181	4	Red Barchetta	Rush
-19183	4	Reet Petite	Jackie Wilson
-19204	3	Rock And Roll Never Forgets	Bob Seger
-19234	2	Sad Eyes	Bruce Springsteen
-19264	1	See You Later, Alligator	Bill Haley & His Comets
-19284	1	Shake, Rattle And Roll	Bill Haley & His Comets
-19285	7	Shakedown Street	Grateful Dead
-19286	3	Shakin'	Eddie Money
-19290	3	She Bop	Cyndi Lauper
-19294	6	She's Not There	Santana
-19300	4	Showdown	Electric Light Orchestra
-19349	4	Sorrow	Pink Floyd
-19353	4	Soul Provider	Michael Bolton
-19382	2	Street Fighting Man	The Rolling Stones
-19385	3	Such a Night	Elvis Presley
-19398	3	Sunshine Superman	Donovan
-19448	6	That Life	Unknown Mortal Orchestra
-19450	2	That's All Right	Elvis Presley
-19458	10	The Caves Of Altamira	Steely Dan
-19468	3	The Housefire	Turnpike Troubadours
-19478	5	The Sentinel	Judas Priest
-19479	4	The Song Remains the Same	Led Zeppelin
-19502	4	Think I'm In Love	Eddie Money
-19530	1	Tombstone Blues	Bob Dylan
-19551	2	True Love Will Never Fade	Mark Knopfler
-19582	2	Unrung	Turnpike Troubadours
-19590	5	Vacation	The Go-Go's
-19610	2	Visions of Johanna	Bob Dylan
-19617	4	Wah-Wah	George Harrison
-19627	1	We Get By	Cody Jinks
-19629	3	We Gotta Get Out Of This Place	The Animals
-19633	5	Wearing the Inside Out	Pink Floyd
-19639	6	What Kind of Fool	Barbra Streisand, Barry Gibb
-19648	2	When the Morning Comes	Daryl Hall & John Oates
-19651	3	When You Came into My Life	Scorpions
-19661	4	Who Loves You	Frankie Valli & The Four Seasons
-19666	3	Whole Damn Town	Turnpike Troubadours
-19690	1	Yakety Yak	The Coasters
-19710	4	Your Mother Should Know	The Beatles
-19731	4	4th Of July	Soundgarden
-19734	9	99	TOTO
-19743	3	A Great Day for Freedom	Pink Floyd
-19749	4	A Tornado Warning	Turnpike Troubadours
-19765	9	Aja	Steely Dan
-19779	3	All of My Life	Phil Collins
-19851	3	Baby Driver	Simon & Garfunkel
-19864	4	Badge	Cream
-19889	2	Beautiful Girls	Van Halen
-19905	7	Beyond the Realms of Death	Judas Priest
-19916	1	Blackout	Scorpions
-19927	2	Blue Suede Shoes	Carl Perkins
-19935	2	Bonehead's Bank Holiday	Oasis
-19954	2	Bring the Boys Back Home	Pink Floyd
-20000	2	Canary In A Coalmine	The Police
-20014	3	Chains And Things	B.B. King
-20052	1	Cold Shot	Stevie Ray Vaughan
-20055	1	Columbia	Oasis
-20081	3	Country Road	James Taylor
-20082	5	Cowboy Song	Thin Lizzy
-20095	3	Crying in the Rain	The Everly Brothers
-20106	2	Da Doo Ron Ron (When He Walked Me Home)	The Crystals
-20110	6	Daisy Lady	Tír na nÓg
-20160	2	Dixie Chicken	Little Feat
-20183	5	Doors	Michael Johnson
-20245	4	Endors Toi	Tame Impala
-20252	3	Epitaph - Including "March for No Reason" and "Tomorrow and Tomorrow"	King Crimson
-20270	4	Every Night	Paul McCartney
-20273	1	Everybody Wants You	Billy Squier
-20292	4	Family Affair	Sly & The Family Stone
-20306	3	Fever	Elvis Presley
-20324	7	Flor d'Luna (Moonflower)	Santana
-20374	3	Gimme Some Lovin'	The Spencer Davis Group
-20375	5	Girl Can't Help It	Journey
-20403	2	Good Corn Liquor	The Steeldrivers
-20442	2	Have You Ever Needed Someone So Bad	Def Leppard
-20453	3	Heart Of The Country	Linda McCartney, Paul McCartney
-20457	2	Heartbreak Station	Cinderella
-20482	4	Hey Hey Rise Up	Pink Floyd
-20484	6	Hey, Who Really Cares	Linda Perhacs
-20500	5	Hitch a Ride	Boston
-20523	3	Humanity	Scorpions
-20544	2	I Don't Remember Me (Before You)	Brothers Osborne
-20545	4	I Gotsta Get Paid	ZZ Top
-20553	4	I'll Be Alright Without You	Journey
-20556	3	I'll Never Love	Michael Kiwanuka
-20579	3	I (Who Have Nothing)	Tom Jones
-20584	2	I Won't Forget You	Poison
-20585	3	I Won't Let You Down	Curtis Harding
-20589	3	Ice Cream Man	Van Halen
-20598	5	If Not for You	Bob Dylan
-20624	3	In The Still of the Night	The Five Satins
-20641	2	Into the West	Annie Lennox
-20685	3	Just Another Woman In Love	Anne Murray
-20709	2	Keep 'Em on They Toes	Brent Cobb
-20730	3	Knocking At Your Back Door	Deep Purple
-20812	2	Little Darlin'	The Diamonds
-20846	5	Love Is Love	Culture Club
-20849	2	Love Is Strong	The Rolling Stones
-20852	3	Love Potion No. 9	The Clovers
-20892	2	(Marie's The Name) His Latest Flame	Elvis Presley
-20900	2	Maybellene	Chuck Berry
-20906	2	Me & Magdalena	The Monkees
-20914	6	Memory	Barbra Streisand
-20946	7	Missing You Now	Kenny G, Michael Bolton
-20967	5	Mortal Projections	Djo
-20973	5	Move Over	Janis Joplin
-20988	9	My Fair Share	Seals and Crofts
-20996	8	My Prayer	The Platters
-21012	5	Need Your Love	Curtis Harding
-21019	4	Never Let Her Go	David Gates
-21028	2	Next To You	The Police
-21038	4	No Choice	Tame Impala
-21058	2	No Words	Cody Jinks
-21087	4	Oh Daddy	Fleetwood Mac
-21096	2	On the River	Whiskey Myers
-21098	4	One Night Love Affair	Bryan Adams
-21135	3	Paper In Fire	John Mellencamp
-21143	6	Part III	Crumb
-21166	3	Piano Joint (This Kind Of Love)	Michael Kiwanuka
-21176	3	Playing with the Boys	Kenny Loggins
-21207	1	Promised Land	Elvis Presley
-21244	1	Red Bottom Sky	Yung Lean
-21267	2	River Deep - Mountain High	Ike & Tina Turner
-21313	2	Sea of Love	The Honeydrippers
-21318	2	See You on the Other Side	Ozzy Osbourne
-21343	4	She Said She Said	The Beatles
-21384	3	So Far Away	Dire Straits
-21399	6	Something New	Babe Rainbow
-21413	3	Sound The Bugle	Bryan Adams
-21454	4	Strange Magic	Electric Light Orchestra
-21467	4	Sufrir	Los Solitarios
-21491	5	Swingtown	Steve Miller Band
-21534	4	That Thing You Do!	The Wonders
-21538	4	The Air That I Breathe	Gota, Mick Hucknall, Simply Red
-21541	2	The Bed's Too Big Without You	The Police
-21557	3	The Fire Down Below	Bob Seger
-21561	7	The Goonies 'R' Good Enough	Cyndi Lauper
-21575	3	The Night Before	The Beatles
-21587	5	The Rising	Bruce Springsteen
-21601	6	The Trial	Pink Floyd
-21609	2	These Are the Days	Van Morrison
-21624	5	This Time I Know It's for Real	Donna Summer
-21634	4	Time Stand Still	Aimee Mann, Rush
-21636	3	Time To Move On	Tom Petty
-21674	2	Turn up the Radio	Autograph
-21676	3	Twilight Zone	Golden Earring
-21690	3	Unchained Melody	Elvis Presley
-21724	2	Vicious	Lou Reed
-21761	2	Warm Love	Van Morrison
-21769	8	We Don't Talk Anymore	Cliff Richard
-21775	4	Wendolyne	La Rondalla De Saltillo
-21783	4	What Can I Say	Boz Scaggs
-21809	2	Why Don't You & I	Chad Kroeger, Santana
-21866	4	You Can Close Your Eyes	James Taylor
-21871	3	You're Lost Little Girl	The Doors
-21878	4	Young Girl	Gary Puckett & The Union Gap
-21883	3	Your Wildest Dreams	The Moody Blues
-21936	2	Adult Education	Daryl Hall & John Oates
-21945	3	Ain't a Train	Cody Jinks
-21960	2	All Night	Brothers Osborne
-21991	2	An American Prayer	Jim Morrison, Music By The Doors
-21996	4	Angel	Judas Priest
-22005	4	Another Sleepless Night	Jimmy Clanton
-22043	2	Baby	Ariel Pink, DāM-FunK
-22046	5	Baby, Please Don't Go	Them, Van Morrison
-22054	3	Back To You	Bryan Adams
-22079	2	Beautiful Noise	Neil Diamond
-22136	7	Blue Velvet	Bobby Vinton
-22163	8	Bridge Over Troubled Water	Elvis Presley
-22198	4	Can't Get It out of My Head	Electric Light Orchestra
-22217	2	Catamaran	Allah-Las
-22232	2	Childhood's End	Pink Floyd
-22263	4	Confusion	Electric Light Orchestra
-22264	3	Cool For Cats	Squeeze
-22267	2	Corrina, Corrina	Bob Dylan
-22277	4	Crackerman	Stone Temple Pilots
-22281	3	Cross-Eyed Mary	Jethro Tull
-22283	5	Crossfire	Stevie Ray Vaughan
-22324	7	Dear God	XTC
-22356	4	Dir gehört mein Herz	Eva Mattes, Phil Collins
-22384	7	Don't Let Him Steal Your Heart Away	Phil Collins
-22401	3	Dreamboat Annie	Heart
-22403	2	Drinkin' Dark Whiskey	The Steeldrivers
-22415	5	Eat The Rich	Aerosmith
-22422	2	Edie (Ciao Baby)	The Cult
-22439	5	Electric Funeral	Black Sabbath
-22442	4	Emerald Eyes	Fleetwood Mac
-22492	2	Family Man	Fleetwood Mac
-22493	5	Fantasy	Aldo Nova
-22503	2	Feelin' Stronger Every Day	Chicago
-22504	5	Ferry Cross the Mersey	Gerry & The Pacemakers
-22518	8	First Love	Seals and Crofts
-22551	7	Friends	Led Zeppelin
-22554	5	Frontier Psychiatrist	The Avalanches
-22558	3	Fuckin' in the Bushes	Oasis
-22604	2	Good Lovin'	The Young Rascals
-22647	3	Have You Ever Loved A Woman?	Derek & The Dominos
-22650	3	Hear Me	Tedeschi Trucks Band
-22695	1	Hot Legs	Rod Stewart
-22711	6	Hurt	Elvis Presley
-22720	3	I Can Hear Music	The Beach Boys
-22725	8	I'd Rather Leave While I'm In Love	Rita Coolidge
-22735	4	I Got Lucky	Elvis Presley
-22744	6	I'll Supply the Love	TOTO
-22764	3	I Shall Be Released	The Band
-22782	5	If Love Is Blind	Tiffany
-22789	5	If You Were a Woman (And I Was a Man)	Bonnie Tyler
-22801	2	In the Evening	Led Zeppelin
-22826	8	It's A Long Way There	Little River Band
-22827	3	It's All I Can Do	The Cars
-22856	5	Jokerman	Bob Dylan
-22881	5	Keep On Lying	Tame Impala
-22941	5	Last Train to Clarksville	The Monkees
-22963	3	Let Me Take You Home Tonight	Boston
-22969	4	Let's Make A Night To Remember	Bryan Adams
-22970	1	Let the Sky Fall	Ten Years After
-22971	5	Let There Be Love	Simple Minds
-22978	3	Life by the Drop	Stevie Ray Vaughan
-23014	4	Look Away	Chicago
-23035	1	Love Me Like a Man	Bonnie Raitt
-23038	7	Love Reign O'er Me	The Who
-23047	3	Lovely Rita	The Beatles
-23052	4	Lucidity	Tame Impala
-23058	4	Lyla	Oasis
-23101	2	Me and You and a Dog Named Boo	Lobo
-23109	2	Meet Me in the Morning	Bob Dylan
-23153	4	Monkey Man	The Rolling Stones
-23156	2	Moonlight Drive	The Doors
-23159	5	More Than You'll Ever Know	Michael Ruff
-23211	2	Never Been Any Reason	Head East
-23222	2	Nightshift	Bruce Springsteen
-23239	3	No Questions Asked	Fleetwood Mac
-23242	3	No Surrender	Bruce Springsteen
-23249	3	Nobody's Fault but Mine	Led Zeppelin
-23264	2	Notorious	Duran Duran
-23273	4	Nunca digas	Los Solitarios
-23293	3	One	Three Dog Night
-23300	5	One Rainy Wish	Jimi Hendrix
-23337	1	Pagan Baby	Creedence Clearwater Revival
-23360	2	Peacekeeper	Fleetwood Mac
-23423	2	Queen of Memphis	Confederate Railroad
-23452	2	Release Me	Wilson Phillips
-23462	3	Ride The Wind	Poison
-23472	4	Road to Nowhere	Ozzy Osbourne
-23473	2	Rock And Roll Music	The Beatles
-23476	3	Rock 'N' Roll Is King	Electric Light Orchestra
-23477	5	Rockin' Into The Night	38 Special
-23493	1	Route 66	The Rolling Stones
-23498	3	Runaway	Traveling Wilburys
-23519	4	Same Old Song and Dance	Aerosmith
-23522	3	San Francisco	Foxygen
-23540	2	Say It Isn't So	The Outfield
-23545	6	School Day (Ring Ring Goes The Bell)	Chuck Berry
-23578	5	Sexy Sadie	The Beatles
-23604	5	Sierra	Boz Scaggs
-23632	5	Snowqueen Of Texas	The Mamas & The Papas
-23645	6	Solitaire	Carpenters
-23648	3	Some Guys Have All the Luck	Rod Stewart
-23654	7	Somewhere Out There	James Ingram, Linda Ronstadt
-23675	3	Squeeze Box	The Who
-23693	3	Straight On	Heart
-23703	6	Suddenly	Drugdealer, Weyes Blood
-23707	3	Sugar Magnolia	Grateful Dead
-23723	3	Suspicion	Elvis Presley
-23727	1	Swamp Music	Lynyrd Skynyrd
-23729	6	Sweet Freedom	Michael McDonald
-23731	1	Sweet Hitch-Hiker	Creedence Clearwater Revival
-23733	5	Sweet Little Mystery	Wet Wet Wet
-23747	3	Take Me To The Bottom	The Cadillac Three
-23749	7	Take My Heart (You Can Have It If You Want It)	Kool & The Gang
-23765	3	Tease Me Please Me	Scorpions
-23772	3	Tender Is the Night	Jackson Browne
-23797	4	The Changeling	The Doors
-23809	4	The Girl of My Best Friend	Elvis Presley
-23818	6	The Last Worthless Evening	Don Henley
-23853	5	The Wizard	Black Sabbath
-23862	4	Think For Yourself	The Beatles
-23876	2	Till It Shines	Bob Seger
-23898	7	Touch Me In The Morning	Diana Ross
-23901	3	Toulouse Street	The Doobie Brothers
-23907	5	Travelling Riverside Blues	Led Zeppelin
-23930	6	Typical Male	Tina Turner
-23943	5	Under the Graveyard	Ozzy Osbourne
-24001	2	Wakin on a Pretty Day	Kurt Vile
-24002	2	Walk Away	James Gang
-24037	9	What the World Needs Now (Is Love)	Dionne Warwick
-24040	4	What You Give	Tesla
-24050	4	When You Love Someone	Bryan Adams
-24056	4	Where Is the Love	Donny Hathaway, Roberta Flack
-24058	4	Wherever I Go	Mark Knopfler, Ruth Moody
-24071	3	Wild Flower	The Cult
-24072	2	Wild West End	Dire Straits
-24086	2	Women	Def Leppard
-24088	5	Work This Time	King Gizzard & The Lizard Wizard
-24109	7	You Ain't The Problem	Michael Kiwanuka
-24110	8	You And I	Crystal Gayle, Eddie Rabbitt
-24229	3	All I Wanna Do	The Beach Boys
-24253	2	Always See Your Face	Love
-24271	4	And You My Love	Chris Rea
-24284	4	Another Park, Another Sunday	The Doobie Brothers
-24314	3	Automatic	The Pointer Sisters
-24340	5	Balloon	Crumb
-24351	3	Be Good to Yourself	Journey
-24363	3	Been down so Long	The Doors
-24369	6	Being For The Benefit Of Mr. Kite!	The Beatles
-24388	5	Big Bang Baby	Stone Temple Pilots
-24403	3	Black Sabbath	Black Sabbath
-24407	3	Blankenship	DIIV
-24415	5	Blue Bayou	Roy Orbison
-24426	5	Bones	Crumb
-24472	7	By The Time I Get To Phoenix	Glen Campbell
-24482	3	Call On Me	Big Brother & The Holding Company, Janis Joplin
-24490	5	Can't Do A Thing	Chris Isaak
-24505	3	Castles in the Air	Don McLean
-24506	5	Cat People (Putting Out Fire)	David Bowie
-24525	2	Changes	Yes
-24544	3	Cinderella	Firefall
-24569	2	Come Again	Damn Yankees
-24579	1	Coming Up	Paul McCartney
-24600	7	Could've Been	Tiffany
-24610	2	Crime Of The Century	Supertramp
-24630	5	Dark Star	Crosby, Stills & Nash
-24658	8	Desire Be Desire Go	Tame Impala
-24659	1	Desolation Row	Bob Dylan
-24669	4	Dig A Pony	The Beatles
-24679	1	Dirty White Boy	Foreigner
-24693	3	Don't Cross the River	America, George Martin
-24700	2	Don't Pay The Ferryman	Chris de Burgh
-24701	4	Don't Pull Your Love Out	Hamilton, Joe Frank & Reynolds
-24702	10	Don't Rain On My Parade	Barbra Streisand
-24716	3	Down by the Seaside	Led Zeppelin
-24719	2	Downtown Train	Rod Stewart
-24793	2	Even The Losers	Tom Petty and the Heartbreakers
-24799	7	Everyday	Phil Collins
-24832	6	Feeling That Way	Journey
-24895	6	Fun, Fun, Fun	The Beach Boys
-24917	2	Ghost Town	Cheap Trick
-24931	2	Gloria	The Doors
-24939	4	Gods Of War	Def Leppard
-24946	2	Good One Comin' on	Blackberry Smoke
-24951	3	Gotta Get Up	Harry Nilsson
-24976	3	Happy	The Rolling Stones
-24997	5	He's so Shy	The Pointer Sisters
-24998	3	Heading Out to the Highway	Judas Priest
-25003	4	Heartbreaker	Bee Gees
-25010	4	Hell Patrol	Judas Priest
-25011	6	Hello Hello	Elton John
-25017	1	Hero	Michael Kiwanuka
-25024	4	High on You	Survivor
-25035	6	Hold On	Santana
-25061	3	Hot Patootie - Bless My Soul	Meat Loaf
-25089	2	I Am Woman	Helen Reddy
-25097	4	I'd Like To Walk Around In Your Mind	Vashti Bunyan
-25108	2	I Heard It Through The Grapevine	Creedence Clearwater Revival
-25118	3	I'll Never Fall In Love Again	Elvis Presley
-25128	2	I'm Not the Devil	Cody Jinks
-25129	3	(I'm Not Your) Steppin' Stone	The Monkees
-25137	4	I Say a Little Prayer	Dionne Warwick
-25140	4	I Think I'm Going To Kill Myself	Elton John
-25157	10	I Write the Songs	Barry Manilow
-25164	9	If I Keep My Heart Out of Sight	James Taylor
-25213	4	Isn't It Time	The Babys
-25214	2	It Ain't Easy	David Bowie
-25219	2	It's All Over Now, Baby Blue	Them, Van Morrison
-25248	10	JoJo	Boz Scaggs
-25357	6	Last Child	Aerosmith
-25370	4	Leader Of The Pack	The Shangri-Las
-25387	4	Let It Be Me	Tom Jones
-25393	2	Let's Have A Party	Wanda Jackson
-25396	5	Let The Sunshine In (Reprise)	The 5th Dimension
-25418	4	Listen To What The Man Said	Wings
-25459	2	Love Is The Seventh Wave	Sting
-25460	7	(Love Is) Thicker Than Water	Andy Gibb
-25471	3	Lovin' Every Minute of It	Loverboy
-25494	5	Make Believe	TOTO
-25520	4	Matrimony	Gilbert O'Sullivan
-25537	4	Meditate	EARTHGANG, JID
-25552	3	Metal Gods	Judas Priest
-25573	2	Misery	The Beatles
-25584	3	Monkberry Moon Delight	Linda McCartney, Paul McCartney
-25606	1	Move It On Over	George Thorogood & The Destroyers
-25624	4	My Boy	Elvis Presley
-25630	2	My Lady's On Fire	Ty Segall
-25661	2	New Moon on Monday	Duran Duran
-25701	4	Nothin' At All	Heart
-25718	4	Oh Darling	Supertramp
-25733	1	Once Upon a Time in the West	Dire Straits
-25742	5	Only in My Dreams	Debbie Gibson
-25743	5	Only over You	Fleetwood Mac
-25747	1	Opposites Attract	Paula Abdul
-25767	5	Paint Me Silver	Pond
-25788	6	Patient Number 9	Jeff Beck, Ozzy Osbourne
-25794	4	Penthouse Pauper	Creedence Clearwater Revival
-25837	3	Power of Love	Laura Branigan
-25856	3	Psychotic Reaction	Count Five
-25858	5	Pulling Mussels	Squeeze
-25896	4	Real American	Rick Derringer
-25917	4	Restless Heart	Peter Cetera
-25922	3	Ride Captain Ride	Blues Image
-25925	3	Right Behind You Baby	Ray Smith
-25926	4	Right Down the Line	Sam Evian
-25940	3	Rock Me	Great White
-25941	3	Roll On Down The Highway	Bachman-Turner Overdrive
-25942	2	Roll Over Beethoven	The Beatles
-25949	3	Rosalita (Come Out Tonight)	Bruce Springsteen
-26045	2	Shakedown	Bob Seger
-26066	6	Shuggie	Foxygen
-26071	3	Si Supieras	Manoella Torres
-26089	3	Sinister Purpose	Creedence Clearwater Revival
-26092	4	Sisters Are Doin' It for Themselves	Annie Lennox, Aretha Franklin, Dave Stewart
-26094	7	Skiptracing	Mild High Club
-26110	2	Snowbird	Anne Murray
-26142	5	Song For Guy	Elton John
-26148	3	South City Midnight Lady	The Doobie Brothers
-26154	4	Spinning Wheel	Blood, Sweat & Tears
-26169	1	Steamy Windows	Tina Turner
-26179	3	Strange Ways	MF DOOM, Madlib, Madvillain
-26206	3	Sweet Dreams (Are Made Of This)	Annie Lennox, Dave Stewart, Eurythmics
-26210	3	Sweet Soul Sister	The Cult
-26227	4	Take It Easy On Me	Little River Band
-26277	2	The Bird Hunters	Turnpike Troubadours
-26280	4	The Boy In the Bubble	Paul Simon
-26287	4	The End Of The World	Carpenters
-26289	8	The Fez	Steely Dan
-26296	6	The Heart Of Rock And Roll	Huey Lewis & The News
-26297	5	The House Is Rockin'	Stevie Ray Vaughan
-26307	2	The Night Owls	Little River Band
-26308	3	The Obvious Child	Paul Simon
-26319	2	The Promised Land	Bruce Springsteen
-26334	4	The Trawlerman's Song	Mark Knopfler
-26343	4	They Dance Alone (Gueca Solo)	Sting
-26346	2	Things Have Changed	Bob Dylan
-26350	3	Think I'm In Love Again	Gloria Estefan, Paul Anka
-26357	5	This Is Where I Belong	Bryan Adams
-26389	1	Tombstone Shadow	Creedence Clearwater Revival
-26413	2	Try and Love Again	Eagles
-26425	3	Tutti Frutti	Elvis Presley
-26447	4	Uncle Tom's Cabin	Warrant
-26452	2	Unglued	Stone Temple Pilots
-26494	3	Waiting for the Thunder	Blackberry Smoke
-26516	3	Wasted on the Way	Crosby, Stills & Nash
-26553	4	What's New Pussycat?	Tom Jones
-26560	4	When You Close Your Eyes	Night Ranger
-26561	3	When You Know	Scorpions
-26563	8	Whenever I Call You "Friend"	Kenny Loggins, Stevie Nicks
-26564	6	Whenever You Need Somebody	Rick Astley
-26587	3	Why I Sing The Blues	B.B. King
-26596	3	Wild Is the Wind	David Bowie
-26602	4	Will You Love Me Tomorrow?	Carole King
-26605	3	Winning	Santana
-26617	4	(Won't Be) Coming Home	Robert Cray, The Robert Cray Band
-26629	4	Wot's...Uh the Deal	Pink Floyd
-26631	2	Wrecked	Turnpike Troubadours
-26636	8	Xanadu	Electric Light Orchestra, Olivia Newton-John
-26657	5	You Better You Bet	The Who
-26660	3	You Keep Me Hangin' On	Vanilla Fudge
-26667	6	You're In Love	Wilson Phillips
-26671	5	You Showed Me	The Turtles
-26675	3	Young Turks	Rod Stewart
-26678	2	Your Time Is Gonna Come	Led Zeppelin
-26693	4	Zoom	Commodores
-26707	3	4 + 20	Crosby, Stills, Nash & Young
-26725	5	Abacab	Genesis
-26746	5	Agujetas de Color de Rosa (Pink Shoe Laces)	Los Hooligans
-26822	4	And the Cradle Will Rock...	Van Halen
-26827	6	Angel Eyes (Home And Away)	Wet Wet Wet
-26888	4	Back on My Feet Again	The Babys
-26910	6	Be Careful With a Fool	Johnny Winter
-26911	3	Be Good Johnny	Men At Work
-26920	2	Bed of Nails	Alice Cooper
-26922	3	Before The Devil Knows We're Dead	Turnpike Troubadours
-26968	5	Black Balloons Reprise	Denzel Curry, Flying Lotus
-26972	3	Black Magic Woman	Fleetwood Mac
-26991	5	Blue Jay Way	The Beatles
-26992	2	Blue Jean	David Bowie
-26993	4	Blue Morning, Blue Day	Foreigner
-27027	4	Bring It On Down	Oasis
-27051	4	Burning Down The House	The Cardigans, Tom Jones
-27059	4	Bye Bye Love	The Cars
-27077	4	Can't Stop Lovin' You	Van Halen
-27095	5	Celebration Day	Led Zeppelin
-27133	2	Climax	Djo
-27153	2	Commotion	Creedence Clearwater Revival
-27159	5	Compared to What	Roberta Flack
-27166	2	Coney Island Baby	Lou Reed
-27176	5	Copperline	James Taylor
-27206	3	Custard Pie	Led Zeppelin
-27219	2	Darling	Real Estate
-27302	5	Dizzy	Tommy Roe
-27314	4	Don't Expect Me to Be Your Friend	Lobo
-27323	3	Don't Let Him Go	REO Speedwagon
-27326	2	Don't Make Me Wait	Shaggy, Sting
-27330	7	Don't Talk to Strangers	Rick Springfield
-27346	1	Double Trouble	Lynyrd Skynyrd
-27352	5	Dream Police	Cheap Trick
-27381	3	Easy Livin'	Uriah Heep
-27388	4	Eight Miles High	The Byrds
-27462	4	Every Breath You Take	Sting
-27493	5	Fashion	David Bowie
-27496	6	Father and Daughter	Paul Simon
-27512	3	Find Your Way Back	Jefferson Starship
-27518	3	First Of May	Bee Gees
-27520	8	Firth of Fifth	Genesis
-27532	3	Flying	The Beatles
-27553	6	From Me To You	The Beatles
-27618	5	Goodnight Saigon	Billy Joel
-27646	4	Hammer To Fall	Queen
-27652	3	Hang on to Yourself	David Bowie
-27658	5	Happy Man	Chicago
-27661	1	Hard Times	Baby Huey
-27669	5	Hay cosas inolvidables	Los Solitarios
-27689	6	Hello Again	Neil Diamond
-27759	5	Hush	Deep Purple
-27761	6	Hymn For A Droid	Psychedelic Porn Crumpets
-27763	2	Hypnotised	Simple Minds
-27770	5	I Can See For Miles	The Who
-27775	5	I Don't Know	Ozzy Osbourne
-27777	2	I Don't Like To Sleep Alone	Odia Coates, Paul Anka
-27783	7	I Gotta Try	Michael McDonald
-27794	5	I Know What I Like (In Your Wardrobe)	Genesis
-27807	3	I'm Always Chasing Rainbows	Alice Cooper
-27826	2	I Need A Lover	John Mellencamp
-27860	1	If I Were a Carpenter	Robert Plant
-27862	3	If Looks Could Kill	Heart
-27897	3	In the Light	Led Zeppelin
-27933	2	It's Good To Be King	Tom Petty
-27934	4	It's in the Way That You Use It	Eric Clapton
-27936	4	It's My House	Diana Ross
-27947	3	Jackie Wilson Said (I'm in Heaven When You Smile)	Van Morrison
-27985	3	Just Another Honky	Faces
-28010	2	Keep Your Head Up	Djo
-28028	5	Kings	Steely Dan
-28037	5	Kooks	David Bowie
-28111	1	Let The Rain Come Down	Brent Cobb
-28114	4	Let There Be Love	Oasis
-28126	3	Life Goes On	Poison
-28132	3	Lil' Devil	The Cult
-28136	3	Little More Money	Whiskey Myers
-28143	10	Living Inside Myself	Gino Vannelli
-28158	2	Lonely Ol' Night	John Mellencamp
-28160	4	Long Distance Love	Little Feat
-28180	4	Love Is a Stranger	Annie Lennox, Dave Stewart, Eurythmics
-28188	2	Love Stinks	The J. Geils Band
-28189	6	Love To Love You Baby	Donna Summer
-28193	2	Love Will Find a Way	Yes
-28196	4	Love You To	The Beatles
-28211	4	Macho Man	Village People
-28212	2	Mad About You	Belinda Carlisle
-28219	5	Magenta Mountain	King Gizzard & The Lizard Wizard
-28231	4	Mama Kin	Aerosmith
-28253	2	Maybe I Maybe You	Scorpions
-28288	5	Midnight Blue	Electric Light Orchestra
-28292	2	Miles From Nowhere	Yusuf / Cat Stevens
-28325	6	Mr. Blue	The Fleetwoods
-28328	2	Mull Of Kintyre	Wings
-28331	4	Must Be a Dream	Tempesst
-28340	4	My Wave	Soundgarden
-28426	3	Nothing's News	Clint Black
-28462	2	On The Road Again	Canned Heat
-28479	3	Only You (And You Alone)	The Platters
-28493	3	Outside the Wall	Pink Floyd
-28577	2	Promised You A Miracle	Simple Minds
-28589	1	Pushing Up Daisies (Love Alive)	Brothers Osborne
-28650	5	Right Next Door (Because Of Me)	Robert Cray
-28658	3	Rock And Roll Music	Chuck Berry
-28673	3	Runaway	Jefferson Starship
-28674	5	Runner	Djo
-28687	4	Sad Lisa	Yusuf / Cat Stevens
-28688	6	Sad Songs (Say So Much)	Elton John
-28753	3	Shake It Up	The Cars
-28789	2	Silent Running	Mike + The Mechanics
-28802	7	Skin It Back	Little Feat
-28816	6	Smiling Faces Sometimes	The Undisputed Truth
-28821	4	Snowblind	Black Sabbath
-28827	4	Solitude	Black Sabbath
-28837	5	Something About You	Boston
-28841	3	Sometimes She Cries	Warrant
-28842	3	Sometimes When We Touch	Rod Stewart
-28859	3	Spanish Castle Magic	Jimi Hendrix
-28865	6	Spirits (Having Flown)	Bee Gees
-28894	2	Stone Cold	Rainbow
-28903	5	Stranger In Town	TOTO
-28909	4	Stuck Inside of Mobile with the Memphis Blues Again	Bob Dylan
-28912	3	Summer	Skinshape
-28919	5	Superunknown	Soundgarden
-28924	5	Sweet Dreams	Air Supply
-28941	4	Take It as It Comes	The Doors
-28971	6	Tears on My Pillow	Little Anthony & The Imperials
-29016	2	The Entertainer	Billy Joel
-29019	4	The Fletcher Memorial Home	Pink Floyd
-29029	2	The Joker	Steve Miller Band
-29038	5	The Night	Frankie Valli & The Four Seasons
-29043	2	The Only Thing That Looks Good On Me Is You	Bryan Adams
-29060	2	The Stranger	Billy Joel
-29083	4	There'll Be Sad Songs (To Make You Cry)	Billy Ocean
-29105	7	Those Good Old Dreams	Carpenters
-29118	3	Times Of Your Life	Paul Anka
-29154	2	Trashin' The Camp	Cast - Tarzan, Heike Makatsch, Phil Collins
-29180	4	Tuesday Afternoon (Forever Afternoon)	The Moody Blues
-29184	3	Twentieth Century Fox	The Doors
-29189	5	Two Dollars in the Jukebox	Eddie Rabbitt
-29191	6	Two Trains	Little Feat
-29217	4	Union of the Snake	Duran Duran
-29233	3	Venus in Blue Jeans	Jimmy Clanton
-29283	3	Weed, Whiskey And Willie	Brothers Osborne
-29301	4	When I Need You	Rod Stewart
-29306	4	When Tomorrow Comes	Annie Lennox, Dave Stewart, Eurythmics
-29318	4	While My Guitar Gently Weeps	Dhani Harrison, Jeff Lynne, Prince
-29334	3	Why Do I Love You So	Johnny Tillotson
-29346	6	Windowpane	Mild High Club
-29351	5	Wish You Were Here	Cody Jinks
-29352	2	Wishing Well	Free
-29378	2	Yer Blues	The Beatles
-29381	4	Yesterday, When I Was Young	Glen Campbell
-29393	7	You Belong to Me	Carly Simon
-29403	1	You're All I've Got Tonight	The Cars
-29408	5	You've Made Me So Very Happy	Blood, Sweat & Tears
-29415	5	Your Love Is Driving Me Crazy	Sammy Hagar
-29416	2	Your Mama Don't Dance	Poison
-29528	5	All Guns Blazing	Judas Priest
-29529	2	All I Can Do Is Write About It	Lynyrd Skynyrd
-29571	2	Ando Meio Desligado	Os Mutantes
-29574	1	Angel	Fleetwood Mac
-29584	3	Another Rainy Night (Without You)	Queensrÿche
-29592	5	Any Time At All	The Beatles
-29594	3	Anyhow	Tedeschi Trucks Band
-29595	9	Anyone Can See	Irene Cara
-29596	3	Anytime	Journey
-29631	1	Baby	Os Mutantes
-29714	1	Better Be Good to Me	Tina Turner
-29753	1	Bob Dylan's Blues	Bob Dylan
-29755	2	Bobby Jean	Bruce Springsteen
-29764	2	Bookends Theme - Reprise	Simon & Garfunkel
-29765	2	Bootleg	Creedence Clearwater Revival
-29783	3	Breaking Down The Door	Buika, Santana
-29790	1	Brother Love's Travelling Salvation Show	Neil Diamond
-29831	3	Can't Turn Back the Years	Phil Collins
-29837	2	Can You Run	The Steeldrivers
-29868	2	Cerezo Rosa	Los Tecolines
-29880	6	Cherish	The Association
-29904	3	Cloud Nine	George Harrison
-29931	3	Comin' Under Fire	Def Leppard
-29955	5	Corazón Contento	Palito Ortega
-29960	3	Count on Me	Jefferson Starship
-29969	2	Creeque Alley	The Mamas & The Papas
-29975	2	Crumblin' Down	John Mellencamp
-30005	3	Dancing Days	Led Zeppelin
-30061	3	Devil Woman	Cliff Richard
-30076	3	Dire Wolf	Grateful Dead
-30077	2	Dirty Blvd.	Lou Reed
-30100	4	Don't Worry Baby	The Beach Boys
-30132	1	Early Morning Shakes	Whiskey Myers
-30135	2	Easy Does It	Supertramp
-30224	6	Falling In Love (Is Hard On The Knees)	Aerosmith
-30239	3	Fat Old Sun	Pink Floyd
-30245	5	Feel Your Love Tonight	Van Halen
-30279	4	Fooling Yourself (The Angry Young Man)	Styx
-30286	3	Forever Man	Eric Clapton
-30299	3	Found God in a Tomato	Psychedelic Porn Crumpets
-30317	3	Full Circle	Aerosmith
-30319	4	Funeral For A Friend / Love Lies Bleeding	Elton John
-30330	5	Georgia	Boz Scaggs
-30334	2	Get Over It	Eagles
-30347	6	Girl on the Moon	Foreigner
-30369	4	Good Morning Good Morning	The Beatles
-30435	4	Heaven Can Wait	Meat Loaf
-30436	7	Heaven Knows	Brooklyn Dreams, Donna Summer
-30459	4	Heroes And Villains	The Beach Boys
-30462	2	Hey Now!	Oasis
-30463	5	Hey Stoopid	Alice Cooper
-30485	2	Holding Out for a Hero	Bonnie Tyler
-30520	6	Hurts to Be In Love - Rerecorded	Gino Vannelli
-30523	7	I Am What I Am	Gloria Gaynor
-30527	6	I Can't Say Goodbye To You	Helen Reddy
-30544	2	I Know What I Know	General M.D.Shirinda, Paul Simon, The Gaza Sisters
-30557	4	I Love You, I Honestly Love You	Olivia Newton-John
-30574	4	I Missed Again	Phil Collins
-30592	2	I Wanna Go Back	Eddie Money
-30610	2	If	Pink Floyd
-30617	1	If This Is Goodbye	Emmylou Harris, Mark Knopfler
-30619	3	If You See Her, Say Hello	Bob Dylan
-30641	1	In the Mood	Robert Plant
-30670	2	Isn't It Midnight	Fleetwood Mac
-30678	3	It's Just A Thought	Creedence Clearwater Revival
-30679	3	It's My Life	The Animals
-30681	3	It's so Easy	Linda Ronstadt
-30688	6	Its A Miracle	Culture Club
-30698	1	Jambalaya (On The Bayou)	Carpenters
-30709	2	Jersey Girl	Bruce Springsteen
-30726	5	Jungleland	Bruce Springsteen
-30746	3	Keeping the Faith	Billy Joel
-30763	1	Killing the Blues	Alison Krauss, Robert Plant
-30834	3	Learn To Be Still	Eagles
-30845	6	Let It Be Me	The Everly Brothers
-30846	5	Let It Rain	Eric Clapton
-30876	3	Little Dreamer	Van Halen
-30878	5	Little Girl Blue	Janis Joplin
-30893	3	Lonely Days	Bee Gees
-30895	3	Long, Long Way from Home	Foreigner
-30896	4	Long Long Way to Go	Phil Collins
-30898	10	Looks Like We Made It	Barry Manilow
-30939	6	Lucy In The Sky With Diamonds	Elton John
-30953	1	Maggie Mae	The Beatles
-30980	5	Marguerita	Elvis Presley
-30989	3	May You Never	John Martyn
-31001	6	Meatplow	Stone Temple Pilots
-31009	2	Melancholy Man	The Moody Blues
-31031	6	Midnight Confessions	The Grass Roots
-31032	1	Midnight Rambler	The Rolling Stones
-31085	3	Music To Walk Home By	Tame Impala
-31090	5	My Elusive Dreams	Tom Jones
-31096	9	My Kind Of Lady	Supertramp
-31100	4	My Old Piano	Diana Ross
-31102	3	My Special Prayer	Percy Sledge
-31120	2	Neutron Dance	The Pointer Sisters
-31127	3	Never Surrender	Corey Hart
-31128	9	Never Thought (That I Could Love)	Dan Hill
-31142	6	Nina	Crumb
-31171	7	No Way Out	Jefferson Starship
-31217	2	Oh No	Commodores
-31220	4	Old Love	Eric Clapton
-31237	2	One Good Woman	Peter Cetera
-31240	3	One of the Few	Pink Floyd
-31320	8	Pink Cadillac	Bruce Springsteen
-31323	1	Pish	The Brian Jonestown Massacre
-31344	3	Positive Vibrations	Ten Years After
-31348	10	Practical Arrangement	Sting
-31395	3	Ramble Tamble	Creedence Clearwater Revival
-31403	4	Rawhide	Frankie Laine
-31416	2	Remember Me	Tame Impala
-31421	4	Rest Your Love On Me	Andy Gibb, Olivia Newton-John
-31422	4	Revolution 1	The Beatles
-31424	4	Rhythm of the Rain	Dan Fogelberg
-31440	4	Riverside	America
-31441	3	Rock Believer	Scorpions
-31443	3	Rock Me Baby	B.B. King, Eric Clapton
-31444	2	Rock Me Tonite	Billy Squier
-31448	3	Rocks Off	The Rolling Stones
-31453	4	Rolling	Michael Kiwanuka
-31473	4	Sabotaje	Carlos Rivera, Los Baby's
-31480	3	Saint Of Me	The Rolling Stones
-31494	5	Save It For A Rainy Day	Stephen Bishop
-31514	2	Screaming in the Night	Krokus
-31527	1	See The Lights	Simple Minds
-31536	4	Senses Working Overtime	XTC
-31554	3	Shakermaker	Oasis
-31557	3	Shattered	The Rolling Stones
-31592	2	Since You've Been Gone	The Outfield
-31599	6	Sitting	Yusuf / Cat Stevens
-31613	5	Slow Jam 1	King Gizzard & The Lizard Wizard
-31641	4	Some Sunsick Day	Morgan Delt
-31656	3	Song for You	Chicago
-31665	2	Spanish Eyes	Elvis Presley
-31705	2	Straight Shooter	The Mamas & The Papas
-31724	3	Suicide Solution	Ozzy Osbourne
-31750	4	Sweet Surrender	Bread
-31763	2	Take It Easy	Jackson Browne
-31777	3	Talking In Your Sleep	Crystal Gayle
-31789	4	Taxi’s Here	Tame Impala
-31811	5	Tentpole Shangrila	Djo
-31819	5	That's Just the Way It Is	Phil Collins
-31835	4	The Deeper the Love	Whitesnake
-31844	5	The Girl From Yesterday	Eagles
-31875	2	The Sinner	Isaac Delusion
-31878	2	The Spy	The Doors
-31887	2	The Watchman's Gone	Gordon Lightfoot
-31899	5	There's Only One Way To Rock	Sammy Hagar
-31917	3	This Magic Moment	Lou Reed
-31918	4	Thorn In My Pride	The Black Crowes
-31919	3	Those Shoes	Eagles
-31967	3	Tonight	David Bowie, Tina Turner
-31971	6	Too Many People	Linda McCartney, Paul McCartney
-31981	3	Touch Me When We're Dancing	Carpenters
-31988	4	Train Kept a Rollin'	Aerosmith
-31999	3	Try (Just a Little Bit Harder)	Janis Joplin
-32021	8	Twilight	Electric Light Orchestra
-32025	2	Two Suns in the Sunset	Pink Floyd
-32045	3	Under the Sun	DIIV
-32102	1	Walk Softly On This Heart Of Mine	The Kentucky Headhunters
-32126	8	Weekend in New England	Barry Manilow
-32132	3	Welcome To My World	Curtis Harding
-32144	2	Whatever Gets You Thru The Night	John Lennon
-32181	2	Why Don't We Do It In The Road?	The Beatles
-32195	2	Wish You Were Here	David Gilmour
-32197	3	Within You	David Bowie
-32204	7	Words Get In the Way	Miami Sound Machine
-32238	1	You Ain't Goin' Nowhere	The Byrds
-32261	2	(You're My) Soul And Inspiration	The Righteous Brothers
-32265	2	You Shook Me	Led Zeppelin
-32269	5	Young Guns (Go for It!)	Wham!
-32276	2	Your Possible Pasts	Pink Floyd
-32316	1	30 Days In The Hole	Humble Pie
-32329	3	A Girl Like You	The Smithereens
-32334	2	A Minha Menina	Os Mutantes
-32336	6	A Passage To Bangkok	Rush
-32348	2	A Taste Of Honey	The Beatles
-32389	5	Ain't Much Left of Me	Blackberry Smoke
-32412	3	All It Cost Me Was Everything	Cody Jinks
-32450	6	American Tune	Paul Simon
-32507	2	Astronomy	Blue Öyster Cult
-32508	5	Astronomy Domine	Pink Floyd
+1673	4	Breakfast In America	Supertramp
+1749	2	Green River	Creedence Clearwater Revival
+1765	3	Hold Me Closer	Britney Spears, Elton John
+1769	3	House Of The Rising Sun	The Animals
+1774	3	Hysteria	Def Leppard
+1776	3	I'd Love to Change the World	Ten Years After
+1784	4	I'm Coming Out	Diana Ross
+1786	5	I Will Survive	Gloria Gaynor
+1797	5	Is It True	Tame Impala
+1800	2	Jolene	Dolly Parton
+1811	4	Learning To Fly	Tom Petty and the Heartbreakers
+1832	2	Making Love Out of Nothing at All	Air Supply
+1844	3	Missing You	John Waite
+1892	4	Say You, Say Me	Lionel Richie
+1929	2	The Boys Are Back In Town	Thin Lizzy
+1941	2	The Times They Are A-Changin'	Bob Dylan
+2002	8	Alone Again (Naturally)	Gilbert O'Sullivan
+2021	3	Be My Baby	The Ronettes
+2022	5	Beautiful Boy (Darling Boy)	John Lennon
+2025	2	Black Creek	Brent Cobb
+2077	4	Elephant	Tame Impala
+2093	9	Footloose	Kenny Loggins
+2098	1	Glory Days	Bruce Springsteen
+2101	5	Good Vibrations	The Beach Boys
+2108	2	Have a Cigar	Pink Floyd
+2115	3	Hit Me With Your Best Shot	Pat Benatar
+2138	3	INVISIBLE	Duran Duran
+2139	4	Invisible Touch	Genesis
+2142	3	Jailhouse Rock	Elvis Presley
+2147	6	Kashmir	Led Zeppelin
+2177	4	Love Really Hurts Without You	Billy Ocean
+2182	1	Maggie May	Rod Stewart
+2249	4	Roadhouse Blues	The Doors
+2275	4	Space Oddity	David Bowie, David Matthews
+2359	3	Bad To The Bone	George Thorogood & The Destroyers
+2361	5	Band On The Run	Paul McCartney, Wings
+2373	2	Break on Through (To the Other Side)	The Doors
+2376	5	Broken Wings	Mr. Mister
+2387	4	Centerfold	The J. Geils Band
+2437	2	Every Rose Has Its Thorn	Poison
+2438	3	Every Time You Go Away	Paul Young
+2447	4	Fell On Black Days	Soundgarden
+2461	4	Heat Of The Moment	Asia
+2467	7	Holding Back the Years	Simply Red
+2476	3	Hurts So Good	John Mellencamp
+2514	3	Layla	Eric Clapton
+2522	5	Livin' Thing	Electric Light Orchestra
+2538	2	Mariella	Khruangbin, Leon Bridges
+2566	3	Never Going Back Again	Fleetwood Mac
+2610	3	Renegade	Styx
+2629	8	Shine On You Crazy Diamond (Pts. 1-5)	Pink Floyd
+2680	3	Tom Sawyer	Rush
+2681	4	Too Much Heaven	Bee Gees
+2682	5	Tragedy	Bee Gees
+2715	4	While My Guitar Gently Weeps	The Beatles
+2728	5	You Ain't Seen Nothing Yet	Bachman-Turner Overdrive
+2729	3	You Make Loving Fun	Fleetwood Mac
+2732	5	You Should Be Dancing	Bee Gees
+2748	2	Against The Wind	Bob Seger
+2760	1	Annie's Song	John Denver
+2785	3	Breaking the Law	Judas Priest
+2819	2	Don't Let Me Down	The Beatles
+2831	2	End Of The Line	Traveling Wilburys
+2859	5	Get Down On It	Kool & The Gang
+2864	1	Give It Up	KC & The Sunshine Band
+2870	8	Goodbye	Air Supply
+2918	4	I Want To Hold Your Hand	The Beatles
+2919	4	I Will	The Beatles
+2958	2	Light My Fire	The Doors
+2968	2	Lonely East Texas Nights	Whiskey Myers
+2995	6	Me and Bobby McGee	Janis Joplin
+3011	2	Modern Love	David Bowie
+3016	2	Morning Has Broken	Yusuf / Cat Stevens
+3021	2	My Way	Frank Sinatra
+3028	2	Nikita	Elton John
+3031	3	No One Like You	Scorpions
+3051	5	Photograph	Def Leppard
+3077	4	Rebel Rebel	David Bowie
+3083	1	Rock and Roll	Led Zeppelin
+3087	2	Runnin' Down A Dream	Tom Petty
+3095	1	She Sells Sanctuary	The Cult
+3119	4	Still The Same	Bob Seger
+3120	3	Stone	Whiskey Myers
+3169	1	Urgent	Foreigner
+3186	2	We Belong	Pat Benatar
+3187	4	We Belong Together	Ritchie Valens
+3194	4	Why Can't This Be Love	Van Halen
+3206	5	You'll Be In My Heart	Phil Collins
+3238	2	All I Wanna Do Is Make Love To You	Heart
+3239	6	All My Loving	The Beatles
+3304	2	Candle In The Wind	Elton John
+3313	4	Chateau (Feel Alright)	Djo
+3339	4	Crazy Little Thing Called Love	Queen
+3340	4	Crazy Love	Van Morrison
+3341	2	Creep	Stone Temple Pilots
+3374	3	Dude (Looks Like A Lady)	Aerosmith
+3385	3	Eminence Front	The Who
+3395	8	Everything She Wants	Wham!
+3451	3	Hard To Handle	The Black Crowes
+3459	4	Hey Jude	The Beatles
+3468	6	Hot Stuff	Donna Summer
+3491	2	I Wish It Would Rain Down	Phil Collins
+3520	3	Just Another Day	Jon Secada
+3558	3	Little Wing	Jimi Hendrix
+3569	6	Lost In Yesterday	Tame Impala
+3614	3	Moonage Daydream	David Bowie
+3637	1	Nothin' But A Good Time	Poison
+3654	1	Over the Hills and Far Away	Led Zeppelin
+3673	2	Purple Haze	Jimi Hendrix
+3674	4	Put Your Head On My Shoulder	Paul Anka
+3708	5	Runnin' with the Devil	Van Halen
+3738	3	So Lonely	The Police
+3753	6	Still Loving You	Scorpions
+3755	3	Stop Crying Your Heart Out	Oasis
+3763	1	Sugar Sugar	The Archies
+3764	3	Sultans of Swing	Dire Straits
+3770	4	Sussudio	Phil Collins
+3779	3	Talking In Your Sleep	The Romantics
+3783	3	Tell It to My Heart	Taylor Dayne
+3805	5	The Letter	The Box Tops
+3814	6	The Things We Do For Love	10cc
+3834	2	Tin Man	America
+3854	5	Valerie	Steve Winwood
+3856	3	Venus	Bananarama
+3871	3	We Will Rock You	Queen
+3895	3	You Really Got Me	Van Halen
+3916	3	Alive And Kicking	Simple Minds
+3934	6	Animal	Def Leppard
+3973	4	Burnin' for You	Blue Öyster Cult
+3983	7	Changes	David Bowie
+3997	10	Copacabana (At the Copa)	Barry Manilow
+4009	2	Dancing On The Ceiling	Lionel Richie
+4026	4	Do You Really Want To Hurt Me	Culture Club
+4074	2	Fresh	Kool & The Gang
+4086	2	Gimme Three Steps	Lynyrd Skynyrd
+4114	4	Hound Dog	Elvis Presley
+4119	6	How Sweet It Is (To Be Loved By You)	James Taylor
+4141	4	(I've Had) The Time Of My Life	Bill Medley, Jennifer Warnes
+4150	2	If You Could Read My Mind	Gordon Lightfoot
+4164	3	Iron Man	Black Sabbath
+4243	2	Mississippi Queen	Mountain
+4275	2	One More Night	Michael Kiwanuka
+4278	4	Our House	Crosby, Stills, Nash & Young
+4279	2	Oye Como Va	Santana
+4314	4	Ride Like the Wind	Christopher Cross
+4315	3	Rock'n Me	Steve Miller Band
+4317	2	Rocky Mountain High	John Denver
+4330	5	Saturday Night’s Alright (For Fighting)	Elton John
+4341	4	Seven Wonders	Fleetwood Mac
+4344	4	She's Gone	Daryl Hall & John Oates
+4369	3	Spoonman	Soundgarden
+4391	4	Take The Long Way Home	Supertramp
+4414	3	The Stroke	Billy Squier
+4432	6	Two Hearts	Phil Collins
+4448	2	War Pigs / Luke's Wall	Black Sabbath
+4470	2	Wildflowers	Tom Petty
+4473	5	Woman in Love	Barbra Streisand
+4475	4	Working for the Weekend	Loverboy
+4510	3	All I Have to Do Is Dream	The Everly Brothers
+4511	4	All My Love	Led Zeppelin
+4512	4	All the Love in the World	The Outfield
+4534	2	Babe	Styx
+4541	3	Ballad Of A Southern Man	Whiskey Myers
+4567	2	Brown Sugar	The Rolling Stones
+4618	4	Disciples	Tame Impala
+4620	4	Do That To Me One More Time	Captain & Tennille
+4622	3	Do You Remember?	Phil Collins
+4654	1	Fly Like An Eagle	Steve Miller Band
+4680	3	Grease	Frankie Valli
+4681	6	Great Balls Of Fire	Jerry Lee Lewis
+4707	4	Here Comes the Rain Again	Annie Lennox, Dave Stewart, Eurythmics
+4711	3	Higher Love	Steve Winwood
+4716	3	Hold On Loosely	38 Special
+4725	4	Hot for Teacher	Van Halen
+4735	7	I Just Want To Be Your Everything	Andy Gibb
+4743	6	I Saw Her Standing There	The Beatles
+4755	6	It's Sad to Belong	England Dan & John Ford Coley
+4788	3	Learning to Fly	Pink Floyd
+4803	4	Long As I Can See The Light	Creedence Clearwater Revival
+4805	8	Love Bites	Def Leppard
+4838	4	Mony Mony	Billy Idol
+4865	4	Now And Then	The Beatles
+4887	5	Peace Frog	The Doors
+4888	3	Peace of Mind	Boston
+4896	4	Piece of My Heart	Big Brother & The Holding Company, Janis Joplin
+4908	6	Private Eyes	Daryl Hall & John Oates
+4937	6	Roddy	Djo
+4948	4	School's Out	Alice Cooper
+4956	3	Sexbomb	Mousse T., Tom Jones
+4958	2	Sharing The Night Together	Dr. Hook
+4960	5	She's A Lady	Tom Jones
+4961	4	She Talks To Angels	The Black Crowes
+4963	1	Show Me The Way	Peter Frampton
+4967	3	Silver Springs	Fleetwood Mac
+4968	3	Since You Been Gone	Rainbow
+4972	5	So Good At Being in Trouble	Unknown Mortal Orchestra
+4992	4	Take The Money And Run	Steve Miller Band
+4995	3	Tangerine	Led Zeppelin
+5009	3	The Devil Went Down to Georgia	The Charlie Daniels Band
+5052	2	Vasoline	Stone Temple Pilots
+5061	3	Voodoo Child (Slight Return)	Jimi Hendrix
+5066	4	Walk on By	Dionne Warwick
+5091	3	Wrapped Around Your Finger	The Police
+5096	3	You Are So Beautiful	Joe Cocker
+5099	1	(Your Love Keeps Lifting Me) Higher & Higher	Jackie Wilson
+5110	3	Across The Universe	The Beatles
+5144	2	Bad Company	Bad Company
+5180	4	Brick House	Commodores
+5185	2	Bury My Bones	Whiskey Myers
+5219	5	Corazon Espinado	Maná, Santana
+5253	4	Do You Believe in Magic?	The Lovin' Spoonful
+5296	5	Foolish Heart	Steve Perry
+5319	2	Good Times Roll	The Cars
+5332	2	Handle With Care	Traveling Wilburys
+5342	4	Heartbreaker	Led Zeppelin
+5369	5	I’ll Have to Say I Love You in a Song	Jim Croce
+5378	2	If It Hadn't Been For Love	The Steeldrivers
+5412	1	Keep Your Hands to Yourself	The Georgia Satellites
+5436	4	Life's Been Good	Joe Walsh
+5440	4	Limelight	Rush
+5445	5	Lodi	Creedence Clearwater Revival
+5458	4	Lucy In The Sky With Diamonds	The Beatles
+5498	2	My Kinda Lover	Billy Squier
+5539	4	Out of Touch	Daryl Hall & John Oates
+5546	4	Paradise By the Dashboard Light	Meat Loaf
+5551	3	Pay No Rent	Turnpike Troubadours
+5552	4	Peace Train	Yusuf / Cat Stevens
+5555	3	Pepper	Butthole Surfers
+5556	5	Perfect Strangers	Deep Purple
+5604	5	Rock Lobster	The B-52's
+5624	7	Save a Prayer	Duran Duran
+5684	2	Take It to the Limit	Eagles
+5686	3	Take My Hand	Matt Berry
+5701	2	That Smell	Lynyrd Skynyrd
+5704	5	The Flame	Cheap Trick
+5710	5	The River of Dreams	Billy Joel
+5733	3	Touch Me	The Doors
+5774	3	Where Rainbows Never Die	The Steeldrivers
+5776	3	White Gloves	Khruangbin
+5777	2	Who Are You	The Who
+5780	4	With A Little Help From My Friends	Joe Cocker
+5782	2	Won't Get Fooled Again	The Who
+5888	1	Big Love	Fleetwood Mac
+5899	5	Bluer Than Blue	Michael Johnson
+5916	1	Call Me The Breeze	Lynyrd Skynyrd
+5921	4	Can't Stand Losing You	The Police
+5979	6	De Do Do Do, De Da Da Da	The Police
+6006	4	Doctor My Eyes	Jackson Browne
+6093	4	Fool in the Rain	Led Zeppelin
+6114	4	Gold Dust Woman	Fleetwood Mac
+6138	3	Happy Xmas (War Is Over)	John Lennon, Yoko Ono
+6162	1	Hollywood Nights	Bob Seger
+6178	9	I Feel the Earth Move	Carole King
+6200	2	In the Ghetto	Elvis Presley
+6255	3	Lonely Is The Night	Billy Squier
+6324	2	Murió La Flor	Los Angeles Negros
+6325	3	My Best Friend's Girl	The Cars
+6394	6	Outshined	Soundgarden
+6456	4	Rock Of Ages	Def Leppard
+6493	4	Small Town	John Mellencamp
+6494	5	Smoke Gets In Your Eyes	The Platters
+6501	4	Sometimes When We Touch	Dan Hill
+6503	2	Songbird	Fleetwood Mac
+6525	1	Stranglehold	Ted Nugent
+6566	3	The Game of Love	Michelle Branch, Santana
+6573	6	The Long And Winding Road	The Beatles
+6574	3	The Man in Me	Bob Dylan
+6575	7	The Next Time I Fall	Amy Grant, Peter Cetera
+6583	8	(They Long To Be) Close To You	Carpenters
+6605	2	Tutti Frutti	Little Richard
+6631	3	Welcome to the Machine	Pink Floyd
+6637	3	What I Like About You	The Romantics
+6669	3	You've Got To Hide Your Love Away	The Beatles
+6704	3	Agony	Yung Lean
+6713	3	All By Myself	Eric Carmen
+6731	5	Angel Of The Morning	Juice Newton
+6737	4	Any Colour You Like	Pink Floyd
+6800	3	Can't You Hear Me Knocking	The Rolling Stones
+6813	2	Cherry Pie	Warrant
+6840	6	Cool Cat	Queen
+6888	2	Don't Get Me Wrong	Pretenders
+6890	7	Don't Lose My Number	Phil Collins
+6900	7	Dreams	Van Halen
+6901	4	Drive My Car	The Beatles
+6937	10	Every Woman in the World	Air Supply
+6938	1	Everyday People	Sly & The Family Stone
+6941	5	Evil Woman	Electric Light Orchestra
+6987	3	Guilty	Barbra Streisand, Barry Gibb
+7032	5	Hot Blooded	Foreigner
+7058	1	I Need You	Lynyrd Skynyrd
+7059	3	I Need You	America, George Martin
+7064	2	Ice Melt	Crumb
+7065	5	If I Ever Lose My Faith In You	Sting
+7070	5	If You Want Me to Stay	Sly & The Family Stone
+7096	6	King Of Pain	The Police
+7135	2	Lonely Is the Night	Air Supply
+7158	2	Mack the Knife	Bobby Darin
+7163	3	Mainstreet	Bob Seger
+7188	5	Mexico	James Taylor
+7212	3	No Easy Way Out	Robert Tepper
+7215	6	No More "I Love You's"	Annie Lennox
+7272	4	Pink	Aerosmith
+7294	3	Rainy Days And Mondays	Carpenters
+7308	2	Rocky Mountain Way	Joe Walsh
+7315	1	Running on Empty	Jackson Browne
+7318	3	Samba Pa Ti	Santana
+7327	6	School	Supertramp
+7330	2	Second Hand News	Fleetwood Mac
+7331	4	Secret Garden	Bruce Springsteen
+7348	6	Shot in the Dark	Ozzy Osbourne
+7353	3	Silly Love Songs	Wings
+7376	3	Someone Like You	Van Morrison
+7391	3	Stand By Me	Oasis
+7395	2	Stay	Jackson Browne
+7430	3	The Ballad Of Curtis Loew	Lynyrd Skynyrd
+7449	5	The One That You Love	Air Supply
+7451	4	The Spirit Of Radio	Rush
+7523	2	(We're Gonna) Rock Around The Clock	Bill Haley & His Comets
+7535	4	Wish You Were Here	Pink Floyd
+7536	4	With A Little Help From My Friends	The Beatles
+7560	5	You Make Me Feel Like Dancing	Leo Sayer
+7562	2	You're My Best Friend	Queen
+7564	3	(You're The) Devil in Disguise	Elvis Presley
+7565	4	You Win Again	Bee Gees
+7608	2	And It Stoned Me	Van Morrison
+7634	2	Bad Case Of Loving You (Doctor, Doctor)	Robert Palmer
+7663	1	Blue Side Of The Mountain	The Steeldrivers
+7683	5	Burden In My Hand	Soundgarden
+7705	2	Cocaine and Whiskey	Them Dirty Roses
+7715	3	Coming Back to Life	Pink Floyd
+7745	3	Dedicated To The One I Love	The Mamas & The Papas
+7771	6	Dirty Laundry	Don Henley
+7779	4	Don't Do Me Like That	Tom Petty and the Heartbreakers
+7780	7	Don't Know Much	Aaron Neville, Linda Ronstadt
+7787	4	Dreamer	Ozzy Osbourne
+7799	3	Eclipse	Pink Floyd
+7807	2	Elle ne t'aime pas	La Femme
+7817	6	Eruption	Van Halen
+7851	6	Fooled Around And Fell In Love	Elvin Bishop
+7856	6	Foreplay / Long Time	Boston
+7862	2	Friend of the Devil	Grateful Dead
+7887	3	Good Lord Lorrie	Turnpike Troubadours
+7888	7	Good Old-Fashioned Lover Boy	Queen
+7890	4	Goodbye Blue Sky	Pink Floyd
+7893	4	Green Green Grass Of Home	Tom Jones
+7908	5	Have You Ever Seen The Rain	Rod Stewart
+7925	5	Hole In My Soul	Aerosmith
+7942	3	I Don't Wanna Lose You	Tina Turner
+7943	4	I Don't Want to Know	Fleetwood Mac
+7956	4	I Want You (She's So Heavy)	The Beatles
+7969	5	In Too Deep	Genesis
+7980	7	Janie's Got A Gun	Aerosmith
+8016	7	Ladies Night	Kool & The Gang
+8031	5	Lie To Me	Chris Isaak
+8032	2	Life Is A Highway	Tom Cochrane
+8048	4	Lonesome Loser	Little River Band
+8050	1	Long Hot Summer Day	Turnpike Troubadours
+8087	4	Mannish Boy	Muddy Waters
+8123	4	My Generation	The Who
+8174	6	Oh Sherrie	Steve Perry
+8213	2	Please Mr. Postman	Carpenters
+8226	3	Rag Doll	Aerosmith
+8238	4	Right Now	Van Halen
+8254	5	Rusty Cage	Soundgarden
+8281	7	Separate Lives	Marilyn Martin, Phil Collins
+8286	2	Sex Type Thing	Stone Temple Pilots
+8305	3	Slow Ride	Foghat
+8314	9	Solsbury Hill	Peter Gabriel
+8318	3	Song to Woody	Bob Dylan
+8328	3	Spirits In The Material World	The Police
+8343	3	Subterranean Homesick Blues	Bob Dylan
+8353	3	Sweet Talkin' Woman	Electric Light Orchestra
+8366	2	Tangled up in Blue	Bob Dylan
+8402	2	The Old Man Down The Road	John Fogerty
+8408	6	The Wanderer	Dion
+8409	3	Then Came the Last Days of May	Blue Öyster Cult
+8430	5	Turn to Stone	Electric Light Orchestra
+8431	5	Turn! Turn! Turn! (To Everything There Is a Season)	The Byrds
+8437	2	Unchained Melody	The Righteous Brothers
+8484	2	When I See You Smile	Bad English
+8491	5	Wichita Lineman	Glen Campbell
+8519	2	You May Be Right	Billy Joel
+8587	2	Anemone	The Brian Jonestown Massacre
+8591	2	Anybody Seen My Baby?	The Rolling Stones
+8608	4	Baby Blue	Badfinger
+8641	3	Black Water	The Doobie Brothers
+8649	3	Blue Christmas	Elvis Presley
+8692	2	Cold Heart - Acoustic	Dua Lipa, Elton John
+8694	2	Come A Little Bit Closer	Jay & The Americans
+8724	3	Danny's Song	Loggins & Messina
+8758	5	Dogs	Pink Floyd
+8765	5	Don't Let The Sun Go Down On Me	Elton John
+8770	3	Double Vision	Foreigner
+8782	4	El Condor Pasa (If I Could)	Simon & Garfunkel
+8811	5	Feel Like Makin' Love	Roberta Flack
+8818	3	Fire on the Mountain	The Marshall Tucker Band
+8826	5	Follow You Follow Me	Genesis
+8859	5	Go All The Way	Raspberries
+8862	2	God Only Knows	The Beach Boys
+8866	4	Golden Years	David Bowie
+8897	4	Heartache Tonight	Eagles
+8904	3	Hellraiser	Ozzy Osbourne
+8946	8	I Just Wanna Stop	Gino Vannelli
+8987	5	Jaded	Aerosmith
+9052	3	Living After Midnight	Judas Priest
+9054	5	Locket	Crumb
+9062	4	Lost Without Your Love	Bread
+9075	5	Love You Inside Out	Bee Gees
+9080	4	Magic Man	Heart
+9086	4	Mama Told Me (Not To Come)	Three Dog Night
+9146	5	No Quarter	Led Zeppelin
+9208	4	Physical	Olivia Newton-John
+9223	5	Posthumous Forgiveness	Tame Impala
+9245	2	Red Light Spells Danger	Billy Ocean
+9257	2	Rock the Night	Europe
+9278	5	Sara	Fleetwood Mac
+9281	3	Save the Last Dance for Me	The Drifters
+9295	4	She Loves You	The Beatles
+9299	3	Shelter from the Storm	Bob Dylan
+9301	1	Shine On You Crazy Diamond (Pts. 6-9)	Pink Floyd
+9307	1	Simple Man	The Charlie Daniels Band
+9317	5	Smokin'	Boston
+9319	6	So Into You	Atlanta Rhythm Section
+9326	3	Somebody	Bryan Adams
+9336	2	Sound and Vision	David Bowie
+9355	5	Strangers Like Me	Phil Collins
+9368	2	Talk Dirty To Me	Poison
+9388	5	That's the Way (I Like It)	KC & The Sunshine Band
+9400	2	The First Cut Is the Deepest	Rod Stewart
+9418	1	The Twist	Chubby Checker
+9420	3	The Wonder of You	Elvis Presley
+9431	2	Thrown Down	Fleetwood Mac
+9441	4	To Love Somebody	Michael Bolton
+9447	3	Tougher Than the Rest	Bruce Springsteen
+9451	4	Travelin' Band	Creedence Clearwater Revival
+9464	4	Tumbling Dice	The Rolling Stones
+9478	3	Unskinny Bop	Poison
+9487	2	Virginia	Whiskey Myers
+9508	4	We're All Alone	Rita Coolidge
+9516	2	When the Going Gets Tough, The Tough Get Going	Billy Ocean
+9525	3	Wicked Garden	Stone Temple Pilots
+9575	3	7 & 7	Turnpike Troubadours
+9610	3	All Through the Night	Cyndi Lauper
+9613	3	Althea	Grateful Dead
+9659	1	Barbara Ann	The Beach Boys
+9700	5	Blue Hotel	Chris Isaak
+9707	4	Boogie Shoes	KC & The Sunshine Band
+9723	4	Bringin' On The Heartbreak	Def Leppard
+9743	4	Can't Stop Loving You	Phil Collins
+9756	4	Change	Djo
+9761	3	China Girl	David Bowie
+9774	1	Closer To The Heart	Rush
+9779	1	Come On, Let's Go	Ritchie Valens
+9791	2	Cool Change	Little River Band
+9802	4	Crimson and Clover	Tommy James & The Shondells
+9805	3	Cry Baby	Janis Joplin
+9866	2	Don't It Make My Brown Eyes Blue	Crystal Gayle
+9882	4	Dreamer	Supertramp
+9889	2	Drivin' My Life Away	Eddie Rabbitt
+9930	10	Fame	David Bowie
+9952	7	Flesh For Fantasy	Billy Idol
+9953	4	Fly Away From Here	Aerosmith
+9971	2	Gentle On My Mind	Glen Campbell
+9992	2	Going Up The Country	Canned Heat
+10029	1	Heaven Sent	The Steeldrivers
+10039	2	Hey! Baby	Bruce Channel
+10042	4	Hey Tonight	Creedence Clearwater Revival
+10047	8	Hold on My Heart	Genesis
+10049	5	Honey	Bobby Goldsboro
+10055	6	Hunnybee	Unknown Mortal Orchestra
+10065	4	I'd Do Anything For Love (But I Won't Do That)	Meat Loaf
+10072	1	I Feel Love	Donna Summer
+10095	7	I Won't Hold You Back	TOTO
+10102	3	If Not for You	George Harrison
+10135	5	Jesus He Knows Me	Genesis
+10208	3	Little Wing	Stevie Ray Vaughan
+10210	4	Livin' On The Edge	Aerosmith
+10231	5	Love Me	Elvis Presley
+10237	8	Love Will Lead You Back	Taylor Dayne
+10239	4	Lover's Moon	Glenn Frey
+10249	2	Mama	Genesis
+10284	10	Minute by Minute	The Doobie Brothers
+10376	3	One Bourbon, One Scotch, One Beer	George Thorogood & The Destroyers
+10388	6	(Our Love) Don't Throw It All Away	Andy Gibb
+10402	2	Pelota	Khruangbin
+10412	3	Pigs (Three Different Ones)	Pink Floyd
+10440	2	Prometimos No Llorar	Palito Ortega
+10471	3	Return to Sender	Elvis Presley
+10486	2	Roll Over Beethoven	Chuck Berry
+10492	3	Rush Rush	Paula Abdul
+10506	2	Scarborough Fair / Canticle	Simon & Garfunkel
+10561	4	Solid Ground	Michael Kiwanuka
+10586	3	Stay with Me	Faces
+10595	4	Suddenly	Billy Ocean
+10598	7	Suite: Judy Blue Eyes	Crosby, Stills & Nash
+10617	6	Sylvia's Mother	Dr. Hook
+10655	3	The Day I Tried To Live	Soundgarden
+10656	1	The End	The Doors
+10667	3	The Locomotion	Little Eva
+10672	5	The Needle And The Spoon	Lynyrd Skynyrd
+10681	4	The Reflex	Duran Duran
+10684	3	The Temple Of The King	Rainbow
+10709	3	Too Late For Love	Def Leppard
+10728	6	True Colors	Phil Collins
+10738	1	Turn The Page	Bob Seger
+10742	2	Two Out of Three Ain't Bad	Meat Loaf
+10744	1	Two Tickets to Paradise	Eddie Money
+10752	2	Unchain My Heart	Joe Cocker
+10773	4	Viva Las Vegas	Elvis Presley
+10783	3	Waiting On A Friend	The Rolling Stones
+10795	6	We'll Never Have to Say Goodbye Again	England Dan & John Ford Coley
+10800	4	What Do You Want from Me	Pink Floyd
+10843	3	You Got Lucky	Tom Petty and the Heartbreakers
+10845	2	You're All I Need	White Lion
+10894	3	Ain't It The Same	Uncle Lucius
+10936	4	Angelia	Richard Marx
+10945	3	Armageddon It	Def Leppard
+11000	5	Bloody Well Right	Supertramp
+11002	4	Blow Up The Outside World	Soundgarden
+11003	6	Blueberry Hill	Fats Domino
+11012	1	Bright Side of the Road	Van Morrison
+11041	5	Carry That Weight	The Beatles
+11044	3	Castles Made of Sand	Jimi Hendrix
+11067	2	Cigarettes & Alcohol	Oasis
+11125	2	Dear Mr. Fantasy	Traffic
+11136	7	Diary	Bread
+11151	2	Do You Believe In Love	Huey Lewis & The News
+11185	4	Electric Eye	Judas Priest
+11204	7	Europa (Earth's Cry Heaven's Smile)	Santana
+11205	3	Ever Since the World Began	Survivor
+11221	2	Fallen Angel	Poison
+11241	6	Fly By Night	Rush
+11255	5	Freedom	Wham!
+11281	4	Godzilla	Blue Öyster Cult
+11297	3	Gypsy Road	Cinderella
+11311	2	Heard It in a Love Song	The Marshall Tucker Band
+11323	1	Helter Skelter	The Beatles
+11324	2	Here I Am - End Title	Bryan Adams
+11328	5	High Enough	Damn Yankees
+11359	3	I Feel Free	Cream
+11374	1	I Saw the Light	Todd Rundgren
+11392	6	In the Flesh?	Pink Floyd
+11408	2	It's Only Love	Simply Red
+11540	1	Lucky Man	Emerson, Lake & Palmer
+11549	2	Magic	The Cars
+11560	5	Masters of War	Bob Dylan
+11562	5	Maybe	Janis Joplin
+11581	6	Midnight in Harlem	Tedeschi Trucks Band
+11586	5	Mind Mischief	Tame Impala
+11607	3	Morning Glory	Oasis
+11609	4	Morning Train (Nine to Five)	Sheena Easton
+11614	1	Mr. Tambourine Man	The Byrds
+11622	1	My Hometown	Bruce Springsteen
+11629	3	Nada de tu amor	Los Solitarios
+11675	3	Oh! Carol	Neil Sedaka
+11676	3	Oh Very Young	Yusuf / Cat Stevens
+11683	2	On the Turning Away	Pink Floyd
+11737	5	Please Come Home for Christmas	Eagles
+11752	6	Puppy Love	Paul Anka
+11762	4	Queen Of Hearts	Juice Newton
+11769	2	Rain	The Cult
+11772	3	Reality In Motion	Tame Impala
+11778	3	Rhiannon	Fleetwood Mac
+11793	5	Route 66	Chuck Berry
+11804	4	Saturday Night Special	Lynyrd Skynyrd
+11826	5	Shadows Of The Night	Pat Benatar
+11861	2	Somebody's Baby	Jackson Browne
+11875	5	Sour Girl	Stone Temple Pilots
+11880	3	Splish Splash	Bobby Darin
+11881	8	Spooky	Dusty Springfield
+11895	5	Stop Loving You	TOTO
+11915	3	Sweet Little Sixteen	Chuck Berry
+11919	4	Synchronicity II	The Police
+11922	3	Take Me Home	Phil Collins
+11943	3	That Was Yesterday	Foreigner
+11944	4	The Boat I Row	Tame Impala
+11953	1	The Happiest Days of Our Lives	Pink Floyd
+11960	2	The Ocean	Led Zeppelin
+11961	4	The One You Love	Glenn Frey
+11980	6	These Eyes	The Guess Who
+11997	4	Too Much Time On My Hands	Styx
+12009	3	Trippin' on a Hole in a Paper Heart	Stone Temple Pilots
+12017	3	Turn Me Loose	Loverboy
+12075	2	We're An American Band	Grand Funk Railroad
+12098	3	Wild Night	Van Morrison
+12123	2	You Belong To The City	Glenn Frey
+12130	5	You're in My Heart (The Final Acclaim)	Rod Stewart
+12155	3	A Love So Beautiful	Michael Bolton
+12173	2	Alabama	Bishop Gunn
+12190	4	Alone Again	Dokken
+12213	3	Aquarius/Let The Sunshine In (The Flesh Failures)	The 5th Dimension
+12219	6	At The Hop	Danny & The Juniors
+12243	2	Bar, Guitar and a Honky Tonk Crowd	Whiskey Myers
+12256	3	Beryl	Mark Knopfler
+12290	5	Brass in Pocket	Pretenders
+12320	1	Can You Get To That	Funkadelic
+12322	3	Casey Jones	Grateful Dead
+12342	4	Chocolate Hills	Khruangbin, Leon Bridges
+12361	3	Come Together	Aerosmith
+12390	5	Crosstown Traffic	Jimi Hendrix
+12392	3	Crying	Roy Orbison, k.d. lang
+12414	10	Deacon Blues	Steely Dan
+12450	3	Don't Look Back	Boston
+12455	6	Donna	Ritchie Valens
+12464	6	Dream Weaver	Gary Wright
+12479	5	Echoes	Pink Floyd
+12501	3	Endless Summer Nights	Richard Marx
+12562	2	Funk #49	James Gang
+12575	1	Get Down Tonight	KC & The Sunshine Band
+12579	4	Get Outta My Dreams, Get Into My Car	Billy Ocean
+12623	2	Heart And Soul	Huey Lewis & The News
+12627	4	Hello	Lionel Richie
+12629	4	Herida De Amor	Yndio
+12638	2	Highway 61 Revisited	Bob Dylan
+12646	4	Home by the Sea	Genesis
+12656	5	Hypnotized	Fleetwood Mac
+12666	2	I Don't Wanna Live Without Your Love	Chicago
+12669	7	I Fall All over Again	Dan Hill
+12672	2	I Live for You	George Harrison
+12675	4	I'll Never Fall in Love Again	Dionne Warwick
+12684	4	I'm Your Boogie Man	KC & The Sunshine Band
+12685	7	I'm Your Man	Wham!
+12696	5	If This Is It	Huey Lewis & The News
+12701	4	In Dreams	Roy Orbison
+12718	4	Jane	Jefferson Starship
+12720	2	Jeopardy	The Greg Kihn Band
+12726	3	Johnny And Mary	Robert Palmer
+12729	2	Jump (For My Love)	The Pointer Sisters
+12733	6	(Just Like) Starting Over	John Lennon
+12738	8	Keeping the Love Alive	Air Supply
+12784	7	Lady (You Bring Me Up)	Commodores
+12802	2	Let It Ride	Bachman-Turner Overdrive
+12831	2	Locomotive Breath	Jethro Tull
+12892	2	Mary Had a Little Lamb	Stevie Ray Vaughan
+12961	3	Never	Heart
+12963	1	Never Been To Spain	Three Dog Night
+13013	3	On The Hunt	Lynyrd Skynyrd
+13015	6	One Fine Day	The Chiffons
+13019	3	Only the Young	Journey
+13020	3	Only Time Will Tell	Asia
+13021	9	Only Yesterday	Carpenters
+13043	5	Past Life	Tame Impala
+13060	2	Pigs on the Wing 1	Pink Floyd
+13082	2	Pretty Pimpin	Kurt Vile
+13115	4	Remedy	The Black Crowes
+13122	4	Revolution	The Beatles
+13128	3	Rocket	Def Leppard
+13130	3	Roll with the Changes	REO Speedwagon
+13174	2	Seven Bridges Road	Eagles
+13178	1	Shambala	Three Dog Night
+13181	4	She Came In Through The Bathroom Window	The Beatles
+13184	4	Sheep	Pink Floyd
+13225	2	Somewhere in the Middle	Cody Jinks
+13246	2	Step Into Christmas	Elton John
+13264	5	Superstar	Carpenters
+13266	8	Sweet Baby James	James Taylor
+13267	3	Sweet Sixteen	Billy Idol
+13268	4	Swim and Sleep (Like a Shark)	Unknown Mortal Orchestra
+13273	3	Take It Back	Pink Floyd
+13276	5	Take Yo' Praise	Camille Yarbrough
+13287	8	Tell Her About It	Billy Joel
+13298	2	Texas Flood	Stevie Ray Vaughan
+13310	4	The End	The Beatles
+13320	4	The Kiss Of Venus (Dominic Fike)	Dominic Fike, Paul McCartney
+13323	2	The Living Years	Mike + The Mechanics
+13329	3	The Pusher	Steppenwolf
+13330	6	The Rain Song	Led Zeppelin
+13336	3	The Thin Ice	Pink Floyd
+13354	5	Time (Clock Of The Heart)	Culture Club
+13372	4	Tres Regalos	Los Dandys
+13390	4	Tupelo Honey	Van Morrison
+13443	4	What's Your Name	Lynyrd Skynyrd
+13451	4	When Will I Be Loved	Linda Ronstadt
+13487	2	Working Man	Rush
+13497	3	Year of the Cat	Al Stewart
+13507	6	You Can Leave Your Hat On	Joe Cocker
+13513	2	You Wreck Me	Tom Petty
+13554	9	Ain't No Mountain High Enough	Diana Ross
+13573	5	All Night Long (All Night)	Lionel Richie
+13574	2	Almost Cut My Hair	Crosby, Stills, Nash & Young
+13601	3	As The World Falls Down	David Bowie
+13612	1	Baby Did A Bad Bad Thing	Chris Isaak
+13619	2	Bad News	Whitey Morgan and the 78's
+13624	4	Ballad of Sir Frankie Crisp (Let It Roll)	George Harrison
+13652	3	Big City Nights	Scorpions
+13656	5	Bitter Taste	Billy Idol
+13657	3	Black Crow	Brent Cobb
+13659	4	Black Magic Woman / Gypsy Queen	Santana
+13685	1	Bring It on Home	Led Zeppelin
+13702	2	California Dreamin'	The Beach Boys
+13703	4	California Girls	The Beach Boys
+13707	3	Can't Find My Way Home	Blind Faith
+13778	5	Couldn't Get It Right	Climax Blues Band
+13795	3	Dance to the Music	Sly & The Family Stone
+13796	4	Dancing in the Street	David Bowie, Mick Jagger
+13946	5	Figure You Out	Djo
+13949	2	Fire Lake	Bob Seger
+13966	4	For Whom The Bell Tolls	Bee Gees
+13978	4	From the Beginning	Emerson, Lake & Palmer
+13996	1	Gimme Back My Bullets	Lynyrd Skynyrd
+14005	5	Go the Distance	Michael Bolton
+14030	2	Hair Of The Dog	Nazareth
+14062	2	Hennessy & Sailor Moon	Bladee, Yung Lean
+14075	4	Highway Star	Deep Purple
+14083	3	Hold On Tight	Electric Light Orchestra
+14109	5	I Didn't Know	Skinshape
+14130	3	I'm Goin' Down	Bruce Springsteen
+14131	2	I'm Not For Everyone	Brothers Osborne
+14132	3	I'm Only Sleeping	The Beatles
+14142	3	I've Been In Love Before	Cutting Crew
+14146	4	I Will Follow You	Ricky Nelson
+14153	5	If I Can Dream	Elvis Presley
+14154	4	If I Can't Have You	Bee Gees
+14161	5	If You Love Somebody Set Them Free	Sting
+14185	5	Isn't It a Pity	George Harrison
+14187	5	It's A Mistake	Men At Work
+14195	4	Jailbreak	Thin Lizzy
+14239	4	Knock Three Times	Tony Orlando & Dawn
+14244	3	Kyrie	Mr. Mister
+14260	5	Lady Stardust	David Bowie
+14288	4	Let It Go	Def Leppard
+14293	2	Let Me Roll It	Paul McCartney, Wings
+14295	5	Let's Get Rocked	Def Leppard
+14329	2	Long Long Time	Linda Ronstadt
+14332	3	Looking for the Summer	Chris Rea
+14343	6	Love So Right	Bee Gees
+14358	6	Making Plans For Nigel	XTC
+14364	4	Man On The Silver Mountain	Rainbow
+14428	7	More	Bobby Darin
+14432	2	Mr. Soul	Buffalo Springfield
+14451	3	My Old School	Steely Dan
+14491	3	No Son of Mine	Genesis
+14527	6	Oh! You Pretty Things	David Bowie
+14542	3	Once Bitten Twice Shy	Great White
+14547	7	One More Year	Tame Impala
+14603	3	Poles Apart	Pink Floyd
+14617	4	Pretty Noose	Soundgarden
+14620	2	Proud Mary	Ike & Tina Turner
+14666	3	Roam	The B-52's
+14671	6	Rock 'n' Roll Suicide	David Bowie
+14675	3	Roll Me Away	Bob Seger
+14682	3	Run To Me	Bee Gees
+14713	2	Sealed With A Kiss	Brian Hyland
+14714	4	Season of the Witch	Donovan
+14724	10	September Morn	Neil Diamond
+14732	3	Shake Me	Cinderella
+14769	3	Slow Hand	The Pointer Sisters
+14785	2	Some Might Say	Oasis
+14794	3	Song Sung Blue	Neil Diamond
+14820	4	Still of the Night	Whitesnake
+14836	6	Summertime	Big Brother & The Holding Company, Janis Joplin
+14879	5	Thank You	Bonnie Raitt
+14901	3	The Long Run	Eagles
+14910	3	The Seeker	The Who
+14918	3	The Waiting	Tom Petty and the Heartbreakers
+14921	3	The Zoo	Scorpions
+14948	2	Trailer We Call Home	Whiskey Myers
+14949	5	Trampled Under Foot	Led Zeppelin
+14952	5	Travelin' Man	Ricky Nelson
+14973	4	Tusk	Fleetwood Mac
+14974	2	Twice As Hard	The Black Crowes
+14977	2	Two Steps Behind	Def Leppard
+14989	4	Under The Same Sun	Scorpions
+15038	4	Watching The Wheels	John Lennon
+15047	7	What Is and What Should Never Be	Led Zeppelin
+15055	4	When I Need You	Leo Sayer
+15060	2	When You Love a Woman	Journey
+15076	2	Will You Love Me Tomorrow	The Shirelles
+15098	3	You Can't Take Me	Bryan Adams
+15107	4	You Took The Words Right Out of My Mouth (Hot Summer Night)	Meat Loaf
+15111	10	Zanzibar	Billy Joel
+15119	4	21st Century Schizoid Man - Including "Mirrors"	King Crimson
+15144	5	A Whiter Shade of Pale	Annie Lennox
+15167	2	Ain't Even Done With The Night	John Mellencamp
+15171	6	Ain't Wastin' Time No More	Allman Brothers Band
+15186	6	All I Need Is a Miracle	Mike + The Mechanics
+15200	1	Alter Ego	Tame Impala
+15214	5	An Everlasting Love	Andy Gibb
+15248	5	Baby, What a Big Surprise	Chicago
+15251	3	Back In The High Life Again	Steve Winwood
+15252	5	Back In the Saddle	Aerosmith
+15325	7	Broken Hearted Me	England Dan & John Ford Coley
+15368	2	Chapel Of Love	The Dixie Cups
+15392	2	Come Back and Stay	Paul Young
+15394	3	Come Go With Me	The Del-Vikings
+15399	2	Communication Breakdown	Led Zeppelin
+15403	3	Como sufro	Los Baby's
+15458	5	Dead & Bloated	Stone Temple Pilots
+15482	1	Diggin' Holes	Brent Cobb
+15499	8	Don't Take Me Alive	Steely Dan
+15517	3	Driven To Tears	The Police
+15524	1	Early Morning Rain	Gordon Lightfoot
+15566	2	Espejismo	Juanello
+15597	1	Fast Hand	Cody Jinks
+15613	3	Fire on the Mountain	Grateful Dead
+15642	2	Fox On The Run	Sweet
+15646	3	Free Ride	The Edgar Winter Group
+15653	4	Friday On My Mind	The Easybeats
+15679	2	Gin, Smoke, Lies	Turnpike Troubadours
+15684	2	Gloria	Them, Van Morrison
+15695	2	Good Golly Miss Molly	Creedence Clearwater Revival
+15704	4	Gossip	Tame Impala
+15705	5	Got To Get You Into My Life	The Beatles
+15732	2	Harden My Heart	Quarterflash
+15741	3	He's So Fine	The Chiffons
+15750	4	Heavy Metal	Sammy Hagar
+15757	4	Help Is On Its Way	Little River Band
+15762	4	Here Comes My Girl	Tom Petty and the Heartbreakers
+15785	2	Honky Cat	Elton John
+15801	3	I Can't Drive 55	Sammy Hagar
+15802	4	I Can't Quit You Baby	Led Zeppelin
+15806	3	I Drink Alone	George Thorogood & The Destroyers
+15828	3	I Want A New Drug	Huey Lewis & The News
+15833	2	I Wonder Why	Dion & The Belmonts
+15867	1	Into the Night	Chad Kroeger, Santana
+15875	6	It Might Be Time	Tame Impala
+15877	2	It's A Heartache	Rod Stewart
+15881	6	Jackie Blue	The Ozark Mountain Daredevils
+15884	2	Jealous Again	The Black Crowes
+15891	6	Jet City Woman	Queensrÿche
+15897	2	Joy	Chris Stapleton, Santana
+15900	2	Jungle Love	Steve Miller Band
+15903	3	Just a Song Before I Go	Crosby, Stills & Nash
+15905	4	Just as I Am	Air Supply
+15907	3	Just Like Paradise	David Lee Roth
+15967	4	Lea	TOTO
+15988	2	Let's Go	The Cars
+16030	4	Long Haired Country Boy	The Charlie Daniels Band
+16047	4	Love Is the Answer	England Dan & John Ford Coley
+16051	2	Love of the Common People	Paul Young
+16053	3	Love Song	Tesla
+16055	4	Love Walks In	Van Halen
+16069	5	Magic Dance	David Bowie
+16075	3	Make Me Lose Control	Eric Carmen
+16123	4	Mighty Wings	Cheap Trick
+16126	4	Mind Games	John Lennon
+16144	4	Modern Day Cowboy	Tesla
+16164	6	Multi-Love	Unknown Mortal Orchestra
+16199	8	New York Minute	Don Henley
+16283	6	One of My Turns	Pink Floyd
+16288	4	Ophelia	The Band
+16294	1	Over My Head	Fleetwood Mac
+16314	2	Peggy Sue	Buddy Holly, The Crickets
+16330	6	Philadelphia Freedom	Elton John
+16338	2	Planet Caravan	Black Sabbath
+16349	6	Por Muchas Razones Te Quiero	Palito Ortega
+16356	2	Private Idaho	The B-52's
+16391	1	Reckoning	Whiskey Myers
+16419	2	Rock and Roll Girls	John Fogerty
+16422	4	Rock & Roll Band	Boston
+16426	3	Romeo and Juliet	Dire Straits
+16449	4	San Tropez	Pink Floyd
+16457	4	Satellite of Love	Lou Reed
+16463	3	Scarlet Begonias	Grateful Dead
+16477	4	Sentimental Lady	Bob Welch
+16487	3	Shadow Dancing	Andy Gibb
+16490	5	(Shake, Shake, Shake) Shake Your Booty	KC & The Sunshine Band
+16491	3	Shalala	Moses Gunn Collective
+16498	4	Shine	Bishop Gunn
+16561	4	Spanish Moon	Little Feat
+16568	3	Stargazer	Rainbow
+16662	2	The Bitch Is Back	Elton John
+16673	3	The Jean Genie	David Bowie
+16687	4	The Rover	Led Zeppelin
+16707	4	Thorn in My Side	Annie Lennox, Dave Stewart, Eurythmics
+16712	5	Til Death Do Us Part	White Lion
+16718	6	Tin Pan Alley (AKA Roughest Place in Town)	Stevie Ray Vaughan
+16733	9	Too Hot	Kool & The Gang
+16740	2	Train, Train	Blackfoot
+16744	5	Tristes Ojos	Ramona
+16759	4	Turbo Lover	Judas Priest
+16821	3	Walk Like an Egyptian	The Bangles
+16839	7	What's In a Kiss	Gilbert O'Sullivan
+16841	4	What's Love Got to Do with It	Tina Turner
+16857	6	While You See A Chance	Steve Winwood
+16868	3	Why Won't They Talk To Me?	Tame Impala
+16897	10	You Are Everything	Diana Ross, Marvin Gaye
+16953	5	A la Mujer Que Tanto Amé	Los Angeles Negros
+16959	6	A New Flame	Simply Red
+17004	8	All Right	Christopher Cross
+17006	4	All The Things She Said	Simple Minds
+17037	4	Anna (Go To Him)	The Beatles
+17056	9	Arrow Through Me	Wings
+17080	2	Back In Time	Huey Lewis & The News
+17105	8	Beauty School Dropout	Frankie Avalon
+17128	6	Big Shot	Billy Joel
+17131	8	Bitter with the Sweet	Carole King
+17189	6	Call Me Irresponsible	Bobby Darin
+17214	3	Catch the Wind	Donovan
+17219	5	Chances	Air Supply
+17255	4	Come Home Soon	Brent Cobb
+17339	6	Desert Rose	Cheb Mami, Sting
+17363	3	Do Ya	Electric Light Orchestra
+17371	1	Don't Ask Me No Questions	Lynyrd Skynyrd
+17374	1	Don't Call My Name	Skinshape
+17386	5	Down	Stone Temple Pilots
+17446	1	Every Girl	Turnpike Troubadours
+17494	3	Fire	Jimi Hendrix
+17514	6	For Your Eyes Only	Sheena Easton
+17529	2	Frogman	Whiskey Myers
+17539	4	Gallows Pole	Led Zeppelin
+17595	3	Handy Man	James Taylor
+17599	4	Hard Headed Woman	Yusuf / Cat Stevens
+17608	4	Head Games	Foreigner
+17623	4	Here Comes Santa Claus (Right Down Santa Claus Lane)	Elvis Presley
+17633	2	Highway Song	Blackfoot
+17667	2	Human Touch	Bruce Springsteen
+17670	4	Hunted Down	Soundgarden
+17693	3	I'm A Man	Bo Diddley
+17696	3	I'm Into Something Good	Herman's Hermits
+17701	3	I'm So Tired	The Beatles
+17705	6	I Me Mine	The Beatles
+17743	1	In The Dark	Billy Squier
+17752	1	Indian Summer	The Doors
+17787	5	Jingle Bell Rock	Daryl Hall & John Oates
+17792	3	Jumpin' Jack Flash	The Rolling Stones
+17842	2	Lady	Styx
+17850	4	Late in the Evening	Paul Simon
+17854	4	Lazarus	David Bowie
+17862	9	Lenny	Stevie Ray Vaughan
+17871	4	Let's Spend The Night Together	The Rolling Stones
+17883	2	Like A Rock	Bob Seger
+17925	4	Love In An Elevator	Aerosmith
+17932	1	Love Removal Machine	The Cult
+17934	4	Love Will Find A Way	Pablo Cruise
+17944	6	MacArthur Park	Donna Summer
+17995	2	Mi Tierra	Gloria Estefan
+18011	4	Misty Mountain Hop	Led Zeppelin
+18024	2	Morning Is Coming	Shaggy, Sting
+18040	5	My Love	Lionel Richie
+18157	4	Our Town	James Taylor
+18170	9	Pamela	TOTO
+18213	2	Please Mister Postman	The Beatles
+18235	8	Pressure	Billy Joel
+18326	7	Russians	Sting
+18331	5	Sabbath Bloody Sabbath	Black Sabbath
+18389	5	Sexy Eyes	Dr. Hook
+18393	4	Shame On The Moon	Bob Seger
+18414	5	Sideways	Citizen Cope, Santana
+18421	2	Simply Irresistible	Robert Palmer
+18430	2	Six Blade Knife	Dire Straits
+18464	1	Space Child	UFO
+18491	4	Strawberry Letter 23	Shuggie Otis
+18496	4	Subdivisions	Rush
+18505	7	Sundown Syndrome	Tame Impala
+18558	7	Tesselation	Mild High Club
+18562	3	Thank You (Falettinme Be Mice Elf Agin)	Sly & The Family Stone
+18573	3	The Battle of Evermore	Led Zeppelin
+18574	6	The Best Of Times	Styx
+18577	8	The Boss	Diana Ross
+18580	3	The Divine Chord	Johnny Marr, MGMT, The Avalanches
+18581	2	The Final Cut	Pink Floyd
+18582	2	The First Cut Is The Deepest	Yusuf / Cat Stevens
+18606	3	The Show Must Go On	Pink Floyd
+18630	4	This Old Heart of Mine (w/ Ronald Isley)	Rod Stewart
+18633	3	Three Times A Lady	Commodores
+18661	3	Tomorrow Never Knows	The Beatles
+18673	4	Truckin'	Grateful Dead
+18730	3	Wake up Little Susie	The Everly Brothers
+18753	5	We Can Work It Out	The Beatles
+18765	2	(What This World Needs Is) A Few More Rednecks	The Charlie Daniels Band
+18790	4	Wish You Were Here	Bee Gees
+18840	7	You Don't Have To Say You Love Me	Dusty Springfield
+18849	3	You're Dead	Norma Tanega
+18850	5	You're My World	Tom Jones
+18871	2	29 Palms	Robert Plant
+18895	2	A Matter of Feeling	Duran Duran
+18898	4	A Pillow of Winds	Pink Floyd
+18909	6	Achilles Last Stand	Led Zeppelin
+18941	1	All Fired Up	Pat Benatar
+18946	2	All Shook Up	Elvis Presley
+18966	5	An Innocent Man	Billy Joel
+18983	2	Apache	The Shadows
+19092	2	Blowin' in the Wind	Peter, Paul and Mary
+19098	2	Blue Spanish Sky	Chris Isaak
+19136	4	Calendar Girl	Neil Sedaka
+19176	8	Child Of Vision	Supertramp
+19211	5	Coming Around Again	Carly Simon
+19222	6	Cool Night	Paul Davis
+19227	4	Cover Me	Bruce Springsteen
+19228	5	Cradle Of Love	Billy Idol
+19232	2	Crazy Love	Poco
+19246	1	Daddy Never Was the Cadillac Kind	Confederate Railroad
+19260	4	Day After Day	Badfinger
+19327	5	Don't Tell Me You Love Me	Night Ranger
+19332	2	Down In The Gulley	Brent Cobb
+19333	5	Down to the Waterline	Dire Straits
+19344	2	Drinkin' My Baby Goodbye	The Charlie Daniels Band
+19400	3	Emotional Rescue	The Rolling Stones
+19482	3	Five to One	The Doors
+19492	4	Fool	Djo
+19505	5	Freewill	Rush
+19507	2	Friends	levitation room
+19509	2	From a Distance	Bette Midler
+19632	5	Heaven	Bob Clearmountain, The Rolling Stones
+19643	4	Her Strut	Bob Seger
+19676	2	Home Again	Michael Kiwanuka
+19692	2	How Can I Tell You	Yusuf / Cat Stevens
+19693	6	How Can We Be Lovers	Michael Bolton
+19715	2	I Call It Love	Lionel Richie
+19723	3	I Don't Wanna Go On With You Like That	Elton John
+19727	6	I Just Fall In Love Again	Carpenters
+19728	2	I Know A Little	Lynyrd Skynyrd
+19730	6	I'll Never Get Enough of You	Air Supply
+19735	6	I Love You	Climax Blues Band
+19739	5	I'm Happy Just To Dance With You	The Beatles
+19742	3	I Need You	The Beatles
+19743	5	I Put a Spell on You	Jeff Beck, Joss Stone
+19746	3	I Talk To The Wind	King Crimson
+19749	4	I've Gotta Get A Message To You	Bee Gees
+19770	2	If I'd Been The One	38 Special
+19818	1	It Came Out Of The Sky	Creedence Clearwater Revival
+19823	2	It's All over Now, Baby Blue	The Animals
+19825	3	It's Now or Never	Elvis Presley
+19826	1	Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini	Brian Hyland
+19836	2	Jessica	Allman Brothers Band
+19862	2	Keep Talking	Pink Floyd
+19867	8	Kid Charlemagne	Steely Dan
+19881	4	Kozmic Blues	Janis Joplin
+19910	5	Lady Grinning Soul	David Bowie
+19914	4	Lady Writer	Dire Straits
+19946	3	(Let Me Be Your) Teddy Bear	Elvis Presley
+19948	3	Let Me Hear You Scream	Ozzy Osbourne
+19951	4	Let's Stay Together	Tina Turner
+19967	5	List Of People (To Try And Forget About)	Tame Impala
+20001	2	Love Is Alive	Gary Wright
+20014	2	Loverboy	Billy Ocean
+20015	6	Loves Me Like a Rock	Paul Simon
+20048	1	Me and the Whiskey	Whitey Morgan and the 78's
+20075	6	Midnight Blue	Lou Gramm
+20077	4	Midnite Cruiser	Steely Dan
+20106	5	More Than I Can Say	Leo Sayer
+20149	5	Never Can Say Goodbye	Gloria Gaynor
+20238	4	On the Beach	Chris Rea
+20240	1	On The Run	The Jompson Brothers
+20266	5	Over the Mountain	Ozzy Osbourne
+20288	1	Peace Blossom Boogy	Babe Rainbow
+20310	8	Plants	Crumb
+20312	2	Please Don't Go	KC & The Sunshine Band
+20319	2	Polythene Pam	The Beatles
+20321	4	Poor Little Fool	Ricky Nelson
+20356	5	Queen Jane Approximately	Bob Dylan
+20365	4	Radar Love	Golden Earring
+20375	2	Recuerdos de una Noche	Los Pasteles Verdes
+20376	4	Red Barchetta	Rush
+20378	4	Reet Petite	Jackie Wilson
+20403	3	Rock And Roll Never Forgets	Bob Seger
+20434	2	Sad Eyes	Bruce Springsteen
+20465	1	See You Later, Alligator	Bill Haley & His Comets
+20485	1	Shake, Rattle And Roll	Bill Haley & His Comets
+20486	7	Shakedown Street	Grateful Dead
+20487	3	Shakin'	Eddie Money
+20491	3	She Bop	Cyndi Lauper
+20495	6	She's Not There	Santana
+20502	4	Showdown	Electric Light Orchestra
+20557	4	Sorrow	Pink Floyd
+20561	4	Soul Provider	Michael Bolton
+20590	2	Street Fighting Man	The Rolling Stones
+20593	3	Such a Night	Elvis Presley
+20606	3	Sunshine Superman	Donovan
+20660	6	That Life	Unknown Mortal Orchestra
+20662	2	That's All Right	Elvis Presley
+20671	10	The Caves Of Altamira	Steely Dan
+20681	3	The Housefire	Turnpike Troubadours
+20692	5	The Sentinel	Judas Priest
+20693	4	The Song Remains the Same	Led Zeppelin
+20717	4	Think I'm In Love	Eddie Money
+20748	1	Tombstone Blues	Bob Dylan
+20770	2	True Love Will Never Fade	Mark Knopfler
+20802	2	Unrung	Turnpike Troubadours
+20811	5	Vacation	The Go-Go's
+20833	2	Visions of Johanna	Bob Dylan
+20841	4	Wah-Wah	George Harrison
+20851	1	We Get By	Cody Jinks
+20853	3	We Gotta Get Out Of This Place	The Animals
+20857	5	Wearing the Inside Out	Pink Floyd
+20863	6	What Kind of Fool	Barbra Streisand, Barry Gibb
+20872	2	When the Morning Comes	Daryl Hall & John Oates
+20875	3	When You Came into My Life	Scorpions
+20886	4	Who Loves You	Frankie Valli & The Four Seasons
+20891	3	Whole Damn Town	Turnpike Troubadours
+20917	1	Yakety Yak	The Coasters
+20940	4	Your Mother Should Know	The Beatles
+20962	4	4th Of July	Soundgarden
+20965	9	99	TOTO
+20974	3	A Great Day for Freedom	Pink Floyd
+20982	4	A Tornado Warning	Turnpike Troubadours
+21000	9	Aja	Steely Dan
+21016	3	All of My Life	Phil Collins
+21091	3	Baby Driver	Simon & Garfunkel
+21104	4	Badge	Cream
+21130	2	Beautiful Girls	Van Halen
+21148	7	Beyond the Realms of Death	Judas Priest
+21160	1	Blackout	Scorpions
+21173	2	Blue Suede Shoes	Carl Perkins
+21181	2	Bonehead's Bank Holiday	Oasis
+21201	2	Bring the Boys Back Home	Pink Floyd
+21250	2	Canary In A Coalmine	The Police
+21266	3	Chains And Things	B.B. King
+21304	1	Cold Shot	Stevie Ray Vaughan
+21307	1	Columbia	Oasis
+21335	3	Country Road	James Taylor
+21336	5	Cowboy Song	Thin Lizzy
+21349	3	Crying in the Rain	The Everly Brothers
+21361	2	Da Doo Ron Ron (When He Walked Me Home)	The Crystals
+21365	6	Daisy Lady	Tír na nÓg
+21417	2	Dixie Chicken	Little Feat
+21444	5	Doors	Michael Johnson
+21516	4	Endors Toi	Tame Impala
+21523	3	Epitaph - Including "March for No Reason" and "Tomorrow and Tomorrow"	King Crimson
+21546	4	Every Night	Paul McCartney
+21549	1	Everybody Wants You	Billy Squier
+21569	4	Family Affair	Sly & The Family Stone
+21583	3	Fever	Elvis Presley
+21601	7	Flor d'Luna (Moonflower)	Santana
+21652	3	Gimme Some Lovin'	The Spencer Davis Group
+21653	5	Girl Can't Help It	Journey
+21682	2	Good Corn Liquor	The Steeldrivers
+21724	2	Have You Ever Needed Someone So Bad	Def Leppard
+21736	3	Heart Of The Country	Linda McCartney, Paul McCartney
+21741	2	Heartbreak Station	Cinderella
+21766	4	Hey Hey Rise Up	Pink Floyd
+21768	6	Hey, Who Really Cares	Linda Perhacs
+21784	5	Hitch a Ride	Boston
+21812	3	Humanity	Scorpions
+21836	2	I Don't Remember Me (Before You)	Brothers Osborne
+21837	4	I Gotsta Get Paid	ZZ Top
+21846	4	I'll Be Alright Without You	Journey
+21849	3	I'll Never Love	Michael Kiwanuka
+21874	3	I (Who Have Nothing)	Tom Jones
+21879	2	I Won't Forget You	Poison
+21880	3	I Won't Let You Down	Curtis Harding
+21885	3	Ice Cream Man	Van Halen
+21894	5	If Not for You	Bob Dylan
+21923	3	In The Still of the Night	The Five Satins
+21940	2	Into the West	Annie Lennox
+21985	3	Just Another Woman In Love	Anne Murray
+22009	2	Keep 'Em on They Toes	Brent Cobb
+22031	3	Knocking At Your Back Door	Deep Purple
+22118	2	Little Darlin'	The Diamonds
+22161	5	Love Is Love	Culture Club
+22164	2	Love Is Strong	The Rolling Stones
+22167	3	Love Potion No. 9	The Clovers
+22209	2	(Marie's The Name) His Latest Flame	Elvis Presley
+22217	2	Maybellene	Chuck Berry
+22224	2	Me & Magdalena	The Monkees
+22232	6	Memory	Barbra Streisand
+22266	7	Missing You Now	Kenny G, Michael Bolton
+22289	5	Mortal Projections	Djo
+22295	5	Move Over	Janis Joplin
+22311	9	My Fair Share	Seals and Crofts
+22319	8	My Prayer	The Platters
+22335	5	Need Your Love	Curtis Harding
+22342	4	Never Let Her Go	David Gates
+22351	2	Next To You	The Police
+22361	4	No Choice	Tame Impala
+22382	2	No Words	Cody Jinks
+22413	4	Oh Daddy	Fleetwood Mac
+22423	2	On the River	Whiskey Myers
+22426	4	One Night Love Affair	Bryan Adams
+22464	3	Paper In Fire	John Mellencamp
+22473	6	Part III	Crumb
+22499	3	Piano Joint (This Kind Of Love)	Michael Kiwanuka
+22509	3	Playing with the Boys	Kenny Loggins
+22542	1	Promised Land	Elvis Presley
+22584	1	Red Bottom Sky	Yung Lean
+22608	2	River Deep - Mountain High	Ike & Tina Turner
+22663	2	Sea of Love	The Honeydrippers
+22668	2	See You on the Other Side	Ozzy Osbourne
+22694	4	She Said She Said	The Beatles
+22741	3	So Far Away	Dire Straits
+22758	6	Something New	Babe Rainbow
+22772	3	Sound The Bugle	Bryan Adams
+22814	4	Strange Magic	Electric Light Orchestra
+22829	4	Sufrir	Los Solitarios
+22853	5	Swingtown	Steve Miller Band
+22897	4	That Thing You Do!	The Wonders
+22901	4	The Air That I Breathe	Gota, Mick Hucknall, Simply Red
+22904	2	The Bed's Too Big Without You	The Police
+22920	3	The Fire Down Below	Bob Seger
+22924	7	The Goonies 'R' Good Enough	Cyndi Lauper
+22939	3	The Night Before	The Beatles
+22951	5	The Rising	Bruce Springsteen
+22965	6	The Trial	Pink Floyd
+22973	2	These Are the Days	Van Morrison
+22989	5	This Time I Know It's for Real	Donna Summer
+23001	4	Time Stand Still	Aimee Mann, Rush
+23003	3	Time To Move On	Tom Petty
+23049	2	Turn up the Radio	Autograph
+23051	3	Twilight Zone	Golden Earring
+23066	3	Unchained Melody	Elvis Presley
+23100	2	Vicious	Lou Reed
+23142	2	Warm Love	Van Morrison
+23151	8	We Don't Talk Anymore	Cliff Richard
+23157	4	Wendolyne	La Rondalla De Saltillo
+23166	4	What Can I Say	Boz Scaggs
+23193	2	Why Don't You & I	Chad Kroeger, Santana
+23258	4	You Can Close Your Eyes	James Taylor
+23263	3	You're Lost Little Girl	The Doors
+23270	4	Young Girl	Gary Puckett & The Union Gap
+23275	3	Your Wildest Dreams	The Moody Blues
+23333	2	Adult Education	Daryl Hall & John Oates
+23344	3	Ain't a Train	Cody Jinks
+23362	2	All Night	Brothers Osborne
+23395	2	An American Prayer	Jim Morrison, Music By The Doors
+23401	4	Angel	Judas Priest
+23411	4	Another Sleepless Night	Jimmy Clanton
+23452	2	Baby	Ariel Pink, DāM-FunK
+23456	5	Baby, Please Don't Go	Them, Van Morrison
+23464	3	Back To You	Bryan Adams
+23490	2	Beautiful Noise	Neil Diamond
+23553	7	Blue Velvet	Bobby Vinton
+23582	8	Bridge Over Troubled Water	Elvis Presley
+23620	4	Can't Get It out of My Head	Electric Light Orchestra
+23641	2	Catamaran	Allah-Las
+23659	2	Childhood's End	Pink Floyd
+23694	4	Confusion	Electric Light Orchestra
+23695	3	Cool For Cats	Squeeze
+23700	2	Corrina, Corrina	Bob Dylan
+23711	4	Crackerman	Stone Temple Pilots
+23715	3	Cross-Eyed Mary	Jethro Tull
+23717	5	Crossfire	Stevie Ray Vaughan
+23761	7	Dear God	XTC
+23795	4	Dir gehört mein Herz	Eva Mattes, Phil Collins
+23825	7	Don't Let Him Steal Your Heart Away	Phil Collins
+23847	3	Dreamboat Annie	Heart
+23849	2	Drinkin' Dark Whiskey	The Steeldrivers
+23862	5	Eat The Rich	Aerosmith
+23869	2	Edie (Ciao Baby)	The Cult
+23887	5	Electric Funeral	Black Sabbath
+23890	4	Emerald Eyes	Fleetwood Mac
+23946	2	Family Man	Fleetwood Mac
+23947	5	Fantasy	Aldo Nova
+23957	2	Feelin' Stronger Every Day	Chicago
+23959	5	Ferry Cross the Mersey	Gerry & The Pacemakers
+23974	8	First Love	Seals and Crofts
+24011	7	Friends	Led Zeppelin
+24015	5	Frontier Psychiatrist	The Avalanches
+24019	3	Fuckin' in the Bushes	Oasis
+24069	2	Good Lovin'	The Young Rascals
+24117	3	Have You Ever Loved A Woman?	Derek & The Dominos
+24120	3	Hear Me	Tedeschi Trucks Band
+24171	1	Hot Legs	Rod Stewart
+24190	6	Hurt	Elvis Presley
+24199	3	I Can Hear Music	The Beach Boys
+24205	8	I'd Rather Leave While I'm In Love	Rita Coolidge
+24215	4	I Got Lucky	Elvis Presley
+24227	6	I'll Supply the Love	TOTO
+24249	3	I Shall Be Released	The Band
+24269	5	If Love Is Blind	Tiffany
+24277	5	If You Were a Woman (And I Was a Man)	Bonnie Tyler
+24294	2	In the Evening	Led Zeppelin
+24322	8	It's A Long Way There	Little River Band
+24323	3	It's All I Can Do	The Cars
+24354	5	Jokerman	Bob Dylan
+24381	5	Keep On Lying	Tame Impala
+24443	5	Last Train to Clarksville	The Monkees
+24466	3	Let Me Take You Home Tonight	Boston
+24472	4	Let's Make A Night To Remember	Bryan Adams
+24473	1	Let the Sky Fall	Ten Years After
+24474	5	Let There Be Love	Simple Minds
+24482	3	Life by the Drop	Stevie Ray Vaughan
+24521	4	Look Away	Chicago
+24544	1	Love Me Like a Man	Bonnie Raitt
+24547	7	Love Reign O'er Me	The Who
+24556	3	Lovely Rita	The Beatles
+24562	4	Lucidity	Tame Impala
+24569	4	Lyla	Oasis
+24616	2	Me and You and a Dog Named Boo	Lobo
+24624	2	Meet Me in the Morning	Bob Dylan
+24672	4	Monkey Man	The Rolling Stones
+24676	2	Moonlight Drive	The Doors
+24679	5	More Than You'll Ever Know	Michael Ruff
+24735	2	Never Been Any Reason	Head East
+24746	2	Nightshift	Bruce Springsteen
+24764	3	No Questions Asked	Fleetwood Mac
+24767	3	No Surrender	Bruce Springsteen
+24774	3	Nobody's Fault but Mine	Led Zeppelin
+24791	2	Notorious	Duran Duran
+24801	4	Nunca digas	Los Solitarios
+24825	3	One	Three Dog Night
+24832	5	One Rainy Wish	Jimi Hendrix
+24875	1	Pagan Baby	Creedence Clearwater Revival
+24899	2	Peacekeeper	Fleetwood Mac
+24968	2	Queen of Memphis	Confederate Railroad
+25001	2	Release Me	Wilson Phillips
+25011	3	Ride The Wind	Poison
+25021	4	Road to Nowhere	Ozzy Osbourne
+25023	2	Rock And Roll Music	The Beatles
+25026	3	Rock 'N' Roll Is King	Electric Light Orchestra
+25028	5	Rockin' Into The Night	38 Special
+25044	1	Route 66	The Rolling Stones
+25050	3	Runaway	Traveling Wilburys
+25072	4	Same Old Song and Dance	Aerosmith
+25075	3	San Francisco	Foxygen
+25094	2	Say It Isn't So	The Outfield
+25099	6	School Day (Ring Ring Goes The Bell)	Chuck Berry
+25133	5	Sexy Sadie	The Beatles
+25164	5	Sierra	Boz Scaggs
+25193	5	Snowqueen Of Texas	The Mamas & The Papas
+25208	6	Solitaire	Carpenters
+25211	3	Some Guys Have All the Luck	Rod Stewart
+25220	7	Somewhere Out There	James Ingram, Linda Ronstadt
+25243	3	Squeeze Box	The Who
+25261	3	Straight On	Heart
+25272	6	Suddenly	Drugdealer, Weyes Blood
+25276	3	Sugar Magnolia	Grateful Dead
+25293	3	Suspicion	Elvis Presley
+25297	1	Swamp Music	Lynyrd Skynyrd
+25299	6	Sweet Freedom	Michael McDonald
+25301	1	Sweet Hitch-Hiker	Creedence Clearwater Revival
+25303	5	Sweet Little Mystery	Wet Wet Wet
+25318	3	Take Me To The Bottom	The Cadillac Three
+25320	7	Take My Heart (You Can Have It If You Want It)	Kool & The Gang
+25336	3	Tease Me Please Me	Scorpions
+25343	3	Tender Is the Night	Jackson Browne
+25369	4	The Changeling	The Doors
+25382	4	The Girl of My Best Friend	Elvis Presley
+25392	6	The Last Worthless Evening	Don Henley
+25429	5	The Wizard	Black Sabbath
+25439	4	Think For Yourself	The Beatles
+25455	2	Till It Shines	Bob Seger
+25479	7	Touch Me In The Morning	Diana Ross
+25484	3	Toulouse Street	The Doobie Brothers
+25493	5	Travelling Riverside Blues	Led Zeppelin
+25519	6	Typical Male	Tina Turner
+25533	5	Under the Graveyard	Ozzy Osbourne
+25598	2	Wakin on a Pretty Day	Kurt Vile
+25599	2	Walk Away	James Gang
+25637	9	What the World Needs Now (Is Love)	Dionne Warwick
+25640	4	What You Give	Tesla
+25651	4	When You Love Someone	Bryan Adams
+25659	4	Where Is the Love	Donny Hathaway, Roberta Flack
+25661	4	Wherever I Go	Mark Knopfler, Ruth Moody
+25675	3	Wild Flower	The Cult
+25676	2	Wild West End	Dire Straits
+25693	2	Women	Def Leppard
+25695	5	Work This Time	King Gizzard & The Lizard Wizard
+25719	7	You Ain't The Problem	Michael Kiwanuka
+25720	8	You And I	Crystal Gayle, Eddie Rabbitt
+25843	3	All I Wanna Do	The Beach Boys
+25868	2	Always See Your Face	Love
+25887	4	And You My Love	Chris Rea
+25900	4	Another Park, Another Sunday	The Doobie Brothers
+25931	3	Automatic	The Pointer Sisters
+25961	5	Balloon	Crumb
+25969	2	Battle of Evermore	Led Zeppelin
+25973	3	Be Good to Yourself	Journey
+25985	3	Been down so Long	The Doors
+25991	6	Being For The Benefit Of Mr. Kite!	The Beatles
+26010	5	Big Bang Baby	Stone Temple Pilots
+26027	1	Black Mountain Side	Led Zeppelin
+26028	3	Black Sabbath	Black Sabbath
+26033	3	Blankenship	DIIV
+26044	5	Blue Bayou	Roy Orbison
+26055	5	Bones	Crumb
+26104	7	By The Time I Get To Phoenix	Glen Campbell
+26114	3	Call On Me	Big Brother & The Holding Company, Janis Joplin
+26122	5	Can't Do A Thing	Chris Isaak
+26129	2	Candy Store Rock	Led Zeppelin
+26138	3	Castles in the Air	Don McLean
+26139	5	Cat People (Putting Out Fire)	David Bowie
+26161	2	Changes	Yes
+26182	3	Cinderella	Firefall
+26195	2	Cmon Everybody	Led Zeppelin
+26208	2	Come Again	Damn Yankees
+26218	1	Coming Up	Paul McCartney
+26242	7	Could've Been	Tiffany
+26252	2	Crime Of The Century	Supertramp
+26272	5	Dark Star	Crosby, Stills & Nash
+26301	8	Desire Be Desire Go	Tame Impala
+26302	1	Desolation Row	Bob Dylan
+26313	4	Dig A Pony	The Beatles
+26323	1	Dirty White Boy	Foreigner
+26337	3	Don't Cross the River	America, George Martin
+26344	2	Don't Pay The Ferryman	Chris de Burgh
+26345	4	Don't Pull Your Love Out	Hamilton, Joe Frank & Reynolds
+26346	10	Don't Rain On My Parade	Barbra Streisand
+26360	3	Down by the Seaside	Led Zeppelin
+26363	2	Downtown Train	Rod Stewart
+26378	2	Dyer Maker	Led Zeppelin
+26439	2	Even The Losers	Tom Petty and the Heartbreakers
+26445	7	Everyday	Phil Collins
+26478	6	Feeling That Way	Journey
+26542	6	Fun, Fun, Fun	The Beach Boys
+26566	2	Ghost Town	Cheap Trick
+26583	2	Gloria	The Doors
+26591	4	Gods Of War	Def Leppard
+26593	1	Going To California	Led Zeppelin
+26601	2	Good One Comin' on	Blackberry Smoke
+26606	3	Gotta Get Up	Harry Nilsson
+26633	3	Happy	The Rolling Stones
+26654	5	He's so Shy	The Pointer Sisters
+26656	3	Heading Out to the Highway	Judas Priest
+26661	4	Heartbreaker	Bee Gees
+26669	4	Hell Patrol	Judas Priest
+26670	6	Hello Hello	Elton John
+26676	1	Hero	Michael Kiwanuka
+26683	4	High on You	Survivor
+26694	6	Hold On	Santana
+26720	3	Hot Patootie - Bless My Soul	Meat Loaf
+26752	2	I Am Woman	Helen Reddy
+26760	4	I'd Like To Walk Around In Your Mind	Vashti Bunyan
+26771	2	I Heard It Through The Grapevine	Creedence Clearwater Revival
+26783	3	I'll Never Fall In Love Again	Elvis Presley
+26793	2	I'm Not the Devil	Cody Jinks
+26794	3	(I'm Not Your) Steppin' Stone	The Monkees
+26802	4	I Say a Little Prayer	Dionne Warwick
+26808	4	I Think I'm Going To Kill Myself	Elton John
+26816	5	I Wanna Be Her Man	Led Zeppelin
+26828	10	I Write the Songs	Barry Manilow
+26835	9	If I Keep My Heart Out of Sight	James Taylor
+26885	4	Isn't It Time	The Babys
+26886	2	It Ain't Easy	David Bowie
+26891	2	It's All Over Now, Baby Blue	Them, Van Morrison
+26923	10	JoJo	Boz Scaggs
+27034	6	Last Child	Aerosmith
+27047	4	Leader Of The Pack	The Shangri-Las
+27066	4	Let It Be Me	Tom Jones
+27072	2	Let's Have A Party	Wanda Jackson
+27075	5	Let The Sunshine In (Reprise)	The 5th Dimension
+27097	4	Listen To What The Man Said	Wings
+27138	2	Love Is The Seventh Wave	Sting
+27139	7	(Love Is) Thicker Than Water	Andy Gibb
+27150	3	Lovin' Every Minute of It	Loverboy
+27174	5	Make Believe	TOTO
+27202	4	Matrimony	Gilbert O'Sullivan
+27219	4	Meditate	EARTHGANG, JID
+27235	3	Metal Gods	Judas Priest
+27256	2	Misery	The Beatles
+27267	3	Monkberry Moon Delight	Linda McCartney, Paul McCartney
+27289	1	Move It On Over	George Thorogood & The Destroyers
+27307	4	My Boy	Elvis Presley
+27313	2	My Lady's On Fire	Ty Segall
+27346	2	New Moon on Monday	Duran Duran
+27387	4	Nothin' At All	Heart
+27405	4	Oh Darling	Supertramp
+27420	1	Once Upon a Time in the West	Dire Straits
+27432	5	Only in My Dreams	Debbie Gibson
+27433	5	Only over You	Fleetwood Mac
+27437	1	Opposites Attract	Paula Abdul
+27457	5	Paint Me Silver	Pond
+27479	6	Patient Number 9	Jeff Beck, Ozzy Osbourne
+27485	4	Penthouse Pauper	Creedence Clearwater Revival
+27530	3	Power of Love	Laura Branigan
+27551	3	Psychotic Reaction	Count Five
+27553	5	Pulling Mussels	Squeeze
+27592	4	Real American	Rick Derringer
+27614	4	Restless Heart	Peter Cetera
+27620	3	Ride Captain Ride	Blues Image
+27625	3	Right Behind You Baby	Ray Smith
+27626	4	Right Down the Line	Sam Evian
+27643	3	Rock Me	Great White
+27645	3	Roll On Down The Highway	Bachman-Turner Overdrive
+27646	2	Roll Over Beethoven	The Beatles
+27655	3	Rosalita (Come Out Tonight)	Bruce Springsteen
+27754	2	Shakedown	Bob Seger
+27780	6	Shuggie	Foxygen
+27785	3	Si Supieras	Manoella Torres
+27802	5	Since ive Been Loving You	Led Zeppelin
+27804	3	Sinister Purpose	Creedence Clearwater Revival
+27807	4	Sisters Are Doin' It for Themselves	Annie Lennox, Aretha Franklin, Dave Stewart
+27810	7	Skiptracing	Mild High Club
+27828	2	Snowbird	Anne Murray
+27861	5	Song For Guy	Elton John
+27869	3	South City Midnight Lady	The Doobie Brothers
+27875	4	Spinning Wheel	Blood, Sweat & Tears
+27890	1	Steamy Windows	Tina Turner
+27901	3	Strange Ways	MF DOOM, Madlib, Madvillain
+27928	3	Sweet Dreams (Are Made Of This)	Annie Lennox, Dave Stewart, Eurythmics
+27932	3	Sweet Soul Sister	The Cult
+27950	4	Take It Easy On Me	Little River Band
+27987	2	Thank You	Led Zeppelin
+28003	2	The Bird Hunters	Turnpike Troubadours
+28006	4	The Boy In the Bubble	Paul Simon
+28016	4	The End Of The World	Carpenters
+28018	8	The Fez	Steely Dan
+28025	6	The Heart Of Rock And Roll	Huey Lewis & The News
+28027	5	The House Is Rockin'	Stevie Ray Vaughan
+28038	2	The Night Owls	Little River Band
+28039	3	The Obvious Child	Paul Simon
+28050	2	The Promised Land	Bruce Springsteen
+28065	4	The Trawlerman's Song	Mark Knopfler
+28077	4	They Dance Alone (Gueca Solo)	Sting
+28081	2	Things Have Changed	Bob Dylan
+28085	3	Think I'm In Love Again	Gloria Estefan, Paul Anka
+28093	5	This Is Where I Belong	Bryan Adams
+28126	1	Tombstone Shadow	Creedence Clearwater Revival
+28153	2	Try and Love Again	Eagles
+28166	3	Tutti Frutti	Elvis Presley
+28188	4	Uncle Tom's Cabin	Warrant
+28193	2	Unglued	Stone Temple Pilots
+28237	3	Waiting for the Thunder	Blackberry Smoke
+28260	3	Wasted on the Way	Crosby, Stills & Nash
+28298	4	What's New Pussycat?	Tom Jones
+28306	2	When The Levee Breaks	Led Zeppelin
+28308	4	When You Close Your Eyes	Night Ranger
+28309	3	When You Know	Scorpions
+28311	8	Whenever I Call You "Friend"	Kenny Loggins, Stevie Nicks
+28312	6	Whenever You Need Somebody	Rick Astley
+28329	1	Whole Lotta Love Ver exclusiva	Led Zeppelin
+28336	3	Why I Sing The Blues	B.B. King
+28345	3	Wild Is the Wind	David Bowie
+28351	4	Will You Love Me Tomorrow?	Carole King
+28355	3	Winning	Santana
+28368	4	(Won't Be) Coming Home	Robert Cray, The Robert Cray Band
+28381	4	Wot's...Uh the Deal	Pink Floyd
+28384	2	Wrecked	Turnpike Troubadours
+28389	8	Xanadu	Electric Light Orchestra, Olivia Newton-John
+28410	5	You Better You Bet	The Who
+28413	3	You Keep Me Hangin' On	Vanilla Fudge
+28420	6	You're In Love	Wilson Phillips
+28424	5	You Showed Me	The Turtles
+28428	3	Young Turks	Rod Stewart
+28431	2	Your Time Is Gonna Come	Led Zeppelin
+28447	4	Zoom	Commodores
+28461	3	4 + 20	Crosby, Stills, Nash & Young
+28480	5	Abacab	Genesis
+28502	5	Agujetas de Color de Rosa (Pink Shoe Laces)	Los Hooligans
+28582	4	And the Cradle Will Rock...	Van Halen
+28587	6	Angel Eyes (Home And Away)	Wet Wet Wet
+28649	4	Back on My Feet Again	The Babys
+28671	6	Be Careful With a Fool	Johnny Winter
+28672	3	Be Good Johnny	Men At Work
+28683	2	Bed of Nails	Alice Cooper
+28685	3	Before The Devil Knows We're Dead	Turnpike Troubadours
+28734	5	Black Balloons Reprise	Denzel Curry, Flying Lotus
+28738	3	Black Magic Woman	Fleetwood Mac
+28757	5	Blue Jay Way	The Beatles
+28758	2	Blue Jean	David Bowie
+28759	4	Blue Morning, Blue Day	Foreigner
+28794	4	Bring It On Down	Oasis
+28818	4	Burning Down The House	The Cardigans, Tom Jones
+28826	4	Bye Bye Love	The Cars
+28846	4	Can't Stop Lovin' You	Van Halen
+28864	5	Celebration Day	Led Zeppelin
+28902	2	Climax	Djo
+28922	2	Commotion	Creedence Clearwater Revival
+28929	5	Compared to What	Roberta Flack
+28936	2	Coney Island Baby	Lou Reed
+28947	5	Copperline	James Taylor
+28981	3	Custard Pie	Led Zeppelin
+28994	2	Darling	Real Estate
+29081	5	Dizzy	Tommy Roe
+29093	4	Don't Expect Me to Be Your Friend	Lobo
+29102	3	Don't Let Him Go	REO Speedwagon
+29105	2	Don't Make Me Wait	Shaggy, Sting
+29109	7	Don't Talk to Strangers	Rick Springfield
+29125	1	Double Trouble	Lynyrd Skynyrd
+29131	5	Dream Police	Cheap Trick
+29160	3	Easy Livin'	Uriah Heep
+29167	4	Eight Miles High	The Byrds
+29251	4	Every Breath You Take	Sting
+29282	5	Fashion	David Bowie
+29285	6	Father and Daughter	Paul Simon
+29301	3	Find Your Way Back	Jefferson Starship
+29307	3	First Of May	Bee Gees
+29309	8	Firth of Fifth	Genesis
+29321	3	Flying	The Beatles
+29342	6	From Me To You	The Beatles
+29408	5	Goodnight Saigon	Billy Joel
+29436	4	Hammer To Fall	Queen
+29442	3	Hang on to Yourself	David Bowie
+29448	5	Happy Man	Chicago
+29451	1	Hard Times	Baby Huey
+29459	5	Hay cosas inolvidables	Los Solitarios
+29479	6	Hello Again	Neil Diamond
+29549	5	Hush	Deep Purple
+29551	6	Hymn For A Droid	Psychedelic Porn Crumpets
+29553	2	Hypnotised	Simple Minds
+29560	5	I Can See For Miles	The Who
+29565	5	I Don't Know	Ozzy Osbourne
+29567	2	I Don't Like To Sleep Alone	Odia Coates, Paul Anka
+29573	7	I Gotta Try	Michael McDonald
+29584	5	I Know What I Like (In Your Wardrobe)	Genesis
+29597	3	I'm Always Chasing Rainbows	Alice Cooper
+29616	2	I Need A Lover	John Mellencamp
+29650	1	If I Were a Carpenter	Robert Plant
+29652	3	If Looks Could Kill	Heart
+29687	3	In the Light	Led Zeppelin
+29723	2	It's Good To Be King	Tom Petty
+29724	4	It's in the Way That You Use It	Eric Clapton
+29726	4	It's My House	Diana Ross
+29737	3	Jackie Wilson Said (I'm in Heaven When You Smile)	Van Morrison
+29775	3	Just Another Honky	Faces
+29800	2	Keep Your Head Up	Djo
+29818	5	Kings	Steely Dan
+29827	5	Kooks	David Bowie
+29914	1	Let The Rain Come Down	Brent Cobb
+29917	4	Let There Be Love	Oasis
+29929	3	Life Goes On	Poison
+29935	3	Lil' Devil	The Cult
+29940	3	Little More Money	Whiskey Myers
+29947	10	Living Inside Myself	Gino Vannelli
+29962	2	Lonely Ol' Night	John Mellencamp
+29964	4	Long Distance Love	Little Feat
+29984	4	Love Is a Stranger	Annie Lennox, Dave Stewart, Eurythmics
+29992	2	Love Stinks	The J. Geils Band
+29993	6	Love To Love You Baby	Donna Summer
+29997	2	Love Will Find a Way	Yes
+30000	4	Love You To	The Beatles
+30016	4	Macho Man	Village People
+30017	2	Mad About You	Belinda Carlisle
+30024	5	Magenta Mountain	King Gizzard & The Lizard Wizard
+30036	4	Mama Kin	Aerosmith
+30058	2	Maybe I Maybe You	Scorpions
+30096	5	Midnight Blue	Electric Light Orchestra
+30101	2	Miles From Nowhere	Yusuf / Cat Stevens
+30134	6	Mr. Blue	The Fleetwoods
+30137	2	Mull Of Kintyre	Wings
+30140	4	Must Be a Dream	Tempesst
+30149	4	My Wave	Soundgarden
+30239	3	Nothing's News	Clint Black
+30275	2	On The Road Again	Canned Heat
+30292	3	Only You (And You Alone)	The Platters
+30307	3	Outside the Wall	Pink Floyd
+30397	2	Promised You A Miracle	Simple Minds
+30411	1	Pushing Up Daisies (Love Alive)	Brothers Osborne
+30475	5	Right Next Door (Because Of Me)	Robert Cray
+30483	3	Rock And Roll Music	Chuck Berry
+30498	3	Runaway	Jefferson Starship
+30499	5	Runner	Djo
+30512	4	Sad Lisa	Yusuf / Cat Stevens
+30513	6	Sad Songs (Say So Much)	Elton John
+30579	3	Shake It Up	The Cars
+30615	2	Silent Running	Mike + The Mechanics
+30629	7	Skin It Back	Little Feat
+30643	6	Smiling Faces Sometimes	The Undisputed Truth
+30648	4	Snowblind	Black Sabbath
+30654	4	Solitude	Black Sabbath
+30665	5	Something About You	Boston
+30669	3	Sometimes She Cries	Warrant
+30670	3	Sometimes When We Touch	Rod Stewart
+30689	3	Spanish Castle Magic	Jimi Hendrix
+30695	6	Spirits (Having Flown)	Bee Gees
+30724	2	Stone Cold	Rainbow
+30733	5	Stranger In Town	TOTO
+30739	4	Stuck Inside of Mobile with the Memphis Blues Again	Bob Dylan
+30742	3	Summer	Skinshape
+30749	5	Superunknown	Soundgarden
+30754	5	Sweet Dreams	Air Supply
+30771	4	Take It as It Comes	The Doors
+30803	6	Tears on My Pillow	Little Anthony & The Imperials
+30848	2	The Entertainer	Billy Joel
+30851	4	The Fletcher Memorial Home	Pink Floyd
+30861	2	The Joker	Steve Miller Band
+30870	5	The Night	Frankie Valli & The Four Seasons
+30875	2	The Only Thing That Looks Good On Me Is You	Bryan Adams
+30892	2	The Stranger	Billy Joel
+30915	4	There'll Be Sad Songs (To Make You Cry)	Billy Ocean
+30937	7	Those Good Old Dreams	Carpenters
+30950	3	Times Of Your Life	Paul Anka
+30988	2	Trashin' The Camp	Cast - Tarzan, Heike Makatsch, Phil Collins
+31016	4	Tuesday Afternoon (Forever Afternoon)	The Moody Blues
+31022	3	Twentieth Century Fox	The Doors
+31027	5	Two Dollars in the Jukebox	Eddie Rabbitt
+31029	6	Two Trains	Little Feat
+31058	4	Union of the Snake	Duran Duran
+31076	3	Venus in Blue Jeans	Jimmy Clanton
+31129	3	Weed, Whiskey And Willie	Brothers Osborne
+31147	4	When I Need You	Rod Stewart
+31152	4	When Tomorrow Comes	Annie Lennox, Dave Stewart, Eurythmics
+31164	4	While My Guitar Gently Weeps	Dhani Harrison, Jeff Lynne, Prince
+31180	3	Why Do I Love You So	Johnny Tillotson
+31192	6	Windowpane	Mild High Club
+31197	5	Wish You Were Here	Cody Jinks
+31198	2	Wishing Well	Free
+31224	2	Yer Blues	The Beatles
+31227	4	Yesterday, When I Was Young	Glen Campbell
+31241	7	You Belong to Me	Carly Simon
+31251	1	You're All I've Got Tonight	The Cars
+31256	5	You've Made Me So Very Happy	Blood, Sweat & Tears
+31263	5	Your Love Is Driving Me Crazy	Sammy Hagar
+31264	2	Your Mama Don't Dance	Poison
+31316	5	A Day In The Life	The Beatles
+31330	2	A Picture of You	The Beatles
+31350	1	Act Naturally	The Beatles
+31373	4	Aint She Sweet	The Beatles
+31387	5	All Guns Blazing	Judas Priest
+31388	2	All I Can Do Is Write About It	Lynyrd Skynyrd
+31391	3	All ive Got To Do	The Beatles
+31397	2	All Things Must Pass	The Beatles
+31398	1	All Together Now	The Beatles
+31401	1	All You Need Is Love	The Beatles
+31434	4	And I Love Her	The Beatles
+31435	3	And Your Bird Can Sing	The Beatles
+31437	2	Ando Meio Desligado	Os Mutantes
+31440	1	Angel	Fleetwood Mac
+31450	3	Anna	The Beatles
+31451	5	Another Girl	The Beatles
+31453	3	Another Rainy Night (Without You)	Queensrÿche
+31461	5	Any Time At All	The Beatles
+31463	3	Anyhow	Tedeschi Trucks Band
+31464	9	Anyone Can See	Irene Cara
+31465	3	Anytime	Journey
+31487	4	Ask me Why	The Beatles
+31503	1	Baby	Os Mutantes
+31508	2	Baby Its You	The Beatles
+31510	3	Baby Youre a Rich Man	The Beatles
+31512	2	Babys In Black	The Beatles
+31513	3	Back In The Ussr	The Beatles
+31528	3	Bad To me	The Beatles
+31563	5	Because	The Beatles
+31590	5	Bésame Mucho	The Beatles
+31597	1	Better Be Good to Me	Tina Turner
+31635	1	Blue Suede Shoes	The Beatles
+31637	1	Bob Dylan's Blues	Bob Dylan
+31639	2	Bobby Jean	Bruce Springsteen
+31650	2	Bookends Theme - Reprise	Simon & Garfunkel
+31651	2	Bootleg	Creedence Clearwater Revival
+31662	2	Boys	The Beatles
+31670	3	Breaking Down The Door	Buika, Santana
+31678	1	Brother Love's Travelling Salvation Show	Neil Diamond
+31723	3	Can't Turn Back the Years	Phil Collins
+31729	2	Can You Run	The Steeldrivers
+31741	3	Cant Buy me Love	The Beatles
+31772	2	Cerezo Rosa	Los Tecolines
+31785	6	Cherish	The Association
+31790	2	Christmas Time Is Here Again	The Beatles
+31809	2	Clarabella	The Beatles
+31814	3	Cloud Nine	George Harrison
+31845	3	Comin' Under Fire	Def Leppard
+31874	5	Corazón Contento	Palito Ortega
+31880	3	Count on Me	Jefferson Starship
+31891	2	Creeque Alley	The Mamas & The Papas
+31898	2	Crumblin' Down	John Mellencamp
+31901	5	Cry Baby Cry	The Beatles
+31904	4	Crying Waiting Hoping	The Beatles
+31932	3	Dancing Days	Led Zeppelin
+31965	2	Dear Prudence	The Beatles
+31988	2	Devil In Her Heart	The Beatles
+31991	3	Devil Woman	Cliff Richard
+32007	3	Dire Wolf	Grateful Dead
+32008	2	Dirty Blvd.	Lou Reed
+32014	1	Dizzy Miss Lizzy	The Beatles
+32022	5	Doctor Robert	The Beatles
+32034	4	Don't Worry Baby	The Beach Boys
+32038	3	Dont Bother me	The Beatles
+32039	5	Dont Ever Change	The Beatles
+32040	3	Dont Let me Down	The Beatles
+32041	2	Dont Pass me By	The Beatles
+32049	3	Dr Robert	The Beatles
+32076	1	Early Morning Shakes	Whiskey Myers
+32079	2	Easy Does It	Supertramp
+32137	3	Every Little Thing	The Beatles
+32146	1	Everybodys Got Something To Hide Except me and My Monkey	The Beatles
+32147	1	Everybodys Trying To Be My Baby	The Beatles
+32173	2	Falling In Love Again	The Beatles
+32174	6	Falling In Love (Is Hard On The Knees)	Aerosmith
+32189	3	Fat Old Sun	Pink Floyd
+32196	5	Feel Your Love Tonight	Van Halen
+32231	3	Fool On The Hill	The Beatles
+32233	4	Fooling Yourself (The Angry Young Man)	Styx
+32236	5	For no One 	The Beatles
+32239	2	For You Blue	The Beatles
+32242	3	Forever Man	Eric Clapton
+32255	3	Found God in a Tomato	Psychedelic Porn Crumpets
+32273	3	Full Circle	Aerosmith
+32275	4	Funeral For A Friend / Love Lies Bleeding	Elton John
+32286	5	Georgia	Boz Scaggs
+32290	2	Get Back	The Beatles
+32291	2	Get Over It	Eagles
+32295	3	Getting Better	The Beatles
+32304	4	Girl	The Beatles
+32306	6	Girl on the Moon	Foreigner
+32312	4	Glass Onion	The Beatles
+32325	3	Golden Slumbers	The Beatles
+32326	7	Golden Slumbers Carry That Weight The End	The Beatles
+32329	3	Good Day Sunshine	The Beatles
+32332	4	Good Morning Good Morning	The Beatles
+32334	3	Good Night	The Beatles
+32336	5	Goodbye	The Beatles
+32374	4	Happy Just To Dance With You	The Beatles
+32376	1	Happy rishikesh Song	The Beatles
+32405	4	Heaven Can Wait	Meat Loaf
+32406	7	Heaven Knows	Brooklyn Dreams, Donna Summer
+32421	3	Hello Goodbye	The Beatles
+32422	2	Hello Little Girl	The Beatles
+32430	5	Here There and Everywhere	The Beatles
+32432	4	Heroes And Villains	The Beach Boys
+32434	5	Hey Bulldog	The Beatles
+32436	2	Hey Now!	Oasis
+32437	5	Hey Stoopid	Alice Cooper
+32455	4	Hold me Tight	The Beatles
+32460	2	Holding Out for a Hero	Bonnie Tyler
+32471	1	Honey Dont	The Beatles
+32473	5	Honey Pie	The Beatles
+32497	6	Hurts to Be In Love - Rerecorded	Gino Vannelli
+32500	4	I Am The Walrus	The Beatles
+32501	7	I Am What I Am	Gloria Gaynor
+32502	4	I Call Your Name	The Beatles
+32506	6	I Can't Say Goodbye To You	Helen Reddy
+32515	2	I Dont Want To See You Again	The Beatles
+32516	1	I Dont Want To Spoil The Party	The Beatles
+32517	3	I Feel Fine	The Beatles
+32526	2	I Know What I Know	General M.D.Shirinda, Paul Simon, The Gaza Sisters
+32534	1	I Lost My Little Girl	The Beatles
+32540	4	I Love You, I Honestly Love You	Olivia Newton-John
+32557	4	I Missed Again	Phil Collins
+32565	1	I Should Have Known Better	The Beatles
+32575	3	I Wanna Be Your Man	The Beatles
+32577	2	I Wanna Go Back	Eddie Money
+32580	4	I Want To Tell You	The Beatles
+32582	6	I Want You Shes So Heavy	The Beatles
+32598	2	If	Pink Floyd
+32605	1	If This Is Goodbye	Emmylou Harris, Mark Knopfler
+32607	3	If You See Her, Say Hello	Bob Dylan
+32610	3	If youve Got Trouble	The Beatles
+32616	3	Ill Be Back	The Beatles
+32617	2	Ill Be On My Way	The Beatles
+32618	3	Ill Cry Instead	The Beatles
+32619	3	Ill Follow The Sun	The Beatles
+32620	5	Ill Get You	The Beatles
+32622	2	Im a Loser	The Beatles
+32623	1	Im Down	The Beatles
+32624	2	Im Gonna Sit Right Down and Cry Over You	The Beatles
+32625	4	Im Happy Just To Dance With You	The Beatles
+32626	4	Im In Love	The Beatles
+32627	2	Im Looking Through You	The Beatles
+32628	6	Im Only Sleeping	The Beatles
+32629	4	Im So Tired	The Beatles
+32640	2	In Spite of All The Danger	The Beatles
+32644	1	In the Mood	Robert Plant
+32673	2	Isn't It Midnight	Fleetwood Mac
+32681	3	It's Just A Thought	Creedence Clearwater Revival
+32682	3	It's My Life	The Animals
+32684	3	It's so Easy	Linda Ronstadt
+32690	4	It Wont Be Long	The Beatles
+32693	6	Its A Miracle	Culture Club
+32694	2	Its All Too Much	The Beatles
+32695	4	Its For You	The Beatles
+32696	2	Its Only Love	The Beatles
+32697	2	Ive Just Seen a Face	The Beatles
+32707	1	Jambalaya (On The Bayou)	Carpenters
+32718	2	Jersey Girl	Bruce Springsteen
+32735	5	Jungleland	Bruce Springsteen
+32749	1	Kansas City	The Beatles
+32756	3	Keeping the Faith	Billy Joel
+32773	1	Killing the Blues	Alison Krauss, Robert Plant
+32844	3	Learn To Be Still	Eagles
+32855	6	Let It Be Me	The Everly Brothers
+32856	5	Let It Rain	Eric Clapton
+32886	3	Little Child	The Beatles
+32887	3	Little Dreamer	Van Halen
+32889	5	Little Girl Blue	Janis Joplin

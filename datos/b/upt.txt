@@ -1,52 +1,55 @@
 351	5	Uptown Girl	Billy Joel
-5392	5	Uptown Girl	Westlife
-7892	3	Uptown Folks	DOPE LEMON
-7893	1	Uptown Top Ranking	Althea And Donna
-50036	5	Uptight	Green Day
-54387	3	Uptight Downtown	La Roux
-56711	1	It's Quiet Uptown	Kelly Clarkson
-80024	6	Uptown Girl	Me First and the Gimme Gimmes
-85791	4	Uptown Girl	The Beths
-92054	4	Uptown	Roy Orbison
-105396	6	Uptight	Imagine Dragons
-107545	2	Downtown Came Uptown	David Wilcox
-112515	3	Uptown Lady	Jakubi
-164065	3	I Will Wait	Jason Upton
-191932	4	No Sacrifice	Jason Upton
-203626	5	Uptown Girl	The Moon Loungers
-212555	2	Uptown Downtown (Misery's All The Same)	Mark Chesnutt
-212937	2	Whisper	Jason Upton
-221245	2	Uptight	Hooverphonic
-227365	2	Only from You	Jason Upton
-229848	5	Uptown Streets	MxPx
-231982	3	Come Up Here	Jason Upton
-246811	3	Uptown	Canyon City
-246812	2	Uptown Number 7	Brian Setzer, Dion
-247668	1	A God Who Sees (Me & Lucy)	Jason Upton
-249733	2	Father, Son, Spirit	Jason Upton
-250035	4	Girl from Uptown	Michael Schenker Group
-251035	3	In the Silence	Jason Upton
-252184	5	Mississippi Half-Step Uptown Toodeloo	Grateful Dead
-255284	3	Watching Over Me	Jason Upton
-263311	5	Uptown	Little Eva
-266190	4	Freedom Reigns	Jason Upton
-267505	4	Jesus, You're Beautiful	Jason Upton
-269840	3	Seek First	Jason Upton
-289911	3	Home to Me	Jason Upton
-293353	3	Teach Me How to Pray	Jason Upton
-294120	2	Uptight Basil	Pete Dello and Friends
-295460	8	Billy Joel Medley: Uptown Girl / Piano Man / She’s Always a Woman / Vienna / New York State of Mind	Anthem Lights
-295666	2	Campfires and Masquerades	Jason Upton
-300720	2	The Farmer and the Field	Jason Upton
-303654	2	Every Table Is an Altar	Jason Upton
-305935	3	My Uptight Life	Teenage Fanclub
-323147	2	Grow	Jason Upton
-340923	5	River	JC Brooks & The Uptown Sound
-342579	3	Uptown Ruler	James Reyne
-345976	2	Healing	Jason Upton
-346285	1	I Built My House Upon a Stone	Jason Upton
-351024	1	Wild and Free	Jason Upton
-353033	4	Dying Star	Jason Upton
-366458	4	Uptight	Farebrother
-366459	2	Uptown and Down	Melanie
-371853	2	Mighty River	Jason Upton
+3168	2	Uptown Funk	Bruno Mars
+5752	5	Uptown Girl	Westlife
+8445	3	Uptown Folks	DOPE LEMON
+8446	1	Uptown Top Ranking	Althea And Donna
+53221	5	Uptight	Green Day
+57636	3	Uptight Downtown	La Roux
+60096	1	It's Quiet Uptown	Kelly Clarkson
+86513	6	Uptown Girl	Me First and the Gimme Gimmes
+92472	4	Uptown Girl	The Beths
+99315	4	Uptight Everythings Alright	Stevie Wonder
+99316	4	Uptown	Roy Orbison
+113663	6	Uptight	Imagine Dragons
+115927	2	Downtown Came Uptown	David Wilcox
+120984	3	Uptown Lady	Jakubi
+136858	3	Uptown	Prince
+175064	3	I Will Wait	Jason Upton
+203695	4	No Sacrifice	Jason Upton
+215525	5	Uptown Girl	The Moon Loungers
+224662	2	Uptown Downtown (Misery's All The Same)	Mark Chesnutt
+225053	2	Whisper	Jason Upton
+233402	2	Uptight	Hooverphonic
+239577	2	Only from You	Jason Upton
+242076	5	Uptown Streets	MxPx
+244285	3	Come Up Here	Jason Upton
+259432	3	Uptown	Canyon City
+259433	2	Uptown Number 7	Brian Setzer, Dion
+260291	1	A God Who Sees (Me & Lucy)	Jason Upton
+262409	2	Father, Son, Spirit	Jason Upton
+262717	4	Girl from Uptown	Michael Schenker Group
+263722	3	In the Silence	Jason Upton
+264916	5	Mississippi Half-Step Uptown Toodeloo	Grateful Dead
+268058	3	Watching Over Me	Jason Upton
+276093	5	Uptown	Little Eva
+278972	4	Freedom Reigns	Jason Upton
+280287	4	Jesus, You're Beautiful	Jason Upton
+282622	3	Seek First	Jason Upton
+302749	3	Home to Me	Jason Upton
+306270	3	Teach Me How to Pray	Jason Upton
+307046	2	Uptight Basil	Pete Dello and Friends
+308391	8	Billy Joel Medley: Uptown Girl / Piano Man / She’s Always a Woman / Vienna / New York State of Mind	Anthem Lights
+308597	2	Campfires and Masquerades	Jason Upton
+313651	2	The Farmer and the Field	Jason Upton
+316585	2	Every Table Is an Altar	Jason Upton
+318866	3	My Uptight Life	Teenage Fanclub
+336078	2	Grow	Jason Upton
+353854	5	River	JC Brooks & The Uptown Sound
+355510	3	Uptown Ruler	James Reyne
+358907	2	Healing	Jason Upton
+359216	1	I Built My House Upon a Stone	Jason Upton
+363955	1	Wild and Free	Jason Upton
+365964	4	Dying Star	Jason Upton
+379389	4	Uptight	Farebrother
+379390	2	Uptown and Down	Melanie
+384784	2	Mighty River	Jason Upton

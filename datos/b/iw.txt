@@ -1,75 +1,75 @@
-15271	4	Nang Iwan	This Band
-32586	2	Belum Ada Judul	Iwan Fals
-34947	1	Terminal	Franky Sahilatua, Iwan Fals
-47355	3	Fantasia Musim Cinta	Iwan
-60247	3	Cup of Coffee	IWL
-62064	2	Memori Daun Pisang	Amelina, Iwan
-67967	4	Sebelum Kau Bosan	Iwan Fals
-74741	1	Yma O Hyd	Ar Log, Dafydd Iwan
-77473	1	Kota	Iwan Fals
-78706	2	Putra Nusantara	Iwa Kusuma, Shaggydog
-85231	3	Tak Seimbang	Geisha, Iwan Fals
-86370	3	Abadi	D’MASIV, Geisha, Iwan Fals
-88444	5	Hindi Ko Kayang Iwan Ka	Sheryn Regis
-90817	3	Satu - Satunya	D’MASIV, Iwan Fals
-97346	2	Sedang Sedang Saja	Iwan
-108068	2	Generasi Frustasi	Iwan Fals
-127998	1	Yakinlah	Elly Sunarya, Iwan Fals
-129423	1	Coretan di Dinding	Iwan Fals
-140020	3	Lancar	Iwan Fals
-147976	2	Iwuru Thalaa	Milton Mallawarachchi
-157125	4	Menabur	Bethel Worship, Iwan Ang
-160020	2	Tutira Mai Nga Iwi	Ojasvin & Waimaania, The Groove Brothers
-160249	3	Walang Iwanan	6cyclemind
-174593	2	Para Penerka	Iwan Fals, Noah
-182862	2	Nelayan	Iwan Fals
-194307	2	Theme of Blood Blockade Battlefront	Taisei Iwasaki
-206603	2	Esgair Llyn	Dafydd Iwan
-208381	1	Kereta Tua	Iwan Fals
-209594	2	Negeri Kaya	Iwan Fals
-213906	3	Bangsat	Iwan Fals
-217390	3	Lagu Cinta	Iwan Fals
-218069	2	Mereka Ada Di Jalan	Iwan Fals
-221345	4	Wag Mo Akong Iwan	Mayonnaise
-223145	4	Changing Times	Iwan Rheon
-225810	3	Katanya	Iwan Fals, Lea Simanjuntak
-231750	2	Carlo	Dafydd Iwan
-232359	3	Dinard	Iwan Rheon
-234550	3	Kuda Coklatku	Iwan Fals
-242591	5	Ikrar	Iwan Fals
-254813	3	Tikus - Tikus Kantor	Iwan Fals
-255100	3	Untukmu Terkasih	Iwan Fals
-256547	2	Besar dan Kecil	Iwan Fals
-257476	3	Diaries	Iwan Rheon
-259627	3	Ku Menanti Seorang Kekasih	Iwan Fals
-261803	3	Serdadu	Iwan Fals
-268236	3	Magic Seeds	Iwan Rheon
-272172	3	Aku Antarkan	Iwan Fals
-276938	3	Pesawat Tempurku	Iwan Fals
-279104	9	Walang Iwanan	Jason Dy
-281560	3	Falling	Iwan Rheon
-288500	2	Courthouse	Iwan Rheon
-290477	5	Iwasadoledadstoyboy	The Style Council
-292429	4	Rhodd	Iwan Rheon
-295739	3	Celoteh Camar Tolol dan Cemar	Iwan Fals
-297828	4	Iwagayway	Jesus One Generation
-300293	5	Sore Tugu Pancoran	Iwan Fals
-301807	2	You Are in Me	Iwan Rheon
-302937	2	Christmas Morning	Iwan Rheon
-304713	1	Ibu	Iwan Fals
-310803	3	Happy Again	Iwan Rheon
-313470	3	Simple Song	Iwan Rheon
-314463	4	Ujung Aspal Pondok Gede	Iwan Fals
-316966	1	Guru Oemar Bakrie	Iwan Fals
-321724	3	Buku Ini Aku Pinjam	Iwan Fals
-328065	1	Ai Am Fod Haul Yn Machlud	Dafydd Iwan
-331078	1	Iwiwal	Loudon Wainwright III
-331978	3	Merdeka	Iwan Fals
-333258	4	Sarjana Muda	Iwan Fals
-341673	3	Sugali	Iwan Fals
-343905	2	Barang Antik	Iwan Fals
-351154	3	Yang Tersendiri	Iwan Fals
-355781	3	Nak...	Iwan Fals
-363350	2	Maaf Cintaku	Iwan Fals
-366219	3	Tolong Dengar Tuhan	Iwan Fals
-370852	2	Jangan Bicara	Iwan Fals
+16180	4	Nang Iwan	This Band
+34745	2	Belum Ada Judul	Iwan Fals
+37111	1	Terminal	Franky Sahilatua, Iwan Fals
+50452	3	Fantasia Musim Cinta	Iwan
+63848	3	Cup of Coffee	IWL
+65734	2	Memori Daun Pisang	Amelina, Iwan
+72494	4	Sebelum Kau Bosan	Iwan Fals
+80118	1	Yma O Hyd	Ar Log, Dafydd Iwan
+83396	1	Kota	Iwan Fals
+85005	2	Putra Nusantara	Iwa Kusuma, Shaggydog
+91897	3	Tak Seimbang	Geisha, Iwan Fals
+93071	3	Abadi	D’MASIV, Geisha, Iwan Fals
+95382	5	Hindi Ko Kayang Iwan Ka	Sheryn Regis
+97978	3	Satu - Satunya	D’MASIV, Iwan Fals
+104722	2	Sedang Sedang Saja	Iwan
+116461	2	Generasi Frustasi	Iwan Fals
+137408	1	Yakinlah	Elly Sunarya, Iwan Fals
+138912	1	Coretan di Dinding	Iwan Fals
+149883	3	Lancar	Iwan Fals
+158225	2	Iwuru Thalaa	Milton Mallawarachchi
+167933	4	Menabur	Bethel Worship, Iwan Ang
+170934	2	Tutira Mai Nga Iwi	Ojasvin & Waimaania, The Groove Brothers
+171175	3	Walang Iwanan	6cyclemind
+185796	2	Para Penerka	Iwan Fals, Noah
+194308	2	Nelayan	Iwan Fals
+206113	2	Theme of Blood Blockade Battlefront	Taisei Iwasaki
+218579	2	Esgair Llyn	Dafydd Iwan
+220382	1	Kereta Tua	Iwan Fals
+221631	2	Negeri Kaya	Iwan Fals
+226031	3	Bangsat	Iwan Fals
+229534	3	Lagu Cinta	Iwan Fals
+230214	2	Mereka Ada Di Jalan	Iwan Fals
+233505	4	Wag Mo Akong Iwan	Mayonnaise
+235324	4	Changing Times	Iwan Rheon
+238014	3	Katanya	Iwan Fals, Lea Simanjuntak
+244039	2	Carlo	Dafydd Iwan
+244693	3	Dinard	Iwan Rheon
+246945	3	Kuda Coklatku	Iwan Fals
+255199	5	Ikrar	Iwan Fals
+267573	3	Tikus - Tikus Kantor	Iwan Fals
+267869	3	Untukmu Terkasih	Iwan Fals
+269324	2	Besar dan Kecil	Iwan Fals
+270253	3	Diaries	Iwan Rheon
+272406	3	Ku Menanti Seorang Kekasih	Iwan Fals
+274583	3	Serdadu	Iwan Fals
+281018	3	Magic Seeds	Iwan Rheon
+284954	3	Aku Antarkan	Iwan Fals
+289720	3	Pesawat Tempurku	Iwan Fals
+291886	9	Walang Iwanan	Jason Dy
+294342	3	Falling	Iwan Rheon
+301310	2	Courthouse	Iwan Rheon
+303320	5	Iwasadoledadstoyboy	The Style Council
+305331	4	Rhodd	Iwan Rheon
+308670	3	Celoteh Camar Tolol dan Cemar	Iwan Fals
+310759	4	Iwagayway	Jesus One Generation
+313224	5	Sore Tugu Pancoran	Iwan Fals
+314738	2	You Are in Me	Iwan Rheon
+315868	2	Christmas Morning	Iwan Rheon
+317644	1	Ibu	Iwan Fals
+323734	3	Happy Again	Iwan Rheon
+326401	3	Simple Song	Iwan Rheon
+327394	4	Ujung Aspal Pondok Gede	Iwan Fals
+329897	1	Guru Oemar Bakrie	Iwan Fals
+334655	3	Buku Ini Aku Pinjam	Iwan Fals
+340996	1	Ai Am Fod Haul Yn Machlud	Dafydd Iwan
+344009	1	Iwiwal	Loudon Wainwright III
+344909	3	Merdeka	Iwan Fals
+346189	4	Sarjana Muda	Iwan Fals
+354604	3	Sugali	Iwan Fals
+356836	2	Barang Antik	Iwan Fals
+364085	3	Yang Tersendiri	Iwan Fals
+368712	3	Nak...	Iwan Fals
+376281	2	Maaf Cintaku	Iwan Fals
+379150	3	Tolong Dengar Tuhan	Iwan Fals
+383783	2	Jangan Bicara	Iwan Fals

@@ -1,288 +1,407 @@
 278	2	Livin' On A Prayer	Bon Jovi
 356	3	Wanted Dead Or Alive	Bon Jovi
 1004	2	Bed Of Roses	Bon Jovi
-2678	2	Bad Medicine	Bon Jovi
-5865	2	Mi Fido Di Te	Jovanotti
-6916	4	This Ain't A Love Song	Bon Jovi
-8669	7	Ragazza Magica	Jovanotti
-9089	4	Bella	Jovanotti
-9512	3	Keep The Faith	Bon Jovi
-10358	3	Como Yo Nadie Te Ha Amado	Bon Jovi
-10679	5	Jovem	Julio Secchin
-10839	2	Misunderstood	Bon Jovi
-11217	2	These Days	Bon Jovi
-13457	3	L'Estate Addosso	Jovanotti
-15225	2	Miracle	Jon Bon Jovi
-15442	5	Quiero Llorar y No Puedo	Jovanny Cadena Y Su Estilo Privado
-16812	4	Le Tasche Piene Di Sassi	Jovanotti
-17680	3	Who Says You Can't Go Home	Bon Jovi, Jennifer Nettles
-17806	4	ACORDA PEDRINHO	Jovem Dionisio
-22230	4	Chiaro Di Luna	Jovanotti
-22589	4	Gli Immortali	Jovanotti
-22724	3	I'd Die For You	Bon Jovi
-22916	4	La Luna e la Gatta	Calcutta , Jovanotti, Takagi & Ketra
-23151	2	Mondo	Cesare Cremonini, Jovanotti
-23692	2	Story Of My Life	Bon Jovi
-24189	5	A Te	Jovanotti
-24224	3	All About Lovin' You	Bon Jovi
-25364	2	Lay Your Hands On Me	Bon Jovi
-25887	3	Raise Your Hands	Bon Jovi
-27368	3	Dry County	Bon Jovi
-27801	3	I'll Sleep When I'm Dead	Bon Jovi
-27972	4	Jóvenes Eternamente	Pol 3.14
-28525	4	Per Te	Jovanotti
-28683	1	Sabato	Jovanotti
-29409	3	(You Want To) Make A Memory	Bon Jovi
-30884	2	Living In Sin	Bon Jovi
-31909	7	This House Is Not For Sale	Bon Jovi
-34292	4	One Wild Night	Bon Jovi
-34379	1	Phutki Jaaney Jovan	Sajjan Raj Vaidya
-34770	3	Something For The Pain	Bon Jovi
-37175	3	Lost Highway	Bon Jovi
-37986	3	Shot Through The Heart	Bon Jovi
-38097	4	Sorriso Aberto	Jovelina Perola Negra
-39073	3	Balla Per Me	Jovanotti, Tiziano Ferro
-40226	5	I Want You	Bon Jovi
-40312	8	Io Ti Cerchero	Jovanotti
-40539	5	Let It Rock	Bon Jovi
-45744	3	Till We Ain't Strangers Anymore	Bon Jovi, LeAnn Rimes
-45934	2	Viva La Libertà	Jovanotti
-46865	5	Ciao Mamma	Jovanotti
-47798	4	I Believe	Bon Jovi
-47983	2	(It's Hard) Letting You Go	Bon Jovi
-49986	4	Tutto L'Amore Che Ho	Jovanotti
-50005	1	Un Bene Dell'Anima	Jovanotti
-51103	5	Copacabana	Jovem Dionisio
-54424	1	Vida en abundancia	Coro Pascua Joven San Isidro
-54616	3	Without Love	Bon Jovi
-55211	2	Billy Get Your Guns	Jon Bon Jovi
-57837	3	Please Come Home For Christmas	Jon Bon Jovi
-58310	3	Social Disease	Bon Jovi
-59199	3	Wild In The Streets	Bon Jovi
-59950	3	Brommers Kieken	Jovink & the Voederbietels
-61066	4	Hearts Breaking Even	Bon Jovi
-61368	2	If I Was Your Mother	Bon Jovi
-61956	5	Luna	Jovanotti
-62864	2	Roller Coaster	Bon Jovi
-64001	3	Wild Is The Wind	Bon Jovi
-66000	3	Hey God	Bon Jovi
-66734	4	Limitless	Bon Jovi
-66812	3	Los Hombres No Deben Llorar	Jovanny Cadena Y Su Estilo Privado
-67356	3	Nuova Era	Jovanotti
-68884	2	Two Story Town	Bon Jovi
-72997	2	Piove	Jovanotti, Soleluna NY Lab
-78097	3	Mula Sa Puso	Jovit Baldivino
-78182	2	Never Say Die	Jon Bon Jovi
-78700	3	Pusong Bato	Jovit Baldivino
-78856	3	Romance Frito	Jovem Dionisio
-80158	5	We Don't Run	Bon Jovi
-80186	3	Welcome To Wherever You Are	Bon Jovi
-81674	4	Diamond Ring	Bon Jovi
-82859	5	If That's What It Takes	Bon Jovi
-83205	1	L'Ombelico Del Mondo	Jovanotti
-83851	4	My Guitar Lies Bleeding In My Arms	Bon Jovi
-85581	6	Ti Sposerò	Jovanotti
-86876	5	Blame It On The Love Of Rock & Roll	Bon Jovi
-87015	3	Burning For Love	Bon Jovi
-87090	3	Canzone	Jovanotti, Rkomi
-88757	4	I Want To Be Loved	Bon Jovi
-90720	4	Roulette	Bon Jovi
-92419	2	Work For The Working Man	Bon Jovi
-93299	5	Born Again Tomorrow	Bon Jovi
-93315	5	Bounce	Bon Jovi
-95436	3	Jovial	Freddy Kalas
-95556	4	Knockout	Bon Jovi
-95670	3	Last Man Standing	Bon Jovi
-95975	5	Love Lies	Bon Jovi
-96450	3	Next 100 Years	Bon Jovi
-96764	6	Paano	Jovit Baldivino
-97331	3	Se lo senti lo sai	Jovanotti
-98762	2	What Do You Got?	Bon Jovi
-99396	2	Already Done	Jovonta Patton
-100213	2	Con vos	Coro Pascua Joven San Isidro
-102085	2	Jovano, Jovanke	Gothart
-102290	3	La Notte Dei Desideri	Jovanotti
-102515	2	Little Bit Of Soul	Bon Jovi
-103114	3	Mystery Train	Bon Jovi
-103739	4	Queen Of New Orleans	Jon Bon Jovi
-103746	2	Questa E' La Mia Casa	Jovanotti
-103856	2	Ricordati di vivere (il primo battito)	Jovanotti
-105099	3	This Is Love This Is Life	Bon Jovi
-105655	4	When We Were Us	Bon Jovi
-106552	2	Bells Of Freedom	Bon Jovi
-107644	4	El Joven Aprendiz de Pintor	Joaquin Sabina y Viceversa
-107853	2	Fango	Ben Harper, Jovanotti
-107875	5	Fear	Bon Jovi
-109336	3	La cabussada	Moussu T E Lei Jovents
-111182	5	Save The World	Bon Jovi
-111523	6	Sonho Bossa Nova	Jovem Dionisio
-111944	4	The Boys Are Back In Town	Bon Jovi
-112876	5	Whole Lot Of Leavin'	Bon Jovi
-113158	4	99 In The Shade	Bon Jovi
-113646	1	Bang A Drum	Chris LeDoux, Jon Bon Jovi
-114253	3	Come Back	Bon Jovi
-114307	3	Complicated	Bon Jovi
-115138	4	Figli della terra	Eros Ramazzotti, Jovanotti
-116543	5	La primavera	Jovanotti
-116589	2	Last Cigarette	Bon Jovi
-118012	3	Prima Che Diventi Giorno	Jovanotti
-118536	4	She's A Mystery	Bon Jovi
-118951	2	Story Of Love	Bon Jovi
-119376	5	The More Things Change	Bon Jovi
-119987	3	Walls	Bon Jovi
-120405	5	You Really Got Me Now	Jon Bon Jovi
-120768	4	American Reckoning	Bon Jovi
-121212	3	Bons baisers de Marseille	Moussu T E Lei Jovents
-121260	5	Breakout	Bon Jovi
-121756	2	Cuando Era Jovencito	Los Apson Boys
-122038	2	Do What You Can	Bon Jovi
-122755	1	Get Ready	Bon Jovi
-123844	3	Jovens	Onda Vaga
-124095	3	Labor Of Love	Bon Jovi
-124206	4	Let It Rain	Corale di voci bianche, Jill Dell'Abate, Jon Bon Jovi
-124333	4	Living With The Ghost	Bon Jovi
-124646	2	Memoria de jovenes airados	Loquillo
-125299	3	Ora	Jovanotti
-126620	2	Summertime	Bon Jovi
-126753	4	Te Olhei	Jovem Dionisio
-126882	4	The Distance	Bon Jovi
-131134	3	I Got The Girl	Bon Jovi
-133704	2	Ride Cowboy Ride	Bon Jovi
-133971	2	Selección de Huayños: Recuerdos, Cuando Me Vaya, Amor Joven	Grupo Femenino Bolivia
-135846	2	Wildflower	Bon Jovi
-136761	3	Beautiful Drug	Bon Jovi
-139754	4	Joey	Bon Jovi
-139762	3	Jovens Telas Trincadas	Nill
-140398	4	Love's The Only Rule	Bon Jovi
-141184	4	Novocaine	Bon Jovi
-141811	3	Ragazzini Per Strada	Jovanotti
-141950	4	Right Side Of Wrong	Bon Jovi
-142147	2	Scars On This Guitar	Bon Jovi
-145214	3	Blind Love	Bon Jovi
-145486	2	Carta A Un Joven Poeta	Vicentico
-146933	2	God Bless This Mess	Bon Jovi
-147599	3	I Love This Town	Bon Jovi
-147817	2	Il Sole Sorge Di Sera	Jovanotti
-148400	4	Le Storie Vere	Jovanotti
-148455	3	Let It Rain	Bon Jovi
-148694	2	Love For Sale	Bon Jovi
-149641	4	Open All Night	Bon Jovi
-150411	4	Sbagliato	Jovanotti
-150442	4	Seat Next To You	Bon Jovi
-150488	3	Serenata Rap	Jovanotti, Sin Bandera
-153292	2	Beautiful Day	Jon Bon Jovi
-153463	3	Blood In The Water	Bon Jovi
-154549	3	Edge Of A Broken Heart	Bon Jovi
-154738	2	Everybody's Broken	Bon Jovi
-154877	3	Fingerprints	Bon Jovi
-156764	4	Lo gabian	Moussu T E Lei Jovents
-156870	5	Love Is War	Bon Jovi
-157064	3	Massa Jove per fer-me Gran	Els Pets
-157495	3	New Year's Day	Bon Jovi
-158374	6	Reunion	Bon Jovi
-160936	3	A Teardrop To The Sea	Bon Jovi
-161741	3	Brokenpromiseland	Bon Jovi
-161757	4	Bullet	Bon Jovi
-161771	2	Burning Bridges	Bon Jovi
-163172	6	Gentleman Who Fell	Milla Jovovich
-163439	3	Happy Now	Bon Jovi
-164849	4	Live Before You Die	Bon Jovi
-167583	4	The Devil's In The Temple	Bon Jovi
-168239	1	Unbroken	Bon Jovi
-170333	4	Come On Up To Our House	Bon Jovi
-171234	4	Fast Cars	Bon Jovi
-172423	3	I'm Your Man	Bon Jovi
-172562	4	Il Cielo Immenso	Jovanotti
-173089	4	La Valigia	Jovanotti
-173292	2	Life Is Beautiful	Bon Jovi
-173535	3	Lower The Flag	Bon Jovi
-177152	2	We All Fall Down	Bon Jovi
-178725	2	Brothers In Arms	Bon Jovi
-181675	3	Kailangan Kita	Jovit Baldivino
-181951	3	Learn To Love	Bon Jovi
-182340	3	Luv Can	Bon Jovi
-182542	2	Mezzogiorno	Jovanotti
-183261	2	One Step Closer	Bon Jovi
-183743	3	Ragazzo Fortunato	Jovanotti
-185037	3	Terra Degli Uomini	Jovanotti
-185326	4	The Radio Saved My Life Tonight	Bon Jovi
-186268	4	Who Would You Die For	Bon Jovi
-190474	6	It's Your Life	Milla Jovovich
-192708	3	Real Love	Bon Jovi
-192950	3	Salvami	Jovanotti
-193181	5	Shine	Bon Jovi
-194759	2	Vado	Jovanotti
-197328	2	Destination Anywhere	Jon Bon Jovi
-197416	4	Does Anybody Really Fall In Love Anymore?	Bon Jovi
-200230	3	Luna Di Citta' D'Agosto	Jovanotti
-200380	4	Me' so' scetat' e tre	Jovine
-203404	2	Tra me e te	Jovanotti
-203517	1	Tutto Un Fuoco	Jovanotti
-203542	3	Ugly	Jon Bon Jovi
-205191	3	Bi-j Allebei	Jovink & the Voederbietels
-206355	5	Dove Ho Visto Te	Jovanotti, Soleluna NY Lab
-206630	1	Every Word Was A Piece Of My Heart	Jon Bon Jovi
-208682	4	Let's Make It Baby	Bon Jovi
-209809	3	Now And Forever	Bon Jovi
-211770	3	The Alien Song	Milla Jovovich
-219890	4	Soft Music/Juno Portraits Of The Jovian Sky	of Montreal
-220825	3	These Arms Are Open All Night	Bon Jovi
-222825	3	Blue Christmas	Jon Bon Jovi
-223079	3	Caravan Story	Jovanotti
-228691	3	Staring At Your Window With A Suitcase In My Hand	Jon Bon Jovi
-228828	3	Sul Lungomare Del Mondo	Jovanotti
-229504	3	Ti Porto Via Con Me	Jovanotti
-232780	4	Every Beat Of My Heart	Bon Jovi
-233817	2	I Get A Rush	Bon Jovi
-234360	2	Joven Poeta	Xoel López
-235214	3	Maybe Someday	Bon Jovi
-238936	1	XCHETUC6	Jovanotti
-239596	3	Aquellas Tardes de Domingo (Jovens Tardes de Domingo)	Roberto Carlos
-240884	1	Don't Fade Away	Milla Jovovich
-242514	3	I Wish Everyday Could Be Like Christmas	J.Bon Jovi, KnightsBridge
-242706	9	Io so che ti amerò (Eu Sei Que Vou Te Amar)	Jovanotti, Ornella Vanoni
-247272	4	Why Aren't You Dead?	Bon Jovi
-251230	1	Još me peku suze tvoje	Jovan Perišić
-251356	2	Kidnap An Angel	Bon Jovi
-253457	2	Safari	Giuliano Sangiorgi, Jovanotti
-254243	2	Taking It Back	Bon Jovi
-254444	3	The Fire Inside	Bon Jovi
-254562	5	The One That Got Away	Bon Jovi
-255340	3	We Rule The Night	Bon Jovi
-257241	3	Crazy Love	Bon Jovi
-259757	6	Last Chance Train	Bon Jovi
-261505	2	Rich Man Living In A Poor Man's House	Bon Jovi
-262931	4	Thief Of Hearts	Bon Jovi
-263869	3	You Can Sleep While I Dream	Bon Jovi
-265140	2	Clock	Milla Jovovich
-265774	5	El Jovero	Los Cadetes De Linares
-266431	3	Gotta Have A Reason	Bon Jovi
-267348	7	Innamorato	Jovanotti
-268056	5	Lonely At The Top	Bon Jovi
-268131	4	Love Ain't Nothing But A Four Letter Word	Bon Jovi
-268395	4	Memphis Lives In Me	Bon Jovi, David Bryan
-269089	3	Out Of Bounds	Bon Jovi
-269098	1	Outlaws Of Love	Bon Jovi
-270144	4	Someday Just Might Be Tonight	Bon Jovi
-270442	2	Sympathy	Bon Jovi
-272208	2	All Hail The King	Bon Jovi
-272212	4	All I Wanna Do Is You	Bon Jovi
-272806	4	Breathe	Bon Jovi
-273049	2	Chissà Se Stai Dormendo	Jovanotti
-274088	2	Flesh And Bone	Bon Jovi
-276462	3	Nix Te Klagen	Jovink & the Voederbietels
-277455	3	Satellite	Bon Jovi
-278239	3	Temptation	Bon Jovi
-279567	2	You Did It All Before	Milla Jovovich
-283411	2	Little City	Jon Bon Jovi
-283756	3	Meine Liebe, Die Findet Zu Dir (Mi Amor Es Mas Joven Que Yo)	Julio Iglesias
-283899	4	Morir Joven	RAMSI
-284647	3	Popurri Mustang Mix: Ma Vie / No Tiene Edad / Capri Se Acabo / Yo Que No Vivo Sin Ti / Los Dos Tan Felices / Los Jovenes	Los Mustang
-293321	3	TAKE OFF	Jovanie
-293888	4	Todo lo joven muere hoy	M-Clan
-315779	4	C'è Bisogno Di Te	Jovanotti
-318034	3	Liseron	Moussu T E Lei Jovents
-322765	2	feel again	Jovan Perez
-323009	3	Giovane Sempre	Jovanotti
-336682	5	Con Amor Jovial/With Rejoicing Hearts	Jaime Cortez
-357618	5	Tensione Evolutiva	Jovanotti
+2769	2	Bad Medicine	Bon Jovi
+6300	2	Mi Fido Di Te	Jovanotti
+7460	4	This Ain't A Love Song	Bon Jovi
+9237	7	Ragazza Magica	Jovanotti
+9673	4	Bella	Jovanotti
+10158	3	Keep The Faith	Bon Jovi
+11089	3	Como Yo Nadie Te Ha Amado	Bon Jovi
+11422	5	Jovem	Julio Secchin
+11591	2	Misunderstood	Bon Jovi
+11979	2	These Days	Bon Jovi
+14248	3	L'Estate Addosso	Jovanotti
+16129	2	Miracle	Jon Bon Jovi
+16370	5	Quiero Llorar y No Puedo	Jovanny Cadena Y Su Estilo Privado
+17858	4	Le Tasche Piene Di Sassi	Jovanotti
+18781	3	Who Says You Can't Go Home	Bon Jovi, Jennifer Nettles
+18911	4	ACORDA PEDRINHO	Jovem Dionisio
+23657	4	Chiaro Di Luna	Jovanotti
+24053	4	Gli Immortali	Jovanotti
+24204	3	I'd Die For You	Bon Jovi
+24416	4	La Luna e la Gatta	Calcutta , Jovanotti, Takagi & Ketra
+24670	2	Mondo	Cesare Cremonini, Jovanotti
+25260	2	Story Of My Life	Bon Jovi
+25801	5	A Te	Jovanotti
+25837	3	All About Lovin' You	Bon Jovi
+27041	2	Lay Your Hands On Me	Bon Jovi
+27582	3	Raise Your Hands	Bon Jovi
+29147	3	Dry County	Bon Jovi
+29591	3	I'll Sleep When I'm Dead	Bon Jovi
+29762	4	Jóvenes Eternamente	Pol 3.14
+30340	4	Per Te	Jovanotti
+30508	1	Sabato	Jovanotti
+31257	3	(You Want To) Make A Memory	Bon Jovi
+32896	2	Living In Sin	Bon Jovi
+34024	7	This House Is Not For Sale	Bon Jovi
+36454	4	One Wild Night	Bon Jovi
+36541	1	Phutki Jaaney Jovan	Sajjan Raj Vaidya
+36933	3	Something For The Pain	Bon Jovi
+39417	3	Lost Highway	Bon Jovi
+40259	3	Shot Through The Heart	Bon Jovi
+40374	4	Sorriso Aberto	Jovelina Perola Negra
+41394	3	Balla Per Me	Jovanotti, Tiziano Ferro
+41785	3	Cuando Era Más Joven	Joaquín Sabina
+42030	3	El Joven Aprendiz de Pintor	Joaquín Sabina
+42645	5	I Want You	Bon Jovi
+42736	8	Io Ti Cerchero	Jovanotti
+42982	5	Let It Rock	Bon Jovi
+44227	4	Tan joven y tan viejo	Joaquín Sabina
+48749	3	Till We Ain't Strangers Anymore	Bon Jovi, LeAnn Rimes
+48968	2	Viva La Libertà	Jovanotti
+49941	5	Ciao Mamma	Jovanotti
+50903	4	I Believe	Bon Jovi
+51089	2	(It's Hard) Letting You Go	Bon Jovi
+53164	4	Tutto L'Amore Che Ho	Jovanotti
+53189	1	Un Bene Dell'Anima	Jovanotti
+54307	5	Copacabana	Jovem Dionisio
+57674	1	Vida en abundancia	Coro Pascua Joven San Isidro
+57868	3	Without Love	Bon Jovi
+58493	2	Billy Get Your Guns	Jon Bon Jovi
+61317	3	Please Come Home For Christmas	Jon Bon Jovi
+61818	3	Social Disease	Bon Jovi
+62760	3	Wild In The Streets	Bon Jovi
+63535	3	Brommers Kieken	Jovink & the Voederbietels
+64698	4	Hearts Breaking Even	Bon Jovi
+65008	2	If I Was Your Mother	Bon Jovi
+65622	5	Luna	Jovanotti
+66564	2	Roller Coaster	Bon Jovi
+67742	3	Wild Is The Wind	Bon Jovi
+70145	3	Hey God	Bon Jovi
+70774	3	La Guitarra del Joven Soldado	Silvio Rodríguez
+70971	4	Limitless	Bon Jovi
+71069	3	Los Hombres No Deben Llorar	Jovanny Cadena Y Su Estilo Privado
+71719	3	Nuova Era	Jovanotti
+73532	2	Two Story Town	Bon Jovi
+78182	2	Piove	Jovanotti, Soleluna NY Lab
+84255	3	Mula Sa Puso	Jovit Baldivino
+84356	2	Never Say Die	Jon Bon Jovi
+84998	3	Pusong Bato	Jovit Baldivino
+85198	3	Romance Frito	Jovem Dionisio
+86682	5	We Don't Run	Bon Jovi
+86710	3	Welcome To Wherever You Are	Bon Jovi
+88256	4	Diamond Ring	Bon Jovi
+89469	5	If That's What It Takes	Bon Jovi
+89821	1	L'Ombelico Del Mondo	Jovanotti
+90484	4	My Guitar Lies Bleeding In My Arms	Bon Jovi
+92255	6	Ti Sposerò	Jovanotti
+93620	5	Blame It On The Love Of Rock & Roll	Bon Jovi
+93767	3	Burning For Love	Bon Jovi
+93856	3	Canzone	Jovanotti, Rkomi
+95698	4	I Want To Be Loved	Bon Jovi
+97874	4	Roulette	Bon Jovi
+99696	2	Work For The Working Man	Bon Jovi
+100615	5	Born Again Tomorrow	Bon Jovi
+100631	5	Bounce	Bon Jovi
+102787	3	Jovial	Freddy Kalas
+102909	4	Knockout	Bon Jovi
+103026	3	Last Man Standing	Bon Jovi
+103334	5	Love Lies	Bon Jovi
+103814	3	Next 100 Years	Bon Jovi
+104133	6	Paano	Jovit Baldivino
+104707	3	Se lo senti lo sai	Jovanotti
+106167	2	What Do You Got?	Bon Jovi
+106852	2	Already Done	Jovonta Patton
+107804	2	Con vos	Coro Pascua Joven San Isidro
+109911	2	Jovano, Jovanke	Gothart
+110131	3	La Notte Dei Desideri	Jovanotti
+110386	2	Little Bit Of Soul	Bon Jovi
+111082	3	Mystery Train	Bon Jovi
+111829	4	Queen Of New Orleans	Jon Bon Jovi
+111842	2	Questa E' La Mia Casa	Jovanotti
+111965	2	Ricordati di vivere (il primo battito)	Jovanotti
+113327	3	This Is Love This Is Life	Bon Jovi
+113954	4	When We Were Us	Bon Jovi
+114900	2	Bells Of Freedom	Bon Jovi
+116028	4	El Joven Aprendiz de Pintor	Joaquin Sabina y Viceversa
+116245	2	Fango	Ben Harper, Jovanotti
+116267	5	Fear	Bon Jovi
+117741	3	La cabussada	Moussu T E Lei Jovents
+119624	5	Save The World	Bon Jovi
+119970	6	Sonho Bossa Nova	Jovem Dionisio
+120399	4	The Boys Are Back In Town	Bon Jovi
+121348	5	Whole Lot Of Leavin'	Bon Jovi
+121638	4	99 In The Shade	Bon Jovi
+121875	6	Always	Bon Jovi
+121890	3	Amen	Bon Jovi
+121955	2	Another Reason To Believe	Bon Jovi
+121968	5	Any Other Day	Bon Jovi
+122003	2	Army of One	Bon Jovi
+122145	1	Bang A Drum	Chris LeDoux, Jon Bon Jovi
+122190	3	Beautiful World	Bon Jovi
+122198	4	Because We Can	Bon Jovi
+122313	3	Bitter Wine	Bon Jovi
+122341	3	Blaze of Glory	Bon Jovi
+122354	2	Blood Money	Bon Jovi
+122356	3	Blood On Blood	Bon Jovi
+122403	4	Born To Be My Baby	Bon Jovi
+122504	3	Burn With me	Bon Jovi
+122534	3	Cadillac Man	Bon Jovi
+122558	4	Cama de Rosas	Bon Jovi
+122601	3	Captain Crash and The Beauty Queen From Mars	Bon Jovi
+122763	3	Cold Hard Heart	Bon Jovi
+122769	3	Color me In	Bon Jovi
+122776	3	Come Back	Bon Jovi
+122830	3	Complicated	Bon Jovi
+122926	1	Cruel War	Bon Jovi
+122990	6	Damned	Bon Jovi
+123118	2	Destination Anywhere	Bon Jovi
+123177	2	Dirty Little Secret	Bon Jovi
+123550	2	Everyday	Bon Jovi
+123699	4	Figli della terra	Eros Ramazzotti, Jovanotti
+123718	3	Fire Inside	Bon Jovi
+123881	2	Garageland	Bon Jovi
+124021	2	Goodnight New York	Bon Jovi
+124033	3	Gracias por Amarme	Bon Jovi
+124092	2	Hallelujah	Bon Jovi
+124141	4	Have a Little Faith In me	Bon Jovi
+124354	3	Hook me Up	Bon Jovi
+124371	3	Hotel California	Bon Jovi
+124420	3	I Am	Bon Jovi
+124621	1	I Will Drive You Home	Bon Jovi
+124627	3	I Wish Everyday Could Be Like Christmas	Bon Jovi
+124645	2	I Wrote You a Song	Bon Jovi
+124683	4	If Thats What It Takes	Bon Jovi
+124724	6	Im With You	Bon Jovi
+124725	3	Im Your Man	Bon Jovi
+124732	4	In and Out of Love	Bon Jovi
+124763	3	In These Arms	Bon Jovi
+124801	3	Into The Echo	Bon Jovi
+124878	2	Its Hard Letting You Go	Bon Jovi
+124921	1	Jersey Girl	Bon Jovi
+124987	4	Just Older	Bon Jovi
+125087	2	Kiss The Bride	Bon Jovi
+125160	5	La primavera	Jovanotti
+125209	2	Last Cigarette	Bon Jovi
+125255	2	Learning How To Fall	Bon Jovi
+125264	5	Lecho de Rosas	Bon Jovi
+125273	3	Legendary	Bon Jovi
+125306	4	Lets Make It Baby	Bon Jovi
+125315	6	Levon	Bon Jovi
+125322	5	Lie To me	Bon Jovi
+125404	1	Living In Paradise	Bon Jovi
+125410	2	Living Proof	Bon Jovi
+125430	3	Lonely	Bon Jovi
+125530	5	Love me Back To Life	Bon Jovi
+125579	2	Lucky	Bon Jovi
+125711	2	Maybe Tomorrow	Bon Jovi
+125784	4	Midnight In Chelsea	Bon Jovi
+125812	5	Miracle	Bon Jovi
+125817	2	Miro a tu Ventana	Bon Jovi
+125826	4	Miss Forth July	Bon Jovi
+125827	4	Miss Fourth of July	Bon Jovi
+125917	6	Mr Big Time	Bon Jovi
+126036	3	Neurotica	Bon Jovi
+126058	2	Never Say Die	Bon Jovi
+126059	2	Never Say Goodbye	Bon Jovi
+126113	5	No Apologies	Bon Jovi
+126143	5	No Regrets	Bon Jovi
+126199	2	Nothing	Bon Jovi
+126305	1	Old Habits Die Hard	Bon Jovi
+126386	6	Only Lonely	Bon Jovi
+126585	4	Pictures of You	Bon Jovi
+126619	6	Please Come Home For Christmas	Bon Jovi
+126659	5	Postcards From The Wasteland	Bon Jovi
+126699	3	Prima Che Diventi Giorno	Jovanotti
+126744	3	Put The Boy Back In Cowboy	Bon Jovi
+126768	3	Queen of New Orleans	Bon Jovi
+126827	2	Real Life	Bon Jovi
+126945	5	River Runs Dry	Bon Jovi
+126981	2	Room At The End of The World	Bon Jovi
+126993	3	Rosie	Bon Jovi
+127022	2	Runaway	Bon Jovi
+127083	2	Santa Fe	Bon Jovi
+127176	3	Seeds	Bon Jovi
+127246	4	She's A Mystery	Bon Jovi
+127336	2	Silent Night	Bon Jovi
+127502	1	Something To Believe In	Bon Jovi
+127595	3	Stand By me	Bon Jovi
+127598	4	Standing	Bon Jovi
+127612	2	Staring At Your Window	Bon Jovi
+127626	4	Stay	Bon Jovi
+127679	2	Story Of Love	Bon Jovi
+127775	5	Superman Tonight	Bon Jovi
+127848	5	Talk To Jesus	Bon Jovi
+127885	2	Te Estaré Esperando Alli	Bon Jovi
+127944	2	Thank You For Loving me	Bon Jovi
+128019	3	The Devils In The Temple	Bon Jovi
+128039	1	The Fighter	Bon Jovi
+128076	1	The Hardest Part Is The Night	Bon Jovi
+128096	2	The Last Night	Bon Jovi
+128122	5	The More Things Change	Bon Jovi
+128257	5	These Open Arms	Bon Jovi
+128260	4	Thick As Thieves	Bon Jovi
+128311	1	Thorn In My Side	Bon Jovi
+128433	2	Touch of Grey	Bon Jovi
+128585	3	Unbreakable	Bon Jovi
+128596	4	Undivided	Bon Jovi
+128761	3	Walls	Bon Jovi
+128762	2	Walls of Jericho	Bon Jovi
+128808	2	Waves	Bon Jovi
+128820	4	We Can Dance	Bon Jovi
+128826	5	We Dont Run	Bon Jovi
+128827	4	We Got It Going On	Bon Jovi
+128830	3	We Made It Look Easy	Bon Jovi
+128857	2	What About Now	Bon Jovi
+128924	2	When We Were Beautiful	Bon Jovi
+129033	2	With These Two Hands	Bon Jovi
+129178	3	You Had me From Hello	Bon Jovi
+129200	5	You Really Got Me Now	Jon Bon Jovi
+129597	4	American Reckoning	Bon Jovi
+130092	3	Bons baisers de Marseille	Moussu T E Lei Jovents
+130147	5	Breakout	Bon Jovi
+130686	2	Cuando Era Jovencito	Los Apson Boys
+130993	2	Do What You Can	Bon Jovi
+131758	1	Get Ready	Bon Jovi
+132934	3	Jovens	Onda Vaga
+133198	3	Labor Of Love	Bon Jovi
+133316	4	Let It Rain	Corale di voci bianche, Jill Dell'Abate, Jon Bon Jovi
+133457	4	Living With The Ghost	Bon Jovi
+133802	2	Memoria de jovenes airados	Loquillo
+134503	3	Ora	Jovanotti
+135929	2	Summertime	Bon Jovi
+136071	4	Te Olhei	Jovem Dionisio
+136210	4	The Distance	Bon Jovi
+140728	3	I Got The Girl	Bon Jovi
+143435	2	Ride Cowboy Ride	Bon Jovi
+143711	2	Selección de Huayños: Recuerdos, Cuando Me Vaya, Amor Joven	Grupo Femenino Bolivia
+145663	2	Wildflower	Bon Jovi
+146601	3	Beautiful Drug	Bon Jovi
+149615	4	Joey	Bon Jovi
+149623	3	Jovens Telas Trincadas	Nill
+150262	4	Love's The Only Rule	Bon Jovi
+151052	4	Novocaine	Bon Jovi
+151692	3	Ragazzini Per Strada	Jovanotti
+151833	4	Right Side Of Wrong	Bon Jovi
+152030	2	Scars On This Guitar	Bon Jovi
+155172	3	Blind Love	Bon Jovi
+155473	2	Carta A Un Joven Poeta	Vicentico
+157015	2	God Bless This Mess	Bon Jovi
+157750	3	I Love This Town	Bon Jovi
+157995	2	Il Sole Sorge Di Sera	Jovanotti
+158680	4	Le Storie Vere	Jovanotti
+158737	3	Let It Rain	Bon Jovi
+159001	2	Love For Sale	Bon Jovi
+160004	4	Open All Night	Bon Jovi
+160820	4	Sbagliato	Jovanotti
+160853	4	Seat Next To You	Bon Jovi
+160901	3	Serenata Rap	Jovanotti, Sin Bandera
+163910	2	Beautiful Day	Jon Bon Jovi
+164081	3	Blood In The Water	Bon Jovi
+165244	3	Edge Of A Broken Heart	Bon Jovi
+165455	2	Everybody's Broken	Bon Jovi
+165597	3	Fingerprints	Bon Jovi
+167551	4	Lo gabian	Moussu T E Lei Jovents
+167664	5	Love Is War	Bon Jovi
+167868	3	Massa Jove per fer-me Gran	Els Pets
+168311	3	New Year's Day	Bon Jovi
+169240	6	Reunion	Bon Jovi
+171876	3	A Teardrop To The Sea	Bon Jovi
+172695	3	Brokenpromiseland	Bon Jovi
+172711	4	Bullet	Bon Jovi
+172725	2	Burning Bridges	Bon Jovi
+174149	6	Gentleman Who Fell	Milla Jovovich
+174420	3	Happy Now	Bon Jovi
+175869	4	Live Before You Die	Bon Jovi
+178637	4	The Devil's In The Temple	Bon Jovi
+179299	1	Unbroken	Bon Jovi
+181441	4	Come On Up To Our House	Bon Jovi
+182381	4	Fast Cars	Bon Jovi
+183581	3	I'm Your Man	Bon Jovi
+183721	4	Il Cielo Immenso	Jovanotti
+184260	4	La Valigia	Jovanotti
+184465	2	Life Is Beautiful	Bon Jovi
+184712	3	Lower The Flag	Bon Jovi
+188402	2	We All Fall Down	Bon Jovi
+190019	2	Brothers In Arms	Bon Jovi
+193078	3	Kailangan Kita	Jovit Baldivino
+193365	3	Learn To Love	Bon Jovi
+193766	3	Luv Can	Bon Jovi
+193975	2	Mezzogiorno	Jovanotti
+194722	2	One Step Closer	Bon Jovi
+195227	3	Ragazzo Fortunato	Jovanotti
+196549	3	Terra Degli Uomini	Jovanotti
+196855	4	The Radio Saved My Life Tonight	Bon Jovi
+197826	4	Who Would You Die For	Bon Jovi
+200499	4	Éramos tan jóvenes	Ismael Serrano
+202180	6	It's Your Life	Milla Jovovich
+204496	3	Real Love	Bon Jovi
+204740	3	Salvami	Jovanotti
+204975	5	Shine	Bon Jovi
+206573	2	Vado	Jovanotti
+209188	2	Destination Anywhere	Jon Bon Jovi
+209277	4	Does Anybody Really Fall In Love Anymore?	Bon Jovi
+211605	5	La Noche es Joven	Horacio Guarany
+212111	3	Luna Di Citta' D'Agosto	Jovanotti
+212263	4	Me' so' scetat' e tre	Jovine
+215303	2	Tra me e te	Jovanotti
+215416	1	Tutto Un Fuoco	Jovanotti
+215441	3	Ugly	Jon Bon Jovi
+217115	3	Bi-j Allebei	Jovink & the Voederbietels
+218313	5	Dove Ho Visto Te	Jovanotti, Soleluna NY Lab
+218608	1	Every Word Was A Piece Of My Heart	Jon Bon Jovi
+220693	4	Let's Make It Baby	Bon Jovi
+221852	3	Now And Forever	Bon Jovi
+223862	3	The Alien Song	Milla Jovovich
+232041	4	Soft Music/Juno Portraits Of The Jovian Sky	of Montreal
+232980	3	These Arms Are Open All Night	Bon Jovi
+234994	3	Blue Christmas	Jon Bon Jovi
+235258	3	Caravan Story	Jovanotti
+240913	3	Staring At Your Window With A Suitcase In My Hand	Jon Bon Jovi
+241052	3	Sul Lungomare Del Mondo	Jovanotti
+241730	3	Ti Porto Via Con Me	Jovanotti
+245150	4	Every Beat Of My Heart	Bon Jovi
+246206	2	I Get A Rush	Bon Jovi
+246755	2	Joven Poeta	Xoel López
+247662	3	Maybe Someday	Bon Jovi
+251512	1	XCHETUC6	Jovanotti
+252186	3	Aquellas Tardes de Domingo (Jovens Tardes de Domingo)	Roberto Carlos
+253485	1	Don't Fade Away	Milla Jovovich
+255122	3	I Wish Everyday Could Be Like Christmas	J.Bon Jovi, KnightsBridge
+255315	9	Io so che ti amerò (Eu Sei Que Vou Te Amar)	Jovanotti, Ornella Vanoni
+259893	4	Why Aren't You Dead?	Bon Jovi
+263918	1	Još me peku suze tvoje	Jovan Perišić
+264044	2	Kidnap An Angel	Bon Jovi
+266207	2	Safari	Giuliano Sangiorgi, Jovanotti
+266999	2	Taking It Back	Bon Jovi
+267204	3	The Fire Inside	Bon Jovi
+267322	5	The One That Got Away	Bon Jovi
+268114	3	We Rule The Night	Bon Jovi
+270018	3	Crazy Love	Bon Jovi
+272536	6	Last Chance Train	Bon Jovi
+274285	2	Rich Man Living In A Poor Man's House	Bon Jovi
+275711	4	Thief Of Hearts	Bon Jovi
+276651	3	You Can Sleep While I Dream	Bon Jovi
+277922	2	Clock	Milla Jovovich
+278556	5	El Jovero	Los Cadetes De Linares
+279213	3	Gotta Have A Reason	Bon Jovi
+280130	7	Innamorato	Jovanotti
+280838	5	Lonely At The Top	Bon Jovi
+280913	4	Love Ain't Nothing But A Four Letter Word	Bon Jovi
+281177	4	Memphis Lives In Me	Bon Jovi, David Bryan
+281871	3	Out Of Bounds	Bon Jovi
+281880	1	Outlaws Of Love	Bon Jovi
+282926	4	Someday Just Might Be Tonight	Bon Jovi
+283224	2	Sympathy	Bon Jovi
+284990	2	All Hail The King	Bon Jovi
+284994	4	All I Wanna Do Is You	Bon Jovi
+285588	4	Breathe	Bon Jovi
+285831	2	Chissà Se Stai Dormendo	Jovanotti
+286870	2	Flesh And Bone	Bon Jovi
+289244	3	Nix Te Klagen	Jovink & the Voederbietels
+290237	3	Satellite	Bon Jovi
+291021	3	Temptation	Bon Jovi
+292349	2	You Did It All Before	Milla Jovovich
+296193	2	Little City	Jon Bon Jovi
+296538	3	Meine Liebe, Die Findet Zu Dir (Mi Amor Es Mas Joven Que Yo)	Julio Iglesias
+296681	4	Morir Joven	RAMSI
+297429	3	Popurri Mustang Mix: Ma Vie / No Tiene Edad / Capri Se Acabo / Yo Que No Vivo Sin Ti / Los Dos Tan Felices / Los Jovenes	Los Mustang
+306236	3	TAKE OFF	Jovanie
+306808	4	Todo lo joven muere hoy	M-Clan
+328710	4	C'è Bisogno Di Te	Jovanotti
+330965	3	Liseron	Moussu T E Lei Jovents
+335696	2	feel again	Jovan Perez
+335940	3	Giovane Sempre	Jovanotti
+349613	5	Con Amor Jovial/With Rejoicing Hearts	Jaime Cortez
+370549	5	Tensione Evolutiva	Jovanotti

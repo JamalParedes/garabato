@@ -1,17 +1,17 @@
-43372	3	Fallen Angel	TIX
-61381	2	Igjen Og Igjen	El Papi, TIX
-62269	3	Neste Sommer	TIX
-77329	5	Jente i Oslo	Hver gang vi møtes, TIX
-80957	3	BeautiFull	TIX
-81934	2	Engel, Ikke Dra	TIX
-83135	4	Karantene	TIX
-95401	3	Jeg Vil Ikke Leve	TIX
-97676	5	Sov Godt	Hver gang vi møtes, TIX
-98481	2	Tusen Tårer	TIX
-101619	4	Hvis Jeg Forlot Verden	TIX
-136909	2	Bli Hos Meg	Hver gang vi møtes, TIX
-150020	2	Pust	TIX
-172824	3	Jul i Karantene	TIX
-185395	2	The Tramp	Jstanley, Olly Hence, TIX
-246536	5	Tixis	Ratboys
-349378	6	Sjeiken 2015	TIX, The Pøssy Project
+46104	3	Fallen Angel	TIX
+65022	2	Igjen Og Igjen	El Papi, TIX
+65945	3	Neste Sommer	TIX
+83242	5	Jente i Oslo	Hver gang vi møtes, TIX
+87515	3	BeautiFull	TIX
+88523	2	Engel, Ikke Dra	TIX
+89751	4	Karantene	TIX
+102752	3	Jeg Vil Ikke Leve	TIX
+105060	5	Sov Godt	Hver gang vi møtes, TIX
+105876	2	Tusen Tårer	TIX
+109375	4	Hvis Jeg Forlot Verden	TIX
+146750	2	Bli Hos Meg	Hver gang vi møtes, TIX
+160410	2	Pust	TIX
+183987	3	Jul i Karantene	TIX
+196926	2	The Tramp	Jstanley, Olly Hence, TIX
+259157	5	Tixis	Ratboys
+362309	6	Sjeiken 2015	TIX, The Pøssy Project

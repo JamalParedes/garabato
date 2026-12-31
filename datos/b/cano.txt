@@ -1,87 +1,89 @@
 690	5	Amor Tumbado	Natanael Cano
-2274	3	AMG	Gabito Ballesteros, Natanael Cano, Peso Pluma
-2349	5	El Drip	Natanael Cano
-2970	3	Seca Tus Lagrimas	Junior H, Natanael Cano
-3154	4	Compa Bladi	Natanael Cano
-3178	3	Disfruto Lo Malo	Junior H, Natanael Cano
-4832	4	Canopée	Polo & Pan
-5850	4	Me Gusta	Natanael Cano
-7546	5	Mi Nuevo Yo	Natanael Cano
-9872	3	Soy El Diablo	Bad Bunny, Natanael Cano
-11722	1	El Capitan	Herencia de Patrones, Natanael Cano
-25507	3	Manzarek	Canova
-32087	2	Vivimos siempre juntos	Mercedes Ferrer, Nacho Cano
-34339	2	Paraguai	CanovA, nayt
-38557	2	Vita Sociale	Canova
-41562	2	Sorpresa	CanovA, nayt
-49869	2	Threesome	Canova
-51535	3	Expo	Canova
-57725	2	Paddle Me Own Canoe	Waxies Dargle
-64163	2	14 Sigarette	Canova
-68657	3	The Squip Song	'Be More Chill' Ensemble, Gerard Canonico
-70155	2	Christmas Canon Rock	Trans-Siberian Orchestra
-72958	3	Per Te	Canova
-73037	2	Portovenere	Canova
-75561	2	Can You Canoe?	The Okee Dokee Brothers
-82566	3	Ho Capito Che Non Eravamo	Canova
-83319	3	Lento Violento	Canova
-83630	1	María la portuguesa	Carlos Cano
-87086	3	Canon dans l'front	Québec Redneck Bluegrass Project
-97286	3	Santamaria	Canova
-105048	2	The Wish	Josh Canova
-107098	4	Como No Amarte	Cano de Cali
-107627	3	El Amargo del Pomelo	Nacho Cano
-110901	2	Ramen	Canova
-113308	3	Alacena de las Monjas	Carlos Cano
-114079	5	Canoe	Rare Americans
-121269	2	Brexit	Canova
-122058	2	Domenicamara	Canova
-136689	3	Bájate de La Canoa	Annette Moreno
-136928	3	Blue Canoe	Blue Mountain
-145456	2	Canopy	Kim Churchill
-147360	2	Home Away from Home	Canopy Climbers
-148876	3	Maria	CanovA, Tredici Pietro
-149284	3	Never	Canova
-153173	2	Aziz	Canova
-154908	3	Flesh Canoe	Animal Collective
-155200	2	Goodbye Goodbye	Canova
-173069	4	La murga de los currelantes	Carlos Cano
-173657	3	Maradona	Canova
-178853	6	canopy	fabeats, very noise person, zad.collective
-189497	4	Groupie	Canova
-196467	3	Blurry Nights	Hayden, Lou Canon
-196877	2	Chito Cano	Pesado
-198136	8	Galeotto fu il canotto	Renato Zero
-198409	1	Gum Tree Canoe	John Hartford
-200586	2	Most of the Time	Josh Canova
-202038	3	Shakespeare	Canova
-202550	3	Sube, sube	Nacho Cano
-203712	3	Vivi Per Sempre	Canova
-218265	2	Musica di oggi	Canova
-218852	2	Paddle Your Own Canoe	The Wolfe Tones
-223069	1	Canons	Jeremy Enigk
-233308	5	Grass Canons	The Olivia Tremor Control
-238610	1	We Came By Canoe	Ezra Bell
-241151	4	En Plein Hiver	Cano
-243050	2	La bien pagá	Carlos Cano
-244604	3	Pedro Canoero	Mercedes Sosa, Teresa Parodi
-265796	2	El vividor	Canovas, Rodrigo, Adolfo Y Guzman
-265883	4	Este Canon	Alejandro Filio
-273521	2	Dimanche Apres-Midi	Cano
-276584	2	Nuestro problema	Canovas, Rodrigo, Adolfo Y Guzman
-288266	3	Carrusel	Canovas, Rodrigo, Adolfo Y Guzman
-289618	2	Gum Tree Canoe	2nd South Carolina String Band, Dave Goss
-297031	10	Great Lake Canoe	Gino Vannelli
-304304	4	Here Comes Santa Claus in a Red Canoe	The Surfers
-311361	3	Indian Summer (Des Moines)	Canon Blue
-315831	3	Canos	Verdena
-321963	2	CLAY	Fayre Canosa
-328173	3	Amantes Amigos (Inspirado en el Canon de Pachelbel)	Emanuel Ortega
-328785	2	Canoe	Joey Cape
-339126	4	La Fondeadita	El Canoero
-345144	3	El Agua es la Vida "El Pacucito"	El Canoero
-352296	4	Canoítas Tristes	Horacio Guarany
-358413	2	Vieja Canoita	Octavio Osuna, Raul Barboza
-360132	2	Canoe Song	Peter Mayer
-360310	2	Colonizer	Canopy Climbers
-371172	4	La Sanfernandina	El Canoero
+2346	3	AMG	Gabito Ballesteros, Natanael Cano, Peso Pluma
+2424	5	El Drip	Natanael Cano
+3093	3	Seca Tus Lagrimas	Junior H, Natanael Cano
+3332	4	Compa Bladi	Natanael Cano
+3363	3	Disfruto Lo Malo	Junior H, Natanael Cano
+5192	4	Canopée	Polo & Pan
+6281	4	Me Gusta	Natanael Cano
+8099	5	Mi Nuevo Yo	Natanael Cano
+10572	3	Soy El Diablo	Bad Bunny, Natanael Cano
+12488	1	El Capitan	Herencia de Patrones, Natanael Cano
+27188	3	Manzarek	Canova
+31740	6	Canoa Canoa	Milton Nascimento
+34221	2	Vivimos siempre juntos	Mercedes Ferrer, Nacho Cano
+36501	2	Paraguai	CanovA, nayt
+40850	2	Vita Sociale	Canova
+44090	2	Sorpresa	CanovA, nayt
+53046	2	Threesome	Canova
+54745	3	Expo	Canova
+61193	2	Paddle Me Own Canoe	Waxies Dargle
+67909	2	14 Sigarette	Canova
+69090	4	Debajo del Canon	Silvio Rodríguez
+73269	3	The Squip Song	'Be More Chill' Ensemble, Gerard Canonico
+75018	2	Christmas Canon Rock	Trans-Siberian Orchestra
+78139	3	Per Te	Canova
+78229	2	Portovenere	Canova
+81082	2	Can You Canoe?	The Okee Dokee Brothers
+89170	3	Ho Capito Che Non Eravamo	Canova
+89939	3	Lento Violento	Canova
+90256	1	María la portuguesa	Carlos Cano
+93850	3	Canon dans l'front	Québec Redneck Bluegrass Project
+104662	3	Santamaria	Canova
+113273	2	The Wish	Josh Canova
+115459	4	Como No Amarte	Cano de Cali
+116009	3	El Amargo del Pomelo	Nacho Cano
+119338	2	Ramen	Canova
+121792	3	Alacena de las Monjas	Carlos Cano
+122595	5	Canoe	Rare Americans
+130158	2	Brexit	Canova
+131013	2	Domenicamara	Canova
+146529	3	Bájate de La Canoa	Annette Moreno
+146769	3	Blue Canoe	Blue Mountain
+155439	2	Canopy	Kim Churchill
+157474	2	Home Away from Home	Canopy Climbers
+159197	3	Maria	CanovA, Tredici Pietro
+159631	3	Never	Canova
+163787	2	Aziz	Canova
+165628	3	Flesh Canoe	Animal Collective
+165924	2	Goodbye Goodbye	Canova
+184239	4	La murga de los currelantes	Carlos Cano
+184835	3	Maradona	Canova
+190150	6	canopy	fabeats, very noise person, zad.collective
+201196	4	Groupie	Canova
+208312	3	Blurry Nights	Hayden, Lou Canon
+208728	2	Chito Cano	Pesado
+210007	8	Galeotto fu il canotto	Renato Zero
+210282	1	Gum Tree Canoe	John Hartford
+212471	2	Most of the Time	Josh Canova
+213936	3	Shakespeare	Canova
+214449	3	Sube, sube	Nacho Cano
+215611	3	Vivi Per Sempre	Canova
+230411	2	Musica di oggi	Canova
+231000	2	Paddle Your Own Canoe	The Wolfe Tones
+235246	1	Canons	Jeremy Enigk
+245688	5	Grass Canons	The Olivia Tremor Control
+251186	1	We Came By Canoe	Ezra Bell
+253754	4	En Plein Hiver	Cano
+255659	2	La bien pagá	Carlos Cano
+257225	3	Pedro Canoero	Mercedes Sosa, Teresa Parodi
+278578	2	El vividor	Canovas, Rodrigo, Adolfo Y Guzman
+278665	4	Este Canon	Alejandro Filio
+286303	2	Dimanche Apres-Midi	Cano
+289366	2	Nuestro problema	Canovas, Rodrigo, Adolfo Y Guzman
+301069	3	Carrusel	Canovas, Rodrigo, Adolfo Y Guzman
+302455	2	Gum Tree Canoe	2nd South Carolina String Band, Dave Goss
+309962	10	Great Lake Canoe	Gino Vannelli
+317235	4	Here Comes Santa Claus in a Red Canoe	The Surfers
+324292	3	Indian Summer (Des Moines)	Canon Blue
+328762	3	Canos	Verdena
+334894	2	CLAY	Fayre Canosa
+341104	3	Amantes Amigos (Inspirado en el Canon de Pachelbel)	Emanuel Ortega
+341716	2	Canoe	Joey Cape
+352057	4	La Fondeadita	El Canoero
+358075	3	El Agua es la Vida "El Pacucito"	El Canoero
+365227	4	Canoítas Tristes	Horacio Guarany
+371344	2	Vieja Canoita	Octavio Osuna, Raul Barboza
+373063	2	Canoe Song	Peter Mayer
+373241	2	Colonizer	Canopy Climbers
+384103	4	La Sanfernandina	El Canoero

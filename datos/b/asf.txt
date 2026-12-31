@@ -1,26 +1,27 @@
-48514	2	Mehram	Arooj Aftab, Asfar Hussain
-53865	3	Sumpah Cintaku	Asfan Shah
-75166	3	Asfalttiviidakko	Anne Mattila
-81265	2	Caricias de Asfalto	La Renga
-113522	4	Asfaltti Polttaa	Tehosekoitin
-124054	3	La Hierba Bajo el Asfalto	84
-132427	3	Me Contaron Que Bajo el Asfalto	Sandra Mihanovich
-142925	1	Terhenti Di Sini	Asfan
-144863	4	Asfalttiprinssi	Hector
-161312	5	Asfalto	Colla Zio
-169528	4	Asfaltin pinta	Egotrippi
-169529	2	Asfalto (Libres los Animales)	McEnroe
-170818	3	Donde Termina el Asfalto	Coqui Sosa, Mercedes Sosa
-210916	4	Ser Urbano	Asfalto
-211220	3	Soldados del Asfalto	Ultimo Asalto
-213787	4	Asfixia	Elli Noise
-220331	4	Takk Ska Du Ha	Asfalt
-227975	3	Rocinante	Asfalto
-234512	4	Kisah Cinta	Asfan Shah
-242062	2	Hijo del Asfalto	Sur 16
-285422	2	Soldados del Asfalto	Suburban Rebels
-309212	2	Asfixia	Adicta
-335904	4	Asfalt En Beton	Gorki
-355943	4	Noches blancas en la nueva Havana	Heroes Del Asfalto
-367528	4	Angel o Diablo	Asfalto
-367661	3	Asfixia	Decisión Final
+51633	2	Mehram	Arooj Aftab, Asfar Hussain
+57107	3	Sumpah Cintaku	Asfan Shah
+80631	3	Asfalttiviidakko	Anne Mattila
+83420	2	La Cara en el Asfalto	El Mató a un Policía Motorizado
+87829	2	Caricias de Asfalto	La Renga
+122020	4	Asfaltti Polttaa	Tehosekoitin
+133155	3	La Hierba Bajo el Asfalto	84
+142084	3	Me Contaron Que Bajo el Asfalto	Sandra Mihanovich
+152815	1	Terhenti Di Sini	Asfan
+154805	4	Asfalttiprinssi	Hector
+172263	5	Asfalto	Colla Zio
+180618	4	Asfaltin pinta	Egotrippi
+180619	2	Asfalto (Libres los Animales)	McEnroe
+181943	3	Donde Termina el Asfalto	Coqui Sosa, Mercedes Sosa
+222992	4	Ser Urbano	Asfalto
+223300	3	Soldados del Asfalto	Ultimo Asalto
+225912	4	Asfixia	Elli Noise
+232485	4	Takk Ska Du Ha	Asfalt
+240190	3	Rocinante	Asfalto
+246907	4	Kisah Cinta	Asfan Shah
+254670	2	Hijo del Asfalto	Sur 16
+298204	2	Soldados del Asfalto	Suburban Rebels
+322143	2	Asfixia	Adicta
+348835	4	Asfalt En Beton	Gorki
+368874	4	Noches blancas en la nueva Havana	Heroes Del Asfalto
+380459	4	Angel o Diablo	Asfalto
+380592	3	Asfixia	Decisión Final

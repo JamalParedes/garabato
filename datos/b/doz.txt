@@ -1,41 +1,42 @@
-49754	1	The Legend Of Xanadu	Dave Dee, Dozy, Beaky, Mick & Tich
-69415	5	A Dozen Roses	Braid
-86786	1	Bend It	Dave Dee, Dozy, Beaky, Mick & Tich
-93829	2	Days Of Future Past	Dozer
-100598	2	Dozen Roses & a Six-Pack	Cole Swindell
-100599	3	Dozwolone do lat 18	Czerwone Gitary
-105980	1	A Dozen Roses	Rodney Carrington
-119733	7	Trying To Hold On To My Woman	Lamont Dozier
-122060	3	Don Juan	Dave Dee, Dozy, Beaky, Mick & Tich
-122921	4	Grassade In Die Wind	Dozi
-128183	3	18 Wheels And A Dozen Roses	Billy Dean
-138028	2	Eighteen Wheels And A Dozen Roses	Carly Pearce
-170838	2	Dozen Girls	The Damned
-178144	10	Anos Doze	Luca Argel
-181903	3	Last Night In Soho	Dave Dee, Dozy, Beaky, Mick & Tich
-183184	1	Okay	Dave Dee, Dozy, Beaky, Mick & Tich
-184118	1	Save Me	Dave Dee, Dozy, Beaky, Mick & Tich
-196608	2	Bull Doze Blues	Henry Thomas
-197852	1	Eye Dozer	Spirit Club
-206366	2	Dozen Wicked Words	Longpigs
-216269	3	Hideaway	Dave Dee, Dozy, Beaky, Mick & Tich
-223261	2	Coconuts	The Dirty Dozen Brass Band, Widespread Panic
-251927	1	Ma Se "Song"	Dozi
-254747	5	Thirty Dozen Roses	Bob Mould
-255141	2	Ver In Die Ou Kalahari	Dozi
-262635	2	The Dozens	Caroline Herring
-292469	2	Robbery (Dozdi)	Esfand, King Raam
-293744	3	The Wreck of the Antoinette	Dave Dee, Dozy, Beaky, Mick & Tich
-294794	2	16th St. Dozens	Two Gallants
-300704	4	The Dozens	Amelia Curran
-303322	5	Dime a Dozen	Sean Miller
-310127	4	Dozzinale	Lo Stato Sociale
-312210	2	Messy	Dozzi
-318455	3	My Dream	The Harvey Averne Dozen
-334590	3	Touch Me, Touch Me	Dave Dee, Dozy, Beaky, Mick & Tich
-343159	1	You Make It Move	Dave Dee, Dozy, Beaky, Mick & Tich
-352842	9	Dirtbags and Dozers	Foxtails Brigade
-359161	1	A Dozen White Roses	Alecia Nugent
-359400	4	All Worn Out	The Even Dozen Jug Band
-360066	2	Buryin' Bones by the Dozen	Matt King
-360880	2	Dusty, Dozer, & Grandpa	Woodbox Gang
+52931	1	The Legend Of Xanadu	Dave Dee, Dozy, Beaky, Mick & Tich
+74151	5	A Dozen Roses	Braid
+75478	7	Doze Años	Chico Buarque
+93525	1	Bend It	Dave Dee, Dozy, Beaky, Mick & Tich
+101155	2	Days Of Future Past	Dozer
+108246	2	Dozen Roses & a Six-Pack	Cole Swindell
+108247	3	Dozwolone do lat 18	Czerwone Gitary
+114312	1	A Dozen Roses	Rodney Carrington
+128494	7	Trying To Hold On To My Woman	Lamont Dozier
+131015	3	Don Juan	Dave Dee, Dozy, Beaky, Mick & Tich
+131944	4	Grassade In Die Wind	Dozi
+137603	3	18 Wheels And A Dozen Roses	Billy Dean
+147879	2	Eighteen Wheels And A Dozen Roses	Carly Pearce
+181963	2	Dozen Girls	The Damned
+189409	10	Anos Doze	Luca Argel
+193317	3	Last Night In Soho	Dave Dee, Dozy, Beaky, Mick & Tich
+194641	1	Okay	Dave Dee, Dozy, Beaky, Mick & Tich
+195609	1	Save Me	Dave Dee, Dozy, Beaky, Mick & Tich
+208453	2	Bull Doze Blues	Henry Thomas
+209723	1	Eye Dozer	Spirit Club
+218324	2	Dozen Wicked Words	Longpigs
+228407	3	Hideaway	Dave Dee, Dozy, Beaky, Mick & Tich
+235440	2	Coconuts	The Dirty Dozen Brass Band, Widespread Panic
+264647	1	Ma Se "Song"	Dozi
+267507	5	Thirty Dozen Roses	Bob Mould
+267911	2	Ver In Die Ou Kalahari	Dozi
+275415	2	The Dozens	Caroline Herring
+305371	2	Robbery (Dozdi)	Esfand, King Raam
+306663	3	The Wreck of the Antoinette	Dave Dee, Dozy, Beaky, Mick & Tich
+307725	2	16th St. Dozens	Two Gallants
+313635	4	The Dozens	Amelia Curran
+316253	5	Dime a Dozen	Sean Miller
+323058	4	Dozzinale	Lo Stato Sociale
+325141	2	Messy	Dozzi
+331386	3	My Dream	The Harvey Averne Dozen
+347521	3	Touch Me, Touch Me	Dave Dee, Dozy, Beaky, Mick & Tich
+356090	1	You Make It Move	Dave Dee, Dozy, Beaky, Mick & Tich
+365773	9	Dirtbags and Dozers	Foxtails Brigade
+372092	1	A Dozen White Roses	Alecia Nugent
+372331	4	All Worn Out	The Even Dozen Jug Band
+372997	2	Buryin' Bones by the Dozen	Matt King
+373811	2	Dusty, Dozer, & Grandpa	Woodbox Gang

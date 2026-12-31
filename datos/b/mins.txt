@@ -1,53 +1,53 @@
-21132	8	Paminsan-minsan	Richard Reynoso
-25063	5	Hotel in Minsk	jonatan leandoer96
-31038	7	Minsan	Munimuni
-48576	2	Minsan	Cueshé
-57292	3	Minsan Lang Kitang Iibigin	Regine Velasquez
-76523	9	Gaano Kadalas Ang Minsan	Basil Valdez
-84681	2	Sana Kahit Minsan	Kamikazee
-117155	1	Minstrel Boy	Joe Strummer, Joe Strummer & The Mescaleros, Martin Slattery
-118805	5	Song No. 5 (Kahit Minsan)	Over October
-121162	3	Blagoslovi Dusze Moya, Gospoda	St. Peter St. Paul Cathedral Choir of Minsk
-132546	5	Minstrel of the Dawn	Gordon Lightfoot
-134932	3	The Minstrel's Prayer	Cartel
-138759	2	Green, Green	The New Christy Minstrels
-145900	2	Dance Of The Washerwomen	Hans Neusidler, Trouvere Medieval Minstrels
-149043	4	Minsan	Callalily
-173830	3	Minstrel in the Gallery	Jethro Tull
-173831	3	Minstrel's Song	The Moody Blues
-190270	7	Ikaw, Ako, Tayo'y Magkakapatid	The New Minstrels
-200522	5	Minsan ( Lang Ako Umibig)	True Faith
-200523	3	Minsan Pa	Join The Club
-205386	5	Brightest Star	John OFA Rhee, Kim MinSeok
-210253	2	Play Minstrel Play	Blackmore's Night, Ian Anderson
-220887	3	Three Wheels on My Wagon	The New Christy Minstrels
-245727	4	Stole My Heart	Minshik
-252151	1	Minstrel Boy	Enter The Haggis
-254535	1	The Minstrel Boy	97th Regimental String Band
-257152	4	Company of Cowards	The New Christy Minstrels
-268476	6	Minsan|Isang Kahapon	Lea Salonga
-270185	4	Songs the Minstrel Sang	Gordon Lightfoot
-271781	3	Ye Courtyard Minstrel Boy	Ayreon
-276181	6	Minstrel Boy	The Guess Who
-287995	3	Blacksmith of Brandywine	The New Christy Minstrels
-290577	2	Julianne	The New Christy Minstrels
-294792	1	120 Mins	Teenage Fanclub
-298735	2	Mighty Mississippi	The New Christy Minstrels
-298751	2	Minsche wie mir	Höhner
-302569	2	Billy's Mule	The New Christy Minstrels
-303264	2	Denver	The New Christy Minstrels
-304338	3	Hi Jolly	The New Christy Minstrels
-305393	4	Lily Langtry	The New Christy Minstrels
-307667	2	The Dublin Minstrel	Patsy Watchorn, The Dubliners
-307774	3	The Minstrel	Dan Fogelberg
-310121	2	Down the Ohio	The New Christy Minstrels
-314154	4	(The Story Of) The Preacher and the Bear	The New Christy Minstrels
-316370	2	Dravot's Farewell ("Minstrel Boy")	Maurice Jarre, Michael Caine, Sean Connery
-320080	4	The Old-Timer	The New Christy Minstrels
-332032	3	Minstrel Man	Willie Nelson
-344597	4	Company Q Whistle March	The New Christy Minstrels
-346860	4	Joe Magarac	The New Christy Minstrels
-347743	5	Mighty Big Ways	The New Christy Minstrels
-347761	3	Minstrel Boy	The Kelly Family
-347762	2	Minstrel Boy Howling at the Moon	Jimmy LaFave
-359757	1	Before They Close the Minstrel Show	Ed Trickett
+22461	8	Paminsan-minsan	Richard Reynoso
+26723	5	Hotel in Minsk	jonatan leandoer96
+33069	7	Minsan	Munimuni
+51698	2	Minsan	Cueshé
+60735	3	Minsan Lang Kitang Iibigin	Regine Velasquez
+82376	9	Gaano Kadalas Ang Minsan	Basil Valdez
+91333	2	Sana Kahit Minsan	Kamikazee
+125810	1	Minstrel Boy	Joe Strummer, Joe Strummer & The Mescaleros, Martin Slattery
+127525	5	Song No. 5 (Kahit Minsan)	Over October
+130032	3	Blagoslovi Dusze Moya, Gospoda	St. Peter St. Paul Cathedral Choir of Minsk
+142212	5	Minstrel of the Dawn	Gordon Lightfoot
+144711	3	The Minstrel's Prayer	Cartel
+148619	2	Green, Green	The New Christy Minstrels
+155915	2	Dance Of The Washerwomen	Hans Neusidler, Trouvere Medieval Minstrels
+159376	4	Minsan	Callalily
+185015	3	Minstrel in the Gallery	Jethro Tull
+185016	3	Minstrel's Song	The Moody Blues
+201975	7	Ikaw, Ako, Tayo'y Magkakapatid	The New Minstrels
+212407	5	Minsan ( Lang Ako Umibig)	True Faith
+212408	3	Minsan Pa	Join The Club
+217310	5	Brightest Star	John OFA Rhee, Kim MinSeok
+222301	2	Play Minstrel Play	Blackmore's Night, Ian Anderson
+233042	3	Three Wheels on My Wagon	The New Christy Minstrels
+258348	4	Stole My Heart	Minshik
+264883	1	Minstrel Boy	Enter The Haggis
+267295	1	The Minstrel Boy	97th Regimental String Band
+269929	4	Company of Cowards	The New Christy Minstrels
+281258	6	Minsan|Isang Kahapon	Lea Salonga
+282967	4	Songs the Minstrel Sang	Gordon Lightfoot
+284563	3	Ye Courtyard Minstrel Boy	Ayreon
+288963	6	Minstrel Boy	The Guess Who
+300787	3	Blacksmith of Brandywine	The New Christy Minstrels
+303421	2	Julianne	The New Christy Minstrels
+307723	1	120 Mins	Teenage Fanclub
+311666	2	Mighty Mississippi	The New Christy Minstrels
+311682	2	Minsche wie mir	Höhner
+315500	2	Billy's Mule	The New Christy Minstrels
+316195	2	Denver	The New Christy Minstrels
+317269	3	Hi Jolly	The New Christy Minstrels
+318324	4	Lily Langtry	The New Christy Minstrels
+320598	2	The Dublin Minstrel	Patsy Watchorn, The Dubliners
+320705	3	The Minstrel	Dan Fogelberg
+323052	2	Down the Ohio	The New Christy Minstrels
+327085	4	(The Story Of) The Preacher and the Bear	The New Christy Minstrels
+329301	2	Dravot's Farewell ("Minstrel Boy")	Maurice Jarre, Michael Caine, Sean Connery
+333011	4	The Old-Timer	The New Christy Minstrels
+344963	3	Minstrel Man	Willie Nelson
+357528	4	Company Q Whistle March	The New Christy Minstrels
+359791	4	Joe Magarac	The New Christy Minstrels
+360674	5	Mighty Big Ways	The New Christy Minstrels
+360692	3	Minstrel Boy	The Kelly Family
+360693	2	Minstrel Boy Howling at the Moon	Jimmy LaFave
+372688	1	Before They Close the Minstrel Show	Ed Trickett

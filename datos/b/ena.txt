@@ -1,250 +1,341 @@
 489	3	Lamento Boliviano	Los Enanitos Verdes
 1484	3	La Muralla Verde	Los Enanitos Verdes
-1704	5	Enamorado tuyo	El Cuarteto De Nos
-2005	2	Como Fui A Enamorarme De Ti	Los Bukis
-2600	2	Tu Carcel	Los Enanitos Verdes
-2882	2	Me Enamora	Juanes
-3198	1	Estoy Enamorado	Wisin & Yandel
-3570	3	Amores Lejanos	Los Enanitos Verdes
-3680	5	El Enamorado	Los Titanes De Durango
-3865	1	Me Estoy Enamorando	La Mafia
-3878	4	Mi Primer Dia Sin Ti	Los Enanitos Verdes
-5476	4	Alma Enamorada	Banda Brava, Chalino Sanchez
-5568	7	Completamente Enamorados	Chayanne
-5846	3	Mariposas	Los Enanitos Verdes
-5854	2	Me Voy Enamorando	Arbise González, Chino & Nacho, Farruko
-7241	3	Dulcemente Enamorada	Los Mier
-7267	4	Estar Enamorado	Golpe a Golpe
-8579	1	No Me Quiero Enamorar	Kalimba
-9674	3	No Te Enamores	Amenazzy, Farruko, Jay Wheeler
-9740	3	Por el Resto	Los Enanitos Verdes
-10555	5	Guitarras Blancas	Los Enanitos Verdes
-11733	2	Enamorado De Tus Ojos	Industria del Amor
-12007	7	la luna enamorada	Kali Uchis
-12133	6	Me Enamoro De Ti	Ricchi E Poveri
-12425	2	Si Te Vuelves A Enamorar	Bronco
-12837	3	Aunque Te Enamores	Juan Gabriel
-13580	5	Me Estoy Enamorando	Marca MP
-14202	4	Volver a Casa	Airbag, Los Enanitos Verdes
-14499	4	Cada Vez Que Digo Adiós	Los Enanitos Verdes
-14709	5	Estar enamorado	Raphael
-15134	4	Loco Enamorado	Abraham Mateo, Christian Daniel, Farruko
-15418	1	Pobre Tonto Enamorado	Los Temerarios
-15420	1	Poeta Enamorado	Grupo uno
-15677	4	Tan Enamorados	CNCO
-16919	3	Me Empiezo a Enamorar	Los Temerarios
-17107	3	Para Enamorarte	CNCO
-17598	1	Un Poeta Enamorado	Aventura
-18268	2	Enamorado De Ti	Glup!
-19133	4	Por Qué Me Fui A Enamorar de Ti	Mon Laferte
-20229	4	El Extraño del Pelo Largo	Los Enanitos Verdes
-20242	2	Enamorado De Ti	Conjunto Primavera
-21981	4	Amigos	Los Enanitos Verdes
-22447	2	Enamorate	Dvicio
-24712	2	Dos Enamorados	Industria del Amor
-24766	3	Enamorada	Miranda!
-24767	5	Enamorada y Herida	Yuridia
-25672	2	No Debi Enamorarme	Miguel Morales
-26424	2	Tus Viejas Cartas	Los Enanitos Verdes
-27180	3	Cosas de Enamorados	Juan Gabriel
-27229	4	De Mi Enamórate	Daniela Romo
-27433	3	Enamorado de la moda juvenil	Radio Futura
-28600	1	Que Locura Fue Enamorarme de Ti	Kevo DJ, La Banda De Lechuga
-30173	2	Enamorado de ti	La Nueva Luna
-34035	3	Me Estoy Enamorando	Jerry Rivera
-37154	4	Locamente Enamorado	Binomio de Oro de América
-37275	2	Me Enamora	Mau y Ricky
-37336	5	Mil Horas	Los Enanitos Verdes
-40733	5	Me Estoy Enamorando	Alejandro Fernández
-40741	3	Me Vuelvo A Enamorar	David Lee Garza
-43312	3	Enamorada	Pedrina y Rio
-44408	4	Mejor No Hablemos De Amor	Los Enanitos Verdes
-44618	3	No Me Verás	Los Enanitos Verdes
-45818	2	Tu enamorado	Pedro Infante
-45942	5	Volverme a Enamorar	Grupo Cimarron
-46126	1	Y Ahora Te Vas	Los Enanitos Verdes
-48494	4	Me ei olla enää me	SANNI
-49364	4	Si me enamoro	Mijares
-49458	2	Solo Dame Otra Oportunidad	Los Enanitos Verdes
-51009	3	Chico Enamorado	El Ezequiel
-51401	2	Ehi Ena Feggari Apopse	Pashalis Terzis
-51460	2	Ena Tsinganaki Eipe	Notis Sfakianakis
-51492	3	Estoy Enamorado	Pedro Capó, Thalia
-52951	3	No Me Vuelvo A Enamorar (I Won't Fall In Love Again)	Julio Iglesias
-52968	6	No Te Puedo Enamorar	Ha*Ash
-54651	3	Y Sigo Enamorado	José Luis Perales
-55115	2	Barkaidazu	En Tol Sarmiento, Eñaut Elorrieta
-55529	3	Completamente Enamorados	Eros Ramazzotti
-55608	2	Dale Pascual	Los Enanitos Verdes
-55636	3	De Mí Enamórate - En el Palacio de Bellas Artes	Juan Gabriel
-55898	1	Ena	Haustor
-55899	5	ENAMEL	SID
-60193	2	Cordillera	Los Enanitos Verdes
-60602	3	Enganchados (Te Quiero Demasiado - De Ti Me Enamore)	La Rama
-63172	3	Sos un Perdedor	Los Enanitos Verdes
-63353	3	Tan Solo Un Instante	Los Enanitos Verdes
-65361	2	El Guerrero	Enanitos Verdes
-65415	3	Ena Karavi	Vasilis Papakonstadinou
-68086	4	Sigo Enamorado	El Poder Del Norte
-70642	2	El Peón Enamorao	Jorge Guerrero
-70698	2	Estoy Enamorado de Ti	CNCO
-75077	2	Amor de Papel / Enamorado de Ti / En Libertad	Cachumba
-76082	3	Dose Ena Telos	Notis Sfakianakis
-78734	4	Quiero Enamorarme Mas	En Tu Presencia
-80376	3	Yo Tomo Licor / Yo Me Enamoré	Damas Gratis
-81881	3	El Poeta Enamorado	Ciencias Naturales
-81923	2	Ena	Peggy Zina
-81924	2	Enamorado Estoy	La Nueva Luna
-82939	2	Ingrata	La Beriso, Los Enanitos Verdes
-84850	2	Si Te Vuelves a Enamorar	Tolidos
-85155	2	Sumar Tiempo No Es Sumar Amor	Los Enanitos Verdes
-90431	5	Pobre Tonto Enamorado	Nenito Vargas y los Plumas Negras
-94197	3	Enamorada	Belle Perez
-95877	5	Locamente Enamorada	Antho Mattei
-96129	2	Me Enamoras	Nicky Jam
-96502	5	No Te Enamores	Lola Club
-96876	2	Piel De Nopal	Los Enanitos Verdes
-98589	4	Verte Enamorada	Duelo
-99153	1	25. Artikulua	Eñaut Elorrieta, IDOIA
-99879	5	Bring On The Wonder	Susan Enan
-100787	2	Estoy Enamorado	Intocable
-106940	5	Celdas	Los Enanitos Verdes
-107678	3	Emeis Oi Dyo San Ena	Michalis Hatzigiannis
-107700	4	Enamorado	Tito "El Bambino"
-107701	2	Enamorado de Ti	La Inolvidable Banda Agua De La Llave
-114418	4	Cuanto Poder	Los Enanitos Verdes
-114905	2	Enamorada	Julissa
-118088	4	Quiero Enamorarme de Ti	Luis Silva
-118136	3	Realmente Enamorado	Jean Carlos Centeno
-122315	3	Ena Pesem	Vlado Kreslin
-122316	3	Enamorate de mí	Pesado
-124344	3	Loco Enamorado	AK-7
-129506	2	Cuando Te Enamores	R.K.M & Ken-Y
-130042	5	Enamorado	Tropicalísimo Apache
-130424	3	Futuro Mejor	Los Enanitos Verdes
-132872	6	No Estuvo Tan Mal	Los Enanitos Verdes
-133428	3	Polvo Enamorado	José José
-133436	2	Por culpa de una noche enamorada	Paloma San Basilio
-133439	3	¿Por qué? Dejaste que me enamorara	Pesado
-136233	4	Abrazando Ausencias	Los Enanitos Verdes
-136950	4	Bohemio Enamorado	Donato Poveda
-137535	2	Creo	Los Enanitos Verdes
-137569	3	Cuando Me Enamoro	Andrea Bocelli
-138112	3	Enamorada	JEANS
-140534	3	Mal De Amores	Los Enanitos Verdes
-146424	1	Enak Susunya - house	Faiha, Tjahjadi Djajanata
-146425	2	Enamorado	Sindrome
-147075	3	H.I.V.	Los Enanitos Verdes
-148225	3	Kui mind enam ei ole	Urmas Alender
-149777	3	Pasos	Los Enanitos Verdes
-150582	1	Si Te Vuelves a Enamorar	Los Poderosos Atómicos
-152497	3	Y Tú Que Vienes	Los Enanitos Verdes
-153148	4	Aunque te Enamores	Banda Pelillos
-156455	1	La Mujer Maravilla	Los Enanitos Verdes
-157536	5	No Me Puedo Enamorar	Sebastian Mendoza
-159301	3	Sweet Summer	Los Enanitos Verdes
-161412	6	Balada 3D	Los Enanitos Verdes
-162735	2	Enamorado	Noche de Brujas
-162736	4	Enamorado de las Consecuencias de Tu Existencia en el Universo	El Jose, Ángela González
-162789	3	Estoy Dispuesto	Los Enanitos Verdes
-162790	3	Estoy Enamorado de Ti	Cala Vento
-165300	4	Mil Historias	Los Enanitos Verdes
-165676	2	No Me Vuelvo A Enamorar	Belinda
-166639	4	Sanda Midulata Enawa	Mervin Perera
-169581	2	Ay Dolores!	Los Enanitos Verdes
-171043	2	ENAMORADA DE LA MODA JUVENIL	Suu
-171044	3	Enamorado De Verdad	Rigo Tovar
-171191	2	FALL INLOVE!	ena mori
-172132	3	Hombre Vegetal	Los Enanitos Verdes
-173064	5	La Misma Luna	Los Enanitos Verdes
-174199	1	No Me Dejes Caer	Los Enanitos Verdes
-179818	2	Ena To Helidoni	Grigoris Bithikotsis
-179819	2	Enamorada	Amaral
-179871	3	Estoy enamorado	Donato Y Estefano, MARIA ESTHER ALIAGA
-181815	3	La Banda De La Esquina	Los Enanitos Verdes
-182473	4	Me Estoy Enamorando	La Banda Que Manda
-182488	5	Med ena foten utanför	Melissa Horn
-187406	3	Besos Violentos	Los Enanitos Verdes
-188712	4	El Enano Se Va del Circo	Los Caligaris
-191785	3	Necrofilia Enamorada	Armando Palomas
-191907	4	No Llores Por Su Amor	Los Enanitos Verdes
-196816	2	Chacarera Enamorada	Los Nocheros
-197686	3	Ella	Los Enanitos Verdes
-200891	3	Noche Cualquiera	Los Enanitos Verdes
-204703	2	Alma Enamorada	Grupo 5
-205748	1	Cocktail	Los Enanitos Verdes
-205971	5	Cuando te enamoras	El Polaco
-206557	5	Enamorada	Compay Segundo
-209137	3	Manzana	Los Enanitos Verdes
-215130	2	Dos Enamorados	Kevin Ortiz
-215291	3	El Umbral	Los Enanitos Verdes
-215780	3	Ganar	Los Enanitos Verdes
-215954	4	Gorda	Los Enanitos Verdes
-217349	5	La Luz De Tu Mirar	Los Enanitos Verdes
-218105	3	Milijon in ena	Klara Jazbec
-219135	1	Qué Bien Te Ves Enamorada	Joan Sebastian
-219373	3	Rosita	Los Enanitos Verdes
-224022	4	Encerrado Sin Amor	Los Enanitos Verdes
-225048	4	Houdini 2	Los Enanitos Verdes
-226610	3	Me Gusta Enamorarme	Los 3 Del Río
-227625	5	Polizonte	Los Enanitos Verdes
-228812	5	Sudar svetova	Ena, X
-232117	2	Cuando Te Enamores	Juan Pardo
-232654	3	El Temor	Los Enanitos Verdes
-235716	4	No Me Vuelvo a Enamorar	Gloria Estefan
-244534	2	Pa Enamorarte	Salserin
-244656	4	Pinceladas de Color	Los Enanitos Verdes
-245633	4	Soy un Espejo	Los Enanitos Verdes
-247655	5	A Cambio de Que,solo Los Tontos, Si Te Vuelves a Enamorar - Alacranero HitMix	Alacranes Musical
-249078	4	De Quien Estas Enamorada	Javier Solís
-249483	2	El Pais Del No Dormir	Los Enanitos Verdes
-252022	2	Mas Enamorado	Los Cadetes De Linares
-256844	1	Cables Sueltos	Los Enanitos Verdes
-257826	2	Enamorado del Amor	La Cantada
-260292	2	Me Deje Enamorar	Grupo Mojado
-260748	4	No Te Sobra Una Moneda?	Los Enanitos Verdes
-261738	3	Se Ena Fili Sou	Nikiforos Vithoulkas
-265077	2	Chiquillo Enamorado	Viento Y Sol
-265415	4	De Hoy en Más	Los Enanitos Verdes
-265444	3	Decir Que Si, Decir Que No	Los Enanitos Verdes
-265833	1	Enamorado Estoy De Ti	Los Charros
-268360	2	Me Dejó De Querer / Pechos Calientes / Voy A Morir Dentro Tuyo / Como No Estar Enamorado / Zorros Amantes / Las Piernas De Esa Muchacha	Grupo Trinidad
-268586	2	Mundo Enano	Virus
-268797	5	No Me Puedo Conformar	Los Enanitos Verdes
-268798	1	No Me Quiero Enamorar	Alex Wayne
-272249	3	Alrededor de Mí	Los Enanitos Verdes
-273828	4	Enamorada	Chetes
-276073	4	Me quiero enamorar	Hombres G
-277633	2	Si Te Enamoras	Gonzalo Aloras
-278858	3	Tu por Mi Yo por Ella / Qué Ganas / Te Voy a Enamorar / Antídoto	Chipote
-280844	2	Confesiones de un Fiel Enamorado	Hugo Segovia
-281385	1	El Viejo Y El Enano	Benjamin Rivera, La Tribu De Benjamín
-281472	2	Estar Enamorado	La Rondalla De Saltillo
-281474	2	Estoy En El Infierno	Los Enanitos Verdes
-288257	3	Caretas Sin Alma	Los Enanitos Verdes
-288979	2	El Mismo Juego	Los Enanitos Verdes
-289021	1	Enamorado De Ti (Tinku)	Jacha Inti
-290710	4	Kumbanquele	Los Enanitos Verdes
-299059	2	No sé estar enamorado	Jarabe De Palo
-299846	2	S' Ena Baglamadaki	Nikos Papazoglou
-300575	2	Te Puedo Enamorar	Vilma Palma e Vampiros
-301214	3	Tu Vigilante Enamorado	La K'onga
-301380	2	Vuelo Enamorado	Peteco Carabajal
-301905	2	Zamba De Enamorar	Los Chalchaleros
-303585	3	Enamorada	Sonido Mazter
-304476	3	I Agapi Mou Ena Vrady - Acoustic	Petros Bousoulopoulos
-321902	2	Chica Enamorada	La Banda De Lechuga
-324917	5	Mujer Enamorada	Emilio Navaira
-329676	6	Enamorados	Los Panchos
-332141	3	Mujer Enamorada	Luis Villegas
-339431	4	Loco Enamorado	Industria del Amor
-342527	3	Un Hombre Enamorado	La Incontenible Banda Astilleros
-343235	4	Zamba del Enamorado	Natalia Barrionuevo
-348507	7	Para Enamorarte	Ilan Chester
-356263	2	Palito bombón enano	Los Grosos
-361025	4	Enac	Skroz
-369127	6	Ei villiä länttä enää ole	Irwin Goodman
-369225	5	Enamorado Otra Vez	Conjunto Amanecer
-369643	2	Gatito enamorado	COLOLO MACEDO
-371533	4	Los Enamorados	Copleros
-372840	4	Prohibido Enamorarnos	Los Playeros
+1716	5	Enamorado tuyo	El Cuarteto De Nos
+2055	2	Como Fui A Enamorarme De Ti	Los Bukis
+2685	2	Tu Carcel	Los Enanitos Verdes
+2996	2	Me Enamora	Juanes
+3391	1	Estoy Enamorado	Wisin & Yandel
+3930	3	Amores Lejanos	Los Enanitos Verdes
+4040	5	El Enamorado	Los Titanes De Durango
+4225	1	Me Estoy Enamorando	La Mafia
+4238	4	Mi Primer Dia Sin Ti	Los Enanitos Verdes
+5839	4	Alma Enamorada	Banda Brava, Chalino Sanchez
+5951	7	Completamente Enamorados	Chayanne
+6277	3	Mariposas	Los Enanitos Verdes
+6286	2	Me Voy Enamorando	Arbise González, Chino & Nacho, Farruko
+7175	2	Me Enamoré	Shakira
+7794	3	Dulcemente Enamorada	Los Mier
+7820	4	Estar Enamorado	Golpe a Golpe
+9145	1	No Me Quiero Enamorar	Kalimba
+10346	3	No Te Enamores	Amenazzy, Farruko, Jay Wheeler
+10421	3	Por el Resto	Los Enanitos Verdes
+11295	5	Guitarras Blancas	Los Enanitos Verdes
+12499	2	Enamorado De Tus Ojos	Industria del Amor
+12773	7	la luna enamorada	Kali Uchis
+12899	6	Me Enamoro De Ti	Ricchi E Poveri
+13191	2	Si Te Vuelves A Enamorar	Bronco
+13606	3	Aunque Te Enamores	Juan Gabriel
+14377	5	Me Estoy Enamorando	Marca MP
+15020	4	Volver a Casa	Airbag, Los Enanitos Verdes
+15336	4	Cada Vez Que Digo Adiós	Los Enanitos Verdes
+15570	5	Estar enamorado	Raphael
+16026	4	Loco Enamorado	Abraham Mateo, Christian Daniel, Farruko
+16341	1	Pobre Tonto Enamorado	Los Temerarios
+16343	1	Poeta Enamorado	Grupo uno
+16623	4	Tan Enamorados	CNCO
+17971	3	Me Empiezo a Enamorar	Los Temerarios
+18175	3	Para Enamorarte	CNCO
+18696	1	Un Poeta Enamorado	Aventura
+19404	2	Enamorado De Ti	Glup!
+20325	4	Por Qué Me Fui A Enamorar de Ti	Mon Laferte
+21496	4	El Extraño del Pelo Largo	Los Enanitos Verdes
+21513	2	Enamorado De Ti	Conjunto Primavera
+23384	4	Amigos	Los Enanitos Verdes
+23895	2	Enamorate	Dvicio
+26356	2	Dos Enamorados	Industria del Amor
+26412	3	Enamorada	Miranda!
+26413	5	Enamorada y Herida	Yuridia
+27358	2	No Debi Enamorarme	Miguel Morales
+28165	2	Tus Viejas Cartas	Los Enanitos Verdes
+28952	3	Cosas de Enamorados	Juan Gabriel
+29004	4	De Mi Enamórate	Daniela Romo
+29216	3	Enamorado de la moda juvenil	Radio Futura
+30422	1	Que Locura Fue Enamorarme de Ti	Kevo DJ, La Banda De Lechuga
+32118	2	Enamorado de ti	La Nueva Luna
+36197	3	Me Estoy Enamorando	Jerry Rivera
+39395	4	Locamente Enamorado	Binomio de Oro de América
+39520	2	Me Enamora	Mau y Ricky
+39581	5	Mil Horas	Los Enanitos Verdes
+43190	5	Me Estoy Enamorando	Alejandro Fernández
+43199	3	Me Vuelvo A Enamorar	David Lee Garza
+43407	3	No Puedo Enamorarme de Ti	Joaquín Sabina
+46025	3	Enamorada	Pedrina y Rio
+47265	4	Mejor No Hablemos De Amor	Los Enanitos Verdes
+47504	3	No Me Verás	Los Enanitos Verdes
+48830	2	Tu enamorado	Pedro Infante
+48980	5	Volverme a Enamorar	Grupo Cimarron
+49171	1	Y Ahora Te Vas	Los Enanitos Verdes
+51610	4	Me ei olla enää me	SANNI
+52530	4	Si me enamoro	Mijares
+52629	2	Solo Dame Otra Oportunidad	Los Enanitos Verdes
+54212	3	Chico Enamorado	El Ezequiel
+54609	2	Ehi Ena Feggari Apopse	Pashalis Terzis
+54669	2	Ena Tsinganaki Eipe	Notis Sfakianakis
+54702	3	Estoy Enamorado	Pedro Capó, Thalia
+56178	3	No Me Vuelvo A Enamorar (I Won't Fall In Love Again)	Julio Iglesias
+56198	6	No Te Puedo Enamorar	Ha*Ash
+57904	3	Y Sigo Enamorado	José Luis Perales
+58394	2	Barkaidazu	En Tol Sarmiento, Eñaut Elorrieta
+58836	3	Completamente Enamorados	Eros Ramazzotti
+58924	2	Dale Pascual	Los Enanitos Verdes
+58954	3	De Mí Enamórate - En el Palacio de Bellas Artes	Juan Gabriel
+59243	1	Ena	Haustor
+59244	5	ENAMEL	SID
+63792	2	Cordillera	Los Enanitos Verdes
+64221	3	Enganchados (Te Quiero Demasiado - De Ti Me Enamore)	La Rama
+66884	3	Sos un Perdedor	Los Enanitos Verdes
+67069	3	Tan Solo Un Instante	Los Enanitos Verdes
+69000	3	Cuando Yo Era un Enano	Silvio Rodríguez
+69381	2	El Guerrero	Enanitos Verdes
+69470	3	Ena Karavi	Vasilis Papakonstadinou
+69471	2	Enamorada de un Amigo mio	Roberto Carlos
+70765	4	La Enamorada de un Amigo mio	Roberto Carlos
+72634	4	Sigo Enamorado	El Poder Del Norte
+75564	2	El Peón Enamorao	Jorge Guerrero
+75603	2	Enamórate de mi	Camilo Sesto
+75639	2	Estoy Enamorado de Ti	CNCO
+80529	2	Amor de Papel / Enamorado de Ti / En Libertad	Cachumba
+81778	3	Dose Ena Telos	Notis Sfakianakis
+85043	4	Quiero Enamorarme Mas	En Tu Presencia
+85197	2	Romance del Enamorado y la Muerte	Victor Jara
+86915	3	Yo Tomo Licor / Yo Me Enamoré	Damas Gratis
+88469	3	El Poeta Enamorado	Ciencias Naturales
+88512	2	Ena	Peggy Zina
+88513	2	Enamorado Estoy	La Nueva Luna
+89552	2	Ingrata	La Beriso, Los Enanitos Verdes
+91505	2	Si Te Vuelves a Enamorar	Tolidos
+91820	2	Sumar Tiempo No Es Sumar Amor	Los Enanitos Verdes
+93149	2	Algo Terminó Mal	Los Enanitos Verdes
+93242	3	Amigo	Los Enanitos Verdes
+93351	3	Atrapado por tu Corazón	Los Enanitos Verdes
+93358	4	Aún Sigo Cantando	Los Enanitos Verdes
+93430	2	Bailarina	Los Enanitos Verdes
+93623	4	Blanco Azul	Los Enanitos Verdes
+93690	2	Borracho y Loco	Los Enanitos Verdes
+93751	4	Buenos Momentos	Los Enanitos Verdes
+93773	2	Buscando la Manera	Los Enanitos Verdes
+93812	2	Cambia volve	Los Enanitos Verdes
+93863	2	Carmencita	Los Enanitos Verdes
+94040	5	Como Seduce el Mar	Los Enanitos Verdes
+94051	3	Conciencia Contra Reloj	Los Enanitos Verdes
+94125	5	Cuando Habla el Corazón	Los Enanitos Verdes
+94164	3	Dame Otra Oportunidad	Los Enanitos Verdes
+94260	2	Del Cairo a Paris	Los Enanitos Verdes
+94282	2	Derribando Sueños	Los Enanitos Verdes
+94556	4	El delfin	Los Enanitos Verdes
+94559	4	El Dia es Claro	Los Enanitos Verdes
+94563	4	El Extraño de Pelo Largo	Los Enanitos Verdes
+94575	1	El Metro balderas	Los Enanitos Verdes
+94592	3	El Puñal	Los Enanitos Verdes
+94605	1	El Viejo	Los Enanitos Verdes
+94611	4	Elena	Los Enanitos Verdes
+94676	3	Era un Angel	Los Enanitos Verdes
+94691	3	Es por Ti	Los Enanitos Verdes
+94692	4	Es Tan Fácil	Los Enanitos Verdes
+94693	3	Es una máquina	Los Enanitos Verdes
+94706	2	Esta Mañana	Los Enanitos Verdes
+94716	4	Eterna Soledad	Los Enanitos Verdes
+94840	2	Fiesta jurasica	Los Enanitos Verdes
+94947	2	Frances Limón	Los Enanitos Verdes
+95169	2	Guerra y Carnaval	Los Enanitos Verdes
+95342	3	Heroes al Fin	Los Enanitos Verdes
+95762	4	Igual que Ayer	Los Enanitos Verdes
+96234	3	Las Luces del Bar	Los Enanitos Verdes
+96577	2	Luz de Dia	Los Enanitos Verdes
+96578	3	Luz del Rio	Los Enanitos Verdes
+96692	2	Mayer	Los Enanitos Verdes
+96700	2	Me Cansé de Amarte	Los Enanitos Verdes
+96717	7	Me permiti Sonar	Los Enanitos Verdes
+96903	1	Mujer Maravilla	Los Enanitos Verdes
+96909	5	Muralla Verde	Los Enanitos Verdes
+97095	3	No la Dejes marchar	Los Enanitos Verdes
+97119	1	No se metan Más	Los Enanitos Verdes
+97430	3	Pasare por Ti	Los Enanitos Verdes
+97508	2	Piel	Los Enanitos Verdes
+97541	5	Pobre Tonto Enamorado	Nenito Vargas y los Plumas Negras
+97565	3	Por el Resto Vivo	Los Enanitos Verdes
+97672	2	Que Hacemos	Los Enanitos Verdes
+97673	4	Que Hacer Conmigo	Los Enanitos Verdes
+97744	2	Rebeca	Los Enanitos Verdes
+97948	3	Salpicandonos	Los Enanitos Verdes
+98051	2	Señor Disc Jockey	Los Enanitos Verdes
+98157	3	Si es Tan Fácil Dejarme	Los Enanitos Verdes
+98186	4	Siglos del Amor	Los Enanitos Verdes
+98191	2	Silencio Infinito	Los Enanitos Verdes
+98206	4	Simulacro de Tension	Los Enanitos Verdes
+98314	3	Sola	Los Enanitos Verdes
+98321	5	Solo Alguien como Vos	Los Enanitos Verdes
+98673	3	Te Pasa Algo Así	Los Enanitos Verdes
+98684	3	Te Vi en un Tren	Los Enanitos Verdes
+98708	2	Tengo un Sueño en mi Alma	Los Enanitos Verdes
+98711	3	Tentación	Los Enanitos Verdes
+98714	4	Tequila	Los Enanitos Verdes
+99026	3	Tibio Corazón	Los Enanitos Verdes
+99027	5	Tic Tac	Los Enanitos Verdes
+99051	2	Tipico Domingo	Los Enanitos Verdes
+99166	2	Tu Enamorado	José Alfredo Jiménez
+99247	3	Un Amigo es la Luz	Los Enanitos Verdes
+99249	2	Un Dia Bien	Los Enanitos Verdes
+99259	3	Una Absurda Canción de Amor	Los Enanitos Verdes
+99266	2	Una Noche en potrerillos	Los Enanitos Verdes
+99389	3	Vivir sin tu Amor	Los Enanitos Verdes
+99725	3	Y me aleje de Ti	Los Enanitos Verdes
+99730	4	Ya no Estaré	Los Enanitos Verdes
+99759	3	Yo pagaria	Los Enanitos Verdes
+99763	3	Yo te Vi en un Tren	Los Enanitos Verdes
+101050	3	Creo que me Enamoré	Vicentico
+101534	3	Enamorada	Belle Perez
+103235	5	Locamente Enamorada	Antho Mattei
+103492	2	Me Enamoras	Nicky Jam
+103869	5	No Te Enamores	Lola Club
+104249	2	Piel De Nopal	Los Enanitos Verdes
+105988	4	Verte Enamorada	Duelo
+106563	1	25. Artikulua	Eñaut Elorrieta, IDOIA
+107404	5	Bring On The Wonder	Susan Enan
+108474	2	Estoy Enamorado	Intocable
+112471	4	Soledad Enamorada	Ricardo Arjona
+112938	2	Te enamoraste de Ti	Ricardo Arjona
+115294	5	Celdas	Los Enanitos Verdes
+116063	3	Emeis Oi Dyo San Ena	Michalis Hatzigiannis
+116089	4	Enamorado	Tito "El Bambino"
+116090	2	Enamorado de Ti	La Inolvidable Banda Agua De La Llave
+122945	4	Cuanto Poder	Los Enanitos Verdes
+123454	2	Enamorada	Julissa
+126780	4	Quiero Enamorarme de Ti	Luis Silva
+126831	3	Realmente Enamorado	Jean Carlos Centeno
+131291	3	Ena Pesem	Vlado Kreslin
+131292	3	Enamorate de mí	Pesado
+133469	3	Loco Enamorado	AK-7
+139005	2	Cuando Te Enamores	R.K.M & Ken-Y
+139589	5	Enamorado	Tropicalísimo Apache
+139987	3	Futuro Mejor	Los Enanitos Verdes
+142559	6	No Estuvo Tan Mal	Los Enanitos Verdes
+143141	3	Polvo Enamorado	José José
+143152	2	Por culpa de una noche enamorada	Paloma San Basilio
+143158	3	¿Por qué? Dejaste que me enamorara	Pesado
+146069	4	Abrazando Ausencias	Los Enanitos Verdes
+146791	4	Bohemio Enamorado	Donato Poveda
+147385	2	Creo	Los Enanitos Verdes
+147419	3	Cuando Me Enamoro	Andrea Bocelli
+147969	3	Enamorada	JEANS
+150398	3	Mal De Amores	Los Enanitos Verdes
+156481	1	Enak Susunya - house	Faiha, Tjahjadi Djajanata
+156482	2	Enamorado	Sindrome
+157168	3	H.I.V.	Los Enanitos Verdes
+158490	3	Kui mind enam ei ole	Urmas Alender
+160149	3	Pasos	Los Enanitos Verdes
+160999	1	Si Te Vuelves a Enamorar	Los Poderosos Atómicos
+163042	3	Y Tú Que Vienes	Los Enanitos Verdes
+163759	4	Aunque te Enamores	Banda Pelillos
+167220	1	La Mujer Maravilla	Los Enanitos Verdes
+167886	2	Me Enamoré de una Zamba	Los Nocheros
+168355	5	No Me Puedo Enamorar	Sebastian Mendoza
+170193	3	Sweet Summer	Los Enanitos Verdes
+172363	6	Balada 3D	Los Enanitos Verdes
+173706	2	Enamorado	Noche de Brujas
+173707	4	Enamorado de las Consecuencias de Tu Existencia en el Universo	El Jose, Ángela González
+173761	3	Estoy Dispuesto	Los Enanitos Verdes
+173762	3	Estoy Enamorado de Ti	Cala Vento
+176324	4	Mil Historias	Los Enanitos Verdes
+176705	2	No Me Vuelvo A Enamorar	Belinda
+177679	4	Sanda Midulata Enawa	Mervin Perera
+180673	2	Ay Dolores!	Los Enanitos Verdes
+182180	2	ENAMORADA DE LA MODA JUVENIL	Suu
+182181	3	Enamorado De Verdad	Rigo Tovar
+182337	2	FALL INLOVE!	ena mori
+183289	3	Hombre Vegetal	Los Enanitos Verdes
+184233	5	La Misma Luna	Los Enanitos Verdes
+185393	1	No Me Dejes Caer	Los Enanitos Verdes
+191167	2	Ena To Helidoni	Grigoris Bithikotsis
+191168	2	Enamorada	Amaral
+191222	3	Estoy enamorado	Donato Y Estefano, MARIA ESTHER ALIAGA
+193219	3	La Banda De La Esquina	Los Enanitos Verdes
+193906	4	Me Estoy Enamorando	La Banda Que Manda
+193921	5	Med ena foten utanför	Melissa Horn
+199011	3	Besos Violentos	Los Enanitos Verdes
+200374	4	El Enano Se Va del Circo	Los Caligaris
+203546	3	Necrofilia Enamorada	Armando Palomas
+203670	4	No Llores Por Su Amor	Los Enanitos Verdes
+207340	1	Zamba Enamorada	Los Chalchaleros
+208666	2	Chacarera Enamorada	Los Nocheros
+209553	3	Ella	Los Enanitos Verdes
+212779	3	Noche Cualquiera	Los Enanitos Verdes
+216617	2	Alma Enamorada	Grupo 5
+217684	1	Cocktail	Los Enanitos Verdes
+217913	5	Cuando te enamoras	El Polaco
+218532	5	Enamorada	Compay Segundo
+221157	3	Manzana	Los Enanitos Verdes
+227265	2	Dos Enamorados	Kevin Ortiz
+227427	3	El Umbral	Los Enanitos Verdes
+227917	3	Ganar	Los Enanitos Verdes
+228092	4	Gorda	Los Enanitos Verdes
+229490	5	La Luz De Tu Mirar	Los Enanitos Verdes
+230250	3	Milijon in ena	Klara Jazbec
+231283	1	Qué Bien Te Ves Enamorada	Joan Sebastian
+231522	3	Rosita	Los Enanitos Verdes
+236220	4	Encerrado Sin Amor	Los Enanitos Verdes
+237249	4	Houdini 2	Los Enanitos Verdes
+238821	3	Me Gusta Enamorarme	Los 3 Del Río
+239838	5	Polizonte	Los Enanitos Verdes
+241035	5	Sudar svetova	Ena, X
+244436	2	Cuando Te Enamores	Juan Pardo
+245011	3	El Temor	Los Enanitos Verdes
+245069	5	Enamorado	Trio Los Panchos
+248191	4	No Me Vuelvo a Enamorar	Gloria Estefan
+257155	2	Pa Enamorarte	Salserin
+257277	4	Pinceladas de Color	Los Enanitos Verdes
+258254	4	Soy un Espejo	Los Enanitos Verdes
+260278	5	A Cambio de Que,solo Los Tontos, Si Te Vuelves a Enamorar - Alacranero HitMix	Alacranes Musical
+261726	4	De Quien Estas Enamorada	Javier Solís
+262145	2	El Pais Del No Dormir	Los Enanitos Verdes
+264746	2	Mas Enamorado	Los Cadetes De Linares
+269621	1	Cables Sueltos	Los Enanitos Verdes
+270603	2	Enamorado del Amor	La Cantada
+273071	2	Me Deje Enamorar	Grupo Mojado
+273528	4	No Te Sobra Una Moneda?	Los Enanitos Verdes
+274518	3	Se Ena Fili Sou	Nikiforos Vithoulkas
+277859	2	Chiquillo Enamorado	Viento Y Sol
+278197	4	De Hoy en Más	Los Enanitos Verdes
+278226	3	Decir Que Si, Decir Que No	Los Enanitos Verdes
+278615	1	Enamorado Estoy De Ti	Los Charros
+281142	2	Me Dejó De Querer / Pechos Calientes / Voy A Morir Dentro Tuyo / Como No Estar Enamorado / Zorros Amantes / Las Piernas De Esa Muchacha	Grupo Trinidad
+281368	2	Mundo Enano	Virus
+281579	5	No Me Puedo Conformar	Los Enanitos Verdes
+281580	1	No Me Quiero Enamorar	Alex Wayne
+285031	3	Alrededor de Mí	Los Enanitos Verdes
+286610	4	Enamorada	Chetes
+288855	4	Me quiero enamorar	Hombres G
+290415	2	Si Te Enamoras	Gonzalo Aloras
+291640	3	Tu por Mi Yo por Ella / Qué Ganas / Te Voy a Enamorar / Antídoto	Chipote
+293626	2	Confesiones de un Fiel Enamorado	Hugo Segovia
+294167	1	El Viejo Y El Enano	Benjamin Rivera, La Tribu De Benjamín
+294254	2	Estar Enamorado	La Rondalla De Saltillo
+294256	2	Estoy En El Infierno	Los Enanitos Verdes
+300183	2	A que me enamoro	Rafa Pons
+301060	3	Caretas Sin Alma	Los Enanitos Verdes
+301800	2	El Mismo Juego	Los Enanitos Verdes
+301853	1	Enamorado De Ti (Tinku)	Jacha Inti
+303554	4	Kumbanquele	Los Enanitos Verdes
+311990	2	No sé estar enamorado	Jarabe De Palo
+312777	2	S' Ena Baglamadaki	Nikos Papazoglou
+313506	2	Te Puedo Enamorar	Vilma Palma e Vampiros
+314145	3	Tu Vigilante Enamorado	La K'onga
+314311	2	Vuelo Enamorado	Peteco Carabajal
+314836	2	Zamba De Enamorar	Los Chalchaleros
+316516	3	Enamorada	Sonido Mazter
+317407	3	I Agapi Mou Ena Vrady - Acoustic	Petros Bousoulopoulos
+334833	2	Chica Enamorada	La Banda De Lechuga
+337848	5	Mujer Enamorada	Emilio Navaira
+342607	6	Enamorados	Los Panchos
+345072	3	Mujer Enamorada	Luis Villegas
+352362	4	Loco Enamorado	Industria del Amor
+355458	3	Un Hombre Enamorado	La Incontenible Banda Astilleros
+356166	4	Zamba del Enamorado	Natalia Barrionuevo
+361438	7	Para Enamorarte	Ilan Chester
+369194	2	Palito bombón enano	Los Grosos
+373956	4	Enac	Skroz
+382058	6	Ei villiä länttä enää ole	Irwin Goodman
+382156	5	Enamorado Otra Vez	Conjunto Amanecer
+382574	2	Gatito enamorado	COLOLO MACEDO
+384464	4	Los Enamorados	Copleros
+385771	4	Prohibido Enamorarnos	Los Playeros

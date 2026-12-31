@@ -1,30 +1,32 @@
-3332	3	Maracas	Alberto Vazquez, Joan Sebastian
-4698	3	Vida Vazia	Bruno & Marrone
-17044	2	No Vuelvas A Buscarme	Abraham Vazquez
-22256	4	Cómo No Amarla	Abraham Vazquez
-27453	2	Eu Chorava	Nininho Vaz Maia
-41703	2	Tarde vazia	Ira!
-63031	3	Si La Invitará Esta Noche	Alberto Vazquez
-65411	2	En Mí, No en Ti	Vazquez Sounds
-87294	3	Cosas	Alberto Vazquez
-94169	2	El Último Beso	Alberto Vazquez
-114414	2	Cuando Brilla La Luna	Alberto Vazquez
-122317	2	Encarcelamiento	Alberto Vazquez
-129504	4	Cuando la Noche Llega	Vazquez Sounds
-144391	3	16 Toneladas	Alberto Vazquez
-154017	3	Crazy For You	Jey Vazz, Vikki Gilmore
-164216	2	Inevitable	Alberto Vazquez
-226067	5	Le Donne	Valerio Lundini, Vazzanikki
-229887	1	Vazei o Douce Tin Stoli Tou (Βάζει Ο Ντούτσε Τη Στολή Του)	Sofia Vempo
-229888	3	Vazeih ma	Edmund
-245091	3	Sadness in the Night	Beto Vazquez Infinity, Jörg Michael, Tarja
-255091	3	Uno De Tantos	Alberto Vazquez
-291805	3	Nunzia	Vazzanikki
-292265	3	Promises Under the Rain	Beto Vazquez Infinity, Candice Night, Jörg Michael
-295640	10	Cadeira Vazia	Elza Soares
-309127	2	Anda Estragar-me Os Planos	Joana Barra Vaz
-333374	2	Serenata A La Luz De La Luna	Alberto Vazquez
-345758	2	Golden Hair	Beto Vazquez Infinity, Candice Night
-348779	5	Qué Manera De Perder	Alberto Vazquez
-358059	4	Through Times Part I	Beto Vazquez Infinity
-367792	2	Baila Rumbero	Johnny Vazquez
+3585	3	Maracas	Alberto Vazquez, Joan Sebastian
+5058	3	Vida Vazia	Bruno & Marrone
+18105	2	No Vuelvas A Buscarme	Abraham Vazquez
+23687	4	Cómo No Amarla	Abraham Vazquez
+29242	2	Eu Chorava	Nininho Vaz Maia
+44233	2	Tarde vazia	Ira!
+45645	7	Copo vazio	Gilberto Gil
+66740	3	Si La Invitará Esta Noche	Alberto Vazquez
+69466	2	En Mí, No en Ti	Vazquez Sounds
+75138	7	Copo vazio	Chico Buarque
+94079	3	Cosas	Alberto Vazquez
+101506	2	El Último Beso	Alberto Vazquez
+122941	2	Cuando Brilla La Luna	Alberto Vazquez
+131293	2	Encarcelamiento	Alberto Vazquez
+139003	4	Cuando la Noche Llega	Vazquez Sounds
+154290	3	16 Toneladas	Alberto Vazquez
+164680	3	Crazy For You	Jey Vazz, Vikki Gilmore
+175223	2	Inevitable	Alberto Vazquez
+238276	5	Le Donne	Valerio Lundini, Vazzanikki
+242115	1	Vazei o Douce Tin Stoli Tou (Βάζει Ο Ντούτσε Τη Στολή Του)	Sofia Vempo
+242116	3	Vazeih ma	Edmund
+257712	3	Sadness in the Night	Beto Vazquez Infinity, Jörg Michael, Tarja
+267860	3	Uno De Tantos	Alberto Vazquez
+304693	3	Nunzia	Vazzanikki
+305162	3	Promises Under the Rain	Beto Vazquez Infinity, Candice Night, Jörg Michael
+308571	10	Cadeira Vazia	Elza Soares
+322058	2	Anda Estragar-me Os Planos	Joana Barra Vaz
+346305	2	Serenata A La Luz De La Luna	Alberto Vazquez
+358689	2	Golden Hair	Beto Vazquez Infinity, Candice Night
+361710	5	Qué Manera De Perder	Alberto Vazquez
+370990	4	Through Times Part I	Beto Vazquez Infinity
+380723	2	Baila Rumbero	Johnny Vazquez

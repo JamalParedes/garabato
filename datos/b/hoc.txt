@@ -1,80 +1,81 @@
-18519	3	Hoch	Tim Bendzko
-27720	7	Hocus Pocus	Focus
-29793	1	Bück dich hoch	Deichkind
-30142	2	Ein Vogel wollte Hochzeit machen - 1	Rolf Zuckowski
-38325	2	The Hockey Song	Stompin' Tom Connors
-40067	5	hoch	CRO
-46515	4	Babes	Hockey Dad
-66031	2	Hoch im Norden	Santiano
-68178	3	So Hoch Der Himmel Ist	Johannes Hartl Und Freunde
-70859	2	Flieg' nicht so hoch mein kleiner Freund	Nicole
-71511	5	I Try	Hockey Dad
-78884	2	RRHH (Tinc una casa)	Dj Hochi, The Tyets
-82567	2	Hockey Teeth	Bahamas
-87358	3	Dajte vina hoću lom	Haris Dzinovic
-89012	5	Join the Club	Hockey Dad
-101765	4	I Need A Woman	Hockey Dad
-123183	1	Hochelaga	Alexandre Poulin
-130924	2	Hoch wie nie	Falco
-136766	6	Beautiful Losers	Alice Russell, Hocus Pocus
-139033	2	Hockey Skates	Kathleen Edwards
-140459	3	Lull City	Hockey Dad
-147331	2	Hoch und Tief	Rodscha aus Kambodscha und Tom Palme
-156543	5	Laura	Hockey Dad
-164409	5	Jump the Gun	Hockey Dad
-172086	2	Hochdruckgebiet	Von Wegen Lisbeth
-177673	3	Zu hoch am Himmel	Frei.Wild
-180813	1	Hoch am Berg	Alf Poier
-180814	3	Hoch im Norden	Jan Delay, Udo Lindenberg
-180815	3	Hoch in mein Himmel	Julian Grabmayer
-180853	6	Homely Feeling	Hockey Dad
-181702	3	Kdo hoče plesati z menoj	Zablujena generacija
-181787	2	Konis Hupen	Hoch Tirol
-184569	5	Song Away	Hockey
-189780	6	Hochzeit	Das Lumpenpack
-189781	2	Hochzeitstanz	Saltatio Mortis
-198677	5	Hoch oben	Dota Kehr
-199393	3	Ja, ich will (Hochzeitssong)	Hella von Sinnen, Rosenstolz
-207503	2	Hoch auf dem gelben Wagen	Die Alten Kameraden
-211591	1	Sweet Release	Hockey Dad
-213374	6	A Night Out With	Hockey Dad
-223052	6	Can't Have Them	Hockey Dad
-225464	3	Ik Hou Van Hockey	Wouter Bongers
-226983	7	Nestle Down	Hockey Dad
-230583	3	Zillertaler Hochzeitsmarsch	Marianne & Michael
-239300	4	After The Night Before	Molly Hocking
-241030	4	Dylan's Place	Hockey Dad
-241578	3	Füsse Hoch, Fernsehn an, Arschlecken	Eisenpimmel
-242075	2	Hochzeitslied	Alexander Scheer und Band, Anna Unterberger
-245230	3	Segel hoch	Mr. Hurley & Die Pulveraffen
-250915	3	If I Hock My Guitar	Delbert McClinton, Self-Made-Men
-262060	5	So Tired	Hockey Dad
-263227	2	Two Forever	Hockey Dad
-263810	2	Work	Hockey
-265539	6	Disappoint Me	Hockey Dad
-273359	5	Danny	Hockey Dad
-279456	4	With These Ashes	Gerard Chiusano, Mary Hochman
-279664	4	Zu hoch geflogen	Daniela Alfinito
-282404	2	Hunny Bunny	Hockey Dad
-290703	2	Kopf Hoch Und Arsch in Den Sattel	Jupiter Jones
-295808	7	Christmas by the Bay	Tim Hockenberry
-297270	2	Höchste Zeit - Instrumental	Rolf Zuckowski
-301588	6	Where I Came From	Hockey Dad
-304373	3	Hoch den Rock, rein den Stock	Die Kassierer
-305592	5	Macht hoch die Tür	Unheilig
-307335	3	Sterne hoch	Unheilig
-310197	3	Ein Hoch dem Bader	Die Streuner
-327381	4	Wanna Be Black	Hockey
-333321	2	Seaweed	Hockey Dad
-337833	4	Goldene Hochzeit	Olaf der Flipper
-338177	1	Hit Mix - Ich will fliegen / Wolke sieben / Diese nacht tanz ich nicht allein / Spieglein an der Wand / Zu hoch geflogen / Und wär' ich ne Träne	Daniela Alfinito
-338715	4	in the air hockey fire	The Low Anthem
-350702	4	Vom Himmel hoch, da komm ich her	Die Orthopädischen Strümpfe, Guildo Horn
-351059	3	Wir halten hoch das Kreuz	Feiert Jesus!, Samuel Jersak
-360542	5	Daumen hoch (für deine Liebe)	Olaf der Flipper
-361012	2	En d'r Nohbarschaff	Köster & Hocker, The Piano Has Been Drinking
-362582	3	It's Hockey Night in Canada	Lynn Miles
-366556	3	Vom Himmel hoch, da komm ich her	Gustav Anders
-367631	5	Arme hoch	Revolverheld
-369265	1	Es lebe hoch die Polizei	Die Schnitter
-375628	2	T's To Cross	Hockey Dad
+19666	3	Hoch	Tim Bendzko
+29510	7	Hocus Pocus	Focus
+31681	1	Bück dich hoch	Deichkind
+32086	2	Ein Vogel wollte Hochzeit machen - 1	Rolf Zuckowski
+40609	2	The Hockey Song	Stompin' Tom Connors
+42483	5	hoch	CRO
+49580	4	Babes	Hockey Dad
+59769	1	Hociquito de Raton	Bersuit Vergarabat
+70179	2	Hoch im Norden	Santiano
+72734	3	So Hoch Der Himmel Ist	Johannes Hartl Und Freunde
+75819	2	Flieg' nicht so hoch mein kleiner Freund	Nicole
+76507	5	I Try	Hockey Dad
+85232	2	RRHH (Tinc una casa)	Dj Hochi, The Tyets
+89171	2	Hockey Teeth	Bahamas
+94159	3	Dajte vina hoću lom	Haris Dzinovic
+95967	5	Join the Club	Hockey Dad
+109534	4	I Need A Woman	Hockey Dad
+132219	1	Hochelaga	Alexandre Poulin
+140508	2	Hoch wie nie	Falco
+146606	6	Beautiful Losers	Alice Russell, Hocus Pocus
+148893	2	Hockey Skates	Kathleen Edwards
+150323	3	Lull City	Hockey Dad
+157443	2	Hoch und Tief	Rodscha aus Kambodscha und Tom Palme
+167326	5	Laura	Hockey Dad
+175426	5	Jump the Gun	Hockey Dad
+183243	2	Hochdruckgebiet	Von Wegen Lisbeth
+188927	3	Zu hoch am Himmel	Frei.Wild
+192188	1	Hoch am Berg	Alf Poier
+192189	3	Hoch im Norden	Jan Delay, Udo Lindenberg
+192190	3	Hoch in mein Himmel	Julian Grabmayer
+192228	6	Homely Feeling	Hockey Dad
+193105	3	Kdo hoče plesati z menoj	Zablujena generacija
+193191	2	Konis Hupen	Hoch Tirol
+196075	5	Song Away	Hockey
+201485	6	Hochzeit	Das Lumpenpack
+201486	2	Hochzeitstanz	Saltatio Mortis
+210550	5	Hoch oben	Dota Kehr
+211266	3	Ja, ich will (Hochzeitssong)	Hella von Sinnen, Rosenstolz
+219495	2	Hoch auf dem gelben Wagen	Die Alten Kameraden
+223681	1	Sweet Release	Hockey Dad
+225498	6	A Night Out With	Hockey Dad
+235223	6	Can't Have Them	Hockey Dad
+237667	3	Ik Hou Van Hockey	Wouter Bongers
+239194	7	Nestle Down	Hockey Dad
+242817	3	Zillertaler Hochzeitsmarsch	Marianne & Michael
+251888	4	After The Night Before	Molly Hocking
+253633	4	Dylan's Place	Hockey Dad
+254184	3	Füsse Hoch, Fernsehn an, Arschlecken	Eisenpimmel
+254683	2	Hochzeitslied	Alexander Scheer und Band, Anna Unterberger
+257851	3	Segel hoch	Mr. Hurley & Die Pulveraffen
+263601	3	If I Hock My Guitar	Delbert McClinton, Self-Made-Men
+274840	5	So Tired	Hockey Dad
+276008	2	Two Forever	Hockey Dad
+276592	2	Work	Hockey
+278321	6	Disappoint Me	Hockey Dad
+286141	5	Danny	Hockey Dad
+292238	4	With These Ashes	Gerard Chiusano, Mary Hochman
+292446	4	Zu hoch geflogen	Daniela Alfinito
+295186	2	Hunny Bunny	Hockey Dad
+303547	2	Kopf Hoch Und Arsch in Den Sattel	Jupiter Jones
+308739	7	Christmas by the Bay	Tim Hockenberry
+310201	2	Höchste Zeit - Instrumental	Rolf Zuckowski
+314519	6	Where I Came From	Hockey Dad
+317304	3	Hoch den Rock, rein den Stock	Die Kassierer
+318523	5	Macht hoch die Tür	Unheilig
+320266	3	Sterne hoch	Unheilig
+323128	3	Ein Hoch dem Bader	Die Streuner
+340312	4	Wanna Be Black	Hockey
+346252	2	Seaweed	Hockey Dad
+350764	4	Goldene Hochzeit	Olaf der Flipper
+351108	1	Hit Mix - Ich will fliegen / Wolke sieben / Diese nacht tanz ich nicht allein / Spieglein an der Wand / Zu hoch geflogen / Und wär' ich ne Träne	Daniela Alfinito
+351646	4	in the air hockey fire	The Low Anthem
+363633	4	Vom Himmel hoch, da komm ich her	Die Orthopädischen Strümpfe, Guildo Horn
+363990	3	Wir halten hoch das Kreuz	Feiert Jesus!, Samuel Jersak
+373473	5	Daumen hoch (für deine Liebe)	Olaf der Flipper
+373943	2	En d'r Nohbarschaff	Köster & Hocker, The Piano Has Been Drinking
+375513	3	It's Hockey Night in Canada	Lynn Miles
+379487	3	Vom Himmel hoch, da komm ich her	Gustav Anders
+380562	5	Arme hoch	Revolverheld
+382196	1	Es lebe hoch die Polizei	Die Schnitter
+388559	2	T's To Cross	Hockey Dad

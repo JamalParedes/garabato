@@ -1,26 +1,26 @@
-28792	3	Sims	Lauv, Miquela
-76201	2	El miquel i l'Olga tornen	Manel
-147374	3	Honey	Joan Miquel Oliver
-175131	3	Rumba del Temps	Joan Miquel Oliver
-175757	3	Speak Up	Miquela
-189553	3	Hansel i gretel	Joan Miquel Oliver
-226699	2	Mil Bilions en Estrelletes	Joan Miquel Oliver
-276264	6	Mountain	Miqueas Lopez
-293090	2	St-Pierre et Miquelon	Hert Leblanc
-296170	1	Despedida	Churisqui Romero, Salvador Miqueri
-298081	2	La Ofrenda Marchita	Salvador Miqueri
-308994	4	Adonai Ro'i (Psalm 23)	Miqedem
-328872	3	Chasdei Adonai	Miqedem
-344437	4	Chanun Verachum	Miqedem
-351482	3	Ad Ana (Psalm 13)	Miqedem
-351511	4	Ahavti	Miqedem
-351803	2	Ashrei Ha'ish	Miqedem
-354878	4	Kovei Adonai	Miqedem
-359631	4	Ba'erev Yalin	Miqedem
-359698	4	Barchi Nafshi	Miqedem
-364951	2	Shabechuhu (Psalm 117)	Miqedem
-365016	2	Shir Chadash	Miqedem
-365017	3	Shir Lama'alot	Miqedem
-369165	4	El Olvido Absurdo	Salvador Miqueri
-371097	2	Kumi Roni	Miqedem
-375036	3	Washington Ways	Joan Miquel Oliver, Vacabou
+30618	3	Sims	Lauv, Miquela
+81960	2	El miquel i l'Olga tornen	Manel
+157488	3	Honey	Joan Miquel Oliver
+186351	3	Rumba del Temps	Joan Miquel Oliver
+186988	3	Speak Up	Miquela
+201256	3	Hansel i gretel	Joan Miquel Oliver
+238910	2	Mil Bilions en Estrelletes	Joan Miquel Oliver
+289046	6	Mountain	Miqueas Lopez
+306003	2	St-Pierre et Miquelon	Hert Leblanc
+309101	1	Despedida	Churisqui Romero, Salvador Miqueri
+311012	2	La Ofrenda Marchita	Salvador Miqueri
+321925	4	Adonai Ro'i (Psalm 23)	Miqedem
+341803	3	Chasdei Adonai	Miqedem
+357368	4	Chanun Verachum	Miqedem
+364413	3	Ad Ana (Psalm 13)	Miqedem
+364442	4	Ahavti	Miqedem
+364734	2	Ashrei Ha'ish	Miqedem
+367809	4	Kovei Adonai	Miqedem
+372562	4	Ba'erev Yalin	Miqedem
+372629	4	Barchi Nafshi	Miqedem
+377882	2	Shabechuhu (Psalm 117)	Miqedem
+377947	2	Shir Chadash	Miqedem
+377948	3	Shir Lama'alot	Miqedem
+382096	4	El Olvido Absurdo	Salvador Miqueri
+384028	2	Kumi Roni	Miqedem
+387967	3	Washington Ways	Joan Miquel Oliver, Vacabou

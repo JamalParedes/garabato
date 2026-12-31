@@ -1,36 +1,38 @@
-12931	4	Cajita De Cartón	Intocable
-30157	5	El Poema y la Caja	Siddhartha
-32889	3	Dark Eyed Cajun Woman	The Doobie Brothers
-44502	5	Mujer En La Caja	Enjambre
-60735	3	Final Caja Negra	Soda Stereo
-107521	2	Donde Te Escondes	La Caja De Pandora
-114023	2	Cajita Musical	Divididos
-124033	1	La Caja Del Diablo	Los Planetas
-129086	3	Caju	Silva
-135391	2	Un Bombo, una Caja	La Maravillosa Orquesta del Alcohol
-138042	1	El Cajoncito	Los Nuevos Rebeldes
-145411	2	Cajun Moon	Ricky Skaggs
-161806	2	Cajun Baby	Hank Williams, Jr.
-170979	1	El Cajoncito	El Potro De Sinaloa, Los Amables Del Norte
-178795	2	Cajitas Rectangulares	Emociones Clandestinas
-190500	1	Jag säger det nu	Cajsa Siik, Martin Ekman
-196672	1	Cajun Song	Gin Blossoms
-221559	4	When a Cajun Man Gets the Blues	Tab Benoit
-223017	2	Cajun Woman	Fairport Convention
-228679	2	St. Cajetan	Cracker
-231669	2	Cajun Love Song	Leon Russell
-240183	2	Cajun Girl	Little Feat
-256847	3	Cajun Born	Emmylou Harris
-257578	2	Don't Know How	Caj Morgan
-264916	4	Cajuns de l’an 2000	Fred Pellerin
-272891	1	Cajun Born	Johnny Cash
-288192	2	Cajita De Barro	Rana Santacruz
-301262	3	Una Caja Olvidada	Carlos Ann
-305872	1	Mudbuggin'	The Mudbugs Cajun & Zydeco Band
-310158	3	Du Kan Inte Dansa	Cajsa Nordh, Felix Nordh
-328738	1	Cajun Baby	Commander Cody and His Lost Planet Airmen
-344289	4	Cajun Caper	Glen Campbell
-353080	3	El Cajon	Lucy's Fur Coat
-353095	5	El onanista de la caja de sorpresas	Tam Tam Go!
-356611	2	Remolino	Cajale Cazazo, Sebastian Teysera
-361760	4	Hasta Que Salgas	Cajale Cazazo
+13701	4	Cajita De Cartón	Intocable
+32101	5	El Poema y la Caja	Siddhartha
+35049	3	Dark Eyed Cajun Woman	The Doobie Brothers
+47374	5	Mujer En La Caja	Enjambre
+58642	2	Cajon 5 Estrellas	Bersuit Vergarabat
+64360	3	Final Caja Negra	Soda Stereo
+107487	6	Cajuina	Caetano Veloso
+115901	2	Donde Te Escondes	La Caja De Pandora
+122538	2	Cajita Musical	Divididos
+133131	1	La Caja Del Diablo	Los Planetas
+138557	3	Caju	Silva
+145188	2	Un Bombo, una Caja	La Maravillosa Orquesta del Alcohol
+147897	1	El Cajoncito	Los Nuevos Rebeldes
+155388	2	Cajun Moon	Ricky Skaggs
+172761	2	Cajun Baby	Hank Williams, Jr.
+182107	1	El Cajoncito	El Potro De Sinaloa, Los Amables Del Norte
+190092	2	Cajitas Rectangulares	Emociones Clandestinas
+202206	1	Jag säger det nu	Cajsa Siik, Martin Ekman
+208518	1	Cajun Song	Gin Blossoms
+233719	4	When a Cajun Man Gets the Blues	Tab Benoit
+235187	2	Cajun Woman	Fairport Convention
+240901	2	St. Cajetan	Cracker
+243945	2	Cajun Love Song	Leon Russell
+252775	2	Cajun Girl	Little Feat
+269624	3	Cajun Born	Emmylou Harris
+270355	2	Don't Know How	Caj Morgan
+277698	4	Cajuns de l’an 2000	Fred Pellerin
+285673	1	Cajun Born	Johnny Cash
+300987	2	Cajita De Barro	Rana Santacruz
+314193	3	Una Caja Olvidada	Carlos Ann
+318803	1	Mudbuggin'	The Mudbugs Cajun & Zydeco Band
+323089	3	Du Kan Inte Dansa	Cajsa Nordh, Felix Nordh
+341669	1	Cajun Baby	Commander Cody and His Lost Planet Airmen
+357220	4	Cajun Caper	Glen Campbell
+366011	3	El Cajon	Lucy's Fur Coat
+366026	5	El onanista de la caja de sorpresas	Tam Tam Go!
+369542	2	Remolino	Cajale Cazazo, Sebastian Teysera
+374691	4	Hasta Que Salgas	Cajale Cazazo

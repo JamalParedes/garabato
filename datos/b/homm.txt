@@ -1,67 +1,67 @@
-11260	4	Un homme	Jérémy Frerot
-14166	8	Un homme et une femme - Instrumental	Francis Lai
-15413	4	Place des grands hommes	Patrick Bruel
-22845	5	Je Cherche Un Homme	Eartha Kitt
-29201	3	Un homme extraordinaire	Les Innocents
-37011	6	l'homme et l'oiseau	Barbara Pravi
-38887	3	Adieu mon homme	Pomme
-48458	3	Mantra	Dave Grohl, Josh Homme, Trent Reznor
-48980	2	Petit homme	Kolinga
-50010	1	Un homme libre	David Hallyday
-54267	6	Tout l'or des hommes	Céline Dion
-60348	3	Des hommes pareils	Francis Cabrel
-67479	3	P'tit homme	David Jalbert
-89309	7	Les hommes qui passent	Patricia Kaas
-111818	4	Tam tam l'homme prehisto	Michel Polnareff
-115758	5	Homme Sweet Homme	Zazie
-116300	3	Je suis l'homme	Merzhin
-116501	8	L'homme au bouquet de fleurs	Maxime Le Forestier
-120563	3	A Trick with No Sleeve	Alain Johannes, Dave Grohl, Josh Homme
-125470	4	Petit d'homme	Madame Monsieur, Trois Cafés Gourmands
-139082	2	Homme autonome	Damien Robitaille
-142755	1	Sur la route de Menphis	L'homme Brasier
-143597	1	Un homme ne doit pas pleurer	Chantal Pary
-148242	2	L'homme 7:00 up	Les Respectables
-148243	6	L'homme orange	Michel Jonasz
-151810	10	Tout pour un seul homme	Maurane
-155572	1	Homme de douleurs	Axe21 Musique
-156419	1	L'homme au cœur blessé	Georges Moustaki
-156420	3	L'homme des marais	Les Négresses Vertes
-156421	4	L'homme sans trucage	Dionysos, Jean Rochefort
-160058	3	Un homme à la mer	Étienne Daho
-166488	2	Rien qu'un homme	Alain Barrière
-170351	3	Comme un homme	Luke
-173023	2	L'homme pressé	Noir Désir
-176121	1	Tel un seul homme	Pierre Lapointe
-181834	6	La femme est l'avenir de l'homme	Jean Ferrat
-182644	4	Mon homme	Céline Dion
-188850	3	Être un homme comme vous	Ben L'Oncle Soul
-199421	2	Je ne suis qu'un homme	Johnny Hallyday
-199684	3	L'homme de la Mancha	Jacques Brel, Jean Claude Calon
-205655	4	Chez Max coiffeur pour hommes	Serge Gainsbourg
-209115	4	Mama (Nowo Homme Hon)	Flip Kowlier
-212483	9	Un homme et une femme	Patricia Kaas
-223129	2	Cet homme que voilà	Johnny Hallyday
-223537	4	De la perspective d'un vieil homme	Thierry Larose
-225922	2	L'homme-sandwich en collants	Bleu Jeans Bleu, Lisa LeBlanc
-225924	6	L'Ombre D'Un Homme	Ben L'Oncle Soul
-228343	4	Si j'étais un homme	Camélia Jordana
-233655	3	Hommat ei mee hyvin	Litku Klemetti
-244807	4	Quand les hommes s'ennuient	Tryo
-251173	2	Je ne suis qu'un homme	Alain Barrière
-255046	2	Un homme	Annie Villeneuve
-274692	7	Hommage au passant d'un soir	Yves Duteil
-292303	4	Quand les hommes vivront d'amour	Luce Dufault
-311467	4	Je suis un homme	Zazie
-324216	3	L'homme du moment	Alexis HK
-330533	5	Homme Run	The Ballroom Thieves
-331368	5	La marche des hommes	Soul & Sister
-347048	7	L'homme de l'aube	Dick Annegarn
-347705	2	Mes jours sont aussi noirs que mes nuits	L'Homme Parle
-348589	4	Petit d'homme	Frederik Mey
-350529	4	Un homme sans visage	Jonathan Personne
-362640	1	Je suis un homme	Arno
-364431	2	Pourquoi faut-il que les hommes s'ennuient	Jacques Brel
-371108	1	L'homme orchestre	Hugues Aufray
-371109	4	L'homme qui pleurait des larmes de verre	Michel Polnareff
-374803	2	Un homme solitaire	Les Fils De Joie, Olivier Hebert, Olivier de Joie
+12025	4	Un homme	Jérémy Frerot
+14984	8	Un homme et une femme - Instrumental	Francis Lai
+16336	4	Place des grands hommes	Patrick Bruel
+24342	5	Je Cherche Un Homme	Eartha Kitt
+31040	3	Un homme extraordinaire	Les Innocents
+39247	6	l'homme et l'oiseau	Barbara Pravi
+41194	3	Adieu mon homme	Pomme
+51574	3	Mantra	Dave Grohl, Josh Homme, Trent Reznor
+52127	2	Petit homme	Kolinga
+53194	1	Un homme libre	David Hallyday
+57513	6	Tout l'or des hommes	Céline Dion
+63951	3	Des hommes pareils	Francis Cabrel
+71876	3	P'tit homme	David Jalbert
+96309	7	Les hommes qui passent	Patricia Kaas
+120269	4	Tam tam l'homme prehisto	Michel Polnareff
+124340	5	Homme Sweet Homme	Zazie
+124910	3	Je suis l'homme	Merzhin
+125116	8	L'homme au bouquet de fleurs	Maxime Le Forestier
+129373	3	A Trick with No Sleeve	Alain Johannes, Dave Grohl, Josh Homme
+134684	4	Petit d'homme	Madame Monsieur, Trois Cafés Gourmands
+148942	2	Homme autonome	Damien Robitaille
+152643	1	Sur la route de Menphis	L'homme Brasier
+153493	1	Un homme ne doit pas pleurer	Chantal Pary
+158507	2	L'homme 7:00 up	Les Respectables
+158508	6	L'homme orange	Michel Jonasz
+162306	10	Tout pour un seul homme	Maurane
+166308	1	Homme de douleurs	Axe21 Musique
+167164	1	L'homme au cœur blessé	Georges Moustaki
+167165	3	L'homme des marais	Les Négresses Vertes
+167166	4	L'homme sans trucage	Dionysos, Jean Rochefort
+170973	3	Un homme à la mer	Étienne Daho
+177526	2	Rien qu'un homme	Alain Barrière
+181459	3	Comme un homme	Luke
+184189	2	L'homme pressé	Noir Désir
+187354	1	Tel un seul homme	Pierre Lapointe
+193238	6	La femme est l'avenir de l'homme	Jean Ferrat
+194079	4	Mon homme	Céline Dion
+200544	3	Être un homme comme vous	Ben L'Oncle Soul
+211295	2	Je ne suis qu'un homme	Johnny Hallyday
+211559	3	L'homme de la Mancha	Jacques Brel, Jean Claude Calon
+217589	4	Chez Max coiffeur pour hommes	Serge Gainsbourg
+221135	4	Mama (Nowo Homme Hon)	Flip Kowlier
+224582	9	Un homme et une femme	Patricia Kaas
+235308	2	Cet homme que voilà	Johnny Hallyday
+235721	4	De la perspective d'un vieil homme	Thierry Larose
+238126	2	L'homme-sandwich en collants	Bleu Jeans Bleu, Lisa LeBlanc
+238128	6	L'Ombre D'Un Homme	Ben L'Oncle Soul
+240563	4	Si j'étais un homme	Camélia Jordana
+246042	3	Hommat ei mee hyvin	Litku Klemetti
+257428	4	Quand les hommes s'ennuient	Tryo
+263861	2	Je ne suis qu'un homme	Alain Barrière
+267811	2	Un homme	Annie Villeneuve
+287474	7	Hommage au passant d'un soir	Yves Duteil
+305200	4	Quand les hommes vivront d'amour	Luce Dufault
+324398	4	Je suis un homme	Zazie
+337147	3	L'homme du moment	Alexis HK
+343464	5	Homme Run	The Ballroom Thieves
+344299	5	La marche des hommes	Soul & Sister
+359979	7	L'homme de l'aube	Dick Annegarn
+360636	2	Mes jours sont aussi noirs que mes nuits	L'Homme Parle
+361520	4	Petit d'homme	Frederik Mey
+363460	4	Un homme sans visage	Jonathan Personne
+375571	1	Je suis un homme	Arno
+377362	2	Pourquoi faut-il que les hommes s'ennuient	Jacques Brel
+384039	1	L'homme orchestre	Hugues Aufray
+384040	4	L'homme qui pleurait des larmes de verre	Michel Polnareff
+387734	2	Un homme solitaire	Les Fils De Joie, Olivier Hebert, Olivier de Joie

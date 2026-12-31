@@ -1,56 +1,194 @@
-2298	1	Birds Dont Sing	TV Girl
-8320	3	Guys Dont Like Me	It Boys!
-9270	5	Dontmakemefallinlove	Cuco
-11901	2	I DONT WANNA BE HERE	Daniel Javan, Nazaki, Rivio
-13079	4	Dontcha	The Internet
-14327	3	Absinthe	I DONT KNOW HOW BUT THEY FOUND ME
-18201	2	DONT WANT IT	Lil Nas X
-18768	3	Leave Me Alone	I DONT KNOW HOW BUT THEY FOUND ME
-22122	4	Bleed Magic	I DONT KNOW HOW BUT THEY FOUND ME
-23062	4	Mad IQs	I DONT KNOW HOW BUT THEY FOUND ME
-23179	3	Mx. Sinister	I DONT KNOW HOW BUT THEY FOUND ME
-23642	3	Social Climb	I DONT KNOW HOW BUT THEY FOUND ME
-28033	2	Kiss Goodnight	I DONT KNOW HOW BUT THEY FOUND ME
-28623	3	Razzmatazz	I DONT KNOW HOW BUT THEY FOUND ME
-29905	2	Clusterhug	I DONT KNOW HOW BUT THEY FOUND ME
-31723	6	Sugar Pills	I DONT KNOW HOW BUT THEY FOUND ME
-36168	3	Dont Know How	Ricky Montgomery
-36435	8	From The Gallows	I DONT KNOW HOW BUT THEY FOUND ME
-44638	6	Nobody Likes The Opening Band	I DONT KNOW HOW BUT THEY FOUND ME
-57428	6	Need You Here	I DONT KNOW HOW BUT THEY FOUND ME
-58753	4	They Dont Know	Chronixx
-58925	2	u dont kno me	Yot Club
-61809	2	Lights Go Down	I DONT KNOW HOW BUT THEY FOUND ME
-70553	2	dont say a word	Idealism
-71418	3	i dont love me	blackbear
-75049	2	Along The Way	Dontcry, Sleepermane
-77026	5	I DONT WANT 2 B UR FRIEND	Devon
-82711	5	I DONT TRUST U ANYMORE	Left at London
-86951	3	Boys Don’t Cry	I DONT KNOW HOW BUT THEY FOUND ME
-87601	2	Dont Fear the Reaper	Gus Black
-100572	7	dont ask dont tell	Tove Lo
-101756	2	I'm Working So You Dont Have To Try	Pity Party (Girls Club)
-122109	4	Dont Let Me Go	Goldfinger
-125162	4	Ocean	dontask
-129833	6	Dont Lose Hope	The Red Jumpsuit Apparatus
-131119	4	I Dont Give a Fuck	The Partisans
-161992	3	Christmas Drag	I DONT KNOW HOW BUT THEY FOUND ME
-188544	3	Dont Look Back	Killing Me Inside
-191479	4	Merry Christmas Everybody	I DONT KNOW HOW BUT THEY FOUND ME
-195186	3	Why Dontcha	West, Bruce & Laing
-213706	3	Another Life	Dontcry, Nokiaa
-216532	1	I Dont Wanna Know	Gabe Garcia
-227608	4	Please Dont Ask	Popsicle
-240935	3	Dont Move	Butch Walker
-255554	5	Why Dontcha All Get Fucked	Skyhooks
-258892	3	i dont care	Things Left Unsaid
-266983	4	i dont wanna be ur friend	awfultune
-284625	3	Please Dont Fall In Love	If You Drive By
-290047	2	I Dont Wanna	For I Am
-296915	5	Glad I Dont Know	The Lemonheads
-310108	9	Dont Let Me Be Lonely Tonight	Patricia Kaas
-329456	4	Dont Let Me Be Misunderstood	Jenn Grinels
-336269	2	Boys Dont Make Me Cry	Off Bloom
-342229	2	They Dont Make Em Like That Anymore	Troy Cassar-Daley
-342841	1	What The Devil Dont Know Wont Hurt Him	Madeline
-370341	2	I Dont Know - What To Call It	Stampeders
+2371	1	Birds Dont Sing	TV Girl
+2821	4	Dont Give Up	Bruno Mars
+3258	2	Baby Dont Break My Heart Slow	Taylor Swift
+3366	2	Dont Blame me	Taylor Swift
+3367	2	Dont Hate me For Loving You	Taylor Swift
+3368	3	Dont You	Taylor Swift
+3461	2	Highway Dont Care	Taylor Swift
+3891	1	You Dont Have To Call	Taylor Swift
+6895	1	Dont Bother	Shakira
+6896	5	Dont Wait Up	Shakira
+7520	1	We Dont Care	Kanye West
+7558	5	You Dont Care About me	Shakira
+8882	3	Guys Dont Like Me	It Boys!
+9872	2	Dont Be Gone Too Long	Ariana Grande
+9873	6	Dont Call me Angel	Ariana Grande
+9874	3	Dont Hurt Yourself	Beyoncé
+9875	5	Dontmakemefallinlove	Cuco
+10068	2	I Dont Care	Ariana Grande
+10069	4	I Dont Do Drugs	Ariana Grande
+10689	2	They Dont Know	Ariana Grande
+10814	4	Why Dont You Love me	Beyoncé
+10842	3	You Dont Know me	Ariana Grande
+12667	2	I DONT WANNA BE HERE	Daniel Javan, Nazaki, Rivio
+13858	4	Dontcha	The Internet
+15151	3	Absinthe	I DONT KNOW HOW BUT THEY FOUND ME
+19328	2	DONT WANT IT	Lil Nas X
+19934	3	Leave Me Alone	I DONT KNOW HOW BUT THEY FOUND ME
+21441	4	Dont Stop Till You Get Enough	Michael Jackson
+21442	9	Dont Walk Away	Michael Jackson
+22976	2	They Dont Care About Us	Michael Jackson
+23538	4	Bleed Magic	I DONT KNOW HOW BUT THEY FOUND ME
+23836	3	Dont Cry	Britney Spears
+23837	2	Dont Go Knocking On My Door	Britney Spears
+23838	5	Dont Let It Break Your Heart	Coldplay
+23839	5	Dont Let me Be The Last To Know	Britney Spears
+24573	4	Mad IQs	I DONT KNOW HOW BUT THEY FOUND ME
+24701	3	Mx. Sinister	I DONT KNOW HOW BUT THEY FOUND ME
+25203	3	Social Climb	I DONT KNOW HOW BUT THEY FOUND ME
+29823	2	Kiss Goodnight	I DONT KNOW HOW BUT THEY FOUND ME
+30448	3	Razzmatazz	I DONT KNOW HOW BUT THEY FOUND ME
+31818	2	Clusterhug	I DONT KNOW HOW BUT THEY FOUND ME
+32038	3	Dont Bother me	The Beatles
+32039	5	Dont Ever Change	The Beatles
+32040	3	Dont Let me Down	The Beatles
+32041	2	Dont Pass me By	The Beatles
+32471	1	Honey Dont	The Beatles
+32515	2	I Dont Want To See You Again	The Beatles
+32516	1	I Dont Want To Spoil The Party	The Beatles
+33397	2	Please Dont Bring Your Banjo Back	The Beatles
+33818	6	Sugar Pills	I DONT KNOW HOW BUT THEY FOUND ME
+34325	1	Why Dont We Do It In The Road	The Beatles
+38366	3	Dont Know How	Ricky Montgomery
+38367	5	Dont Stand So Close To me	The Police
+38368	3	Dont Stand So Close To me 86	The Police
+38656	8	From The Gallows	I DONT KNOW HOW BUT THEY FOUND ME
+41933	6	Dont Let Him Steal Your Heart Away	Phil Collins
+41934	1	Dont Look Now	Creedence Clearwater Revival
+41935	7	Dont Lose My Number	Phil Collins
+42580	6	I Dont Care Anymore	Phil Collins
+47526	6	Nobody Likes The Opening Band	I DONT KNOW HOW BUT THEY FOUND ME
+54541	2	Dont Leave me Now	Supertramp
+57969	2	Your Poppa Dont Mind	Supertramp
+59095	3	Dont Cry For me Argentina	Madonna
+60880	6	Need You Here	I DONT KNOW HOW BUT THEY FOUND ME
+61210	2	Papa Dont Preach	Madonna
+62283	4	They Dont Know	Chronixx
+62467	2	u dont kno me	Yot Club
+64062	2	Dont Go Breaking My Heart	Backstreet Boys
+64063	5	Dont Wanna Lose You Now	Backstreet Boys
+65468	2	Lights Go Down	I DONT KNOW HOW BUT THEY FOUND ME
+69263	4	Dont Go Away	Oasis
+69264	4	Dont Look Back In Anger	Oasis
+71056	2	Lord Dont Slow me Down	Oasis
+75459	4	Dont Ask me Why	Billy Joel
+75460	2	dont say a word	Idealism
+75461	4	Dont Worry Baby	Billy Joel
+76411	3	i dont love me	blackbear
+76412	1	I Dont Need	The Cranberries
+76413	6	I Dont Want To Be Alone	Billy Joel
+80494	2	Along The Way	Dontcry, Sleepermane
+81180	3	Charlie Dont Surf	The Clash
+82922	5	I DONT WANT 2 B UR FRIEND	Devon
+89319	5	I DONT TRUST U ANYMORE	Left at London
+89492	5	Ill Go Crazy If I Dont Go Crazy Tonight	U2
+93699	3	Boys Don’t Cry	I DONT KNOW HOW BUT THEY FOUND ME
+94427	2	Dont Fear the Reaper	Gus Black
+94428	7	Dont You Worry Bout a Thing	Stevie Wonder
+95566	2	I Dont Know Why	Stevie Wonder
+100365	3	Baby Please Dont Go	Aerosmith
+102414	3	I Dont Want To Miss a Thing	Aerosmith
+108215	7	dont ask dont tell	Tove Lo
+108216	9	Dont Be That Way	Frank Sinatra
+108217	2	Dont Bring me Down	David Bowie
+108218	5	Dont Look Down	David Bowie
+108219	2	Dont Stop	The Rolling Stones
+109430	5	I Dont Know Why	Frank Sinatra
+109431	5	I Dont Know Why	The Rolling Stones
+109525	2	I'm Working So You Dont Have To Try	Pity Party (Girls Club)
+111693	8	Please Dont Talk About me When im Gone	Frank Sinatra
+114172	4	You Dont Know me	Caetano Veloso
+119164	9	Please Dont Ask	Genesis
+123272	4	Dont Go Back To Rockville	R.E.M.
+123273	5	Dont Stop me Now	Queen
+124470	1	I Dont Sleep I Dream	R.E.M.
+128826	5	We Dont Run	Bon Jovi
+129168	3	You Dont Fool me	Queen
+129787	3	Baby Dont Run Away	George Harrison
+129796	1	Baby Please Dont Go	John Lennon
+130125	4	Boys Dont Cry	The Cure
+131066	4	Dont Back Down	Bruce Springsteen
+131067	4	Dont Let Me Go	Goldfinger
+131068	4	Dont Let me Wait Too Long	George Harrison
+131069	2	Dont Play me	Prince
+131070	2	Dont You Wish It Was True	Bruce Springsteen
+132430	5	I Dont Care Anymore	George Harrison
+132431	3	I Dont Want To Do It	George Harrison
+133933	5	Money Dont Matter 2 Night	Prince
+133996	2	Mr hydes Gone Dont Be Afraid	John Lennon
+134350	1	O Mary Dont You Weep	Bruce Springsteen
+134360	4	Ocean	dontask
+137343	2	Woman Dont You Cry For me	George Harrison
+139121	1	Death Dont Have no Mercy In This Land	Bob Dylan
+139351	2	Dont Ever Take Yourself Away	Bob Dylan
+139352	3	Dont Fall Apart On me Tonight	Bob Dylan
+139353	6	Dont Lose Hope	The Red Jumpsuit Apparatus
+139354	3	Dont Think Twice Its All Right	Bob Dylan
+140710	3	I Dont Believe You She Acts Like We Never Have Met	Bob Dylan
+140711	4	I Dont Give a Fuck	The Partisans
+140712	2	I Dont Hurt Anymore	Bob Dylan
+145826	1	You Dont Have To Do That	Bob Dylan
+156238	3	Dont	Elvis Presley
+156239	6	Dont Ask me Why	Elvis Presley
+156240	2	Dont Be Cruel	Elvis Presley
+156241	2	Dont Bust My Chops	Ramones
+156242	1	Dont Come Close	Ramones
+156243	3	Dont Cry Daddy	Elvis Presley
+156244	4	Dont Kill The Whale	Yes
+156245	4	Dont Leave me Now	Elvis Presley
+156246	5	Dont Let The Sun Go Down On me	Elton John
+156247	6	Dont Trust That Woman	Elton John
+156248	4	Dont Worry About me	Ramones
+157666	2	I Dont Care	Elton John
+157667	2	I Dont Care	Ramones
+157668	7	I Dont Even Know Myself	The Who
+157669	1	I Dont Mind	The Who
+157670	2	I Dont Wanna Be Tied	Elvis Presley
+157671	2	I Dont Wanna Go Down To The Basement	Ramones
+157672	3	I Dont Wanna Go On With You Like That	Elton John
+157673	1	I Dont Wanna Walk Around With You	Ramones
+157674	3	I Dont Want To	Elvis Presley
+157675	2	I Dont Want To Grow Up	Ramones
+157676	3	I Dont Want You	Ramones
+157823	3	I Really Dont Want To Know	Elvis Presley
+157972	4	If You Dont Come Back	Elvis Presley
+157980	3	If You Think I Dont Need You	Elvis Presley
+159309	3	Merry Christmas I Dont Want To Fight Tonight	Ramones
+160268	5	Please Dont Drag That String Around	Elvis Presley
+160269	3	Please Dont Leave	Ramones
+163093	5	You Dont Have To Say You Love	Elvis Presley
+163094	5	You Dont Have To Say You Love me	Elvis Presley
+163197	4	Youre So Square Baby I Dont Care	Elvis Presley
+172949	3	Christmas Drag	I DONT KNOW HOW BUT THEY FOUND ME
+173485	6	Dont Fall In Love With me	Bee Gees
+173486	4	Dont Forget me Ida	Bee Gees
+173487	2	Dont Forget To Remember	Bee Gees
+173488	5	Dont Forget To Remember me	Bee Gees
+173489	2	Dont Say Goodbye	Bee Gees
+174874	2	I Dont Know Why I Bother With Myself	Bee Gees
+174875	1	I Dont Think Its Funny	Bee Gees
+174876	3	I Dont Wanna Be The One	Bee Gees
+190924	5	Dont Be Careless Love	Paul McCartney
+190925	3	Dont Get Around Much Anymore	Paul McCartney
+190926	3	Dont Let It Bring You Down	Paul McCartney
+190927	4	Dont Make me Happy	Deep Purple
+192399	6	I Dont Know	Paul McCartney
+200198	3	Dont Look Back	Killing Me Inside
+203236	4	Merry Christmas Everybody	I DONT KNOW HOW BUT THEY FOUND ME
+207006	3	Why Dontcha	West, Bruce & Laing
+225831	3	Another Life	Dontcry, Nokiaa
+228670	1	I Dont Wanna Know	Gabe Garcia
+239820	4	Please Dont Ask	Popsicle
+253538	3	Dont Move	Butch Walker
+268328	5	Why Dontcha All Get Fucked	Skyhooks
+271669	3	i dont care	Things Left Unsaid
+279765	4	i dont wanna be ur friend	awfultune
+297407	3	Please Dont Fall In Love	If You Drive By
+302888	2	I Dont Wanna	For I Am
+309846	5	Glad I Dont Know	The Lemonheads
+323039	9	Dont Let Me Be Lonely Tonight	Patricia Kaas
+342387	4	Dont Let Me Be Misunderstood	Jenn Grinels
+349200	2	Boys Dont Make Me Cry	Off Bloom
+355160	2	They Dont Make Em Like That Anymore	Troy Cassar-Daley
+355772	1	What The Devil Dont Know Wont Hurt Him	Madeline
+383272	2	I Dont Know - What To Call It	Stampeders

@@ -1,69 +1,86 @@
 1398	2	Atrévete-Te-Te	Calle 13
-3436	5	Si tú te atreves	Luis Miguel
-7208	4	Dias Atrás	CPM 22
-14712	3	Eu Nasci Há 10 Mil Anos Atrás	Raul Seixas
-16437	4	Ex's And Oh's	Atreyu
-17214	4	Right Side Of The Bed	Atreyu
-21599	4	The Time Is Now	Atreyu
-24311	3	Atrae Mi Corazón	Marcos Brunet, Toma Tu Lugar
-26640	5	Ya No Mires Atrás	Luis Alberto Spinetta
-32110	3	Warrior	Atreyu, Travis Barker
-42564	3	Atrayendo	Lead, Madiel Lara
-43095	2	Dejate Atrapar	Binomio de Oro de América
-47346	5	Falling Down	Atreyu
-49265	3	Save Us	Atreyu
-57806	1	Pesadilla En El Parque De Atracciones	Los Planetas
-59290	5	You Give Love A Bad Name	Atreyu
-64462	6	Atrophy	The Red Jumpsuit Apparatus
-75186	3	Atrevida	Damas Gratis
-76070	2	Donde las Aguilas Se Atreven	Attaque 77
-80616	5	Ain't Love Grand	Atreyu
-81969	3	Esto Es un Atraco	Burning
-90927	6	Shameful	Atreyu
-92692	2	A Ti Atribuimos La Gloria	Miel San Marcos
-97602	2	Somehow	Travis Atreo
-107137	4	Correndo Atrás de Mim	Aviões do Forró
-112205	5	This Flesh A Tomb	Atreyu
-113540	4	Atrapado	Viento Y Sol
-113541	2	Atrás Do Trio Elétrico	Caetano Veloso
-120896	1	Atrapado Entre Tus Tetas	Delfino Marradeón, Grupo Marrano
-126564	6	Storm to Pass	Atreyu
-132428	2	Me estás atrapando otra vez	Mancha De Rolando
-136600	3	Atrophy	The Antlers
-136903	5	Bleeding Is A Luxury	Atreyu
-141118	3	no vuelvas a mirar atrás	Alaina Castillo
-144508	5	A Song For The Optimists	Atreyu
-146821	6	Galaxy Express	Atrey
-149397	1	No Voy a Mirar Atrás	Edgar Lira
-154175	3	Dead Weight	Atreyu
-161332	2	Atrapado	Los Tigres Del Norte
-161333	3	Atrapando Estrellas	Viento Y Sol
-169550	2	Atráeme A Ti	Iglesia Rey De Reyes & Claudio Freidzon
-173381	4	Lonely	Atreyu
-184746	4	Strange Powers Of Prophecy	Atreyu
-188706	2	El Charro Atravancao Con Sirenita Incluída	Armando Palomas
-204933	2	Atragantarnos	Sidonie
-204934	2	Atrapado en los Recuerdos	Sur 16
-226611	1	Me Gustas	Atrako Guachin
-231118	4	Atrapado	Camilo Sesto
-239663	2	Atrophy for Lethargy	Wayne Szalinski
-268140	1	Love Drunk	Travis Atreo
-280117	1	Atrevido	Los Gedes
-280118	3	Atribulado	Ramiro Turrubiates, Sacro Musical El Rapto
-295233	3	Atrevete	Chenoa
-302373	6	Atropine	Rainer Maria
-309230	3	Atrapado	Los Miserables
-309231	1	Atrapado Estoy	El Perro
-309232	5	Atrocidades de Margarita Cisneros	Remolke
-321372	3	Atrapando recuerdos	Carlos Ann
-332834	3	Por la Puerta de Atrás	Saratoga
-333383	2	Sette Uomini	Gli Atroci
-334002	2	Te dejo atras	Nihilismo
-341266	3	Si Te Atreves a Nacer	Los Suaves
-351432	2	A Nadie Le Interesa Si Quedás Atrás (Total Que...)	Vox Dei
-352530	3	Cómo Te Atreves	Morat
-353190	2	Eres Mi Vida	Atrako Guachin
-357657	2	The Atrocity	Biffy Clyro
-363188	3	Lola	Travis Atreo
-367682	2	Atrapado en Tu Amor	Alexis Fuentes
-367683	2	Atrapado / La Última Copa / Adoro	Bronco
+3728	5	Si tú te atreves	Luis Miguel
+5855	4	Atrévete	Calle 13
+7761	4	Dias Atrás	CPM 22
+11567	4	Me Estás Atrapando Otra Vez	Los Rodríguez
+15573	3	Eu Nasci Há 10 Mil Anos Atrás	Raul Seixas
+17456	4	Ex's And Oh's	Atreyu
+18293	4	Right Side Of The Bed	Atreyu
+22963	4	The Time Is Now	Atreyu
+25928	3	Atrae Mi Corazón	Marcos Brunet, Toma Tu Lugar
+28393	5	Ya No Mires Atrás	Luis Alberto Spinetta
+34246	3	Warrior	Atreyu, Travis Barker
+35962	2	La vereda de la puerta de atrás	Extremoduro
+45163	3	Atrayendo	Lead, Madiel Lara
+45767	2	Dejate Atrapar	Binomio de Oro de América
+50443	5	Falling Down	Atreyu
+52424	3	Save Us	Atreyu
+61286	1	Pesadilla En El Parque De Atracciones	Los Planetas
+62859	5	You Give Love A Bad Name	Atreyu
+68290	6	Atrophy	The Red Jumpsuit Apparatus
+68424	5	Besos Atrás	Silvio Rodríguez
+68923	4	Conteo Atrás	Silvio Rodríguez
+74472	10	As atrizes	Chico Buarque
+74497	10	Atrás Da Porta	Chico Buarque
+80655	3	Atrevida	Damas Gratis
+81763	2	Donde las Aguilas Se Atreven	Attaque 77
+84027	3	Me ests Atrapando Otra Vez	Andrés Calamaro
+84417	4	No Puedes Volver Atrás	Victor Jara
+86462	3	Un Rato Atrás	Babasonicos
+87164	5	Ain't Love Grand	Atreyu
+88561	3	Esto Es un Atraco	Burning
+93351	3	Atrapado por tu Corazón	Los Enanitos Verdes
+98095	6	Shameful	Atreyu
+99991	2	A Ti Atribuimos La Gloria	Miel San Marcos
+104985	2	Somehow	Travis Atreo
+107037	8	Atrás Da Verde E Rosa	Caetano Veloso
+115501	4	Correndo Atrás de Mim	Aviões do Forró
+119667	4	Se que lo atrapare	Viejas Locas
+120662	5	This Flesh A Tomb	Atreyu
+122038	4	Atrapado	Viento Y Sol
+122039	2	Atrás Do Trio Elétrico	Caetano Veloso
+129741	1	Atrapado Entre Tus Tetas	Delfino Marradeón, Grupo Marrano
+135868	6	Storm to Pass	Atreyu
+142086	2	Me estás atrapando otra vez	Mancha De Rolando
+146439	3	Atrophy	The Antlers
+146744	5	Bleeding Is A Luxury	Atreyu
+150986	3	no vuelvas a mirar atrás	Alaina Castillo
+154416	5	A Song For The Optimists	Atreyu
+156895	6	Galaxy Express	Atrey
+159752	1	No Voy a Mirar Atrás	Edgar Lira
+164853	3	Dead Weight	Atreyu
+172283	2	Atrapado	Los Tigres Del Norte
+172284	3	Atrapando Estrellas	Viento Y Sol
+180641	2	Atráeme A Ti	Iglesia Rey De Reyes & Claudio Freidzon
+180642	2	Atravesando el Aire	Attaque 77
+184558	4	Lonely	Atreyu
+196253	4	Strange Powers Of Prophecy	Atreyu
+197123	3	Todos Atrás y Dios de 9	Los Caballeros De La Quema
+198778	4	Atrapados en azul	Ismael Serrano
+200367	2	El Charro Atravancao Con Sirenita Incluída	Armando Palomas
+216853	2	Atragantarnos	Sidonie
+216854	2	Atrapado en los Recuerdos	Sur 16
+238822	1	Me Gustas	Atrako Guachin
+243381	4	Atrapado	Camilo Sesto
+252254	2	Atrophy for Lethargy	Wayne Szalinski
+256463	2	Miro atrás	M Clan
+280922	1	Love Drunk	Travis Atreo
+292899	1	Atrevido	Los Gedes
+292900	3	Atribulado	Ramiro Turrubiates, Sacro Musical El Rapto
+308164	3	Atrevete	Chenoa
+315304	6	Atropine	Rainer Maria
+322161	3	Atrapado	Los Miserables
+322162	1	Atrapado Estoy	El Perro
+322163	5	Atrocidades de Margarita Cisneros	Remolke
+334303	3	Atrapando recuerdos	Carlos Ann
+345765	3	Por la Puerta de Atrás	Saratoga
+346314	2	Sette Uomini	Gli Atroci
+346933	2	Te dejo atras	Nihilismo
+354197	3	Si Te Atreves a Nacer	Los Suaves
+364363	2	A Nadie Le Interesa Si Quedás Atrás (Total Que...)	Vox Dei
+365461	3	Cómo Te Atreves	Morat
+366121	2	Eres Mi Vida	Atrako Guachin
+370588	2	The Atrocity	Biffy Clyro
+376119	3	Lola	Travis Atreo
+380613	2	Atrapado en Tu Amor	Alexis Fuentes
+380614	2	Atrapado / La Última Copa / Adoro	Bronco

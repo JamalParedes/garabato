@@ -1,70 +1,71 @@
-13127	4	Es Mi Vida	Liran' Roll
-23426	2	Quiero Cambiar	Liran' Roll
-25416	6	Lirih	Ari Lasso
-39556	5	Donde Estará Mi Primavera	Leo Mattioli, Los Lirios De Santa Fe
-60501	2	Dulce Ivonne	Liran' Roll
-61678	3	La Flaca	Liran' Roll
-63731	2	Una Oportunidad	Liran' Roll
-71921	2	La Vida Es Corta	Liran' Roll
-72370	2	Memorias	Liran' Roll
-94774	2	Hay una Esperanza para el Mundo Hoy	Edgar Lira
-95433	3	Josefina	Liran' Roll
-97038	4	Quisiera	Liran' Roll
-106855	2	California	Liran' Roll
-112466	2	Una Falsa	Liran Roll
-114859	1	El Alcohol	Liran' Roll
-116624	1	Le Diré a las Estrellas	Liran' Roll
-117968	1	Porque Te Amo	Liran' Roll
-122276	2	El Tren	Liran' Roll
-130071	1	Eres Fuego	Liran' Roll
-132367	3	Mandar una Flor	Liran' Roll
-132912	2	No Todo Es Oro	Liran' Roll
-148564	2	Lirio De Los Lirios	Ricardo Rodriguez
-148882	3	Mario	Liran' Roll
-149397	1	No Voy a Mirar Atrás	Edgar Lira
-149666	2	Otra Vez	Liran' Roll
-157989	6	Per una lira	Lucio Battisti
-173719	4	Me Quema - Adiós Mundo Mío	Edgar Lira
-173874	2	Momentos	Liran' Roll
-177525	5	Yo Le Pregunto	Edgar Lira
-190802	1	La Guadalupana	Los Liricos Jr.
-197759	2	Este No Es Tu Día	Liran' Roll
-209186	3	Me Dicen Borracho	Los Lirios
-209410	2	Morir a Mí	Edgar Lira
-211232	2	Solo Cenizas Quedaron	Los Liricos, Rodolfo Aicardi
-223952	2	El Chopo	Liran' Roll
-224040	3	Entre el Cielo y el Fuego	Edgar Lira
-226232	3	Lirios	La Polla Records
-231635	4	Buscarte	Edgar Lira
-232698	2	En la Cantina	Liran' Roll
-234292	2	Jazz	Liran' Roll
-245852	2	Sustancia Distintiva	Liran' Roll
-245937	2	Tanto Tiempo	Liran' Roll
-246703	4	Tu Rostro	Liran' Roll
-248450	4	Boogie Boogie Huautla	Liran' Roll
-251238	5	Juan Bigotes	Liran Roll
-252068	3	Me Voy	Liran' Roll
-252105	1	Mes de Abril	Liran' Roll
-252249	2	Motel	Liran' Roll
-257255	1	Cristina	Liran' Roll
-257764	3	El Pasado	Liran' Roll
-261373	2	Quiero Volver a Ser Tu Amigo	Liran' Roll
-264550	2	Barco Azul	Liran' Roll
-265757	3	El Abuelo	Liran' Roll
-272119	2	Acteal	Liran' Roll
-273455	3	Delirio	Liran' Roll
-288970	2	El Grito	Liran' Roll
-295647	2	Califas	Liran' Roll
-301212	3	Tu sais lire	Les Innocents
-305208	1	La Morena	Liran' Roll
-305404	3	Lirih Penyair Murung	Dialog Dini Hari
-306369	3	Oye Mamá	Liran' Roll
-312548	2	No Te Vayas	Liran' Roll
-324814	8	Mille lire al mese	Natalino Otto
-324914	2	Muerto una Vez	Edgar Lira
-325093	3	No He Cambiado	Liran' Roll
-328871	2	Charly Brown	Liran' Roll
-339394	5	Lirios Marchitos	Trío Los Brillantes
-349563	3	Sour, Pt. 1	Lirr
-361062	3	Escuchad oh tierna madre	MOMENTOUS LIRICO
-373897	4	Symetryczno-liryczna	Enej
+13910	4	Es Mi Vida	Liran' Roll
+24971	2	Quiero Cambiar	Liran' Roll
+27095	6	Lirih	Ari Lasso
+41930	5	Donde Estará Mi Primavera	Leo Mattioli, Los Lirios De Santa Fe
+64110	2	Dulce Ivonne	Liran' Roll
+65329	3	La Flaca	Liran' Roll
+67461	2	Una Oportunidad	Liran' Roll
+76953	2	La Vida Es Corta	Liran' Roll
+77450	2	Memorias	Liran' Roll
+102121	2	Hay una Esperanza para el Mundo Hoy	Edgar Lira
+102784	3	Josefina	Liran' Roll
+104411	4	Quisiera	Liran' Roll
+115206	2	California	Liran' Roll
+120931	2	Una Falsa	Liran Roll
+123400	1	El Alcohol	Liran' Roll
+125244	1	Le Diré a las Estrellas	Liran' Roll
+126654	1	Porque Te Amo	Liran' Roll
+131250	2	El Tren	Liran' Roll
+139618	1	Eres Fuego	Liran' Roll
+142022	3	Mandar una Flor	Liran' Roll
+142601	2	No Todo Es Oro	Liran' Roll
+158860	2	Lirio De Los Lirios	Ricardo Rodriguez
+159204	3	Mario	Liran' Roll
+159752	1	No Voy a Mirar Atrás	Edgar Lira
+160034	2	Otra Vez	Liran' Roll
+168829	6	Per una lira	Lucio Battisti
+184900	4	Me Quema - Adiós Mundo Mío	Edgar Lira
+185060	2	Momentos	Liran' Roll
+188779	5	Yo Le Pregunto	Edgar Lira
+202531	1	La Guadalupana	Los Liricos Jr.
+209629	2	Este No Es Tu Día	Liran' Roll
+216306	4	200 liras	Estelares
+221211	3	Me Dicen Borracho	Los Lirios
+221442	2	Morir a Mí	Edgar Lira
+223312	2	Solo Cenizas Quedaron	Los Liricos, Rodolfo Aicardi
+236143	2	El Chopo	Liran' Roll
+236238	3	Entre el Cielo y el Fuego	Edgar Lira
+238441	3	Lirios	La Polla Records
+243908	4	Buscarte	Edgar Lira
+245057	2	En la Cantina	Liran' Roll
+246686	2	Jazz	Liran' Roll
+258473	2	Sustancia Distintiva	Liran' Roll
+258558	2	Tanto Tiempo	Liran' Roll
+259324	4	Tu Rostro	Liran' Roll
+261081	4	Boogie Boogie Huautla	Liran' Roll
+263926	5	Juan Bigotes	Liran Roll
+264796	3	Me Voy	Liran' Roll
+264834	1	Mes de Abril	Liran' Roll
+264982	2	Motel	Liran' Roll
+270032	1	Cristina	Liran' Roll
+270541	3	El Pasado	Liran' Roll
+274153	2	Quiero Volver a Ser Tu Amigo	Liran' Roll
+277332	2	Barco Azul	Liran' Roll
+278539	3	El Abuelo	Liran' Roll
+284901	2	Acteal	Liran' Roll
+286237	3	Delirio	Liran' Roll
+301791	2	El Grito	Liran' Roll
+308578	2	Califas	Liran' Roll
+314143	3	Tu sais lire	Les Innocents
+318139	1	La Morena	Liran' Roll
+318335	3	Lirih Penyair Murung	Dialog Dini Hari
+319300	3	Oye Mamá	Liran' Roll
+325479	2	No Te Vayas	Liran' Roll
+337745	8	Mille lire al mese	Natalino Otto
+337845	2	Muerto una Vez	Edgar Lira
+338024	3	No He Cambiado	Liran' Roll
+341802	2	Charly Brown	Liran' Roll
+352325	5	Lirios Marchitos	Trío Los Brillantes
+362494	3	Sour, Pt. 1	Lirr
+373993	3	Escuchad oh tierna madre	MOMENTOUS LIRICO
+386828	4	Symetryczno-liryczna	Enej

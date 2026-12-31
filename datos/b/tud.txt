@@ -1,48 +1,54 @@
-2026	6	Eu Te Vejo Em Tudo	Casa Worship
-4071	2	Tudo Que Você Quiser	Luan Santana
-8891	7	Tudo Que Ela Gosta De Escutar	Charlie Brown Jr.
-13158	5	Fica Tudo Bem	Anitta, Silva
-14149	7	Tudo O Que Você Podia Ser	Milton Nascimento
-19559	4	Tudo outra vez	Belchior
-21670	4	Tudo de Novo	Zezé Di Camargo & Luciano
-38482	1	Tudo O Que Eu Te Dou	Os Bandemónio, Pedro Abrunhosa
-38483	2	Tudo por Amor	Calema, Kataleya
-39422	3	Cuarenta Grados (Tudo a Ver Com Teu Olhar)	Magneto
-40878	3	Nem tudja senki	Follow The Flow
-41973	6	Tudo Bem	Lulu Santos
-41974	6	Tudo Mudar	Charlie Brown Jr.
-54299	3	Tudo Pro Alto	Charlie Brown Jr.
-59550	5	Amar é Tudo	Djavan
-62738	4	Quero Que Vá Tudo Pró Inferno	GNR
-66406	2	Jangan Tuduh Aku	Wali
-84451	5	Quero Que Vá Tudo Pro Inferno	Roberto Carlos
-85702	4	Tudo	Daniel Lüdtke
-90879	4	sempre estrago tudo	Elana Dara
-93157	3	Bem Mais Que Tudo (Above All)	Aline Barros, Michael W. Smith
-93907	5	Destruir Tudo de Novo	Dead Fish
-98468	2	Tudo Que Eu Sempre Sonhei	Pullovers
-105279	4	Tudo azul	Lulu Santos
-105280	3	Tudo para Dar	Mia Rose, Salvador Seixas
-113542	2	Au Innebunit Salcamii	Dan Stanciu, Tudor Gheorghe
-127370	6	Tudo Bem	Stay Homas
-127415	3	Typo	Discrete, Sistek, Tudor
-133926	3	Se Tudo Fosse Fácil	Michel Teló, Paula Fernandes
-135322	3	Tudom Milyen	Vad Fruttik
-141767	6	Quem Tem Um Amigo (Tem Tudo)	Emicida, Tokyo Ska Paradise Orchestra, Zeca Pagodinho
-143534	3	Tudo Que Vai	Capital Inicial, Samuel Rosa
-149919	2	Portofele, portofele	Ionel Tudorache
-154429	2	Dorul Calator	Dan Stanciu, Tudor Gheorghe
-166711	2	Se Tudo Mudar	Diana Lima
-183626	3	Pra Tudo Acontecer	Suricato
-193043	6	Se Tudo Pode Acontecer	Arnaldo Antunes
-203493	4	tudo	Linn da Quebrada
-215367	1	És Tudo o Que Eu Queria	Pega Monstro
-221177	2	Um Pouco de Tudo	Sugar Kane
-256968	3	Change My Shape	Sam Tudor
-278862	4	Tudo Passa	Darvin
-301216	3	Tudo por um beijo	Jorge Palma/Os Demitidos
-303294	3	Dialogo	Luca Tudisca
-334034	6	Temple Tudor	Kino
-334216	4	The Lady's Changing Home	Tudor Lodge
-342463	4	Tudo Floresce	Os Pontos Negros
-346013	1	Heksemutter lod en tudse	Grete Granerud
+2080	6	Eu Te Vejo Em Tudo	Casa Worship
+4431	2	Tudo Que Você Quiser	Luan Santana
+9461	7	Tudo Que Ela Gosta De Escutar	Charlie Brown Jr.
+13943	5	Fica Tudo Bem	Anitta, Silva
+14967	7	Tudo O Que Você Podia Ser	Milton Nascimento
+20778	4	Tudo outra vez	Belchior
+23045	4	Tudo de Novo	Zezé Di Camargo & Luciano
+34130	3	Tudo que Você Podía Ser	Milton Nascimento
+40770	1	Tudo O Que Eu Te Dou	Os Bandemónio, Pedro Abrunhosa
+40771	2	Tudo por Amor	Calema, Kataleya
+41790	3	Cuarenta Grados (Tudo a Ver Com Teu Olhar)	Magneto
+43345	3	Nem tudja senki	Follow The Flow
+44515	6	Tudo Bem	Lulu Santos
+44516	6	Tudo Mudar	Charlie Brown Jr.
+57546	3	Tudo Pro Alto	Charlie Brown Jr.
+63126	5	Amar é Tudo	Djavan
+66435	4	Quero Que Vá Tudo Pró Inferno	GNR
+69075	4	De que Vale Tudo Isso	Roberto Carlos
+70581	2	Jangan Tuduh Aku	Wali
+70840	2	Largo Tudo E venho te Buscar	Roberto Carlos
+72192	5	Quero que Tudo Va para o Inferno	Roberto Carlos
+73514	4	Tudo que Sonhei	Roberto Carlos
+91096	5	Quero Que Vá Tudo Pro Inferno	Roberto Carlos
+92382	4	Tudo	Daniel Lüdtke
+98043	4	sempre estrago tudo	Elana Dara
+100471	3	Bem Mais Que Tudo (Above All)	Aline Barros, Michael W. Smith
+101236	5	Destruir Tudo de Novo	Dead Fish
+105863	2	Tudo Que Eu Sempre Sonhei	Pullovers
+113533	4	Tudo azul	Lulu Santos
+113534	3	Tudo para Dar	Mia Rose, Salvador Seixas
+113535	9	Tudo se transformou	Caetano Veloso
+122040	2	Au Innebunit Salcamii	Dan Stanciu, Tudor Gheorghe
+136741	6	Tudo Bem	Stay Homas
+136786	3	Typo	Discrete, Sistek, Tudor
+143666	3	Se Tudo Fosse Fácil	Michel Teló, Paula Fernandes
+145118	3	Tudom Milyen	Vad Fruttik
+151647	6	Quem Tem Um Amigo (Tem Tudo)	Emicida, Tokyo Ska Paradise Orchestra, Zeca Pagodinho
+153430	3	Tudo Que Vai	Capital Inicial, Samuel Rosa
+160306	2	Portofele, portofele	Ionel Tudorache
+165124	2	Dorul Calator	Dan Stanciu, Tudor Gheorghe
+177752	2	Se Tudo Mudar	Diana Lima
+195096	3	Pra Tudo Acontecer	Suricato
+204834	6	Se Tudo Pode Acontecer	Arnaldo Antunes
+215392	4	tudo	Linn da Quebrada
+227503	1	És Tudo o Que Eu Queria	Pega Monstro
+233334	2	Um Pouco de Tudo	Sugar Kane
+269745	3	Change My Shape	Sam Tudor
+291644	4	Tudo Passa	Darvin
+314147	3	Tudo por um beijo	Jorge Palma/Os Demitidos
+316225	3	Dialogo	Luca Tudisca
+346965	6	Temple Tudor	Kino
+347147	4	The Lady's Changing Home	Tudor Lodge
+355394	4	Tudo Floresce	Os Pontos Negros
+358944	1	Heksemutter lod en tudse	Grete Granerud

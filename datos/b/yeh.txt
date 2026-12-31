@@ -1,62 +1,62 @@
-1653	5	Ballerina	Yehezkel Raz
-7214	3	Dil Ne Yeh Kaha Hain Dil Se	Alka Yagnik, Udit Narayan
-7957	6	Yeh Haseen Vadiyan Yeh Khula Aasman	A.R. Rahman, K. S. Chithra, S. P. Balasubrahmanyam
-10115	2	Yeh Dil Deewana	Hema Sardesai, Shankar Mahadevan, Sonu Nigam
-11348	2	Yeh Jism	Ali Azmat
-14271	3	Yeh Vaada Raha	Asha Bhosle, Kishore Kumar, R. D. Burman
-17721	3	Yeh Aaina	Amaal Mallik, Irshad Kamil, Shreya Ghoshal
-35385	2	Yeh Jo Des Hai Tera	A.R. Rahman
-40872	2	Nasha Yeh Pyar Ka	Udit Narayan
-41520	3	So Gaya Yeh Jahan	Jubin Nautiyal, Nitin Mukesh, Raaj Aashoo
-50316	1	Yeh Pal	Prateek Kuhad
-50317	2	Yeh Zindagi Hai	The Local Train
-54331	3	Um Oh Ah Yeh	MAMAMOO
-54657	3	Yehova Needu Mellulanu	Jessy Raj Paul, Raj Prakash Paul
-60850	2	Gazab Ka Hain Yeh Din	Amaal Mallik, Arijit Singh, Manoj Muntashir
-64075	2	Yeh Jo Mohabbat Hai	Kishore Kumar
-69261	1	Yeh Dosti Hum Nahin	Kishore Kumar, Manna Dey, R. D. Burman
-73114	3	Pyaar Ki Yeh Kahani	Gayatri Iyer, Sunidhi Chauhan, Vishal-Shekhar
-83191	2	Kora Kagaz Tha Yeh Man Mera	Kishore Kumar, Lata Mangeshkar
-92458	1	Yeh Kahan Aa Gaye Hum	Amitabh Bachchan, Lata Mangeshkar
-92459	4	Yeh Mera Diwanapan Hai	Mukesh
-92460	2	Yeh Saari Baat	Rochak Kohli
-92461	2	Yeh Sham Mastani	Kishore Kumar
-98987	2	Yeh Kya Hua	Kishore Kumar
-105813	3	Yehovah Yireh	John Jebaraj
-118379	2	Sar Kiye Yeh Pahar	Strings
-128004	3	Yeh Bekhudi, Deewangi	Sonu Nigam
-135945	2	Yeh Yeh	Matt Bianco
-160652	2	Yeh Dosti	Ankit Tiwari, Munna Dhiman
-165247	4	Mera Dil Yeh Pukare Aaja	Lata Mangeshkar
-165651	1	Nishmas Kol Chai	Yehuda Green
-177515	2	Yeh Lal Rang Kab Mujhe Chhodega	Kishore Kumar
-184790	5	Suhana Safar Aur Yeh Mausam	Mukesh
-186773	2	Aaj Ka Yeh Din	Aaghaaz
-195348	2	Yeh Tanhai	KK
-198496	2	Hashiveinu	Yehuda Green
-204224	2	Yeh Duniya Yeh Mehfil	Mohammed Rafi
-212589	2	Vehoair	Yehuda!
-213114	3	Yeh Hai Meri Kahani	Strings
-221806	2	Yeh Nain Dare Dare	Hemant Kumar
-221807	3	Yeh, Yeh, Yeh	Melanie C
-228236	2	Senao Ka Yehovah	NLAG Community, Shalom Shendre
-230433	2	Yeh Meri Family	Kavya-Kriti, Vaibhav Bundhoo
-231338	3	Betaab Dil Ki Tamanna Yehi Hai	Lata Mangeshkar
-232320	1	Di Rebbe Iz Do	Yehuda Green
-238951	1	Yeh Hai Bombay Meri Jaan	Geeta Dutt, Mohammed Rafi
-238952	2	Yeh Kahan Mil Gaye	KK
-238953	3	Yeh Kya Jagah Hai Doston	Asha Bhosle
-255686	3	Yeh Dil Na Hota Bechara	Kishore Kumar
-255687	3	Yeh Duniya Agar Mil Bhi Jaye To	Mohammed Rafi
-287126	4	Yeh Hai Reshmi Zulfon Ka Andhera	Asha Bhosle
-293395	1	Tere Mere Milan Ki Yeh Raina	Kishore Kumar, Lata Mangeshkar
-308724	5	Yeh Hawa Yeh Fiza Aa Bhi Ja	Mahendra Kapoor
-308725	2	Yeh Nah	The Gooch Palms
-308726	2	Yeh Sham Ki Tanhaiyan	Lata Mangeshkar
-318433	2	Mujhe Raat Din Yeh Khayal Hai	Mukesh
-320836	2	Yeh Shaam Aur Tera Naam	Alamgir
-327731	5	Yeh Kaun Chitrakar Hai	Mukesh
-335895	4	As I Stare at the Ocean Alone	Orphaned Land, Yehuda Poliker
-351161	5	Yeh Haseen Sham	Tina Sani
-351162	4	Yeh Raaten Yeh Mausam	Pankaj Mullick
-367116	2	Yuddhamu Yehovaade	Anil Kumar
+1656	5	Ballerina	Yehezkel Raz
+7767	3	Dil Ne Yeh Kaha Hain Dil Se	Alka Yagnik, Udit Narayan
+8510	6	Yeh Haseen Vadiyan Yeh Khula Aasman	A.R. Rahman, K. S. Chithra, S. P. Balasubrahmanyam
+10833	2	Yeh Dil Deewana	Hema Sardesai, Shankar Mahadevan, Sonu Nigam
+12114	2	Yeh Jism	Ali Azmat
+15091	3	Yeh Vaada Raha	Asha Bhosle, Kishore Kumar, R. D. Burman
+18825	3	Yeh Aaina	Amaal Mallik, Irshad Kamil, Shreya Ghoshal
+37549	2	Yeh Jo Des Hai Tera	A.R. Rahman
+43339	2	Nasha Yeh Pyar Ka	Udit Narayan
+44044	3	So Gaya Yeh Jahan	Jubin Nautiyal, Nitin Mukesh, Raaj Aashoo
+53507	1	Yeh Pal	Prateek Kuhad
+53508	2	Yeh Zindagi Hai	The Local Train
+57578	3	Um Oh Ah Yeh	MAMAMOO
+57912	3	Yehova Needu Mellulanu	Jessy Raj Paul, Raj Prakash Paul
+64477	2	Gazab Ka Hain Yeh Din	Amaal Mallik, Arijit Singh, Manoj Muntashir
+67817	2	Yeh Jo Mohabbat Hai	Kishore Kumar
+73980	1	Yeh Dosti Hum Nahin	Kishore Kumar, Manna Dey, R. D. Burman
+78310	3	Pyaar Ki Yeh Kahani	Gayatri Iyer, Sunidhi Chauhan, Vishal-Shekhar
+89807	2	Kora Kagaz Tha Yeh Man Mera	Kishore Kumar, Lata Mangeshkar
+99742	1	Yeh Kahan Aa Gaye Hum	Amitabh Bachchan, Lata Mangeshkar
+99743	4	Yeh Mera Diwanapan Hai	Mukesh
+99744	2	Yeh Saari Baat	Rochak Kohli
+99745	2	Yeh Sham Mastani	Kishore Kumar
+106394	2	Yeh Kya Hua	Kishore Kumar
+114121	3	Yehovah Yireh	John Jebaraj
+127085	2	Sar Kiye Yeh Pahar	Strings
+137414	3	Yeh Bekhudi, Deewangi	Sonu Nigam
+145766	2	Yeh Yeh	Matt Bianco
+171581	2	Yeh Dosti	Ankit Tiwari, Munna Dhiman
+176271	4	Mera Dil Yeh Pukare Aaja	Lata Mangeshkar
+176680	1	Nishmas Kol Chai	Yehuda Green
+188768	2	Yeh Lal Rang Kab Mujhe Chhodega	Kishore Kumar
+196297	5	Suhana Safar Aur Yeh Mausam	Mukesh
+198354	2	Aaj Ka Yeh Din	Aaghaaz
+207171	2	Yeh Tanhai	KK
+210369	2	Hashiveinu	Yehuda Green
+216123	2	Yeh Duniya Yeh Mehfil	Mohammed Rafi
+224697	2	Vehoair	Yehuda!
+225234	3	Yeh Hai Meri Kahani	Strings
+233967	2	Yeh Nain Dare Dare	Hemant Kumar
+233968	3	Yeh, Yeh, Yeh	Melanie C
+240453	2	Senao Ka Yehovah	NLAG Community, Shalom Shendre
+242663	2	Yeh Meri Family	Kavya-Kriti, Vaibhav Bundhoo
+243608	3	Betaab Dil Ki Tamanna Yehi Hai	Lata Mangeshkar
+244650	1	Di Rebbe Iz Do	Yehuda Green
+251532	1	Yeh Hai Bombay Meri Jaan	Geeta Dutt, Mohammed Rafi
+251533	2	Yeh Kahan Mil Gaye	KK
+251534	3	Yeh Kya Jagah Hai Doston	Asha Bhosle
+268462	3	Yeh Dil Na Hota Bechara	Kishore Kumar
+268463	3	Yeh Duniya Agar Mil Bhi Jaye To	Mohammed Rafi
+299908	4	Yeh Hai Reshmi Zulfon Ka Andhera	Asha Bhosle
+306314	1	Tere Mere Milan Ki Yeh Raina	Kishore Kumar, Lata Mangeshkar
+321655	5	Yeh Hawa Yeh Fiza Aa Bhi Ja	Mahendra Kapoor
+321656	2	Yeh Nah	The Gooch Palms
+321657	2	Yeh Sham Ki Tanhaiyan	Lata Mangeshkar
+331364	2	Mujhe Raat Din Yeh Khayal Hai	Mukesh
+333767	2	Yeh Shaam Aur Tera Naam	Alamgir
+340662	5	Yeh Kaun Chitrakar Hai	Mukesh
+348826	4	As I Stare at the Ocean Alone	Orphaned Land, Yehuda Poliker
+364092	5	Yeh Haseen Sham	Tina Sani
+364093	4	Yeh Raaten Yeh Mausam	Pankaj Mullick
+380047	2	Yuddhamu Yehovaade	Anil Kumar

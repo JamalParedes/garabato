@@ -1,30 +1,31 @@
-4887	6	Dil	Kaushik-Guddu, Kunaal Vermaa, Raghav Chaitanya
-47598	2	Gudugudiya Sedi Nodo	Raghu Dixit
-51803	3	Gudbye Anjing	Steven & Coconuttreez
-84282	4	Patakha Guddi	A.R. Rahman
-85971	3	Wellerman Deutsch [Sea Shanty]	Gude Doc
-110332	2	Norrländska präriens gudinna	Olle Ljungström
-113652	2	Bara Du Gud	Mathias Danielsson, Pingst
-148170	2	Kimcil	Serempet Gudal
-182711	9	Mr. Guder	Carpenters
-191553	5	Miraklenes Gud	Acta lovsang
-198397	2	Gud Din Skjønnhet	Rudi Myntevik
-218112	6	Min Gud	Arvid Pettersen
-219610	2	Semarangan	Serempet Gudal
-224673	4	Gudene vet	Marthe Wang
-225230	2	I'll Be Your Man	Skylar Gudasz
-229645	2	Treenig Gud	Filadelfiakirken
-242822	3	Jeg Er Guden, I Er Tjenerne	Myrkur
-245423	3	Sjung Halleluja (Och prisa Gud)	Orup
-251408	2	Kung Midas	Navid Modiri & Gudarna
-289422	4	George Gudger's Overalls	Doc Watson
-289608	3	Gud, Hvor Du Er Deilig	Bjelleklang
-310953	5	Hisingen Luktar Gräs	Navid Modiri & Gudarna
-313351	3	Selaput Dara	Serempet Gudal
-314894	4	Wo wollen wir hin	Jazzy Gudd, Nico Suave
-316771	5	Fri Fot	Navid Modiri & Gudarna
-325204	2	Nær Deg Gud	Sweet Sunday
-330821	2	I väntan på stormen	Harriet Olsson, Navid Modiri & Gudarna
-351907	3	Bare Du Er Gud	Rudi Myntevik
-361683	3	Gudbay	Miguel Mateos
-369558	4	Fram lilla flyktingbarn	Navid Modiri & Gudarna
+5247	6	Dil	Kaushik-Guddu, Kunaal Vermaa, Raghav Chaitanya
+31641	6	Bola de Meia Bola de Gude	Milton Nascimento
+50700	2	Gudugudiya Sedi Nodo	Raghu Dixit
+55016	3	Gudbye Anjing	Steven & Coconuttreez
+90924	4	Patakha Guddi	A.R. Rahman
+92655	3	Wellerman Deutsch [Sea Shanty]	Gude Doc
+118760	2	Norrländska präriens gudinna	Olle Ljungström
+122151	2	Bara Du Gud	Mathias Danielsson, Pingst
+158430	2	Kimcil	Serempet Gudal
+194147	9	Mr. Guder	Carpenters
+203312	5	Miraklenes Gud	Acta lovsang
+210269	2	Gud Din Skjønnhet	Rudi Myntevik
+230258	6	Min Gud	Arvid Pettersen
+231761	2	Semarangan	Serempet Gudal
+236874	4	Gudene vet	Marthe Wang
+237433	2	I'll Be Your Man	Skylar Gudasz
+241871	2	Treenig Gud	Filadelfiakirken
+255431	3	Jeg Er Guden, I Er Tjenerne	Myrkur
+258044	3	Sjung Halleluja (Och prisa Gud)	Orup
+264096	2	Kung Midas	Navid Modiri & Gudarna
+302258	4	George Gudger's Overalls	Doc Watson
+302444	3	Gud, Hvor Du Er Deilig	Bjelleklang
+323884	5	Hisingen Luktar Gräs	Navid Modiri & Gudarna
+326282	3	Selaput Dara	Serempet Gudal
+327825	4	Wo wollen wir hin	Jazzy Gudd, Nico Suave
+329702	5	Fri Fot	Navid Modiri & Gudarna
+338135	2	Nær Deg Gud	Sweet Sunday
+343752	2	I väntan på stormen	Harriet Olsson, Navid Modiri & Gudarna
+364838	3	Bare Du Er Gud	Rudi Myntevik
+374614	3	Gudbay	Miguel Mateos
+382489	4	Fram lilla flyktingbarn	Navid Modiri & Gudarna

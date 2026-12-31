@@ -1,68 +1,68 @@
-23345	3	Paperthin Hymn	Anberlin
-42358	4	A Day Late	Anberlin
-42770	5	Breaking	Anberlin
-54110	2	The Resistance	Anberlin
-57449	3	Never Take Friendship Personal	Anberlin
-64251	4	Adelaide	Anberlin
-70304	4	Creep - Acoustic	Anberlin
-77686	2	Little Tyrants	Anberlin
-79814	5	Time & Confusion	Anberlin
-85484	4	(The Symphony Of) Blase'	Anberlin
-86365	5	A Whisper & A Clamor	Anberlin
-91246	5	Stationary Stationery	Anberlin
-97089	3	Reclusion	Anberlin
-99551	4	Audrey, Start The Revolution!	Anberlin
-100321	2	Dance, Dance, Christa Paffgen	Anberlin
-101925	3	Inevitable	Anberlin
-107909	4	(*Fin)	Anberlin
-115636	3	Hello Alone	Anberlin
-130523	2	Glass To The Arson	Anberlin
-133690	5	Retrace	Anberlin
-134492	2	Stranger Ways	Anberlin
-136556	3	Art Of War	Anberlin
-143901	4	We Owe This To Ourselves	Anberlin
-145319	4	Breathe	Anberlin
-145406	3	Cadence	Anberlin
-145644	1	Closer	Anberlin
-146732	2	Foreign Language	Anberlin
-147179	3	Hearing Voices	Anberlin
-149248	3	Naive Orleans	Anberlin
-151956	3	Uncanny	Anberlin
-152165	2	We Are Destroyer	Anberlin
-159331	2	Take Me (As You Found Me)	Anberlin
-159577	2	The Haunting	Anberlin
-159889	3	To The Wolves	Anberlin
-162452	4	Disappear	Anberlin
-167003	2	Soft Skeletons	Anberlin
-169548	2	Atonement	Anberlin
-170025	3	Burn Out Brighter (Northern Lights)	Anberlin
-173443	2	Losing It All	Anberlin
-175656	3	Someone Anyone	Anberlin
-178936	4	Change The World (Lost Ones)	Anberlin
-182293	3	Love Song	Anberlin
-191557	6	miserabile visu {ex malo bonum}	Anberlin
-192507	5	Pray Tell	Anberlin
-194190	2	The Promise	Anberlin
-196111	3	Autobahn	Anberlin
-204897	3	Armageddon	Anberlin
-205771	3	Cold War Transmissions	Anberlin
-222771	4	Birds of Prey	Anberlin
-229823	2	Unstable	Anberlin
-230063	3	We Dreamt In Heist	Anberlin
-238437	6	Velvet Covered Brick	Anberlin
-239785	6	Banshee	Anberlin
-240772	3	Desires	Anberlin
-241695	1	God, Drugs & Sex	Anberlin
-248085	3	Asking	Anberlin
-249233	3	Dissenter	Anberlin
-252193	2	Modern Age	Anberlin
-252790	2	Orpheum	Anberlin
-255029	5	Type Three	Anberlin
-259916	3	Like A Rolling Stone	Anberlin
-267261	3	IJSW	Anberlin
-276790	5	Other Side	Anberlin
-277408	4	Safe Here	Anberlin
-284125	3	No Love To Speak	Anberlin
-297753	2	Innocent	Anberlin
-316975	3	Haight Street	Anberlin
-344825	3	Dein Anblick	Schandmaul
+24883	3	Paperthin Hymn	Anberlin
+44923	4	A Day Late	Anberlin
+45390	5	Breaking	Anberlin
+57354	2	The Resistance	Anberlin
+60902	3	Never Take Friendship Personal	Anberlin
+68025	4	Adelaide	Anberlin
+75183	4	Creep - Acoustic	Anberlin
+83722	2	Little Tyrants	Anberlin
+86251	5	Time & Confusion	Anberlin
+92157	4	(The Symphony Of) Blase'	Anberlin
+93066	5	A Whisper & A Clamor	Anberlin
+98440	5	Stationary Stationery	Anberlin
+104463	3	Reclusion	Anberlin
+107039	4	Audrey, Start The Revolution!	Anberlin
+107929	2	Dance, Dance, Christa Paffgen	Anberlin
+109719	3	Inevitable	Anberlin
+116301	4	(*Fin)	Anberlin
+124215	3	Hello Alone	Anberlin
+140091	2	Glass To The Arson	Anberlin
+143421	5	Retrace	Anberlin
+144252	2	Stranger Ways	Anberlin
+146395	3	Art Of War	Anberlin
+153797	4	We Owe This To Ourselves	Anberlin
+155289	4	Breathe	Anberlin
+155383	3	Cadence	Anberlin
+155643	1	Closer	Anberlin
+156803	2	Foreign Language	Anberlin
+157279	3	Hearing Voices	Anberlin
+159593	3	Naive Orleans	Anberlin
+162461	3	Uncanny	Anberlin
+162676	2	We Are Destroyer	Anberlin
+170223	2	Take Me (As You Found Me)	Anberlin
+170474	2	The Haunting	Anberlin
+170787	3	To The Wolves	Anberlin
+173413	4	Disappear	Anberlin
+178049	2	Soft Skeletons	Anberlin
+180639	2	Atonement	Anberlin
+181121	3	Burn Out Brighter (Northern Lights)	Anberlin
+184620	2	Losing It All	Anberlin
+186884	3	Someone Anyone	Anberlin
+190240	4	Change The World (Lost Ones)	Anberlin
+193717	3	Love Song	Anberlin
+203316	6	miserabile visu {ex malo bonum}	Anberlin
+204286	5	Pray Tell	Anberlin
+205996	2	The Promise	Anberlin
+207956	3	Autobahn	Anberlin
+216816	3	Armageddon	Anberlin
+217707	3	Cold War Transmissions	Anberlin
+234940	4	Birds of Prey	Anberlin
+242051	2	Unstable	Anberlin
+242292	3	We Dreamt In Heist	Anberlin
+251009	6	Velvet Covered Brick	Anberlin
+252376	6	Banshee	Anberlin
+253372	3	Desires	Anberlin
+254301	1	God, Drugs & Sex	Anberlin
+260714	3	Asking	Anberlin
+261884	3	Dissenter	Anberlin
+264925	2	Modern Age	Anberlin
+265528	2	Orpheum	Anberlin
+267793	5	Type Three	Anberlin
+272695	3	Like A Rolling Stone	Anberlin
+280043	3	IJSW	Anberlin
+289572	5	Other Side	Anberlin
+290190	4	Safe Here	Anberlin
+296907	3	No Love To Speak	Anberlin
+310684	2	Innocent	Anberlin
+329906	3	Haight Street	Anberlin
+357756	3	Dein Anblick	Schandmaul

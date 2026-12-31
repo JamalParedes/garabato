@@ -1,88 +1,94 @@
 1265	3	La Corriente	Bad Bunny, Tony Dize
-2522	2	Quizas	Ken-Y, Marioso, Tony Dize
-4812	4	Bonkers	Armand Van Helden, Dizzee Rascal
-4869	2	Dance Wiv Me	Calvin Harris, Chrom3, Dizzee Rascal
-13069	2	Dizzy On the Comedown	Turnover
-14902	2	Holiday	Dizzee Rascal
-18185	4	Dizzy	MISSIO
-20227	4	El Doctorado	Tony Dize
-24683	3	Diz Pra Mim	Malta
-26786	8	All The Things You Are	Dizzy Gillespie
-27302	5	Dizzy	Tommy Roe
-33170	2	Fester Skank	Diztortion, Lethal Bizzle
-35335	2	Wild	Big Sean, Dizzee Rascal, Jessie J
-37593	5	Ouvi Dizer	Ornatos Violeta
-41469	6	Silverflame	Dizzy Mizz Lizzy
-43778	2	Hoy Lo Siento	Tony Dize, Zion & Lennox
-51287	2	Dizzy	Alfie Templeman, Thomas Headon, chloe moriondo
-57107	8	Love Is a Loser's Game	Dizzy Mizz Lizzy
-61692	2	La Noche Esta Pa' Jangueo	Franco "El Gorilla", Tony Dize
-62664	5	Preciso dizer que te amo	Leo Jaime
-65087	6	Dance Yourself Dizzy	Liquid Gold
-69335	3	Zehir Gibi	Zeynep Dizdar
-75583	8	Case for You	Dizzy Fae, Early Eyes
-76489	1	Free Car Music	Yung Dizzy, Yung Threat
-76600	6	Glory	Dizzy Mizz Lizzy
-87542	2	Dizzy	Azure Ryder
-87732	7	Ela Diz	Emicida
-90054	2	No Te Vayas	Tony Dize
-95211	5	I Would If I Could But I Can't	Dizzy Mizz Lizzy
-97730	1	Stars And Moons	Dizzy
-98356	4	Toe Jam	David Byrne, Dizzee Rascal, The BPA
-100500	4	Dizzy	Waterparks
-100501	4	Dizzy Miss Lizzy	Larry Williams
-104981	3	The Opera	Dizzy Man's Band
-112048	5	The Middle	Dizzy Mizz Lizzy
-113975	6	Bu Sen misin (Dizi Versiyonu)	Pilli Bebek
-118839	4	Space	Dizzee Rascal
-122029	3	Diznee Time	Millencolin
-129391	10	Con Alma	Dizzy Gillespie
-129776	5	Doctorado	R.K.M & Ken-Y, Tony Dize
-130061	5	Entre los Dos	Tony Dize
-137810	4	Dizajnerica laura	Svemirko
-137811	2	DIZZY	DREAMERS
-137812	7	Dizzy	Renzo
-146124	5	Diz-Me Que Sim (Estou Aqui)	4Taste
-146125	4	Dizzy	Title Fight
-154325	2	Dizzy	Triston Marez
-155714	2	i don't wanna be alone	DizzyEight, Mix Williams
-159256	2	Sunflower, Are You There?	Dizzy, Kevin Garrett
-159333	3	Take Me Dancing	Dizraeli
-162468	5	Dizem Que A Felicidade	Art Popular
-162469	2	Dizzy	Blake Rose
-164394	3	Joshua	Dizzy
-169610	3	Backstroke	Dizzy
-169655	2	Barking Dog	Dizzy
-170724	4	Diz Mais Uma Vez	4Taste
-170725	2	dizzy	mxmtoon
-174798	3	Pretty Thing	Dizzy
-179500	2	Dizzy	LIVVIA
-186492	2	You Got Me Dizzy	Jimmy Reed
-197401	6	Dizzy	Sixpence None The Richer
-201432	4	Pool	Dizzy Spells
-205077	2	Beatrice	Dizzy
-213633	5	Amelia - Part 3: Lights Out	Dizzy Mizz Lizzy
-225523	3	In Time	Dizzy
-236487	4	Redemption	Diztortion, Jacob Banks, Sigma
-240715	3	Daylight Savings Time	Dizzy
-240848	4	Diz Sim	Tiago Bettencourt, Vanessa Da Mata
-245032	4	Roman Candles	Dizzy
-246229	4	The Magician	Dizzy
-249241	2	Dizzy	The National Parks
-253007	2	Pirouette	Dizzy
-255842	5	Zone	Dizzee Rascal, Nekfeu, Orelsan
-260160	3	Made It!	DizzyEight
-263968	2	Yours	Dizmas
-265557	4	Dizzy On The Rocks	Dizzy Man's Band
-277227	3	Redemption, Passion, Glory	Dizmas
-281156	3	Dizzy	W. Darling
-284363	3	One More Creature Dizzy with Love	Fireworks
-284449	4	Outrageous	Big K.R.I.T., Dizzy Wright
-301929	3	10PM	Dizzy, Jahnah Camille
-310169	4	É Melhor (Dizer Adeus)	Tony Carreira
-319125	3	Quero-te Dizer	Alberto Indio
-322332	3	Dizzy Heights	Neil Finn
-343233	4	Zadnji Dan Ljeta	Natali Dizdar
-344945	2	Dizzy Ghosts	Gengahr
-368915	3	Dizzy on the Rooftops	Josiah Leming
-375541	3	Young Love	Dizzy Balloon
+2603	2	Quizas	Ken-Y, Marioso, Tony Dize
+5172	4	Bonkers	Armand Van Helden, Dizzee Rascal
+5229	2	Dance Wiv Me	Calvin Harris, Chrom3, Dizzee Rascal
+13848	2	Dizzy On the Comedown	Turnover
+15777	2	Holiday	Dizzee Rascal
+19312	4	Dizzy	MISSIO
+21493	4	El Doctorado	Tony Dize
+26327	3	Diz Pra Mim	Malta
+28543	8	All The Things You Are	Dizzy Gillespie
+29081	5	Dizzy	Tommy Roe
+32014	1	Dizzy Miss Lizzy	The Beatles
+33454	8	Quem Sabe Isso Quer Dizer Amor	Milton Nascimento
+35331	2	Fester Skank	Diztortion, Lethal Bizzle
+37499	2	Wild	Big Sean, Dizzee Rascal, Jessie J
+39849	5	Ouvi Dizer	Ornatos Violeta
+43991	6	Silverflame	Dizzy Mizz Lizzy
+46543	2	Hoy Lo Siento	Tony Dize, Zion & Lennox
+54494	2	Dizzy	Alfie Templeman, Thomas Headon, chloe moriondo
+60523	8	Love Is a Loser's Game	Dizzy Mizz Lizzy
+65346	2	La Noche Esta Pa' Jangueo	Franco "El Gorilla", Tony Dize
+66360	5	Preciso dizer que te amo	Leo Jaime
+69032	6	Dance Yourself Dizzy	Liquid Gold
+69209	4	Dizem que um Homem Não deve Chorar	Roberto Carlos
+74067	3	Zehir Gibi	Zeynep Dizdar
+77630	10	Mulher Vou Dizer Quanto Eu te Amo	Chico Buarque
+79749	4	Vence Na Vida Quem Diz Sim	Chico Buarque
+81129	8	Case for You	Dizzy Fae, Early Eyes
+82337	1	Free Car Music	Yung Dizzy, Yung Threat
+82461	6	Glory	Dizzy Mizz Lizzy
+94366	2	Dizzy	Azure Ryder
+94608	7	Ela Diz	Emicida
+97130	2	No Te Vayas	Tony Dize
+102559	5	I Would If I Could But I Can't	Dizzy Mizz Lizzy
+105114	1	Stars And Moons	Dizzy
+105750	4	Toe Jam	David Byrne, Dizzee Rascal, The BPA
+108138	4	Dizzy	Waterparks
+108139	4	Dizzy Miss Lizzy	Larry Williams
+113199	3	The Opera	Dizzy Man's Band
+120505	5	The Middle	Dizzy Mizz Lizzy
+122486	6	Bu Sen misin (Dizi Versiyonu)	Pilli Bebek
+127561	4	Space	Dizzee Rascal
+130982	3	Diznee Time	Millencolin
+138876	10	Con Alma	Dizzy Gillespie
+139272	1	Dizzy	Blur
+139294	5	Doctorado	R.K.M & Ken-Y, Tony Dize
+139608	5	Entre los Dos	Tony Dize
+147660	4	Dizajnerica laura	Svemirko
+147661	2	DIZZY	DREAMERS
+147662	7	Dizzy	Renzo
+156149	5	Diz-Me Que Sim (Estou Aqui)	4Taste
+156150	4	Dizzy	Title Fight
+165019	2	Dizzy	Triston Marez
+166450	2	i don't wanna be alone	DizzyEight, Mix Williams
+170147	2	Sunflower, Are You There?	Dizzy, Kevin Garrett
+170225	3	Take Me Dancing	Dizraeli
+173429	5	Dizem Que A Felicidade	Art Popular
+173430	2	Dizzy	Blake Rose
+175409	3	Joshua	Dizzy
+180702	3	Backstroke	Dizzy
+180747	2	Barking Dog	Dizzy
+181848	4	Diz Mais Uma Vez	4Taste
+181849	2	dizzy	mxmtoon
+186007	3	Pretty Thing	Dizzy
+190830	2	Dizzy	LIVVIA
+198057	2	You Got Me Dizzy	Jimmy Reed
+209262	6	Dizzy	Sixpence None The Richer
+213322	4	Pool	Dizzy Spells
+217001	2	Beatrice	Dizzy
+225757	5	Amelia - Part 3: Lights Out	Dizzy Mizz Lizzy
+237726	3	In Time	Dizzy
+249011	4	Redemption	Diztortion, Jacob Banks, Sigma
+253314	3	Daylight Savings Time	Dizzy
+253449	4	Diz Sim	Tiago Bettencourt, Vanessa Da Mata
+257653	4	Roman Candles	Dizzy
+258850	4	The Magician	Dizzy
+261892	2	Dizzy	The National Parks
+265750	2	Pirouette	Dizzy
+268619	5	Zone	Dizzee Rascal, Nekfeu, Orelsan
+272939	3	Made It!	DizzyEight
+276750	2	Yours	Dizmas
+278339	4	Dizzy On The Rocks	Dizzy Man's Band
+290009	3	Redemption, Passion, Glory	Dizmas
+293938	3	Dizzy	W. Darling
+297145	3	One More Creature Dizzy with Love	Fireworks
+297231	4	Outrageous	Big K.R.I.T., Dizzy Wright
+314860	3	10PM	Dizzy, Jahnah Camille
+323100	4	É Melhor (Dizer Adeus)	Tony Carreira
+332056	3	Quero-te Dizer	Alberto Indio
+335263	3	Dizzy Heights	Neil Finn
+356164	4	Zadnji Dan Ljeta	Natali Dizdar
+357876	2	Dizzy Ghosts	Gengahr
+381846	3	Dizzy on the Rooftops	Josiah Leming
+388472	3	Young Love	Dizzy Balloon

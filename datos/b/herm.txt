@@ -1,486 +1,498 @@
-2786	3	Hermoso Cariño	Vicente Fernández
-4987	4	Hermit the Frog	MARINA
-6507	2	Hermanos Mata	Chalino Sanchez, Los Amables Del Norte
-6930	2	Tres Hermanos	Dan Auerbach, Hermanos Gutiérrez
-10708	4	La Canción Más Hermosa del Mundo	Joaquín Sabina
-13711	5	O Vento	Los Hermanos
-14163	4	Último Romance	Los Hermanos
-16660	3	I'm Into Something Good	Herman's Hermits
-17299	3	Sentimental	Los Hermanos
-20862	2	M'n Favoriet	RAYMON HERMANS
-24543	3	Cielo hermético	Fito y Fitipaldis
-28777	2	Si conocieras el don de Dios	Hermana Glenda
-29950	4	Conversa de Botas Batidas	Los Hermanos
-31063	7	Morena Ven	Los Hermanos Rosario
-34060	6	Mexicana Hermosa	Los Macorinos, Natalia Lafourcade
-36629	3	Hermoso Eres	Coalo Zamorano, Marcos Witt
-37322	5	Mi Tonto Amor	Los Hermanos Rosario
-46934	4	Condicional	Los Hermanos
-47089	3	Det er fredag	Herman Flesvig
-47697	4	Hermosa Ingrata	Juanes
-52885	2	Nada Te Turbe	Hermana Glenda
-53323	2	Qué Hermosa Noche!	Leo Dan
-53338	3	Quien ha encontrado un amigo	Hermana Glenda
-54821	6	A Outra	Los Hermanos
-55386	5	Cara Estranho	Los Hermanos
-56364	3	Hermes Trismegisto E Sua Celeste Tábua De Esmeralda	Jorge Ben Jor
-56863	2	La Casita	Hermanos Vega De Ramon Vega
-57008	2	Liefde Van Later	Herman van Veen
-57258	2	Mi Hermano Y Yo	Los Hermanos Zuleta
-58989	4	Veja Bem Meu Bem	Los Hermanos
-59065	2	Warum bin ich so fröhlich?	Herman van Veen
-60673	3	Fábula de Los Tres Hermanos	Silvio Rodríguez
-61786	2	Letter to Hermione	David Bowie
-62193	5	Mrs. Brown, You've Got A Lovely Daughter	Herman's Hermits
-63309	3	Suzanne	Herman van Veen
-64294	3	Alfarero	Hermana Glenda
-64585	4	Besos y Copas	Los Humildes Hermanos Ayala
-67436	1	Opzij	Herman van Veen
-67618	4	Poema	Los Hermanos Arriagada
-69477	2	Adolecente y Bonita	Hermanos Vega De Ramon Vega
-70866	1	Flor Hermosa (Eres Flor, Eres Hermosa)	Los Originales De San Juan
-71258	1	Herman the Worm	The Learning Station
-71259	5	Hermoso Dios	Edward Rivera, Karen Espinosa, Maverick City Music
-71928	5	Lágrimas Sofridas	Los Hermanos
-72991	3	Pierrot	Los Hermanos
-76603	2	Glow of the Kerosene Light	Hermitage Green
-76879	5	Hilversum 3 (Lang Scho Nimma G Sehn)	Herman van Veen
-76991	9	I Am What I Am	Douglas Hodge, Jerry Herman
-78719	5	Que Sepan Todos	Las Hermanas García
-81576	6	Danny's Autopaleis	DJ Hermen, Danny Blom, Danny Panadero
-83544	4	Luna de octubre	Trio Hermanos Michel
-84107	5	Ogen van Lood	Bart Herman
-85684	1	Tu me conoces (Salmo 139)	Hermana Glenda
-87608	2	Dosenbier	Hermann K., Marco Wagner, Stefan Rauch
-88405	2	"Hermano Sol, Hermana Luna"	Mecano
-88406	2	Hermosa Tirana	Los Tiranos Del Norte
-89675	2	Me Gustabas	Hermanos Vega Jr.
-90051	4	No soy digno	Hermana Glenda
-91926	2	Tú eres el agua viva	Hermana Glenda
-92865	4	Als Je Wint	Henny Vrienten, Herman Brood
-95491	2	Karl Herman Og Jeg	John Mogensen
-97447	3	Si me faltas	Hermana Glenda
-97471	4	Silhouettes	Herman's Hermits
-98930	3	Wonderful World (Re-Record)	Herman's Hermits
-100326	5	Dance Sister Dance (Baila Mi Hermana)	Santana
-101005	3	Fok Vrou	Herman Kleinhans
-101467	3	Hermana duda	Jorge Drexler
-102731	1	Magia Blanca	Los Hermanos Carrion
-104718	2	Tampico Hermoso	Antonio Aguilar
-106562	3	Bendita sea tu pureza	Hermana Glenda
-108366	3	Hazme volver (Salmo 126, 1)	Hermana Glenda
-108469	5	Hermosos y malditos	Bunbury
-110872	1	Quicksand	Hermitage Green
-112407	2	Tu Hermana	Emmanuel Horvilleur
-113572	1	Azedume	Los Hermanos
-114088	3	Carino De Mi Vida	Los Hermanos Banda De Salamanca
-114404	5	Cruz de olvido	Hermanos Zaizar
-114413	6	Cuán Hermoso	Marcos Witt
-114883	2	El Viboron	Los Hermanos Barron
-115662	3	Hermesetas	Pyhimys, Saimaa
-115663	4	Hermosa Taquicardia	Leiva
-118302	5	Rueditas De Amor	Los Hermanos Barron
-119578	1	Tierra De Cantores	Los Hermanos Zuleta
-120661	5	Aline	Los Hermanos
-121505	5	Cher Antoine	Los Hermanos
-121874	2	De Conchas y Corales	Hermanas Mendoza Sangurima
-122007	3	Dios Te Consuela	Hermana Glenda
-122280	2	El venadito	Hermanos Zaizar
-124079	2	La Sangre Llama	Los Hermanos Zuleta
-124619	1	Me Haces Falta	Hermanos Vega De Ramon Vega
-125675	2	Quien pierde su vida la encuentra	Hermana Glenda
-125863	2	Rosas Rojas	Los Hermanos Carrion
-126053	2	Serenata	Hermanos Vega De Ramon Vega
-126202	3	Sigamos Pecando	Los Hermanos Arriagada
-126754	2	Te Quedas o te Vas	Hermanos Ariza Show
-130258	2	Fiets	Herman van Veen
-130855	3	Hermosa Locura	Mario Pereyra y Su Banda
-132437	4	Me Piden	Hermanas Huerta
-133268	8	Pappie Loop Toch Niet Zo Snel (Daddy Don't You Walk So Fast)	Herman van Keeken
-135956	2	Yo creo en tu resurrección	Hermana Glenda
-136387	3	Alle Duiven Op De Dam	Gert & Hermien
-136390	3	Alles Valt Stil	Bart Herman
-137659	2	De un Mundo Raro	Hermanos Vega De Ramon Vega
-138973	2	Heřmánkové štěstí	Jaromir Nohavica
-139528	3	Imillitay / Sra. Chichera / Hermanos	Los Tekis
-139531	2	Imposible Olvidarte	Los Hermanos Zuleta
-139730	3	Jenny	Hermitage Green
-141610	2	Pobre Infancia	Los Hermanos Zuleta
-144543	1	Adios, Adios Amor	Hermanos Carrion
-144771	3	Angel de Mi Vida	Los Hermanos Carrion
-149754	2	Para qué me sirve	Hermana Glenda
-150037	3	Que Hermosa Noche	Los Lamas
-150151	2	Regresa	Los Hermanos Zuleta
-150890	5	Spetter pieter pater	Herman van Veen
-151882	2	Tú tienes palabras de vida	Hermana Glenda
-153734	4	Carta A Un Hermano	Mario Bofill
-154136	4	Dansliedje	Herman van Veen
-154556	2	Een Vriend Zien Huilen	Herman van Veen
-154569	1	El Andariego	Los Hermanos Zaizar
-156055	2	Indio Hermano	León Gieco, Los Jaivas
-156707	2	Lindos Ojos	Los Hermanos Carrion
-156719	2	Listen People	Herman's Hermits
-156951	3	Ma	Bart Herman
-157390	4	My Sentimental Friend	Herman's Hermits
-163162	1	Gele Rozen	Bart Herman
-163577	3	Hermosa Y Brillante	Banda Carnaval
-165241	3	Mengelmoes	Herman van Veen
-165275	1	Mi Pensamiento Eres Tu	Los Hermanos Corrales
-166312	2	Que Manera de Perder	Los Hermanos Carrion
-168298	5	Vejen Hjem	Kris Herman
-170458	2	Cruz de Olvido	Hermanas Huerta
-170695	2	Dios No Me Deja	Los Hermanos Zuleta
-172013	5	Hermano a Hermano	Oscar Ovidio
-172014	2	Hermano Enemigo	Cuatro Gatos
-172831	2	Juntos Nuevamente	Hermanos Vega De Ramon Vega
-173103	2	Lake Winnipesauke	Hermitage Green
-173132	3	Later	Herman van Veen
-179155	5	Corrido Hermanos Bedolla	Ramon Ayala Y Sus Bravos Del Norte
-179738	3	El Cumple de Tu Hermana	Altos Cumbieros
-179873	5	Estrellita del Sur	Trio Hermanos Michel
-181342	3	Ilona	Bart Herman
-181693	3	Kathleentje	Margriet Hermans
-181971	2	Lekker Blijven Hangen	Margriet Hermans, Thierry Von Der Warth
-182404	3	Man In De Spiegel	3JS, Bart Herman
-183604	2	Por Esa Yegua	Hermanos Vega
-184109	3	Saturday Night	Herman Brood & His Wild Romance
-185941	4	Voor 't Leven Voor Elkaar	Celien, Margriet Hermans
-186089	5	Weet Je Nog	Herman van Veen
-186421	3	Y Dicen (Que Digan)	Hermanas Huerta
-190780	3	La Chica Mas Hermosa	Banda Sinaloense, El Potro De Sinaloa
-192617	2	Que Inhumano	Los Hermanos Carrion
-194531	2	Toveren	Herman van Veen
-194604	4	Tú sabes que te amo	Hermana Glenda
-194984	4	Weg da	Herman van Veen
-195720	1	Afterglow	Hermitage Green
-195844	4	Alle Mooie Mannen Zijn Zo Lelijk (Als Ik Je Zie)	Margriet Hermans
-195910	3	Amores por correo	Hermanos Zaizar
-197674	2	El Viajero	Los Hermanos Carrion
-197801	3	Everybody Falls In Love Again	Ruud Hermans
-198618	4	Hermana tierra	Laura Pausini
-198619	2	Hermano, Kakuy	Jacinto Piedra, Peteco Carabajal
-199532	5	'k Leg Mijn Leven In Uw Handen	Herman Boon
-200740	4	Neuquén Trabun Mapu	Los Hermanos Berbel
-200790	1	Ni la Pija Te Queda Hermano	Asspera
-202707	2	Tan Hermoso	Siniestro Total
-204586	3	Ai ai olga	Herman van Dooren
-205570	2	Cartas Marcadas	Los Hermanos Mattar
-206091	4	De Puerto en Puerto	Hermanas Huerta
-206579	3	Entre la Lluvia y Mi Llorar	Los Hermanos Carrion
-208117	3	Is This the Way to Amarillo	Hermes House Band, Tony Christie
-209040	1	Luna Sanjuanera	Los Hermanos Zuleta
-213922	1	Bartje (Is Een Leuke Naam)	Bart Herman
-214843	4	De Allermooiste Rotstad (Rotterdam Lied)	Hermes House Band
-217318	2	La Acomplejada	Hermanos Carrion
-218396	3	Never Be Clever	Herman Brood & His Wild Romance
-218642	2	Ode Aan De Zon	Bart Herman
-218662	2	Oh Solitario	Los Hermanos Carrion
-218849	3	Pacas De A Kilo	Los Hermanos Mendoza
-219047	2	Por el Dolor Creyente	Hermana Glenda
-220350	2	Tattoo Song	Herman Brood & His Wild Romance
-221121	5	Tu Presencia Contemplar	Torre Fuerte, Hector Hermosillo & Heriberto Hermosillo
-221821	2	Yo los Considero Mis Hermanos	Zambayonny
-221961	4	Zingende Doden	Herman van Veen
-223339	5	Con Hilo Azul	Los Humildes Hermanos Ayala
-225762	5	Just A Little Bit Better	Herman's Hermits
-226279	5	Lo Hermoso Que Fue	Nilda Fernandez, Pedro Aznar
-226628	5	Medley: A Esa/Ahora Decide/Valiente/Me Hace Falta una Flor/El Amor No Se Puede Olvidar/Hermanos, En Lo Bueno y en Lo Malo	Pimpinela
-226696	1	Mijn Prachtige Vlaanderen	Bart Herman
-226752	3	Mix Amado Hermano	Martina Osorio Tiño
-227758	2	Que Hermoso Es	Pierre Gutierrez
-229889	3	Vechter	Celien, Margriet Hermans
-230602	2	039	Los Hermanos Zuleta
-231765	4	Carta Jugada	Las Hermanas Padilla
-233297	2	Gotitas de Dolor	Los Hermanos Zuleta
-233612	9	Hit, men ikke lenger	Mattis Herman Nyquist, No. 4
-235269	2	Mengapa Dikenang Mengapa Difikir	Herman Tino
-242011	3	Hermless	Michael Marra
-243024	2	Könntest du zaubern	Herman van Veen
-243053	3	La Casa de Margarita	La Hermana Menor
-243800	5	Mi Pueblo Natal	Los Hermanos Zuleta
-243959	2	Mujer Divina	Los Hermanos Mattar
-244559	3	Para ti toda mi música (Salmo 101)	Hermana Glenda
-244709	1	Por Ella	Los Hermanos Zuleta
-247159	3	When I Get Home	Herman Brood & His Wild Romance
-247588	1	1 2 3 4 5	La Hermana Menor
-248809	2	Cloud 9	Hermitage Green
-248894	3	Consuela a Mi Pueblo	Hermana Glenda
-249190	3	Die Kamer Sal Weet	Herman Kleinhans
-249535	4	En las Cantinas	Hermanas Huerta
-250399	2	Hermano Kakuy	Los Carabajal
-250400	4	Hermano Perro	Almendra
-250553	3	Household Hermit	The Murlocs
-251433	2	La Blanche Hermine	Gilles Servat
-251511	2	Las Cuatro Milpas	Hermanas Huerta
-251737	3	Loncomeo del Amor Mapuche	Los Hermanos Berbel
-252596	3	Nube gris	Trio Hermanos Michel
-252960	1	Perdon A Mi Madre	Hermanos Vega
-253993	2	Spiegelbeeld	Margriet Hermans
-254265	2	Tardes de Verano	Los Hermanos Zuleta
-254824	8	Time Heals Everything	Bernadette Peters, Jerry Herman
-255197	3	Volver a empezar	Heriberto Hermosillo
-256244	3	Annelies, Het Weerzien	Bart Herman
-257150	1	Como una Madre	Hermana Glenda
-257275	2	Cuan Hermoso	Danilo Montero
-258624	4	Hermaphroditos	Frank Black & The Catholics
-258625	2	Hermosa Noche	Emmanuel Horvilleur
-258966	2	I Love You Like I Love Myself	Herman Brood & His Wild Romance
-259398	2	Je Bent Bijzonder	Herman Boon
-259656	3	La Chacarera Doble	Hermanos Abalos
-260026	2	Los Hermanos	Atahualpa Yupanqui
-260198	2	Malambo Blanco	Los Hermanos Berbel
-260358	4	Mi Hermano	Emmanuel
-261938	5	Sigamos Pecando	Los Hermanos Carrion
-263182	5	Tú Eres Mi Lámpara Adoración	Hermana Glenda
-263217	1	Tussen Ons	Bart Herman
-263324	1	Vader	Bart Herman
-264831	1	Broche de Oro	Hermanos Vega De Ramon Vega
-265641	2	Dos serenatas	Trio Hermanos Michel
-265699	3	Du oder Du	Herman van Veen
-266688	4	Hermanos Contra Hermanos	Vox Dei GT
-266689	2	Hermitub	Twin
-266690	2	Hermoso	Alpha Union
-266883	3	Huisje bij de brug	Herman van Dooren
-267239	2	If Love Is Dead	Herman Brood & His Wild Romance
-267941	4	Letter To Hermione	Bilal, Black Milk, Jewels
-268369	2	Me Voy a Marchar de Ti	Hermanos Vega De Ramon Vega
-268455	2	Mijn Hart Is Nu Van Jou	Bart Herman
-270059	4	Sleepy Joe	Herman's Hermits
-270641	3	The Day We Hit The Coast	Thrush Hermit
-270659	3	The Elephant Song	Eric Herman and the Invisible Band
-270946	1	This Door Swings Both Ways	Herman's Hermits
-272253	2	Als ik Drink	Bart Herman
-272398	4	As Time Goes By	André Gagnon, Herman Hupfeld
-273759	4	El Bandolero	Las Hermanas Padilla
-273869	2	Eskimo	Hermitage
-275028	3	Ich hab' ein zärtliches Gefühl	Herman van Veen
-275448	3	Kleiner Fratz	Herman van Veen
-277394	3	Sachliche Romanze	Herman van Veen
-278848	2	Tu Boleto	Hermanos Vega Jr.
-278850	4	Tú Conoces Mi Canto	Hermana Glenda
-279995	2	Amores Que Van Y Vienen	Los Hermanos Zuleta
-282285	3	Hold On	Herman's Hermits
-283351	2	Lieve dromer	Bart Herman
-283607	3	Maanlicht Op De Zee	Bart Herman
-284126	4	No Ma'am	Kris Herman
-284272	3	Oh Que Hermoso Es Saber	Coros Unidos
-284767	3	Que Brille Tu Rostro Señor	Hermana Glenda
-285352	2	Skilpadbessiebos	Herman Kleinhans
-285552	3	Spine Pain (B4-Street)	Herman Brood & His Wild Romance
-286791	5	Wat Ik Mis	Herman van Veen
-287051	2	Windstil	Herman van Veen
-287355	5	A Dios Gracias	Hermanos Medina
-287460	4	Adieu Café	Herman van Veen
-287688	1	Antonio '92	La Hermana Menor
-287713	2	Aquella Tarde	Los Hermanos Zuleta
-288258	3	Caricia y Herida	Hermanos Zaizar
-288925	6	East West	Herman's Hermits
-288999	3	Elitesoldaat	Bart Herman
-289020	3	En Tu Hermosura	Joseph Espinoza
-289341	5	Fortaleza Divina	Hermanos Medina
-289762	2	HECHO A TU MEDIDA	La Numero 1 Banda Jerez De Marco A. Flores, Las Hermanas Guillen
-289801	3	Hermaphrofight	Biffy Clyro
-289802	1	Hermosillo Sonora	Bárbara Padilla, Juan Gabriel
-290205	2	I Understand	Herman's Hermits
-290722	3	Kyrie Eleison	Herman van Veen
-291106	2	Lost Lover's Eyes	Vince Herman
-291240	3	Mama Moeke Ma	Bart Herman
-291970	3	Op Een Antwerps Terras	Ed Kooyman, Herman Van Haeren
-292907	2	Sleepin’ Bird	Herman Brood & His Wild Romance
-293248	3	Sunshine Girl	Herman's Hermits
-293998	3	Tu Hermana Grupera	Mc Caco
-294769	3	Zeg Het Mij	Margriet Hermans
-294876	5	A Mi Hermosillo	Banda Del Sol
-296092	2	De Leeuw Is Los	Herman van Veen
-296130	3	Del Sur al Litoral	Los Hermanos Berbel
-296815	3	Friends Forever	Bart Herman
-296834	4	Für Marie-Louise	Herman van Veen
-297239	3	Hier Unten Am Deich	Herman van Veen
-297672	5	Ik Ben Blij Dat Je Kwam (Alice)	Herman van Veen
-297708	4	In Mijn Gedachten	Herman van Veen
-298717	1	Mi Voz	Hermanos Vega Jr.
-301372	4	Voor Jou	Bart Herman
-304307	3	Here Comes The Star	Herman's Hermits
-304313	3	Hermoso Nombre	Brooke Ligertwood, Hillsong Worship, Hillsong en Español
-304502	5	I Can Take Or Leave Your Loving	Herman's Hermits
-304994	4	Jezebel	Herman's Hermits
-305175	3	Kwek Kwek Kwek	Herman van Veen
-305246	2	Las Huellas	Los Hermanos Corrales
-305335	2	Let the Ink Flow	Hermitage Green
-307567	2	Tenerte A Mi Lado	Los Hermanos Cubero
-308046	4	Toma Mi Mano Hermano	Claudio Marciello
-308322	3	Waar Blijft De Tijd	Herman van Veen
-308388	5	Wat Heb Je Nou Aan Geld	Herman van Veen
-308552	5	Where Were You When I Needed You	Herman's Hermits
-308849	4	Zusterliefde	Bart Herman
-309720	4	Cinta Surga	Aurelie Hermansyah, Teuku Rassya
-309869	2	Cuán manso y amoroso	Hermana Glenda
-310186	2	Edith Piaf	Herman van Veen
-310317	3	Eucaliptus	La Hermana Menor
-310939	3	Hier Komt De Zon	Margriet Hermans
-311693	3	La Rocha / El Campanero / La Danza de los Mirlos / Lamento en la Selva / Te Conoci / Por Que Te Fuiste / Hermano Mio	El Polaco
-311770	3	Leaning On A Lamp Post	Herman's Hermits
-312108	5	Make Me Happy	Herman's Hermits, Shelley Fabares
-312522	4	No me des riqueza ni pobreza	Hermana Glenda
-312653	4	Ojo Kesandung	Herman Tino
-313031	5	Puerto Vallarta	Hermanas Huerta
-314121	5	The Rhythm of the Night	Hermes House Band
-314585	3	Vlinders In De Sneeuw	Bart Herman
-315075	5	Zonder Jou	Herman van Veen
-315076	3	Zonder Jou	Bart Herman
-315122	3	7 novias para 7 hermanos	Dinamita Pa Los Pollos
-315316	5	Alles Doet Ertoe	Herman van Veen
-315335	4	Als Je Morgen Weggaat	Bart Herman
-316428	3	Een Leven Samen	Margriet Hermans
-316429	4	Een Nieuwe Hemel	Bart Herman
-316881	4	Goeiendag Antwerpen	Ed Kooyman, Herman Van Haeren
-317076	4	Helden - "Alles" Re-Recording	Herman van Veen
-317141	2	Himno a Cristo	Hermana Glenda
-317660	3	Jij Laat Me Niet Los	Bart Herman
-318178	4	Luna y Michay	Hermanos Berbel
-318198	2	Madre Tan Hermosa	The Kelly Family
-318729	2	Oh My Soul!	Thrush Hermit
-318778	3	One Little Packet Of Cigarettes	Herman's Hermits
-320478	2	Vertrouwelijk	Bart Herman
-320489	3	Victoria	Bart Herman
-321278	6	Anders Anders - Afrikaanse Versie	Herman van Veen
-323040	2	God is gratis	Herman van Veen
-323321	1	Herman The Hermit	Jerry Lee Lewis
-323322	2	Hermana	M-Clan
-324143	2	Kerstmis	Herman Finkers
-324261	3	Laat Me Nooit Alleen	Bart Herman
-324289	4	Last Bus Home	Herman's Hermits
-324409	3	Lieve Lona	Bart Herman
-326161	2	Sneeuwwitje	Ed Kooyman, Herman Van Haeren
-326396	2	Stronger Than Whiskey	Joe Hermes
-326554	2	Te Amo Necesariamente	Los Hermanos Carrion
-327334	2	Voor Sandra	Bart Herman
-327342	3	Waar Ben Je Morgen (Another Time)	Herman van Veen
-328534	2	Bij Het Buitengaan	Bart Herman
-329342	3	Die Wechsler	Herman van Veen
-329569	2	Een Vriend	Margriet Hermans
-329925	3	Flor De Mi Camino	Los Hermanos Zuleta
-330427	2	Hermoso Dios	Conquistando Fronteras
-330435	2	Het Ritme Van De Trein	Bart Herman
-331152	4	Jij Bleef Waar Je Was	Bart Herman
-331183	3	Jouw Gezicht	Bart Herman
-331304	4	Klaar voor de start	Herman Boon
-331362	6	La Hermana de la Coneja	Adriana Varela
-332542	3	Onderaan De Dijk	Herman van Veen
-332592	1	Op Het Eerste Gezicht	Bart Herman
-332925	3	Que Grande Amor	Hermanos Medina
-334735	2	Und er geht und er singt	Herman van Veen
-334882	6	Volksmund	Herman van Veen
-335271	3	Woorden Voor Jou	Bart Herman
-335437	1	Zijde	Bart Herman
-335440	4	Zolang De Zon Nog Schijnt	Bart Herman
-335764	2	Als De Weerlicht	Bart Herman
-336186	2	Blew My Cool over You	Herman Brood & His Wild Romance
-336505	1	Chacarera del Sufrido	Hermanos Abalos
-336820	2	Dame Blanche of Crème Brûlée	Bart Herman
-337051	4	Doin’ It	Herman Brood & His Wild Romance
-337103	4	Doreen	Herman Brood & His Wild Romance
-337578	2	Flor Hermosa	Los A legres de la Sierra
-337639	3	Fred Flintstone	Los Hermanos Dalton
-337676	3	Ga Je Met Me Mee	Bart Herman
-338377	6	I Don't Need You	Herman Brood & His Wild Romance
-338484	4	I'm Sorry If Your Heart Has No Room	Thrush Hermit
-338692	1	Imposible Olvidarte	Hermanos Vega Jr.
-338924	2	Jij Verbaast Me	Herbert & Herman
-339071	4	Kleiner Tip	Herman van Veen
-339140	4	La muerte de mi hermano	Los Mac's
-339754	2	Meni hermot	The First
-342272	5	Those Were the Days	Hermes House Band
-342578	4	Upstairs, Downstairs	Herman's Hermits
-342671	2	Vrij Als Een Vogel In De Lucht	Herman van Keeken
-343429	2	Ace, King, Queen, Jack	Herman's Hermits
-343602	4	Als ik u aanbid	Herman Boon
-344075	3	Blackbeard, Bluebeard and Redbeard	Eric Herman and the Invisible Band
-344190	3	Breaking news	Herman van Veen
-344286	3	Cadeau Voor Mama	Bart Herman
-344792	2	De Regels Van Het Gesticht	Herman van Veen
-344910	3	Diep In Je Hart	Bart Herman
-344940	2	Dit En Dat	Margriet Hermans
-344959	5	Doad Van Gie	Bart Herman
-345121	5	Een Dag Als Deze	Bart Herman
-345164	1	El Encargo	Hermanos Ariza Show
-345743	3	Goeie Guns	Herman Kleinhans
-346010	2	Hebben En Houwen	Herman van Veen
-346049	3	Hermanos por Siempre	Chris Syler
-346061	3	Het Moderne Kerklied	Herman Finkers
-346601	3	Ik Kom Wel Terecht	Bart Herman
-347875	2	Mucho mejor	Los Hermanos Dalton
-348093	3	Niets Houdt Me Tegen	Margriet Hermans
-348156	3	No Tomes Anselmo (Vicio)	Los Hermanos Mattar
-348494	4	Panamericano	La Hermana Menor
-348679	1	Por Una Mujer Casada	Las Hermanas Padilla, Mariachi Vargas De Tecalitlán
-350555	4	Und wenn die ganze Erde bebt	Herman van Veen
-350638	4	Vendistes Los Bueyes	Las Hermanas Padilla
-350709	2	Vrienden Van De Rock And Roll	Bart Herman
-350850	2	Western Dreamz	Thrush Hermit
-351321	3	Zolang als ik leef	Bart Herman
-351602	2	All the Girls Are Crazy	Herman Brood & His Wild Romance
-352427	3	Ciao	Herman van Veen, Trijntje Oosterhuis
-353051	2	Eddy	Bart Herman
-353553	4	Geen Zomer Zonder Jou	Bart Herman
-353713	6	Got A Feeling	Herman's Hermits
-353951	2	Hermano Francisco	Daniel Poli
-353952	3	Hermosa	Sebna
-353961	2	Het Is Voorbij	Bart Herman
-354911	1	La guerra más hermosa del mundo	Tontxu
-354917	2	La Juguetona	Los Hermanos Abalos
-354950	2	Laat Haar Gaan	Bart Herman
-354968	3	Las dos puntas	Antonio Tormo, Los Cuatro Hermanos Silva
-355497	4	Meisje van de drummer	Bart Herman
-356159	5	One of a Kind	Herman Brood & His Wild Romance
-356876	3	Senorita Zita	Bart Herman
-357073	3	Skid Row	Herman Brood & His Wild Romance
-357624	2	Terwijl Ik Stil De Stad Verlaat	Bart Herman
-358181	3	Tranen Om Mijn Lief	Bart Herman
-358375	2	Van Jonge Leu En Oale Groond	Herman Finkers
-358631	2	Wetteren Passerelle	Bart Herman
-358654	3	What Kind of Name Is Hermione?	The Parselmouths
-358796	3	Wij Bijen	Herman van Veen
-359059	1	Zamba de los Yuyos	Hermanos Abalos
-359075	4	Zoals Jij	Bart Herman
-359077	3	Zomer 2020	Bart Herman
-359078	3	Zomeravondje Uit	Bart Herman
-359244	2	Aanzoek	Bart Herman
-359390	3	All The Things I Do For You Baby	Herman's Hermits
-359447	2	Am Weihnachtsbaum Die Lichter Brennen	Hermann Kletke, Rainer Quade, Sebastian Parche
-359569	4	Artiesten Op De Meir	Ed Kooyman, Herman Van Haeren
-360389	4	Coplas para Mi Hermano	Cuti y Roberto Carabajal, Los Carabajal, Roberto Carabajal
-360580	2	De Verloren Zoon	Hermitage
-361445	3	Geen Goed Idee	Bart Herman
-361868	3	Herfst	Bart Herman
-361869	5	Hermomyrskysignaali	Panssarijuna
-362416	2	Ik Droomde	Ed Kooyman, Herman Van Haeren
-362476	3	In Slow Motion	Margriet Hermans
-362539	2	iPhone Blues	Bart Herman
-362847	3	Kungla Rahvas	Estonian Philharmonic Chamber Choir, Friedrich Kuhlbars, Karl August Hermann
-362936	1	Laisse rouler le bon temps, Jacqueline	Margriet Hermans
-363547	1	Mi Pacha Mama	Hermanos Abalos
-364160	3	Op Dertien	Bart Herman
-364550	1	Radius	Hermanez
-364705	3	Rock ’n’ Roll Junkie	Herman Brood & His Wild Romance
-365207	3	Solamente una vez	Trio Hermanos Michel
-365544	2	't Zwin Deur De Bjetten	Bart Herman
-365617	4	Teddies and Toothbrushes	Kris Herman
-365887	3	The Most Beautiful Thing In My Life	Herman's Hermits
-366215	2	Todos los Domingos	Hermanos Abalos
-366873	6	Wild Love	Herman's Hermits
-367889	4	Bella Puglia	Bart Herman
-368008	3	Blijf Hier Vannacht	Bart Herman
-368117	3	Brille o No el Sol	Hermanos Medina
-368735	3	De Vogels Op Haar Balkon	Bart Herman
-369145	2	El Borracho	Los Hermanos Mattar
-369759	3	Goin' Back To My Mount Hermon Home	Jack Pearson
-370064	2	Herman moest naar Brada	Pigmeat
-370065	2	Hermosas Fuentes	Jorge Negrete
-370077	2	Het Huis	Bart Herman
-370298	3	I Bin A Stiller Zecher	Hermann Leopoldi
-371182	5	Laat Mij Gerust	Ed Kooyman, Herman Van Haeren
-371205	5	Lara	Bart Herman
-372734	3	Plegaria	Hermanos Medina
-372892	2	Que Lo Cumplas Feliz - Carnaval	Los Hermanos Mattar
-374537	3	Tiempo que perder	Los Hermanos Dalton
+2890	3	Hermoso Cariño	Vicente Fernández
+5347	4	Hermit the Frog	MARINA
+7017	2	Hermanos Mata	Chalino Sanchez, Los Amables Del Norte
+7474	2	Tres Hermanos	Dan Auerbach, Hermanos Gutiérrez
+11451	4	La Canción Más Hermosa del Mundo	Joaquín Sabina
+14516	5	O Vento	Los Hermanos
+14981	4	Último Romance	Los Hermanos
+17696	3	I'm Into Something Good	Herman's Hermits
+18381	3	Sentimental	Los Hermanos
+22178	2	M'n Favoriet	RAYMON HERMANS
+26181	3	Cielo hermético	Fito y Fitipaldis
+30603	2	Si conocieras el don de Dios	Hermana Glenda
+31865	4	Conversa de Botas Batidas	Los Hermanos
+33095	7	Morena Ven	Los Hermanos Rosario
+36222	6	Mexicana Hermosa	Los Macorinos, Natalia Lafourcade
+38856	3	Hermoso Eres	Coalo Zamorano, Marcos Witt
+39567	5	Mi Tonto Amor	Los Hermanos Rosario
+43605	6	Pero qué hermosas eran	Joaquín Sabina
+46459	4	Hermanos	Fito Paez
+50012	4	Condicional	Los Hermanos
+50171	3	Det er fredag	Herman Flesvig
+50799	4	Hermosa Ingrata	Juanes
+56111	2	Nada Te Turbe	Hermana Glenda
+56556	2	Qué Hermosa Noche!	Leo Dan
+56572	3	Quien ha encontrado un amigo	Hermana Glenda
+58082	6	A Outra	Los Hermanos
+58684	5	Cara Estranho	Los Hermanos
+59732	3	Hermes Trismegisto E Sua Celeste Tábua De Esmeralda	Jorge Ben Jor
+60253	2	La Casita	Hermanos Vega De Ramon Vega
+60414	2	Liefde Van Later	Herman van Veen
+60565	2	Luna Hermosa	Bersuit Vergarabat
+60695	2	Mi Hermano Y Yo	Los Hermanos Zuleta
+62540	4	Veja Bem Meu Bem	Los Hermanos
+62623	2	Warum bin ich so fröhlich?	Herman van Veen
+64296	3	Fábula de Los Tres Hermanos	Silvio Rodríguez
+65443	2	Letter to Hermione	David Bowie
+65866	5	Mrs. Brown, You've Got A Lovely Daughter	Herman's Hermits
+67024	3	Suzanne	Herman van Veen
+68077	3	Alfarero	Hermana Glenda
+68425	4	Besos y Copas	Los Humildes Hermanos Ayala
+69597	3	Fabula de los 3 Hermanos	Silvio Rodríguez
+71826	1	Opzij	Herman van Veen
+72045	4	Poema	Los Hermanos Arriagada
+72612	2	Si Tengo un Hermano	Silvio Rodríguez
+74238	2	Adolecente y Bonita	Hermanos Vega De Ramon Vega
+75827	1	Flor Hermosa (Eres Flor, Eres Hermosa)	Los Originales De San Juan
+76240	1	Herman the Worm	The Learning Station
+76241	5	Hermoso Dios	Edward Rivera, Karen Espinosa, Maverick City Music
+76963	5	Lágrimas Sofridas	Los Hermanos
+78176	3	Pierrot	Los Hermanos
+80370	3	Adiós mi Peninsula Hermosa	Popular
+82464	2	Glow of the Kerosene Light	Hermitage Green
+82729	1	Herminda de la Victoria	Victor Jara
+82758	5	Hilversum 3 (Lang Scho Nimma G Sehn)	Herman van Veen
+82887	9	I Am What I Am	Douglas Hodge, Jerry Herman
+85023	5	Que Sepan Todos	Las Hermanas García
+88150	6	Danny's Autopaleis	DJ Hermen, Danny Blom, Danny Panadero
+90169	4	Luna de octubre	Trio Hermanos Michel
+90746	5	Ogen van Lood	Bart Herman
+92364	1	Tu me conoces (Salmo 139)	Hermana Glenda
+94437	2	Dosenbier	Hermann K., Marco Wagner, Stefan Rauch
+95338	2	"Hermano Sol, Hermana Luna"	Mecano
+95339	2	Hermosa Tirana	Los Tiranos Del Norte
+96707	2	Me Gustabas	Hermanos Vega Jr.
+97122	4	No soy digno	Hermana Glenda
+99167	2	Tú eres el agua viva	Hermana Glenda
+100170	4	Als Je Wint	Henny Vrienten, Herman Brood
+102843	2	Karl Herman Og Jeg	John Mogensen
+104827	3	Si me faltas	Hermana Glenda
+104852	4	Silhouettes	Herman's Hermits
+106336	3	Wonderful World (Re-Record)	Herman's Hermits
+107934	5	Dance Sister Dance (Baila Mi Hermana)	Santana
+108711	3	Fok Vrou	Herman Kleinhans
+109211	3	Hermana duda	Jorge Drexler
+109212	2	Hermanos del Tiempo	Ricardo Arjona
+110635	1	Magia Blanca	Los Hermanos Carrion
+112908	2	Tampico Hermoso	Antonio Aguilar
+114910	3	Bendita sea tu pureza	Hermana Glenda
+116762	3	Hazme volver (Salmo 126, 1)	Hermana Glenda
+116866	5	Hermosos y malditos	Bunbury
+119309	1	Quicksand	Hermitage Green
+120870	2	Tu Hermana	Emmanuel Horvilleur
+122070	1	Azedume	Los Hermanos
+122607	3	Carino De Mi Vida	Los Hermanos Banda De Salamanca
+122931	5	Cruz de olvido	Hermanos Zaizar
+122940	6	Cuán Hermoso	Marcos Witt
+123426	2	El Viboron	Los Hermanos Barron
+124243	3	Hermesetas	Pyhimys, Saimaa
+124244	4	Hermosa Taquicardia	Leiva
+127005	5	Rueditas De Amor	Los Hermanos Barron
+128334	1	Tierra De Cantores	Los Hermanos Zuleta
+129480	5	Aline	Los Hermanos
+130410	5	Cher Antoine	Los Hermanos
+130812	2	De Conchas y Corales	Hermanas Mendoza Sangurima
+130959	3	Dios Te Consuela	Hermana Glenda
+131255	2	El venadito	Hermanos Zaizar
+133182	2	La Sangre Llama	Los Hermanos Zuleta
+133773	1	Me Haces Falta	Hermanos Vega De Ramon Vega
+134913	2	Quien pierde su vida la encuentra	Hermana Glenda
+135115	2	Rosas Rojas	Los Hermanos Carrion
+135325	2	Serenata	Hermanos Vega De Ramon Vega
+135485	3	Sigamos Pecando	Los Hermanos Arriagada
+136072	2	Te Quedas o te Vas	Hermanos Ariza Show
+139813	2	Fiets	Herman van Veen
+140435	3	Hermosa Locura	Mario Pereyra y Su Banda
+142097	4	Me Piden	Hermanas Huerta
+142971	8	Pappie Loop Toch Niet Zo Snel (Daddy Don't You Walk So Fast)	Herman van Keeken
+145777	2	Yo creo en tu resurrección	Hermana Glenda
+146224	3	Alle Duiven Op De Dam	Gert & Hermien
+146227	3	Alles Valt Stil	Bart Herman
+147509	2	De un Mundo Raro	Hermanos Vega De Ramon Vega
+148833	2	Heřmánkové štěstí	Jaromir Nohavica
+149389	3	Imillitay / Sra. Chichera / Hermanos	Los Tekis
+149392	2	Imposible Olvidarte	Los Hermanos Zuleta
+149591	3	Jenny	Hermitage Green
+151484	2	Pobre Infancia	Los Hermanos Zuleta
+154454	1	Adios, Adios Amor	Hermanos Carrion
+154703	3	Angel de Mi Vida	Los Hermanos Carrion
+160125	2	Para qué me sirve	Hermana Glenda
+160429	3	Que Hermosa Noche	Los Lamas
+160549	2	Regresa	Los Hermanos Zuleta
+161320	5	Spetter pieter pater	Herman van Veen
+162384	2	Tú tienes palabras de vida	Hermana Glenda
+164374	4	Carta A Un Hermano	Mario Bofill
+164811	4	Dansliedje	Herman van Veen
+165251	2	Een Vriend Zien Huilen	Herman van Veen
+165264	1	El Andariego	Los Hermanos Zaizar
+166182	3	Hermano	Mercedes Sosa
+166183	3	Hermano Dame tu Mano	Mercedes Sosa
+166793	2	Indio Hermano	León Gieco, Los Jaivas
+167493	2	Lindos Ojos	Los Hermanos Carrion
+167505	2	Listen People	Herman's Hermits
+167748	3	Ma	Bart Herman
+168205	4	My Sentimental Friend	Herman's Hermits
+174139	1	Gele Rozen	Bart Herman
+174559	3	Hermosa Y Brillante	Banda Carnaval
+176265	3	Mengelmoes	Herman van Veen
+176299	1	Mi Pensamiento Eres Tu	Los Hermanos Corrales
+177349	2	Que Manera de Perder	Los Hermanos Carrion
+179358	5	Vejen Hjem	Kris Herman
+181568	2	Cruz de Olvido	Hermanas Huerta
+181819	2	Dios No Me Deja	Los Hermanos Zuleta
+183166	5	Hermano a Hermano	Oscar Ovidio
+183167	2	Hermano Enemigo	Cuatro Gatos
+183168	5	Herminda de la Victoria	Attaque 77
+183995	2	Juntos Nuevamente	Hermanos Vega De Ramon Vega
+184275	2	Lake Winnipesauke	Hermitage Green
+184305	3	Later	Herman van Veen
+190469	5	Corrido Hermanos Bedolla	Ramon Ayala Y Sus Bravos Del Norte
+191079	3	El Cumple de Tu Hermana	Altos Cumbieros
+191224	5	Estrellita del Sur	Trio Hermanos Michel
+192734	3	Ilona	Bart Herman
+193096	3	Kathleentje	Margriet Hermans
+193385	2	Lekker Blijven Hangen	Margriet Hermans, Thierry Von Der Warth
+193833	3	Man In De Spiegel	3JS, Bart Herman
+195073	2	Por Esa Yegua	Hermanos Vega
+195600	3	Saturday Night	Herman Brood & His Wild Romance
+197491	4	Voor 't Leven Voor Elkaar	Celien, Margriet Hermans
+197643	5	Weet Je Nog	Herman van Veen
+197984	3	Y Dicen (Que Digan)	Hermanas Huerta
+202505	3	La Chica Mas Hermosa	Banda Sinaloense, El Potro De Sinaloa
+204402	2	Que Inhumano	Los Hermanos Carrion
+206340	2	Toveren	Herman van Veen
+206415	4	Tú sabes que te amo	Hermana Glenda
+206804	4	Weg da	Herman van Veen
+207561	1	Afterglow	Hermitage Green
+207686	4	Alle Mooie Mannen Zijn Zo Lelijk (Als Ik Je Zie)	Margriet Hermans
+207755	3	Amores por correo	Hermanos Zaizar
+209540	2	El Viajero	Los Hermanos Carrion
+209672	3	Everybody Falls In Love Again	Ruud Hermans
+210491	4	Hermana tierra	Laura Pausini
+210492	2	Hermano, Kakuy	Jacinto Piedra, Peteco Carabajal
+211407	5	'k Leg Mijn Leven In Uw Handen	Herman Boon
+212627	4	Neuquén Trabun Mapu	Los Hermanos Berbel
+212677	1	Ni la Pija Te Queda Hermano	Asspera
+214606	2	Tan Hermoso	Siniestro Total
+216495	3	Ai ai olga	Herman van Dooren
+217503	2	Cartas Marcadas	Los Hermanos Mattar
+218037	4	De Puerto en Puerto	Hermanas Huerta
+218554	3	Entre la Lluvia y Mi Llorar	Los Hermanos Carrion
+220116	3	Is This the Way to Amarillo	Hermes House Band, Tony Christie
+221056	1	Luna Sanjuanera	Los Hermanos Zuleta
+221494	2	Mujer Hermosa	Los Tekis
+226049	1	Bartje (Is Een Leuke Naam)	Bart Herman
+226977	4	De Allermooiste Rotstad (Rotterdam Lied)	Hermes House Band
+229458	2	La Acomplejada	Hermanos Carrion
+230543	3	Never Be Clever	Herman Brood & His Wild Romance
+230790	2	Ode Aan De Zon	Bart Herman
+230810	2	Oh Solitario	Los Hermanos Carrion
+230997	3	Pacas De A Kilo	Los Hermanos Mendoza
+231195	2	Por el Dolor Creyente	Hermana Glenda
+232504	2	Tattoo Song	Herman Brood & His Wild Romance
+233278	5	Tu Presencia Contemplar	Torre Fuerte, Hector Hermosillo & Heriberto Hermosillo
+233983	2	Yo los Considero Mis Hermanos	Zambayonny
+234123	4	Zingende Doden	Herman van Veen
+235519	5	Con Hilo Azul	Los Humildes Hermanos Ayala
+237966	5	Just A Little Bit Better	Herman's Hermits
+238488	5	Lo Hermoso Que Fue	Nilda Fernandez, Pedro Aznar
+238839	5	Medley: A Esa/Ahora Decide/Valiente/Me Hace Falta una Flor/El Amor No Se Puede Olvidar/Hermanos, En Lo Bueno y en Lo Malo	Pimpinela
+238907	1	Mijn Prachtige Vlaanderen	Bart Herman
+238963	3	Mix Amado Hermano	Martina Osorio Tiño
+239972	2	Que Hermoso Es	Pierre Gutierrez
+242117	3	Vechter	Celien, Margriet Hermans
+242836	2	039	Los Hermanos Zuleta
+244055	4	Carta Jugada	Las Hermanas Padilla
+245676	2	Gotitas de Dolor	Los Hermanos Zuleta
+245998	9	Hit, men ikke lenger	Mattis Herman Nyquist, No. 4
+247719	2	Mengapa Dikenang Mengapa Difikir	Herman Tino
+254619	3	Hermless	Michael Marra
+255633	2	Könntest du zaubern	Herman van Veen
+255663	3	La Casa de Margarita	La Hermana Menor
+256416	5	Mi Pueblo Natal	Los Hermanos Zuleta
+256576	2	Mujer Divina	Los Hermanos Mattar
+257180	3	Para ti toda mi música (Salmo 101)	Hermana Glenda
+257330	1	Por Ella	Los Hermanos Zuleta
+259780	3	When I Get Home	Herman Brood & His Wild Romance
+260209	1	1 2 3 4 5	La Hermana Menor
+261448	2	Cloud 9	Hermitage Green
+261537	3	Consuela a Mi Pueblo	Hermana Glenda
+261841	3	Die Kamer Sal Weet	Herman Kleinhans
+262203	4	En las Cantinas	Hermanas Huerta
+263085	2	Hermano Kakuy	Los Carabajal
+263086	4	Hermano Perro	Almendra
+263239	3	Household Hermit	The Murlocs
+264122	2	La Blanche Hermine	Gilles Servat
+264221	2	Las Cuatro Milpas	Hermanas Huerta
+264451	3	Loncomeo del Amor Mapuche	Los Hermanos Berbel
+265333	3	Nube gris	Trio Hermanos Michel
+265702	1	Perdon A Mi Madre	Hermanos Vega
+266748	2	Spiegelbeeld	Margriet Hermans
+267022	2	Tardes de Verano	Los Hermanos Zuleta
+267584	8	Time Heals Everything	Bernadette Peters, Jerry Herman
+267969	3	Volver a empezar	Heriberto Hermosillo
+269021	3	Annelies, Het Weerzien	Bart Herman
+269927	1	Como una Madre	Hermana Glenda
+270052	2	Cuan Hermoso	Danilo Montero
+271401	4	Hermaphroditos	Frank Black & The Catholics
+271402	2	Hermosa Noche	Emmanuel Horvilleur
+271743	2	I Love You Like I Love Myself	Herman Brood & His Wild Romance
+272176	2	Je Bent Bijzonder	Herman Boon
+272435	3	La Chacarera Doble	Hermanos Abalos
+272805	2	Los Hermanos	Atahualpa Yupanqui
+272977	2	Malambo Blanco	Los Hermanos Berbel
+273137	4	Mi Hermano	Emmanuel
+274718	5	Sigamos Pecando	Los Hermanos Carrion
+275963	5	Tú Eres Mi Lámpara Adoración	Hermana Glenda
+275998	1	Tussen Ons	Bart Herman
+276106	1	Vader	Bart Herman
+277613	1	Broche de Oro	Hermanos Vega De Ramon Vega
+278423	2	Dos serenatas	Trio Hermanos Michel
+278481	3	Du oder Du	Herman van Veen
+279470	4	Hermanos Contra Hermanos	Vox Dei GT
+279471	2	Hermitub	Twin
+279472	2	Hermoso	Alpha Union
+279665	3	Huisje bij de brug	Herman van Dooren
+280021	2	If Love Is Dead	Herman Brood & His Wild Romance
+280723	4	Letter To Hermione	Bilal, Black Milk, Jewels
+281151	2	Me Voy a Marchar de Ti	Hermanos Vega De Ramon Vega
+281237	2	Mijn Hart Is Nu Van Jou	Bart Herman
+282841	4	Sleepy Joe	Herman's Hermits
+283423	3	The Day We Hit The Coast	Thrush Hermit
+283441	3	The Elephant Song	Eric Herman and the Invisible Band
+283728	1	This Door Swings Both Ways	Herman's Hermits
+285035	2	Als ik Drink	Bart Herman
+285180	4	As Time Goes By	André Gagnon, Herman Hupfeld
+286541	4	El Bandolero	Las Hermanas Padilla
+286651	2	Eskimo	Hermitage
+287810	3	Ich hab' ein zärtliches Gefühl	Herman van Veen
+288230	3	Kleiner Fratz	Herman van Veen
+290176	3	Sachliche Romanze	Herman van Veen
+291630	2	Tu Boleto	Hermanos Vega Jr.
+291632	4	Tú Conoces Mi Canto	Hermana Glenda
+292777	2	Amores Que Van Y Vienen	Los Hermanos Zuleta
+295067	3	Hold On	Herman's Hermits
+296133	2	Lieve dromer	Bart Herman
+296389	3	Maanlicht Op De Zee	Bart Herman
+296908	4	No Ma'am	Kris Herman
+297054	3	Oh Que Hermoso Es Saber	Coros Unidos
+297549	3	Que Brille Tu Rostro Señor	Hermana Glenda
+298134	2	Skilpadbessiebos	Herman Kleinhans
+298334	3	Spine Pain (B4-Street)	Herman Brood & His Wild Romance
+299573	5	Wat Ik Mis	Herman van Veen
+299833	2	Windstil	Herman van Veen
+300137	5	A Dios Gracias	Hermanos Medina
+300244	4	Adieu Café	Herman van Veen
+300475	1	Antonio '92	La Hermana Menor
+300501	2	Aquella Tarde	Los Hermanos Zuleta
+301061	3	Caricia y Herida	Hermanos Zaizar
+301742	6	East West	Herman's Hermits
+301827	3	Elitesoldaat	Bart Herman
+301852	3	En Tu Hermosura	Joseph Espinoza
+302176	5	Fortaleza Divina	Hermanos Medina
+302600	2	HECHO A TU MEDIDA	La Numero 1 Banda Jerez De Marco A. Flores, Las Hermanas Guillen
+302639	3	Hermaphrofight	Biffy Clyro
+302640	1	Hermosillo Sonora	Bárbara Padilla, Juan Gabriel
+303046	2	I Understand	Herman's Hermits
+303566	3	Kyrie Eleison	Herman van Veen
+303975	2	Lost Lover's Eyes	Vince Herman
+304112	3	Mama Moeke Ma	Bart Herman
+304859	3	Op Een Antwerps Terras	Ed Kooyman, Herman Van Haeren
+305820	2	Sleepin’ Bird	Herman Brood & His Wild Romance
+306161	3	Sunshine Girl	Herman's Hermits
+306920	3	Tu Hermana Grupera	Mc Caco
+307700	3	Zeg Het Mij	Margriet Hermans
+307807	5	A Mi Hermosillo	Banda Del Sol
+309023	2	De Leeuw Is Los	Herman van Veen
+309061	3	Del Sur al Litoral	Los Hermanos Berbel
+309746	3	Friends Forever	Bart Herman
+309765	4	Für Marie-Louise	Herman van Veen
+310170	3	Hier Unten Am Deich	Herman van Veen
+310603	5	Ik Ben Blij Dat Je Kwam (Alice)	Herman van Veen
+310639	4	In Mijn Gedachten	Herman van Veen
+311648	1	Mi Voz	Hermanos Vega Jr.
+314303	4	Voor Jou	Bart Herman
+317238	3	Here Comes The Star	Herman's Hermits
+317244	3	Hermoso Nombre	Brooke Ligertwood, Hillsong Worship, Hillsong en Español
+317433	5	I Can Take Or Leave Your Loving	Herman's Hermits
+317925	4	Jezebel	Herman's Hermits
+318106	3	Kwek Kwek Kwek	Herman van Veen
+318177	2	Las Huellas	Los Hermanos Corrales
+318266	2	Let the Ink Flow	Hermitage Green
+320498	2	Tenerte A Mi Lado	Los Hermanos Cubero
+320977	4	Toma Mi Mano Hermano	Claudio Marciello
+321253	3	Waar Blijft De Tijd	Herman van Veen
+321319	5	Wat Heb Je Nou Aan Geld	Herman van Veen
+321483	5	Where Were You When I Needed You	Herman's Hermits
+321780	4	Zusterliefde	Bart Herman
+322651	4	Cinta Surga	Aurelie Hermansyah, Teuku Rassya
+322800	2	Cuán manso y amoroso	Hermana Glenda
+323117	2	Edith Piaf	Herman van Veen
+323248	3	Eucaliptus	La Hermana Menor
+323870	3	Hier Komt De Zon	Margriet Hermans
+324624	3	La Rocha / El Campanero / La Danza de los Mirlos / Lamento en la Selva / Te Conoci / Por Que Te Fuiste / Hermano Mio	El Polaco
+324701	3	Leaning On A Lamp Post	Herman's Hermits
+325039	5	Make Me Happy	Herman's Hermits, Shelley Fabares
+325453	4	No me des riqueza ni pobreza	Hermana Glenda
+325584	4	Ojo Kesandung	Herman Tino
+325962	5	Puerto Vallarta	Hermanas Huerta
+327052	5	The Rhythm of the Night	Hermes House Band
+327516	3	Vlinders In De Sneeuw	Bart Herman
+328006	5	Zonder Jou	Herman van Veen
+328007	3	Zonder Jou	Bart Herman
+328053	3	7 novias para 7 hermanos	Dinamita Pa Los Pollos
+328247	5	Alles Doet Ertoe	Herman van Veen
+328266	4	Als Je Morgen Weggaat	Bart Herman
+329359	3	Een Leven Samen	Margriet Hermans
+329360	4	Een Nieuwe Hemel	Bart Herman
+329812	4	Goeiendag Antwerpen	Ed Kooyman, Herman Van Haeren
+330007	4	Helden - "Alles" Re-Recording	Herman van Veen
+330072	2	Himno a Cristo	Hermana Glenda
+330591	3	Jij Laat Me Niet Los	Bart Herman
+331109	4	Luna y Michay	Hermanos Berbel
+331129	2	Madre Tan Hermosa	The Kelly Family
+331660	2	Oh My Soul!	Thrush Hermit
+331709	3	One Little Packet Of Cigarettes	Herman's Hermits
+333409	2	Vertrouwelijk	Bart Herman
+333420	3	Victoria	Bart Herman
+334209	6	Anders Anders - Afrikaanse Versie	Herman van Veen
+335971	2	God is gratis	Herman van Veen
+336252	1	Herman The Hermit	Jerry Lee Lewis
+336253	2	Hermana	M-Clan
+337074	2	Kerstmis	Herman Finkers
+337192	3	Laat Me Nooit Alleen	Bart Herman
+337220	4	Last Bus Home	Herman's Hermits
+337340	3	Lieve Lona	Bart Herman
+339092	2	Sneeuwwitje	Ed Kooyman, Herman Van Haeren
+339327	2	Stronger Than Whiskey	Joe Hermes
+339485	2	Te Amo Necesariamente	Los Hermanos Carrion
+340265	2	Voor Sandra	Bart Herman
+340273	3	Waar Ben Je Morgen (Another Time)	Herman van Veen
+341465	2	Bij Het Buitengaan	Bart Herman
+342273	3	Die Wechsler	Herman van Veen
+342500	2	Een Vriend	Margriet Hermans
+342856	3	Flor De Mi Camino	Los Hermanos Zuleta
+343358	2	Hermoso Dios	Conquistando Fronteras
+343366	2	Het Ritme Van De Trein	Bart Herman
+344083	4	Jij Bleef Waar Je Was	Bart Herman
+344114	3	Jouw Gezicht	Bart Herman
+344235	4	Klaar voor de start	Herman Boon
+344293	6	La Hermana de la Coneja	Adriana Varela
+345473	3	Onderaan De Dijk	Herman van Veen
+345523	1	Op Het Eerste Gezicht	Bart Herman
+345856	3	Que Grande Amor	Hermanos Medina
+347666	2	Und er geht und er singt	Herman van Veen
+347813	6	Volksmund	Herman van Veen
+348202	3	Woorden Voor Jou	Bart Herman
+348368	1	Zijde	Bart Herman
+348371	4	Zolang De Zon Nog Schijnt	Bart Herman
+348695	2	Als De Weerlicht	Bart Herman
+349117	2	Blew My Cool over You	Herman Brood & His Wild Romance
+349436	1	Chacarera del Sufrido	Hermanos Abalos
+349751	2	Dame Blanche of Crème Brûlée	Bart Herman
+349982	4	Doin’ It	Herman Brood & His Wild Romance
+350034	4	Doreen	Herman Brood & His Wild Romance
+350509	2	Flor Hermosa	Los A legres de la Sierra
+350570	3	Fred Flintstone	Los Hermanos Dalton
+350607	3	Ga Je Met Me Mee	Bart Herman
+351308	6	I Don't Need You	Herman Brood & His Wild Romance
+351415	4	I'm Sorry If Your Heart Has No Room	Thrush Hermit
+351623	1	Imposible Olvidarte	Hermanos Vega Jr.
+351855	2	Jij Verbaast Me	Herbert & Herman
+352002	4	Kleiner Tip	Herman van Veen
+352071	4	La muerte de mi hermano	Los Mac's
+352685	2	Meni hermot	The First
+355203	5	Those Were the Days	Hermes House Band
+355509	4	Upstairs, Downstairs	Herman's Hermits
+355602	2	Vrij Als Een Vogel In De Lucht	Herman van Keeken
+356360	2	Ace, King, Queen, Jack	Herman's Hermits
+356533	4	Als ik u aanbid	Herman Boon
+357006	3	Blackbeard, Bluebeard and Redbeard	Eric Herman and the Invisible Band
+357121	3	Breaking news	Herman van Veen
+357217	3	Cadeau Voor Mama	Bart Herman
+357723	2	De Regels Van Het Gesticht	Herman van Veen
+357841	3	Diep In Je Hart	Bart Herman
+357871	2	Dit En Dat	Margriet Hermans
+357890	5	Doad Van Gie	Bart Herman
+358052	5	Een Dag Als Deze	Bart Herman
+358095	1	El Encargo	Hermanos Ariza Show
+358674	3	Goeie Guns	Herman Kleinhans
+358941	2	Hebben En Houwen	Herman van Veen
+358980	3	Hermanos por Siempre	Chris Syler
+358992	3	Het Moderne Kerklied	Herman Finkers
+359532	3	Ik Kom Wel Terecht	Bart Herman
+360806	2	Mucho mejor	Los Hermanos Dalton
+361024	3	Niets Houdt Me Tegen	Margriet Hermans
+361087	3	No Tomes Anselmo (Vicio)	Los Hermanos Mattar
+361425	4	Panamericano	La Hermana Menor
+361610	1	Por Una Mujer Casada	Las Hermanas Padilla, Mariachi Vargas De Tecalitlán
+363486	4	Und wenn die ganze Erde bebt	Herman van Veen
+363569	4	Vendistes Los Bueyes	Las Hermanas Padilla
+363640	2	Vrienden Van De Rock And Roll	Bart Herman
+363781	2	Western Dreamz	Thrush Hermit
+364252	3	Zolang als ik leef	Bart Herman
+364533	2	All the Girls Are Crazy	Herman Brood & His Wild Romance
+365358	3	Ciao	Herman van Veen, Trijntje Oosterhuis
+365982	2	Eddy	Bart Herman
+366484	4	Geen Zomer Zonder Jou	Bart Herman
+366644	6	Got A Feeling	Herman's Hermits
+366882	2	Hermano Francisco	Daniel Poli
+366883	3	Hermosa	Sebna
+366892	2	Het Is Voorbij	Bart Herman
+367842	1	La guerra más hermosa del mundo	Tontxu
+367848	2	La Juguetona	Los Hermanos Abalos
+367881	2	Laat Haar Gaan	Bart Herman
+367899	3	Las dos puntas	Antonio Tormo, Los Cuatro Hermanos Silva
+368428	4	Meisje van de drummer	Bart Herman
+369090	5	One of a Kind	Herman Brood & His Wild Romance
+369807	3	Senorita Zita	Bart Herman
+370004	3	Skid Row	Herman Brood & His Wild Romance
+370555	2	Terwijl Ik Stil De Stad Verlaat	Bart Herman
+371112	3	Tranen Om Mijn Lief	Bart Herman
+371306	2	Van Jonge Leu En Oale Groond	Herman Finkers
+371562	2	Wetteren Passerelle	Bart Herman
+371585	3	What Kind of Name Is Hermione?	The Parselmouths
+371727	3	Wij Bijen	Herman van Veen
+371990	1	Zamba de los Yuyos	Hermanos Abalos
+372006	4	Zoals Jij	Bart Herman
+372008	3	Zomer 2020	Bart Herman
+372009	3	Zomeravondje Uit	Bart Herman
+372175	2	Aanzoek	Bart Herman
+372321	3	All The Things I Do For You Baby	Herman's Hermits
+372378	2	Am Weihnachtsbaum Die Lichter Brennen	Hermann Kletke, Rainer Quade, Sebastian Parche
+372500	4	Artiesten Op De Meir	Ed Kooyman, Herman Van Haeren
+373320	4	Coplas para Mi Hermano	Cuti y Roberto Carabajal, Los Carabajal, Roberto Carabajal
+373511	2	De Verloren Zoon	Hermitage
+374376	3	Geen Goed Idee	Bart Herman
+374799	3	Herfst	Bart Herman
+374800	5	Hermomyrskysignaali	Panssarijuna
+375347	2	Ik Droomde	Ed Kooyman, Herman Van Haeren
+375407	3	In Slow Motion	Margriet Hermans
+375470	2	iPhone Blues	Bart Herman
+375778	3	Kungla Rahvas	Estonian Philharmonic Chamber Choir, Friedrich Kuhlbars, Karl August Hermann
+375867	1	Laisse rouler le bon temps, Jacqueline	Margriet Hermans
+376478	1	Mi Pacha Mama	Hermanos Abalos
+377091	3	Op Dertien	Bart Herman
+377481	1	Radius	Hermanez
+377636	3	Rock ’n’ Roll Junkie	Herman Brood & His Wild Romance
+378138	3	Solamente una vez	Trio Hermanos Michel
+378475	2	't Zwin Deur De Bjetten	Bart Herman
+378548	4	Teddies and Toothbrushes	Kris Herman
+378818	3	The Most Beautiful Thing In My Life	Herman's Hermits
+379146	2	Todos los Domingos	Hermanos Abalos
+379804	6	Wild Love	Herman's Hermits
+380820	4	Bella Puglia	Bart Herman
+380939	3	Blijf Hier Vannacht	Bart Herman
+381048	3	Brille o No el Sol	Hermanos Medina
+381666	3	De Vogels Op Haar Balkon	Bart Herman
+382076	2	El Borracho	Los Hermanos Mattar
+382690	3	Goin' Back To My Mount Hermon Home	Jack Pearson
+382995	2	Herman moest naar Brada	Pigmeat
+382996	2	Hermosas Fuentes	Jorge Negrete
+383008	2	Het Huis	Bart Herman
+383229	3	I Bin A Stiller Zecher	Hermann Leopoldi
+384113	5	Laat Mij Gerust	Ed Kooyman, Herman Van Haeren
+384136	5	Lara	Bart Herman
+385665	3	Plegaria	Hermanos Medina
+385823	2	Que Lo Cumplas Feliz - Carnaval	Los Hermanos Mattar
+387468	3	Tiempo que perder	Los Hermanos Dalton

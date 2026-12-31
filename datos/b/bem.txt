@@ -1,47 +1,55 @@
-2328	5	Cuida Bem Dela	Henrique & Juliano
-4146	3	Ainda Bem	Marisa Monte
-9216	6	Cuide Bem Do Seu Amor	Os Paralamas Do Sucesso
-11486	9	Bem Que Se Quis	Marisa Monte
-13158	5	Fica Tudo Bem	Anitta, Silva
-13515	3	Linda	Alberto Baldan Bembo
-14347	5	Ainda Bem	Vanessa Da Mata
-19422	5	Tão Bem	Lulu Santos
-19899	1	Bemyself	Parcels
-21946	5	Ainda Bem Que Chegou	Vitor Kley
-29701	6	Bem Querer	Maurício Manieri
-41973	6	Tudo Bem	Lulu Santos
-46803	6	Carry Me	BEMIGHO OMAYUKU, Nathaniel Bassey, PAT AKEM-VINGIR
-53473	5	Sabes Bem	Os Quatro e Meia
-58989	4	Veja Bem Meu Bem	Los Hermanos
-59796	4	Bem-Vindo Ao Clube	Dead Fish
-89802	4	Mon Amour, Meu Bem, Ma Femme	Reginaldo Rossi
-93156	2	Bem, Bem, Maria	Gipsy Kings
-93157	3	Bem Mais Que Tudo (Above All)	Aline Barros, Michael W. Smith
-99686	3	Bem Bom	Doce
-104843	3	The Battle of Bembesi	John Edmond
-109933	7	Meu Bem, Meu Mal	Caetano Veloso
-111246	2	Sejas Bem Feliz	Cynthia Luz, Paiva Prod, Pedro Lotto
-113726	7	Bem Supremo	Adhemar De Campos, Rodrigo Campos
-127370	6	Tudo Bem	Stay Homas
-136220	3	A vida faz-me bem	Anjos
-169722	4	Bemoon Ta Bemoonam	Googoosh
-178421	5	Bemayim Zakim	Elisheva Shomron
-178422	2	Bemidji	Peiremans
-184227	10	Serce to jest muzyk	Ewa Bem
-187394	4	Bemoan	Agent Fresco
-189192	5	Friends	I The Mighty, Max Bemis
-203479	2	Tu cosa fai stasera?	Dario Baldan Bembo
-209272	2	Mi Si Bemol	Los Caligaris
-210181	3	Pensa Bem	Joana Espadinha
-222710	5	Bem Me Quer	Joana Almeirante
-222711	3	Bem-Vindo À Selva	Aline Duran
-239103	10	Żyj kolorowo	Ewa Bem
-244143	2	Nibble Nibble	Say Anything, Sherri DuPree Bemis, Tom DeLonge
-252199	2	Molecules	Sherri DuPree Bemis, The Spill Canvas
-256537	4	Bemin me later	De Mens
-262162	6	Sou Do Bem	Aleh
-299497	7	Pomidory	Ewa Bem
-327601	10	Wiązanka: Żyj kolorowo; Sprzedaj mnie wiatrowi; Wyszłam za mąż, zaraz wracam; Kolega maj; Miłość jest jak niedziela	Ewa Bem
-339725	6	Me Sinto Bem	Laura Lavieri
-343978	5	Bem Quiser	Ramirez
-370626	5	Ik bemin je	Jan De Beer
+2402	5	Cuida Bem Dela	Henrique & Juliano
+4506	3	Ainda Bem	Marisa Monte
+9813	6	Cuide Bem Do Seu Amor	Os Paralamas Do Sucesso
+12252	9	Bem Que Se Quis	Marisa Monte
+13943	5	Fica Tudo Bem	Anitta, Silva
+14309	3	Linda	Alberto Baldan Bembo
+15172	5	Ainda Bem	Vanessa Da Mata
+20632	5	Tão Bem	Lulu Santos
+21140	1	Bemyself	Parcels
+23345	5	Ainda Bem Que Chegou	Vitor Kley
+31328	2	A Noite Do Meu Bem	Milton Nascimento
+31583	6	Bem Querer	Maurício Manieri
+44515	6	Tudo Bem	Lulu Santos
+45279	7	Bem devagar	Gilberto Gil
+49878	6	Carry Me	BEMIGHO OMAYUKU, Nathaniel Bassey, PAT AKEM-VINGIR
+56708	5	Sabes Bem	Os Quatro e Meia
+62540	4	Veja Bem Meu Bem	Los Hermanos
+63378	4	Bem-Vindo Ao Clube	Dead Fish
+68322	3	Baby Meu Bem	Roberto Carlos
+71308	2	Meu Grande Bem	Roberto Carlos
+73672	5	Vista a Roupa Meu Bem	Roberto Carlos
+74640	9	Bem Querer	Chico Buarque
+96847	4	Mon Amour, Meu Bem, Ma Femme	Reginaldo Rossi
+100470	2	Bem, Bem, Maria	Gipsy Kings
+100471	3	Bem Mais Que Tudo (Above All)	Aline Barros, Michael W. Smith
+107191	3	Bem Bom	Doce
+107192	7	Bem devagar	Caetano Veloso
+113054	3	The Battle of Bembesi	John Edmond
+113743	9	Você esteve Com Meu Bem	Caetano Veloso
+118354	7	Meu Bem, Meu Mal	Caetano Veloso
+119690	2	Sejas Bem Feliz	Cynthia Luz, Paiva Prod, Pedro Lotto
+122228	7	Bem Supremo	Adhemar De Campos, Rodrigo Campos
+136741	6	Tudo Bem	Stay Homas
+146055	3	A vida faz-me bem	Anjos
+180815	4	Bemoon Ta Bemoonam	Googoosh
+189702	5	Bemayim Zakim	Elisheva Shomron
+189703	2	Bemidji	Peiremans
+195722	10	Serce to jest muzyk	Ewa Bem
+198999	4	Bemoan	Agent Fresco
+200889	5	Friends	I The Mighty, Max Bemis
+215378	2	Tu cosa fai stasera?	Dario Baldan Bembo
+221301	2	Mi Si Bemol	Los Caligaris
+222226	3	Pensa Bem	Joana Espadinha
+234879	5	Bem Me Quer	Joana Almeirante
+234880	3	Bem-Vindo À Selva	Aline Duran
+251690	10	Żyj kolorowo	Ewa Bem
+256761	2	Nibble Nibble	Say Anything, Sherri DuPree Bemis, Tom DeLonge
+264931	2	Molecules	Sherri DuPree Bemis, The Spill Canvas
+269314	4	Bemin me later	De Mens
+274942	6	Sou Do Bem	Aleh
+312428	7	Pomidory	Ewa Bem
+340532	10	Wiązanka: Żyj kolorowo; Sprzedaj mnie wiatrowi; Wyszłam za mąż, zaraz wracam; Kolega maj; Miłość jest jak niedziela	Ewa Bem
+352656	6	Me Sinto Bem	Laura Lavieri
+356909	5	Bem Quiser	Ramirez
+383557	5	Ik bemin je	Jan De Beer

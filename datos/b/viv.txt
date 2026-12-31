@@ -1,602 +1,666 @@
 18	2	Viva La Vida	Coldplay
 972	2	Vivir Mi Vida	Marc Anthony
 1066	3	La Bicicleta	Carlos Vives, Shakira
-2617	2	Víveme	Laura Pausini
-3335	2	Me Gusta Vivir De Noche	Los Tucanes De Tijuana
-3514	3	Vivo	Gustavo Cerati
-3515	2	Volví a Nacer	Carlos Vives
-3644	7	Cuando Nos Volvamos a Encontrar	Carlos Vives, Marc Anthony
-3867	2	Me Olvide De Vivir	Julio Iglesias
-4082	2	Vivir Sin Aire	Maná
-4230	2	Costumbres - Vivo	Damas Gratis, Ke Personajes
-4274	4	Ella Es Mi Fiesta	Carlos Vives
-4591	4	Seguir Viviendo Sin Tu Amor	Luis Alberto Spinetta
-5011	2	I Need You More Today	Caleb Santos, Viva Music Publishing Inc.
-5599	3	Déjame Vivir	Juan Gabriel, Rocío Dúrcal
-5630	2	El Bien	Viva Suecia
-5686	2	Fruta Fresca	Carlos Vives
-6141	3	Vivo	Fobia
-7002	5	Yo Que No Vivo Sin Ti	Luis Miguel
-8568	3	Não Sei Viver Sem Ter Você	CPM 22
-8578	3	No Hemos Aprendido Nada	Viva Suecia
-9149	2	Canción Bonita	Carlos Vives, Ricky Martin
-10060	4	Viva Las Vegas	Elvis Presley
-10061	6	Vivo per lei	Andrea Bocelli, Marta Sánchez
-10342	3	Colombia, Mi Encanto	Carlos Vives
-11290	3	Vivo en el limbo	Andres Herrera, Kaleth Morales
-12063	2	Lo Que Te Mereces	Viva Suecia
-12651	4	Vivere	Vasco Rossi
-12855	4	Baloncito Viejo	Camilo, Carlos Vives
-13761	5	Pai Nosso	Pedras Vivas
-14167	3	Un Poquito	Carlos Vives, Diego Torres
-14457	2	Bien por Ti	Viva Suecia
-15845	5	Vive	Kabah
-16325	2	Dejame Entrar	Carlos Vives
-17130	3	Per sentirmi vivo	Fasma, GG
-17179	3	Que Viva la Vida	Wisin
-17781	3	A Dónde Ir	Viva Suecia
-19612	2	Vivere Tutte Le Vite	Carl Brave, Elisa
-19801	3	Amar el Conflicto (todo Lo Que Importa)	Viva Suecia
-20224	4	El Arrepentido	Carlos Vives, Melendi
-20903	4	Me Faz Viver	Thalles Roberto
-21516	2	Te Vivo	Luan Santana
-21734	3	Vivica	Jack Off Jill
-21735	3	Vivre pour le meilleur	Johnny Hallyday
-21942	6	Ahora Que No Vives Conmigo	Tex Tex
-21948	3	Al Filo de Tu Amor	Carlos Vives
-22291	3	Cumbiana	Carlos Vives
-22318	2	De Solo Vivir	Abel Pintos
-23986	2	Vives en Mí	Elenco de Soy Luna
-23987	6	Vivre ou survivre	Daniel Balavoine
-24338	3	Balisong	The Juans, Viva Music Publishing Inc.
-24826	2	Fascinados, Noni (Lori Meyers), Santi Balmes, Xoel López, Anni B Sweet, Jeanette, Carlos Sadness, Nina (Morgan), Juan Alberto (Niños Mutantes), Miri Ros, Javiera Mena, Jorge Martí (La Habitación Roja), Rafa Val (Viva Suecia), Marc (Dorian), Alondra Bentley, Abraham Boba, Carlangas (Novedades Carminha), La Bien Querida, Martí Perarnau IV (Mucho), Nita (Fuel Fandango) & Shuarma (Elefantes))	Abraham Boba, Albert Pla, Alondra Bentley
-25707	2	Nuestro Secreto	Carlos Vives
-25777	5	Para Vivir	Pablo Milanés
-26125	5	Sólo Se Vive una Vez	Azucar Moreno
-26218	3	Taare Zameen Par	Dominique, Shankar Mahadevan, Vivienne Pocha
-26367	2	Ti sento vivere	883
-26481	4	Viva La Victoria	Eclipse
-26482	2	Vivaldi	Faber
-26938	2	Besos en Cualquier Horario	Carlos Vives, Lucy Vives, Mau y Ricky
-27157	3	Como Le Gusta a Tu Cuerpo	Carlos Vives, Michel Teló
-28390	1	No Hay Quien Te Vea y Viva	Marino
-29249	2	Viva El Amor	Los Bukis
-29253	4	Voy A Olvidarme De Mi	Carlos Vives
-31053	3	Moje leto	Boyant, In Vivo
-31590	2	Sin Ti No Vivo	Tierra Cali
-32087	2	Vivimos siempre juntos	Mercedes Ferrer, Nacho Cano
-32690	9	Buscadme y Vivireis	Marcos Vidal
-33636	6	Io Che Non Vivo	Pino Donaggio
-34212	3	No Te Vayas	Carlos Vives
-34408	1	Por Esa Calle Vive	Antonio Aguilar
-35221	3	Vivimi	Laura Pausini
-35554	2	Alegría de Vivir	Tu Otra Bonita
-36085	2	Déjame Vivir	Los Yonic's
-36906	3	J'ai oublié de vivre	Johnny Hallyday
-38767	1	Yo Quisiera Vivir	Makano
-39447	5	Dare To Live (Vivere)	Andrea Bocelli, Laura Pausini
-39460	2	De couleurs vives	Zaz
-39626	2	El Cantor de Fonseca	Carlos Vives
-40489	2	La Viviana	Los Herederos De Nuevo León, Los Invasores De Nuevo León
-40504	3	Las Mujeres	Carlos Vives, Juanes
-42067	3	Viva la Dealer	Capital Bra, Gestört aber GeiL, SDP
-42068	7	Viva la Mamma!	Edoardo Bennato
-45338	4	Sólo Vivir	Skalariak
-45857	3	Un Pacto para Vivir	La Liga
-45932	3	Viva!	Ligabue
-45933	2	Viva Hollandia	Wolter Kroes
-45934	2	Viva La Libertà	Jovanotti
-45935	4	Vivre	47ter
-46928	6	Como Tu	Carlos Vives
-47226	2	ECHO	Vivid BAD SQUAD
-48411	5	Luna Nueva	Carlos Vives
-49567	4	Sueños Y Vivencias	Diomedes Diaz, Ivan Zuleta
-50085	1	Viva Jujuy	Los Huayra, Los Tekis
-50086	4	Viva l'Italia	Francesco De Gregori
-50087	2	Vivere a colori	Alessandra Amoroso
-50088	1	Vivo Como Vivo	Erreway
-51070	3	Comienzame a Vivir	Jeanette
-51087	3	Con Ganas de Vivir	Los Inquietos Del Norte
-51634	6	For Sale	Alejandro Sanz, Carlos Vives
-52204	6	Intenta Vivir Sin Mí	Alejandro Fernández
-52765	2	Mi Sento Vivo	Franco126, G Ferrari, Gianni Bismark
-54437	6	Viva La Revolution	The Adicts
-54438	3	Vivid	Any Name's Okay
-54445	2	Volvamos a Vivir	Rudy La Scala
-55014	4	Apróntate a Vivir	Los Iracundos
-56905	2	La Voz Del Presidente	Viva Suecia
-56921	2	Las Cosas de la Vida	Carlos Vives
-57468	3	NI VIVO NI MUERTO	Lasso, Micro TDH
-59007	2	Viva la Libertad	Pedro Pastor
-59008	3	Vivendo adesso	Francesco Renga
-59009	5	Viver Dias de Sol	Charlie Brown Jr.
-59010	2	Vivere	Izi, Mecna
-59011	2	Vivir Es Cristo	Jonathan & Sarah Jerez
-59012	3	Vivir Sin Ella	Gilberto Santa Rosa
-59013	3	Vivo	Ernia
-59014	4	Vivo Para Adorarte	Miel San Marcos
-59474	1	Alicia Adorada	Carlos Vives
-61458	4	Io Che Non Vivo	Gigi D'Alessio
-61459	4	Io vivo come te	Pino Daniele
-61460	3	Io vivrò senza te	Lucio Battisti
-61675	4	La Fantástica	Carlos Vives
-61691	2	La Noche de los Muertos Vivientes	Carolina Durante
-62321	2	No Se Vive Feliz Comiendo Perdiz	Churupaca
-63827	2	Viva La Vida	Shalom Margaret
-63828	3	Viva Viool	K3
-63829	6	Vivaldi: Il Giustino, RV 717, Act 1: "Vedrò con mio diletto" (Anastasio)	Antonio Vivaldi, Il Pomo D'oro, Jakub Józef Orliński
-63830	3	Viviendo En Mi	Duelo
-63831	2	Vivo Para Cristo	Juan Carlos Alvarado
-64377	2	Amor Sensible	Carlos Vives
-66087	3	Hoy Vivo Por Ti	Tierra Santa
-66589	4	La p'tite Lady	Vivien Savage
-66710	1	Life in the Vivid Dream	Grimes
-69373	2	19 De Noviembre	Carlos Vives
-71097	2	Gracias	Viva Suecia
-73128	3	Que Viva la Vida (Chiquitan)	Belle Perez
-74433	2	Viva	The Zen Circus
-74434	3	Vive le Douanier Rousseau	La Compagnie Créole
-74435	3	Vivimi	Biagio Antonacci
-74436	2	Vivo	Pedro Capó
-74743	5	Yo Vivo Para Ti	Carla Morrison
-75276	2	Basketbol	Viva Hotbabes
-75736	2	Compa'e Chipuco	Carlos Vives
-77568	2	Le Roi Est Mort, Vive Le Roi!	Enigma
-80076	2	Vieni a vivere	Dente
-80084	3	Vivere	Havana, Ioana Ignat
-80085	4	Vivere Senza Te	Vasco Rossi
-80086	5	Vivir Sin Ti	Nico Play
-81279	2	Casi Todo	Viva Suecia
-82125	2	Flores de Muerto	Tatuaje Vivo
-82861	2	if we lived on the moon	vivi rincon
-83433	2	Lo Único Feo Es No Tener Porque Vivir	boom boom kid
-83504	4	Love Love Love	ViVii
-83723	3	Mi Redentor Vive	Crystal Lewis
-85854	5	Viva La White Girl	Gym Class Heroes
-85855	2	Viva Tepupa	La Brissa
-89179	3	La Maravilla	Carlos Vives
-90993	3	Si t'es vivant	Jonathan Painchaud
-91926	2	Tú eres el agua viva	Hermana Glenda
-91939	2	Tú Vives	Julissa
-92115	4	¡Vive! (Las Caricias Del Alma)	Saurom
-92116	3	Viviendo	Marc Anthony
-92117	2	Vivo	Andrea Laszlo De Simone
-92118	8	Vivo Sonhando (Dreamer)	Antônio Carlos Jobim
-92664	6	A Medio Vivir	Noel Schajris
-92764	2	Al Que Vive	Gadiel Espinoza
-93730	3	Cristo Vive	Juan Carlos Alvarado
-96203	2	Mi Barco	Margarita Siempre Viva
-97025	2	Que Vida Tan Vivida	Los Morros Del Norte
-98620	5	Viva la pappa col pomodoro	Rita Pavone
-98621	6	Viva La Vida - Acoustic	Dirty Heads
-98622	2	Vivante	France D'Amour
-98623	4	Vivir Lo Nuestro	Basilio
-99286	2	Ahora vivo para ti	Esperanza de Vida
-101961	3	Io Vivo Per Te	Michael Morgan, Rosanna Rocci
-103856	2	Ricordati di vivere (il primo battito)	Jovanotti
-104029	2	Savant	ViVii
-105456	5	Viva Discordia	That Handsome Devil
-105457	2	Vivo morto o x	Ligabue
-106190	2	Altos del Rosario	Carlos Vives
-107204	2	Cuando Vivas Conmigo	Julio Iglesias
-108425	2	Heidi	Elisabetta Viviani
-109256	3	Kesän lapsi - Viva America	Tapani Kansa
-110677	3	Petenera (En carne viva)	Marea
-110847	4	Puro Amor	Vivanativa
-110859	2	Quartier des vivants	Bardan
-110876	2	Quiero Vivir	Draco Rosa
-112594	3	Viva El Amor!	Paola & Chiara
-112595	3	Viva la Vida	Boyce Avenue
-112596	2	Viva Punk!	Betontod
-112597	4	Viva Voce	The Rocketboys
-112598	5	Vive Rie Vuela	Lilly Goodman
-112599	5	Vive ya! (Vivere)	Andrea Bocelli, Laura Pausini
-112600	3	Vives Tú Vivo Yo	Alex Campos
-112601	3	Vivo	Mannarino
-112602	2	Vivre dans la nuit	Nuance
-112603	6	Vivre sur la route	Delgres
-112770	5	What Is Love?	Vivian Green
-112983	3	Y Viva España	Manolo Escobar
-115570	2	Hay Que Vivir	Joan Baptista Humet
-116124	2	Illusion of Love	Ladina Viva, seatime
-116782	2	Lo de Ella y Yo	Tatuaje Vivo
-117466	1	No Puedo Vivir Sin Ti	Diomedes Diaz, Franco Argüelles
-117472	1	No Se Puede Vivir Sin Amor	Sindrome
-118749	2	Sólo se vive una vez	Gabinete Caligari
-119929	3	Viva La Pepa	Mario Bofill
-119930	2	Vive le vent	Dalida
-119931	4	Viviendo Por Vivir	Roberto Carlos
-119932	2	Vivienne	Sundara Karma
-121681	2	Coraje de Vivir	Antonio Flores
-121762	2	Cuando Vivas Conmigo	Javier Solís
-122265	3	El Paraguas	Pescao Vivo
-122413	3	Everything Stays	Vivien Yap
-124069	3	La Piragua	Carlos Vives
-124340	2	Lo que doy - Vivo	Ratones Paranoicos
-124920	2	Nascer, Viver, Morrer	Tim Bernardes
-125394	3	Para vivir / Ojalá	Mijares
-127573	5	Vivi	Claudio Baglioni
-127574	2	Vivir Con Él	Alex Campos
-127575	2	Vivo	Paulino Monroy
-127576	4	Vivre en amour	Luc Cousineau
-127577	2	Vivre en ville	Les Rats d'Swompe
-127987	1	Y Por Esa Calle Vive	Los Alegres de la Sierra
-128021	4	Yo Vivo en Una Ciudad	Miguel Cantilo, Ruben Rada
-128225	3	A Cristo Hay Que Vivirlo	Son By Four
-128436	2	Amar y vivir	Los Tecolines
-130626	2	Gotta Go Gotta Leave (Tired)	Vivian Green
-131571	5	Je veux vivre	Arno, Sofiane Pamart
-132984	2	Nous, on veut vivre nous (I want it all)	Louise Attaque, Texas
-135534	3	Vivan Mis Caminos	Eterna Inocencia
-135535	2	Vive les promeneurs	Freddy Gladieux
-135536	3	Vivo	Luigi Strangis
-135537	4	Vivo Volando	Kadeho
-135545	5	Volver a Vivir	Planetshakers
-135765	3	Where Do You Run To	Vivian Girls
-135957	6	Yo Que No Vivo Sin Ti	Los Mustang
-136446	2	Amor Latino	Carlos Vives
-138060	1	El Muerto Vivo	Los Manolos
-140013	4	Laisse-moi vivre ma vie	Frédéric François
-140281	2	Lo que hemos vivido	Despistaos
-140568	2	Manos Hacia El Cielo	Charlee Buitrago, North Point En Vivo, Seth Condrey
-142455	1	Sobrevivir	Ritual Viviente
-143521	4	Tu Es Ma Raison De Vivre	Marthaïka Joseph, Samuel Joseph
-143768	2	Viva Bobby Joe	The Equals
-143769	1	Viva La Vida / Jashn-e-Bahara	Penn Masala
-147444	3	Hoy Vivo En El Alcohol	Banda MS de Sergio Lizárraga
-147929	4	Isabel - Vivo	Ratones Paranoicos
-149398	2	No Voy a Morir por Tu Amor	Tatuaje Vivo
-150771	4	Solo se trata de vivir - Vivo en el Teatro Opera	Juan Carlos Baglietto, Silvina Garre
-151952	3	Una vita viva	Lucio Battisti
-152065	1	Viv in the Front Seat	Ceres
-152066	2	Viva Cristo Rey	Jaire SJM
-152067	2	Viva La Persistence	Kimya Dawson
-152068	4	Vive Tú Vida	La Pestilencia
-152069	3	Vive y deja vivir	Jarabe De Palo
-152070	3	Viviendo en Gerundio	Mäbu, Rayden
-156498	3	Laissez-nous vivre	Corneille
-157165	4	Mi Forma de Sentir	Tatuaje Vivo
-157192	8	Mientras Viva	Marcos Vidal
-157555	3	No Quiero Vivir Sin Tu Amor	Rojo
-158624	4	Sbagliare a vivere	Thegiornalisti
-159902	6	Toma Coisas para Viver	Janeiro
-160199	6	Viva Viva Rock 'N' Roll	Chuck Berry
-160200	4	Vive En Mi	Mijares
-161027	3	Aimer vivre	Johnny Hallyday
-162219	5	Cursed	Vivian Green
-162754	2	Enterrado vivo	Eskorbuto
-166338	4	Quisiera Saberlo	Ritual Viviente
-168292	4	¡Vamos a Vivir, Amiga Mía!	Cacho Castaña
-168363	3	¡Viva Almeria!	Manolo Escobar
-168364	2	Viva Indifference	Frank Iero
-168365	6	Viva LA Radio	Lolly
-168366	2	Vive	Sergio Denis
-168367	2	Vivo de Joda	Los Pibes Chorros
-168368	3	Vivo Libre	Disidencia
-168369	2	Vivo Muriendo	Luis Fonsi
-168370	3	Vivre avec toi	Yves Jamait
-169204	3	Ahora Vengo - Vivo Luna Park	Facundo Soto, La Mississippi
-169906	4	Bon vivant - La chanson du dimanche, la série, saison 1, l'album	La Chanson Du Dimanche
-170090	1	Caminando al Cielo	Tatuaje Vivo
-170363	5	Como vivir sin ti	Nek
-171007	2	El testamento	Carlos Vives
-173276	2	Libre Vivir - Vivo	Miguel Mateos
-174592	6	Para Llevarte a Vivir	Javier Ruibal
-174594	4	Para seguir viviendo	Illapu
-174847	4	Puedo Vivir Sin Tu Amor	Pacha
-174882	4	Qué Bello Es Vivir	Juan Gabriel
-175464	3	Siempre Viva	Los Tecolines
-176811	2	Tu sei sorgente viva - Accompaniment	Taizé
-177057	3	Viva La Vida	Weezer
-177058	6	Vivaldi's Song	Michael Franks
-177059	2	Vive Le Rock	Adam Ant
-177060	2	Vivere O Morire	Motta
-177061	4	VIVID VICE [English Cover]	Divide Music
-177062	5	Vivifícame	Marcos Witt
-177063	5	Vivimi	LDA
-177064	4	Vivo en el ghetto	Kafu Banton
-178856	2	Canta, Vive y Sueña	Juan Gabriel
-180544	3	Ha Llegado Aquel Famoso Tiempo de Vivir	Osvaldo Rodriguez
-182546	4	Mi Cristo Vive	Ericson Alexander Molano
-182843	3	Nati per vivere (Adesso e qui)	Ligabue
-183146	3	Obesión - Vivo	Miguel Mateos
-183381	2	Papadio	Carlos Vives
-183724	5	Questo mio vivere un pò fuori	Eros Ramazzotti
-184784	4	Suckerpunch	ViVii
-185527	5	Tiempos Vividos	Francisco Javier, Mauricio Arango, Propuesta Vallenata
-185921	1	Viva la evolution	Christian Steiffen
-185922	4	Vivere senza te	Nek
-185923	2	Vivian	Nerf Herder
-185924	5	Vivir Muriendo	No Te Va Gustar
-185925	3	Vivir Sin Ti Es Posible	Ricardo Arjona
-187130	2	Aquella / Foto / Por Qué Me Abandonaste	La Banda al Rojo Vivo
-188740	5	El Vive Hoy	Ericson Alexander Molano
-190819	4	La Princesa Y El Soldado	Carlos Vives
-191929	2	No Puedo Vivir Así	Los Chiches Vallenatos
-192627	3	Que viva Chango	Celina González, Reutilio Domínguez
-194822	2	Vivere a orecchio	Ligabue
-194823	4	Vivid Red	Misfits
-194824	2	Vivir Al 100%	Miki Núñez
-194825	2	Vivir Sin Ti	Antologia
-194850	4	Vuelvo A Mi Hogar (Vivre) -	Mocedades
-195365	3	Yo Vivo Mi Vida	La Sonora Matancera, Leo Marini
-197148	2	Curiosa Noche	Vivencia
-198919	3	I Heard You Say	Vivian Girls
-200119	3	Los Buenos Tiempos	Carlos Vives
-201098	2	One Day	ViVii
-203710	2	Vive La Vida (Life Is For Living)	Santana
-203711	2	Vivere il mio tempo	Litfiba
-203712	3	Vivi Per Sempre	Canova
-203737	1	Vuelvo para vivir	Illapu
-204686	1	Allende Vive (Y Yo Se Donde)	Jorge González
-206093	2	De Qué Me Sirve	Tatuaje Vivo
-209109	3	Maleta De Sueños	Carlos Vives
-210298	3	Por la boca vive el pez - Fito & Fitipaldis- 2 son multitud	Andrés Calamaro, Fito y Fitipaldis
-210796	3	Santa Elegia	Carlos Vives
-210891	5	Seguir Viviendo Sin Tu Amor	Catupecu Machu
-212408	3	Tu Vivras Toujours Dans Mon Cœur	Ginette Reno
-212630	2	Viva Luckenbach	Jerry Jeff Walker
-212631	3	Vivere Ancora	Gino Paoli
-212632	1	Vivere La Vita	Mannarino
-212633	2	Vivo en una Isla	Karamelo Santo
-213104	3	Ya No Vivo Yo	Isla De Patmos
-213329	6	A Chiara Piace Vivere	Gemelli Diversi
-213476	4	Agua viva	Tercer Cielo
-213747	4	Aprendiendo a Vivir	3x1
-214018	1	Best Thing	Gavrielle, Louis Vivet
-214714	4	Cristo Vive Hoy	Seth Condrey
-215280	5	El Rancho	Pescao Vivo
-215294	5	Él vive hoy (Glorioso el día)	Adoración La IBI, Gracia Soberana Música
-216116	5	Hay Que Vivir La Vida	Elia y Elizabeth
-217347	2	La Llamada	Carlos Vives
-217994	3	Matadero - Vivo Luna Park	La Mississippi
-218360	3	Natalia Y Juan Simon	Vivencia
-218609	3	Nunca Olvides	Ritual Viviente
-218873	4	Para Siempre Vives	Coros Unidos
-219449	3	Sacrificio Vivo	Alejandro Del Bosque
-219507	2	Santo Remedio	Pescao Vivo
-220116	5	Still	VIVID
-221112	4	Tu aurais pu vivre	Jean Ferrat
-221319	2	Vivo forte	Nomadi
-221320	4	Vivo sospesa	Nathalie
-223041	6	can't breathe	vivi rincon
-223956	5	El Deseo de Vivir	Sandro
-224227	2	Fibromyalgia	ViVii
-224674	3	Guerra Fría / Ya No Vives en Mí / Blanco y Negro / La Nena / Espérame / En Carne Viva	Sabroso
-226691	1	Mientras Viva	Miguel Y Miguel
-229920	3	Viejo Bar	Tatuaje Vivo
-229941	4	Vivere Di Conseguenza	Verdena
-229942	2	Viviendo la Vida	Los Nuevos Rebeldes
-229943	2	Vivre à la Baie	1755
-230449	4	Yo que no vivo sin ti	Dyango
-231705	3	Can't Get Over You	Vivian Girls
-232004	2	Como Poderte Olvidar	Tatuaje Vivo
-232693	3	En Brazos del Olvido	Tatuaje Vivo
-233098	2	Gallito De Caramelo	Carlos Vives
-234300	3	Je veux vivre	Faudel
-235785	2	Nothing Less	VIVE Worship
-237092	3	So Vivid!	Antarctigo Vespucci
-238483	3	Viva Mi Desgracia	Javier Solís
-238484	5	Viva Villa	Serge Gainsbourg
-238485	2	Vive Henri IV, Vive L'Amour !: Vive Henri IV	Les Quatre Barbus, René Cloërec
-238486	2	Vivir los Colores	Todo Aparenta Normal
-238487	2	Vivo	Red Rum Club
-238759	3	Where Is My Coffee? (Where Is It? Viva Bandit Coffee Roasters)	JOHNNY HOBO AND THE FREIGHT TRAINS
-239407	3	All The Time	Vivian Girls
-244886	3	Recuerdo	Tatuaje Vivo
-246887	4	Viva Chile	Maria Jose Quintanilla
-246888	2	Viva Chile Soy Picante	Los Picantes
-246889	3	Viva la amistad	Sifilis
-246890	2	Vive la Realidad	Los Brincos
-247815	4	Al Cristo Vivo Sirvo	Vox Dei GT
-247817	3	Al Rojo Vivo	Puerto Seguro
-248886	3	Condenado a vivir, directo	Seguridad Social
-249014	3	Dance (If You Wanna)	Vivian Girls
-249031	3	Dannato Vivere	Negrita
-249536	1	En Medio de la Nada	Tatuaje Vivo
-249766	5	Fiesta (viva la vida)	Olaf der Flipper
-250457	2	Himno a San Judas Tadeo	Oziel Gallegos Y Su Mariachi Viva Mexico
-251423	2	L'eau vive	Guy Béart
-251545	6	Le mal de vivre	Barbara
-252292	1	Muriendo por Vivir	David Lebón, Pedro Aznar
-252942	2	Peleando por Tu Amor - Vivo	Miguel Mateos
-253318	4	Rey de los Desposeidos - Vivo	Miguel Mateos
-253354	4	Robar Para Vivir	Kapanga
-255187	2	Viva Anger, Viva Hate	Rainer Maria
-255188	3	Viva La Revolution (mit Monkey & Pete)	Die Toten Hosen, Monkey, Pete
-255189	3	Viva la rosa	Mercanti di Liquore
-255190	2	Viviana Es una Reaccionaria	Los Traidores
-256043	2	Al que vive	Jorge Lozano
-256224	4	angela	vivi rincon
-257757	2	El Lado Positivo	Tatuaje Vivo
-259989	4	Londres	Carlos Vives, Nuevas Músicas Colombianas
-260923	2	Olor a Muerte	Tatuaje Vivo
-261079	3	Pambe	Carlos Vives
-262295	3	Stone Cold	Joe Lynn Turner, Vivian Campbell
-263396	3	Vive Hjem	De Eneste To
-263397	4	Vivir Así Es Morir de Amor	Los Trece Baladas
-263398	4	Vivir viviendo	Albertucho
-265796	2	El vividor	Canovas, Rodrigo, Adolfo Y Guzman
-265828	2	En Carne Viva	Mijares
-267363	2	Interior	Carlos Vives
-267731	3	La Alegría de Vivir	Kaka de Luxe
-268890	5	Nous Vivons Ensemble	Gordon Lightfoot
-269166	3	Para No Volver	Tatuaje Vivo
-270530	1	Tenstopet	Joie De Vivre
-271324	2	Vida por Amor	Tatuaje Vivo
-271334	3	Viva La Vida	Will Tura
-271335	2	Viva la vita	LATLETA
-271336	1	Vive Feliz	Los Temerarios
-273367	3	Darling Buds Of May	Viva Brother
-273862	2	Es Lo Mejor	Tatuaje Vivo
-273874	5	Esta Noche / Sale After / Amanecer / Wachinanga / Nena Mala / Noche de Trampa / Que Viva la Solteria	La banda de Carlitos
-273878	4	Estoy Viva	Lynda
-274049	7	Final Hour	Vivian Green
-274571	3	Hechicera	Tatuaje Vivo
-275635	3	Lenda Viva	Boa Voz
-276150	5	Mi Redentor Vive	Alejandro Del Bosque
-276499	5	No Puedo Vivir Sin Tu Amor	Jorge “Toro” Quevedo
-277049	1	Pretty Girls	Ex Vivian
-277136	1	Quiero Vivir Contigo	Luis Eduardo Aute
-279038	2	Vive en Libertad	Muertos una vez
-279039	3	Vivere una favola	Giorgia
-281452	2	Eres Tú	Tatuaje Vivo
-283222	4	Las Palabras Sobran	Tatuaje Vivo
-284154	3	No Vivo En Una Sociedad Perfecta	Pablo Milanés
-284647	3	Popurri Mustang Mix: Ma Vie / No Tiene Edad / Capri Se Acabo / Yo Que No Vivo Sin Ti / Los Dos Tan Felices / Los Jovenes	Los Mustang
-286386	5	Todo Bien	Pescao Vivo
-286705	2	Vivre encore	Bernard Lavilliers
-287737	2	Art vivant	Mon Doux Saigneur
-288430	4	Come vivi senza me	Laura Pausini
-288460	2	Con las Alas Rotas	Tatuaje Vivo
-290878	2	Lenguas Largas	Pescao Vivo
-291701	1	No Me Despierto	Pescao Vivo
-292303	4	Quand les hommes vivront d'amour	Luce Dufault
-292308	3	Que Pase el Tiempo	Tatuaje Vivo
-294193	3	Vivo Emocionado	Ruben Sotelo
-294483	3	Whistle	ViVii
-297189	3	Hello Vegas	Bastize, Ladina Viva, Strange Mike
-298707	3	Mi Capital - Vivo Luna Park	La Mississippi
-298731	5	Miedo a la Oscuridad - Vivo	Miguel Mateos
-298934	3	Nadie Vive para Nadie	40 Gramos
-299489	2	Poco Tiempo Por Vivir	Transito Libre
-301111	7	Todo Lo Que Soy (vivo)	Alberto Plaza
-301359	3	Viva la Quinta Brigada	EBRI KNIGHT
-301360	1	Vivir Sin Ti	Alex Rivera
-301370	7	Volver A Vivir	Juan Carlos Alvarado
-301796	4	Yo Vivo Mi Vida	Javier Solís
-301912	3	Zidane to Vivi	brentalfloss
-302075	1	Água Viva	Raul Seixas
-302327	4	Aprendiendo a Vivir Solo	Rezaka
-303636	1	Eternamente Conmigo	Pescao Vivo
-304451	2	Hoy (Ganas de vivir)	Taxi
-304969	7	Je Suis Vivant	Yves Jamait
-305307	2	Lentamente	Tatuaje Vivo
-306080	5	No Puedo Vivir	Veinte Veinte
-306081	3	No Puedo Vivir Sin Ti	Pio Trevino Y Majic
-306082	3	No Puedo Vivir Sin Tu Amor	Gustavo Lima
-306634	2	Que Viva la Chacarera	Abel Pintos
-308181	10	Un endroit pour vivre	William Sheller
-308254	4	Vagando Sin Rumbo	Tatuaje Vivo
-308298	3	Viva Durruti	Loquillo
-308299	1	Viva Jujuy	Mercedes Sosa
-308300	4	Vivere Diversi	Vanilla Sky
-309012	3	Ahora vivo para ti	Alan Villatoro
-309223	3	At Least I Tried	Joie De Vivre
-310341	5	Everything	VIVE Worship
-311348	3	In the End	Justin Vivian Bond & The Hungry March Band
-311477	4	Jesucristo Vive	Luis Enrique Espinosa
-311642	8	L'alma viva	Chjami Aghjalesi
-311986	1	Los Tiempos Cambian	Tatuaje Vivo
-312456	6	Negra sálvame	William Vivanco
-312536	2	No Puedo Vivir Sin Ti (I Can't Stop Lovin' You)	Los Panchos
-312800	6	overflow	vivi rincon
-312985	6	Pour ne pas vivre seul	Dalida
-313201	1	Rosa Marchita	Tatuaje Vivo
-313881	2	Te Damos Gloria	Messengers Of Peace, Pearl Vivian C
-314576	2	Viva Colonia (Da Simmer Dabei, Dat Is Prima!)	Höhner, Xtreme Team
-314577	7	Viva La Gente!	Up With People
-314578	3	Viva La Quinta Brigada	Christy Moore
-314579	2	Vive la rose	Isabelle Thériault, Ten Strings and a Goat Skin
-314580	4	Vivere non mi basta	CIMINI
-314581	4	Vivo por Tu Amor	Caibo, Mv Caldera
-314582	2	Vivos	Hereford
-316092	4	Cristo es agua viva	Miguel Cassina
-316473	4	El Vive	Ministerios Ebenezer Guatemala
-318317	2	Mga Halik	Ck, Vivoree
-318617	3	No Sé Vivir	Verano del 98
-320509	4	Viva la Vida	Jazmín Solar, Monocordio
-320510	2	¡Viva Love!	Roger Clyne & The Peacemakers
-320511	5	Vive La Vida	El Puchero Del Hortelano
-320512	3	Vive la Vida	Banda Generasion
-320513	3	Vivi ogni attimo come se fosse l'ultimo	Sonohra
-320514	2	Vivir	Chala Madre
-322418	4	Down At the Laundromat	Viva Le Vox
-322556	3	Él vive hoy	Edgar Rocha
-323984	8	Jamais je ne vivrai sans toi	Richard Anthony
-324201	1	Kunju Chanchalo	Vivek Mahajan
-324682	5	Mama Probeta	Vivencia
-325131	2	No Vivo Sin Ti	Los Nuevos Llaneros
-326428	4	Summer in New London	Joie De Vivre
-327143	3	Tu Asesino - Vivo	Bulldog
-327324	7	Viva Buzz Dee	Knorkator
-327325	5	Vivant poème	Jean-Louis Aubert
-327326	2	Viviendo Con Miedo	Eladio y Los Seres Queridos
-327327	3	Vivir Contigo	Valor Interior
-327328	4	Vivir en Paz	Bulldog
-327329	4	Vivo para Adorarte	Jessana Izquierdo, Plenitud, Roger Hudson
-328469	2	Before I Start To Cry	Vivian Girls
-328923	2	Cielo Abierto (Agua Viva)	Hillsong en Español
-330013	4	From the Devil Himself	Viva Voce
-330936	3	Il mattino dei morti viventi	Colapesce
-331965	4	Mejorana	William Vivanco
-333478	3	Si Dejas Que Viva en Ti	Zenobia
-333807	4	Still Here	Viva Brother
-334218	7	The Last Confession Of Vivian Whip	Elvis Costello
-334601	2	Tragos de Libertad	Tatuaje Vivo
-334801	2	Valsinha (Dal vivo)	Mia Martini
-334863	2	Virgen de Papel	Tatuaje Vivo
-334873	4	Viviendo del aire	M-Clan
-336671	3	Cómo Duele	La Banda al Rojo Vivo
-336686	3	Con Un Brazo en el Hombro	Vivencia
-336770	1	Cristo Vive	Grupo Adonay
-337246	2	El Motivo	Tatuaje Vivo
-337255	2	El Sitio Donde Yo Vivo	La Polla Records
-339188	4	Laisse-toi vivre	Michel Berger
-339334	2	Liberi Di Vivere	Il Cile
-339927	3	Mourir ou vivre	Hervé Vilard
-340493	3	Para Vivir	Tania Libertad
-341431	5	Sólo Se Trata de Vivir	Andrés Calamaro, Los Gatos Salvajes
-342644	3	Vieni a vivere con me	Luca Carboni
-342658	2	Vivo Agradecido	Jacobo Ramos
-343975	3	Bella Durmiente	Tatuaje Vivo
-344134	4	Bon Vivant	Mister and Mississippi
-344435	3	Chant victorieux	Louange Vivante
-345066	2	Drown Them Out	Viva Voce
-345250	4	Encontrarlo Todo En	Vivencia
-348546	2	Patria Ya No Duermas - Vivo	Miguel Mateos
-348680	6	Por Vivir Así	Cacho Castaña
-350682	4	Viva el Rey	Lourdes Toledo
-350683	2	Viva la vida - Originalversion	Brunner & Brunner
-350684	3	Vivo da re	Enrico Ruggeri
-350685	7	Vivre Sans Toi	Ginette Reno
-351831	3	Autumn in New London	Joie De Vivre
-352109	2	Bon Vivant	Roch Voisine
-352535	2	Cómo vives tú sin mí	Laura Pausini
-352597	3	Cristo Vive	Nico Montero
-353074	1	El Arte de Vivir	Los Rebeldes
-353514	2	Fuente Viva	Brotes de Olivo
-354945	3	La Tortita Rica	Tatuaje Vivo
-355471	4	Me besas	Cumbia Viva, Las Culisueltas
-356226	1	Otra Vez	Tatuaje Vivo
-356349	2	Piedras Vivas	Antonio Alcalde, Bernardo Velado
-356475	2	Puedes Pedirme	Tatuaje Vivo
-356811	1	Savia	Increíbles Ciudadanos Vivientes
-357153	3	Solteria De Julieta	Vivencia
-358432	6	Viva el Tango	Roberto Goyeneche
-358433	4	Viva Mi Tristeza	Armando Manzanero
-358434	2	Vivement la fin	Aldebert
-358435	2	Viver Para Te Ver	UHF
-358436	7	Vivo	Renato Zero
-358914	4	Ya No Vivo Por Vivir	Juan Gabriel, Natalia Lafourcade
-358915	4	Ya No Vivo Yo	Nathan Ironside
-360703	4	Dime Donde Vives	Daniel
-361068	2	Espero Que Tu Puedas Vivir Con Lo Que Tengo Para Dar	Jorge Villamizar
-363437	1	Maria Juana	Pescao Vivo
-364249	4	Para Vivir	Guadalupe Pineda
-364747	3	Rotaburla	William Vivanco
-366541	3	Vivian	Manic Street Preachers
-366542	2	Vivir del Recuerdo	Smitten
-366543	5	Vivir por Vivir	Antes de Nacer
-366544	1	Vivo para Amarte	Mariel Trimaglio
-366985	2	Y Por Esa Calle Vive	Los Humildes
-371147	5	La Locura de Vivir	Los Iracundos
-371148	2	La locura de vivir	Seguridad Social
-371832	3	Mi Forma De Vivir	Iguana Tango
-371835	7	Mi Lucha Interior - Soberbia	Vivencia
-371851	4	Mientras Viva	Generación 12
-371942	4	Morts - Vivants	Philippe Katerine
-374009	5	Tengo Ganas De Vivir, Me Siento Tan Sola, Hacer El Amor Con Otro	Las Chicas Del Can
-374950	3	Vive en Mí	Su Presencia
-374951	3	Vivre Avec Toi	Nana Mouskouri
-375070	4	We Do Not Fuck Around	Viva Voce
+2704	2	Víveme	Laura Pausini
+3593	2	Me Gusta Vivir De Noche	Los Tucanes De Tijuana
+3859	2	Viva la Vida	Taylor Swift
+3860	3	Vivo	Gustavo Cerati
+3861	2	Volví a Nacer	Carlos Vives
+4004	7	Cuando Nos Volvamos a Encontrar	Carlos Vives, Marc Anthony
+4227	2	Me Olvide De Vivir	Julio Iglesias
+4442	2	Vivir Sin Aire	Maná
+4590	2	Costumbres - Vivo	Damas Gratis, Ke Personajes
+4634	4	Ella Es Mi Fiesta	Carlos Vives
+4951	4	Seguir Viviendo Sin Tu Amor	Luis Alberto Spinetta
+5371	2	I Need You More Today	Caleb Santos, Viva Music Publishing Inc.
+5987	3	Déjame Vivir	Juan Gabriel, Rocío Dúrcal
+6024	2	El Bien	Viva Suecia
+6038	2	El Rey Vivo	Maná
+6100	2	Fruta Fresca	Carlos Vives
+6619	3	Vivo	Fobia
+7554	5	Yo Que No Vivo Sin Ti	Luis Miguel
+9134	3	Não Sei Viver Sem Ter Você	CPM 22
+9144	3	No Hemos Aprendido Nada	Viva Suecia
+9745	2	Canción Bonita	Carlos Vives, Ricky Martin
+10773	4	Viva Las Vegas	Elvis Presley
+10774	6	Vivo per lei	Andrea Bocelli, Marta Sánchez
+11073	3	Colombia, Mi Encanto	Carlos Vives
+11661	2	No se Puede Vivir del Amor	Los Rodríguez
+12056	3	Vivo en el limbo	Andres Herrera, Kaleth Morales
+12829	2	Lo Que Te Mereces	Viva Suecia
+13417	4	Vivere	Vasco Rossi
+13625	4	Baloncito Viejo	Camilo, Carlos Vives
+14567	5	Pai Nosso	Pedras Vivas
+14985	3	Un Poquito	Carlos Vives, Diego Torres
+15291	2	Bien por Ti	Viva Suecia
+15574	6	Eu que Não Vivo Sem Você	Luis Miguel
+16810	5	Vive	Kabah
+16811	3	Vive tu Historia	Disney
+16893	4	Yo que no Vivo	Luis Miguel
+17333	2	Dejame Entrar	Carlos Vives
+18198	3	Per sentirmi vivo	Fasma, GG
+18254	3	Que Viva la Vida	Wisin
+18886	3	A Dónde Ir	Viva Suecia
+20835	2	Vivere Tutte Le Vite	Carl Brave, Elisa
+21039	3	Amar el Conflicto (todo Lo Que Importa)	Viva Suecia
+21490	4	El Arrepentido	Carlos Vives, Melendi
+22220	4	Me Faz Viver	Thalles Roberto
+22879	2	Te Vivo	Luan Santana
+23111	3	Víveme	Alejandro Sanz
+23112	3	Vivica	Jack Off Jill
+23113	3	Viviendo de Prisa	Alejandro Sanz
+23114	3	Vivre pour le meilleur	Johnny Hallyday
+23341	6	Ahora Que No Vives Conmigo	Tex Tex
+23348	3	Al Filo de Tu Amor	Carlos Vives
+23725	3	Cumbiana	Carlos Vives
+23755	2	De Solo Vivir	Abel Pintos
+25583	2	Vives en Mí	Elenco de Soy Luna
+25584	6	Vivre ou survivre	Daniel Balavoine
+25959	3	Balisong	The Juans, Viva Music Publishing Inc.
+26472	2	Fascinados, Noni (Lori Meyers), Santi Balmes, Xoel López, Anni B Sweet, Jeanette, Carlos Sadness, Nina (Morgan), Juan Alberto (Niños Mutantes), Miri Ros, Javiera Mena, Jorge Martí (La Habitación Roja), Rafa Val (Viva Suecia), Marc (Dorian), Alondra Bentley, Abraham Boba, Carlangas (Novedades Carminha), La Bien Querida, Martí Perarnau IV (Mucho), Nita (Fuel Fandango) & Shuarma (Elefantes))	Abraham Boba, Albert Pla, Alondra Bentley
+27393	2	Nuestro Secreto	Carlos Vives
+27467	5	Para Vivir	Pablo Milanés
+27844	5	Sólo Se Vive una Vez	Azucar Moreno
+27940	3	Taare Zameen Par	Dominique, Shankar Mahadevan, Vivienne Pocha
+28103	2	Ti sento vivere	883
+28223	4	Viva La Victoria	Eclipse
+28224	2	Vivaldi	Faber
+28702	2	Besos en Cualquier Horario	Carlos Vives, Lucy Vives, Mau y Ricky
+28927	3	Como Le Gusta a Tu Cuerpo	Carlos Vives, Michel Teló
+30200	1	No Hay Quien Te Vea y Viva	Marino
+31094	2	Viva El Amor	Los Bukis
+31095	2	Vivo como un Gitano	Los Auténticos Decadentes
+31099	4	Voy A Olvidarme De Mi	Carlos Vives
+33085	3	Moje leto	Boyant, In Vivo
+33680	2	Sin Ti No Vivo	Tierra Cali
+34220	9	Viver de Amor	Milton Nascimento
+34221	2	Vivimos siempre juntos	Mercedes Ferrer, Nacho Cano
+34850	9	Buscadme y Vivireis	Marcos Vidal
+35797	6	Io Che Non Vivo	Pino Donaggio
+36374	3	No Te Vayas	Carlos Vives
+36570	1	Por Esa Calle Vive	Antonio Aguilar
+37385	3	Vivimi	Laura Pausini
+37723	2	Alegría de Vivir	Tu Otra Bonita
+38281	2	Déjame Vivir	Los Yonic's
+39141	3	J'ai oublié de vivre	Johnny Hallyday
+41064	1	Yo Quisiera Vivir	Makano
+41816	5	Dare To Live (Vivere)	Andrea Bocelli, Laura Pausini
+41829	2	De couleurs vives	Zaz
+42015	2	El Cantor de Fonseca	Carlos Vives
+42031	4	El Muerto Vivo	Joaquín Sabina
+42059	5	En mi Corazón tu viviras	Phil Collins
+42926	2	La Viviana	Los Herederos De Nuevo León, Los Invasores De Nuevo León
+42944	3	Las Mujeres	Carlos Vives, Juanes
+44617	3	Viva la Dealer	Capital Bra, Gestört aber GeiL, SDP
+44618	7	Viva la Mamma!	Edoardo Bennato
+45649	7	Cores Vivas	Gilberto Gil
+47510	2	No puedo vivir sin ti	El Canto del Loco, Los Ronaldos
+47902	3	Quiero Vivir a tu Lado	Miranda!
+48319	4	Sólo Vivir	Skalariak
+48875	3	Un Pacto para Vivir	La Liga
+48966	3	Viva!	Ligabue
+48967	2	Viva Hollandia	Wolter Kroes
+48968	2	Viva La Libertà	Jovanotti
+48969	4	Vivre	47ter
+50006	6	Como Tu	Carlos Vives
+50313	2	ECHO	Vivid BAD SQUAD
+51526	5	Luna Nueva	Carlos Vives
+52170	4	Por Vivir Jugando	Rodrigo
+52739	4	Sueños Y Vivencias	Diomedes Diaz, Ivan Zuleta
+53240	5	Vamos Viver	Os Paralamas Do Sucesso
+53274	1	Viva Jujuy	Los Huayra, Los Tekis
+53275	4	Viva l'Italia	Francesco De Gregori
+53276	2	Vivere a colori	Alessandra Amoroso
+53277	1	Vivo Como Vivo	Erreway
+54273	3	Comienzame a Vivir	Jeanette
+54291	3	Con Ganas de Vivir	Los Inquietos Del Norte
+54845	6	For Sale	Alejandro Sanz, Carlos Vives
+55418	6	Intenta Vivir Sin Mí	Alejandro Fernández
+55990	2	Mi Sento Vivo	Franco126, G Ferrari, Gianni Bismark
+57687	6	Viva La Revolution	The Adicts
+57688	3	Vivid	Any Name's Okay
+57695	2	Volvamos a Vivir	Rudy La Scala
+58286	4	Apróntate a Vivir	Los Iracundos
+60305	2	La Voz Del Presidente	Viva Suecia
+60325	2	Las Cosas de la Vida	Carlos Vives
+60921	3	NI VIVO NI MUERTO	Lasso, Micro TDH
+62479	2	Un Pacto para Vivir	Bersuit Vergarabat
+62563	2	Viva la Libertad	Pedro Pastor
+62564	3	Vivendo adesso	Francesco Renga
+62565	5	Viver Dias de Sol	Charlie Brown Jr.
+62566	2	Vivere	Izi, Mecna
+62567	2	Vivir Es Cristo	Jonathan & Sarah Jerez
+62568	3	Vivir Sin Ella	Gilberto Santa Rosa
+62569	3	Vivo	Ernia
+62570	4	Vivo Para Adorarte	Miel San Marcos
+63050	1	Alicia Adorada	Carlos Vives
+65105	4	Io Che Non Vivo	Gigi D'Alessio
+65106	4	Io vivo come te	Pino Daniele
+65107	3	Io vivrò senza te	Lucio Battisti
+65326	4	La Fantástica	Carlos Vives
+65345	2	La Noche de los Muertos Vivientes	Carolina Durante
+65999	2	No Se Vive Feliz Comiendo Perdiz	Churupaca
+67562	2	Viva La Vida	Shalom Margaret
+67563	3	Viva Viool	K3
+67564	6	Vivaldi: Il Giustino, RV 717, Act 1: "Vedrò con mio diletto" (Anastasio)	Antonio Vivaldi, Il Pomo D'oro, Jakub Józef Orliński
+67565	3	Viviendo En Mi	Duelo
+67566	2	Vivo Para Cristo	Juan Carlos Alvarado
+68182	2	Amor Sensible	Carlos Vives
+69070	3	De la Vida y la vivienda	Silvio Rodríguez
+69144	5	Después de Vivir	Silvio Rodríguez
+69320	5	E Preciso Saber Viver	Roberto Carlos
+70240	3	Hoy Vivo Por Ti	Tierra Santa
+70806	4	La p'tite Lady	Vivien Savage
+70946	1	Life in the Vivid Dream	Grimes
+72169	4	Qué bello es vivir	El Kanka
+73093	7	Tente Viver Sem Mim	Roberto Carlos
+73673	2	Vivamos el Momento	Airbag
+73674	3	Viven Muy Felices	Silvio Rodríguez
+73675	5	Vivendo por Viver	Roberto Carlos
+74105	2	19 De Noviembre	Carlos Vives
+75560	3	El Karma de Vivir al Sur	Charly García
+76074	2	Gracias	Viva Suecia
+77168	3	Lo que es Vivir sin mi	Leo García
+78330	3	Que Viva la Vida (Chiquitan)	Belle Perez
+78465	6	Roda Viva	Chico Buarque
+79784	2	Viva	The Zen Circus
+79785	3	Vive le Douanier Rousseau	La Compagnie Créole
+79786	10	Viver Do Amor	Chico Buarque
+79787	3	Vivimi	Biagio Antonacci
+79788	3	Vivir Así es Morir de Amor	Camilo Sesto
+79789	3	Vivir sin Ti	Camilo Sesto
+79790	2	Vivo	Pedro Capó
+80121	5	Yo Vivo Para Ti	Carla Morrison
+80764	2	Basketbol	Viva Hotbabes
+81326	2	Compa'e Chipuco	Carlos Vives
+81581	1	Dejar de Vivir	Andrés Calamaro
+81926	4	El Derecho de Vivir en Paz	Victor Jara
+83596	2	Le Roi Est Mort, Vive Le Roi!	Enigma
+84423	3	No se Puede Vivir del Amor	Andrés Calamaro
+86584	2	Vieni a vivere	Dente
+86596	4	Viva el Peru y Sereno	Popular
+86597	2	Viva mi Patria Bolivia	Popular
+86598	2	Viva Satana	Babasonicos
+86599	3	Vivere	Havana, Ioana Ignat
+86600	4	Vivere Senza Te	Vasco Rossi
+86601	5	Vivir Sin Ti	Nico Play
+87843	2	Casi Todo	Viva Suecia
+88352	3	Donde Vive un Sentimiento	Dread Mar I
+88720	2	Flores de Muerto	Tatuaje Vivo
+89471	2	if we lived on the moon	vivi rincon
+90055	2	Lo Único Feo Es No Tener Porque Vivir	boom boom kid
+90129	4	Love Love Love	ViVii
+90351	3	Mi Redentor Vive	Crystal Lewis
+92536	5	Viva La White Girl	Gym Class Heroes
+92537	2	Viva Tepupa	La Brissa
+94135	1	Cuando Vivas Conmigo	José Alfredo Jiménez
+95263	3	Hay que vivirla	Mala Fama
+96152	3	La Maravilla	Carlos Vives
+97565	3	Por el Resto Vivo	Los Enanitos Verdes
+97699	3	Quién está más vivo de los dos	Revólver
+98167	3	Si t'es vivant	Jonathan Painchaud
+99167	2	Tú eres el agua viva	Hermana Glenda
+99188	2	Tú Vives	Julissa
+99383	2	Viva Chihuahua	José Alfredo Jiménez
+99384	4	¡Vive! (Las Caricias Del Alma)	Saurom
+99385	4	Vives en mi	Luis Fonsi
+99386	3	Viviendo	Marc Anthony
+99387	1	Viviendo a lo Grande	José Alfredo Jiménez
+99388	2	Viviendo en el Ayer	Luis Fonsi
+99389	3	Vivir sin tu Amor	Los Enanitos Verdes
+99390	2	Vivo	Andrea Laszlo De Simone
+99391	8	Vivo Sonhando (Dreamer)	Antônio Carlos Jobim
+99963	6	A Medio Vivir	Noel Schajris
+100069	2	Al Que Vive	Gadiel Espinoza
+101052	3	Cristo Vive	Juan Carlos Alvarado
+103566	2	Mi Barco	Margarita Siempre Viva
+104398	2	Que Vida Tan Vivida	Los Morros Del Norte
+106020	5	Viva la pappa col pomodoro	Rita Pavone
+106021	6	Viva La Vida - Acoustic	Dirty Heads
+106022	2	Vivante	France D'Amour
+106023	4	Vivir Lo Nuestro	Basilio
+106727	2	Ahora vivo para ti	Esperanza de Vida
+109759	3	Io Vivo Per Te	Michael Morgan, Rosanna Rocci
+110971	3	Morir por Vivir	Ricardo Arjona
+111965	2	Ricordati di vivere (il primo battito)	Jovanotti
+112149	2	Savant	ViVii
+113735	5	Viva Discordia	That Handsome Devil
+113736	1	Viva la Vida	Palito Ortega
+113737	4	Vives para Morir	Ricardo Arjona
+113738	4	Vivir	Ricardo Arjona
+113739	1	Vivir con Alegría	Palito Ortega
+113740	4	Vivo	Ricardo Arjona
+113741	2	Vivo morto o x	Ligabue
+114528	2	Altos del Rosario	Carlos Vives
+115569	2	Cuando Vivas Conmigo	Julio Iglesias
+116822	2	Heidi	Elisabetta Viviani
+117661	3	Kesän lapsi - Viva America	Tapani Kansa
+119110	3	Petenera (En carne viva)	Marea
+119282	4	Puro Amor	Vivanativa
+119294	2	Quartier des vivants	Bardan
+119313	2	Quiero Vivir	Draco Rosa
+121063	3	Viva El Amor!	Paola & Chiara
+121064	3	Viva la Vida	Boyce Avenue
+121065	2	Viva Punk!	Betontod
+121066	4	Viva Voce	The Rocketboys
+121067	5	Vive Rie Vuela	Lilly Goodman
+121068	5	Vive ya! (Vivere)	Andrea Bocelli, Laura Pausini
+121069	3	Vives Tú Vivo Yo	Alex Campos
+121070	3	Vivo	Mannarino
+121071	2	Vivre dans la nuit	Nuance
+121072	6	Vivre sur la route	Delgres
+121242	5	What Is Love?	Vivian Green
+121456	3	Y Viva España	Manolo Escobar
+124147	2	Hay Que Vivir	Joan Baptista Humet
+124718	2	Illusion of Love	Ladina Viva, seatime
+125416	2	Lo de Ella y Yo	Tatuaje Vivo
+126138	1	No Puedo Vivir Sin Ti	Diomedes Diaz, Franco Argüelles
+126146	1	No Se Puede Vivir Sin Amor	Sindrome
+127466	2	Sólo se vive una vez	Gabinete Caligari
+128698	3	Viva La Pepa	Mario Bofill
+128699	2	Vive le vent	Dalida
+128700	4	Viviendo Por Vivir	Roberto Carlos
+128701	2	Vivienne	Sundara Karma
+130605	2	Coraje de Vivir	Antonio Flores
+130692	2	Cuando Vivas Conmigo	Javier Solís
+131237	3	El Paraguas	Pescao Vivo
+131394	3	Everything Stays	Vivien Yap
+133172	3	La Piragua	Carlos Vives
+133464	2	Lo que doy - Vivo	Ratones Paranoicos
+134102	2	Nascer, Viver, Morrer	Tim Bernardes
+134602	3	Para vivir / Ojalá	Mijares
+136953	5	Vivi	Claudio Baglioni
+136954	2	Vivir Con Él	Alex Campos
+136955	2	Vivo	Paulino Monroy
+136956	4	Vivre en amour	Luc Cousineau
+136957	2	Vivre en ville	Les Rats d'Swompe
+137396	1	Y Por Esa Calle Vive	Los Alegres de la Sierra
+137431	4	Yo Vivo en Una Ciudad	Miguel Cantilo, Ruben Rada
+137650	3	A Cristo Hay Que Vivirlo	Son By Four
+137875	2	Amar y vivir	Los Tecolines
+140197	2	Gotta Go Gotta Leave (Tired)	Vivian Green
+141187	5	Je veux vivre	Arno, Sofiane Pamart
+142676	2	Nous, on veut vivre nous (I want it all)	Louise Attaque, Texas
+145335	3	Viva Pappo	La Renga
+145336	3	Vivan Mis Caminos	Eterna Inocencia
+145337	2	Vive les promeneurs	Freddy Gladieux
+145338	3	Vivo	Luigi Strangis
+145339	4	Vivo Volando	Kadeho
+145347	5	Volver a Vivir	Planetshakers
+145579	3	Where Do You Run To	Vivian Girls
+145779	6	Yo Que No Vivo Sin Ti	Los Mustang
+146283	2	Amor Latino	Carlos Vives
+147916	1	El Muerto Vivo	Los Manolos
+149876	4	Laisse-moi vivre ma vie	Frédéric François
+150144	2	Lo que hemos vivido	Despistaos
+150432	2	Manos Hacia El Cielo	Charlee Buitrago, North Point En Vivo, Seth Condrey
+152339	1	Sobrevivir	Ritual Viviente
+153416	4	Tu Es Ma Raison De Vivre	Marthaïka Joseph, Samuel Joseph
+153664	2	Viva Bobby Joe	The Equals
+153665	1	Viva La Vida / Jashn-e-Bahara	Penn Masala
+157565	3	Hoy Vivo En El Alcohol	Banda MS de Sergio Lizárraga
+158145	4	Isabel - Vivo	Ratones Paranoicos
+159753	2	No Voy a Morir por Tu Amor	Tatuaje Vivo
+161193	4	Solo se trata de vivir - Vivo en el Teatro Opera	Juan Carlos Baglietto, Silvina Garre
+162457	3	Una vita viva	Lucio Battisti
+162573	1	Viv in the Front Seat	Ceres
+162574	2	Viva Cristo Rey	Jaire SJM
+162575	2	Viva La Persistence	Kimya Dawson
+162576	4	Vive Tú Vida	La Pestilencia
+162577	3	Vive y deja vivir	Jarabe De Palo
+162578	3	Viviendo en Gerundio	Mäbu, Rayden
+163463	6	Al Rojo Vivo	Los Nocheros
+167279	3	Laissez-nous vivre	Corneille
+167975	4	Mi Forma de Sentir	Tatuaje Vivo
+168003	8	Mientras Viva	Marcos Vidal
+168375	3	No Quiero Vivir Sin Tu Amor	Rojo
+169140	6	Razón de Vivir	Mercedes Sosa
+169497	4	Sbagliare a vivere	Thegiornalisti
+170805	6	Toma Coisas para Viver	Janeiro
+171123	6	Viva Viva Rock 'N' Roll	Chuck Berry
+171124	4	Vive En Mi	Mijares
+171967	3	Aimer vivre	Johnny Hallyday
+173179	5	Cursed	Vivian Green
+173725	2	Enterrado vivo	Eskorbuto
+177375	4	Quisiera Saberlo	Ritual Viviente
+179352	4	¡Vamos a Vivir, Amiga Mía!	Cacho Castaña
+179423	3	¡Viva Almeria!	Manolo Escobar
+179424	2	Viva Indifference	Frank Iero
+179425	6	Viva LA Radio	Lolly
+179426	2	Vive	Sergio Denis
+179427	2	Vivo de Joda	Los Pibes Chorros
+179428	3	Vivo Libre	Disidencia
+179429	2	Vivo Muriendo	Luis Fonsi
+179430	3	Vivre avec toi	Yves Jamait
+180286	3	Ahora Vengo - Vivo Luna Park	Facundo Soto, La Mississippi
+180999	4	Bon vivant - La chanson du dimanche, la série, saison 1, l'album	La Chanson Du Dimanche
+181189	1	Caminando al Cielo	Tatuaje Vivo
+181471	5	Como vivir sin ti	Nek
+182142	2	El testamento	Carlos Vives
+184449	2	Libre Vivir - Vivo	Miguel Mateos
+185795	6	Para Llevarte a Vivir	Javier Ruibal
+185797	4	Para seguir viviendo	Illapu
+186058	4	Puedo Vivir Sin Tu Amor	Pacha
+186095	4	Qué Bello Es Vivir	Juan Gabriel
+186689	3	Siempre Viva	Los Tecolines
+188053	2	Tu sei sorgente viva - Accompaniment	Taizé
+188306	3	Viva La Vida	Weezer
+188307	6	Vivaldi's Song	Michael Franks
+188308	2	Vive Le Rock	Adam Ant
+188309	2	Vivere O Morire	Motta
+188310	4	VIVID VICE [English Cover]	Divide Music
+188311	5	Vivifícame	Marcos Witt
+188312	5	Vivimi	LDA
+188313	4	Vivo en el ghetto	Kafu Banton
+190154	2	Canta, Vive y Sueña	Juan Gabriel
+191914	3	Ha Llegado Aquel Famoso Tiempo de Vivir	Osvaldo Rodriguez
+193979	4	Mi Cristo Vive	Ericson Alexander Molano
+194289	3	Nati per vivere (Adesso e qui)	Ligabue
+194600	3	Obesión - Vivo	Miguel Mateos
+194847	2	Papadio	Carlos Vives
+195197	1	Que Vivan los Estudiantes	Violeta Parra
+195207	5	Questo mio vivere un pò fuori	Eros Ramazzotti
+196291	4	Suckerpunch	ViVii
+197061	5	Tiempos Vividos	Francisco Javier, Mauricio Arango, Propuesta Vallenata
+197467	1	Viva la evolution	Christian Steiffen
+197468	1	Viva la Luz de Don creador	Violeta Parra
+197469	4	Vivere senza te	Nek
+197470	2	Vivian	Nerf Herder
+197471	5	Vivir Muriendo	No Te Va Gustar
+197472	3	Vivir Sin Ti Es Posible	Ricardo Arjona
+198728	2	Aquella / Foto / Por Qué Me Abandonaste	La Banda al Rojo Vivo
+200416	5	El Vive Hoy	Ericson Alexander Molano
+202558	4	La Princesa Y El Soldado	Carlos Vives
+203692	2	No Puedo Vivir Así	Los Chiches Vallenatos
+204414	3	Que viva Chango	Celina González, Reutilio Domínguez
+206638	1	Viva la Cueca	Los Chalchaleros
+206639	2	Vivere a orecchio	Ligabue
+206640	4	Vivid Red	Misfits
+206641	2	Vivir Al 100%	Miki Núñez
+206642	2	Vivir Sin Ti	Antologia
+206643	4	Vivo en tu Amor	Los Chalchaleros
+206670	4	Vuelvo A Mi Hogar (Vivre) -	Mocedades
+207189	3	Yo Vivo Mi Vida	La Sonora Matancera, Leo Marini
+209006	2	Curiosa Noche	Vivencia
+210792	3	I Heard You Say	Vivian Girls
+212000	3	Los Buenos Tiempos	Carlos Vives
+212986	2	One Day	ViVii
+215609	2	Vive La Vida (Life Is For Living)	Santana
+215610	2	Vivere il mio tempo	Litfiba
+215611	3	Vivi Per Sempre	Canova
+215636	1	Vuelvo para vivir	Illapu
+216599	1	Allende Vive (Y Yo Se Donde)	Jorge González
+218039	2	De Qué Me Sirve	Tatuaje Vivo
+221129	3	Maleta De Sueños	Carlos Vives
+222347	3	Por la boca vive el pez - Fito & Fitipaldis- 2 son multitud	Andrés Calamaro, Fito y Fitipaldis
+222868	3	Santa Elegia	Carlos Vives
+222965	5	Seguir Viviendo Sin Tu Amor	Catupecu Machu
+224505	3	Tu Vivras Toujours Dans Mon Cœur	Ginette Reno
+224742	2	Viva Luckenbach	Jerry Jeff Walker
+224743	3	Vivere Ancora	Gino Paoli
+224744	1	Vivere La Vita	Mannarino
+224745	2	Vivo en una Isla	Karamelo Santo
+225224	3	Ya No Vivo Yo	Isla De Patmos
+225245	4	Yo Vivo en una cuidad	Fabiana Cantilo
+225453	6	A Chiara Piace Vivere	Gemelli Diversi
+225600	4	Agua viva	Tercer Cielo
+225872	4	Aprendiendo a Vivir	3x1
+226145	1	Best Thing	Gavrielle, Louis Vivet
+226847	4	Cristo Vive Hoy	Seth Condrey
+227416	5	El Rancho	Pescao Vivo
+227430	5	Él vive hoy (Glorioso el día)	Adoración La IBI, Gracia Soberana Música
+228254	5	Hay Que Vivir La Vida	Elia y Elizabeth
+229488	2	La Llamada	Carlos Vives
+230139	3	Matadero - Vivo Luna Park	La Mississippi
+230507	3	Natalia Y Juan Simon	Vivencia
+230757	3	Nunca Olvides	Ritual Viviente
+231021	4	Para Siempre Vives	Coros Unidos
+231598	3	Sacrificio Vivo	Alejandro Del Bosque
+231658	2	Santo Remedio	Pescao Vivo
+232268	5	Still	VIVID
+233269	4	Tu aurais pu vivre	Jean Ferrat
+233478	2	Vivo forte	Nomadi
+233479	4	Vivo sospesa	Nathalie
+235212	6	can't breathe	vivi rincon
+236147	5	El Deseo de Vivir	Sandro
+236428	2	Fibromyalgia	ViVii
+236875	3	Guerra Fría / Ya No Vives en Mí / Blanco y Negro / La Nena / Espérame / En Carne Viva	Sabroso
+238902	1	Mientras Viva	Miguel Y Miguel
+242149	3	Viejo Bar	Tatuaje Vivo
+242170	4	Vivere Di Conseguenza	Verdena
+242171	2	Viviendo la Vida	Los Nuevos Rebeldes
+242172	2	Vivre à la Baie	1755
+242682	4	Yo que no vivo sin ti	Dyango
+243985	3	Can't Get Over You	Vivian Girls
+244308	2	Como Poderte Olvidar	Tatuaje Vivo
+245052	3	En Brazos del Olvido	Tatuaje Vivo
+245475	2	Gallito De Caramelo	Carlos Vives
+246694	3	Je veux vivre	Faudel
+248202	2	No Puedo Vivir sin Ti	Trio Los Panchos
+248265	2	Nothing Less	VIVE Worship
+249636	3	So Vivid!	Antarctigo Vespucci
+251055	3	Viva Mi Desgracia	Javier Solís
+251056	5	Viva Villa	Serge Gainsbourg
+251057	2	Vive Henri IV, Vive L'Amour !: Vive Henri IV	Les Quatre Barbus, René Cloërec
+251058	2	Vivir los Colores	Todo Aparenta Normal
+251059	2	Vivo	Red Rum Club
+251335	3	Where Is My Coffee? (Where Is It? Viva Bandit Coffee Roasters)	JOHNNY HOBO AND THE FREIGHT TRAINS
+251996	3	All The Time	Vivian Girls
+257507	3	Recuerdo	Tatuaje Vivo
+259508	4	Viva Chile	Maria Jose Quintanilla
+259509	2	Viva Chile Soy Picante	Los Picantes
+259510	3	Viva la amistad	Sifilis
+259511	2	Vive la Realidad	Los Brincos
+260442	4	Al Cristo Vivo Sirvo	Vox Dei GT
+260444	3	Al Rojo Vivo	Puerto Seguro
+261529	3	Condenado a vivir, directo	Seguridad Social
+261661	3	Dance (If You Wanna)	Vivian Girls
+261678	3	Dannato Vivere	Negrita
+262139	4	El Hombre que vivia en la Plaza	Zambayonny
+262204	1	En Medio de la Nada	Tatuaje Vivo
+262444	5	Fiesta (viva la vida)	Olaf der Flipper
+263143	2	Himno a San Judas Tadeo	Oziel Gallegos Y Su Mariachi Viva Mexico
+264111	2	L'eau vive	Guy Béart
+264256	6	Le mal de vivre	Barbara
+265025	1	Muriendo por Vivir	David Lebón, Pedro Aznar
+265684	2	Peleando por Tu Amor - Vivo	Miguel Mateos
+266067	4	Rey de los Desposeidos - Vivo	Miguel Mateos
+266103	4	Robar Para Vivir	Kapanga
+267958	2	Viva Anger, Viva Hate	Rainer Maria
+267959	3	Viva La Revolution (mit Monkey & Pete)	Die Toten Hosen, Monkey, Pete
+267960	3	Viva la rosa	Mercanti di Liquore
+267961	2	Viviana Es una Reaccionaria	Los Traidores
+268820	2	Al que vive	Jorge Lozano
+269001	4	angela	vivi rincon
+270534	2	El Lado Positivo	Tatuaje Vivo
+272768	4	Londres	Carlos Vives, Nuevas Músicas Colombianas
+273703	2	Olor a Muerte	Tatuaje Vivo
+273859	3	Pambe	Carlos Vives
+275075	3	Stone Cold	Joe Lynn Turner, Vivian Campbell
+276178	3	Vive Hjem	De Eneste To
+276179	4	Vivir Así Es Morir de Amor	Los Trece Baladas
+276180	4	Vivir viviendo	Albertucho
+278578	2	El vividor	Canovas, Rodrigo, Adolfo Y Guzman
+278610	2	En Carne Viva	Mijares
+280145	2	Interior	Carlos Vives
+280513	3	La Alegría de Vivir	Kaka de Luxe
+281672	5	Nous Vivons Ensemble	Gordon Lightfoot
+281948	3	Para No Volver	Tatuaje Vivo
+283312	1	Tenstopet	Joie De Vivre
+284106	2	Vida por Amor	Tatuaje Vivo
+284116	3	Viva La Vida	Will Tura
+284117	2	Viva la vita	LATLETA
+284118	1	Vive Feliz	Los Temerarios
+286149	3	Darling Buds Of May	Viva Brother
+286644	2	Es Lo Mejor	Tatuaje Vivo
+286656	5	Esta Noche / Sale After / Amanecer / Wachinanga / Nena Mala / Noche de Trampa / Que Viva la Solteria	La banda de Carlitos
+286660	4	Estoy Viva	Lynda
+286831	7	Final Hour	Vivian Green
+287353	3	Hechicera	Tatuaje Vivo
+288417	3	Lenda Viva	Boa Voz
+288932	5	Mi Redentor Vive	Alejandro Del Bosque
+289281	5	No Puedo Vivir Sin Tu Amor	Jorge “Toro” Quevedo
+289831	1	Pretty Girls	Ex Vivian
+289918	1	Quiero Vivir Contigo	Luis Eduardo Aute
+291820	2	Vive en Libertad	Muertos una vez
+291821	3	Vivere una favola	Giorgia
+294234	2	Eres Tú	Tatuaje Vivo
+296004	4	Las Palabras Sobran	Tatuaje Vivo
+296936	3	No Vivo En Una Sociedad Perfecta	Pablo Milanés
+297429	3	Popurri Mustang Mix: Ma Vie / No Tiene Edad / Capri Se Acabo / Yo Que No Vivo Sin Ti / Los Dos Tan Felices / Los Jovenes	Los Mustang
+299168	5	Todo Bien	Pescao Vivo
+299487	2	Vivre encore	Bernard Lavilliers
+300525	2	Art vivant	Mon Doux Saigneur
+301237	4	Come vivi senza me	Laura Pausini
+301268	2	Con las Alas Rotas	Tatuaje Vivo
+303743	2	Lenguas Largas	Pescao Vivo
+304584	1	No Me Despierto	Pescao Vivo
+305200	4	Quand les hommes vivront d'amour	Luce Dufault
+305207	3	Que Pase el Tiempo	Tatuaje Vivo
+307121	3	Vivo Emocionado	Ruben Sotelo
+307413	3	Whistle	ViVii
+310120	3	Hello Vegas	Bastize, Ladina Viva, Strange Mike
+311638	3	Mi Capital - Vivo Luna Park	La Mississippi
+311662	5	Miedo a la Oscuridad - Vivo	Miguel Mateos
+311865	3	Nadie Vive para Nadie	40 Gramos
+312420	2	Poco Tiempo Por Vivir	Transito Libre
+314042	7	Todo Lo Que Soy (vivo)	Alberto Plaza
+314290	3	Viva la Quinta Brigada	EBRI KNIGHT
+314291	1	Vivir Sin Ti	Alex Rivera
+314301	7	Volver A Vivir	Juan Carlos Alvarado
+314727	4	Yo Vivo Mi Vida	Javier Solís
+314843	3	Zidane to Vivi	brentalfloss
+315006	1	Água Viva	Raul Seixas
+315258	4	Aprendiendo a Vivir Solo	Rezaka
+316567	1	Eternamente Conmigo	Pescao Vivo
+317382	2	Hoy (Ganas de vivir)	Taxi
+317900	7	Je Suis Vivant	Yves Jamait
+318238	2	Lentamente	Tatuaje Vivo
+319011	5	No Puedo Vivir	Veinte Veinte
+319012	3	No Puedo Vivir Sin Ti	Pio Trevino Y Majic
+319013	3	No Puedo Vivir Sin Tu Amor	Gustavo Lima
+319565	2	Que Viva la Chacarera	Abel Pintos
+321112	10	Un endroit pour vivre	William Sheller
+321185	4	Vagando Sin Rumbo	Tatuaje Vivo
+321229	3	Viva Durruti	Loquillo
+321230	1	Viva Jujuy	Mercedes Sosa
+321231	4	Vivere Diversi	Vanilla Sky
+321943	3	Ahora vivo para ti	Alan Villatoro
+322154	3	At Least I Tried	Joie De Vivre
+323272	5	Everything	VIVE Worship
+324279	3	In the End	Justin Vivian Bond & The Hungry March Band
+324408	4	Jesucristo Vive	Luis Enrique Espinosa
+324573	8	L'alma viva	Chjami Aghjalesi
+324917	1	Los Tiempos Cambian	Tatuaje Vivo
+325387	6	Negra sálvame	William Vivanco
+325467	2	No Puedo Vivir Sin Ti (I Can't Stop Lovin' You)	Los Panchos
+325731	6	overflow	vivi rincon
+325916	6	Pour ne pas vivre seul	Dalida
+326132	1	Rosa Marchita	Tatuaje Vivo
+326812	2	Te Damos Gloria	Messengers Of Peace, Pearl Vivian C
+327507	2	Viva Colonia (Da Simmer Dabei, Dat Is Prima!)	Höhner, Xtreme Team
+327508	7	Viva La Gente!	Up With People
+327509	3	Viva La Quinta Brigada	Christy Moore
+327510	2	Vive la rose	Isabelle Thériault, Ten Strings and a Goat Skin
+327511	4	Vivere non mi basta	CIMINI
+327512	4	Vivo por Tu Amor	Caibo, Mv Caldera
+327513	2	Vivos	Hereford
+329023	4	Cristo es agua viva	Miguel Cassina
+329404	4	El Vive	Ministerios Ebenezer Guatemala
+331248	2	Mga Halik	Ck, Vivoree
+331548	3	No Sé Vivir	Verano del 98
+333440	4	Viva la Vida	Jazmín Solar, Monocordio
+333441	2	¡Viva Love!	Roger Clyne & The Peacemakers
+333442	5	Vive La Vida	El Puchero Del Hortelano
+333443	3	Vive la Vida	Banda Generasion
+333444	3	Vivi ogni attimo come se fosse l'ultimo	Sonohra
+333445	2	Vivir	Chala Madre
+335349	4	Down At the Laundromat	Viva Le Vox
+335487	3	Él vive hoy	Edgar Rocha
+336915	8	Jamais je ne vivrai sans toi	Richard Anthony
+337132	1	Kunju Chanchalo	Vivek Mahajan
+337613	5	Mama Probeta	Vivencia
+338062	2	No Vivo Sin Ti	Los Nuevos Llaneros
+339359	4	Summer in New London	Joie De Vivre
+340074	3	Tu Asesino - Vivo	Bulldog
+340255	7	Viva Buzz Dee	Knorkator
+340256	5	Vivant poème	Jean-Louis Aubert
+340257	2	Viviendo Con Miedo	Eladio y Los Seres Queridos
+340258	3	Vivir Contigo	Valor Interior
+340259	4	Vivir en Paz	Bulldog
+340260	4	Vivo para Adorarte	Jessana Izquierdo, Plenitud, Roger Hudson
+341400	2	Before I Start To Cry	Vivian Girls
+341854	2	Cielo Abierto (Agua Viva)	Hillsong en Español
+342944	4	From the Devil Himself	Viva Voce
+343867	3	Il mattino dei morti viventi	Colapesce
+344896	4	Mejorana	William Vivanco
+346409	3	Si Dejas Que Viva en Ti	Zenobia
+346738	4	Still Here	Viva Brother
+347149	7	The Last Confession Of Vivian Whip	Elvis Costello
+347532	2	Tragos de Libertad	Tatuaje Vivo
+347732	2	Valsinha (Dal vivo)	Mia Martini
+347794	2	Virgen de Papel	Tatuaje Vivo
+347804	4	Viviendo del aire	M-Clan
+349602	3	Cómo Duele	La Banda al Rojo Vivo
+349617	3	Con Un Brazo en el Hombro	Vivencia
+349701	1	Cristo Vive	Grupo Adonay
+350177	2	El Motivo	Tatuaje Vivo
+350186	2	El Sitio Donde Yo Vivo	La Polla Records
+352119	4	Laisse-toi vivre	Michel Berger
+352265	2	Liberi Di Vivere	Il Cile
+352858	3	Mourir ou vivre	Hervé Vilard
+353424	3	Para Vivir	Tania Libertad
+354362	5	Sólo Se Trata de Vivir	Andrés Calamaro, Los Gatos Salvajes
+355575	3	Vieni a vivere con me	Luca Carboni
+355589	2	Vivo Agradecido	Jacobo Ramos
+356906	3	Bella Durmiente	Tatuaje Vivo
+357065	4	Bon Vivant	Mister and Mississippi
+357366	3	Chant victorieux	Louange Vivante
+357997	2	Drown Them Out	Viva Voce
+358181	4	Encontrarlo Todo En	Vivencia
+361477	2	Patria Ya No Duermas - Vivo	Miguel Mateos
+361611	6	Por Vivir Así	Cacho Castaña
+363613	4	Viva el Rey	Lourdes Toledo
+363614	2	Viva la vida - Originalversion	Brunner & Brunner
+363615	3	Vivo da re	Enrico Ruggeri
+363616	7	Vivre Sans Toi	Ginette Reno
+364762	3	Autumn in New London	Joie De Vivre
+365040	2	Bon Vivant	Roch Voisine
+365466	2	Cómo vives tú sin mí	Laura Pausini
+365528	3	Cristo Vive	Nico Montero
+366005	1	El Arte de Vivir	Los Rebeldes
+366445	2	Fuente Viva	Brotes de Olivo
+367876	3	La Tortita Rica	Tatuaje Vivo
+368402	4	Me besas	Cumbia Viva, Las Culisueltas
+369157	1	Otra Vez	Tatuaje Vivo
+369280	2	Piedras Vivas	Antonio Alcalde, Bernardo Velado
+369406	2	Puedes Pedirme	Tatuaje Vivo
+369742	1	Savia	Increíbles Ciudadanos Vivientes
+370084	3	Solteria De Julieta	Vivencia
+371363	6	Viva el Tango	Roberto Goyeneche
+371364	4	Viva Mi Tristeza	Armando Manzanero
+371365	2	Vivement la fin	Aldebert
+371366	2	Viver Para Te Ver	UHF
+371367	7	Vivo	Renato Zero
+371845	4	Ya No Vivo Por Vivir	Juan Gabriel, Natalia Lafourcade
+371846	4	Ya No Vivo Yo	Nathan Ironside
+373634	4	Dime Donde Vives	Daniel
+373999	2	Espero Que Tu Puedas Vivir Con Lo Que Tengo Para Dar	Jorge Villamizar
+376368	1	Maria Juana	Pescao Vivo
+377180	4	Para Vivir	Guadalupe Pineda
+377678	3	Rotaburla	William Vivanco
+379472	3	Vivian	Manic Street Preachers
+379473	2	Vivir del Recuerdo	Smitten
+379474	5	Vivir por Vivir	Antes de Nacer
+379475	1	Vivo para Amarte	Mariel Trimaglio
+379916	2	Y Por Esa Calle Vive	Los Humildes
+384078	5	La Locura de Vivir	Los Iracundos
+384079	2	La locura de vivir	Seguridad Social
+384763	3	Mi Forma De Vivir	Iguana Tango
+384766	7	Mi Lucha Interior - Soberbia	Vivencia
+384782	4	Mientras Viva	Generación 12
+384873	4	Morts - Vivants	Philippe Katerine
+386940	5	Tengo Ganas De Vivir, Me Siento Tan Sola, Hacer El Amor Con Otro	Las Chicas Del Can
+387881	3	Vive en Mí	Su Presencia
+387882	3	Vivre Avec Toi	Nana Mouskouri
+388001	4	We Do Not Fuck Around	Viva Voce

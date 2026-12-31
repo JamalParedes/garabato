@@ -1,48 +1,69 @@
 1343	3	Te Pintaron Pajaritos	Andy Rivera, Yandar & Yostin
-8624	2	Pajaros de Barro	Manolo Garcia
-15454	2	Rantau Den Pajauah	Ipank, Rayola
-16409	2	El Pájaro Vio el Cielo y Se Voló	Los Auténticos Decadentes
-35453	4	10von10	Headie One, Luciano, Pajel
-39368	2	Como Un Pajarillo	Los Acosta
-48916	2	Pajaro	Danit
-48917	3	Pájaros de fuego	Los Tres
-53139	3	Pájaros disecados	Fito y Fitipaldis
-95931	2	Los Pájaros	Valentín Elizalde
-100200	3	Cómo los Pájaros	Serko
-114611	3	Días de Paja	Clara Cava
-117781	5	PAJARITOS	FEMI, Ferla
-120456	1	086	Pajaro Sunrise
-131829	1	La Pájara Pinta	María Elena Walsh
-138062	8	El Pajarillo	Marcos Vidal
-141437	2	pajamas	gnash
-141438	7	Pájaro De Rodillas	Mercedes Sosa, Nacha Roldán
-165998	3	Pájaro Perdido	Alejandro Fernández
-174564	3	Paja Brava	La Renga
-174565	1	Pajarito Del Amor	Carla Morrison
-183364	4	Pajarillo Verde	Soledad Bravo
-201238	1	Pajarico	Celtas Cortos
-210104	2	Pajarillo Errante	Los Montalvinos
-210105	2	Pajaro En Mano	Los Tigres Del Norte
-228983	2	Te Pintaron Pajaritos	El Villano
-236181	5	Piazzolla: Los pájaros perdidos	Christina Pluhar, L'Arpeggiata, Philippe Jaroussky
-238339	4	Un Pájaro Canta	Raly Barrionuevo
-248071	4	Arte de un Pájaro	Congreso
-248878	2	Como Un Pájaro Libre	Mercedes Sosa
-252962	2	Perfect	Pajaro Sunrise
-255796	2	Young and Free	Pajaro Sunrise
-269141	2	Pajarita de la Paz	Norma Helena Gadea
-273784	4	El Pajarillo	Transfer
-276014	2	Marching Tune	Pajaro Sunrise
-276660	3	Old Goodbyes	Pajaro Sunrise
-285715	2	Sunday Morning Birds - Singin' Hallelujah	Pajaro Sunrise
-289291	3	Fly Pajarito Fly	Armando Palomas
-299353	3	Pajarita de papel	Alberto Cortez
-299354	2	Paju (Miran Kanssa)	Apulanta, Mira Luoti
-318865	3	Pajala State of Mind	The Magnettes
-332667	4	Pajarito	Gipsy Kings
-341175	2	Serenata Otoñal / Nuestro Juramento / No Te Olvides de Mí / Te Esperaré Cantando / Por Qué Volviste a Mí? / Pajarillo Pajarillo	Los Cantores del Alba
-352833	4	Dime Si Hay Sol	Pajarito Zaguri
-364227	2	Pajarillo	Industria del Amor
-364996	2	She's Still Bewitching Me	The Green Pajamas
-367294	2	Abajo Con Lucifer	Pajarito Zaguri
-369824	3	Gran Gorro de Paja	Garbayo
+9192	2	Pajaros de Barro	Manolo Garcia
+11065	3	Cien Pájaros Volando	Los Rodríguez
+16382	2	Rantau Den Pajauah	Ipank, Rayola
+17425	2	El Pájaro Vio el Cielo y Se Voló	Los Auténticos Decadentes
+29184	3	El Pajaro que Vió el Cielo y se Volo	Los Auténticos Decadentes
+37617	4	10von10	Headie One, Luciano, Pajel
+37667	3	A los Pájaros que Cantan sobre las selvas de Internet	Indio Solari
+41717	2	Como Un Pajarillo	Los Acosta
+43563	5	Pájaros de Portugal	Joaquín Sabina
+52060	2	Pajaro	Danit
+52061	3	Pájaros de fuego	Los Tres
+56371	3	Pájaros disecados	Fito y Fitipaldis
+60501	6	Los Pájaros Perdidos	Astor Piazzolla
+61199	2	Pajaro Negro	Bersuit Vergarabat
+66205	2	Pájaros viejos	Marea
+71894	2	Pajaro Herido	Roberto Carlos
+73470	3	Tres Mil Pájaros	Silvio Rodríguez
+80427	2	Alegres pajarillos	Popular
+85155	2	Rio de los Pájaros	José Larralde
+103290	2	Los Pájaros	Valentín Elizalde
+107788	3	Cómo los Pájaros	Serko
+123144	3	Días de Paja	Clara Cava
+126463	5	PAJARITOS	FEMI, Ferla
+129254	1	086	Pajaro Sunrise
+141455	1	La Pájara Pinta	María Elena Walsh
+147918	8	El Pajarillo	Marcos Vidal
+151307	2	pajamas	gnash
+151308	5	Pajaro Cantor	Abel Pintos
+151309	7	Pájaro De Rodillas	Mercedes Sosa, Nacha Roldán
+160609	3	Rio de los Pájaros	Jorge Cafrune
+163308	3	A donde Van los Pájaros cuando Mueren	Los Nocheros
+164580	2	Como Pájaros en el Aire	Mercedes Sosa
+177033	3	Pájaro Perdido	Alejandro Fernández
+180159	1	A Ese Pajaro Dorado	Joan Manuel Serrat
+182133	4	El Pajaro Canta hasta Morir	Attaque 77
+185764	3	Paja Brava	La Renga
+185765	1	Pajarito Del Amor	Carla Morrison
+188008	4	Tres Pájaros Negros	Attaque 77
+194828	4	Pajarillo Verde	Soledad Bravo
+204054	9	Pájaros en la cabeza	Ismael Serrano
+213126	1	Pajarico	Celtas Cortos
+222147	2	Pajarillo Errante	Los Montalvinos
+222148	2	Pajaro En Mano	Los Tigres Del Norte
+241208	2	Te Pintaron Pajaritos	El Villano
+247796	3	Milonga Pajaro	Alfredo Zitarrosa
+248689	5	Piazzolla: Los pájaros perdidos	Christina Pluhar, L'Arpeggiata, Philippe Jaroussky
+250903	4	Un Pájaro Canta	Raly Barrionuevo
+260700	4	Arte de un Pájaro	Congreso
+261519	2	Como Un Pájaro Libre	Mercedes Sosa
+265249	2	No Pude Dejar la Paja	Zambayonny
+265704	2	Perfect	Pajaro Sunrise
+268572	2	Young and Free	Pajaro Sunrise
+281923	2	Pajarita de la Paz	Norma Helena Gadea
+286566	4	El Pajarillo	Transfer
+288796	2	Marching Tune	Pajaro Sunrise
+289442	3	Old Goodbyes	Pajaro Sunrise
+298497	2	Sunday Morning Birds - Singin' Hallelujah	Pajaro Sunrise
+302126	3	Fly Pajarito Fly	Armando Palomas
+312284	3	Pajarita de papel	Alberto Cortez
+312285	2	Paju (Miran Kanssa)	Apulanta, Mira Luoti
+331796	3	Pajala State of Mind	The Magnettes
+345598	4	Pajarito	Gipsy Kings
+354106	2	Serenata Otoñal / Nuestro Juramento / No Te Olvides de Mí / Te Esperaré Cantando / Por Qué Volviste a Mí? / Pajarillo Pajarillo	Los Cantores del Alba
+365764	4	Dime Si Hay Sol	Pajarito Zaguri
+377158	2	Pajarillo	Industria del Amor
+377927	2	She's Still Bewitching Me	The Green Pajamas
+380225	2	Abajo Con Lucifer	Pajarito Zaguri
+382755	3	Gran Gorro de Paja	Garbayo

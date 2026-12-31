@@ -1,79 +1,85 @@
 631	6	Naked In Manhattan	Chappell Roan
-7533	4	Manhattan-Kaboul	Axelle Red, Renaud
-8450	2	Kiss and Say Goodbye	The Manhattans
-9595	2	Manhattan	Kings of Leon
-19298	4	Shining Star	The Manhattans
-22539	8	Forever by Your Side	The Manhattans
-26131	3	Someday - Ballad	Disney, Meg Donnelly, Milo Manheim
-30407	3	Har Kisiko Nahin Milta Yahan Pyar	Manhar, Sadhana Sargam
-30974	6	Manhã de Carnaval	Astrud Gilberto
-30975	10	Manhattan	Blossom Dearie
-36381	5	First We Take Manhattan	Jennifer Warnes, Stevie Ray Vaughan
-39787	2	First We Take Manhattan	Leonard Cohen
-44365	6	Manhã de Carnaval	Luiz Bonfá
-48455	3	Manhattan	Chris Nolan, Guesan, Ill Rave
-53693	10	Smile Again	The Manhattan Transfer
-54313	6	Tuxedo Junction	The Manhattan Transfer
-55291	3	Boy From New York City	The Manhattan Transfer
-56463	4	Hurt	The Manhattans
-57196	5	Manhattan	Sara Bareilles
-62006	2	Manhattan Island Serenade	Vincent Neil Emerson
-66934	3	Manhattan Project	Rush
-68259	6	Spice Of Life	The Manhattan Transfer
-73648	6	Soul Food To Go (Sina)	The Manhattan Transfer
-76538	7	Gatinha Manhosa	Leo Jaime
-87894	1	Famous Flower of Manhattan	The Avett Brothers
-96093	4	Manhattan Skyline	a-ha
-98720	3	We Own the Summer	Milo Manheim
-99737	9	Birdland	The Manhattan Transfer
-106001	3	A Madman from Manhattan	Jack White
-111442	3	Snow is Falling in Manhattan	Purple Mountains
-112439	7	Twilight Zone/Twilight Tone	The Manhattan Transfer
-113815	5	Black Orpheus: Manha de Carnaval	Itzhak Perlman, John Williams, Luiz Bonfá
-118031	3	Proudhon in Manhattan	Wingnut Dishwashers Union
-124896	7	Mystery	The Manhattan Transfer
-125293	4	Operator	The Manhattan Transfer
-133095	10	On The Boulevard	The Manhattan Transfer
-134032	10	Shaker Song	The Manhattan Transfer
-136186	9	A Nightingale Sang In Berkeley Square	The Manhattan Transfer
-138994	6	Hey Manhattan!	Prefab Sprout
-140563	6	Manhã de Carnaval / Black Orpheus	Anna Salleh
-141015	3	New Manhattan	Joy Crookes
-143900	8	We Never Danced To A Love Song	The Manhattans
-148858	3	Manhattan Island Serenade	Leon Russell
-151834	3	Trickle Trickle	The Manhattan Transfer
-153709	10	Candy	The Manhattan Transfer
-154965	10	Four Brothers	The Manhattan Transfer
-165858	6	On A Little Street In Singapore	The Manhattan Transfer
-168416	10	Walk In Love	The Manhattan Transfer
-171325	5	First We Take Manhattan	Joe Cocker
-182412	1	manhattan	small dad
-185819	10	Until I Meet You (Corner Pocket)	The Manhattan Transfer
-191992	8	Nothin' You Can Do About It	The Manhattan Transfer
-220002	3	Souls of Manhattan	Jon Bryant
-229561	3	Todas Las Mañanas (Todas A Manhas)	Roberto Carlos
-231490	9	Body And Soul	The Manhattan Transfer
-233345	5	Gunpowder: A Ballet	Dr Manhattan
-236752	1	Saudagar Sauda Kar	Kavita Krishnamurthy, Manhar Udhas, Sukhwinder Singh
-249794	3	First We Take Manhattan	Cookies n Beans
-250755	2	I'll Sink Manhattan	They Might Be Giants
-253994	6	Spies In The Night	The Manhattan Transfer
-254768	5	This Manhattan Man	The Altogether
-257641	4	Dreams	Manhat10
-265125	5	Claims Should Echo	Dr Manhattan
-265606	3	Don't Let Go	The Manhattan Transfer
-268294	5	Manhattan	Say Anything
-271359	10	Wacky Dust	The Manhattan Transfer
-279339	3	Where Did Our Love Go	The Manhattan Transfer
-283663	3	Manhattan	Enrique Morente
-289858	5	Hisingen – Manhattan	Kristian Anttila
-305634	2	Manhattan, Kansas	Donna Fargo
-307294	10	Spring In Manhattan	Tony Bennett
-314266	4	Three Manhattans	Larry and His Flask
-324689	1	Manhattan	C. Jérôme
-326688	7	The Duke Of Dubuque	The Manhattan Transfer
-328217	3	Angel in Manhattan	Ellis Paul
-328966	3	Club Manhattan	Jesse Winchester
-345480	2	First We Take Manhattan	Cormac Byrne, Mark Tucker, Miranda Sykes
-356085	3	Old Manhattan Melodies	Gary Brooker
-369014	4	Dr. Manhattan	The Shondes
+8086	4	Manhattan-Kaboul	Axelle Red, Renaud
+9014	2	Kiss and Say Goodbye	The Manhattans
+10252	2	Manhattan	Kings of Leon
+20499	4	Shining Star	The Manhattans
+23999	8	Forever by Your Side	The Manhattans
+27850	3	Someday - Ballad	Disney, Meg Donnelly, Milo Manheim
+32377	3	Har Kisiko Nahin Milta Yahan Pyar	Manhar, Sadhana Sargam
+32992	6	Manhã de Carnaval	Astrud Gilberto
+32993	10	Manhattan	Blossom Dearie
+38601	5	First We Take Manhattan	Jennifer Warnes, Stevie Ray Vaughan
+42193	2	First We Take Manhattan	Leonard Cohen
+47213	6	Manhã de Carnaval	Luiz Bonfá
+51571	3	Manhattan	Chris Nolan, Guesan, Ill Rave
+56933	10	Smile Again	The Manhattan Transfer
+57560	6	Tuxedo Junction	The Manhattan Transfer
+58578	3	Boy From New York City	The Manhattan Transfer
+59837	4	Hurt	The Manhattans
+60619	5	Manhattan	Sara Bareilles
+60620	2	Manhattan	La Oreja de Van Gogh
+65673	2	Manhattan Island Serenade	Vincent Neil Emerson
+68152	5	Amanhã de Manhã	Roberto Carlos
+69800	5	Gatinha Manhosa	Roberto Carlos
+71202	3	Manhattan Project	Rush
+72831	6	Spice Of Life	The Manhattan Transfer
+78921	6	Soul Food To Go (Sina)	The Manhattan Transfer
+82397	7	Gatinha Manhosa	Leo Jaime
+94804	1	Famous Flower of Manhattan	The Avett Brothers
+103455	4	Manhattan Skyline	a-ha
+106125	3	We Own the Summer	Milo Manheim
+107250	9	Birdland	The Manhattan Transfer
+108298	9	E de Manhã	Caetano Veloso
+110693	8	Manhattan	Caetano Veloso
+114333	3	A Madman from Manhattan	Jack White
+119889	3	Snow is Falling in Manhattan	Purple Mountains
+120903	7	Twilight Zone/Twilight Tone	The Manhattan Transfer
+122320	5	Black Orpheus: Manha de Carnaval	Itzhak Perlman, John Williams, Luiz Bonfá
+123737	2	First We Take Manhattan	R.E.M.
+126718	3	Proudhon in Manhattan	Wingnut Dishwashers Union
+134077	7	Mystery	The Manhattan Transfer
+134497	4	Operator	The Manhattan Transfer
+142788	10	On The Boulevard	The Manhattan Transfer
+143776	10	Shaker Song	The Manhattan Transfer
+146021	9	A Nightingale Sang In Berkeley Square	The Manhattan Transfer
+148854	6	Hey Manhattan!	Prefab Sprout
+150427	6	Manhã de Carnaval / Black Orpheus	Anna Salleh
+150883	3	New Manhattan	Joy Crookes
+153796	8	We Never Danced To A Love Song	The Manhattans
+159178	3	Manhattan Island Serenade	Leon Russell
+162331	3	Trickle Trickle	The Manhattan Transfer
+164339	10	Candy	The Manhattan Transfer
+165686	10	Four Brothers	The Manhattan Transfer
+176892	6	On A Little Street In Singapore	The Manhattan Transfer
+179476	10	Walk In Love	The Manhattan Transfer
+182474	5	First We Take Manhattan	Joe Cocker
+193842	1	manhattan	small dad
+197361	10	Until I Meet You (Corner Pocket)	The Manhattan Transfer
+203755	8	Nothin' You Can Do About It	The Manhattan Transfer
+232154	3	Souls of Manhattan	Jon Bryant
+241787	3	Todas Las Mañanas (Todas A Manhas)	Roberto Carlos
+243762	9	Body And Soul	The Manhattan Transfer
+245726	5	Gunpowder: A Ballet	Dr Manhattan
+249283	1	Saudagar Sauda Kar	Kavita Krishnamurthy, Manhar Udhas, Sukhwinder Singh
+262472	3	First We Take Manhattan	Cookies n Beans
+263441	2	I'll Sink Manhattan	They Might Be Giants
+266749	6	Spies In The Night	The Manhattan Transfer
+267528	5	This Manhattan Man	The Altogether
+270418	4	Dreams	Manhat10
+277907	5	Claims Should Echo	Dr Manhattan
+278388	3	Don't Let Go	The Manhattan Transfer
+281076	5	Manhattan	Say Anything
+284141	10	Wacky Dust	The Manhattan Transfer
+292121	3	Where Did Our Love Go	The Manhattan Transfer
+296445	3	Manhattan	Enrique Morente
+302696	5	Hisingen – Manhattan	Kristian Anttila
+318565	2	Manhattan, Kansas	Donna Fargo
+320225	10	Spring In Manhattan	Tony Bennett
+327197	4	Three Manhattans	Larry and His Flask
+337620	1	Manhattan	C. Jérôme
+339619	7	The Duke Of Dubuque	The Manhattan Transfer
+341148	3	Angel in Manhattan	Ellis Paul
+341897	3	Club Manhattan	Jesse Winchester
+358411	2	First We Take Manhattan	Cormac Byrne, Mark Tucker, Miranda Sykes
+369016	3	Old Manhattan Melodies	Gary Brooker
+381945	4	Dr. Manhattan	The Shondes

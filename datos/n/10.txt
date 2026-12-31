@@ -2,966 +2,1213 @@
 976	10	What A Wonderful World	Louis Armstrong
 1276	10	Liquid Smooth	Mitski
 1465	10	Homage	Mild High Club
-1832	10	Nothing's Gonna Change My Love for You	George Benson
-2655	10	Abbey	Mitski
-3021	10	There She Goes	Sixpence None The Richer
-3637	10	Copacabana (At the Copa)	Barry Manilow
-3650	10	Dark Side Of The Moon	suisside
-4510	10	Oceano	Djavan
-4923	10	Fantasy	Earth, Wind & Fire
-5057	10	La Barca	Luis Miguel
-5113	10	Meant to Be Yours	Barrett Wilbert Weed, Michelle Duffy, Ryan McCartan
-5272	10	Seven Days in Sunny June	Jamiroquai
-5793	10	It's the Most Wonderful Time of the Year	Andy Williams
-6419	10	El Día Que Me Quieras	Luis Miguel
-6436	10	Every Woman in the World	Air Supply
-7211	10	Didn't We Almost Have It All	Whitney Houston
-7318	10	Ghost Town	The Specials
-7519	10	Lovers	sumika
-7916	10	Wave	Antônio Carlos Jobim
-7919	10	We Both Reached For The Gun	Christine Baranski, Cleve Asbury, Rick Negron
-7972	10	Zero To Hero	Cheryl Freeman, Chorus - Hercules, Disney
-8718	10	Semoga	MALIQ & D'Essentials
-8770	10	Space Cowboy	Jamiroquai
-9315	10	Fabulous	Disney, Ryan, Sharpay Evans
-9318	10	Fame	David Bowie
-9624	10	Minute by Minute	The Doobie Brothers
-10371	10	Cry Baby	OFFICIAL HIGE DANDISM
-10516	10	Freeze Your Brain	Barrett Wilbert Weed, Ryan McCartan
-10750	10	Life Of The Party	Shawn Mendes
-11354	10	You Are Everything	The Stylistics
-11412	10	All at Once	Whitney Houston
-11480	10	Be Our Guest	Angela Lansbury, Chorus - Beauty And the Beast, Disney
-11541	10	C'est si bon	Louis Armstrong
-11648	10	Deacon Blues	Steely Dan
-11747	10	Everything	MISIA
-12077	10	Losing My Life	Falling In Reverse
-12143	10	Mess Around	Ray Charles
-12773	10	A Whole New World (Aladdin's Theme)	Peabo Bryson, Regina Belle
-13619	10	Mixed Nuts	OFFICIAL HIGE DANDISM
-13671	10	Nice 'n' Easy	Frank Sinatra
-13709	10	O Que Será (A Flor Da Terra)	Chico Buarque, Milton Nascimento
-13784	10	Piano In The Dark	Brenda Russell
-13910	10	September Morn	Neil Diamond
-14290	10	Zanzibar	Billy Joel
-14651	10	Doughnut	TWICE
-14756	10	Flight of the Crows	Jhariah
-14813	10	Give Me a Chance	Ric Segreto
-15261	10	My Foolish Heart	Bill Evans Trio
-15711	10	The Best of Me	David Foster
-15923	10	You Are Everything	Diana Ross, Marvin Gaye
-16119	10	Behind The Moon Shadow	Lamp
-16162	10	Brasil pandeiro	Novos Baianos
-16428	10	Every Now and Then	Earth, Wind & Fire
-16464	10	Fight for Me	Barrett Wilbert Weed
-16750	10	Journey to the Past	Christy Altomare
-16967	10	Mornin'	Al Jarreau
-17078	10	One Hundred Ways	James Ingram, Quincy Jones
-17287	10	See What the Lord Has Done	Nathaniel Bassey
-17813	10	After All	Al Jarreau
-18036	10	Cara valente	Maria Rita
-18587	10	I'm Glad There Is You	Julie London
-18627	10	In A Sentimental Mood	Ella Fitzgerald
-18748	10	Lady Love Me (One More Time)	George Benson
-18785	10	Let's Wait Awhile	Janet Jackson
-18840	10	Love Was Really Gone	Makoto Matsushita
-19014	10	Non dirgli mai	Gigi D'Alessio
-19458	10	The Caves Of Altamira	Steely Dan
-19635	10	What a Difference a Day Makes	Angelina Jordan
-19872	10	Balada Insan Muda	Diskoria
-19882	10	Be Our Guest	Emma Thompson, Ewan McGregor, Gugu Mbatha-Raw
-19985	10	Cable A Tierra	Fito Paez
-20022	10	Chega De Saudade	Antônio Carlos Jobim
-20243	10	Encontros e despedidas	Maria Rita
-20251	10	Epic I	Anaïs Mitchell, André De Shields, Hadestown Original Broadway Company
-21196	10	Preciso Me Encontrar	Cartola
-21229	10	Rain In My Heart	Frank Sinatra
-21550	10	The Devil You Know	X Ambassadors
-23053	10	Luck Be A Lady	Frank Sinatra
-23880	10	Tin Tin Por Tin Tin	João Gilberto
-24198	10	Ac-Cent-Tchu-Ate the Positive	Aretha Franklin
-24245	10	Alma Mía	Los Macorinos, Natalia Lafourcade
-24318	10	Avrai	Claudio Baglioni
-24519	10	Chances Are	Johnny Mathis, Ray Conniff
-24702	10	Don't Rain On My Parade	Barbra Streisand
-25031	10	hjem fra fabrikken	andreas odbjerg
-25070	10	How Do You Keep The Music Playing	James Ingram, Patti Austin
-25157	10	I Write the Songs	Barry Manilow
-25205	10	Into the Unknown	Jack Jones, Over the Garden Wall, The Blasting Company
-25248	10	JoJo	Boz Scaggs
-25368	10	Le temps qui court	Alain Chamfort
-25737	10	One Note Samba (Samba de Uma Nota So)	Antônio Carlos Jobim, Frank Sinatra
-26645	10	YASASHISA	Fujii Kaze
-26782	10	All Of You	Ella Fitzgerald
-26946	10	Better Days	Dianne Reeves
-27587	10	Giant Steps	John Coltrane
-27681	10	Heartaches	Al Bowlly, Sid Phillips & His Melodians
-27845	10	I Want Your Sex	George Michael
-27954	10	Je voulais te dire que je t'attends	Michel Jonasz
-28130	10	Like Someone In Love	Bruno Major
-28143	10	Living Inside Myself	Gino Vannelli
-28301	10	Misty	Ella Fitzgerald
-28994	10	That Girl	Stevie Wonder
-29128	10	to the beginning	Kalafina
-29771	10	Born To Be Blue	Chet Baker
-29833	10	Can U Help Me	USHER
-29929	10	Come to Your Senses	Alexandra Shipp, Vanessa Hudgens
-30203	10	Everything Happens To Me	Chet Baker
-30449	10	Hellfire	Patrick Page
-30788	10	L'oiseau et l'enfant	Marie Myriam
-30898	10	Looks Like We Made It	Barry Manilow
-30950	10	Mack The Knife	Robbie Williams
-30975	10	Manhattan	Blossom Dearie
-31040	10	Miracle	Whitney Houston
-31303	10	Perdido de Amor [Lost in Love]	Luiz Bonfá
-31348	10	Practical Arrangement	Sting
-31845	10	The Girl Who Lost the World	YULLOLA
-32157	10	Where Do You Belong?	Barrett Wilbert Weed, Erika Henningsen, Grey Henson
-32183	10	Why We Sing	Kirk Franklin
-33155	10	fantastic dreamer	Machico
-33650	10	It's Not For Me To Say	Johnny Mathis
-33833	10	Lean On Me	Kirk Franklin & The Family
-34098	10	Misty	Erroll Garner
-34257	10	Oh How We Love You (Prayer)	Preashea Hilliard
-34716	10	Sign	Liana Flores
-34848	10	Street Life	The Crusaders
-34990	10	The Legend of Ashitaka	Nikolai Tal
-35039	10	Theme of One Punch Man (Seigi Shikkou)	RoomTone
-35398	10	You Are	Charlie Wilson
-35508	10	A Rumor in St. Petersburg	Christy Altomare, Derek Klena, John Bolton
-36020	10	Creepy Old Guy	Adam Dannheisser, Alex Brightman, Beetlejuice Original Broadway Cast Recording Ensemble
-36051	10	Dancing Tight	Galaxy, Phil Fearon
-36127	10	Dindi	Antônio Carlos Jobim, Gal Costa
-36255	10	Emergency on Planet Earth	Jamiroquai
-36378	10	First Light	Makoto Matsushita
-36595	10	He's Able	Kirk Franklin
-36961	10	KABANERI OF THE IRON FORTRESS	EGOIST
-37060	10	Lazy Nina	Greg Phillinganes
-38153	10	Stillness in Time	Jamiroquai
-38334	10	The Look of Love	Nina Simone
-38349	10	The Only One	Lionel Richie
-38358	10	The Presence of the Lord Is Here	Byron Cage
-38445	10	Too High	Stevie Wonder
-38897	10	Ah-Choo	Lovelyz
-38938	10	All In Love Is Fair	Stevie Wonder
-39414	10	Cry Me A River	Ella Fitzgerald
-39576	10	Drinking Again	Frank Sinatra
-40303	10	Injustice	CG5
-40961	10	Nos Braços do Pai	Diante do Trono
-41224	10	Razzle Dazzle	Richard Gere
-41497	10	Sleigh Ride	Carpenters
-41628	10	Strani amori	Laura Pausini
-42158	10	When I Saw You	Mariah Carey
-42197	10	Wii Shop Channel Trap	OSRSBeatz
-42585	10	Baby Mine	Bette Midler
-43219	10	Don't Talk (Put Your Head On My Shoulder)	The Beach Boys
-43442	10	For Life	EXO
-43650	10	Have You Met Miss Jones	Nathalie Ambrosi
-43992	10	It's Impossible	Perry Como
-44155	10	Långsamt farväl	Benjamin Ingrosso
-44319	10	Luiza	Antônio Carlos Jobim, Nova Banda
-44482	10	Moonlight Serenade	Frank Sinatra
-44687	10	Octavarium	Dream Theater
-44971	10	Ramblin' Rose	Nat King Cole
-45037	10	Ring-A-Ding-Ding	Frank Sinatra
-45219	10	She Loves Me, She Loves Me Not	TAEMIN
-45358	10	Somewhere Somehow	Amy Grant, Michael W. Smith
-45405	10	Stan pogody	Anna Jurksztowicz
-45562	10	Tecito Floral	ataquemos
-45653	10	The Old Songs	Barry Manilow
-45798	10	Tres Agujas	Fito Paez
-45824	10	Tukso	Eva Eugenio
-45953	10	Wait	EXO
-46154	10	You Belong to Me	The Doobie Brothers
-46192	10	You Want My Love	Earth, Wind & Fire, Lucky Daye
-46792	10	Can You Imagine That?	Emily Blunt, Joel Dawson, Nathanael Saleh
-46875	10	classic j dies and goes to hell part 1	glass beach
-47049	10	De Conversa Em Conversa	João Gilberto
-47170	10	Don't Text Me When You're Drunk	Stacey Ryan, Zai1k
-47195	10	Dreamwalkin'	Lee Ritenour
-47371	10	Feel	Jacob Collier, Lianne La Havas
-47833	10	I Live For Your Love	Natalie Cole
-48251	10	Let's go see the stars	PARK BO GUM
-48831	10	Olhos Nos Olhos	Chico Buarque
-48918	10	Pakisabi Na Lang	The Company
-49592	10	Sur un prélude de Bach	Maurane
-50451	10	A Musical	'Something Rotten' Ensemble, Brad Oscar, Brian D'Arcy James
-50601	10	Another Life	D'Angelo
-50691	10	Bahaya	Arsy Widianto, Tiara Andini
-50925	10	Call Me (Come Back Home)	Al Green
-51011	10	Childhood	Michael Jackson
-51503	10	Eu Vim da Bahia	Gilberto Gil
-52224	10	It Had To Be You	Billie Holiday
-52309	10	Just for Me	Kirk Franklin
-53480	10	Sal Tlay Ka Siti	Nikki M. James
-53693	10	Smile Again	The Manhattan Transfer
-54041	10	The Great Pumpkin Waltz	Vince Guaraldi
-56583	10	I've Got You Under My Skin	Michael Bublé
-56667	10	Incancellabile	Laura Pausini
-56847	10	Kung Alam Mo Lang	JoAnne Lorenzana
-56885	10	La maison près de la fontaine	Nino Ferrer
-57244	10	Memory of Our Love	Donny Hathaway
-57251	10	Meraviglioso	Domenico Modugno
-57403	10	My Nocturnal Serenade	YOHIO
-57561	10	Nothin' You Can Do About It	Airplay
-57790	10	People	Barbra Streisand
-58055	10	Roof Garden	Al Jarreau
-58184	10	Send In The Clowns	Frank Sinatra
-58431	10	Story Of My Life	John Tartaglia, Shrek Ensemble
-59309	10	(You're) Timeless To Me	Christopher Walken, John Travolta, Motion Picture Cast of Hairspray
-59908	10	Body And Soul	Billie Holiday
-59988	10	Call on Me	Chicago
-60288	10	Datang Untuk Pergi	Mahen
-60592	10	En septembre sous la pluie	Jill Barber
-60890	10	Give Me the Simple Life	Steve Tyrell
-61111	10	Hideaway	Jacob Collier
-61134	10	Hit Me	Dirty Loops
-61205	10	I Am Africa	Benjamin Schrader, Brian Sears, Clark Johnsen
-61312	10	I Never Knew Love	Lovi Poe
-62181	10	Mother Nature (H₂O)	IU, Kang Seungwon
-62198	10	Muntik Na Kitang Minahal	Carol Banawa
-62654	10	Pour les enfants du monde entier	Yves Duteil
-63555	10	The Wall	Kansas
-63575	10	These Foolish Things	Rod Stewart
-63604	10	This World Will Remember Us	Jeremy Jordan, Laura Osnes
-64222	10	A quoi ça sert l'amour ? (avec Théo Sarapo)	Theo Sarapo, Édith Piaf
-64297	10	Alguna Vez Voy A Ser Libre	Fito Paez
-64741	10	Buat Apa Mencoba	Lalahuta
-64782	10	C'est la vie - Paryż z pocztówki	Andrzej Zaucha
-64785	10	Cafe in LA	4rif
-64838	10	Capillary	Human Bloom
-64849	10	Carousel	Michael Jackson
-65096	10	Dans ma rue	Zaz
-65162	10	Desafinado	Antônio Carlos Jobim
-65315	10	Dust and Ashes	Josh Groban, Original Broadway Chorus of Natasha, Pierre & the Great Comet of 1812
-65479	10	Everything to Win	Derek Klena
-65982	10	Here Comes The Sun	Jacob Collier, dodie
-66531	10	Kisses in the Moonlight	George Benson
-66968	10	Maybe This Time	Disney, Joshua Bassett, Sofia Wylie
-67032	10	Midnight	Lane 8
-67216	10	Neverland Medley: Pure Imagination / Somewhere Out There / Never Never Land	Gene Wilder, Kenny Loggins, Patti Austin
-67433	10	Opening: I Hope I Get It	A Chorus Line Ensemble (2006)
-67547	10	People Gotta Move	Gino Vannelli
-67611	10	Plaza Avenue	Ardhito Pramono
-67659	10	Precious	Esperanza Spalding
-68002	10	Send One Your Love	Stevie Wonder
-68712	10	These Foolish Things (Remind Me Of You)	Billie Holiday
-68782	10	Title Theme	Arcade Player
-69177	10	Why I Came to California	Leon Ware
-69767	10	Bathtub Mermaid	Mili
-69895	10	Bliss	Mariah Carey
-69941	10	Bottom's Gonna Be on Top	'Something Rotten' Company, Brian D'Arcy James, Karey Kirkpatrick
-70509	10	Do You Really Want Me (show respect)	Robyn
-70527	10	Don’t Ever Go Away (Por Causa de Voce)	Antônio Carlos Jobim, Frank Sinatra
-70568	10	Down That Road	The Dead South
-71010	10	Ghosts	Japan
-71471	10	I’M BLESSED	HONNE, Reuben James
-72413	10	Miedzy Cisza A Cisza	Grzegorz Turnau
-72562	10	Nad wszystko uśmiech twój	Zbigniew Wodecki
-73080	10	Probably Up	Lawrence
-73293	10	Rysunek na szkle	Krzysztof Krawczyk
-74012	10	The Home Fire	Louis Armstrong
-74126	10	These Palace Walls	Courtney Reed, Khori Michelle Petinaud, Marisha Wallace
-74132	10	Things I Miss the Most	Steely Dan
-74188	10	Time Table	Genesis
-74347	10	Underground	Ben Folds Five
-74385	10	Utopiosphere	Mili
-74702	10	Work of Art	Alex J. Price, Gabriel
-74910	10	A Nightingale Sang In Berkeley Square	Mel Tormé, Wally Stott & His Orchestra
-75029	10	All The Things You Are	Bill Charlap, Tony Bennett
-75476	10	Breakin' Away	Al Jarreau
-75675	10	Closer to Your Love	Al Jarreau
-75689	10	Cody's Song	Kenny Loggins
-76398	10	Find Me in Your Dreams	Ace of Hearts, Deanna Gowland
-76788	10	He Won't Hold You	Jacob Collier, Rapsody
-77147	10	I Wish You Love	Count Basie, Frank Sinatra
-77354	10	Joy to the World	Mariah Carey
-77426	10	Keep On Walking	Gino Vannelli
-77802	10	Lua	Jacob Collier, MARO
-77931	10	Mean Ol’ Moon	Amanda Seyfried
-78072	10	Moscow	Brittain Ashford, Denée Benton, Grace McLean
-78127	10	MY KZ, UR BF	Everything Everything
-78947	10	Sana Ay Ikaw Na Nga	Vina Morales
-79703	10	The Pitiful Children	'Be More Chill' Ensemble, Eric William Morris
-79706	10	The Producer	Labrinth
-79870	10	Topsy Turvy	Chorus - The Hunchback Of Notre Dame, Paul Kandel
-80193	10	What a Shame About Me	Steely Dan
-80306	10	Winter Wonderland	Ella Fitzgerald
-80381	10	You and I	Michael Bublé
-80433	10	You Turned The Tables On Me	Anita O'Day, Oscar Peterson Quartet
-81197	10	But Beautiful	Lady Gaga, Tony Bennett
-81314	10	Chapel Perilous	Mild High Club
-81738	10	Dogfight	Annaleigh Ashford, Lindsay Mendez
-82303	10	Gonna Be Alright (F.T.B.)	Ledisi, Robert Glasper
-82631	10	How Much Do You Love Me?	Jacob Jeffries, Vulfmon
-82833	10	I Wish You Love	Natalie Cole
-83669	10	Me Myself and Dollar Hell	Mild High Club
-83922	10	Never Givin' Up	Al Jarreau
-84060	10	Notre Dame Victory March - Fight Song	University of Notre Dame Band of the Fighting Irish
-84435	10	Puzzle	ROUND TABLE featuring Nino
-84437	10	Quanto ti voglio	Claudio Baglioni
-85022	10	Sonny Think Twice	Chicago
-86461	10	All My Tomorrows	Frank Sinatra
-86533	10	Among My Souvenirs	Connie Francis
-86536	10	Amor Em Paz (Once I Loved)	Antônio Carlos Jobim
-86541	10	Amore amorissimo	Elio e le Storie Tese
-86590	10	Anytime	The Jets
-86661	10	Baby, I Don't Cry Over You	Billie Holiday, Billy Kyle and His Trio
-88927	10	It Happened In Monterey	Frank Sinatra
-89988	10	New York State Of Mind	Oleta Adams
-90753	10	Running Outta Love	Jacob Collier, Tori Kelly
-91064	10	Sky Above	Jacob Collier
-91537	10	The 25th Annual Putnam County Spelling Bee	25th Annual Putnam County Spelling Bee Original Cast
-91539	10	The Ancient Magus Bride's Main Theme	Junichi Matsumoto
-91688	10	The River Must Flow	Gino Vannelli
-91952	10	Turkish Delight	Carsten Rubeling
-92093	10	Vi skal ud i det blå	Det Brune Punktum
-92231	10	Weird Part Of The Night	Louis Cole
-92353	10	Wicked	City Morgue, SosMula, ZillaKami
-92371	10	Winter Song	Isyana Sarasvati
-92388	10	With These Hands	Tom Jones
-92639	10	A Day In The Life Of A Fool	Frank Sinatra
-92870	10	Alyssa Greene	Ariana DeBose
-93767	10	Damą być	Maryla Rodowicz
-93950	10	Dionysian State	Mild High Club
-95097	10	I'll Cover You	Jesse L. Martin, Wilson Jermaine Heredia
-95365	10	It's Time to Dance	Company of The Prom: A New Musical
-95438	10	Joy to the World	The Georgia Mass Choir, Whitney Houston
-95588	10	La Bengala Perdida	Luis Alberto Spinetta
-95676	10	Lato destro del cuore	Laura Pausini
-95696	10	Lead Me into Love	Anita Baker
-96618	10	Oh Patti (Don't Feel Sorry for Loverboy)	Scritti Politti
-97459	10	Sicily	Pino Daniele
-97708	10	Spring Can Really Hang You Up The Most	Ella Fitzgerald
-98305	10	Tickets to Rio	Brian Elliot
-98368	10	Tomorrow's Girls	Donald Fagen
-98541	10	Unlikely Lovers	Andrew Rannells, Betsy Wolfe, Christian Borle
-98792	10	What You Mean To Me	Laura Michelle Kelly, Matthew Morrison
-98985	10	Year of the Tiger	Myles Kennedy
-99009	10	You And I	Jacob Collier
-99050	10	YOU'RE MY BABY	Hiroshi Sato
-99388	10	Almost Gothic	Steely Dan
-99413	10	Ambar Violeta	Fito Paez
-99502	10	Apoptosis	OFFICIAL HIGE DANDISM
-99537	10	As the Dew	GARNET CROW
-99620	10	Ballad of the Sad Young Men	Roberta Flack
-99924	10	Burning Rope	Genesis
-99983	10	Can't Take My Eyes Off of You	Emilie Mover
-100116	10	Circus	Nerina Pallot
-100389	10	Deep In A Dream	Chet Baker
-100393	10	Deixe A Menina	Chico Buarque
-100555	10	Don't Save It All for Christmas Day	Céline Dion
-100663	10	Eclipse	Los Macorinos, Natalia Lafourcade
-100878	10	Falling Into Me	Let's Eat Grandma
-100926	10	Femme, femme, femme	Serge Lama
-101253	10	Goodbye My Friend	Linda Ronstadt
-101293	10	Groundhog Day	Knuckle Puck
-101845	10	If I Could Take This Moment Back	Mandy Moore, Zachary Levi
-102253	10	La Bella e la Bestia (Duetto)	Amanda Sandrelli, Gino Paoli
-102454	10	LETTER TO NEW YORK	Jun Fukamachi
-102468	10	Life After Happily Ever After	Cast - Tangled
-102490	10	Ligia	Antônio Carlos Jobim
-102623	10	Lost Without You	John Petrucci
-103022	10	Morning Side Of The Mountain	Donny & Marie Osmond
-103465	10	Outside	Kero Kero Bonito
-103886	10	Róbmy swoje	Wojciech Młynarski
-104169	10	Should We Carry On	Airplay
-104306	10	soft!!!!!!	glass beach
-105098	10	This Is How A Dream Comes True	Brian D'Arcy James, Daniel Breaker, Sutton Foster
-105458	10	Você Vai Ver	João Gilberto
-105486	10	Waiting in the Wings (Reprise)	Eden Espinosa, Hudson D'Andrea
-106094	10	Ain’t Nothing Gonna Keep Me From You	Teri DeSario
-106426	10	Back to You	Bobby Caldwell
-107368	10	Desde Que O Samba E Samba	João Gilberto
-107834	10	Falando De Amor	Antônio Carlos Jobim
-107841	10	Falling	*NSYNC
-108463	10	Here In Our Praise	Fred Hammond
-108580	10	Honeysuckle Rose	Fats Waller
-108692	10	I CAN'T WAIT	Hiroshi Sato
-108719	10	I Feel Your Spirit	Hezekiah Walker
-108842	10	I've Got the World On a String	Tony Bennett
-109325	10	Kung Alam KO Lang	Toni Daya
-109793	10	Magia	AmaLee
-109978	10	Millions	Tierra Whack
-110777	10	Power Flower	Stevie Wonder
-110940	10	Red Guitar	David Sylvian
-111270	10	Setembro (Brazilian Wedding Song)	Quincy Jones
-111962	10	The Court of Miracles	Chorus - The Hunchback Of Notre Dame, Paul Kandel
-111980	10	The Folks Who Live On The Hill	Peggy Lee
-112016	10	The Ladies Who Lunch	Patti LuPone
-113006	10	You And Me (We Wanted It All)	Frank Sinatra
-115049	10	Face in the Snow	Opeth
-116271	10	It Will Come In Time	Billy Preston, Syreeta
-116564	10	Lady	Gino Vannelli
-116884	10	Love Is Waiting	Al Jarreau
-117654	10	On the Dunes	Donald Fagen
-117743	10	Our Love Is Easy	Melody Gardot
-119351	10	The Lady Lies	Genesis
-120520	10	A Hand For Mrs. Claus	Ariana Grande, Idina Menzel
-120732	10	Almost In Love	Elvis Presley
-120968	10	Bad Habits	Billy Field
-121105	10	Better Than Anything	Diana Krall, Natalie Cole
-121142	10	Bird Of Beauty	Stevie Wonder
-121525	10	Chloë	Father John Misty
-121982	10	Didn't We	Frank Sinatra
-122345	10	Erlkönig, D. 328	Andreas Haefliger, Franz Schubert, Matthias Goerne
-122469	10	Familiarity	Punch Brothers
-122620	10	For kendt	Lex & Klatten
-122988	10	Hang On	Donna Cruz
-123036	10	Have Yourself A Merry Little Christmas	Carpenters
-123348	10	I Can Dream, Can't I?	Carpenters
-123872	10	Just a Love Song	Walter Murphy
-124153	10	Le cinéma	Claude Nougaro
-124454	10	Loveship	CHUNG HA, Paul Kim
-124526	10	Make You Love Me	Jarreau Vandal, Zak Abel
-124772	10	Monk Theme	Jeff Beal
-124782	10	Moon Blue	Stevie Wonder
-124840	10	Mushrooms	Mili
-124891	10	My Way Down	Chris Duarte
-124917	10	Não vale a pena	Maria Rita
-125622	10	Promises, Promises	Dionne Warwick
-126317	10	Snowbound	Donald Fagen
-126390	10	Something Bad Is Happening / More Racquetball	Andrew Rannells, Betsy Wolfe, Christian Borle
-126662	10	Sweet Forgiveness	Barbra Streisand
-126793	10	Tenderness	Paul Simon
-127257	10	To One In Paradise	The Alan Parsons Project
-127327	10	Toutes les mamas	Maurane
-127557	10	Viejo Mundo	Fito Paez
-127927	10	With The Love In My Heart	Jacob Collier, Jules Buckley, Metropole Orkest
-128848	10	Black Coffee	Ella Fitzgerald
-129019	10	Buddy Song	James Monroe Iglehart, Zachary Levi
-129391	10	Con Alma	Dizzy Gillespie
-130104	10	Ev'ry Night About This Time	The Ink Spots
-130337	10	For Once In My Life	Noah Cyrus
-130614	10	Goodbye (She Quietly Says)	Frank Sinatra
-130841	10	Here I Am	Dirty Rotten Scoundrels Original Broadway Cast
-131182	10	I Love Betsy - Honeymoon In Vegas Broadway Cast Recording	Honeymoon In Vegas Ensemble, Rob McClure
-131204	10	I'm Glad There Is You	Jamie Cullum
-131366	10	Il giovanotto matto	Lelio Luttazzi
-131400	10	In My Arms	Johnnyswim
-131632	10	Jul i Valhal	Martin Brygmann, Sarah West
-132421	10	Maybe You'll Be There	Frank Sinatra
-132474	10	Mentir	Maurane
-132604	10	Money	Bill Wurtz
-132933	10	Non Dimenticar	Nat King Cole
-133095	10	On The Boulevard	The Manhattan Transfer
-134032	10	Shaker Song	The Manhattan Transfer
-134409	10	Star Eyes - Incomplete & False Start	Charlie Parker Quartet
-134765	10	That's All Right	Rod Stewart
-134978	10	The Real Thing	Kenny Loggins
-136010	10	You'll Never Get to Heaven (If You Break My Heart)	Dionne Warwick
-136062	10	Your Daddy's Son	Audra McDonald, Original Broadway Cast of Ragtime: The Musical
-136244	10	Act of Faythe	Dream Theater
-136474	10	Angel Eyes	Sting
-136944	10	Body And Soul	Ella Fitzgerald
-137020	10	Brasil	Diante do Trono
-137203	10	Candy	Jo Stafford, Johnny Mercer
-137326	10	Christmas Waltz	Carpenters
-137976	10	Du finns inom mig	Tommy Nilsson
-138317	10	Final Eyes	Yes
-138593	10	Girls On The Beach	The Beach Boys
-138625	10	GO	MIA GLADSTONE
-139996	10	La valse des Lilas	Michel Legrand
-140863	10	Mulholland	James Blake
-141391	10	Our Love	Al Jarreau
-142233	10	Sex appeal	Eugeniusz Bodo
-142297	10	Show Me Your Face	Fred Hammond
-142504	10	Something in the Moon	Geno Samuel
-142806	10	Tak Bisa	Nino, Rahmania Astrini
-143419	10	Todo o Sentimento	Chico Buarque
-143941	10	West of Hollywood	Steely Dan
-144145	10	With Love (Remember)	Gary Moore
-144197	10	Wrap Your Troubles In Dreams (And Dream Your Troubles Away)	Frank Sinatra
-144270	10	You Can Have Me Anytime	Boz Scaggs
-144354	10	Zazz	Angie Schworer, Caitlin Kinnunen
-144653	10	All My Stars Aligned	St. Vincent
-144968	10	Bądź moim natchnieniem	Andrzej Zaucha
-144976	10	Baka Mitai	Lofi Lia
-146382	10	Ele Reina	Daniel Lüdtke
-146885	10	Girl Blue	Stevie Wonder
-147139	10	Harum	Bilal Indrajaya, Binar
-147573	10	I'll Always Stay in Love This Way	Baron Barber, Boy Katindig
-147814	10	Il faut tourner la page	Claude Nougaro
-148727	10	Love Songs	James Taylor
-148743	10	Lover Undercover	Melody Gardot
-149126	10	Moonglow	Carly Simon
-149272	10	Negative Girl	Steely Dan
-149631	10	Only You	Chicago
-149732	10	Painted From Memory	Burt Bacharach, Elvis Costello
-151267	10	Terik Lampu Kota	Senandung
-151431	10	The Lady's Improving	Beth Leavel
-151486	10	The Night The Pugilist Learned How To Dance	Sting
-151695	10	Through The Years	Rascal Flatts
-151807	10	Tous les bateaux, tous les oiseaux	Michel Polnareff
-151810	10	Tout pour un seul homme	Maurane
-152223	10	West Covina	Rachel Bloom
-152296	10	When The Lights Go On Again	Vera Lynn
-152327	10	Where's the Orchestra	Billy Joel
-152756	10	A New Life	Linda Eder
-152758	10	A Noiva Da Cidade	Chico Buarque
-153105	10	As Death Embraces	Haken
-153248	10	Barefoot In Baltimore	Strawberry Alarm Clock
-153643	10	C'est magnifique	Benjamin Biolay
-153709	10	Candy	The Manhattan Transfer
-154417	10	Don't Worry 'Bout Me	Frank Sinatra
-154965	10	Four Brothers	The Manhattan Transfer
-155089	10	Gimme What You Got	Al Jarreau
-155613	10	How Deep Is The Ocean?	Julie London
-156940	10	Lunch with Gina	Steely Dan
-156959	10	Mad Man Moon	Genesis
-157290	10	More Than Friends	Bob James, David Sanborn
-157687	10	Oh! Look At Me Now	Frank Sinatra
-157824	10	ORA E QUI	Yuman
-158372	10	Retiros espirituais	Gilberto Gil
-158436	10	Rodriguez For A Night	David Crosby
-159390	10	Tell Her (You Love Her Each Day)	Frank Sinatra
-159392	10	Tell Me	Ariel Rivera, Regine Velasquez
-159655	10	The Phantom Of The Opera Symphonic Suite	Andrew Lloyd Webber, Simon Lee, The Andrew Lloyd Webber Orchestra
-159979	10	True Love	Patti Austin
-160256	10	Walk Out to Winter	Aztec Camera
-160675	10	You and the Night and the Music	Frank Sinatra
-160891	10	A Coral Room	Kate Bush
-161101	10	All The World Loves Lovers	Prefab Sprout
-161734	10	Brite Nightgown	Donald Fagen
-163018	10	Fly Into This Night	Gino Vannelli
-163327	10	Good Stuff	Donald Fagen
-163672	10	Holy Spirit Fill This Room	Martha Munizzi
-164560	10	La Costa	Natalie Cole
-165006	10	Love Me Now	Gino Vannelli
-165490	10	My Saving Grace	Mariah Carey
-165640	10	Nightwalker	Gino Vannelli
-165852	10	Olvidado (Otro Momento)	Father John Misty
-166184	10	Poor Shirley	Christopher Cross
-166534	10	Roda	Gilberto Gil
-167042	10	Someone Like Me	Ylvis
-167047	10	Someone to Watch Over Me	Linda Ronstadt
-167198	10	Stereo Love	Geno Samuel
-167386	10	Take Good Care of Me	Jonathan Butler
-167673	10	The Knife	Genesis
-168416	10	Walk In Love	The Manhattan Transfer
-168932	10	You Took Advantage Of Me	Ella Fitzgerald
-168969	10	Your Sweet Love	Al Jarreau
-169721	10	Below Us, All the City Lights	Tower Of Power
-169802	10	Bist du bei mir, BWV 508 (Arie)	Johann Sebastian Bach, Julia Schröder, Núria Rial
-169857	10	Blood on the Rooftops	Genesis
-170624	10	Desafinado	Ella Fitzgerald
-170970	10	Either Way.	Phony Ppl
-171378	10	For Always	Tyrese
-171427	10	Fragile	Eryn Allen Kane
-171607	10	Give Me a Little More Time	Drake Bell
-171646	10	God Bless The Child	James Taylor
-172340	10	I Keep Callin'	Al Jarreau
-172797	10	Jesus The Same	Israel & New Breed
-173026	10	L'ultima Notte	Josh Groban
-173119	10	Last Christmas	Kelly Clarkson
-173226	10	Let it Happen	Louis Cole
-173723	10	Mean Ol’ Moon	Norah Jones
-174154	10	Nice Work If You Can Get It	Ella Fitzgerald
-174624	10	Passing By	The Beach Boys
-175014	10	Rendez-vous sous la pluie	Jean Sablon
-175235	10	Saturday	Carpenters
-175485	10	Simone	Boz Scaggs
-175701	10	Song About the Moon	Paul Simon
-176233	10	The Christmas Song	She & Him
-176301	10	The Great Pagoda of Funn	Donald Fagen
-176385	10	The Night We Called It A Day	Frank Sinatra
-176960	10	Upside Down	Tori Amos
-177441	10	With Each Beat Of My Heart	Stevie Wonder
-177446	10	Wives And Lovers	Count Basie, Frank Sinatra
-177751	10	A Cottage For Sale	Frank Sinatra
-177842	10	Absent Elements	Finger Eleven
-177966	10	All Or Nothing At All	Diana Krall
-178144	10	Anos Doze	Luca Argel
-178651	10	Brand New Day	10cc
-179041	10	Close To Me	Caro Emerald
-179177	10	Covered	Israel & New Breed
-179671	10	Dull Aches	MALIA
-180247	10	From This Moment On	Frank Sinatra
-180276	10	Gantimpala Ko	Musikatha
-180310	10	Get Me What I Need	13 Original Broadway Cast, Aaron Simon Gross
-180654	10	He's A Mighty God Reprise	Joshua's Troop
-180897	10	How Can I	Martin Nievera
-181275	10	If I Had You	Frank Sinatra
-181417	10	INS-REPLAY, Vol. 1: Stop My Heart	Daryl Ong
-181457	10	Isn't It Romantic?	Ella Fitzgerald
-181462	10	It All Depends On You	Frank Sinatra
-181593	10	Joana Francesa	Chico Buarque
-182118	10	Little Girl Blue	Frank Sinatra
-182142	10	Livin' the Dream	Fred Tatasciore
-182993	10	No One	Maja Keuc
-183483	10	Pescatore	Pierangelo Bertoli
-183633	10	Prayer	Douglas Sills
-184115	10	Save Me	Al Jarreau
-184208	10	Sem Avisar	Roberta Sá
-184227	10	Serce to jest muzyk	Ewa Bem
-184553	10	Sometime, Somewhere	Basil Valdez
-184817	10	Sunday	Frank Sinatra
-185024	10	Tender Blue	Everything But The Girl
-185819	10	Until I Meet You (Corner Pocket)	The Manhattan Transfer
-186437	10	Yesterday	Shanice
-186979	10	Alonzo	Al Jarreau
-187433	10	Better with a Man	Bryce Pinkham, Jefferson Mays
-187785	10	Can't Imagine Love Without You	Stevie Wonder
-188402	10	Did You Know?	Mister Rogers
-188864	10	Even Now	Bobby Caldwell
-189097	10	Flor De Lis	Gretchen Parlato
-189243	10	Gaia	Valensia
-190468	10	It's Only Time	Drake Bell
-191043	10	Light As the Breeze	Billy Joel
-191280	10	Loving You	Barbra Streisand, Patrick Wilson
-191708	10	My Grown-Up Christmas List	David Foster, Katharine McPhee
-191783	10	Nearsighted	Rupert Holmes
-191855	10	Nic dwa razy się nie zdarza	Łucja Prus
-192586	10	Pure Imagination	Barbra Streisand, Seth MacFarlane
-193160	10	She's a Carioca	Antônio Carlos Jobim
-193613	10	Stranded In Time	The United States Of America
-194502	10	Too Close For Comfort	Frank Sinatra
-195057	10	What Shall We Do	Moonchild
-195100	10	When October Goes	Barry Manilow
-195731	10	Agent Orange	Tori Amos
-196030	10	April In Paris	Frank Sinatra
-196080	10	Ask Anyone Who Knows	The Ink Spots
-196146	10	Baby, Won't You Please Come Home	Frank Sinatra
-196707	10	Can't Say I Love You	Nina
-196813	10	Ces petites choses [These Foolish Things]	Jean Sablon
-196936	10	Close To You	Lovelyz
-197466	10	Don't Panic	Molotov Jukebox
-198776	10	(How Little It Matters) How Little We Know	Frank Sinatra
-198911	10	I Guess I'll Have To Change My Plan	Frank Sinatra
-198961	10	I'll Find A Way	Blu Cantrell
-199004	10	I'm In The Midst	Fred Hammond
-199398	10	Jack Miraculous	Gino Vannelli
-200163	10	love in a song	bo en
-200961	10	Notturno	Mia Martini
-200997	10	O Que Será (À Flor da Pele)	Chico Buarque
-201092	10	One	Esperanza Spalding
-201100	10	One Day You Will	Deborah Cox
-201283	10	Passionate Raindrops	Stevie Wonder
-201391	10	Piu' che posso	Gigi Finizio
-201493	10	Primavera	Vira Talisa
-203351	10	Tomorrow	Frankie Carle and His Orchestra
-203353	10	Tomorrow We'll See	Sting
-203385	10	Tornando A Casa	Fabio Concato
-204249	10	You and I	Petula Clark
-204850	10	Another Song	Carpenters
-205321	10	Boogie Back to Texas	Asleep At The Wheel
-205587	10	Catch On Fire	Carlton Pearson
-205865	10	Contigo en la distancia	César Portillo de la Luz, Juan Diego Flórez, Pablo Rojas
-205959	10	Cry You Out Of My Heart	Ella Fitzgerald, The Delta Rhythm Boys
-206371	10	Drama	Rodrigo Amarante
-207196	10	Great Are You Lord	Daniel Kolenda, Eddie James
-207354	10	He Touched Me	Barbra Streisand
-207734	10	I Enjoy You	Louis York
-207951	10	Idol	Elton John
-208125	10	Isn't It Time	Boz Scaggs
-208306	10	Just a Friend	Bonnie Bianco
-209323	10	Minha Namorada	Maria Creuza, Toquinho, Vinícius de Moraes
-209977	10	One Night With You	Gino Vannelli
-210231	10	Pink Stallion	Mother Falcon
-210244	10	Planet D'Rhonda	Donald Fagen
-210408	10	Put The Weight On My Shoulders	Gino Vannelli
-210419	10	Quarantined With You	Lawrence
-210533	10	Regina	Davide Shorty
-211000	10	Shelter In The Rain	Stevie Wonder
-211279	10	Son Of A New York Gun	Gino Vannelli
-211554	10	Sunshine In Their Eyes	Stevie Wonder
-211881	10	The Hands of Time	Frankenstein World Premiere Cast
-212540	10	Until The Real Thing Comes Along	Frank Sinatra, Quincy Jones
-212907	10	Where Am I Going	Gino Vannelli
-212908	10	Where Are You	Julie London
-213200	10	You're The Top	Cole Porter, The Nighthawks, Vince Giordano
-213725	10	Any Moment Now	Barbra Streisand, Hugh Jackman
-213964	10	Because Of Love	Menudo
-213999	10	Being Good Isn't Good Enough	Barbra Streisand
-216009	10	Guess I'll Hang My Tears out to Dry	Linda Ronstadt
-216648	10	I'm Looking out the Window	Cliff Richard & The Shadows
-216828	10	If Only You Were Mine	Barbra Streisand
-216865	10	Il tempo tra di noi	Eros Ramazzotti
-217294	10	Kochanie, ja nie wiem	Andrzej Piaseczny, Anna Jurksztowicz
-217326	10	La chansonnette	Yves Montand
-217916	10	Make Sure You're Sure	Stevie Wonder
-219212	10	Real Man	Todd Rundgren
-219362	10	Room at the Top	Pages
-219954	10	Something Special	Earth, Wind & Fire
-219959	10	Sometimes A Prayer Will Do	Secret Garden, Tracey Campbell
-219963	10	Somewhere In Hollywood	10cc
-220721	10	The Second Time Around	Frank Sinatra
-220822	10	There's No Time	Gino Vannelli
-221161	10	Two People	Pages
-221510	10	What Can I Say	Chicago
-221576	10	When Joanna Loved Me	Tony Bennett
-222285	10	All the Days of my Life	Drake Bell
-222528	10	At the End of the Day	Gilbert O'Sullivan
-222639	10	Batida Diferente	Leny Andrade
-222965	10	Buon Natale A Tutto Il Mondo	Andrea Bocelli, Matteo Bocelli, Virginia Bocelli
-223280	10	Come	Jenny Berggren
-223354	10	Contracorriente	Marcos Vidal
-224301	10	Folks Who Live On The Hill	Christian McBride, Diana Krall
-224831	10	Heat Wave	Ella Fitzgerald, Paul Weston And His Orchestra
-224964	10	Hold Me, Bat Boy	Daria Hardeman, Doug Storm, Jim Price
-225330	10	I've Been Thinking	Lily Williams
-225339	10	I've Got My Love to Keep Me Warm	Steve Tyrell
-225566	10	Io Lui E La Cana Femmina	Claudio Baglioni
-228194	10	Se Voce Me Ama	Melody Gardot
-228249	10	Serenade In Blue	Frank Sinatra
-228446	10	Skylark	The Fleetwoods
-228834	10	Summer Me, Winter Me	Barbra Streisand
-230370	10	Wonderin' Ways	The Lemon Twigs
-231864	10	Christmas Day	Jennifer Nettles, Michael W. Smith
-232958	10	Fitter Stoke Has A Bath	Hatfield & The North
-235326	10	Mil Perdões	Chico Buarque
-235377	10	Mon arbre	Gilbert Bécaud
-235529	10	My Heart Stood Still	Frank Sinatra
-235690	10	Nighttime	Geno Samuel
-235926	10	Once Before I Go	Carole Bayer Sager, Hugh Jackman, Patrick Vaccariello
-236033	10	Overnite	Scritti Politti
-236120	10	Peace	Michael McDonald, Michael W. Smith
-237617	10	thank u, next	Adam Neely
-237718	10	The Dragon Song	Darren Criss
-238469	10	Vienne	William Sheller
-239023	10	You Make Me Wanna Sing	Cecily Strong, Keegan-Michael Key
-239103	10	Żyj kolorowo	Ewa Bem
-239256	10	A Woman of the World	The Divine Comedy
-239430	10	Almost Like Being In Love	The Original Broadway Cast Of Brigadoon
-239852	10	Beginner's Luck	Elvis Presley
-241930	10	He's Somehow Been - A Part of Me	Roselle Nava
-242688	10	Interrupted	Lambchop
-242847	10	Jeux d'enfants	M83
-243494	10	Love Is A Night	Gino Vannelli
-243877	10	Miten ja miksi	Samuli Edelmann
-244072	10	Neat Little Domestic Life	of Montreal
-245246	10	Semplice sai	Jenny B
-245613	10	Soudain	Étienne Daho
-245973	10	Telefon	Jan Eggum
-246112	10	The Curse Of An Aching Heart	Frank Sinatra
-246413	10	There's No Easy Way	Paolo Santos
-246507	10	Till My Heartaches End	Passage
-246644	10	Traveling Boy	Paul Williams
-246839	10	Valentine's Day	James Taylor
-247339	10	Wishing You a Good Life	Mayu Wakisaka, Palmy Chiller
-247922	10	Alone We Walk	Fates Warning
-248043	10	Aos Nossos Filhos / Cartomante	Ivan Lins
-248729	10	Chemicals	Early Eyes
-251078	10	Io sono qui	Claudio Baglioni, Gianni Morandi
-251194	10	Jesus Takes My Burdens Away	Carroll Roberson
-251280	10	Just One Of Those Things	Jamie Cullum
-251475	10	La saison des pluies	Serge Gainsbourg
-252132	10	Mighty God	Smokie Norful
-253067	10	Portrait of My Love	Matt Monro
-253185	10	Questa canzone	Mina
-254714	10	There's A Winner In You	Patti LaBelle
-254903	10	Tormenta	Rodrigo Rojas
-254956	10	True Colors	Groove For Thought
-255123	10	Valsa redonda	Marcelo Camelo, Miguel Araújo
-255651	10	Worth It	Zoetic
-256168	10	Amazing Love	Fred Hammond
-256281	10	Anytime, Anywhere	Frank Sinatra
-256637	10	Blame It On My Youth	Frank Sinatra
-256871	10	Can I Forgive Him	Paul Simon
-257084	10	Codo Con Codo	Jorge Drexler
-257481	10	Did Something Change?	Charlie Burg
-257561	10	Don't Be That Way	Frank Sinatra
-257994	10	Father And Son	Gino Vannelli
-259248	10	In The Final Hours	Richard Harris
-260140	10	Luna Tucumana	Atahualpa Yupanqui
-260841	10	O Meu Amor	Chico Buarque
-260912	10	Old Flames Can't Hold a Candle to You	Merle Haggard
-262140	10	Songs of Travel: Whither must I wander?	Iain Burnside, Ralph Vaughan Williams, Roderick Williams
-262447	10	Take Me to the World	Antonio Banderas, Barbra Streisand
-262460	10	Tal para Cual	Dany & Dary
-263508	10	We'll Be Together Again	The Four Freshmen
-263658	10	Where Or When	Frank Sinatra, Ken Lane Singers
-263848	10	Yes Indeed!	Frank Sinatra
-264271	10	Alone Together	Ella Fitzgerald
-264425	10	Arthur	Michel Jonasz
-265362	10	Dalle mie parti	Negramaro
-265589	10	Don't Cry Joe	Frank Sinatra
-265643	10	Doubleback Alley	The Rutles
-266025	10	Fauré: 2 Mélodies, Op. 4: No. 2, Lydia	Gabriel Fauré, Roger Vignoles, Véronique Gens
-266434	10	Gracias A Pesar De Todo	Eladia Blázquez
-266856	10	How Long Has This Been Going On	Ray Charles
-267066	10	I’m in love	Sam Kim
-267225	10	If I'm Dreamin' (Don't Wake Me)	Lee Ritenour
-267902	10	Les objets perdus	Michel Jonasz
-268624	10	My Girl	Eric Carmen
-268729	10	Never Should Have Let You Go	Jordan Hill
-268803	10	No More Pain	Point Of Grace
-269469	10	Races Are Run	Buckingham Nicks
-270662	10	The End Of A Love Affair	Julie London
-271359	10	Wacky Dust	The Manhattan Transfer
-271568	10	When October Goes	Nancy Wilson
-271787	10	Yesh Bi Od Co'ach (There's Still Strength in Me)	Idan Raichel
-271934	10	Z Wielkiej Nieśmiałości Mej	Bogusław Mec
-273420	10	Dear Ruby	Carmen McRae
-273818	10	En bedårande sommarvals	Monica Zetterlund
-275229	10	It's Over Now	The Beach Boys
-276846	10	Paging Audrey	Walter Becker
-277548	10	Senza parole	Gigi Finizio
-279202	10	We Still Got Us	David Choi, Pomplamoose
-279617	10	You've Changed	Ella Fitzgerald
-281843	10	Ghosts	Randy Newman
-282384	10	How High The Moon	Mel Tormé
-282516	10	I'll Be Back	The Who
-282784	10	In Your Eyes	Yurie Kokubu
-284788	10	Quiet Please, There's A Lady On Stage	Carole Bayer Sager, Hugh Jackman, Isabel Keating
-285809	10	Talk It over in the Morning	Roger Nichols, the Small Circle of Friends
-285866	10	Tennessee Waltz	Masterpiece
-286012	10	The Golden Boy	Freddie Mercury, Montserrat Caballé
-286151	10	The Sound Of Your Name	Carole King, Charles Aznavour
-286543	10	Two For The Road	Vic Damone
-286558	10	Ugly Man	Gino Vannelli
-286617	10	Up Jumped Spring	Abbey Lincoln
-287563	10	All This Love	Young Gun Silver Fox
-289379	10	Full Moon And Empty Arms	Frank Sinatra
-290840	10	Le coq et la pendule	Claude Nougaro
-291010	10	Little Viola Hidden in the Orchestra	of Montreal
-291839	10	Ofrenda	Los Tres Ases
-291918	10	One Day (A Prayer)	Barbra Streisand
-292192	10	Please Tell Me So	of Montreal
-292237	10	Prayers of the Righteous	Israel & New Breed
-292932	10	snakkes	Valkyrien Allstars
-293667	10	The Same Old Song And Dance	Frank Sinatra
-293788	10	This Could Be The Start Of Something Big	Eydie Gormé, Steve Lawrence
-295640	10	Cadeira Vazia	Elza Soares
-295949	10	Cosa sai di me?	Avion Travel
-296352	10	Dreamsville	Sarah Vaughan
-296920	10	Gli ultimi	Renato Zero
-297031	10	Great Lake Canoe	Gino Vannelli
-298725	10	Midnight Angel	Pages
-299093	10	Not a Day Goes By	Barbra Streisand
-299430	10	People Will Die	Murder Death Kill
-299834	10	Ruins	James Morrison
-299895	10	Sandman's Coming	Randy Newman
-300968	10	There's Nothing I Wouldn't Do	Lea Salonga
-301892	10	Your Latter Will Be Greater	Israel & New Breed
-302406	10	Baby, It's Cold Outside	Barry Manilow, K.T. Oslin
-303176	10	Dalawang Letra	Davey Langit
-303902	10	Frosty the Snowman	Ray Conniff
-306211	10	Oh God	Jamie Cullum
-306461	10	Personality	Axel Stordahl And His Orchestra, Frank Sinatra
-307208	10	Someday	Alcazar
-307294	10	Spring In Manhattan	Tony Bennett
-307971	10	Three Views Of A Secret	Jaco Pastorius
-308181	10	Un endroit pour vivre	William Sheller
-308577	10	Who Can I Turn To (When Nobody Needs Me)	Barbra Streisand
-308710	10	Y the Quale and Vaguely Bird Noisily Enjoying Their Forbidden Tryst/I'd Be a Yellow Feathered Loon	of Montreal
-309233	10	Att angöra en brygga	Monica Zetterlund
-309466	10	Blizzard Of Lies - Vocal	Dave Frishberg
-310945	10	Highly Exalted	Integrity's Hosanna! Music, Lakewood Church
-310974	10	Hollywood Holiday	Gino Vannelli
-311064	10	I Bow Down	Hans Christian Jochimsen, Opstand Gospel Choir
-311088	10	I Didn't Know What Time It Was	Barbra Streisand
-311234	10	I Wanna Stay With You	Gallagher And Lyle
-311274	10	If I Didn't Believe In You - Piano Accompaniment	Jason Robert Brown
-311315	10	Île de Ré	Claude Nougaro
-312131	10	Manila Hotel	Bernard Lavilliers
-312525	10	No More Night	The Hope Heralds, Walt Harrah
-313364	10	September Song	Kurt Weill, Manderson, Walter Huston
-313567	10	So in Love	Caetano Veloso
-313935	10	That Old Black Magic	Jerry Lewis, Stella Stevens
-314441	10	Turuturu	Francesco Boccia, Giada Caliendo
-314492	10	Une prière	Michel Jonasz
-315362	10	Among My Souvenirs	Frank Sinatra
-317012	10	Hard Times (No One Knows Better Than I)	Ray Charles
-317437	10	I Will Sing	Lakewood Live
-317714	10	Just One Smile	Sheena Easton
-317832	10	La chanson des musiciens	Michel Jonasz
-319043	10	Poussy	Michel Jonasz
-319055	10	Predictably Sulking Sara	of Montreal
-319101	10	Put A Little Lovin' In Your Heart	Incognito, Tony Momrelle
-319470	10	Shiny Stockings	Sarah Vaughan
-319743	10	Stompin' at the Savoy	Nina Simone
-319840	10	Taivas tietää	Jari Sillanpää
-319942	10	The Best Thing For You	Nat King Cole
-320401	10	Una cicatrice ed un fior	Joe Barbieri
-320491	10	Vie violence	Claude Nougaro
-320604	10	We Offer Praises	Integrity's Hosanna! Music, Ron Kenoly
-320747	10	Why Don't You Do Right	Benny Goodman, Joe McCoy, Peggy Lee
-320790	10	With a Touch	Dionne Warwick
-321376	10	Aula de Matemática	Antônio Carlos Jobim
-322652	10	Est-ce la paix qui passe dans l'espace	Michel Jonasz
-323682	10	I'm Walking Through Heaven With You	Peggy Lee
-323992	10	Je pense à toi	Michel Delpech
-324165	10	Kiss Lonely Good-Bye	Stevie Wonder
-325014	10	National Amnesia	New York Voices
-326054	10	Should've Never Let You Go	Dara Sedaka, Neil Sedaka
-326398	10	Studio Musician	Barry Manilow
-326508	10	Taj Mahal	Michel Jonasz
-326530	10	Taking My Life in Your Hands	Elvis Costello And The Brodsky Quartet
-327257	10	Up Above the Daily Hum	The Flaming Lips
-327517	10	When Sunny Gets Blue	Barney Kessel, Joe Comfort, Sarah Vaughan
-327601	10	Wiązanka: Żyj kolorowo; Sprzedaj mnie wiatrowi; Wyszłam za mąż, zaraz wracam; Kolega maj; Miłość jest jak niedziela	Ewa Bem
-327827	10	You've Won My Affection	Israel & New Breed
-327990	10	A Primeira Vez	João Gilberto
-328615	10	Bluesette	Blossom Dearie
-329114	10	Cristo, Meu Mestre	Vencedores por Cristo
-329182	10	Danser	Maurane
-329233	10	Dea Speranza	Gino Vannelli
-329335	10	Die Dreigroschenoper: Die Ballade von der sexuellen Hörigkeit	Ensemble Modern, H.K. Gruber, Kurt Weill
-330143	10	God Forever	Mairo Ese
-330392	10	Heiskasen kanssa kun heiluttiin	Juha Vainio
-330946	10	Imagination	Maurane
-331066	10	It's Over	Gino Vannelli
-331208	10	Just In Case You're Ever Down Again	Jett Rebel
-331307	10	Knight of the Road	Gino Vannelli
-331486	10	Leaving Makes The Rain Come Down	Alex Orbison, Chuck Turner, Roy Orbison
-332527	10	On the Edge of New Horizons	Kaipa
-333735	10	Spark	Zoetic
-333759	10	Stairway To Love	D.C., George Benson, Paul Brown
-333797	10	Step by Step	Deep Purple
-334571	10	Tombent les feuilles	Michel Jonasz
-334916	10	Walk Between Raindrops	Mel Tormé
-334952	10	Water Static (Blinding Phoenix)	The Breathing Effect
-335117	10	When Sunny Gets Blue	George Shearing, Mel Tormé
-336781	10	Cry Me a River	Caetano Veloso
-336902	10	De Vogels	Jules de Corte
-336946	10	Der alte Herr	Heinz Rudolf Kunze
-337765	10	Give Love On Christmas Day	Yolanda Adams
-337958	10	Hallelujah Oh Lord We Praise Your Name	Keith Armstead
-338586	10	I Won't Break	Carole Bayer Sager
-338696	10	Imposter	Zoetic
-340383	10	One Two Hello	Ishifuro
-340779	10	Quiero Saber	Emilio Navaira
-341127	10	Second Chance At Love	Mary McGregor, Randy Goodrum
-341627	10	Stolzer Falke	EAV (Erste Allgemeine Verunsicherung)
-341971	10	The End of the Summer	Frank Black
-342120	10	The Right Time	Zoetic
-342446	10	Truth I Need	Zoetic
-343337	10	A Foggy Day	Fred Astaire
-343373	10	A Night Of Love	Regina Belle
-344510	10	City Lights of Tokyo	Geno Samuel
-344876	10	Deux "Ils" Deux "Elles"	Lara Fabian
-345797	10	Goosebumps Galore	Jett Rebel
-347181	10	Le premier reproche	Michel Jonasz
-347938	10	My Funny Valentine	Lera Lynn
-347959	10	My Love Is Like A Red Red Rose	Pat Boone
-350049	10	The Last Days Of Summer	Gino Vannelli
-352908	10	Don't Give Me The Runaround	T-Bone Walker
-353222	10	Eu Te Amo	Antônio Carlos Jobim, Chico Buarque, Roberto Taufic
-354645	10	J'Suis Bien	Michel Fugain
-354762	10	Just In Time	Sarah Vaughan
-355748	10	My Miracle	Jonalyn Viray
-355833	10	Never Never Land	Jule Styne
-356702	10	Rosecrans Boulevard	Johnny Rivers
-357954	10	The Way She Makes Me Feel	A. Bergman, JoAnn Kane, Johnny Mathis
-359806	10	Beware The Seams	Foxtails Brigade
-360733	10	Do You Have to Go Away	Rachel Alejandro
-361096	10	Even Though	InCrest
-362304	10	I've Got a Song for You	Shirley Bassey
-362378	10	If I Can't Have You	LaBelle
-362867	10	La chanson du compositeur	Michel Jonasz
-362923	10	La vie la vie	Michel Delpech
-365337	10	Śpiewam pod gołym niebem	Irena Jarocka
-365575	10	Take the Hand	Nazz
-367522	10	And You Will Call Her Mother	Jamie Rivera
-367672	10	At Long Last Love	Lena Horne
-368076	10	Bossa Nova Do Poduszki	Alibabki, Maryla Rodowicz
-368363	10	Chat with Sivan	Foxtails Brigade
-370137	10	Hó-Bá-Lá-Lá	João Gilberto
-370223	10	How Am I Supposed to Breathe	Greg Sczebel
-370445	10	I'm Sorry	Sarah Geronimo
-372138	10	New Hits Medley (Memories, Traces of Love, Hurt So Bad, Put Your Head On My Shoulder, Shangri-La)	The Lettermen
-373433	10	Silent Night	Phil Driscoll
-373905	10	Table for One	Geno Samuel
-374377	10	The Turn Of A Friendly Card (Part One) - Part 1	The Alan Parsons Project
-374379	10	The Turtle	Geno Samuel
+1862	10	Nothing's Gonna Change My Love for You	George Benson
+2743	10	Abbey	Mitski
+3152	10	There She Goes	Sixpence None The Richer
+3997	10	Copacabana (At the Copa)	Barry Manilow
+4010	10	Dark Side Of The Moon	suisside
+4870	10	Oceano	Djavan
+5283	10	Fantasy	Earth, Wind & Fire
+5417	10	La Barca	Luis Miguel
+5473	10	Meant to Be Yours	Barrett Wilbert Weed, Michelle Duffy, Ryan McCartan
+5632	10	Seven Days in Sunny June	Jamiroquai
+6212	10	It's the Most Wonderful Time of the Year	Andy Williams
+6915	10	El Día Que Me Quieras	Luis Miguel
+6937	10	Every Woman in the World	Air Supply
+6993	10	Hallelujah Salvation and Glory	Kanye West
+7764	10	Didn't We Almost Have It All	Whitney Houston
+7871	10	Ghost Town	The Specials
+8072	10	Lovers	sumika
+8469	10	Wave	Antônio Carlos Jobim
+8472	10	We Both Reached For The Gun	Christine Baranski, Cleve Asbury, Rick Negron
+8525	10	Zero To Hero	Cheryl Freeman, Chorus - Hercules, Disney
+9286	10	Semoga	MALIQ & D'Essentials
+9339	10	Space Cowboy	Jamiroquai
+9927	10	Fabulous	Disney, Ryan, Sharpay Evans
+9930	10	Fame	David Bowie
+10284	10	Minute by Minute	The Doobie Brothers
+11102	10	Cry Baby	OFFICIAL HIGE DANDISM
+11256	10	Freeze Your Brain	Barrett Wilbert Weed, Ryan McCartan
+11497	10	Life Of The Party	Shawn Mendes
+12120	10	You Are Everything	The Stylistics
+12178	10	All at Once	Whitney Houston
+12246	10	Be Our Guest	Angela Lansbury, Chorus - Beauty And the Beast, Disney
+12307	10	C'est si bon	Louis Armstrong
+12414	10	Deacon Blues	Steely Dan
+12513	10	Everything	MISIA
+12843	10	Losing My Life	Falling In Reverse
+12909	10	Mess Around	Ray Charles
+13540	10	A Whole New World (Aladdin's Theme)	Peabo Bryson, Regina Belle
+14417	10	Mixed Nuts	OFFICIAL HIGE DANDISM
+14473	10	Nice 'n' Easy	Frank Sinatra
+14514	10	O Que Será (A Flor Da Terra)	Chico Buarque, Milton Nascimento
+14593	10	Piano In The Dark	Brenda Russell
+14724	10	September Morn	Neil Diamond
+15111	10	Zanzibar	Billy Joel
+15504	10	Doughnut	TWICE
+15621	10	Flight of the Crows	Jhariah
+15682	10	Give Me a Chance	Ric Segreto
+16169	10	My Foolish Heart	Bill Evans Trio
+16661	10	The Best of Me	David Foster
+16897	10	You Are Everything	Diana Ross, Marvin Gaye
+17112	10	Behind The Moon Shadow	Lamp
+17158	10	Brasil pandeiro	Novos Baianos
+17447	10	Every Now and Then	Earth, Wind & Fire
+17485	10	Fight for Me	Barrett Wilbert Weed
+17790	10	Journey to the Past	Christy Altomare
+18022	10	Mornin'	Al Jarreau
+18142	10	One Hundred Ways	James Ingram, Quincy Jones
+18369	10	See What the Lord Has Done	Nathaniel Bassey
+18918	10	After All	Al Jarreau
+19155	10	Cara valente	Maria Rita
+19738	10	I'm Glad There Is You	Julie London
+19783	10	In A Sentimental Mood	Ella Fitzgerald
+19913	10	Lady Love Me (One More Time)	George Benson
+19952	10	Let's Wait Awhile	Janet Jackson
+20011	10	Love Was Really Gone	Makoto Matsushita
+20197	10	Non dirgli mai	Gigi D'Alessio
+20671	10	The Caves Of Altamira	Steely Dan
+20859	10	What a Difference a Day Makes	Angelina Jordan
+21112	10	Balada Insan Muda	Diskoria
+21122	10	Be Our Guest	Emma Thompson, Ewan McGregor, Gugu Mbatha-Raw
+21233	10	Cable A Tierra	Fito Paez
+21274	10	Chega De Saudade	Antônio Carlos Jobim
+21514	10	Encontros e despedidas	Maria Rita
+21522	10	Epic I	Anaïs Mitchell, André De Shields, Hadestown Original Broadway Company
+21809	10	Hoy que no Estás	Alejandro Sanz
+22012	10	Keep The Faith	Michael Jackson
+22124	10	Llega Llego Soledad	Alejandro Sanz
+22530	10	Preciso Me Encontrar	Cartola
+22569	10	Rain In My Heart	Frank Sinatra
+22705	10	Si tu me miras	Alejandro Sanz
+22913	10	The Devil You Know	X Ambassadors
+23592	10	Buenos Aires	NATHY PELUSO
+24170	10	Hot Butter	NATHY PELUSO
+24563	10	Luck Be A Lady	Frank Sinatra
+25459	10	Tin Tin Por Tin Tin	João Gilberto
+25810	10	Ac-Cent-Tchu-Ate the Positive	Aretha Franklin
+25859	10	Alma Mía	Los Macorinos, Natalia Lafourcade
+25935	10	Avrai	Claudio Baglioni
+26155	10	Chances Are	Johnny Mathis, Ray Conniff
+26346	10	Don't Rain On My Parade	Barbra Streisand
+26690	10	hjem fra fabrikken	andreas odbjerg
+26730	10	How Do You Keep The Music Playing	James Ingram, Patti Austin
+26828	10	I Write the Songs	Barry Manilow
+26876	10	Into the Unknown	Jack Jones, Over the Garden Wall, The Blasting Company
+26923	10	JoJo	Boz Scaggs
+27045	10	Le temps qui court	Alain Chamfort
+27427	10	One Note Samba (Samba de Uma Nota So)	Antônio Carlos Jobim, Frank Sinatra
+28398	10	YASASHISA	Fujii Kaze
+28539	10	All Of You	Ella Fitzgerald
+28711	10	Better Days	Dianne Reeves
+29377	10	Giant Steps	John Coltrane
+29471	10	Heartaches	Al Bowlly, Sid Phillips & His Melodians
+29635	10	I Want Your Sex	George Michael
+29744	10	Je voulais te dire que je t'attends	Michel Jonasz
+29933	10	Like Someone In Love	Bruno Major
+29947	10	Living Inside Myself	Gino Vannelli
+30110	10	Misty	Ella Fitzgerald
+30826	10	That Girl	Stevie Wonder
+30960	10	to the beginning	Kalafina
+31472	10	Aquí o	Milton Nascimento
+31557	10	Beatriz	Milton Nascimento
+31573	10	Beijo Partido	Milton Nascimento
+31657	10	Born To Be Blue	Chet Baker
+31725	10	Can U Help Me	USHER
+31742	10	Canto Latino	Milton Nascimento
+31843	10	Come to Your Senses	Alexandra Shipp, Vanessa Hudgens
+31876	10	Corsario	Milton Nascimento
+31892	10	Crenca	Milton Nascimento
+32110	10	Em Nome Do Deus	Milton Nascimento
+32152	10	Everything Happens To Me	Chet Baker
+32419	10	Hellfire	Patrick Page
+32798	10	L'oiseau et l'enfant	Marie Myriam
+32911	10	Looks Like We Made It	Barry Manilow
+32967	10	Mack The Knife	Robbie Williams
+32993	10	Manhattan	Blossom Dearie
+33071	10	Miracle	Whitney Houston
+33081	10	Mistérios	Milton Nascimento
+33099	10	Morro Velho	Milton Nascimento
+33318	10	Outro Lugar	Milton Nascimento
+33369	10	Perdido de Amor [Lost in Love]	Luiz Bonfá
+33420	10	Practical Arrangement	Sting
+33887	10	Tarde	Milton Nascimento
+33957	10	The Girl Who Lost the World	YULLOLA
+34116	10	Tristesse	Milton Nascimento
+34298	10	Where Do You Belong?	Barrett Wilbert Weed, Erika Henningsen, Grey Henson
+34327	10	Why We Sing	Kirk Franklin
+35316	10	fantastic dreamer	Machico
+35811	10	It's Not For Me To Say	Johnny Mathis
+35995	10	Lean On Me	Kirk Franklin & The Family
+36260	10	Misty	Erroll Garner
+36419	10	Oh How We Love You (Prayer)	Preashea Hilliard
+36879	10	Sign	Liana Flores
+37012	10	Street Life	The Crusaders
+37154	10	The Legend of Ashitaka	Nikolai Tal
+37203	10	Theme of One Punch Man (Seigi Shikkou)	RoomTone
+37562	10	You Are	Charlie Wilson
+37675	10	A Rumor in St. Petersburg	Christy Altomare, Derek Klena, John Bolton
+38214	10	Creepy Old Guy	Adam Dannheisser, Alex Brightman, Beetlejuice Original Broadway Cast Recording Ensemble
+38246	10	Dancing Tight	Galaxy, Phil Fearon
+38324	10	Dindi	Antônio Carlos Jobim, Gal Costa
+38465	10	Emergency on Planet Earth	Jamiroquai
+38598	10	First Light	Makoto Matsushita
+38822	10	He's Able	Kirk Franklin
+39197	10	KABANERI OF THE IRON FORTRESS	EGOIST
+39299	10	Lazy Nina	Greg Phillinganes
+40431	10	Stillness in Time	Jamiroquai
+40618	10	The Look of Love	Nina Simone
+40633	10	The Only One	Lionel Richie
+40642	10	The Presence of the Lord Is Here	Byron Cage
+40730	10	Too High	Stevie Wonder
+41207	10	Ah-Choo	Lovelyz
+41249	10	All In Love Is Fair	Stevie Wonder
+41779	10	Cry Me A River	Ella Fitzgerald
+41956	10	Drinking Again	Frank Sinatra
+42726	10	Injustice	CG5
+43440	10	Nos Braços do Pai	Diante do Trono
+43731	10	Razzle Dazzle	Richard Gere
+44021	10	Sleigh Ride	Carpenters
+44156	10	Strani amori	Laura Pausini
+44709	10	When I Saw You	Mariah Carey
+44750	10	Wii Shop Channel Trap	OSRSBeatz
+45076	10	Amor Ate o Fim	Gilberto Gil
+45188	10	Baby Mine	Bette Midler
+45445	10	Cada Tempo Em Seu Lugar	Gilberto Gil
+45555	10	Ciencia E Arte	Gilberto Gil
+45763	10	Deixar Você	Gilberto Gil
+45789	10	Desafinado	Gilberto Gil
+45907	10	Don't Talk (Put Your Head On My Shoulder)	The Beach Boys
+46073	10	Estrela	Gilberto Gil
+46161	10	Flora	Gilberto Gil
+46182	10	For Life	EXO
+46405	10	Have You Met Miss Jones	Nathalie Ambrosi
+46768	10	It's Impossible	Perry Como
+46964	10	Lamento sertanejo	Gilberto Gil
+46969	10	Långsamt farväl	Benjamin Ingrosso
+47108	10	Louvacao	Gilberto Gil
+47159	10	Luiza	Antônio Carlos Jobim, Nova Banda
+47212	10	Mancada	Gilberto Gil
+47217	10	Máquina de Ritmo	Gilberto Gil
+47228	10	Marina	Gilberto Gil
+47290	10	Metafora	Gilberto Gil
+47323	10	Minha Senhora	Gilberto Gil
+47351	10	Moonlight Serenade	Frank Sinatra
+47589	10	Octavarium	Dream Theater
+47878	10	Quatro Coisas	Gilberto Gil
+47914	10	Ramblin' Rose	Nat King Cole
+47932	10	Realce	Gilberto Gil
+47935	10	Rebento	Gilberto Gil
+47988	10	Ring-A-Ding-Ding	Frank Sinatra
+48048	10	Sala Do Som	Gilberto Gil
+48191	10	She Loves Me, She Loves Me Not	TAEMIN
+48304	10	Sobre Todas As Coisas	Gilberto Gil
+48340	10	Somewhere Somehow	Amy Grant, Michael W. Smith
+48391	10	Stan pogody	Anna Jurksztowicz
+48559	10	Tecito Floral	ataquemos
+48657	10	The Old Songs	Barry Manilow
+48809	10	Tres Agujas	Fito Paez
+48838	10	Tukso	Eva Eugenio
+48992	10	Wait	EXO
+49204	10	You Belong to Me	The Doobie Brothers
+49242	10	You Want My Love	Earth, Wind & Fire, Lucky Daye
+49864	10	Can You Imagine That?	Emily Blunt, Joel Dawson, Nathanael Saleh
+49951	10	classic j dies and goes to hell part 1	glass beach
+50127	10	De Conversa Em Conversa	João Gilberto
+50256	10	Don't Text Me When You're Drunk	Stacey Ryan, Zai1k
+50281	10	Dreamwalkin'	Lee Ritenour
+50468	10	Feel	Jacob Collier, Lianne La Havas
+50938	10	I Live For Your Love	Natalie Cole
+51362	10	Let's go see the stars	PARK BO GUM
+51974	10	Olhos Nos Olhos	Chico Buarque
+52062	10	Pakisabi Na Lang	The Company
+52764	10	Sur un prélude de Bach	Maurane
+53644	10	A Musical	'Something Rotten' Ensemble, Brad Oscar, Brian D'Arcy James
+53795	10	Another Life	D'Angelo
+53888	10	Bahaya	Arsy Widianto, Tiara Andini
+54124	10	Call Me (Come Back Home)	Al Green
+54214	10	Childhood	Michael Jackson
+54713	10	Eu Vim da Bahia	Gilberto Gil
+55438	10	It Had To Be You	Billie Holiday
+55525	10	Just for Me	Kirk Franklin
+56715	10	Sal Tlay Ka Siti	Nikki M. James
+56933	10	Smile Again	The Manhattan Transfer
+57284	10	The Great Pumpkin Waltz	Vince Guaraldi
+59959	10	I've Got You Under My Skin	Michael Bublé
+60048	10	Incancellabile	Laura Pausini
+60235	10	Kung Alam Mo Lang	JoAnne Lorenzana
+60279	10	La maison près de la fontaine	Nino Ferrer
+60679	10	Memory of Our Love	Donny Hathaway
+60686	10	Meraviglioso	Domenico Modugno
+60853	10	My Nocturnal Serenade	YOHIO
+61020	10	Nothin' You Can Do About It	Airplay
+61266	10	People	Barbra Streisand
+61267	10	People	Aretha Franklin
+61551	10	Roof Garden	Al Jarreau
+61685	10	Send In The Clowns	Frank Sinatra
+61877	10	Sooner or Later	Madonna
+61949	10	Story Of My Life	John Tartaglia, Shrek Ensemble
+62878	10	(You're) Timeless To Me	Christopher Walken, John Travolta, Motion Picture Cast of Hairspray
+63493	10	Body And Soul	Billie Holiday
+63574	10	Call on Me	Chicago
+63889	10	Datang Untuk Pergi	Mahen
+64211	10	En septembre sous la pluie	Jill Barber
+64518	10	Give Me the Simple Life	Steve Tyrell
+64744	10	Hideaway	Jacob Collier
+64767	10	Hit Me	Dirty Loops
+64841	10	I Am Africa	Benjamin Schrader, Brian Sears, Clark Johnsen
+64949	10	I Never Knew Love	Lovi Poe
+65854	10	Mother Nature (H₂O)	IU, Kang Seungwon
+65872	10	Muntik Na Kitang Minahal	Carol Banawa
+66350	10	Pour les enfants du monde entier	Yves Duteil
+67278	10	The Wall	Kansas
+67299	10	These Foolish Things	Rod Stewart
+67328	10	This World Will Remember Us	Jeremy Jordan, Laura Osnes
+67988	10	A quoi ça sert l'amour ? (avec Théo Sarapo)	Theo Sarapo, Édith Piaf
+68083	10	Alguna Vez Voy A Ser Libre	Fito Paez
+68193	10	Andalucía	El Kanka
+68590	10	Buat Apa Mencoba	Lalahuta
+68636	10	C'est la vie - Paryż z pocztówki	Andrzej Zaucha
+68640	10	Cafe in LA	4rif
+68717	10	Capillary	Human Bloom
+68731	10	Carousel	Michael Jackson
+68878	10	Comentarios	Roberto Carlos
+68916	10	Confesión	El Kanka
+69041	10	Dans ma rue	Zaz
+69129	10	Desafinado	Antônio Carlos Jobim
+69311	10	Dust and Ashes	Josh Groban, Original Broadway Chorus of Natasha, Pierre & the Great Comet of 1812
+69422	10	Elas por Elas	Roberto Carlos
+69577	10	Everything to Win	Derek Klena
+70127	10	Here Comes The Sun	Jacob Collier, dodie
+70718	10	Kisses in the Moonlight	George Benson
+71242	10	Maybe This Time	Disney, Joshua Bassett, Sofia Wylie
+71330	10	Midnight	Lane 8
+71557	10	Neverland Medley: Pure Imagination / Somewhere Out There / Never Never Land	Gene Wilder, Kenny Loggins, Patti Austin
+71823	10	Opening: I Hope I Get It	A Chorus Line Ensemble (2006)
+71860	10	Outra Vez	Roberto Carlos
+71888	10	Pagafantas	El Kanka
+71968	10	People Gotta Move	Gino Vannelli
+72037	10	Plaza Avenue	Ardhito Pramono
+72089	10	Pra Você	Roberto Carlos
+72098	10	Precious	Esperanza Spalding
+72532	10	Send One Your Love	Stevie Wonder
+73325	10	These Foolish Things (Remind Me Of You)	Billie Holiday
+73397	10	Title Theme	Arcade Player
+73887	10	Why I Came to California	Leon Ware
+74163	10	A Historia de Lily Braun	Chico Buarque
+74173	10	A Mais Bonita	Chico Buarque
+74181	10	A Moça Do Sonho	Chico Buarque
+74183	10	A Mulher de Cada Porto	Chico Buarque
+74195	10	A Rosa	Chico Buarque
+74357	10	Amando sobre Os jornais	Chico Buarque
+74376	10	Amor Barato	Chico Buarque
+74408	10	Angelica	Chico Buarque
+74432	10	Años dourados	Chico Buarque
+74462	10	Aquela Mulher	Chico Buarque
+74472	10	As atrizes	Chico Buarque
+74473	10	As Caravanas	Chico Buarque
+74475	10	As minhas Meninas	Chico Buarque
+74477	10	As Vitrines	Chico Buarque
+74486	10	Assentamento	Chico Buarque
+74492	10	Ate pensei	Chico Buarque
+74493	10	Ate Segunda Feira	Chico Buarque
+74497	10	Atrás Da Porta	Chico Buarque
+74571	10	Bancarrota Blues	Chico Buarque
+74578	10	Barbara	Chico Buarque
+74582	10	Basta um Dia	Chico Buarque
+74583	10	Bastidores	Chico Buarque
+74585	10	Bathtub Mermaid	Mili
+74607	10	Beatriz	Chico Buarque
+74643	10	Benvinda	Chico Buarque
+74688	10	Biscate	Chico Buarque
+74720	10	Bliss	Mariah Carey
+74741	10	Blues Pra Bia	Chico Buarque
+74747	10	Bolero Blues	Chico Buarque
+74749	10	Bom Tempo	Chico Buarque
+74772	10	Bottom's Gonna Be on Top	'Something Rotten' Company, Brian D'Arcy James, Karey Kirkpatrick
+74799	10	Brejo Da Cruz	Chico Buarque
+74908	10	Canção de pedroca	Chico Buarque
+74919	10	Cantando no Toro	Chico Buarque
+74926	10	Cara a Cara	Chico Buarque
+74931	10	Carioca	Chico Buarque
+74933	10	Carolina	Chico Buarque
+74935	10	Carta Ao Tom 74	Chico Buarque
+74942	10	Casualmente	Chico Buarque
+74955	10	Cecilia	Chico Buarque
+74983	10	Chao de esmeraldas	Chico Buarque
+74993	10	Chega de Saudade	Chico Buarque
+75013	10	Choro Bandido	Chico Buarque
+75143	10	Cordao	Chico Buarque
+75146	10	Corrente	Chico Buarque
+75287	10	De Volta Ao Samba	Chico Buarque
+75326	10	Desaforos	Chico Buarque
+75327	10	Desalento	Chico Buarque
+75331	10	Desencontro	Chico Buarque
+75413	10	Do You Really Want Me (show respect)	Robyn
+75431	10	Don’t Ever Go Away (Por Causa de Voce)	Antônio Carlos Jobim, Frank Sinatra
+75476	10	Down That Road	The Dead South
+75515	10	Dueto	Chico Buarque
+75520	10	Dura Na Queda	Chico Buarque
+75577	10	Ela Faz Cinema	Chico Buarque
+75590	10	Embarcacao	Chico Buarque
+75633	10	Essa Pequeña	Chico Buarque
+75731	10	Fantasia	Chico Buarque
+75780	10	Fica	Chico Buarque
+75837	10	Folhetim	Chico Buarque
+75927	10	Futuros Amantes	Chico Buarque
+75981	10	Ghosts	Japan
+76077	10	Grande Hotel	Chico Buarque
+76312	10	Homenagem Ao malandro	Chico Buarque
+76467	10	I’M BLESSED	HONNE, Reuben James
+76611	10	Imagina	Chico Buarque
+76650	10	Injuriado	Chico Buarque
+76675	10	Iracema voou	Chico Buarque
+76720	10	Ja Passou	Chico Buarque
+76765	10	Jogo de Bola	Chico Buarque
+76937	10	La nuit des masques	Chico Buarque
+76956	10	Labia	Chico Buarque
+77079	10	Leve	Chico Buarque
+77097	10	Ligia	Chico Buarque
+77179	10	Lola	Chico Buarque
+77311	10	Luiza	Chico Buarque
+77351	10	Malandro Quando morre	Chico Buarque
+77369	10	Maninha	Chico Buarque
+77397	10	Massarandupio	Chico Buarque
+77438	10	Medo de Amar	Chico Buarque
+77457	10	Meninos Eu Vi	Chico Buarque
+77502	10	Miedzy Cisza A Cisza	Grzegorz Turnau
+77592	10	Morro Dois Irmãos	Chico Buarque
+77602	10	Moto continuo	Chico Buarque
+77630	10	Mulher Vou Dizer Quanto Eu te Amo	Chico Buarque
+77679	10	Nad wszystko uśmiech twój	Zbigniew Wodecki
+77691	10	Não Fala de Maria	Chico Buarque
+77752	10	Nicanor	Chico Buarque
+77766	10	Nina	Chico Buarque
+77835	10	Nosso Bolero	Chico Buarque
+77870	10	Novo Amor	Chico Buarque
+77886	10	Nuvem Negra	Chico Buarque
+77895	10	O Circo Místico	Chico Buarque
+77897	10	O Filho que Eu Quero ter	Chico Buarque
+77898	10	O futebol	Chico Buarque
+77900	10	O malandro	Chico Buarque
+77901	10	O Meu Guri	Chico Buarque
+77904	10	O Ultimo Blues	Chico Buarque
+77941	10	Olha Maria	Chico Buarque
+78032	10	Outros Sonhos	Chico Buarque
+78081	10	Paratodos	Chico Buarque
+78102	10	Passará	Chico Buarque
+78103	10	Passaredo	Chico Buarque
+78168	10	Piano Na mangueira	Chico Buarque
+78186	10	Pivete	Chico Buarque
+78208	10	Pois E	Chico Buarque
+78275	10	Probably Up	Lawrence
+78314	10	Qualquer Canção	Chico Buarque
+78325	10	Que Sera	Chico Buarque
+78333	10	Quem te viu Quem te ve	Chico Buarque
+78335	10	Queste E Quelle	Chico Buarque
+78405	10	Renata Maria	Chico Buarque
+78438	10	Rio 42	Chico Buarque
+78471	10	Romance	Chico Buarque
+78493	10	Rubato	Chico Buarque
+78522	10	Rysunek na szkle	Krzysztof Krawczyk
+78529	10	Sabia	Chico Buarque
+78554	10	Samba Do Grande Amor	Chico Buarque
+78555	10	Samba E amore	Chico Buarque
+78616	10	Se Eu Soubesse	Chico Buarque
+78644	10	Sem Você	Chico Buarque
+78645	10	Sem Você 2	Chico Buarque
+78649	10	Sempre	Chico Buarque
+78777	10	Sinal Fechado	Chico Buarque
+78839	10	Sob Medida	Chico Buarque
+78842	10	Sobre Todas As Coisas	Chico Buarque
+78903	10	Soneto	Chico Buarque
+78910	10	Sonhos Sonhos São	Chico Buarque
+79045	10	Suburbano Coração	Chico Buarque
+79154	10	Tango de Nancy	Chico Buarque
+79160	10	Tantas Palavras	Chico Buarque
+79312	10	The Home Fire	Louis Armstrong
+79428	10	These Palace Walls	Courtney Reed, Khori Michelle Petinaud, Marisha Wallace
+79434	10	Things I Miss the Most	Steely Dan
+79491	10	Time Table	Genesis
+79501	10	Tipo um Baião	Chico Buarque
+79503	10	Tira As Maos de Mim	Chico Buarque
+79514	10	To voltando	Chico Buarque
+79521	10	Todo Sentimento	Chico Buarque
+79569	10	Trapacas	Chico Buarque
+79653	10	Um Chorinho	Chico Buarque
+79655	10	Uma Canção desnaturada	Chico Buarque
+79656	10	Uma Menina	Chico Buarque
+79657	10	Uma Palavra	Chico Buarque
+79682	10	Underground	Ben Folds Five
+79721	10	Utopiosphere	Mili
+79728	10	Vai Passar	Chico Buarque
+79736	10	Valsa brasileira	Chico Buarque
+79786	10	Viver Do Amor	Chico Buarque
+79793	10	Você Vai me Seguir	Chico Buarque
+79799	10	Voltei a Cantar	Chico Buarque
+80074	10	Work of Art	Alex J. Price, Gabriel
+80088	10	Xote de navegacao	Chico Buarque
+80320	10	A Nightingale Sang In Berkeley Square	Mel Tormé, Wally Stott & His Orchestra
+80469	10	All The Things You Are	Bill Charlap, Tony Bennett
+80977	10	Breakin' Away	Al Jarreau
+81252	10	Closer to Your Love	Al Jarreau
+81267	10	Cody's Song	Kenny Loggins
+81725	10	Don de fluir	Jorge Drexler
+82237	10	Find Me in Your Dreams	Ace of Hearts, Deanna Gowland
+82665	10	He Won't Hold You	Jacob Collier, Rapsody
+83043	10	I Wish You Love	Count Basie, Frank Sinatra
+83269	10	Joy to the World	Mariah Carey
+83348	10	Keep On Walking	Gino Vannelli
+83861	10	Lua	Jacob Collier, MARO
+84045	10	Mean Ol’ Moon	Amanda Seyfried
+84223	10	Moscow	Brittain Ashford, Denée Benton, Grace McLean
+84289	10	MY KZ, UR BF	Everything Everything
+85304	10	Sana Ay Ikaw Na Nga	Vina Morales
+86137	10	The Pitiful Children	'Be More Chill' Ensemble, Eric William Morris
+86140	10	The Producer	Labrinth
+86321	10	Topsy Turvy	Chorus - The Hunchback Of Notre Dame, Paul Kandel
+86717	10	What a Shame About Me	Steely Dan
+86832	10	Winter Wonderland	Ella Fitzgerald
+86922	10	You and I	Michael Bublé
+86974	10	You Turned The Tables On Me	Anita O'Day, Oscar Peterson Quartet
+87756	10	But Beautiful	Lady Gaga, Tony Bennett
+87879	10	Chapel Perilous	Mild High Club
+88323	10	Dogfight	Annaleigh Ashford, Lindsay Mendez
+88903	10	Gonna Be Alright (F.T.B.)	Ledisi, Robert Glasper
+89237	10	How Much Do You Love Me?	Jacob Jeffries, Vulfmon
+89443	10	I Wish You Love	Natalie Cole
+90295	10	Me Myself and Dollar Hell	Mild High Club
+90556	10	Never Givin' Up	Al Jarreau
+90699	10	Notre Dame Victory March - Fight Song	University of Notre Dame Band of the Fighting Irish
+91080	10	Puzzle	ROUND TABLE featuring Nino
+91082	10	Quanto ti voglio	Claudio Baglioni
+91682	10	Sonny Think Twice	Chicago
+93170	10	All My Tomorrows	Frank Sinatra
+93247	10	Among My Souvenirs	Connie Francis
+93250	10	Amor Em Paz (Once I Loved)	Antônio Carlos Jobim
+93255	10	Amore amorissimo	Elio e le Storie Tese
+93308	10	Anytime	The Jets
+93393	10	Baby, I Don't Cry Over You	Billie Holiday, Billy Kyle and His Trio
+95880	10	It Happened In Monterey	Frank Sinatra
+96936	10	My Cherie amour	Stevie Wonder
+97047	10	New York State Of Mind	Oleta Adams
+97362	10	Overjoyed	Stevie Wonder
+97908	10	Running Outta Love	Jacob Collier, Tori Kelly
+98247	10	Sky Above	Jacob Collier
+98755	10	The 25th Annual Putnam County Spelling Bee	25th Annual Putnam County Spelling Bee Original Cast
+98757	10	The Ancient Magus Bride's Main Theme	Junichi Matsumoto
+98906	10	The River Must Flow	Gino Vannelli
+99203	10	Turkish Delight	Carsten Rubeling
+99356	10	Vi skal ud i det blå	Det Brune Punktum
+99507	10	Weird Part Of The Night	Louis Cole
+99628	10	Why We Sing	Stevie Wonder
+99630	10	Wicked	City Morgue, SosMula, ZillaKami
+99648	10	Winter Song	Isyana Sarasvati
+99665	10	With These Hands	Tom Jones
+99938	10	A Day In The Life Of A Fool	Frank Sinatra
+100175	10	Alyssa Greene	Ariana DeBose
+101092	10	Damą być	Maryla Rodowicz
+101282	10	Dionysian State	Mild High Club
+102445	10	I'll Cover You	Jesse L. Martin, Wilson Jermaine Heredia
+102716	10	It's Time to Dance	Company of The Prom: A New Musical
+102789	10	Joy to the World	The Georgia Mass Choir, Whitney Houston
+102941	10	La Bengala Perdida	Luis Alberto Spinetta
+103032	10	Lato destro del cuore	Laura Pausini
+103053	10	Lead Me into Love	Anita Baker
+103987	10	Oh Patti (Don't Feel Sorry for Loverboy)	Scritti Politti
+104839	10	Sicily	Pino Daniele
+105092	10	Spring Can Really Hang You Up The Most	Ella Fitzgerald
+105698	10	Tickets to Rio	Brian Elliot
+105762	10	Tomorrow's Girls	Donald Fagen
+105938	10	Unlikely Lovers	Andrew Rannells, Betsy Wolfe, Christian Borle
+106198	10	What You Mean To Me	Laura Michelle Kelly, Matthew Morrison
+106392	10	Year of the Tiger	Myles Kennedy
+106416	10	You And I	Jacob Collier
+106457	10	YOU'RE MY BABY	Hiroshi Sato
+106633	10	A Ra	Caetano Veloso
+106842	10	Almost Gothic	Steely Dan
+106872	10	Ambar Violeta	Fito Paez
+106972	10	Apoptosis	OFFICIAL HIGE DANDISM
+106979	10	Aquele frevo Axe	Caetano Veloso
+107019	10	As the Dew	GARNET CROW
+107050	10	Avarandado	Caetano Veloso
+107058	10	Ay Amor	Caetano Veloso
+107119	10	Ballad of the Sad Young Men	Roberta Flack
+107220	10	Bewitched Bothered and Bewildered	Frank Sinatra
+107329	10	Body and Soul	Caetano Veloso
+107450	10	Burning Rope	Genesis
+107479	10	Cabelos brancos	Caetano Veloso
+107512	10	Camisa Amarela	Caetano Veloso
+107523	10	Can't Take My Eyes Off of You	Emilie Mover
+107527	10	Canção de Amor	Caetano Veloso
+107616	10	Change Partners	Frank Sinatra
+107639	10	Chega de Saudade	Caetano Veloso
+107674	10	Cidade maravilhosa	Caetano Veloso
+107689	10	Circus	Nerina Pallot
+107755	10	Come Dance With me	Frank Sinatra
+107839	10	Cottage For Sale	Frank Sinatra
+107947	10	Dans Mon île	Caetano Veloso
+108007	10	Deep In A Dream	Chet Baker
+108012	10	Deixe A Menina	Chico Buarque
+108040	10	Desde que o Samba E Samba	Caetano Veloso
+108094	10	Diferentemente	Caetano Veloso
+108165	10	Domingo	Caetano Veloso
+108198	10	Don't Save It All for Christmas Day	Céline Dion
+108320	10	Eclipse	Los Macorinos, Natalia Lafourcade
+108477	10	Etc	Caetano Veloso
+108484	10	Eu te Amo	Caetano Veloso
+108510	10	Everything Happens To me	Frank Sinatra
+108574	10	Falling Into Me	Let's Eat Grandma
+108627	10	Femme, femme, femme	Serge Lama
+108796	10	From Here To Eternity	Frank Sinatra
+108839	10	Gatas extraordinarias	Caetano Veloso
+108982	10	Goodbye My Friend	Linda Ronstadt
+109022	10	Groundhog Day	Knuckle Puck
+109623	10	If I Could Take This Moment Back	Mandy Moore, Zachary Levi
+109639	10	If You Are But a Dream	Frank Sinatra
+109667	10	Ill Only Miss Her When I Think of Her	Frank Sinatra
+109827	10	Ive Got You Under My Skin	Frank Sinatra
+110089	10	La Bella e la Bestia (Duetto)	Amanda Sandrelli, Gino Paoli
+110151	10	Labios que beijei	Caetano Veloso
+110211	10	Laura	Frank Sinatra
+110316	10	LETTER TO NEW YORK	Jun Fukamachi
+110331	10	Life After Happily Ever After	Cast - Tangled
+110355	10	Ligia	Antônio Carlos Jobim
+110507	10	Lost Without You	John Petrucci
+110622	10	Mack The Knife	Frank Sinatra
+110631	10	Madre Deus	Caetano Veloso
+110835	10	Meu Rio	Caetano Veloso
+110836	10	Meus cabelos brancos	Caetano Veloso
+110884	10	Minha Voz Minha Vida	Caetano Veloso
+110975	10	Morning Side Of The Mountain	Donny & Marie Osmond
+111086	10	Na baixa Do sapateiro	Caetano Veloso
+111090	10	Nada	Caetano Veloso
+111272	10	Noite de Cristal	Caetano Veloso
+111273	10	Noites Do Norte	Caetano Veloso
+111343	10	O fundo	Caetano Veloso
+111431	10	Onde andaras	Caetano Veloso
+111484	10	Os passistas	Caetano Veloso
+111507	10	Outside	Kero Kero Bonito
+111606	10	Pecado Original	Caetano Veloso
+111771	10	Prisoner of Love	Frank Sinatra
+111813	10	Quando Eu penso Na Bahia	Caetano Veloso
+111996	10	Róbmy swoje	Wojciech Młynarski
+112107	10	Samba de Verão	Caetano Veloso
+112308	10	Should We Carry On	Airplay
+112406	10	Slightly Out of Tune	Frank Sinatra
+112456	10	So Vou Gostar de Quem Gosta de Mim	Caetano Veloso
+112461	10	soft!!!!!!	glass beach
+112573	10	Sou Seu Sabia	Caetano Veloso
+112608	10	Speak Low	Frank Sinatra
+112924	10	Tapete Mágico	Caetano Veloso
+113085	10	The Coffee Song	Frank Sinatra
+113237	10	The Song Is You	Frank Sinatra
+113326	10	This Is How A Dream Comes True	Brian D'Arcy James, Daniel Breaker, Sutton Foster
+113594	10	Um Dia	Caetano Veloso
+113598	10	Um Sonho	Caetano Veloso
+113672	10	Valsa de Uma Cidade	Caetano Veloso
+113747	10	Você Vai Ver	João Gilberto
+113779	10	Waiting in the Wings (Reprise)	Eden Espinosa, Hudson D'Andrea
+113826	10	Watch What Happens	Frank Sinatra
+114188	10	You My Love	Frank Sinatra
+114230	10	Zabele	Caetano Veloso
+114428	10	Ain’t Nothing Gonna Keep Me From You	Teri DeSario
+114772	10	Back to You	Bobby Caldwell
+115741	10	Desde Que O Samba E Samba	João Gilberto
+116226	10	Falando De Amor	Antônio Carlos Jobim
+116233	10	Falling	*NSYNC
+116860	10	Here In Our Praise	Fred Hammond
+116977	10	Honeysuckle Rose	Fats Waller
+117091	10	I CAN'T WAIT	Hiroshi Sato
+117118	10	I Feel Your Spirit	Hezekiah Walker
+117241	10	I've Got the World On a String	Tony Bennett
+117730	10	Kung Alam KO Lang	Toni Daya
+118209	10	Magia	AmaLee
+118400	10	Millions	Tierra Whack
+119211	10	Power Flower	Stevie Wonder
+119377	10	Red Guitar	David Sylvian
+119716	10	Setembro (Brazilian Wedding Song)	Quincy Jones
+120418	10	The Court of Miracles	Chorus - The Hunchback Of Notre Dame, Paul Kandel
+120436	10	The Folks Who Live On The Hill	Peggy Lee
+120472	10	The Ladies Who Lunch	Patti LuPone
+121482	10	You And Me (We Wanted It All)	Frank Sinatra
+123606	10	Face in the Snow	Opeth
+124875	10	It Will Come In Time	Billy Preston, Syreeta
+125182	10	Lady	Gino Vannelli
+125523	10	Love Is Waiting	Al Jarreau
+126333	10	On the Dunes	Donald Fagen
+126423	10	Our Love Is Easy	Melody Gardot
+128094	10	The Lady Lies	Genesis
+129324	10	A Hand For Mrs. Claus	Ariana Grande, Idina Menzel
+129556	10	Almost In Love	Elvis Presley
+129823	10	Bad Habits	Billy Field
+129972	10	Better Than Anything	Diana Krall, Natalie Cole
+130010	10	Bird Of Beauty	Stevie Wonder
+130434	10	Chloë	Father John Misty
+130934	10	Didn't We	Frank Sinatra
+131323	10	Erlkönig, D. 328	Andreas Haefliger, Franz Schubert, Matthias Goerne
+131454	10	Familiarity	Punch Brothers
+131614	10	For kendt	Lex & Klatten
+132015	10	Hang On	Donna Cruz
+132066	10	Have Yourself A Merry Little Christmas	Carpenters
+132395	10	I Can Dream, Can't I?	Carpenters
+132964	10	Just a Love Song	Walter Murphy
+133258	10	Le cinéma	Claude Nougaro
+133596	10	Loveship	CHUNG HA, Paul Kim
+133672	10	Make You Love Me	Jarreau Vandal, Zak Abel
+133936	10	Monk Theme	Jeff Beal
+133947	10	Moon Blue	Stevie Wonder
+134014	10	Mushrooms	Mili
+134072	10	My Way Down	Chris Duarte
+134099	10	Não vale a pena	Maria Rita
+134852	10	Promises, Promises	Dionne Warwick
+135606	10	Snowbound	Donald Fagen
+135688	10	Something Bad Is Happening / More Racquetball	Andrew Rannells, Betsy Wolfe, Christian Borle
+135974	10	Sweet Forgiveness	Barbra Streisand
+136112	10	Tenderness	Paul Simon
+136618	10	To One In Paradise	The Alan Parsons Project
+136692	10	Toutes les mamas	Maurane
+136937	10	Viejo Mundo	Fito Paez
+137328	10	With The Love In My Heart	Jacob Collier, Jules Buckley, Metropole Orkest
+137342	10	Woman	John Lennon
+138306	10	Black Coffee	Ella Fitzgerald
+138489	10	Buddy Song	James Monroe Iglehart, Zachary Levi
+138876	10	Con Alma	Dizzy Gillespie
+139653	10	Ev'ry Night About This Time	The Ink Spots
+139892	10	For Once In My Life	Noah Cyrus
+140185	10	Goodbye (She Quietly Says)	Frank Sinatra
+140421	10	Here I Am	Dirty Rotten Scoundrels Original Broadway Cast
+140777	10	I Love Betsy - Honeymoon In Vegas Broadway Cast Recording	Honeymoon In Vegas Ensemble, Rob McClure
+140799	10	I'm Glad There Is You	Jamie Cullum
+140968	10	Il giovanotto matto	Lelio Luttazzi
+141008	10	In My Arms	Johnnyswim
+141251	10	Jul i Valhal	Martin Brygmann, Sarah West
+142078	10	Maybe You'll Be There	Frank Sinatra
+142136	10	Mentir	Maurane
+142272	10	Money	Bill Wurtz
+142623	10	Non Dimenticar	Nat King Cole
+142788	10	On The Boulevard	The Manhattan Transfer
+143776	10	Shaker Song	The Manhattan Transfer
+144169	10	Star Eyes - Incomplete & False Start	Charlie Parker Quartet
+144537	10	That's All Right	Rod Stewart
+144758	10	The Real Thing	Kenny Loggins
+145839	10	You'll Never Get to Heaven (If You Break My Heart)	Dionne Warwick
+145892	10	Your Daddy's Son	Audra McDonald, Original Broadway Cast of Ragtime: The Musical
+146080	10	Act of Faythe	Dream Theater
+146311	10	Angel Eyes	Sting
+146785	10	Body And Soul	Ella Fitzgerald
+146862	10	Brasil	Diante do Trono
+147048	10	Candy	Jo Stafford, Johnny Mercer
+147173	10	Christmas Waltz	Carpenters
+147826	10	Du finns inom mig	Tommy Nilsson
+148176	10	Final Eyes	Yes
+148453	10	Girls On The Beach	The Beach Boys
+148485	10	GO	MIA GLADSTONE
+149859	10	La valse des Lilas	Michel Legrand
+150731	10	Mulholland	James Blake
+151261	10	Our Love	Al Jarreau
+152116	10	Sex appeal	Eugeniusz Bodo
+152180	10	Show Me Your Face	Fred Hammond
+152390	10	Something in the Moon	Geno Samuel
+152694	10	Tak Bisa	Nino, Rahmania Astrini
+153311	10	Todo o Sentimento	Chico Buarque
+153837	10	West of Hollywood	Steely Dan
+154041	10	With Love (Remember)	Gary Moore
+154093	10	Wrap Your Troubles In Dreams (And Dream Your Troubles Away)	Frank Sinatra
+154167	10	You Can Have Me Anytime	Boz Scaggs
+154253	10	Zazz	Angie Schworer, Caitlin Kinnunen
+154571	10	All My Stars Aligned	St. Vincent
+154914	10	Bądź moim natchnieniem	Andrzej Zaucha
+154923	10	Baka Mitai	Lofi Lia
+156435	10	Ele Reina	Daniel Lüdtke
+156959	10	Girl Blue	Stevie Wonder
+157237	10	Harum	Bilal Indrajaya, Binar
+157724	10	I'll Always Stay in Love This Way	Baron Barber, Boy Katindig
+157992	10	Il faut tourner la page	Claude Nougaro
+159037	10	Love Songs	James Taylor
+159055	10	Lover Undercover	Melody Gardot
+159465	10	Moonglow	Carly Simon
+159618	10	Negative Girl	Steely Dan
+159993	10	Only You	Chicago
+160102	10	Painted From Memory	Burt Bacharach, Elvis Costello
+161719	10	Terik Lampu Kota	Senandung
+161899	10	The Lady's Improving	Beth Leavel
+161958	10	The Night The Pugilist Learned How To Dance	Sting
+162182	10	Through The Years	Rascal Flatts
+162303	10	Tous les bateaux, tous les oiseaux	Michel Polnareff
+162306	10	Tout pour un seul homme	Maurane
+162744	10	West Covina	Rachel Bloom
+162822	10	When The Lights Go On Again	Vera Lynn
+162855	10	Where's the Orchestra	Billy Joel
+163338	10	A New Life	Linda Eder
+163340	10	A Noiva Da Cidade	Chico Buarque
+163715	10	As Death Embraces	Haken
+163866	10	Barefoot In Baltimore	Strawberry Alarm Clock
+164265	10	C'est magnifique	Benjamin Biolay
+164339	10	Candy	The Manhattan Transfer
+165111	10	Don't Worry 'Bout Me	Frank Sinatra
+165686	10	Four Brothers	The Manhattan Transfer
+165813	10	Gimme What You Got	Al Jarreau
+166349	10	How Deep Is The Ocean?	Julie London
+167737	10	Lunch with Gina	Steely Dan
+167756	10	Mad Man Moon	Genesis
+168103	10	More Than Friends	Bob James, David Sanborn
+168471	10	Nueva Luna Mundo arjo	Luis Alberto Spinetta
+168514	10	Oh! Look At Me Now	Frank Sinatra
+168652	10	ORA E QUI	Yuman
+169238	10	Retiros espirituais	Gilberto Gil
+169306	10	Rodriguez For A Night	David Crosby
+170286	10	Tell Her (You Love Her Each Day)	Frank Sinatra
+170288	10	Tell Me	Ariel Rivera, Regine Velasquez
+170552	10	The Phantom Of The Opera Symphonic Suite	Andrew Lloyd Webber, Simon Lee, The Andrew Lloyd Webber Orchestra
+170890	10	True Love	Patti Austin
+171182	10	Walk Out to Winter	Aztec Camera
+171607	10	You and the Night and the Music	Frank Sinatra
+171830	10	A Coral Room	Kate Bush
+172046	10	All The World Loves Lovers	Prefab Sprout
+172688	10	Brite Nightgown	Donald Fagen
+173994	10	Fly Into This Night	Gino Vannelli
+174305	10	Good Stuff	Donald Fagen
+174656	10	Holy Spirit Fill This Room	Martha Munizzi
+175577	10	La Costa	Natalie Cole
+176027	10	Love Me Now	Gino Vannelli
+176517	10	My Saving Grace	Mariah Carey
+176669	10	Nightwalker	Gino Vannelli
+176886	10	Olvidado (Otro Momento)	Father John Misty
+177221	10	Poor Shirley	Christopher Cross
+177573	10	Roda	Gilberto Gil
+178088	10	Someone Like Me	Ylvis
+178093	10	Someone to Watch Over Me	Linda Ronstadt
+178247	10	Stereo Love	Geno Samuel
+178437	10	Take Good Care of Me	Jonathan Butler
+178729	10	The Knife	Genesis
+179476	10	Walk In Love	The Manhattan Transfer
+180006	10	You Took Advantage Of Me	Ella Fitzgerald
+180046	10	Your Sweet Love	Al Jarreau
+180814	10	Below Us, All the City Lights	Tower Of Power
+180895	10	Bist du bei mir, BWV 508 (Arie)	Johann Sebastian Bach, Julia Schröder, Núria Rial
+180950	10	Blood on the Rooftops	Genesis
+181744	10	Desafinado	Ella Fitzgerald
+182098	10	Either Way.	Phony Ppl
+182527	10	For Always	Tyrese
+182576	10	Fragile	Eryn Allen Kane
+182758	10	Give Me a Little More Time	Drake Bell
+182797	10	God Bless The Child	James Taylor
+183498	10	I Keep Callin'	Al Jarreau
+183958	10	Jesus The Same	Israel & New Breed
+184192	10	L'ultima Notte	Josh Groban
+184292	10	Last Christmas	Kelly Clarkson
+184399	10	Let it Happen	Louis Cole
+184905	10	Mean Ol’ Moon	Norah Jones
+185346	10	Nice Work If You Can Get It	Ella Fitzgerald
+185828	10	Passing By	The Beach Boys
+186231	10	Rendez-vous sous la pluie	Jean Sablon
+186456	10	Saturday	Carpenters
+186710	10	Simone	Boz Scaggs
+186929	10	Song About the Moon	Paul Simon
+187466	10	The Christmas Song	She & Him
+187534	10	The Great Pagoda of Funn	Donald Fagen
+187618	10	The Night We Called It A Day	Frank Sinatra
+188206	10	Upside Down	Tori Amos
+188691	10	With Each Beat Of My Heart	Stevie Wonder
+188697	10	Wives And Lovers	Count Basie, Frank Sinatra
+189008	10	A Cottage For Sale	Frank Sinatra
+189103	10	Absent Elements	Finger Eleven
+189230	10	All Or Nothing At All	Diana Krall
+189409	10	Anos Doze	Luca Argel
+189944	10	Brand New Day	10cc
+190347	10	Close To Me	Caro Emerald
+190492	10	Covered	Israel & New Breed
+191009	10	Dull Aches	MALIA
+191604	10	From This Moment On	Frank Sinatra
+191634	10	Gantimpala Ko	Musikatha
+191669	10	Get Me What I Need	13 Original Broadway Cast, Aaron Simon Gross
+192025	10	He's A Mighty God Reprise	Joshua's Troop
+192276	10	How Can I	Martin Nievera
+192666	10	If I Had You	Frank Sinatra
+192811	10	INS-REPLAY, Vol. 1: Stop My Heart	Daryl Ong
+192851	10	Isn't It Romantic?	Ella Fitzgerald
+192856	10	It All Depends On You	Frank Sinatra
+192994	10	Joana Francesa	Chico Buarque
+193537	10	Little Girl Blue	Frank Sinatra
+193562	10	Livin' the Dream	Fred Tatasciore
+194444	10	No One	Maja Keuc
+194951	10	Pescatore	Pierangelo Bertoli
+195103	10	Prayer	Douglas Sills
+195606	10	Save Me	Al Jarreau
+195703	10	Sem Avisar	Roberta Sá
+195722	10	Serce to jest muzyk	Ewa Bem
+196059	10	Sometime, Somewhere	Basil Valdez
+196327	10	Sunday	Frank Sinatra
+196536	10	Tender Blue	Everything But The Girl
+197361	10	Until I Meet You (Corner Pocket)	The Manhattan Transfer
+198000	10	Yesterday	Shanice
+198571	10	Alonzo	Al Jarreau
+199038	10	Better with a Man	Bryce Pinkham, Jefferson Mays
+199396	10	Can't Imagine Love Without You	Stevie Wonder
+200054	10	Did You Know?	Mister Rogers
+200558	10	Even Now	Bobby Caldwell
+200794	10	Flor De Lis	Gretchen Parlato
+200941	10	Gaia	Valensia
+202174	10	It's Only Time	Drake Bell
+202792	10	Light As the Breeze	Billy Joel
+203033	10	Loving You	Barbra Streisand, Patrick Wilson
+203468	10	My Grown-Up Christmas List	David Foster, Katharine McPhee
+203544	10	Nearsighted	Rupert Holmes
+203616	10	Nic dwa razy się nie zdarza	Łucja Prus
+204370	10	Pure Imagination	Barbra Streisand, Seth MacFarlane
+204954	10	She's a Carioca	Antônio Carlos Jobim
+205412	10	Stranded In Time	The United States Of America
+206310	10	Too Close For Comfort	Frank Sinatra
+206877	10	What Shall We Do	Moonchild
+206920	10	When October Goes	Barry Manilow
+207572	10	Agent Orange	Tori Amos
+207875	10	April In Paris	Frank Sinatra
+207925	10	Ask Anyone Who Knows	The Ink Spots
+207991	10	Baby, Won't You Please Come Home	Frank Sinatra
+208553	10	Can't Say I Love You	Nina
+208663	10	Ces petites choses [These Foolish Things]	Jean Sablon
+208787	10	Close To You	Lovelyz
+209329	10	Don't Panic	Molotov Jukebox
+210649	10	(How Little It Matters) How Little We Know	Frank Sinatra
+210784	10	I Guess I'll Have To Change My Plan	Frank Sinatra
+210834	10	I'll Find A Way	Blu Cantrell
+210877	10	I'm In The Midst	Fred Hammond
+211271	10	Jack Miraculous	Gino Vannelli
+212044	10	love in a song	bo en
+212849	10	Notturno	Mia Martini
+212885	10	O Que Será (À Flor da Pele)	Chico Buarque
+212980	10	One	Esperanza Spalding
+212988	10	One Day You Will	Deborah Cox
+213172	10	Passionate Raindrops	Stevie Wonder
+213280	10	Piu' che posso	Gigi Finizio
+213383	10	Primavera	Vira Talisa
+215250	10	Tomorrow	Frankie Carle and His Orchestra
+215252	10	Tomorrow We'll See	Sting
+215284	10	Tornando A Casa	Fabio Concato
+216149	10	You and I	Petula Clark
+216769	10	Another Song	Carpenters
+217245	10	Boogie Back to Texas	Asleep At The Wheel
+217520	10	Catch On Fire	Carlton Pearson
+217804	10	Contigo en la distancia	César Portillo de la Luz, Juan Diego Flórez, Pablo Rojas
+217901	10	Cry You Out Of My Heart	Ella Fitzgerald, The Delta Rhythm Boys
+218329	10	Drama	Rodrigo Amarante
+219181	10	Great Are You Lord	Daniel Kolenda, Eddie James
+219344	10	He Touched Me	Barbra Streisand
+219732	10	I Enjoy You	Louis York
+219949	10	Idol	Elton John
+220124	10	Isn't It Time	Boz Scaggs
+220307	10	Just a Friend	Bonnie Bianco
+221353	10	Minha Namorada	Maria Creuza, Toquinho, Vinícius de Moraes
+222020	10	One Night With You	Gino Vannelli
+222278	10	Pink Stallion	Mother Falcon
+222292	10	Planet D'Rhonda	Donald Fagen
+222465	10	Put The Weight On My Shoulders	Gino Vannelli
+222476	10	Quarantined With You	Lawrence
+222598	10	Regina	Davide Shorty
+223076	10	Shelter In The Rain	Stevie Wonder
+223361	10	Son Of A New York Gun	Gino Vannelli
+223641	10	Sunshine In Their Eyes	Stevie Wonder
+223973	10	The Hands of Time	Frankenstein World Premiere Cast
+224647	10	Until The Real Thing Comes Along	Frank Sinatra, Quincy Jones
+225023	10	Where Am I Going	Gino Vannelli
+225024	10	Where Are You	Julie London
+225323	10	You're The Top	Cole Porter, The Nighthawks, Vince Giordano
+225850	10	Any Moment Now	Barbra Streisand, Hugh Jackman
+226048	10	Barrio de Tango	Roberto Goyeneche
+226091	10	Because Of Love	Menudo
+226126	10	Being Good Isn't Good Enough	Barbra Streisand
+228147	10	Guess I'll Hang My Tears out to Dry	Linda Ronstadt
+228786	10	I'm Looking out the Window	Cliff Richard & The Shadows
+228966	10	If Only You Were Mine	Barbra Streisand
+229003	10	Il tempo tra di noi	Eros Ramazzotti
+229434	10	Kochanie, ja nie wiem	Andrzej Piaseczny, Anna Jurksztowicz
+229466	10	La chansonnette	Yves Montand
+229491	10	La Luz de un Fosforo	Roberto Goyeneche
+230060	10	Make Sure You're Sure	Stevie Wonder
+231360	10	Real Man	Todd Rundgren
+231511	10	Room at the Top	Pages
+232106	10	Something Special	Earth, Wind & Fire
+232111	10	Sometimes A Prayer Will Do	Secret Garden, Tracey Campbell
+232115	10	Somewhere In Hollywood	10cc
+232876	10	The Second Time Around	Frank Sinatra
+232977	10	There's No Time	Gino Vannelli
+233318	10	Two People	Pages
+233670	10	What Can I Say	Chicago
+233736	10	When Joanna Loved Me	Tony Bennett
+234450	10	All the Days of my Life	Drake Bell
+234697	10	At the End of the Day	Gilbert O'Sullivan
+234808	10	Batida Diferente	Leny Andrade
+235134	10	Buon Natale A Tutto Il Mondo	Andrea Bocelli, Matteo Bocelli, Virginia Bocelli
+235459	10	Come	Jenny Berggren
+235534	10	Contracorriente	Marcos Vidal
+236502	10	Folks Who Live On The Hill	Christian McBride, Diana Krall
+237032	10	Heat Wave	Ella Fitzgerald, Paul Weston And His Orchestra
+237165	10	Hold Me, Bat Boy	Daria Hardeman, Doug Storm, Jim Price
+237533	10	I've Been Thinking	Lily Williams
+237542	10	I've Got My Love to Keep Me Warm	Steve Tyrell
+237770	10	Io Lui E La Cana Femmina	Claudio Baglioni
+240411	10	Se Voce Me Ama	Melody Gardot
+240467	10	Serenade In Blue	Frank Sinatra
+240667	10	Skylark	The Fleetwoods
+241058	10	Summer Me, Winter Me	Barbra Streisand
+242599	10	Wonderin' Ways	The Lemon Twigs
+244161	10	Christmas Day	Jennifer Nettles, Michael W. Smith
+245332	10	Fitter Stoke Has A Bath	Hatfield & The North
+247612	10	Mar y Luna	León Gieco
+247785	10	Mil Perdões	Chico Buarque
+247844	10	Mon arbre	Gilbert Bécaud
+247999	10	My Heart Stood Still	Frank Sinatra
+248163	10	Nighttime	Geno Samuel
+248417	10	Once Before I Go	Carole Bayer Sager, Hugh Jackman, Patrick Vaccariello
+248525	10	Overnite	Scritti Politti
+248618	10	Peace	Michael McDonald, Michael W. Smith
+250170	10	thank u, next	Adam Neely
+250271	10	The Dragon Song	Darren Criss
+251041	10	Vienne	William Sheller
+251609	10	You Make Me Wanna Sing	Cecily Strong, Keegan-Michael Key
+251690	10	Żyj kolorowo	Ewa Bem
+251844	10	A Woman of the World	The Divine Comedy
+252019	10	Almost Like Being In Love	The Original Broadway Cast Of Brigadoon
+252444	10	Beginner's Luck	Elvis Presley
+254538	10	He's Somehow Been - A Part of Me	Roselle Nava
+255297	10	Interrupted	Lambchop
+255456	10	Jeux d'enfants	M83
+256107	10	Love Is A Night	Gino Vannelli
+256494	10	Miten ja miksi	Samuli Edelmann
+256690	10	Neat Little Domestic Life	of Montreal
+257867	10	Semplice sai	Jenny B
+258234	10	Soudain	Étienne Daho
+258594	10	Telefon	Jan Eggum
+258733	10	The Curse Of An Aching Heart	Frank Sinatra
+259034	10	There's No Easy Way	Paolo Santos
+259128	10	Till My Heartaches End	Passage
+259265	10	Traveling Boy	Paul Williams
+259460	10	Valentine's Day	James Taylor
+259960	10	Wishing You a Good Life	Mayu Wakisaka, Palmy Chiller
+260549	10	Alone We Walk	Fates Warning
+260671	10	Aos Nossos Filhos / Cartomante	Ivan Lins
+261366	10	Chemicals	Early Eyes
+263765	10	Io sono qui	Claudio Baglioni, Gianni Morandi
+263882	10	Jesus Takes My Burdens Away	Carroll Roberson
+263968	10	Just One Of Those Things	Jamie Cullum
+264181	10	La saison des pluies	Serge Gainsbourg
+264864	10	Mighty God	Smokie Norful
+265813	10	Portrait of My Love	Matt Monro
+265934	10	Questa canzone	Mina
+267474	10	There's A Winner In You	Patti LaBelle
+267664	10	Tormenta	Rodrigo Rojas
+267718	10	True Colors	Groove For Thought
+267893	10	Valsa redonda	Marcelo Camelo, Miguel Araújo
+268425	10	Worth It	Zoetic
+268945	10	Amazing Love	Fred Hammond
+269058	10	Anytime, Anywhere	Frank Sinatra
+269414	10	Blame It On My Youth	Frank Sinatra
+269648	10	Can I Forgive Him	Paul Simon
+269861	10	Codo Con Codo	Jorge Drexler
+270258	10	Did Something Change?	Charlie Burg
+270338	10	Don't Be That Way	Frank Sinatra
+270771	10	Father And Son	Gino Vannelli
+272025	10	In The Final Hours	Richard Harris
+272919	10	Luna Tucumana	Atahualpa Yupanqui
+273621	10	O Meu Amor	Chico Buarque
+273692	10	Old Flames Can't Hold a Candle to You	Merle Haggard
+274920	10	Songs of Travel: Whither must I wander?	Iain Burnside, Ralph Vaughan Williams, Roderick Williams
+275227	10	Take Me to the World	Antonio Banderas, Barbra Streisand
+275240	10	Tal para Cual	Dany & Dary
+276290	10	We'll Be Together Again	The Four Freshmen
+276440	10	Where Or When	Frank Sinatra, Ken Lane Singers
+276630	10	Yes Indeed!	Frank Sinatra
+277053	10	Alone Together	Ella Fitzgerald
+277207	10	Arthur	Michel Jonasz
+278144	10	Dalle mie parti	Negramaro
+278371	10	Don't Cry Joe	Frank Sinatra
+278425	10	Doubleback Alley	The Rutles
+278807	10	Fauré: 2 Mélodies, Op. 4: No. 2, Lydia	Gabriel Fauré, Roger Vignoles, Véronique Gens
+279216	10	Gracias A Pesar De Todo	Eladia Blázquez
+279638	10	How Long Has This Been Going On	Ray Charles
+279848	10	I’m in love	Sam Kim
+280007	10	If I'm Dreamin' (Don't Wake Me)	Lee Ritenour
+280684	10	Les objets perdus	Michel Jonasz
+281406	10	My Girl	Eric Carmen
+281511	10	Never Should Have Let You Go	Jordan Hill
+281585	10	No More Pain	Point Of Grace
+282251	10	Races Are Run	Buckingham Nicks
+283444	10	The End Of A Love Affair	Julie London
+284141	10	Wacky Dust	The Manhattan Transfer
+284350	10	When October Goes	Nancy Wilson
+284569	10	Yesh Bi Od Co'ach (There's Still Strength in Me)	Idan Raichel
+284716	10	Z Wielkiej Nieśmiałości Mej	Bogusław Mec
+286202	10	Dear Ruby	Carmen McRae
+286600	10	En bedårande sommarvals	Monica Zetterlund
+288011	10	It's Over Now	The Beach Boys
+289628	10	Paging Audrey	Walter Becker
+290330	10	Senza parole	Gigi Finizio
+291984	10	We Still Got Us	David Choi, Pomplamoose
+292399	10	You've Changed	Ella Fitzgerald
+294625	10	Ghosts	Randy Newman
+295166	10	How High The Moon	Mel Tormé
+295298	10	I'll Be Back	The Who
+295566	10	In Your Eyes	Yurie Kokubu
+297570	10	Quiet Please, There's A Lady On Stage	Carole Bayer Sager, Hugh Jackman, Isabel Keating
+298591	10	Talk It over in the Morning	Roger Nichols, the Small Circle of Friends
+298648	10	Tennessee Waltz	Masterpiece
+298794	10	The Golden Boy	Freddie Mercury, Montserrat Caballé
+298933	10	The Sound Of Your Name	Carole King, Charles Aznavour
+299325	10	Two For The Road	Vic Damone
+299340	10	Ugly Man	Gino Vannelli
+299399	10	Up Jumped Spring	Abbey Lincoln
+300349	10	All This Love	Young Gun Silver Fox
+302215	10	Full Moon And Empty Arms	Frank Sinatra
+303705	10	Le coq et la pendule	Claude Nougaro
+303875	10	Little Viola Hidden in the Orchestra	of Montreal
+304727	10	Ofrenda	Los Tres Ases
+304807	10	One Day (A Prayer)	Barbra Streisand
+305084	10	Please Tell Me So	of Montreal
+305131	10	Prayers of the Righteous	Israel & New Breed
+305845	10	snakkes	Valkyrien Allstars
+306586	10	The Same Old Song And Dance	Frank Sinatra
+306707	10	This Could Be The Start Of Something Big	Eydie Gormé, Steve Lawrence
+308571	10	Cadeira Vazia	Elza Soares
+308880	10	Cosa sai di me?	Avion Travel
+309283	10	Dreamsville	Sarah Vaughan
+309851	10	Gli ultimi	Renato Zero
+309962	10	Great Lake Canoe	Gino Vannelli
+311656	10	Midnight Angel	Pages
+312024	10	Not a Day Goes By	Barbra Streisand
+312361	10	People Will Die	Murder Death Kill
+312765	10	Ruins	James Morrison
+312826	10	Sandman's Coming	Randy Newman
+313899	10	There's Nothing I Wouldn't Do	Lea Salonga
+314823	10	Your Latter Will Be Greater	Israel & New Breed
+315337	10	Baby, It's Cold Outside	Barry Manilow, K.T. Oslin
+316107	10	Dalawang Letra	Davey Langit
+316833	10	Frosty the Snowman	Ray Conniff
+319142	10	Oh God	Jamie Cullum
+319392	10	Personality	Axel Stordahl And His Orchestra, Frank Sinatra
+320139	10	Someday	Alcazar
+320225	10	Spring In Manhattan	Tony Bennett
+320902	10	Three Views Of A Secret	Jaco Pastorius
+321112	10	Un endroit pour vivre	William Sheller
+321508	10	Who Can I Turn To (When Nobody Needs Me)	Barbra Streisand
+321641	10	Y the Quale and Vaguely Bird Noisily Enjoying Their Forbidden Tryst/I'd Be a Yellow Feathered Loon	of Montreal
+322164	10	Att angöra en brygga	Monica Zetterlund
+322397	10	Blizzard Of Lies - Vocal	Dave Frishberg
+323876	10	Highly Exalted	Integrity's Hosanna! Music, Lakewood Church
+323905	10	Hollywood Holiday	Gino Vannelli
+323995	10	I Bow Down	Hans Christian Jochimsen, Opstand Gospel Choir
+324019	10	I Didn't Know What Time It Was	Barbra Streisand
+324165	10	I Wanna Stay With You	Gallagher And Lyle
+324205	10	If I Didn't Believe In You - Piano Accompaniment	Jason Robert Brown
+324246	10	Île de Ré	Claude Nougaro
+325062	10	Manila Hotel	Bernard Lavilliers
+325456	10	No More Night	The Hope Heralds, Walt Harrah
+326295	10	September Song	Kurt Weill, Manderson, Walter Huston
+326498	10	So in Love	Caetano Veloso
+326866	10	That Old Black Magic	Jerry Lewis, Stella Stevens
+327372	10	Turuturu	Francesco Boccia, Giada Caliendo
+327423	10	Une prière	Michel Jonasz
+328293	10	Among My Souvenirs	Frank Sinatra
+329943	10	Hard Times (No One Knows Better Than I)	Ray Charles
+330368	10	I Will Sing	Lakewood Live
+330645	10	Just One Smile	Sheena Easton
+330763	10	La chanson des musiciens	Michel Jonasz
+331974	10	Poussy	Michel Jonasz
+331986	10	Predictably Sulking Sara	of Montreal
+332032	10	Put A Little Lovin' In Your Heart	Incognito, Tony Momrelle
+332401	10	Shiny Stockings	Sarah Vaughan
+332674	10	Stompin' at the Savoy	Nina Simone
+332771	10	Taivas tietää	Jari Sillanpää
+332873	10	The Best Thing For You	Nat King Cole
+333332	10	Una cicatrice ed un fior	Joe Barbieri
+333422	10	Vie violence	Claude Nougaro
+333535	10	We Offer Praises	Integrity's Hosanna! Music, Ron Kenoly
+333678	10	Why Don't You Do Right	Benny Goodman, Joe McCoy, Peggy Lee
+333721	10	With a Touch	Dionne Warwick
+334307	10	Aula de Matemática	Antônio Carlos Jobim
+335583	10	Est-ce la paix qui passe dans l'espace	Michel Jonasz
+336613	10	I'm Walking Through Heaven With You	Peggy Lee
+336923	10	Je pense à toi	Michel Delpech
+337096	10	Kiss Lonely Good-Bye	Stevie Wonder
+337945	10	National Amnesia	New York Voices
+338985	10	Should've Never Let You Go	Dara Sedaka, Neil Sedaka
+339329	10	Studio Musician	Barry Manilow
+339439	10	Taj Mahal	Michel Jonasz
+339461	10	Taking My Life in Your Hands	Elvis Costello And The Brodsky Quartet
+340188	10	Up Above the Daily Hum	The Flaming Lips
+340448	10	When Sunny Gets Blue	Barney Kessel, Joe Comfort, Sarah Vaughan
+340532	10	Wiązanka: Żyj kolorowo; Sprzedaj mnie wiatrowi; Wyszłam za mąż, zaraz wracam; Kolega maj; Miłość jest jak niedziela	Ewa Bem
+340758	10	You've Won My Affection	Israel & New Breed
+340921	10	A Primeira Vez	João Gilberto
+341546	10	Bluesette	Blossom Dearie
+342045	10	Cristo, Meu Mestre	Vencedores por Cristo
+342113	10	Danser	Maurane
+342164	10	Dea Speranza	Gino Vannelli
+342266	10	Die Dreigroschenoper: Die Ballade von der sexuellen Hörigkeit	Ensemble Modern, H.K. Gruber, Kurt Weill
+343074	10	God Forever	Mairo Ese
+343323	10	Heiskasen kanssa kun heiluttiin	Juha Vainio
+343877	10	Imagination	Maurane
+343997	10	It's Over	Gino Vannelli
+344139	10	Just In Case You're Ever Down Again	Jett Rebel
+344238	10	Knight of the Road	Gino Vannelli
+344417	10	Leaving Makes The Rain Come Down	Alex Orbison, Chuck Turner, Roy Orbison
+345458	10	On the Edge of New Horizons	Kaipa
+346666	10	Spark	Zoetic
+346690	10	Stairway To Love	D.C., George Benson, Paul Brown
+346728	10	Step by Step	Deep Purple
+347502	10	Tombent les feuilles	Michel Jonasz
+347847	10	Walk Between Raindrops	Mel Tormé
+347883	10	Water Static (Blinding Phoenix)	The Breathing Effect
+348048	10	When Sunny Gets Blue	George Shearing, Mel Tormé
+349712	10	Cry Me a River	Caetano Veloso
+349833	10	De Vogels	Jules de Corte
+349877	10	Der alte Herr	Heinz Rudolf Kunze
+350696	10	Give Love On Christmas Day	Yolanda Adams
+350889	10	Hallelujah Oh Lord We Praise Your Name	Keith Armstead
+351517	10	I Won't Break	Carole Bayer Sager
+351627	10	Imposter	Zoetic
+353314	10	One Two Hello	Ishifuro
+353710	10	Quiero Saber	Emilio Navaira
+354058	10	Second Chance At Love	Mary McGregor, Randy Goodrum
+354558	10	Stolzer Falke	EAV (Erste Allgemeine Verunsicherung)
+354902	10	The End of the Summer	Frank Black
+355051	10	The Right Time	Zoetic
+355377	10	Truth I Need	Zoetic
+356268	10	A Foggy Day	Fred Astaire
+356304	10	A Night Of Love	Regina Belle
+357441	10	City Lights of Tokyo	Geno Samuel
+357807	10	Deux "Ils" Deux "Elles"	Lara Fabian
+358728	10	Goosebumps Galore	Jett Rebel
+360112	10	Le premier reproche	Michel Jonasz
+360869	10	My Funny Valentine	Lera Lynn
+360890	10	My Love Is Like A Red Red Rose	Pat Boone
+362980	10	The Last Days Of Summer	Gino Vannelli
+365839	10	Don't Give Me The Runaround	T-Bone Walker
+366153	10	Eu Te Amo	Antônio Carlos Jobim, Chico Buarque, Roberto Taufic
+367576	10	J'Suis Bien	Michel Fugain
+367693	10	Just In Time	Sarah Vaughan
+368679	10	My Miracle	Jonalyn Viray
+368764	10	Never Never Land	Jule Styne
+369633	10	Rosecrans Boulevard	Johnny Rivers
+370885	10	The Way She Makes Me Feel	A. Bergman, JoAnn Kane, Johnny Mathis
+372737	10	Beware The Seams	Foxtails Brigade
+373664	10	Do You Have to Go Away	Rachel Alejandro
+374027	10	Even Though	InCrest
+375235	10	I've Got a Song for You	Shirley Bassey
+375309	10	If I Can't Have You	LaBelle
+375798	10	La chanson du compositeur	Michel Jonasz
+375854	10	La vie la vie	Michel Delpech
+378268	10	Śpiewam pod gołym niebem	Irena Jarocka
+378506	10	Take the Hand	Nazz
+380453	10	And You Will Call Her Mother	Jamie Rivera
+380603	10	At Long Last Love	Lena Horne
+381007	10	Bossa Nova Do Poduszki	Alibabki, Maryla Rodowicz
+381294	10	Chat with Sivan	Foxtails Brigade
+383068	10	Hó-Bá-Lá-Lá	João Gilberto
+383154	10	How Am I Supposed to Breathe	Greg Sczebel
+383376	10	I'm Sorry	Sarah Geronimo
+385069	10	New Hits Medley (Memories, Traces of Love, Hurt So Bad, Put Your Head On My Shoulder, Shangri-La)	The Lettermen
+386364	10	Silent Night	Phil Driscoll
+386836	10	Table for One	Geno Samuel
+387308	10	The Turn Of A Friendly Card (Part One) - Part 1	The Alan Parsons Project
+387310	10	The Turtle	Geno Samuel

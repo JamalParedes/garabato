@@ -1,30 +1,32 @@
-6250	4	Angin Pujaan Hujan	Payung Teduh
-10994	4	Pujaan Hati	Kangen Band
-28634	4	Relaku Pujuk	Spider
-30780	2	Ku Puja - Puja	Ipank
-34593	6	S'gala Pujian	Symphony Worship
-67980	3	Segala Puji Syukur	Ungu
-84427	5	Puja Puji Puspa Hati	Irama Pantai Selatan
-103709	3	Pujaan Hati	Andra & The Backbone
-118324	1	S'gala Puji Syukur	Pdt. Dr. Ir. Niko Njotorahardjo
-120978	3	Bagi-Mu Pujian	Sammy Simorangkir, Sari Simorangkir
-133527	6	Pujaan Hati	Five Minutes
-136687	3	BagiMu Segala Pujian	Guntur Simbolon, Sidney Mohede
-140564	2	Manisnya Negeriku	PUJIONO
-149998	3	Pujaan Hati	Loko
-158174	3	Pujaan Hati	Naif
-166265	3	Pujaan Hati	Dowii Tewell
-166266	5	Pujian Sejati	Franky Sihombing
-166597	5	S'Gala Puji Hormat Juga Syukur	Nikita
-166598	6	S'gala Pujian Dan Syukur	Welyar Kauntu
-219110	3	Pujaan Hatiku	Jikustik
-219602	3	Selamat Tinggal Pujaan	S. Jibeng
-253437	4	S'gala Puji Bagi Tuhan	VG. Yerikho
-259743	2	Langit Dan Bumi Pujilah Tuhan	Ir. Niko Njotorahardjo
-261774	3	Segala Puji BagiMu	Pdt. Dr. Ir. Niko Njotorahardjo
-277086	2	Pujian Bagi Raja	IFGF Praise
-292281	5	Pujian Bagi Tuhan	Sari Simorangkir
-314954	2	Yesus Pujaanku	IFGF Praise
-324700	2	Mari Kita Puji	Franky Sihombing
-356477	2	Puji Dia	IFGF Praise
-364491	3	Pujian Termulia	True Worshippers Youth
+6732	4	Angin Pujaan Hujan	Payung Teduh
+11751	4	Pujaan Hati	Kangen Band
+30459	4	Relaku Pujuk	Spider
+32790	2	Ku Puja - Puja	Ipank
+36756	6	S'gala Pujian	Symphony Worship
+72508	3	Segala Puji Syukur	Ungu
+91072	5	Puja Puji Puspa Hati	Irama Pantai Selatan
+111790	3	Pujaan Hati	Andra & The Backbone
+127029	1	S'gala Puji Syukur	Pdt. Dr. Ir. Niko Njotorahardjo
+129835	3	Bagi-Mu Pujian	Sammy Simorangkir, Sari Simorangkir
+143249	6	Pujaan Hati	Five Minutes
+146527	3	BagiMu Segala Pujian	Guntur Simbolon, Sidney Mohede
+150428	2	Manisnya Negeriku	PUJIONO
+160387	3	Pujaan Hati	Loko
+169029	3	Pujaan Hati	Naif
+177302	3	Pujaan Hati	Dowii Tewell
+177303	5	Pujian Sejati	Franky Sihombing
+177636	5	S'Gala Puji Hormat Juga Syukur	Nikita
+177637	6	S'gala Pujian Dan Syukur	Welyar Kauntu
+200400	2	El pujillay	Los Chalchaleros
+204364	1	Pujllay	Los Chalchaleros
+231258	3	Pujaan Hatiku	Jikustik
+231753	3	Selamat Tinggal Pujaan	S. Jibeng
+266187	4	S'gala Puji Bagi Tuhan	VG. Yerikho
+272522	2	Langit Dan Bumi Pujilah Tuhan	Ir. Niko Njotorahardjo
+274554	3	Segala Puji BagiMu	Pdt. Dr. Ir. Niko Njotorahardjo
+289868	2	Pujian Bagi Raja	IFGF Praise
+305178	5	Pujian Bagi Tuhan	Sari Simorangkir
+327885	2	Yesus Pujaanku	IFGF Praise
+337631	2	Mari Kita Puji	Franky Sihombing
+369408	2	Puji Dia	IFGF Praise
+377422	3	Pujian Termulia	True Worshippers Youth

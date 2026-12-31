@@ -1,57 +1,57 @@
-21194	5	POW	Elvana Gjata
-26402	4	Tout l'univers	Gjon's Tears
-28290	2	Mike	Elvana Gjata, John Shahu, Ledri Vula
-38241	3	Tavolina e mërzisë	Elvana Gjata
-67571	2	Phone	GJan, Witt Lowry
-80755	2	Anna	Gjiko, Nora Istrefi
-84037	3	Not Afraid	GJan
-84869	4	Silhouette	Gjon's Tears
-85466	2	The Rose	12 Ensemble, Ola Gjeilo, The Choir of Royal Holloway
-94578	2	Gje Meg Handa Di Venn	Kurt Nilsen, The Norwegian Radio Orchestra
-96306	3	morning star	gezebelle gaburgably, gjallarhornit
-101181	2	Gje meg litt mer	Mods
-110261	4	Nika se perimeno	Gjon Delhusa
-110627	2	Paskui Tave	GJan
-116283	5	Jag har gjort det igen	Melissa Horn
-125645	5	Pure	Gjon's Tears
-132265	4	Love Triangle	GJan, Saint
-134694	5	Tattoo	GJan
-135927	3	Xheloz	Elvana Gjata
-141313	2	One More Drink	GJan
-146044	4	Det smartaste jag gjort	Bo Kaspers Orkester
-156405	5	Kunadhe	Elvana Gjata
-165391	2	Mos u ngut	Elvana Gjata
-171102	4	Et kyss til	Hvitmalt gjerde
-177003	2	Velsignelsen	Anita Gjerlaug, David Andre Østby, Evangeliesenteret
-181727	5	Këngët e rinisë	Aleksander Gjoka
-182120	2	little hornets	gjallarhornit
-191524	2	Miegok Ramiai	GJan
-191972	2	Noriu	GJan
-192023	2	Now You	GJan
-192330	2	Pasikeisiu	GJan
-203458	3	Trukti	GJan
-209738	2	Nobody Around	GJan
-213845	5	Babi	Gjon's Tears
-214652	2	Confidence	GJan
-215023	2	Do It	GJan
-222149	2	Abel In Kajn	Severa Gjurin, Vlado Kreslin
-226968	3	Need Your Love	GJan
-227304	2	Om jeg bare kunne gjort noe	Oslo Ess
-233193	2	Gjs	Mineral
-240782	4	Det gjelder deg	Marthe Wang
-254872	2	Together	GJan
-255272	6	Wasn't Easy	GJan
-255563	3	Wild	GJan
-257073	2	Clothes Off	GJan
-267361	2	Instructions	GJan
-282414	3	Hva Gjorde Du Med Ditt Liv, Tommy	Elias Akselsen
-284491	3	Pappa vem har gjort	Jerusalem
-287335	2	7 Billion	GJan
-305066	3	KAJ VSE BI DAL	Gal George Gjurin
-305860	5	Mountains	GJan, Gizzle
-312301	5	Monsters	GJan
-314357	3	Torchlight	GJan
-331620	4	Litt mer	Hvitmalt gjerde
-340062	5	Nei ikke gjør det	deLillos
-346687	4	Inn i en ny dag	Hvitmalt gjerde
-352789	4	Det lyser I stille grender	Espen Gjelstad Gundersen, Julesanger
+22528	5	POW	Elvana Gjata
+28139	4	Tout l'univers	Gjon's Tears
+30098	2	Mike	Elvana Gjata, John Shahu, Ledri Vula
+40522	3	Tavolina e mërzisë	Elvana Gjata
+71996	2	Phone	GJan, Witt Lowry
+87306	2	Anna	Gjiko, Nora Istrefi
+90676	3	Not Afraid	GJan
+91524	4	Silhouette	Gjon's Tears
+92137	2	The Rose	12 Ensemble, Ola Gjeilo, The Choir of Royal Holloway
+101923	2	Gje Meg Handa Di Venn	Kurt Nilsen, The Norwegian Radio Orchestra
+103669	3	morning star	gezebelle gaburgably, gjallarhornit
+108908	2	Gje meg litt mer	Mods
+118687	4	Nika se perimeno	Gjon Delhusa
+119058	2	Paskui Tave	GJan
+124893	5	Jag har gjort det igen	Melissa Horn
+134876	5	Pure	Gjon's Tears
+141914	4	Love Triangle	GJan, Saint
+144457	5	Tattoo	GJan
+145746	3	Xheloz	Elvana Gjata
+151183	2	One More Drink	GJan
+156065	4	Det smartaste jag gjort	Bo Kaspers Orkester
+167149	5	Kunadhe	Elvana Gjata
+176416	2	Mos u ngut	Elvana Gjata
+182246	4	Et kyss til	Hvitmalt gjerde
+188251	2	Velsignelsen	Anita Gjerlaug, David Andre Østby, Evangeliesenteret
+193131	5	Këngët e rinisë	Aleksander Gjoka
+193539	2	little hornets	gjallarhornit
+203282	2	Miegok Ramiai	GJan
+203735	2	Noriu	GJan
+203786	2	Now You	GJan
+204099	2	Pasikeisiu	GJan
+215357	3	Trukti	GJan
+221780	2	Nobody Around	GJan
+225970	5	Babi	Gjon's Tears
+226785	2	Confidence	GJan
+227158	2	Do It	GJan
+234314	2	Abel In Kajn	Severa Gjurin, Vlado Kreslin
+239179	3	Need Your Love	GJan
+239516	2	Om jeg bare kunne gjort noe	Oslo Ess
+245572	2	Gjs	Mineral
+253383	4	Det gjelder deg	Marthe Wang
+267633	2	Together	GJan
+268046	6	Wasn't Easy	GJan
+268337	3	Wild	GJan
+269850	2	Clothes Off	GJan
+280143	2	Instructions	GJan
+295196	3	Hva Gjorde Du Med Ditt Liv, Tommy	Elias Akselsen
+297273	3	Pappa vem har gjort	Jerusalem
+300117	2	7 Billion	GJan
+317997	3	KAJ VSE BI DAL	Gal George Gjurin
+318791	5	Mountains	GJan, Gizzle
+325232	5	Monsters	GJan
+327288	3	Torchlight	GJan
+344551	4	Litt mer	Hvitmalt gjerde
+352993	5	Nei ikke gjør det	deLillos
+359618	4	Inn i en ny dag	Hvitmalt gjerde
+365720	4	Det lyser I stille grender	Espen Gjelstad Gundersen, Julesanger

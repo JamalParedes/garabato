@@ -1,78 +1,81 @@
-5856	2	Mejores Amigos	Morat, Yera
-8456	5	La Cumbia De Los Trapos	Yerba Brava
-10628	4	I'm Yer Dad	GRLwood
-10975	3	Pibe Cantina	Yerba Brava
-19978	6	Bye Bye My Blue	Yerin Baek
-24597	4	Cosas Del Amor	Yerba Brava
-29378	2	Yer Blues	The Beatles
-29379	5	Yer Killin' Me	Remo Drive
-29492	7	Across the universe	Yerin Baek
-30991	3	Maybe It’s Not Our Fault	Yerin Baek
-35388	3	Yerba Mala	Rodrigo
-35743	2	Beni Vurup Yerde Bırakma	emre aydın
-38899	5	Ahora Estoy Solo	Yerba Brava
-43042	3	D'Yer Wanna Be A Spaceman?	Oasis
-46140	2	Yerba lavada	Leo Mattioli
-46141	5	Yerushalayim	Yerachmiel Begun & The Miami Boys Choir
-46923	3	Como la Yerba	El Canijo de Jerez, Lamari
-61593	2	Keep Yer Hands off My P.B.R.	Scuzz Twittly
-61669	2	La Canción Del Yuta	Yerba Brava
-65371	3	El reloj cu cu	Yerba Brava
-79069	2	Shake Yer Head	Eraserheads
-80901	5	Baila La Negra	Yerba Brava
-81889	3	El Yerberito Moderno	Celia Cruz
-97961	3	Tell Yer Mama	Norah Jones
-106706	3	Bob's Yer Uncle	Happy Mondays
-110004	1	Miss Yer Kiss	SWMRS
-118851	3	Spill Yer Lungs	Julie Doiron
-119757	3	Tumberos	Yerba Brava
-120325	1	Ye Cannae Shove Yer Granny Aff a Bus	The Singing Kettle
-120329	1	Yer a Homo	Scuzz Twittly
-120330	3	Yer Majesty	Shinedown
-126822	5	That’s Why	Yerin Baek
-134460	2	Still In Love	GhostDragon, Nate Mitchell, YERINMYWAY
-141182	5	November song	Yerin Baek
-144228	2	Yerlerde	Son Feci Bisiklet
-145958	2	De Que Te La Das	Yerba Brava
-147227	2	Hell On Yer Women	Brenn Hill
-147970	3	It's Yer Money, I'm After Baby	The Wonder Stuff
-152507	5	Yerevany menq enq	Forsh
-152637	6	Zero	Yerin Baek
-157933	3	Pareces Sincera	Yerba Brava
-159119	2	Stab Yer Dad	Spoonboy
-168975	3	Yovoh	Yerachmiel Begun & The Miami Boys Choir
-173075	1	La Pokemón	Yerba Brava
-178207	6	As I am	Yerin Baek
-188732	4	El polecía	Los Yerberos
-198647	2	Higher	Bimbo Yerro
-199969	3	Light Up the Nights	Yerachmiel Begun & The Miami Boys Choir
-204225	3	Yer Ropes	Giant Sand
-221701	1	Wine Do Yer Stuff	Commander Cody and His Lost Planet Airmen
-230437	3	Yerba Mala	Estrellas de Piedras Negras
-252402	3	Nekadesh	Yerachmiel Begun & The Miami Boys Choir
-253437	4	S'gala Puji Bagi Tuhan	VG. Yerikho
-258508	3	Hatov	Yerachmiel Begun & The Miami Boys Choir
-263847	2	Yer Voice	Mansions
-265222	5	Como agua caliente	Yerba Brava
-267783	1	La yerra	Josué Escudero
-271592	4	Where Does Yer Go Now?	Gorky's Zygotic Mynci
-271785	3	Yer Cool Whatever	Harley Poe
-271786	4	Yer Eyes	The House of Love
-275912	2	Love Yer Brain	The Flaming Lips
-276386	3	Naty Boom Boom	Yerba Brava
-277697	3	Siro Yerk	Armenian Public Radio
-280808	2	Come Get Yer Money	Kasador
-281621	1	Fiestera	Yerba Brava
-298436	2	Los de negro	Yerba Brava
-300343	3	Stain Yer Blood	Paul Westerberg
-303442	2	Drink Yer Glasses Empty	Gordon Lightfoot
-308982	2	Across Yer Ocean	Mercury Rev
-314947	2	Yer so Bad	Troy Cassar-Daley
-320840	2	Yer Ashore	Gord Downie
-322180	3	De Cantante a Yerbatero	Damaso Figueredo
-327736	2	Yer Possessed	Gord Downie
-337645	3	Free Yer Mind, Square	Spoonboy
-338477	5	I'm Not In Here For Love (Just Yer Beer)	Cledus T. Judd
-343093	2	Yer Devil Ways	Crash Test Dummies
-344457	2	Chewin' the Apple of Yer Eye	The Flaming Lips
-358718	5	When Yer Able	Wilbur
+6289	2	Mejores Amigos	Morat, Yera
+9020	5	La Cumbia De Los Trapos	Yerba Brava
+11371	4	I'm Yer Dad	GRLwood
+11732	3	Pibe Cantina	Yerba Brava
+21226	6	Bye Bye My Blue	Yerin Baek
+26239	4	Cosas Del Amor	Yerba Brava
+31224	2	Yer Blues	The Beatles
+31225	5	Yer Killin' Me	Remo Drive
+31349	7	Across the universe	Yerin Baek
+33014	3	Maybe It’s Not Our Fault	Yerin Baek
+37552	3	Yerba Mala	Rodrigo
+37922	2	Beni Vurup Yerde Bırakma	emre aydın
+41209	5	Ahora Estoy Solo	Yerba Brava
+45706	3	D'Yer Wanna Be A Spaceman?	Oasis
+49187	2	Yerba lavada	Leo Mattioli
+49188	5	Yerushalayim	Yerachmiel Begun & The Miami Boys Choir
+50000	3	Como la Yerba	El Canijo de Jerez, Lamari
+65244	2	Keep Yer Hands off My P.B.R.	Scuzz Twittly
+65320	2	La Canción Del Yuta	Yerba Brava
+69403	3	El reloj cu cu	Yerba Brava
+72159	2	Put Yer Money Where Yer Mouth Is	Oasis
+72160	3	Put Yer Money Where Your Mouth Is	Oasis
+85440	2	Shake Yer Head	Eraserheads
+87458	5	Baila La Negra	Yerba Brava
+88477	3	El Yerberito Moderno	Celia Cruz
+105351	3	Tell Yer Mama	Norah Jones
+115056	3	Bob's Yer Uncle	Happy Mondays
+118426	1	Miss Yer Kiss	SWMRS
+127573	3	Spill Yer Lungs	Julie Doiron
+128518	3	Tumberos	Yerba Brava
+129117	1	Ye Cannae Shove Yer Granny Aff a Bus	The Singing Kettle
+129121	1	Yer a Homo	Scuzz Twittly
+129122	3	Yer Majesty	Shinedown
+136144	5	That’s Why	Yerin Baek
+144220	2	Still In Love	GhostDragon, Nate Mitchell, YERINMYWAY
+151050	5	November song	Yerin Baek
+154125	2	Yerlerde	Son Feci Bisiklet
+155975	2	De Que Te La Das	Yerba Brava
+157331	2	Hell On Yer Women	Brenn Hill
+158193	3	It's Yer Money, I'm After Baby	The Wonder Stuff
+163053	5	Yerevany menq enq	Forsh
+163212	6	Zero	Yerin Baek
+168769	3	Pareces Sincera	Yerba Brava
+170005	2	Stab Yer Dad	Spoonboy
+180052	3	Yovoh	Yerachmiel Begun & The Miami Boys Choir
+184245	1	La Pokemón	Yerba Brava
+189479	6	As I am	Yerin Baek
+200398	4	El polecía	Los Yerberos
+202577	2	La Yerba Mora	Los Chalchaleros
+210520	2	Higher	Bimbo Yerro
+211847	3	Light Up the Nights	Yerachmiel Begun & The Miami Boys Choir
+216124	3	Yer Ropes	Giant Sand
+233861	1	Wine Do Yer Stuff	Commander Cody and His Lost Planet Airmen
+242667	3	Yerba Mala	Estrellas de Piedras Negras
+265136	3	Nekadesh	Yerachmiel Begun & The Miami Boys Choir
+266187	4	S'gala Puji Bagi Tuhan	VG. Yerikho
+271285	3	Hatov	Yerachmiel Begun & The Miami Boys Choir
+276629	2	Yer Voice	Mansions
+278004	5	Como agua caliente	Yerba Brava
+280565	1	La yerra	Josué Escudero
+284374	4	Where Does Yer Go Now?	Gorky's Zygotic Mynci
+284567	3	Yer Cool Whatever	Harley Poe
+284568	4	Yer Eyes	The House of Love
+288694	2	Love Yer Brain	The Flaming Lips
+289168	3	Naty Boom Boom	Yerba Brava
+290479	3	Siro Yerk	Armenian Public Radio
+293590	2	Come Get Yer Money	Kasador
+294403	1	Fiestera	Yerba Brava
+311367	2	Los de negro	Yerba Brava
+313274	3	Stain Yer Blood	Paul Westerberg
+316373	2	Drink Yer Glasses Empty	Gordon Lightfoot
+321913	2	Across Yer Ocean	Mercury Rev
+327878	2	Yer so Bad	Troy Cassar-Daley
+333771	2	Yer Ashore	Gord Downie
+335111	3	De Cantante a Yerbatero	Damaso Figueredo
+340667	2	Yer Possessed	Gord Downie
+350576	3	Free Yer Mind, Square	Spoonboy
+351408	5	I'm Not In Here For Love (Just Yer Beer)	Cledus T. Judd
+356024	2	Yer Devil Ways	Crash Test Dummies
+357388	2	Chewin' the Apple of Yer Eye	The Flaming Lips
+371649	5	When Yer Able	Wilbur

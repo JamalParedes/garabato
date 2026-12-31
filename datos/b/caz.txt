@@ -1,47 +1,51 @@
-3201	3	Exagerado	Cazuza
-4265	3	Downtown	Eric Nally, Grandmaster Caz, Grandmaster Melle Mel
-6698	3	O Tempo Não Pára	Cazuza
-7153	5	Codinome Beija-Flor	Cazuza
-8251	4	Faz Parte Do Meu Show	Cazuza
-8395	4	Ideologia	Cazuza
-10059	2	Visto a las 00:00	Cazzu
-13611	4	Miedo	Cazzu
-15344	5	O Nosso Amor A Gente Inventa (Estória Romântica)	Cazuza
-17712	5	Ya No Quiero	Cazzu
-24420	3	Blues Da Piedade	Cazuza
-28764	4	She Wants Me Dead	AronChupa, CAZZETTE, The High
-29862	4	Cazadera	Fruit Bats
-47304	5	Ese No Sé Qué	Caztro
-47808	5	I Can't Get Enough	Cazzi Opeia
-49420	3	Sleepless	CAZZETTE, The High
-53679	3	SLIDE	Caza, Famke Louise
-72282	2	Mal Nenhum	Cazuza
-76078	2	Dos Dos Tres	Caztro
-79844	1	Together	CAZZETTE, Newtimers
-93919	4	Dia Dos Namorados	Cazuza, Ney Matogrosso
-122981	5	Handful of Gold	CAZZETTE, Hounded, JONES
-137249	3	Cazador	Nacho Vegas
-142308	4	Si el Mundo Se Acabara Hoy	Caztro
-155562	3	Home In The Islands	The Brothers Cazimero
-157222	2	Missing You	CAZZETTE, Parson James
-159309	3	Symphonie pour Caza	Les Cowboys Fringants
-164940	2	Los Cazahuates	Joan Sebastian, José Manuel Figueroa
-205599	5	Cazador	Amaral
-207418	2	Hello Stranger	Abhi The Nomad, Foster Cazz
-223115	3	Cazadora de Estrellas	El Vislumbre Del Esteko
-232910	2	Felizmente "Cazado"	Grupo Veneno, Llajtaymanta
-244060	3	Narcissistic Bitch (Rotture di Cazzo)	J-AX, J-Axonville
-262099	2	Somebody, Somewhere	Cazals
-284652	4	Por Quase um Segundo	Cazuza
-291386	1	Mi sono rotto il cazzo	Lo Stato Sociale
-294116	4	Up There Cazaly	Mike Brady
-295392	3	Benjamin Cazarez	Los Intocables Del Norte
-297943	2	Ka Makani Ka`ili Aloha	The Brothers Cazimero
-322533	2	El Cazador	Buitres
-326187	7	Soft Green Seas	The Brothers Cazimero
-328356	6	Azul E Amarelo	Cazuza
-331339	3	La Bruja y el Cazador	Mal Momento
-336048	4	Beam Me Up	CAZZETTE
-353539	2	Garota de Bauru	Cazuza
-356611	2	Remolino	Cajale Cazazo, Sebastian Teysera
-361760	4	Hasta Que Salgas	Cajale Cazazo
+3396	3	Exagerado	Cazuza
+4625	3	Downtown	Eric Nally, Grandmaster Caz, Grandmaster Melle Mel
+7230	3	O Tempo Não Pára	Cazuza
+7706	5	Codinome Beija-Flor	Cazuza
+8810	4	Faz Parte Do Meu Show	Cazuza
+8958	4	Ideologia	Cazuza
+10772	2	Visto a las 00:00	Cazzu
+14408	4	Miedo	Cazzu
+16262	5	O Nosso Amor A Gente Inventa (Estória Romântica)	Cazuza
+18816	5	Ya No Quiero	Cazzu
+26049	3	Blues Da Piedade	Cazuza
+30590	4	She Wants Me Dead	AronChupa, CAZZETTE, The High
+31766	4	Cazadera	Fruit Bats
+50397	5	Ese No Sé Qué	Caztro
+50913	5	I Can't Get Enough	Cazzi Opeia
+52588	3	Sleepless	CAZZETTE, The High
+54178	2	Cazafantasmas	Vilma Palma e Vampiros
+56918	3	SLIDE	Caza, Famke Louise
+68691	2	Canción del Cazador	Silvio Rodríguez
+71064	3	Los cazabrujas de Dores	Silvio Rodríguez
+77347	2	Mal Nenhum	Cazuza
+81773	2	Dos Dos Tres	Caztro
+86294	1	Together	CAZZETTE, Newtimers
+100830	4	Cazautor	Andrés Suárez
+101250	4	Dia Dos Namorados	Cazuza, Ney Matogrosso
+132008	5	Handful of Gold	CAZZETTE, Hounded, JONES
+147095	3	Cazador	Nacho Vegas
+152191	4	Si el Mundo Se Acabara Hoy	Caztro
+166298	3	Home In The Islands	The Brothers Cazimero
+168035	2	Missing You	CAZZETTE, Parson James
+170201	3	Symphonie pour Caza	Les Cowboys Fringants
+175961	2	Los Cazahuates	Joan Sebastian, José Manuel Figueroa
+217532	5	Cazador	Amaral
+219409	2	Hello Stranger	Abhi The Nomad, Foster Cazz
+235294	3	Cazadora de Estrellas	El Vislumbre Del Esteko
+245283	2	Felizmente "Cazado"	Grupo Veneno, Llajtaymanta
+256678	3	Narcissistic Bitch (Rotture di Cazzo)	J-AX, J-Axonville
+274879	2	Somebody, Somewhere	Cazals
+297434	4	Por Quase um Segundo	Cazuza
+304261	1	Mi sono rotto il cazzo	Lo Stato Sociale
+307042	4	Up There Cazaly	Mike Brady
+308323	3	Benjamin Cazarez	Los Intocables Del Norte
+310874	2	Ka Makani Ka`ili Aloha	The Brothers Cazimero
+335464	2	El Cazador	Buitres
+339118	7	Soft Green Seas	The Brothers Cazimero
+341287	6	Azul E Amarelo	Cazuza
+344270	3	La Bruja y el Cazador	Mal Momento
+348979	4	Beam Me Up	CAZZETTE
+366470	2	Garota de Bauru	Cazuza
+369542	2	Remolino	Cajale Cazazo, Sebastian Teysera
+374691	4	Hasta Que Salgas	Cajale Cazazo

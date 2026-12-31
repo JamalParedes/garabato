@@ -1,41 +1,92 @@
-2581	4	Tentei Te Esquecer	Matogrosso & Mathias
-13228	3	Good Vibes	HRVY, Matoma
-23501	2	Running Out	Astrid S, Matoma
-23711	6	Summer Feeling	Jonah Kagen, Matoma
-25636	3	Na Hora do Adeus	Matogrosso & Mathias
-25790	3	Pedras Pesadas	Mato Seco
-35469	4	24 Horas de Amor	Agnaldo Timóteo, Matogrosso & Mathias
-41216	3	Raiz Forte	Mato Seco
-41651	6	Sunday Morning	Josie Dunne, Matoma
-51877	2	Heart So Big	A R I Z O N A, Matoma
-54626	1	Wonderful Life (Mi Oh My)	Matoma
-58419	2	Stick Around	Akon, Matoma
-63423	4	The Bender	Brando, Matoma
-66504	3	Keep It Simple	Matoma, Petey Martin, Wilder Woods
-69387	3	2AM	Astrid S, Matoma
-84822	2	Shine on My Way	Diva Faune, Matoo Yega
-89936	3	Não Adianta Correr	Circuito Reggae, Mato Seco
-93919	4	Dia Dos Namorados	Cazuza, Ney Matogrosso
-98959	2	WOW	Emma Steinbakken, Matoma
-102813	1	Married In Vegas	Matoma, The Vamps
-104185	2	Si Te Agarro Con Otro Te Mato	Cacho Castaña
-108111	6	Girl at Coachella	DRAM, MAGIC!, Matoma
-111416	5	Slow	Matoma, Noah Cyrus
-132433	2	Me Mato	Naes Beats, Zetazen
-135012	2	The Spreading Soul Forever	Andre Matos, Viper
-140598	4	Mato	Apulanta
-148669	5	Losing It Over You	Ayme, Matoma
-150049	4	Quem Matou o Bozo?	Cueio Limão
-154202	2	Deep End	Coucheron, East Side, Matoma
-159696	3	The Streets	MATOKI
-167188	3	Staying Up	Matoma, The Vamps
-173380	3	Lonely	MAX, Matoma
-174568	1	Palavras Repetidas	Mato Seco
-190908	3	Le matou revient	Steve Waring
-198442	2	Halom Matok	Moshik Afia, Shlomi Saranga
-201443	5	Por Eso Mato	Mala Rodríguez
-217732	3	Looking Back	Andre Matos
-219137	5	Que Jah Te Guie	Mato Seco
-222056	3	A Direção Que o Vento Vai	Mato Seco
-269642	2	Romperé / La Cita (La Carta) / Casi la Mato / Te Felicito / Se Que Vas a Llorar / Amor Infiel / No Te Pareces a Nadie / Ni Tu, Ni Yo / Soy Yo / A Que Vuelve / Quererte a Ti / Mi Mundo Tú	La Barra
-370869	4	Jeito De Mato	Almir Sater, Paula Fernandes
+2666	4	Tentei Te Esquecer	Matogrosso & Mathias
+14014	3	Good Vibes	HRVY, Matoma
+25053	2	Running Out	Astrid S, Matoma
+25281	6	Summer Feeling	Jonah Kagen, Matoma
+27319	3	Na Hora do Adeus	Matogrosso & Mathias
+27481	3	Pedras Pesadas	Mato Seco
+37634	4	24 Horas de Amor	Agnaldo Timóteo, Matogrosso & Mathias
+43722	3	Raiz Forte	Mato Seco
+44179	6	Sunday Morning	Josie Dunne, Matoma
+55090	2	Heart So Big	A R I Z O N A, Matoma
+57878	1	Wonderful Life (Mi Oh My)	Matoma
+61937	2	Stick Around	Akon, Matoma
+67143	4	The Bender	Brando, Matoma
+70691	3	Keep It Simple	Matoma, Petey Martin, Wilder Woods
+74119	3	2AM	Astrid S, Matoma
+80405	1	Ahora Imagino Cosas	El Mató a un Policía Motorizado
+80415	2	Aire Fresco	El Mató a un Policía Motorizado
+80434	2	Alguien que lo merece	El Mató a un Policía Motorizado
+80525	1	Amigo Piedra	El Mató a un Policía Motorizado
+81197	4	Chica de Oro	El Mató a un Policía Motorizado
+81198	3	Chica rutera	El Mató a un Policía Motorizado
+81625	2	Destruccion	El Mató a un Policía Motorizado
+81640	1	Dia de los Muertos	El Mató a un Policía Motorizado
+81641	2	Dia del Huracán	El Mató a un Policía Motorizado
+81644	4	Diamante Roto	El Mató a un Policía Motorizado
+81774	1	Dos galaxias	El Mató a un Policía Motorizado
+81932	4	El Fuego que Hemos Construido	El Mató a un Policía Motorizado
+81937	3	El Héroe de la Navidad	El Mató a un Policía Motorizado
+81953	2	El magnetismo	El Mató a un Policía Motorizado
+81964	3	El Mundo Extraño	El Mató a un Policía Motorizado
+81979	3	El Rey de la Tv Italiana	El Mató a un Policía Motorizado
+81986	2	El Tesoro	El Mató a un Policía Motorizado
+81998	2	El Ultimo Sereno	El Mató a un Policía Motorizado
+81999	3	El Universo	El Mató a un Policía Motorizado
+82075	3	Escupime	El Mató a un Policía Motorizado
+82361	3	Fuego	El Mató a un Policía Motorizado
+82574	3	Guitarra Comunista	El Mató a un Policía Motorizado
+83420	2	La Cara en el Asfalto	El Mató a un Policía Motorizado
+83424	4	La Casa fantasmal	El Mató a un Policía Motorizado
+83426	2	La Celebración del Fuego	El Mató a un Policía Motorizado
+83430	2	La Cobra	El Mató a un Policía Motorizado
+83489	2	La Noche Eterna	El Mató a un Policía Motorizado
+83631	3	Lenguas de Fuego en el Cielo	El Mató a un Policía Motorizado
+83898	4	Madre	El Mató a un Policía Motorizado
+83999	1	Más o Menos Bien	El Mató a un Policía Motorizado
+84048	4	Medalla de Oro	El Mató a un Policía Motorizado
+84115	2	Mi proximo Movimiento	El Mató a un Policía Motorizado
+84254	2	Mujeres Bellas y Fuertes	El Mató a un Policía Motorizado
+84336	1	Navidad de Reserva	El Mató a un Policía Motorizado
+84337	1	Navidad en los Santos	El Mató a un Policía Motorizado
+84447	3	Noche Negra	El Mató a un Policía Motorizado
+84503	5	Nuestro Verano	El Mató a un Policía Motorizado
+84505	1	Nuevos Discos	El Mató a un Policía Motorizado
+85137	1	Rey del Terror	El Mató a un Policía Motorizado
+85177	4	Rock Espacial	El Mató a un Policía Motorizado
+85261	1	Sabado	El Mató a un Policía Motorizado
+85615	3	Sobredosis de Droga	El Mató a un Policía Motorizado
+85951	3	Tantas Cosas Buenas	El Mató a un Policía Motorizado
+86005	1	Terror	El Mató a un Policía Motorizado
+86325	3	Tormenta Roja	El Mató a un Policía Motorizado
+86455	2	Un Millón de euros	El Mató a un Policía Motorizado
+86575	2	Vestidas de Poder	El Mató a un Policía Motorizado
+86582	1	Viejo Ebrio y Perdido	El Mató a un Policía Motorizado
+86591	2	Villancico del Final	El Mató a un Policía Motorizado
+86594	2	Violencia	El Mató a un Policía Motorizado
+86919	1	Yoni B	El Mató a un Policía Motorizado
+91477	2	Shine on My Way	Diva Faune, Matoo Yega
+96993	3	Não Adianta Correr	Circuito Reggae, Mato Seco
+101250	4	Dia Dos Namorados	Cazuza, Ney Matogrosso
+106365	2	WOW	Emma Steinbakken, Matoma
+110730	1	Married In Vegas	Matoma, The Vamps
+112327	2	Si Te Agarro Con Otro Te Mato	Cacho Castaña
+116505	6	Girl at Coachella	DRAM, MAGIC!, Matoma
+119863	5	Slow	Matoma, Noah Cyrus
+142093	2	Me Mato	Naes Beats, Zetazen
+144792	2	The Spreading Soul Forever	Andre Matos, Viper
+150462	4	Mato	Apulanta
+158973	5	Losing It Over You	Ayme, Matoma
+160443	4	Quem Matou o Bozo?	Cueio Limão
+164881	2	Deep End	Coucheron, East Side, Matoma
+170593	3	The Streets	MATOKI
+178237	3	Staying Up	Matoma, The Vamps
+184557	3	Lonely	MAX, Matoma
+185769	1	Palavras Repetidas	Mato Seco
+202656	3	Le matou revient	Steve Waring
+210315	2	Halom Matok	Moshik Afia, Shlomi Saranga
+213333	5	Por Eso Mato	Mala Rodríguez
+229876	3	Looking Back	Andre Matos
+231285	5	Que Jah Te Guie	Mato Seco
+234219	3	A Direção Que o Vento Vai	Mato Seco
+282424	2	Romperé / La Cita (La Carta) / Casi la Mato / Te Felicito / Se Que Vas a Llorar / Amor Infiel / No Te Pareces a Nadie / Ni Tu, Ni Yo / Soy Yo / A Que Vuelve / Quererte a Ti / Mi Mundo Tú	La Barra
+383800	4	Jeito De Mato	Almir Sater, Paula Fernandes

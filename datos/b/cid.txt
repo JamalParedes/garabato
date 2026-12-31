@@ -1,56 +1,65 @@
-16421	4	Envelheço na cidade	Ira!
-24186	4	A Sombra da Maldade	Cidade Negra
-27517	3	Firmamento	Cidade Negra
-41100	1	Pensamento	Cidade Negra
-50008	1	Un Cántico Nuevo	Josué Del Cid
-51025	6	Cidro	Didi Kempot
-55012	5	Apple Cider, I Don't Mind	Modern Baseball
-67582	4	Pinhal	Cidadão Quem
-73377	3	Se Eu Corro	A Banda Mais Bonita da Cidade
-76091	2	Downtown	Cidade Negra, Shabba Ranks
-86493	1	Alone	Big Sean, CID, Halsey
-101627	1	I Am A Cider Drinker	The Wurzels
-110265	7	Nini Dos Meus Quinze Anos	José Cid, Paulo de Carvalho
-117505	3	Northern Lights	Cider Sky
-121351	4	Cabana Junto À Praia	José Cid
-122785	5	Girassol	Cidade Negra
-124941	4	Nessa Cidade	Vanguart
-152758	10	A Noiva Da Cidade	Chico Buarque
-156106	3	Is This Love	Cid Rim, Jessica Winter
-183493	4	Phoenix	CID, Charlotte Cardin
-212921	3	Where to Now	Cider Sky
-212940	4	White Doves	Cider Sky
-220868	1	This One's Gonna Hurt	Reina del Cid
-223937	3	Einstein, 1905	Reina del Cid
-229126	3	The Cooling	Reina del Cid
-232963	2	Flames	Cider Sky
-237242	2	Spider Cider	Man Man
-239179	2	A cidade e os campos	Madredeus
-245870	3	Sweet Mama	Justin Wellington, Papa Cidy
-248049	2	Apple Cider Vinegar	Drive Me Home Please
-248725	3	Cheap Apple Cider	saint street
-251616	2	Let's Begin	Reina del Cid
-252995	2	Pillow Fight	CID, Galantis
-254432	2	The Fall	Reina del Cid
-263373	3	Vida Sem Cida	Cueio Limão
-265435	1	Death Cap	Reina del Cid
-270199	3	Soul Mines	Reina del Cid
-271987	4	20 Anos	José Cid
-276957	3	Pieces	Cider Sky
-277125	4	Queen Hazel	Reina del Cid
-278118	4	Sweet Annie	Reina del Cid
-280315	3	Beverly	Reina del Cid
-283826	3	Million Girls	Reina del Cid
-286960	5	Where the Sun Always Shines	Reina del Cid
-291388	2	Mice and Men	Reina del Cid
-293214	3	Suffer	Reina del Cid
-296913	4	Giving Up	Reina del Cid
-301765	3	Xanadu	Reina del Cid
-305555	2	Lover, Be Mine	Reina del Cid
-309360	2	Beer-I-Cide	Sonny Burgess
-310301	3	Esta cidade	Orquestra Filarmónica Portuguesa, Xutos & Pontapés
-321571	2	Bitter Lager Cider Ale Stout	The Lancashire Hotpots
-324992	3	Na Cidade	Sergio Godinho
-333462	3	Shooting Stars	Cider Sky
-345055	2	Drink Up The Cider, George	The Jolly Rogers
-359217	3	A rosa que te dei	José Cid
+17438	4	Envelheço na cidade	Ira!
+25798	4	A Sombra da Maldade	Cidade Negra
+29306	3	Firmamento	Cidade Negra
+43595	1	Pensamento	Cidade Negra
+47536	3	Nos Barracos Da Cidade	Gilberto Gil
+52625	3	Soledad Cidadão	Os Paralamas Do Sucesso
+53192	1	Un Cántico Nuevo	Josué Del Cid
+54228	6	Cidro	Didi Kempot
+58284	5	Apple Cider, I Don't Mind	Modern Baseball
+64176	3	El Pobre Leonel Cid	Intoxicados
+69216	4	Do Outro Lado Da Cidade	Roberto Carlos
+72008	4	Pinhal	Cidadão Quem
+74149	7	A Cidade Ideal	Chico Buarque
+78374	8	Recife Cidade lendaria	Chico Buarque
+78615	3	Se Eu Corro	A Banda Mais Bonita da Cidade
+81788	2	Downtown	Cidade Negra, Shabba Ranks
+93204	1	Alone	Big Sean, CID, Halsey
+107674	10	Cidade maravilhosa	Caetano Veloso
+109383	1	I Am A Cider Drinker	The Wurzels
+111353	5	O Nome Da Cidade	Caetano Veloso
+113672	10	Valsa de Uma Cidade	Caetano Veloso
+118692	7	Nini Dos Meus Quinze Anos	José Cid, Paulo de Carvalho
+126180	3	Northern Lights	Cider Sky
+130246	4	Cabana Junto À Praia	José Cid
+131788	5	Girassol	Cidade Negra
+134124	4	Nessa Cidade	Vanguart
+163340	10	A Noiva Da Cidade	Chico Buarque
+166844	3	Is This Love	Cid Rim, Jessica Winter
+194961	4	Phoenix	CID, Charlotte Cardin
+225037	3	Where to Now	Cider Sky
+225056	4	White Doves	Cider Sky
+233023	1	This One's Gonna Hurt	Reina del Cid
+236126	3	Einstein, 1905	Reina del Cid
+241352	3	The Cooling	Reina del Cid
+245337	2	Flames	Cider Sky
+249789	2	Spider Cider	Man Man
+251767	2	A cidade e os campos	Madredeus
+258491	3	Sweet Mama	Justin Wellington, Papa Cidy
+260677	2	Apple Cider Vinegar	Drive Me Home Please
+261362	3	Cheap Apple Cider	saint street
+264327	2	Let's Begin	Reina del Cid
+265738	2	Pillow Fight	CID, Galantis
+267192	2	The Fall	Reina del Cid
+276155	3	Vida Sem Cida	Cueio Limão
+278217	1	Death Cap	Reina del Cid
+282981	3	Soul Mines	Reina del Cid
+284769	4	20 Anos	José Cid
+289739	3	Pieces	Cider Sky
+289907	4	Queen Hazel	Reina del Cid
+290900	4	Sweet Annie	Reina del Cid
+293097	3	Beverly	Reina del Cid
+296608	3	Million Girls	Reina del Cid
+299742	5	Where the Sun Always Shines	Reina del Cid
+304263	2	Mice and Men	Reina del Cid
+306127	3	Suffer	Reina del Cid
+309844	4	Giving Up	Reina del Cid
+314696	3	Xanadu	Reina del Cid
+318486	2	Lover, Be Mine	Reina del Cid
+322291	2	Beer-I-Cide	Sonny Burgess
+323232	3	Esta cidade	Orquestra Filarmónica Portuguesa, Xutos & Pontapés
+334502	2	Bitter Lager Cider Ale Stout	The Lancashire Hotpots
+337923	3	Na Cidade	Sergio Godinho
+346393	3	Shooting Stars	Cider Sky
+357986	2	Drink Up The Cider, George	The Jolly Rogers
+372148	3	A rosa que te dei	José Cid

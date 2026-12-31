@@ -1,46 +1,54 @@
-2061	3	Hoja En Blanco	Monchy & Alexandra
-2792	2	Hoja en Blanco	Dread Mar I
-9415	7	Hoje à Noite	Calcinha Preta
-11876	2	Hoja en Blanco	Luis Cortés
-20502	6	Hoje Eu Quero Me Perder	Lagum
-25033	2	Hoje Eu Só Procuro A Minha Paz	Charlie Brown Jr.
-27342	2	Dos Hojas Sin Rumbo	Julio Preciado Y Su Banda Perla Del Pacifico
-30475	2	Hojas Secas	Diablos Negros
-30476	2	Hojita seca	La Nueva Luna
-32127	2	weekends	Hojean
-33432	3	Hoja En Blanco	La Tropa Vallenata
-38846	2	9 to 5	Hojean
-40787	2	Mis Hojas Secas	Binomio de Oro de América
-46924	4	Como las Hojas	Vago
-51935	2	Hojas secas	Miguel Bosé
-62067	5	Memory	Hojean
-76525	5	Gaivota	Hoje
-110159	1	Nasci Hoje	Tara Perdida
-130926	2	Hoja en Blanco	Aclamado Amistad
-130927	4	Hoja Seca	Los Socios Del Ritmo
-130955	3	Hombre de Hojalata	Wences Romo
-137459	2	Como las Hojas	Charlie Monttana
-163645	3	Hoja Seca	Los Jaibos
-183428	2	Pastel Hues	Hojean
-199789	2	Las Hojas Muertas	Julio Jaramillo
-205146	5	Beneath the Cross of Jesus	Andreas & Michala, Andreas Flensted, Michala Hoj
-212097	3	There Is a Redeemer	Andreas & Michala, Andreas Flensted, Michala Hoj
-215131	2	Dos Hojas Sin Rumbo	Los Tigres Del Norte
-216886	2	In Christ Alone	Andreas & Michala, Andreas Flensted, Michala Hoj
-224961	1	Hojas Vacías	Blues Motel
-233619	2	Hoja Verde	Miki Gonzalez
-261371	4	Quiero Estar Contigo	Hoja de Parra
-266748	2	Hojas Secas	Nena Daconte
-278921	3	Una Nueva Historia	Hoja de Parra
-310050	5	Divididos	Hoja de Parra
-312790	5	Over 85	Hojean
-319803	4	Superheroe	Hoja de Parra
-338186	3	Hojas Secas	Paiko
-345859	3	Gustavo, Esfumado Tras Las Hojas	Pastoral
-346125	2	Hoja en Blanco	Mario Luis
-354017	2	Hoja de ruta	Ariel Rot
-354018	3	Hoje É o Teu Dia	Comité Caviar, Pedro Abrunhosa
-370142	1	Hojas Secas	La Gran 7
-371207	4	Las Hojas	Vicentico
-371208	4	Las Hojas Muertas	Los Tres Diamantes
-374909	3	Ver las Hojas Caer	Superlasciva, manza / Mariano Esain
+2116	3	Hoja En Blanco	Monchy & Alexandra
+2896	2	Hoja en Blanco	Dread Mar I
+10045	7	Hoje à Noite	Calcinha Preta
+12642	2	Hoja en Blanco	Luis Cortés
+21786	6	Hoje Eu Quero Me Perder	Lagum
+26692	2	Hoje Eu Só Procuro A Minha Paz	Charlie Brown Jr.
+29121	2	Dos Hojas Sin Rumbo	Julio Preciado Y Su Banda Perla Del Pacifico
+32449	2	Hojas Secas	Diablos Negros
+32450	2	Hojita seca	La Nueva Luna
+34264	2	weekends	Hojean
+35593	3	Hoja En Blanco	La Tropa Vallenata
+41148	2	9 to 5	Hojean
+43250	2	Mis Hojas Secas	Binomio de Oro de América
+50001	4	Como las Hojas	Vago
+50829	4	Hoje	Os Paralamas Do Sucesso
+55149	2	Hojas secas	Miguel Bosé
+65737	5	Memory	Hojean
+70182	5	Hoje E Domingo	Roberto Carlos
+82378	5	Gaivota	Hoje
+82773	3	Hojarasca	Babasonicos
+87349	5	Árbol sin Hojas	Dread Mar I
+108299	6	E Hoje	Caetano Veloso
+118585	1	Nasci Hoje	Tara Perdida
+136635	4	Todas las Hojas Son del Viento	Almendra
+140510	2	Hoja en Blanco	Aclamado Amistad
+140511	4	Hoja Seca	Los Socios Del Ritmo
+140539	3	Hombre de Hojalata	Wences Romo
+147307	2	Como las Hojas	Charlie Monttana
+170792	3	Todas las Hojas Son del Viento	Luis Alberto Spinetta
+174628	3	Hoja Seca	Los Jaibos
+194894	2	Pastel Hues	Hojean
+211667	2	Las Hojas Muertas	Julio Jaramillo
+217070	5	Beneath the Cross of Jesus	Andreas & Michala, Andreas Flensted, Michala Hoj
+224189	3	There Is a Redeemer	Andreas & Michala, Andreas Flensted, Michala Hoj
+227266	2	Dos Hojas Sin Rumbo	Los Tigres Del Norte
+229024	2	In Christ Alone	Andreas & Michala, Andreas Flensted, Michala Hoj
+237162	1	Hojas Vacías	Blues Motel
+246005	2	Hoja Verde	Miki Gonzalez
+247073	3	Las Hojas Tienen mudanza	León Gieco
+274151	4	Quiero Estar Contigo	Hoja de Parra
+279530	2	Hojas Secas	Nena Daconte
+291703	3	Una Nueva Historia	Hoja de Parra
+322981	5	Divididos	Hoja de Parra
+325721	5	Over 85	Hojean
+332734	4	Superheroe	Hoja de Parra
+351117	3	Hojas Secas	Paiko
+358790	3	Gustavo, Esfumado Tras Las Hojas	Pastoral
+359056	2	Hoja en Blanco	Mario Luis
+366948	2	Hoja de ruta	Ariel Rot
+366949	3	Hoje É o Teu Dia	Comité Caviar, Pedro Abrunhosa
+383073	1	Hojas Secas	La Gran 7
+384138	4	Las Hojas	Vicentico
+384139	4	Las Hojas Muertas	Los Tres Diamantes
+387840	3	Ver las Hojas Caer	Superlasciva, manza / Mariano Esain

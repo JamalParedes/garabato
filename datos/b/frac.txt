@@ -1,44 +1,47 @@
-13605	2	Mi Fracaso	Juan Gabriel
-18355	3	Fractures	ILLENIUM, Nevve
-24149	3	12 Fractures	Pierce The Veil, chloe moriondo
-34066	2	Mi Mayor Fracaso	Conjunto Primavera
-48937	6	Papierowy księżyc	Halina Frackowiak
-51533	2	Experto En Fracasos (Contando Penas)	Banda Los Recoditos
-56087	3	Fractions	Juniper Vale
-56270	4	Hairline Fracture	Rise Against
-60662	2	Experto En Fracasos (Contando Penas)	Joan Sebastian
-81448	5	Compound Fracture	My Morning Jacket
-91823	4	Tin Pan Alley	Halina Frackowiak
-98274	1	This Fractured Mind	Nation of Language
-100887	5	Fancy Drones (Fracture Me)	Amythyst Kiah
-101054	4	Fractions	Emery
-107256	3	Dancing Queen	Halina Frackowiak
-112258	4	Time Frame	Fractures
-114876	2	El Peor De Mis Fracasos	Conjunto Atardecer
-117064	2	Mały elf	Halina Frackowiak
-122664	2	Fractured and Dazed	The Kooks
-127236	1	Tiny Little Fractures	Snow Patrol
-128666	4	Bądź gotowy do drogi	Halina Frackowiak
-140690	2	Mi Fracaso	Pandora
-163087	3	Fracture	Bombay Bicycle Club
-163088	3	Fractured Love	Def Leppard
-179405	2	Desert of Ash	Fractalize
-191643	2	Mortal	Fractures
-206909	4	Fractions	Dangerkids
-209119	2	Mama You've Been On My Mind / A Fraction of Last Thoughts on Woody Guthrie	Jack Johnson
-215705	5	Fractured	Hurts
-233037	4	Fractured Brain	Covey
-238724	4	When the Faction's Fractioned	Biffy Clyro
-274164	3	Fractures	Katie Malco
-284643	3	Poor Fractured Atlas	Elvis Costello & The Attractions
-296798	6	Fractal Dream of a Thing	Stereolab
-310348	4	everything i wanted	Fractures
-310528	1	Fractured Air - Tornado Watch	Calexico
-322530	6	El Bar de los Fracasos	Victor Heredia
-322887	2	Fraction Of A Man	Shawn Mullins
-329914	3	Flaite Fracasado	Jurel Tipo Salmon
-329983	5	Fractures	Tina da Rocha
-330666	5	I Don't Mind	Fractures
-336712	4	Corazon Fracturado	Ricardo Montaner
-355462	3	Maximum Respect - Mixed	Fracture
-367099	3	Your Fractured Life	Air Traffic
+14402	2	Mi Fracaso	Juan Gabriel
+19499	3	Fractures	ILLENIUM, Nevve
+25761	3	12 Fractures	Pierce The Veil, chloe moriondo
+36228	2	Mi Mayor Fracaso	Conjunto Primavera
+52081	6	Papierowy księżyc	Halina Frackowiak
+54743	2	Experto En Fracasos (Contando Penas)	Banda Los Recoditos
+59446	3	Fractions	Juniper Vale
+59635	4	Hairline Fracture	Rise Against
+64285	2	Experto En Fracasos (Contando Penas)	Joan Sebastian
+67557	3	Virgen del fracaso	Marea
+88018	5	Compound Fracture	My Morning Jacket
+99049	4	Tin Pan Alley	Halina Frackowiak
+105666	1	This Fractured Mind	Nation of Language
+108584	5	Fancy Drones (Fracture Me)	Amythyst Kiah
+108765	4	Fractions	Emery
+115622	3	Dancing Queen	Halina Frackowiak
+120715	4	Time Frame	Fractures
+123419	2	El Peor De Mis Fracasos	Conjunto Atardecer
+125715	2	Mały elf	Halina Frackowiak
+131659	2	Fractured and Dazed	The Kooks
+136595	1	Tiny Little Fractures	Snow Patrol
+138116	4	Bądź gotowy do drogi	Halina Frackowiak
+150555	2	Mi Fracaso	Pandora
+174064	3	Fracture	Bombay Bicycle Club
+174065	3	Fractured Love	Def Leppard
+190733	2	Desert of Ash	Fractalize
+203402	2	Mortal	Fractures
+218889	4	Fractions	Dangerkids
+221139	2	Mama You've Been On My Mind / A Fraction of Last Thoughts on Woody Guthrie	Jack Johnson
+227842	5	Fractured	Hurts
+245414	4	Fractured Brain	Covey
+247761	5	Mi Ultimo Fracaso	Trio Los Panchos
+251300	4	When the Faction's Fractioned	Biffy Clyro
+262135	2	El Fracasado del jardin	Zambayonny
+286946	3	Fractures	Katie Malco
+297425	3	Poor Fractured Atlas	Elvis Costello & The Attractions
+309729	6	Fractal Dream of a Thing	Stereolab
+323279	4	everything i wanted	Fractures
+323459	1	Fractured Air - Tornado Watch	Calexico
+335461	6	El Bar de los Fracasos	Victor Heredia
+335818	2	Fraction Of A Man	Shawn Mullins
+342845	3	Flaite Fracasado	Jurel Tipo Salmon
+342914	5	Fractures	Tina da Rocha
+343597	5	I Don't Mind	Fractures
+349643	4	Corazon Fracturado	Ricardo Montaner
+368393	3	Maximum Respect - Mixed	Fracture
+380030	3	Your Fractured Life	Air Traffic

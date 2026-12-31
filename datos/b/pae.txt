@@ -1,44 +1,213 @@
-3075	8	11 Y 6	Fito Paez
-5106	3	Mariposa tecknicolor	Fito Paez
-11820	7	Giros	Fito Paez
-19985	10	Cable A Tierra	Fito Paez
-20184	6	Dos en la ciudad	Fito Paez
-23002	7	Llueve Sobre Mojado	Fito Paez, Joaquín Sabina
-24628	6	Dar es dar	Fito Paez
-26415	6	Tu Encanto	Conociendo Rusia, Fito Paez
-32785	7	Ciudad De Pobres Corazones	Fito Paez
-42822	4	Cadáver exquisito	Fito Paez
-45798	10	Tres Agujas	Fito Paez
-64297	10	Alguna Vez Voy A Ser Libre	Fito Paez
-68447	5	Taquicardia	Fito Paez
-68864	5	Tu sonrisa inolvidable	Fito Paez
-70426	3	Den Paei Na Leei	Nikos Vertis
-78263	3	Not a Phase	Jessie Paege, Lucy & La Mer
-83899	8	Narciso Y Quasimodo	Fito Paez
-99413	10	Ambar Violeta	Fito Paez
-126266	2	Skeleton	Jessie Paege
-127557	10	Viejo Mundo	Fito Paez
-133237	5	Paesaggio	Iosonouncane
-133364	4	Phantom	Jessie Paege
-135399	4	Un Rosarino En Budapest	Fito Paez
-139515	2	Il paese delle favole	Nomadi
-145452	9	Cancion Sobre Cancion	Fito Paez
-145861	3	Cuervos En Casa	Fito Paez
-147557	4	i killed peter pan	Jessie Paege
-160019	8	Tus regalos deberían de llegar	Fito Paez
-168073	3	Track Track	Fito Paez
-170657	3	Diary of a Wimpy Kid	John Paesano
-187924	5	Chiquilín de Bachín	Amelita Baltar, Fito Paez
-190772	2	La Canción de las Bestias	Fito Paez
-196597	4	Buenos Aires	Fito Paez
-204954	4	Avui fas anys	Dijous Paella
-206148	4	Delitto di paese	Fabrizio De André
-206665	3	Exit Us	James Paek
-233714	3	How Would You Feel (Paean)	Louis Berry
-241105	5	El Mundo Entero	Fito Paez, Ruben Rada
-244086	3	Nel paese che sembra una scarpa	The Zen Circus
-252862	4	Paesaggi stranieri	La rappresentante di lista
-261068	2	Paese	Nicola Di Bari
-276926	3	Per Questo Paese	Emma
-330938	5	Il paese dei balocchi	Edoardo Bennato
-362900	5	La Paella	Los Enemigos
+3214	8	11 Y 6	Fito Paez
+5466	3	Mariposa tecknicolor	Fito Paez
+12586	7	Giros	Fito Paez
+21233	10	Cable A Tierra	Fito Paez
+21445	6	Dos en la ciudad	Fito Paez
+24509	7	Llueve Sobre Mojado	Fito Paez, Joaquín Sabina
+26270	6	Dar es dar	Fito Paez
+28155	6	Tu Encanto	Conociendo Rusia, Fito Paez
+34945	7	Ciudad De Pobres Corazones	Fito Paez
+44884	1	13	Fito Paez
+44885	3	139 lexatins	Fito Paez
+44935	3	A las Piedras de Belén	Fito Paez
+44938	5	A Medio Paso de tu Amor	Fito Paez
+44949	5	A Quien Sea mi Hijo	Fito Paez
+44952	3	A Rodar mi Vida	Fito Paez
+44972	4	Abre	Fito Paez
+44975	1	Acerca del Nino proletario	Fito Paez
+45001	3	Ahi Voy	Fito Paez
+45011	3	Al Lado del Camino	Fito Paez
+45018	3	Aleluya al Sol	Fito Paez
+45137	3	Arde	Fito Paez
+45151	4	Asilo en tu Corazón	Fito Paez
+45172	3	Ay Bruja Bruja Brujita	Fito Paez
+45176	3	Ayer Soñé con Walter	Fito Paez
+45252	2	Beatles por Siempre	Fito Paez
+45397	4	Brillante sobre el Mic	Fito Paez
+45446	4	Cada Ves que Pienso en Vos	Fito Paez
+45448	4	Cadáver exquisito	Fito Paez
+45449	2	Cae la Noche en okinawa	Fito Paez
+45472	3	Caminando por Rosario	Fito Paez
+45481	3	Canción de Amor Mientras Tanto	Fito Paez
+45499	6	Caravelas Nada	Fito Paez
+45514	5	Cecilia	Fito Paez
+45538	3	Chica Magica	Fito Paez
+45566	3	Circo Beat	Fito Paez
+45632	4	Confía	Fito Paez
+45672	3	Creo	Fito Paez
+45673	3	Crímenes Perfectos	Fito Paez
+45713	6	Dale Alegría a mi Corazón	Fito Paez
+45715	6	Dame un Talisman	Fito Paez
+45757	2	Decisiones apresuradas	Fito Paez
+45766	7	Dejaste Ver tu Corazón	Fito Paez
+45768	5	Del 63	Fito Paez
+45771	1	Delirium Tremens	Fito Paez
+45790	4	Desaluz	Fito Paez
+45791	6	Desarma y Sangra	Fito Paez
+45805	2	Detras del Muro de los Lamentos	Fito Paez
+45839	4	Diosa del Sol	Fito Paez
+45863	4	Dlg	Fito Paez
+45919	2	Dos Dias en la Vida	Fito Paez
+45969	1	El Amor Después del Amor	Fito Paez
+45973	4	El Centro de tu Corazón	Fito Paez
+45975	4	El Chico de la tapa	Fito Paez
+45981	3	El Cuarto de al Lado	Fito Paez
+45983	3	El Diablo de tu Corazón	Fito Paez
+45985	3	El Dolor	Fito Paez
+45986	5	El jardin donde Vuelan los Mares	Fito Paez
+45988	4	El Mundo de Hoy	Fito Paez
+45990	3	El Oso	Fito Paez
+45991	5	El Otro Cambio los que se Fueron	Fito Paez
+45995	5	El Sacrificio	Fito Paez
+45997	4	El Secreto de su Corazón	Fito Paez
+46008	6	Ella Sabe Todo de mi	Fito Paez
+46024	4	En un Cafe	Fito Paez
+46026	2	Enciende el Amor	Fito Paez
+46034	3	Enemigos intimos	Fito Paez
+46044	4	Entrance	Fito Paez
+46065	5	Eso que Llevas Ahi	Fito Paez
+46072	3	Esto Podría Haber Sido una Canción	Fito Paez
+46135	3	Fiesta	Fito Paez
+46162	4	Flores en su entierro	Fito Paez
+46218	1	Fuera de Control	Fito Paez
+46219	3	Fuerte Apache	Fito Paez
+46296	2	Go Back	Fito Paez
+46341	5	Gracias	Fito Paez
+46358	3	Gricel	Fito Paez
+46361	4	Guerra de Luz	Fito Paez
+46400	3	Hasta cuando	Fito Paez
+46406	3	Hay Algo en el Mundo	Fito Paez
+46408	5	Hay Otra Canción	Fito Paez
+46415	3	Hazte Fama	Fito Paez
+46459	4	Hermanos	Fito Paez
+46486	5	Hogar	Fito Paez
+46735	3	Inglaterra	Fito Paez
+46738	3	Insoportable	Fito Paez
+46740	6	Instant taneas	Fito Paez
+46750	6	Iran	Fito Paez
+46761	3	Islamabad	Fito Paez
+46900	2	La Balada de Donna Helena	Fito Paez
+46903	1	La Canción de los Buenos Borrachos	Fito Paez
+46904	5	La Canción de sibyl Vane	Fito Paez
+46905	3	La Canción del Soldado y Rosita pazos	Fito Paez
+46906	2	La Casa Desaparecida	Fito Paez
+46907	4	La Casa en las Estrellas	Fito Paez
+46910	2	La Ciudad liberada	Fito Paez
+46912	3	La Conquista del Espacio	Fito Paez
+46914	5	La Despedida	Fito Paez
+46920	1	La Hora del Destino	Fito Paez
+46921	3	La Ley de la Vida	Fito Paez
+46928	4	La Mejor Solucion	Fito Paez
+46931	4	La Música de los Sueños de tu Juventud	Fito Paez
+46935	6	La Posibilidad Suprema	Fito Paez
+46937	5	La Puta Diabla	Fito Paez
+46938	1	La Razón de mi Exito	Fito Paez
+46941	5	La Rueda Magica	Fito Paez
+46942	2	La Rumba del Piano	Fito Paez
+46948	6	La Velocidad del Tiempo	Fito Paez
+46951	7	La Vida Moderna	Fito Paez
+46953	5	La Vida sin Luis	Fito Paez
+46970	4	Las Cosas Tienen Movimiento	Fito Paez
+46977	3	Laura y Zoe	Fito Paez
+47068	5	Lleva	Fito Paez
+47072	4	Lo que el Viento Nunca se Llevo	Fito Paez
+47076	4	Loca Tuca de Dios	Fito Paez
+47081	4	London Town	Fito Paez
+47095	5	Los Buenos Tiempos	Fito Paez
+47096	3	Los cerezos Blancos	Fito Paez
+47097	5	Los Dias de Sonrisas vinos y Flores	Fito Paez
+47100	2	Los Restos de Nuestro Amor	Fito Paez
+47178	3	Maelstrom	Fito Paez
+47225	2	Margarita	Fito Paez
+47231	9	Más Guapa que Cualquiera	Fito Paez
+47342	3	Molto Lugar	Fito Paez
+47370	3	Muchacha	Fito Paez
+47371	3	Muchacha Ojos de Papel	Fito Paez
+47378	4	Música para camaleones	Fito Paez
+47412	2	Nada del Mundo Real	Fito Paez
+47416	6	Nadie detiene al Amor en un Lugar	Fito Paez
+47428	3	Naturaleza Sangre	Fito Paez
+47528	4	Noche en Down Town	Fito Paez
+47534	5	Normal I	Fito Paez
+47560	4	Nuevo	Fito Paez
+47567	3	Nunca Podras sacarme mi Amor	Fito Paez
+47606	6	Oh Nena	Fito Paez
+47616	6	Ojos Rojos	Fito Paez
+47675	3	Otra Vez el Sol	Fito Paez
+47699	4	Panama	Fito Paez
+47720	6	Parte del Aire	Fito Paez
+47776	6	Piano Mozart	Fito Paez
+47807	5	Polaroid de Locura Ordinaria	Fito Paez
+47890	4	Que te Vaya Bien	Fito Paez
+47956	3	Religion Song	Fito Paez
+47967	3	Resucitar	Fito Paez
+47974	6	Rey Sol	Fito Paez
+48002	3	Rock and Roll Revolución	Fito Paez
+48009	6	Rojo como un Corazón	Fito Paez
+48014	9	Romance de la Pena Negra	Fito Paez
+48054	6	Saliendo de tu Prisión	Fito Paez
+48055	3	Salir al Sol	Fito Paez
+48082	3	Sasha Sissi y el Círculo de Baba	Fito Paez
+48112	3	Se Fue	Fito Paez
+48221	4	Si Disney despertase	Fito Paez
+48305	3	Sofi Fue una Nena de Papa	Fito Paez
+48316	4	Solo los Chicos	Fito Paez
+48351	2	Sos Más	Fito Paez
+48544	4	Tatuaje Falso	Fito Paez
+48553	4	Te Recuerdo Amanda	Fito Paez
+48556	5	Te Vi	Fito Paez
+48565	3	Tema de malvinas	Fito Paez
+48566	1	Tema de piluso	Fito Paez
+48572	5	Tendre que Volver a Amar	Fito Paez
+48573	2	Tenemos Tanto	Fito Paez
+48577	7	Tengo una Muñeca que Regala Besos	Fito Paez
+48773	2	Todo Termina	Fito Paez
+48799	3	Tráfico por Katmandu	Fito Paez
+48804	5	Tratame Bien	Fito Paez
+48809	10	Tres Agujas	Fito Paez
+48835	5	Tu Vida mi Vida	Fito Paez
+48839	5	Tumbas de la Gloria	Fito Paez
+48868	6	Un Angel abrio Alas	Fito Paez
+48869	2	Un Beso y una Flor	Fito Paez
+48876	3	Un Rosario en Budapest	Fito Paez
+48917	3	Urgente Amar	Fito Paez
+48924	1	Vale	Fito Paez
+48936	2	Vengo del Fin	Fito Paez
+48979	5	Volver a mi	Fito Paez
+49172	2	Y Dale Alegría a mi Corazón	Fito Paez
+49195	3	Yo te Amo	Fito Paez
+49259	3	Zamba del Cielo	Fito Paez
+68083	10	Alguna Vez Voy A Ser Libre	Fito Paez
+73034	5	Taquicardia	Fito Paez
+73510	5	Tu sonrisa inolvidable	Fito Paez
+75320	3	Den Paei Na Leei	Nikos Vertis
+83492	1	La Paella	Popular
+84467	3	Not a Phase	Jessie Paege, Lucy & La Mer
+90533	8	Narciso Y Quasimodo	Fito Paez
+106872	10	Ambar Violeta	Fito Paez
+135554	2	Skeleton	Jessie Paege
+136937	10	Viejo Mundo	Fito Paez
+142939	5	Paesaggio	Iosonouncane
+143073	4	Phantom	Jessie Paege
+145198	4	Un Rosarino En Budapest	Fito Paez
+149376	2	Il paese delle favole	Nomadi
+155432	9	Cancion Sobre Cancion	Fito Paez
+155874	3	Cuervos En Casa	Fito Paez
+157707	4	i killed peter pan	Jessie Paege
+170933	8	Tus regalos deberían de llegar	Fito Paez
+179133	3	Track Track	Fito Paez
+181780	3	Diary of a Wimpy Kid	John Paesano
+199549	5	Chiquilín de Bachín	Amelita Baltar, Fito Paez
+202493	2	La Canción de las Bestias	Fito Paez
+208442	4	Buenos Aires	Fito Paez
+216875	4	Avui fas anys	Dijous Paella
+218098	4	Delitto di paese	Fabrizio De André
+218643	3	Exit Us	James Paek
+246102	3	How Would You Feel (Paean)	Louis Berry
+253708	5	El Mundo Entero	Fito Paez, Ruben Rada
+256704	3	Nel paese che sembra una scarpa	The Zen Circus
+265602	4	Paesaggi stranieri	La rappresentante di lista
+273848	2	Paese	Nicola Di Bari
+289708	3	Per Questo Paese	Emma
+343869	5	Il paese dei balocchi	Edoardo Bennato
+375831	5	La Paella	Los Enemigos

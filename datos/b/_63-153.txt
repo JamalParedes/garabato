@@ -1,47 +1,47 @@
-9543	3	Le cœur des filles	A2h
-12901	2	Bobo au cœur	Dadju
-22294	5	Cœur noir	Eva
-29934	3	Comme des enfants	Cœur De Pirate
-32871	4	Cœur croisé	Polo & Pan
-39430	5	Cœur	Clara Luciani
-46735	2	Brutal Hearts	Bedouin Soundclash, Cœur De Pirate
-51333	6	Donne-moi ton cœur	Louane
-56212	4	Golden Baby	Cœur De Pirate
-62605	2	Place de la République	Cœur De Pirate
-65095	2	Dans la nuit	Cœur De Pirate, Loud
-65907	3	Haut les mains (Donne-moi ton cœur)	Ottawan
-71910	2	La petite mort	Cœur De Pirate
-73830	3	T'es belle	Cœur De Pirate
-76484	3	Francis	Cœur De Pirate
-84606	7	Roi de mon cœur	Horizon Louange
-89265	4	Le cœur en exil	Images
-99993	3	Cap Diamant	Cœur De Pirate
-109442	6	Le cœur du monde	Bernard Lavilliers
-110454	3	On s'aimera toujours	Cœur De Pirate
-110708	5	Place De Mon Cœur	Eiffel
-119801	3	Un cœur sous la neige	Princesse
-122331	1	Ensemble	Cœur De Pirate
-122609	2	Fondu au noir	Cœur De Pirate
-124762	5	Mon cœur te dit je t'aime	Frédéric François
-125224	5	On se sait par cœur	Calogero, Clara Luciani
-125577	1	Pour un infidèle	Cœur De Pirate
-136614	3	Ava	Cœur De Pirate
-137148	3	C'était salement romantique	Cœur De Pirate
-141229	3	Off to Sleep	Cœur De Pirate
-141689	2	Printemps	Cœur De Pirate
-142081	3	Saint-Laurent	Cœur De Pirate
-153967	3	Corbeau	Cœur De Pirate
-156419	1	L'homme au cœur blessé	Georges Moustaki
-168257	2	Une complainte dans le vent	Cœur De Pirate
-185698	2	Tu peux crever là-bas	Cœur De Pirate
-196120	7	Avec la tête, avec le cœur	Claude François
-201396	3	Plan à trois	Cœur De Pirate
-212408	3	Tu Vivras Toujours Dans Mon Cœur	Ginette Reno
-240652	2	Cœur déjà pris	Alizée
-251542	4	Le cœur en deux	Johnny Hallyday
-253108	2	Prière d'une mère / Le cœur ne vieillit pas / Mon enfant je te pardonne	Guylaine Tanguay
-286562	6	Un cœur qui se bat	Pierre Rapsat
-309235	4	Au cœur de la nuit	Barbara
-347069	2	La fille au cœur d'acier	Jacques Higelin
-354997	3	Le cœur fenouil	Oldelaf
-362988	2	Le cœur gros	Hugues Aufray
+10191	3	Le cœur des filles	A2h
+13671	2	Bobo au cœur	Dadju
+23728	5	Cœur noir	Eva
+31848	3	Comme des enfants	Cœur De Pirate
+35031	4	Cœur croisé	Polo & Pan
+41799	5	Cœur	Clara Luciani
+49802	2	Brutal Hearts	Bedouin Soundclash, Cœur De Pirate
+54540	6	Donne-moi ton cœur	Louane
+59575	4	Golden Baby	Cœur De Pirate
+66297	2	Place de la République	Cœur De Pirate
+69040	2	Dans la nuit	Cœur De Pirate, Loud
+70047	3	Haut les mains (Donne-moi ton cœur)	Ottawan
+76938	2	La petite mort	Cœur De Pirate
+79115	3	T'es belle	Cœur De Pirate
+82332	3	Francis	Cœur De Pirate
+91255	7	Roi de mon cœur	Horizon Louange
+96263	4	Le cœur en exil	Images
+107542	3	Cap Diamant	Cœur De Pirate
+117853	6	Le cœur du monde	Bernard Lavilliers
+118883	3	On s'aimera toujours	Cœur De Pirate
+119141	5	Place De Mon Cœur	Eiffel
+128566	3	Un cœur sous la neige	Princesse
+131308	1	Ensemble	Cœur De Pirate
+131603	2	Fondu au noir	Cœur De Pirate
+133925	5	Mon cœur te dit je t'aime	Frédéric François
+134425	5	On se sait par cœur	Calogero, Clara Luciani
+134804	1	Pour un infidèle	Cœur De Pirate
+146453	3	Ava	Cœur De Pirate
+146990	3	C'était salement romantique	Cœur De Pirate
+151097	3	Off to Sleep	Cœur De Pirate
+151569	2	Printemps	Cœur De Pirate
+151964	3	Saint-Laurent	Cœur De Pirate
+164628	3	Corbeau	Cœur De Pirate
+167164	1	L'homme au cœur blessé	Georges Moustaki
+179317	2	Une complainte dans le vent	Cœur De Pirate
+197239	2	Tu peux crever là-bas	Cœur De Pirate
+207965	7	Avec la tête, avec le cœur	Claude François
+213285	3	Plan à trois	Cœur De Pirate
+224505	3	Tu Vivras Toujours Dans Mon Cœur	Ginette Reno
+253250	2	Cœur déjà pris	Alizée
+264253	4	Le cœur en deux	Johnny Hallyday
+265855	2	Prière d'une mère / Le cœur ne vieillit pas / Mon enfant je te pardonne	Guylaine Tanguay
+299344	6	Un cœur qui se bat	Pierre Rapsat
+322166	4	Au cœur de la nuit	Barbara
+360000	2	La fille au cœur d'acier	Jacques Higelin
+367928	3	Le cœur fenouil	Oldelaf
+375919	2	Le cœur gros	Hugues Aufray

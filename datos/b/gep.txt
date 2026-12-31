@@ -1,35 +1,35 @@
-5719	3	Hablar de Ti	Gepe
-20783	5	Leichtes Gepäck	Silbermond
-25354	3	Las Flores	Gepe
-26031	3	Ser Amigos	Gepe
-38947	5	Alles Geprobeerd	Het Goede Doel
-41911	4	Timidez	Gepe, Natalia Lafourcade
-63119	3	Sol de Invierno	Gepe, Javiera Mena
-68413	4	Szukaj Mnie	Edyta Geppert
-80904	5	Bailar Bien, Bailar Mal	Carla Morrison, Gepe
-83951	7	Nie Żałuję	Edyta Geppert
-92775	3	Alfabeto	Gepe
-94986	3	Hoy	Gepe
-106245	3	Anders als geplant	Rosenstolz
-113089	5	Zamiast	Edyta Geppert
-118619	3	Sigue Tu Camino	Gepe, Los Auténticos Decadentes
-124599	3	Mastro Geppetto	Edoardo Bennato
-139706	9	Jaka Róża Taki Cierń	Edyta Geppert
-155054	4	Gepaste Afstand	Maan
-183553	3	Platina	Gepe
-195938	3	Anders als geplant	LOTTE
-213288	5	12 Minerales	Gepe
-217378	5	La Vertiente	Gepe
-232174	5	Danza rota	Gepe
-249593	4	Estado de Vista	Gepe
-269738	3	Samoriseva	Gepe
-273777	4	El Gran Mal	Gepe
-275568	4	Las Piedras	Gepe
-289425	3	Gepetto	Optiganally Yours
-303951	4	Gepensioneerd	Willem Vermandere
-316814	2	Geplatzter Knoten	Pohlmann.
-337504	4	Faust	Geppetto & The Whales
-337707	2	Geppetto	Katie O'Connor
-348436	2	Orion	Geppetto & The Whales
-349028	3	Ruts	Geppetto & The Whales
-352679	2	Das war nicht geplant - instrumentiert	Wise Guys
+6134	3	Hablar de Ti	Gepe
+22087	5	Leichtes Gepäck	Silbermond
+27031	3	Las Flores	Gepe
+27740	3	Ser Amigos	Gepe
+41258	5	Alles Geprobeerd	Het Goede Doel
+44447	4	Timidez	Gepe, Natalia Lafourcade
+66830	3	Sol de Invierno	Gepe, Javiera Mena
+72996	4	Szukaj Mnie	Edyta Geppert
+87461	5	Bailar Bien, Bailar Mal	Carla Morrison, Gepe
+90586	7	Nie Żałuję	Edyta Geppert
+100080	3	Alfabeto	Gepe
+102333	3	Hoy	Gepe
+114586	3	Anders als geplant	Rosenstolz
+121567	5	Zamiast	Edyta Geppert
+127333	3	Sigue Tu Camino	Gepe, Los Auténticos Decadentes
+133752	3	Mastro Geppetto	Edoardo Bennato
+149567	9	Jaka Róża Taki Cierń	Edyta Geppert
+165778	4	Gepaste Afstand	Maan
+195022	3	Platina	Gepe
+207783	3	Anders als geplant	LOTTE
+225412	5	12 Minerales	Gepe
+229522	5	La Vertiente	Gepe
+244495	5	Danza rota	Gepe
+262268	4	Estado de Vista	Gepe
+282520	3	Samoriseva	Gepe
+286559	4	El Gran Mal	Gepe
+288350	4	Las Piedras	Gepe
+302261	3	Gepetto	Optiganally Yours
+316882	4	Gepensioneerd	Willem Vermandere
+329745	2	Geplatzter Knoten	Pohlmann.
+350435	4	Faust	Geppetto & The Whales
+350638	2	Geppetto	Katie O'Connor
+361367	2	Orion	Geppetto & The Whales
+361959	3	Ruts	Geppetto & The Whales
+365610	2	Das war nicht geplant - instrumentiert	Wise Guys

@@ -1,36 +1,36 @@
-5873	3	Missili	Frah Quintale, Giorgio Poi
-7323	3	Gli occhi	Frah Quintale
-7986	4	8 miliardi di persone	Frah Quintale
-8569	3	Nei treni la notte	Frah Quintale
-13242	3	Hai visto mai	Frah Quintale
-14666	3	Due ali	Frah Quintale
-18438	3	Gravità	Frah Quintale
-20019	3	Chapeau	Carl Brave, Frah Quintale
-26469	2	Venere e Marte	Frah Quintale, Marco Mengoni, Takagi & Ketra
-27045	4	Buio di giorno	Frah Quintale
-28077	4	Lambada	Frah Quintale
-28089	4	Le cose sbagliate	Frah Quintale
-29919	4	Colpa del vino	Frah Quintale
-33186	4	Floppino	Frah Quintale
-35636	5	Appartamento	Frah Quintale, MACE, Venerus
-41635	4	Stupefacente	Frah Quintale
-44164	1	Le sigarette	Frah Quintale
-46703	3	Branchie	Frah Quintale
-53626	2	Sì può darsi	Frah Quintale
-53756	4	Sosta	Frah Quintale
-54261	2	Tornado	Frah Quintale
-58182	4	Sempre bene	Frah Quintale
-59412	2	Accattone	Frah Quintale
-59521	2	Allucinazioni	Frah Quintale, IRBIS
-62563	3	Pelle	Frah Quintale
-65000	3	Contento	Frah Quintale
-67961	3	Se avessi saputo	Frah Quintale
-70079	3	Cardio	Frah Quintale
-73341	2	Sassi	Frah Quintale
-76360	2	Fare su	Frah Quintale
-94326	1	Farmacia	Frah Quintale
-101106	3	Gabbiani	Frah Quintale
-109371	5	La notte mi chiama	Frah Quintale
-111102	2	Sabato nel parco	Frah Quintale
-115047	3	Faccia della notte	Frah Quintale
-219095	2	Promises	Nils Frahm, The Presets
+6311	3	Missili	Frah Quintale, Giorgio Poi
+7876	3	Gli occhi	Frah Quintale
+8539	4	8 miliardi di persone	Frah Quintale
+9135	3	Nei treni la notte	Frah Quintale
+14029	3	Hai visto mai	Frah Quintale
+15521	3	Due ali	Frah Quintale
+19585	3	Gravità	Frah Quintale
+21271	3	Chapeau	Carl Brave, Frah Quintale
+28211	2	Venere e Marte	Frah Quintale, Marco Mengoni, Takagi & Ketra
+28812	4	Buio di giorno	Frah Quintale
+29879	4	Lambada	Frah Quintale
+29891	4	Le cose sbagliate	Frah Quintale
+31833	4	Colpa del vino	Frah Quintale
+35347	4	Floppino	Frah Quintale
+37810	5	Appartamento	Frah Quintale, MACE, Venerus
+44163	4	Stupefacente	Frah Quintale
+46981	1	Le sigarette	Frah Quintale
+49770	3	Branchie	Frah Quintale
+56864	2	Sì può darsi	Frah Quintale
+56998	4	Sosta	Frah Quintale
+57507	2	Tornado	Frah Quintale
+61682	4	Sempre bene	Frah Quintale
+62988	2	Accattone	Frah Quintale
+63097	2	Allucinazioni	Frah Quintale, IRBIS
+66254	3	Pelle	Frah Quintale
+68922	3	Contento	Frah Quintale
+72477	3	Se avessi saputo	Frah Quintale
+74928	3	Cardio	Frah Quintale
+78575	2	Sassi	Frah Quintale
+82194	2	Fare su	Frah Quintale
+101669	1	Farmacia	Frah Quintale
+108823	3	Gabbiani	Frah Quintale
+117778	5	La notte mi chiama	Frah Quintale
+119542	2	Sabato nel parco	Frah Quintale
+123604	3	Faccia della notte	Frah Quintale
+231243	2	Promises	Nils Frahm, The Presets

@@ -1,205 +1,382 @@
-2151	2	Nieves De Enero	Chalino Sanchez, Los Amables Del Norte
-3592	2	Baraja de Oro	Chalino Sanchez
-4839	3	Chalk Outlines	CHINCHILLA, Ren
-5454	2	Aao Milo Chalo	Irshad Kamil, Pritam, Shaan
-5476	4	Alma Enamorada	Banda Brava, Chalino Sanchez
-5553	2	Challa	A.R. Rahman, Gulzar, Rabbi
-6454	1	Florita Del Alma	Chalino Sanchez, Los Amables Del Norte
-6507	2	Hermanos Mata	Chalino Sanchez, Los Amables Del Norte
-8229	1	El Navegante	Chalino Sanchez, Los Amables Del Norte
-9158	2	Chal Ghar Chalen	Arijit Singh, Mithoon
-10322	5	Chal Wahan Jaate Hain	Arijit Singh
-10323	2	Chalouper	Gaël Faye
-10427	3	Doom Crossing: Eternal Horizons	Natalia Natchan, The Chalkeaters
-11562	5	Chalte Chalte	Anand Bakshi, Ishaan, Jatin-Lalit
-12633	2	Una Tarde	Chalino Sanchez, Los Amables Del Norte
-14478	3	Bowsette	Meret Giddy, Nekro G, The Chalkeaters
-19556	4	Tu Chale	Arijit Singh, Shreya Ghoshal
-20980	2	Mujhe Kaise, Pata Na Chala	Meet Bros., Papon
-21060	2	Nocturno A Rosario	Chalino Sanchez, Los Amables Del Norte
-21888	3	000000	A.CHAL
-22212	2	Carta De Luto	Chalino Sanchez, Los Amables Del Norte
-24518	1	Chalawa	Yaniss Odua
-24594	2	Coquio Castro	Chalino Sanchez, Los Amables Del Norte
-25482	3	Luna Cautiva	Los Chalchaleros
-30151	3	El Dos Dedos	Chalino Sanchez
-30707	2	Jeete Hain Chal	Kavita Seth
-31035	2	Milon Chala	Ashu Shukla
-35516	5	Aao Chalein	Taba Chake
-36560	3	Hallelujah Challenge Praise Medley	Nathaniel Bassey
-42307	2	Zamba de Mi Esperanza	Jorge Cafrune, Los Chalchaleros
-42879	2	Chalk Tablet Towers	Gorillaz, St. Vincent
-44288	5	Love N Hennessy	A.CHAL
-46339	1	Algundiavacaer	Chalart58, Manu Chao
-46990	2	Cuatro Espadas	Chalino Sanchez, Los Amables Del Norte
-47413	2	Flor Margarita	Chalino Sanchez
-49020	2	Por Una Rencilla Vieja	Banda Brava, Chalino Sanchez
-49809	4	The Unicorn	Chalmeris
-50991	2	Challengers	The New Pornographers
-52435	3	La vecina del patio	Chalart58, Manu Chao, Matah
-52582	3	Lock Me Up (Quarantine Song)	Idrise, The Chalkeaters
-55090	4	Bahon Mein Chale Aao	Lata Mangeshkar, Tabassum
-57170	2	Main Zindagi Ka Saath Nibhata Chala Gaya	Mohammed Rafi
-58318	1	Solo Los Tontos	El Chalinillo
-59400	4	Aa Chal Ke Tujhe	Kishore Kumar
-61741	2	Le Chal Mujhe 2.0	Yeshua Ministries
-61957	2	Luna Tucumana	Los Chalchaleros
-64876	3	Chalupy welcome to	Zbigniew Wodecki
-67494	2	Paisaje de Catamarca	Los Chalchaleros
-71791	1	Just Thinking	Chali 2na, Slightly Stoopid
-74207	3	To the Light	A.CHAL
-81300	1	Chacarera de un triste	Los Chalchaleros
-81303	1	Chalana	Almir Sater
-81304	1	Chalk Dust Torture	Phish
-83701	2	Merceditas	Los Chalchaleros
-86066	2	White Chalk	PJ Harvey
-86351	3	A Que Volver	Los Chalchaleros
-86971	7	Breathtaking	Natalia Natchan, The Chalkeaters
-87134	2	Chal Dil Merey	Ali Zafar
-87701	2	El arriero va	Los Chalchaleros
-87726	2	El Taxista	El Chalinillo
-89100	3	Khoon Chala	A.R. Rahman, Mohit Chauhan
-94717	3	Hada chalada	Bunbury
-99248	1	Achha Ji Main Haari Chalo	Asha Bhosle, Mohammed Rafi
-100705	2	El Pedido	Santiago Chalar
-104763	3	Teen Challenge	Great Grandpa
-105927	1	100 Grados	A.CHAL, Lali
-110277	3	No Me Dejes	Chala Madre
-113496	2	April Fool	Chalk Circle
-114131	1	Chacarera del finao	Los Chalchaleros
-114864	4	El Cocherito	Los Chalchaleros
-121478	4	Chaleco	ataquemos
-128341	2	Al Jardín de la República	Los Chalchaleros
-132917	4	No Vuelve	Chala Madre
-137268	1	Chalte Chalte	Atif Aslam, Tanishk Bagchi
-140406	3	Love Sparks Chalte Chalte	Jal
-142115	2	Sargento Cabral	Los Chalchaleros
-143784	4	Vos Lo Ves	Chala Madre
-144350	3	Zamba del Grillo / Lloraré / López Pereyra / Angélica / Engañera / Córdoba Linda / De Mi Esperanza	Los Chalchaleros
-145521	3	Chal Kahin Door Nikal Jayen	Kishore Kumar, Lata Mangeshkar, Mohammed Rafi
-145860	3	Cuerpo Sin Alma	Chala Rasta
-148323	1	Lagano	Challe Salle
-152842	3	Agitando Pañuelos	Los Chalchaleros
-156658	1	Libre Para Qué?	Chala Rasta
-159500	3	The Challenge	Christine McVie
-161929	4	Chalo Tumko Lekar, Pt. 1	Neelesh Misra, Shreya Ghoshal
-162756	1	Entre San Juan Y Mendoza	Los Chalchaleros
-163428	2	Hanuman Chalisa (slow)	Krishna Das
-168991	1	Zorro	A.CHAL
-169141	5	Aa Ab Laut Chalen	Lata Mangeshkar, Mukesh
-173041	2	La Cuartelera	Eduardo Falú, Los Chalchaleros
-176657	2	Tin Cup Chalice	Jimmy Buffett
-178925	4	Chala Vahi Des	Jonny Greenwood, Shye Ben Tzur, The Rajasthan Express
-178926	7	Chalmette Sunsets	Tuba Skinny
-179362	2	Debajo de la morera	Los Chalchaleros
-183558	4	Plaza 9 de julio	Los Chalchaleros
-185186	3	The Girl Running	Jess Chalker, Passenger
-190795	4	La flor de la canela	Los Chalchaleros
-195854	4	Alma de Nogal	Los Chalchaleros
-196820	4	Chala Man	Diego Torres
-196821	3	Chalo Ek Baar Phir Se	Mahendra Kapoor
-200644	5	My Favorite Way	Black Drawing Chalks
-202785	3	Thandri Deva	Christopher Chalurkar, JCGG EKKLESIA
-202849	4	The Chalet Lines	Belle and Sebastian
-205614	2	Chalk Line	Strike Anywhere
-210468	2	Raju Chal Raju	Kishore Kumar, R. D. Burman
-210604	2	Rigoberto Campos	Chalino Sanchez, El Monarca De Sinaloa
-212397	1	Tu Jahan Chalega	Lata Mangeshkar
-213359	3	A los Chalchas	Los Chalchaleros
-215966	3	Gracias a la Vida	Los Chalchaleros
-217453	2	Le Chaland	Pigalle
-219627	5	Séptimo Hijo	Chala Rasta
-219804	2	Ski Chalet	Futurebirds
-222606	3	Baila Conmigo	Chala Rasta
-223131	2	Chal Diye	Zeb & Haniya
-223955	4	El Coyuyo y la Tortuga	Los Chalchaleros
-230575	2	Zamba del Adiós	Los Chalchaleros
-239087	3	Zamba del regreso	Los Chalchaleros
-239502	3	Amor y fiesta	Los Chalchaleros
-240549	2	Corrido de Olegario	Adan Chalino Sanchez
-243183	4	Le chalet	Albin de la Simone
-245950	4	Te Dejo Mi Verdad	Los Chalchaleros
-251253	3	Juntito al Fogón	Los Chalchaleros
-253715	3	Sidewalk Chalk	Annalise Emerick
-256960	5	Chal Ri Sajni Ab Kya Soche	Mukesh
-256961	1	Chalk Up Another One	The Bluegrass Album Band
-257285	1	Cueca De La Viña Nueva	Los Chalchaleros
-258829	2	I Am the Challenger	Fireworks
-259681	4	La Isla	Chala Madre
-260701	4	Niña serrana	Los Chalchaleros
-263332	3	Vamos por Otra	Chala Madre
-264019	2	20th Century Boy	Chalk Circle
-265029	2	Chal Akela Chal Akela	Mukesh
-265030	1	Chale Ho Tum Khuda Ke Sath	Ernest Mall
-265031	4	Chalk The Cracks	Seaweed
-266904	2	I Ain't Leavin' Without Your Love	Chaley Rose, Jonathan Jackson, Nashville Cast
-267774	3	La Sanlorenceña	Los Chalchaleros
-268364	3	Me Hiciste Mal	Los Chalchaleros
-271182	3	Tum Bhi Chalo Hum Bhi Chale	Asha Bhosle, Kishore Kumar
-273005	2	Chalk	Blanco White
-278909	2	Último Round	Chala Rasta
-280003	2	Anastacio Pacheco	Chalino Sanchez
-280682	3	Chaley Thay Saath	Junoon
-283151	4	La chaleur	Bertrand Belin
-284586	2	Piel De Rancho	Los Chalchaleros
-288244	1	Capital de la Apariencia	Chala Madre
-288296	2	Chalak Tumi	Arnob
-288462	4	Conciencia	Chala Rasta
-289049	2	Eretz Zavat Chalav	The Beit Rothschild Singers with Effi Netzer
-293847	2	Tierra salteña	Los Chalchaleros
-295102	4	Ami Kon Pathe Je Chali	Manna Dey
-295748	2	Chaleco Antibalas	Las Morochas
-296312	2	Done Runnin'	Chaley Rose, Nashville Cast
-296501	5	En Dos	Chala Madre
-296843	1	Gatito de un Carnaval	Los Chalchaleros
-301905	2	Zamba De Enamorar	Los Chalchaleros
-302817	2	Candombe	Chala Rasta
-303148	2	Cuando Se Me Escape El Alma	Los Chalchaleros
-304174	4	Ham Chhod Chale Hain Mehfil Ko	Mukesh
-304943	3	Jah Man	Chala Rasta
-305408	4	Little Chalk Blue	John Lawton, Roger Glover
-306722	2	Remolinos	Los Chalchaleros
-307985	3	Tiempo Cereal	Los Chalchaleros
-309148	2	Añoranzas / La Sixto Violín / Si de Cantar Se Trata / Piel de Rancho / Aspa Sumaj / Chacarera del Finado	Los Chalchaleros
-309662	2	Chacarera del Triste	Los Chalchaleros
-309993	4	Desabrazados	Chala Rasta
-310833	1	Haule Haule Chalo Mere Sajna	Asha Bhosle
-312125	2	Man of Chalk	Keywest
-315658	2	Blue Chalk	John Gorka
-315881	2	Chalk Stars	Animal Kingdom
-316250	2	Diamantes	Chala Rasta
-317718	2	Justa Pastora	Los Chalchaleros
-320514	2	Vivir	Chala Madre
-321077	2	Aa Chalein Hum Kahin	Arnav Maggo
-321817	2	Cantale Chango a mi tierra	Los Chalchaleros
-322275	2	Diamantes de lata	Chala Rasta
-323143	1	Grito de guerra	Chala Rasta
-324237	5	La Guitarra Perdida	Los Chalchaleros
-329320	2	Dhai Din Na Jawani Naal Chaldi	Jagjit Singh
-332013	3	Milagrero	Chala Rasta
-332865	1	Prenda de mi alma	Chalino Sanchez
-332966	3	Raices	Chala Rasta
-336210	3	Blue Chalk	Red Horse
-336506	2	Chaloupe	Avec pas d'casque
-339146	4	La Parca	Chala Rasta
-340123	3	Niña Dormida	Los Chalchaleros
-340563	5	Peremptory Challenge	Allister
-343236	2	Zamba Del Tiempo Verde	Los Chalchaleros
-343489	2	Aire	Chala Rasta
-344422	1	Challenge The Gods	Matthew Sweet
-345104	1	Easy Lovin' You	Chalee Tennison
-345312	2	Estando Lejos De Salta	Los Chalchaleros
-345630	2	Gatito para Mi Canto	Los Chalchaleros
-347081	2	La Memoria	Chala Rasta
-349071	2	Santafesino De Veras	Los Chalchaleros
-353353	1	Fight Down We Chalwa	Josh Heinrichs
-355343	3	Lucero	Chala Rasta
-360185	3	Chale Aana	Armaan Malik
-364244	1	Para Decirle a Mi Vieja	El Chalinillo
-364247	4	Para Que No Me Olvides	Santiago Chalar
-368340	3	Chalaco	Escaso Aporte
-368341	3	Chalk	Richie Furay
-368790	2	Del mote	Los Chalchaleros
-369618	3	Fui Tan Feliz	Adan Chalino Sanchez
-371100	3	Kyun Chalti Hai Pawan (Na Tum Jano Na Hum)	Lucky Ali
-373418	3	Sidewalk Chalk	Anna Graceman
+2209	2	Nieves De Enero	Chalino Sanchez, Los Amables Del Norte
+3952	2	Baraja de Oro	Chalino Sanchez
+5199	3	Chalk Outlines	CHINCHILLA, Ren
+5814	2	Aao Milo Chalo	Irshad Kamil, Pritam, Shaan
+5839	4	Alma Enamorada	Banda Brava, Chalino Sanchez
+5930	2	Challa	A.R. Rahman, Gulzar, Rabbi
+6955	1	Florita Del Alma	Chalino Sanchez, Los Amables Del Norte
+7017	2	Hermanos Mata	Chalino Sanchez, Los Amables Del Norte
+8786	1	El Navegante	Chalino Sanchez, Los Amables Del Norte
+9754	2	Chal Ghar Chalen	Arijit Singh, Mithoon
+11052	5	Chal Wahan Jaate Hain	Arijit Singh
+11053	2	Chalouper	Gaël Faye
+11160	3	Doom Crossing: Eternal Horizons	Natalia Natchan, The Chalkeaters
+12328	5	Chalte Chalte	Anand Bakshi, Ishaan, Jatin-Lalit
+13399	2	Una Tarde	Chalino Sanchez, Los Amables Del Norte
+15312	3	Bowsette	Meret Giddy, Nekro G, The Chalkeaters
+20775	4	Tu Chale	Arijit Singh, Shreya Ghoshal
+22303	2	Mujhe Kaise, Pata Na Chala	Meet Bros., Papon
+22384	2	Nocturno A Rosario	Chalino Sanchez, Los Amables Del Norte
+23280	3	000000	A.CHAL
+23636	2	Carta De Luto	Chalino Sanchez, Los Amables Del Norte
+26154	1	Chalawa	Yaniss Odua
+26234	2	Coquio Castro	Chalino Sanchez, Los Amables Del Norte
+27162	3	Luna Cautiva	Los Chalchaleros
+32095	3	El Dos Dedos	Chalino Sanchez
+32716	2	Jeete Hain Chal	Kavita Seth
+33065	2	Milon Chala	Ashu Shukla
+37684	5	Aao Chalein	Taba Chake
+38786	3	Hallelujah Challenge Praise Medley	Nathaniel Bassey
+44866	2	Zamba de Mi Esperanza	Jorge Cafrune, Los Chalchaleros
+45520	2	Chalk Tablet Towers	Gorillaz, St. Vincent
+47125	5	Love N Hennessy	A.CHAL
+49398	1	Algundiavacaer	Chalart58, Manu Chao
+50068	2	Cuatro Espadas	Chalino Sanchez, Los Amables Del Norte
+50511	2	Flor Margarita	Chalino Sanchez
+52169	2	Por Una Rencilla Vieja	Banda Brava, Chalino Sanchez
+52986	4	The Unicorn	Chalmeris
+54194	2	Challengers	The New Pornographers
+55655	3	La vecina del patio	Chalart58, Manu Chao, Matah
+55802	3	Lock Me Up (Quarantine Song)	Idrise, The Chalkeaters
+58368	4	Bahon Mein Chale Aao	Lata Mangeshkar, Tabassum
+60591	2	Main Zindagi Ka Saath Nibhata Chala Gaya	Mohammed Rafi
+61828	1	Solo Los Tontos	El Chalinillo
+62976	4	Aa Chal Ke Tujhe	Kishore Kumar
+65397	2	Le Chal Mujhe 2.0	Yeshua Ministries
+65623	2	Luna Tucumana	Los Chalchaleros
+68764	3	Chalupy welcome to	Zbigniew Wodecki
+71893	2	Paisaje de Catamarca	Los Chalchaleros
+76809	1	Just Thinking	Chali 2na, Slightly Stoopid
+79513	3	To the Light	A.CHAL
+87865	1	Chacarera de un triste	Los Chalchaleros
+87868	1	Chalana	Almir Sater
+87869	1	Chalk Dust Torture	Phish
+90327	2	Merceditas	Los Chalchaleros
+92751	2	White Chalk	PJ Harvey
+93051	3	A Que Volver	Los Chalchaleros
+93719	7	Breathtaking	Natalia Natchan, The Chalkeaters
+93903	2	Chal Dil Merey	Ali Zafar
+94539	2	El arriero va	Los Chalchaleros
+94597	2	El Taxista	El Chalinillo
+96058	3	Khoon Chala	A.R. Rahman, Mohit Chauhan
+100844	4	Chalinet	Vicentico
+102063	3	Hada chalada	Bunbury
+106682	1	Achha Ji Main Haari Chalo	Asha Bhosle, Mohammed Rafi
+108370	2	El Pedido	Santiago Chalar
+112967	3	Teen Challenge	Great Grandpa
+114256	1	100 Grados	A.CHAL, Lali
+118704	3	No Me Dejes	Chala Madre
+121989	2	April Fool	Chalk Circle
+122651	1	Chacarera del finao	Los Chalchaleros
+123405	4	El Cocherito	Los Chalchaleros
+130382	4	Chaleco	ataquemos
+137770	2	Al Jardín de la República	Los Chalchaleros
+142606	4	No Vuelve	Chala Madre
+147115	1	Chalte Chalte	Atif Aslam, Tanishk Bagchi
+150270	3	Love Sparks Chalte Chalte	Jal
+151998	2	Sargento Cabral	Los Chalchaleros
+153680	4	Vos Lo Ves	Chala Madre
+154247	3	Zamba del Grillo / Lloraré / López Pereyra / Angélica / Engañera / Córdoba Linda / De Mi Esperanza	Los Chalchaleros
+155510	3	Chal Kahin Door Nikal Jayen	Kishore Kumar, Lata Mangeshkar, Mohammed Rafi
+155873	3	Cuerpo Sin Alma	Chala Rasta
+158601	1	Lagano	Challe Salle
+163430	3	Agitando Pañuelos	Los Chalchaleros
+167444	1	Libre Para Qué?	Chala Rasta
+170397	3	The Challenge	Christine McVie
+172885	4	Chalo Tumko Lekar, Pt. 1	Neelesh Misra, Shreya Ghoshal
+173727	1	Entre San Juan Y Mendoza	Los Chalchaleros
+174408	2	Hanuman Chalisa (slow)	Krishna Das
+180068	1	Zorro	A.CHAL
+180222	5	Aa Ab Laut Chalen	Lata Mangeshkar, Mukesh
+184207	2	La Cuartelera	Eduardo Falú, Los Chalchaleros
+187891	2	Tin Cup Chalice	Jimmy Buffett
+190229	4	Chala Vahi Des	Jonny Greenwood, Shye Ben Tzur, The Rajasthan Express
+190230	7	Chalmette Sunsets	Tuba Skinny
+190685	2	Debajo de la morera	Los Chalchaleros
+195027	4	Plaza 9 de julio	Los Chalchaleros
+196707	3	The Girl Running	Jess Chalker, Passenger
+198269	1	A Don Amancio	Los Chalchaleros
+198270	1	A Dona Maria Rios	Los Chalchaleros
+198273	2	A Flor de Bombo	Los Chalchaleros
+198293	2	A los Bosques Yo me interno	Los Chalchaleros
+198294	2	A los vallistos	Los Chalchaleros
+198301	2	A mi Cafayate	Los Chalchaleros
+198310	2	A Pepe guirro	Los Chalchaleros
+198321	2	A Pura ashuta	Los Chalchaleros
+198334	2	A su Edad	Los Chalchaleros
+198342	1	A tu Ausencia	Los Chalchaleros
+198344	2	A Ustedes	Los Chalchaleros
+198415	2	Agua y Sol del parana	Los Chalchaleros
+198450	2	Al Dejar Mis Montañas	Los Chalchaleros
+198468	2	Algo Travieso	Los Chalchaleros
+198553	2	Alma challuera	Los Chalchaleros
+198555	2	Alma salteña	Los Chalchaleros
+198600	2	Amalhaya	Los Chalchaleros
+198623	1	Amor y Distancia	Los Chalchaleros
+198665	4	Angelica	Los Chalchaleros
+198691	2	Añoranzas	Los Chalchaleros
+198740	4	Argentina que Canta	Los Chalchaleros
+198762	1	Así me Gusta	Los Chalchaleros
+198809	1	Ay para Navidad	Los Chalchaleros
+198867	1	Baguala de cachi	Los Chalchaleros
+198868	1	Baguala de tacuil	Los Chalchaleros
+198869	1	Baguala del pilcomayo	Los Chalchaleros
+199050	2	Bienhaiga mi Tierra	Los Chalchaleros
+199125	1	Blanco y Azul	Los Chalchaleros
+199369	2	Calle Angosta	Los Chalchaleros
+199381	4	Caminito de mi Pueblo	Los Chalchaleros
+199384	2	Campanitas	Los Chalchaleros
+199426	1	Cantando cruzo el Rio Dulce	Los Chalchaleros
+199427	1	Cantar	Los Chalchaleros
+199428	2	Cantare cuando me Muera	Los Chalchaleros
+199454	3	Carpas de Salta	Los Chalchaleros
+199494	4	Chacarera del Tren mixto	Los Chalchaleros
+199495	1	Chakay Manta	Los Chalchaleros
+199502	1	Changuito Lustrador	Los Chalchaleros
+199512	2	Chayita del Solitario	Los Chalchaleros
+199548	2	Chiquilín	Los Chalchaleros
+199622	2	Cocherito	Los Chalchaleros
+199623	3	Cochero de Plaza	Los Chalchaleros
+199709	2	Con tu Recuerdo	Los Chalchaleros
+199735	3	Copla de Ausencia	Los Chalchaleros
+199736	2	Coplas a la Luna	Los Chalchaleros
+199737	2	Coplas vallistas	Los Chalchaleros
+199740	2	Corazón de lapacho	Los Chalchaleros
+199741	1	Corazón de quebracho	Los Chalchaleros
+199742	2	Corazones Amantes	Los Chalchaleros
+199743	1	Corazones Partidos	Los Chalchaleros
+199745	2	Córdoba Linda	Los Chalchaleros
+199818	2	Cuado me Acuerdo de Salta	Los Chalchaleros
+199825	1	Cuando Yo me Muera	Los Chalchaleros
+199829	1	Cueca de los regadores	Los Chalchaleros
+199831	2	Cuentacuspa	Los Chalchaleros
+199832	2	Cuéntale a tu Nino	Los Chalchaleros
+199848	2	Cuyana cosechadora	Los Chalchaleros
+199934	4	De Tiempo en Tiempo	Los Chalchaleros
+199935	2	De un Tiempo Ido	Los Chalchaleros
+200197	3	Donosa del Carnaval	Los Chalchaleros
+200202	3	Dos en un Sueño	Los Chalchaleros
+200354	2	El Agua Pasa las Piedras no	Los Chalchaleros
+200359	3	El Árbol	Los Chalchaleros
+200360	3	El Arriero	Los Chalchaleros
+200365	3	El carrerito	Los Chalchaleros
+200366	1	El castiquichua	Los Chalchaleros
+200375	2	El Encuentro	Los Chalchaleros
+200390	1	El mareao	Los Chalchaleros
+200397	2	El picahueso	Los Chalchaleros
+200400	2	El pujillay	Los Chalchaleros
+200404	2	El Sacha Cantor	Los Chalchaleros
+200405	2	El siestero	Los Chalchaleros
+200410	2	El Ultimo carpero	Los Chalchaleros
+200412	2	El upialo	Los Chalchaleros
+200451	3	En Esta Zamba Ausente	Los Chalchaleros
+200456	4	En mi Recuerdo	Los Chalchaleros
+200459	3	En un Burrito orejon	Los Chalchaleros
+200488	2	Entierro de Jaime Dávalos	Los Chalchaleros
+200492	3	Entre la Noche y Yo	Los Chalchaleros
+200493	3	Entre las vinas	Los Chalchaleros
+200494	3	Entre Mar y Cordillera	Los Chalchaleros
+200524	2	Espérame Donosa	Los Chalchaleros
+200526	3	Esquiva	Los Chalchaleros
+200793	3	Flor de la Canela	Los Chalchaleros
+200957	1	Gatito para una Copla	Los Chalchaleros
+201204	2	Guitarrero	Los Chalchaleros
+201205	3	Guitarrero Soy	Los Chalchaleros
+201214	2	Ha llegao la nochebuena	Los Chalchaleros
+201216	4	Hacia el Final	Los Chalchaleros
+202214	4	Jamás	Los Chalchaleros
+202300	3	Jugueteando	Los Chalchaleros
+202309	1	Juntando Sueños	Los Chalchaleros
+202312	4	Juro Amarte	Los Chalchaleros
+202353	2	Kai plazapi	Los Chalchaleros
+202480	5	La Argentina que Yo Quiero	Los Chalchaleros
+202481	2	La Armando saavedra	Los Chalchaleros
+202482	2	La artillera	Los Chalchaleros
+202483	2	La Atamisqueña	Los Chalchaleros
+202486	1	La bandena	Los Chalchaleros
+202488	1	La Blanca Rosa	Los Chalchaleros
+202489	4	La bochinchera	Los Chalchaleros
+202490	4	La Buena Moza	Los Chalchaleros
+202492	3	La camposantena	Los Chalchaleros
+202495	3	La Candelaria	Los Chalchaleros
+202502	3	La cerrilena	Los Chalchaleros
+202519	2	La Engañera	Los Chalchaleros
+202524	4	La flor de la canela	Los Chalchaleros
+202536	3	La llamadora	Los Chalchaleros
+202538	2	La Lopez Pereyra	Los Chalchaleros
+202539	2	La maduradita	Los Chalchaleros
+202540	2	La Mayor	Los Chalchaleros
+202543	3	La Misma Estrella	Los Chalchaleros
+202545	2	La mocita	Los Chalchaleros
+202547	5	La Noche Final	Los Chalchaleros
+202548	2	La nochera	Los Chalchaleros
+202549	1	La overa	Los Chalchaleros
+202554	2	La pockoy Pacha	Los Chalchaleros
+202559	2	La proposicion	Los Chalchaleros
+202561	2	La recordada	Los Chalchaleros
+202562	1	La resentida	Los Chalchaleros
+202565	2	La Sixto Violin	Los Chalchaleros
+202571	2	La trasnochada	Los Chalchaleros
+202572	3	La tristesita	Los Chalchaleros
+202573	2	La Tucumanita	Los Chalchaleros
+202577	2	La Yerba Mora	Los Chalchaleros
+202690	2	Lejos	Los Chalchaleros
+202869	2	Lloraré	Los Chalchaleros
+202939	3	Los ejes de mi Carreta	Los Chalchaleros
+202943	1	Los Sesenta granaderos	Los Chalchaleros
+203112	2	Mama Vieja	Los Chalchaleros
+203123	1	Mandinga abrime la Puerta	Los Chalchaleros
+203230	2	Mercedita	Los Chalchaleros
+203261	1	Mi Gatito Pardo	Los Chalchaleros
+203438	3	Mujer y Amiga	Los Chalchaleros
+204053	2	Paisaje Colombiano	Los Chalchaleros
+204072	2	Para que	Los Chalchaleros
+204075	4	Para Volver a Querer	Los Chalchaleros
+204109	4	Patios de la Casa Vieja	Los Chalchaleros
+204133	4	Penita Linda	Los Chalchaleros
+204156	2	Pero Miren si Sera	Los Chalchaleros
+204186	2	Pinceladas del Pago	Los Chalchaleros
+204257	3	Por la Cuesta del totoral	Los Chalchaleros
+204297	2	Prenda robada	Los Chalchaleros
+204362	3	Pueblito Viejo	Los Chalchaleros
+204364	1	Pujllay	Los Chalchaleros
+204407	2	Que Seas Vos	Los Chalchaleros
+204430	2	Quiero nombrar a mi Pago	Los Chalchaleros
+204512	2	Recuerdos de pucara	Los Chalchaleros
+204766	3	Sapo Cancionero	Los Chalchaleros
+204995	1	Si de Cantar se Trata	Los Chalchaleros
+205006	2	Si te Vas	Los Chalchaleros
+205022	4	Siempre Poeta	Los Chalchaleros
+206305	2	Tonada del Viejo Amor	Los Chalchaleros
+206334	3	Total que	Los Chalchaleros
+206373	4	Tristeza de Navidad	Los Chalchaleros
+206401	3	Tu como la Flores	Los Chalchaleros
+206485	2	Una Lágrima	Los Chalchaleros
+206618	3	Vidala del nombrador	Los Chalchaleros
+206638	1	Viva la Cueca	Los Chalchaleros
+206643	4	Vivo en tu Amor	Los Chalchaleros
+207188	2	Yo Vendo Unos Ojos Negros	Los Chalchaleros
+207329	4	Zamba Adentro	Los Chalchaleros
+207330	3	Zamba correntina	Los Chalchaleros
+207331	3	Zamba de la Soledad	Los Chalchaleros
+207332	4	Zamba de los Chalchaleros	Los Chalchaleros
+207333	1	Zamba de los Yuyos	Los Chalchaleros
+207334	4	Zamba de Marzo	Los Chalchaleros
+207335	3	Zamba de mi Soledad	Los Chalchaleros
+207336	2	Zamba de un Triste	Los Chalchaleros
+207338	2	Zamba del Grillo	Los Chalchaleros
+207339	2	Zamba del Tiempo Amor	Los Chalchaleros
+207340	1	Zamba Enamorada	Los Chalchaleros
+207341	2	Zamba para Bailar	Los Chalchaleros
+207342	4	Zamba para Javier	Los Chalchaleros
+207343	3	Zambita del misachico	Los Chalchaleros
+207344	2	Zambita del Musiquero	Los Chalchaleros
+207345	1	Zambita para Llegar	Los Chalchaleros
+207696	4	Alma de Nogal	Los Chalchaleros
+208671	4	Chala Man	Diego Torres
+208672	3	Chalo Ek Baar Phir Se	Mahendra Kapoor
+212530	5	My Favorite Way	Black Drawing Chalks
+214684	3	Thandri Deva	Christopher Chalurkar, JCGG EKKLESIA
+214748	4	The Chalet Lines	Belle and Sebastian
+217547	2	Chalk Line	Strike Anywhere
+222531	2	Raju Chal Raju	Kishore Kumar, R. D. Burman
+222671	2	Rigoberto Campos	Chalino Sanchez, El Monarca De Sinaloa
+224494	1	Tu Jahan Chalega	Lata Mangeshkar
+225483	3	A los Chalchas	Los Chalchaleros
+228104	3	Gracias a la Vida	Los Chalchaleros
+229597	2	Le Chaland	Pigalle
+231778	5	Séptimo Hijo	Chala Rasta
+231955	2	Ski Chalet	Futurebirds
+234775	3	Baila Conmigo	Chala Rasta
+235310	2	Chal Diye	Zeb & Haniya
+236146	4	El Coyuyo y la Tortuga	Los Chalchaleros
+242809	2	Zamba del Adiós	Los Chalchaleros
+251673	3	Zamba del regreso	Los Chalchaleros
+252091	3	Amor y fiesta	Los Chalchaleros
+253147	2	Corrido de Olegario	Adan Chalino Sanchez
+255795	4	Le chalet	Albin de la Simone
+258571	4	Te Dejo Mi Verdad	Los Chalchaleros
+263941	3	Juntito al Fogón	Los Chalchaleros
+266467	3	Sidewalk Chalk	Annalise Emerick
+269737	5	Chal Ri Sajni Ab Kya Soche	Mukesh
+269738	1	Chalk Up Another One	The Bluegrass Album Band
+270062	1	Cueca De La Viña Nueva	Los Chalchaleros
+271606	2	I Am the Challenger	Fireworks
+272460	4	La Isla	Chala Madre
+273480	4	Niña serrana	Los Chalchaleros
+276114	3	Vamos por Otra	Chala Madre
+276801	2	20th Century Boy	Chalk Circle
+277811	2	Chal Akela Chal Akela	Mukesh
+277812	1	Chale Ho Tum Khuda Ke Sath	Ernest Mall
+277813	4	Chalk The Cracks	Seaweed
+279686	2	I Ain't Leavin' Without Your Love	Chaley Rose, Jonathan Jackson, Nashville Cast
+280556	3	La Sanlorenceña	Los Chalchaleros
+281146	3	Me Hiciste Mal	Los Chalchaleros
+283964	3	Tum Bhi Chalo Hum Bhi Chale	Asha Bhosle, Kishore Kumar
+285787	2	Chalk	Blanco White
+291691	2	Último Round	Chala Rasta
+292785	2	Anastacio Pacheco	Chalino Sanchez
+293464	3	Chaley Thay Saath	Junoon
+295933	4	La chaleur	Bertrand Belin
+297368	2	Piel De Rancho	Los Chalchaleros
+301047	1	Capital de la Apariencia	Chala Madre
+301102	2	Chalak Tumi	Arnob
+301270	4	Conciencia	Chala Rasta
+301882	2	Eretz Zavat Chalav	The Beit Rothschild Singers with Effi Netzer
+306767	2	Tierra salteña	Los Chalchaleros
+308033	4	Ami Kon Pathe Je Chali	Manna Dey
+308679	2	Chaleco Antibalas	Las Morochas
+309243	2	Done Runnin'	Chaley Rose, Nashville Cast
+309432	5	En Dos	Chala Madre
+309774	1	Gatito de un Carnaval	Los Chalchaleros
+314836	2	Zamba De Enamorar	Los Chalchaleros
+315748	2	Candombe	Chala Rasta
+316079	2	Cuando Se Me Escape El Alma	Los Chalchaleros
+317105	4	Ham Chhod Chale Hain Mehfil Ko	Mukesh
+317874	3	Jah Man	Chala Rasta
+318339	4	Little Chalk Blue	John Lawton, Roger Glover
+319653	2	Remolinos	Los Chalchaleros
+320916	3	Tiempo Cereal	Los Chalchaleros
+322079	2	Añoranzas / La Sixto Violín / Si de Cantar Se Trata / Piel de Rancho / Aspa Sumaj / Chacarera del Finado	Los Chalchaleros
+322593	2	Chacarera del Triste	Los Chalchaleros
+322924	4	Desabrazados	Chala Rasta
+323764	1	Haule Haule Chalo Mere Sajna	Asha Bhosle
+325056	2	Man of Chalk	Keywest
+328589	2	Blue Chalk	John Gorka
+328812	2	Chalk Stars	Animal Kingdom
+329181	2	Diamantes	Chala Rasta
+330649	2	Justa Pastora	Los Chalchaleros
+333445	2	Vivir	Chala Madre
+334008	2	Aa Chalein Hum Kahin	Arnav Maggo
+334748	2	Cantale Chango a mi tierra	Los Chalchaleros
+335206	2	Diamantes de lata	Chala Rasta
+336074	1	Grito de guerra	Chala Rasta
+337168	5	La Guitarra Perdida	Los Chalchaleros
+342251	2	Dhai Din Na Jawani Naal Chaldi	Jagjit Singh
+344944	3	Milagrero	Chala Rasta
+345796	1	Prenda de mi alma	Chalino Sanchez
+345897	3	Raices	Chala Rasta
+349141	3	Blue Chalk	Red Horse
+349437	2	Chaloupe	Avec pas d'casque
+352077	4	La Parca	Chala Rasta
+353054	3	Niña Dormida	Los Chalchaleros
+353494	5	Peremptory Challenge	Allister
+356167	2	Zamba Del Tiempo Verde	Los Chalchaleros
+356420	2	Aire	Chala Rasta
+357353	1	Challenge The Gods	Matthew Sweet
+358035	1	Easy Lovin' You	Chalee Tennison
+358243	2	Estando Lejos De Salta	Los Chalchaleros
+358561	2	Gatito para Mi Canto	Los Chalchaleros
+360012	2	La Memoria	Chala Rasta
+362002	2	Santafesino De Veras	Los Chalchaleros
+366284	1	Fight Down We Chalwa	Josh Heinrichs
+368274	3	Lucero	Chala Rasta
+373116	3	Chale Aana	Armaan Malik
+377175	1	Para Decirle a Mi Vieja	El Chalinillo
+377178	4	Para Que No Me Olvides	Santiago Chalar
+381271	3	Chalaco	Escaso Aporte
+381272	3	Chalk	Richie Furay
+381721	2	Del mote	Los Chalchaleros
+382549	3	Fui Tan Feliz	Adan Chalino Sanchez
+384031	3	Kyun Chalti Hai Pawan (Na Tum Jano Na Hum)	Lucky Ali
+386349	3	Sidewalk Chalk	Anna Graceman

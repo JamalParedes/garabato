@@ -1,73 +1,73 @@
-9180	2	colorblind	Mokita
-20822	5	London	Mokita
-25428	3	Lonely City	Mokita
-25895	4	Ready Yet	Mokita
-27840	3	I Still Do	Mokita
-30105	3	down	Mokita
-34121	5	More Than Friends	Mokita
-34737	5	Slow Burn	Elayna Boynton, Moksi
-37361	4	Mökkitie	Arttu Wiskari
-43247	2	Drown	Dabin, Mokita
-45052	4	Rockets	LION BABE, Moe Moks
-47955	2	Inside Out	Mokita
-48365	2	Love Alone	Mokita
-66133	2	i don't wanna know - acoustic	GOLDHOUSE, Mokita
-69121	3	When I See You	Mokita
-78103	3	Muutkin mokaa	Pauli Hanhiniemi
-80664	3	All Into Nothing	Mokita, R3HAB
-83199	3	Kuu saa valtansa auringolta	Mokoma
-86866	3	Black & Blue	Lost Frequencies, Mokita
-91849	4	Toinen ihminen	Mokoma
-95114	4	I’m an independent man	Mokyo
-96344	3	Mutta minulta puuttuisi rakkaus	Mokoma
-101753	5	I'm Sorry	Mokita, Stand Atlantic
-105425	3	Vestido de Blanco	Mokara
-111784	2	Take It Back	Ella Vos, Mokita
-115368	2	Give A Little	GOLDHOUSE, Maggie Rogers, Mokita
-117721	5	Open	Jonna Fraser, Moksi, Yellow Claw
-117765	2	Over You	Mokita
-119833	4	Uni saa tulla	Mokoma
-124472	3	Lunnaat	Mokoma
-125859	6	Room for Another	Mokita
-129852	5	Down on Love	Moksi, Yade Lauren, Yellow Claw
-130815	4	Hei hei heinäkuu	Mokoma
-132385	3	Marras	Mokoma
-138960	3	Here Comes the Summer	Moke
-147002	3	Goodbye	Maty Noyes, Mokita
-149107	4	Monopoly	CADE, Mokita
-150374	5	Satisfaction Guaranteed	Mokoomba, Two Door Cinema Club
-163846	1	I Can't Help Myself	Mokita
-171958	3	Heaven	Mokita
-191594	3	Mokena	Real Friends
-199790	4	Last Cigarette	Melody Moko
-206090	2	De mokkes van de stad	Katastroof
-208111	3	Irti	Mokoma
-211575	2	Suspicious Minds	Mokita
-211768	2	The Abandoned Hospital Ship	Peter Mokran, The Flaming Lips
-212141	2	This Here Giraffe	Peter Mokran, The Flaming Lips
-214507	5	Christmas at the Zoo	Peter Mokran, The Flaming Lips
-218340	2	Naaso	Subani Moktan
-226593	6	Maya ho ki maya jastai	Subani Moktan
-234501	1	Kim's Watermelon Gun	Peter Mokran, The Flaming Lips
-234837	1	Lightning Strikes the Postman	Peter Mokran, The Flaming Lips
-236213	3	Placebo Headwound	Peter Mokran, The Flaming Lips
-241267	3	Evil Will Prevail	Peter Mokran, The Flaming Lips
-245248	3	Send Me Roses	Günter "Mo" Mokesch
-246464	3	This Plan	Moke
-250208	2	Guy Who Got a Headache and Accidentally Saves the World	Peter Mokran, The Flaming Lips
-251602	2	Let It Burn	Moke
-260428	1	Mokarta	Kunsertu
-262924	3	They Punctured My Yolk	Peter Mokran, The Flaming Lips
-267071	2	I'm Not Going Back	Kina, Mokita
-275941	5	Lupaus	Mokoma
-281413	2	En elä talven yli - Acoustic	Mokoma
-284743	2	Punamultaa - Acoustic	Mokoma
-290691	5	Koiruoho - Acoustic	Mokoma
-291456	1	Moksha	Shilpa Ray
-295622	2	Burning The Ground	Moke
-298639	5	Mathi Mathi Sailungema	Kunti Moktan, Shila Bahadur Moktan
-301328	2	Vapaa - Acoustic	Mokoma
-349779	3	Sydän paikallaan - Acoustic	Mokoma
-363925	1	No One Loves Me…	Moka Only
-369863	4	Guggenheim Love	Ookla The Mok
-371907	7	Mokro	Mikroklimat
+9777	2	colorblind	Mokita
+22134	5	London	Mokita
+27107	3	Lonely City	Mokita
+27591	4	Ready Yet	Mokita
+29630	3	I Still Do	Mokita
+32045	3	down	Mokita
+36283	5	More Than Friends	Mokita
+36900	5	Slow Burn	Elayna Boynton, Moksi
+39606	4	Mökkitie	Arttu Wiskari
+45937	2	Drown	Dabin, Mokita
+48005	4	Rockets	LION BABE, Moe Moks
+51060	2	Inside Out	Mokita
+51480	2	Love Alone	Mokita
+70289	2	i don't wanna know - acoustic	GOLDHOUSE, Mokita
+73829	3	When I See You	Mokita
+84264	3	Muutkin mokaa	Pauli Hanhiniemi
+87213	3	All Into Nothing	Mokita, R3HAB
+89815	3	Kuu saa valtansa auringolta	Mokoma
+93609	3	Black & Blue	Lost Frequencies, Mokita
+99082	4	Toinen ihminen	Mokoma
+102462	4	I’m an independent man	Mokyo
+103707	3	Mutta minulta puuttuisi rakkaus	Mokoma
+109522	5	I'm Sorry	Mokita, Stand Atlantic
+113700	3	Vestido de Blanco	Mokara
+120234	2	Take It Back	Ella Vos, Mokita
+123936	2	Give A Little	GOLDHOUSE, Maggie Rogers, Mokita
+126401	5	Open	Jonna Fraser, Moksi, Yellow Claw
+126446	2	Over You	Mokita
+128602	4	Uni saa tulla	Mokoma
+133617	3	Lunnaat	Mokoma
+135110	6	Room for Another	Mokita
+139374	5	Down on Love	Moksi, Yade Lauren, Yellow Claw
+140394	4	Hei hei heinäkuu	Mokoma
+142041	3	Marras	Mokoma
+148820	3	Here Comes the Summer	Moke
+157086	3	Goodbye	Maty Noyes, Mokita
+159444	4	Monopoly	CADE, Mokita
+160782	5	Satisfaction Guaranteed	Mokoomba, Two Door Cinema Club
+174835	1	I Can't Help Myself	Mokita
+183110	3	Heaven	Mokita
+203353	3	Mokena	Real Friends
+211668	4	Last Cigarette	Melody Moko
+218036	2	De mokkes van de stad	Katastroof
+220110	3	Irti	Mokoma
+223665	2	Suspicious Minds	Mokita
+223860	2	The Abandoned Hospital Ship	Peter Mokran, The Flaming Lips
+224233	2	This Here Giraffe	Peter Mokran, The Flaming Lips
+226639	5	Christmas at the Zoo	Peter Mokran, The Flaming Lips
+230486	2	Naaso	Subani Moktan
+238804	6	Maya ho ki maya jastai	Subani Moktan
+246896	1	Kim's Watermelon Gun	Peter Mokran, The Flaming Lips
+247264	1	Lightning Strikes the Postman	Peter Mokran, The Flaming Lips
+248723	3	Placebo Headwound	Peter Mokran, The Flaming Lips
+253872	3	Evil Will Prevail	Peter Mokran, The Flaming Lips
+257869	3	Send Me Roses	Günter "Mo" Mokesch
+259085	3	This Plan	Moke
+262892	2	Guy Who Got a Headache and Accidentally Saves the World	Peter Mokran, The Flaming Lips
+264313	2	Let It Burn	Moke
+273207	1	Mokarta	Kunsertu
+275704	3	They Punctured My Yolk	Peter Mokran, The Flaming Lips
+279853	2	I'm Not Going Back	Kina, Mokita
+288723	5	Lupaus	Mokoma
+294195	2	En elä talven yli - Acoustic	Mokoma
+297525	2	Punamultaa - Acoustic	Mokoma
+303535	5	Koiruoho - Acoustic	Mokoma
+304333	1	Moksha	Shilpa Ray
+308553	2	Burning The Ground	Moke
+311570	5	Mathi Mathi Sailungema	Kunti Moktan, Shila Bahadur Moktan
+314259	2	Vapaa - Acoustic	Mokoma
+362710	3	Sydän paikallaan - Acoustic	Mokoma
+376856	1	No One Loves Me…	Moka Only
+382794	4	Guggenheim Love	Ookla The Mok
+384838	7	Mokro	Mikroklimat

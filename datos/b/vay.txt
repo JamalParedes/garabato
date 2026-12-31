@@ -1,90 +1,101 @@
-3873	2	Mere Liye Tum Kaafi Ho	Ayushmann Khurrana, Tanishk-Vayu
-5979	2	Que Te Vaya Bonito	Vicente Fernández
-6686	2	No Te Vayas	Camilo
-6743	2	Porfa no te vayas	Beret, Morat
-9306	1	Entre Más Lejos Me Vaya	Los Caminantes
-12643	2	Vay	Sezen Aksu
-15319	2	No Te Vayas	Intocable
-21055	3	No Te Vayas Corazón	Los Byby's
-27199	3	Cuando Me Vaya	Melocos, Natalia Jiménez
-32919	2	Déjame Que Me Vaya	Vicente Fernández
-32920	3	Dejame Que Me Vaya	Chaqueño Palavecino
-34212	3	No Te Vayas	Carlos Vives
-36596	3	Heading for a Fall	Vaya Con Dios
-37625	4	Para Que Te Vayas	Cristian Castro
-39420	2	Cuando Te Vayas	Kevin Kaarl
-40945	2	No Te Vayas	Nicky Jam
-43199	3	Don't Cry For Louie	Vaya Con Dios
-44631	5	No Te Vayas	Binomio de Oro de América
-46133	3	Ya No Te Vayas	Los Bukis
-50662	4	Baatein Karo	Vayu
-52969	2	No Te Vayas Nunca	José Luis Perales
-55004	1	Antes De Que Te Vayas	Conjunto Atardecer
-56767	1	Just a Friend of Mine	Vaya Con Dios
-58987	3	Vaya Con Dios	The Cats
-62309	4	No me vayas a dejar	La Leyenda
-74405	2	Vaya Con Dios	Freddy Fender
-75834	5	Cuando Me Vaya	Los Tres Diamantes
-75923	2	Dejame Que Me Vaya	Los Carabajal
-78519	3	Pauvre Diable	Vaya Con Dios
-79260	3	Something's Got A Hold On Me	Vaya Con Dios
-81529	4	Cuando Te Vayas	Rocío Dúrcal
-84011	6	No Te Vayas al Bosque	Ely Guerra, Hello Seahorse!
-87568	3	Don't Break My Heart	Vaya Con Dios
-88320	3	Hasta Donde tu vayas	Tres de Copas
-90054	2	No Te Vayas	Tony Dize
-90055	2	No Te Vayas	Reyno
-90056	3	No Te Vayas Entonces	Chucho Rincón, La Rondalla del Amor de Saltillo
-90552	1	Que Me Vaya Bonito	Eva Sierra, Gemma Abrié, La Otra
-91265	3	Still A Man	Vaya Con Dios
-98358	2	Tohfa	Vayu
-103738	3	Que Te Vaya Bonito	Nicho Hinojosa
-104492	2	Stay With Me	Vaya Con Dios
-109630	4	Lonely Feeling	Vaya Con Dios
-117478	4	No Te Vayas Gorda	SUPERUVA
-118072	3	Que Te Vaya Bien	Abel Pintos
-120317	2	Ya No Te Vayas	Sonido Mazter
-125062	5	No Te Vayas	Alice Wonder
-132829	2	Như Vậy Nhé	Khắc Việt
-132910	3	No Te Vayas	Cristian Castro
-133971	2	Selección de Huayños: Recuerdos, Cuando Me Vaya, Amor Joven	Grupo Femenino Bolivia
-141635	1	Por Un Beso	Vayven Del Amor
-148652	5	Lord Help Me Please	Vaya Con Dios
-158216	3	Que Te Vaya Bien Miss Carrusel	Nacho Vegas
-160151	3	Vay Dele Bighararam	Behnam Bani
-183353	2	Pack Your Memories	Vaya Con Dios
-185870	3	Vaya Con Dios	Nat King Cole
-186700	5	A Donde Vayas	Soledad
-197490	4	Donde Vayas	Dvicio
-209728	3	No te vayas ahora	Aditus
-210425	4	Que Te Vaya Bien	Disidencia
-227766	3	Que Se Vayan Ellos	Piero
-228225	2	Selección: Tarijeñita, Cuando Me Vaya Cuando Me Ausente	Dúo Sentimiento
-229886	6	Vaya Como Vaya	Miguel Cassina
-244216	3	No te vayas	Los Totora
-252540	5	Noche No Te Vayas	Trio Ellas
-255129	2	Vayan A Ser	Onda Vaga
-261369	2	Quien Lo Dijo	Vayven Del Amor
-264376	3	Anthem Of The Used	Vayden
-265327	3	Cuando Me Vaya	Los Razos
-273298	6	Cuando Me Vaya	Joan Manuel Serrat
-273449	3	Déjame Que Me Vaya	Mercedes Sosa
-284763	6	Quand elle rit aux éclats	Vaya Con Dios
-284771	4	Que Te Vaya Bonito	Antonio Aguilar
-286649	2	Vaya Con Dios	Maria Dolores Pradera
-289688	2	Hasta Que Vaya a Ti	Alfareros
-302396	3	Ay! No Te Vayas	Diego Torres
-312548	2	No Te Vayas	Liran' Roll
-312549	3	No Te Vayas / Dejate Besar / Un Adios Junto a los Dos	Los Lamas
-314541	4	Vaya Una Vida	Juan Carlos Baglietto
-316112	4	Cuando Me Vaya	Los Altamirano
-317300	1	I Don't Wanna Know	Vaya Con Dios
-327285	3	Vaya Con Dios	Chuck Berry
-332370	4	No vaya a ser	Jaime Ades
-334816	2	Vayan al Norte	Eliza Gilkyson
-335928	3	Aunque Te Vayas	Josel Y Raul
-342616	3	Vaya con Dios	Ray Price
-348039	1	Nena No Te Vayas	Mal Momento
-348123	3	No Le Vayas a Decir	Los Humildes
-358382	4	Vaya Fiesta	Los Lunnis
-358383	2	Vaya Suerte	Alejandro Filio
+4233	2	Mere Liye Tum Kaafi Ho	Ayushmann Khurrana, Tanishk-Vayu
+6435	2	Que Te Vaya Bonito	Vicente Fernández
+7217	2	No Te Vayas	Camilo
+7279	2	Porfa no te vayas	Beret, Morat
+9916	1	Entre Más Lejos Me Vaya	Los Caminantes
+13409	2	Vay	Sezen Aksu
+16234	2	No Te Vayas	Intocable
+16368	1	Que te Vaya Bonito	Luis Miguel
+22378	3	No Te Vayas Corazón	Los Byby's
+28972	3	Cuando Me Vaya	Melocos, Natalia Jiménez
+35079	2	Déjame Que Me Vaya	Vicente Fernández
+35080	3	Dejame Que Me Vaya	Chaqueño Palavecino
+36374	3	No Te Vayas	Carlos Vives
+38823	3	Heading for a Fall	Vaya Con Dios
+39881	4	Para Que Te Vayas	Cristian Castro
+41788	2	Cuando Te Vayas	Kevin Kaarl
+43420	2	No Te Vayas	Nicky Jam
+45887	3	Don't Cry For Louie	Vaya Con Dios
+47519	5	No Te Vayas	Binomio de Oro de América
+47890	4	Que te Vaya Bien	Fito Paez
+49179	3	Ya No Te Vayas	Los Bukis
+53858	4	Baatein Karo	Vayu
+56199	2	No Te Vayas Nunca	José Luis Perales
+58275	1	Antes De Que Te Vayas	Conjunto Atardecer
+60153	1	Just a Friend of Mine	Vaya Con Dios
+62538	3	Vaya Con Dios	The Cats
+65986	4	No me vayas a dejar	La Leyenda
+71643	2	No Vayas a Cerrar los Ojos	Silvio Rodríguez
+75205	1	Cuando te Vayas	Charly García
+79746	2	Vaya Con Dios	Freddy Fender
+81450	5	Cuando Me Vaya	Los Tres Diamantes
+81580	2	Dejame Que Me Vaya	Los Carabajal
+84434	2	No te vayas nunca	Lagarto Amarillo
+84770	3	Pauvre Diable	Vaya Con Dios
+85022	4	Que se Vayan Todos	La Mosca
+85671	3	Something's Got A Hold On Me	Vaya Con Dios
+88103	4	Cuando Te Vayas	Rocío Dúrcal
+90646	6	No Te Vayas al Bosque	Ely Guerra, Hello Seahorse!
+94393	3	Don't Break My Heart	Vaya Con Dios
+95248	3	Hasta Donde tu vayas	Tres de Copas
+97130	2	No Te Vayas	Tony Dize
+97131	2	No Te Vayas	Reyno
+97132	3	No Te Vayas Entonces	Chucho Rincón, La Rondalla del Amor de Saltillo
+97678	1	Que Me Vaya Bonito	Eva Sierra, Gemma Abrié, La Otra
+97691	1	Que te Vaya Bonito	José Alfredo Jiménez
+98459	3	Still A Man	Vaya Con Dios
+105752	2	Tohfa	Vayu
+107897	2	Cuando te Vayas	Sui Generis
+111825	3	Que Te Vaya Bonito	Nicho Hinojosa
+112668	2	Stay With Me	Vaya Con Dios
+118045	4	Lonely Feeling	Vaya Con Dios
+126153	4	No Te Vayas Gorda	SUPERUVA
+126761	3	Que Te Vaya Bien	Abel Pintos
+129108	2	Ya No Te Vayas	Sonido Mazter
+129672	5	Antes que me Vaya	L-Gante
+134250	5	No Te Vayas	Alice Wonder
+142515	2	Như Vậy Nhé	Khắc Việt
+142598	3	No Te Vayas	Cristian Castro
+143711	2	Selección de Huayños: Recuerdos, Cuando Me Vaya, Amor Joven	Grupo Femenino Bolivia
+151512	1	Por Un Beso	Vayven Del Amor
+158956	5	Lord Help Me Please	Vaya Con Dios
+164895	2	Déjame que me Vaya	Los Nocheros
+169073	3	Que Te Vaya Bien Miss Carrusel	Nacho Vegas
+171072	3	Vay Dele Bighararam	Behnam Bani
+194816	2	Pack Your Memories	Vaya Con Dios
+197413	3	Vaya Con Dios	Nat King Cole
+198271	5	A Donde Vayas	Soledad
+209353	4	Donde Vayas	Dvicio
+221770	3	No te vayas ahora	Aditus
+222486	4	Que Te Vaya Bien	Disidencia
+239980	3	Que Se Vayan Ellos	Piero
+240442	2	Selección: Tarijeñita, Cuando Me Vaya Cuando Me Ausente	Dúo Sentimiento
+242114	6	Vaya Como Vaya	Miguel Cassina
+248207	5	No te Vayas sin mi	Trio Los Panchos
+256835	3	No te vayas	Los Totora
+265277	5	Noche No Te Vayas	Trio Ellas
+267899	2	Vayan A Ser	Onda Vaga
+274149	2	Quien Lo Dijo	Vayven Del Amor
+277158	3	Anthem Of The Used	Vayden
+278109	3	Cuando Me Vaya	Los Razos
+286080	6	Cuando Me Vaya	Joan Manuel Serrat
+286231	3	Déjame Que Me Vaya	Mercedes Sosa
+297545	6	Quand elle rit aux éclats	Vaya Con Dios
+297553	4	Que Te Vaya Bonito	Antonio Aguilar
+299431	2	Vaya Con Dios	Maria Dolores Pradera
+302526	2	Hasta Que Vaya a Ti	Alfareros
+315327	3	Ay! No Te Vayas	Diego Torres
+325479	2	No Te Vayas	Liran' Roll
+325480	3	No Te Vayas / Dejate Besar / Un Adios Junto a los Dos	Los Lamas
+327472	4	Vaya Una Vida	Juan Carlos Baglietto
+329043	4	Cuando Me Vaya	Los Altamirano
+330231	1	I Don't Wanna Know	Vaya Con Dios
+340216	3	Vaya Con Dios	Chuck Berry
+345301	4	No vaya a ser	Jaime Ades
+347747	2	Vayan al Norte	Eliza Gilkyson
+348859	3	Aunque Te Vayas	Josel Y Raul
+355547	3	Vaya con Dios	Ray Price
+360970	1	Nena No Te Vayas	Mal Momento
+361054	3	No Le Vayas a Decir	Los Humildes
+371313	4	Vaya Fiesta	Los Lunnis
+371314	2	Vaya Suerte	Alejandro Filio

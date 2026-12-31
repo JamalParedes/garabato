@@ -1,96 +1,103 @@
-11511	3	Blasphemy	Bring Me The Horizon
-16574	3	Having a Blast	Green Day
-25205	10	Into the Unknown	Jack Jones, Over the Garden Wall, The Blasting Company
-32599	3	Big Blast Sonic	Daisuke Ishiwatari, Naoki Hashimoto
-35748	3	Besitos de Colores	Rocko y Blasty
-37645	5	Patient Is the Night	Chris Isaak, Over the Garden Wall, The Blasting Company
-41345	4	San Blas	Dani Fernández, Pole.
-45533	1	Take You Away	Macon, Master Blaster, Norda
-50805	3	Blast Doors	Everything Everything
-73043	2	Potatoes and Molasses	Colin Dean, Over the Garden Wall, The Blasting Company
-73988	2	The Fight Is Over	Over the Garden Wall, Patrick McHale, The Blasting Company
-78309	5	O KAY GANDA	BLASTER
-81097	2	Booooom, Blast & Ruin	Biffy Clyro
-81419	5	Come Wayward Souls	Over the Garden Wall, Samuel Ramey, The Blasting Company
-85484	4	(The Symphony Of) Blase'	Anberlin
-91546	3	The Beast Is Out There	Audrey Wasilewski, Over the Garden Wall, The Blasting Company
-93137	2	Beautiful World	Blasterjaxx, D-Block & S-te-Fan, Dbstf
-93246	3	Blasphème	Therapie TAXI
-98748	1	Wenn wir marschieren	Der Soldatenchor und das grosse Blasorchester des Kameradschaftsbundes Frankfurt
-103961	5	SA HULI ANG PAGSISISI	BLASTER
-110810	6	Princess Andy	Petrojvic Blasting Company
-111557	4	Spanish Ladies	Sarah Blasko
-111981	5	The Following	Pawel Blaszczak
-112616	6	Voy a quedarme	Blas Cantó
-113834	4	Blast Damage Days	Jeff Rosenstock
-114185	1	Chiquita Linda	Rocko y Blasty
-118250	2	Road Blaster	M83
-123324	5	HUWAG MABAHALA	BLASTER
-124918	7	NARARARARAMDAMAN	BLASTER
-125571	4	Potatus Et Molassus	Audio Clayton, Over the Garden Wall, The Blasting Company
-127460	3	Universo	Blas Cantó
-129822	2	Don't U Eva	Sarah Blasko
-131381	2	Illusory Light	Sarah Blasko
-136895	5	Blasphemy (The Victimless Crime)	NOFX
-139201	6	I Awake	Sarah Blasko
-142366	3	Sinking Ships	Petrojvic Blasting Company
-142852	2	Tantos bailes	Blas Cantó, Marta Soto
-145160	4	Bird On A Wire	Sarah Blasko
-158953	1	So Long Baby Goodbye	The Blasters
-159703	5	The Tithing Man	The Blasting Company
-168668	3	Where We Gonna Leave It	Petrojvic Blasting Company
-169338	3	Always On This Line	Sarah Blasko
-169366	2	Americana	Blas Cantó, Echosmith
-172997	6	KOSMIK DREAM	BLASTER
-178619	1	Border Radio	The Blasters
-179256	2	Daddy Rollin' Stone	The Blasters
-181081	5	I'll stay	Blas Cantó
-183423	7	PASKO'Y HINDI NA MASAYA	BLASTER
-187003	4	Always Worth It	Sarah Blasko
-192240	3	Our Trinitone Blast	Stereolab
-192757	7	Remember Then	The Blasting Company
-195098	4	When Me and My Brother Had a Row	Frank Fairfield, The Blasting Company
-195921	3	An Arrow	Sarah Blasko
-196419	5	Blasphemy	Robbie Williams
-200250	6	Madame Selma	Petrojvic Blasting Company
-200417	3	Memoria	Blas Cantó
-210245	3	Planet New Year	Sarah Blasko
-212361	7	Trouble	The Blasting Company
-213632	5	Amazing Things	Sarah Blasko
-213828	7	Avi Colon	Petrojvic Blasting Company
-214110	4	Blast Valve	Flake Music
-229099	2	The Blacksmith's Song	The Blasting Company
-230941	2	American Music	The Blasters
-234954	1	Long White Cadillac	The Blasters
-242716	2	Is My Baby Yours?	Sarah Blasko
-247962	2	Amiga Tu	Sergio Blass
-248374	2	Blasphemy, Myself and I	Hit The Lights
-250807	4	I morti	Blastema
-253571	7	Search Party	The Blasting Company
-255810	1	Your Past Life as a Blast	Okkervil River
-266957	3	I Dare You (Te Reto A Amar)	Blas Cantó, Kelly Clarkson
-272412	2	Asteroide	Blastema
-277219	2	Red Rose	The Blasters
-277918	2	Spero ci sia	Blastema
-289895	3	Hollywood Bed	The Blasters
-302237	2	An Oyster, A Pearl	Sarah Blasko
-302368	6	At Your Best	Sarah Blasko
-303041	8	Como Fue	Ernesto Duarte Brito, Los Tri-O, Raul Di Blasio
-306441	3	Pensieri illuminati	Blastema
-313003	3	Primavera di Maya	Blastema
-315436	8	Argentina [Himno Nacional Argentino (Argentine National Anthem), "Mortals! Hear the sacred cry…"] (short)	José Blas Parera, Peter Breiner, Slovak Radio Symphony Orchestra
-317283	3	I Could Never Belong To You	Sarah Blasko
-322656	3	Estratti condensati	Blastema
-331803	3	Lucifero	Blastema
-332719	5	Paura mi fai	Blastema
-332747	3	Perle ai porci	Blastema
-338665	4	Il destino della cicala	Blastema
-339125	4	La fine del mondo	Blastema
-340521	3	Pastorale	Blastema
-341248	1	Shofar Blast	Elana Jagoda
-346506	2	I Wanna Be Your Man	Sarah Blasko
-355361	2	Luxurious	Sarah Blasko
-358163	2	Tornerai	Blastema
-362426	3	Il destino del mondo	Blastema
-368260	3	Candlelight	Scott Blasey
-374207	3	The Greatest Blast	Riding The Low
+2780	8	Blast Off	Bruno Mars
+6032	1	El Muelle de San Blas	Maná
+6045	4	En el Muelle de San Blas	Maná
+6464	3	San Blas	Maná
+12277	3	Blasphemy	Bring Me The Horizon
+17604	3	Having a Blast	Green Day
+26876	10	Into the Unknown	Jack Jones, Over the Garden Wall, The Blasting Company
+34758	3	Big Blast Sonic	Daisuke Ishiwatari, Naoki Hashimoto
+37927	3	Besitos de Colores	Rocko y Blasty
+39903	5	Patient Is the Night	Chris Isaak, Over the Garden Wall, The Blasting Company
+43861	4	San Blas	Dani Fernández, Pole.
+48525	1	Take You Away	Macon, Master Blaster, Norda
+54002	3	Blast Doors	Everything Everything
+78237	2	Potatoes and Molasses	Colin Dean, Over the Garden Wall, The Blasting Company
+79288	2	The Fight Is Over	Over the Garden Wall, Patrick McHale, The Blasting Company
+84520	5	O KAY GANDA	BLASTER
+87656	2	Booooom, Blast & Ruin	Biffy Clyro
+87987	5	Come Wayward Souls	Over the Garden Wall, Samuel Ramey, The Blasting Company
+92157	4	(The Symphony Of) Blase'	Anberlin
+96679	5	Master Blaster	Stevie Wonder
+96680	3	Master Blaster Jammin	Stevie Wonder
+98764	3	The Beast Is Out There	Audrey Wasilewski, Over the Garden Wall, The Blasting Company
+100451	2	Beautiful World	Blasterjaxx, D-Block & S-te-Fan, Dbstf
+100562	3	Blasphème	Therapie TAXI
+106153	1	Wenn wir marschieren	Der Soldatenchor und das grosse Blasorchester des Kameradschaftsbundes Frankfurt
+112075	5	SA HULI ANG PAGSISISI	BLASTER
+119245	6	Princess Andy	Petrojvic Blasting Company
+120005	4	Spanish Ladies	Sarah Blasko
+120437	5	The Following	Pawel Blaszczak
+121088	6	Voy a quedarme	Blas Cantó
+122339	4	Blast Damage Days	Jeff Rosenstock
+122706	1	Chiquita Linda	Rocko y Blasty
+126949	2	Road Blaster	M83
+130035	4	Blasphemous Rumours	Depeche Mode
+132369	5	HUWAG MABAHALA	BLASTER
+134100	7	NARARARARAMDAMAN	BLASTER
+134798	4	Potatus Et Molassus	Audio Clayton, Over the Garden Wall, The Blasting Company
+136833	3	Universo	Blas Cantó
+139340	2	Don't U Eva	Sarah Blasko
+140985	2	Illusory Light	Sarah Blasko
+146736	5	Blasphemy (The Victimless Crime)	NOFX
+149062	6	I Awake	Sarah Blasko
+152250	3	Sinking Ships	Petrojvic Blasting Company
+152741	2	Tantos bailes	Blas Cantó, Marta Soto
+155115	4	Bird On A Wire	Sarah Blasko
+169836	1	So Long Baby Goodbye	The Blasters
+170600	5	The Tithing Man	The Blasting Company
+179732	3	Where We Gonna Leave It	Petrojvic Blasting Company
+180421	3	Always On This Line	Sarah Blasko
+180449	2	Americana	Blas Cantó, Echosmith
+184163	6	KOSMIK DREAM	BLASTER
+189912	1	Border Radio	The Blasters
+190574	2	Daddy Rollin' Stone	The Blasters
+192467	5	I'll stay	Blas Cantó
+194889	7	PASKO'Y HINDI NA MASAYA	BLASTER
+198595	4	Always Worth It	Sarah Blasko
+204004	3	Our Trinitone Blast	Stereolab
+204547	7	Remember Then	The Blasting Company
+206918	4	When Me and My Brother Had a Row	Frank Fairfield, The Blasting Company
+207766	3	An Arrow	Sarah Blasko
+208264	5	Blasphemy	Robbie Williams
+212132	6	Madame Selma	Petrojvic Blasting Company
+212300	3	Memoria	Blas Cantó
+222293	3	Planet New Year	Sarah Blasko
+224457	7	Trouble	The Blasting Company
+225756	5	Amazing Things	Sarah Blasko
+225953	7	Avi Colon	Petrojvic Blasting Company
+226237	4	Blast Valve	Flake Music
+241325	2	The Blacksmith's Song	The Blasting Company
+243196	2	American Music	The Blasters
+247387	1	Long White Cadillac	The Blasters
+255325	2	Is My Baby Yours?	Sarah Blasko
+260589	2	Amiga Tu	Sergio Blass
+261005	2	Blasphemy, Myself and I	Hit The Lights
+263493	4	I morti	Blastema
+266322	7	Search Party	The Blasting Company
+268586	1	Your Past Life as a Blast	Okkervil River
+279739	3	I Dare You (Te Reto A Amar)	Blas Cantó, Kelly Clarkson
+285194	2	Asteroide	Blastema
+290001	2	Red Rose	The Blasters
+290700	2	Spero ci sia	Blastema
+302733	3	Hollywood Bed	The Blasters
+315168	2	An Oyster, A Pearl	Sarah Blasko
+315299	6	At Your Best	Sarah Blasko
+315972	8	Como Fue	Ernesto Duarte Brito, Los Tri-O, Raul Di Blasio
+319372	3	Pensieri illuminati	Blastema
+325934	3	Primavera di Maya	Blastema
+328367	8	Argentina [Himno Nacional Argentino (Argentine National Anthem), "Mortals! Hear the sacred cry…"] (short)	José Blas Parera, Peter Breiner, Slovak Radio Symphony Orchestra
+330214	3	I Could Never Belong To You	Sarah Blasko
+335587	3	Estratti condensati	Blastema
+344734	3	Lucifero	Blastema
+345650	5	Paura mi fai	Blastema
+345678	3	Perle ai porci	Blastema
+351596	4	Il destino della cicala	Blastema
+352056	4	La fine del mondo	Blastema
+353452	3	Pastorale	Blastema
+354179	1	Shofar Blast	Elana Jagoda
+359437	2	I Wanna Be Your Man	Sarah Blasko
+368292	2	Luxurious	Sarah Blasko
+371094	2	Tornerai	Blastema
+375357	3	Il destino del mondo	Blastema
+381191	3	Candlelight	Scott Blasey
+387138	3	The Greatest Blast	Riding The Low

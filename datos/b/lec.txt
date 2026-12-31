@@ -1,90 +1,99 @@
-2100	1	La Lechuza	El Payaso Plim Plim
-8129	5	Church Clap	KB, Lecrae
-8623	2	Painkillers	LECADE
-8753	3	Sober Me Up	LECADE
-12284	5	Perfect Blue	Elle Valenci, Lecomte De Brégeot
-17303	3	Set Me Free	Lecrae, YK Osiris
-18153	5	Deep End	Lecrae
-22508	5	Fight For Me	GAWVI, Lecrae
-23866	1	This is My Time	Boi-1da, Lecrae
-24057	3	Where We Come From	Boi-1da, Lecrae
-28600	1	Que Locura Fue Enamorarme de Ti	Kevo DJ, La Banda De Lechuga
-28966	3	Te Vi	La Banda De Lechuga
-29096	2	this house is not a home	Delanie Leclerc, Munn
-34205	1	No Good	LECADE
-34509	3	Reasons	Hulvey, Lecrae, SVRCINA
-35565	2	All I Need Is You	Lecrae
-38884	5	Add It Up	Lecrae, Scootie Wop
-41719	6	Tell the World	Lecrae, Mali Music
-46037	3	Wheels Up	Lecrae, Marc E. Bassy
-47440	2	Forgiveness	Lecrae, TobyMac
-47850	3	i'm fucked, i know	Delanie Leclerc, Munn
-48534	2	Messengers	Lecrae, for KING & COUNTRY
-52086	2	i pick loneliness	Delanie Leclerc, Munn
-55590	5	Cry For You	Lecrae, Taylor Hill
-58870	2	Trampas	La Banda De Lechuga
-59140	3	Whatchu Mean	Aha Gazelle, Lecrae
-60448	2	Don't Waste Your Life	Dwayne Tryumf, Lecrae
-60488	3	Drown	John Legend, Lecrae
-64731	4	Broke	Lecrae
-65870	4	Hammer Time	1K Phew, Lecrae
-66960	7	Masterpiece	Lecrae, Tori Kelly
-75714	2	Come Home	Delanie Leclerc, Munn
-77355	3	Joyful Noise	FLAME, John Reilly, Lecrae
-80847	1	Awake My Soul	Chris Tomlin, Lecrae
-87313	5	Cray Button	Family Force 5, Lecrae
-89052	2	Just Like You	J. Paul, Lecrae
-90680	1	River Of Jordan	Breyan Isaac, Lecrae
-93630	5	Come and Get Me	Lecrae
-97088	5	Reckless with my heart	LEC
-97136	5	Restore Me	Lecrae
-100854	3	Facts	Lecrae
-116061	4	Ich mag	Volker Lechtenbrink
-116625	2	Le frigidaire	Tex Lecor
-125804	2	Rich And Famous	Lecrae, Ty Brasel, WHATUPRG
-129014	2	Brown Eyed Girl	Candace Leca, Michael Paglia
-129977	2	El dulce de leche	Tryo
-132295	3	Lucille	Tex Lecor
-132296	5	Lucked Up	Lecrae, Nija
-132345	2	Mala Leche	Cami
-136553	4	Arroz Con Leche	Canticuentos
-139968	1	La Fuerza del Amor	La Banda De Lechuga
-153787	2	Chase That (Ambition)	Lecrae
-156587	3	Lecha Dodi	Baruch Levine
-170223	5	Children of the Light	Dillavou, Lecrae, Sonny Sandoval
-181961	1	Leben so wie ich es mag	Volker Lechtenbrink
-187281	2	Ballada Counter-Strike'owa	Martin Lechowicz
-188221	1	Dame Amor	La Banda De Lechuga
-191170	6	Looking For America	Lecrae, Switchfoot
-193089	3	Send Me to the 'Lectric Chair	Bessie Smith
-199743	1	La théière	Tex Lecor
-200434	3	Mentirosa	La Banda De Lechuga
-200801	2	Niewalczyk	Lech Janerka
-215289	1	El Shaddai	Cam, Lecrae
-225377	4	I Will Find You	Jimmy Needham, Lecrae
-234571	3	La caissière de chez Leclerc	Elmer Food Beat
-234587	4	La Guitarra	Azúcar, Cacao y Leche
-251320	3	Keep Changing The World	Lecrae, MIKESCHAIR
-257293	1	Curita	La Banda De Lechuga
-258491	2	Harbour LeCou	Great Big Sea
-267752	2	La Leçon De Twist	Les Chaussettes Noires
-277543	4	Send Me to the 'lectric Chair	David Bromberg
-296456	3	El Inocente	La Banda De Lechuga
-298662	2	Me Quieres o Me Dejas	La Banda De Lechuga
-321902	2	Chica Enamorada	La Banda De Lechuga
-322650	3	Esponja	La Leche
-324224	1	La Calesita	La Banda De Lechuga
-332047	4	Mis Lagrimitas	La Banda De Lechuga
-333154	5	Rower	Lech Janerka, Męskie Granie Orkiestra, Wojciech Waglewski
-337637	3	Frank Black	La Leche
-339845	2	Mistress (Debt I Owe)	Peter Leclair
-348619	2	Piscina	La Leche
-355925	3	No Te Quiero Ver	La Banda De Lechuga
-361416	3	Fuiste Tu	La Banda De Lechuga
-363518	4	Mentalismo	Astrud, Col•lectiu Brossa
-364306	2	Pentotal	La Leche
-368945	3	Dolores	Caballo con leche
-371280	5	Lèche-cocu	Georges Brassens
-371281	4	Leck mich	Zeltinger Band
-371282	5	Lectura Veloz	Jirafa Ardiendo
-374919	3	Vete a la Mierda	La Leche
+2156	1	La Lechuza	El Payaso Plim Plim
+8684	5	Church Clap	KB, Lecrae
+9191	2	Painkillers	LECADE
+9321	3	Sober Me Up	LECADE
+13050	5	Perfect Blue	Elle Valenci, Lecomte De Brégeot
+18385	3	Set Me Free	Lecrae, YK Osiris
+19276	5	Deep End	Lecrae
+23963	5	Fight For Me	GAWVI, Lecrae
+25443	1	This is My Time	Boi-1da, Lecrae
+25660	3	Where We Come From	Boi-1da, Lecrae
+30422	1	Que Locura Fue Enamorarme de Ti	Kevo DJ, La Banda De Lechuga
+30798	3	Te Vi	La Banda De Lechuga
+30928	2	this house is not a home	Delanie Leclerc, Munn
+36367	1	No Good	LECADE
+36672	3	Reasons	Hulvey, Lecrae, SVRCINA
+37734	2	All I Need Is You	Lecrae
+41191	5	Add It Up	Lecrae, Scootie Wop
+44249	6	Tell the World	Lecrae, Mali Music
+49079	3	Wheels Up	Lecrae, Marc E. Bassy
+50539	2	Forgiveness	Lecrae, TobyMac
+50955	3	i'm fucked, i know	Delanie Leclerc, Munn
+51332	5	Lecho Vacío	Rodrigo
+51654	2	Messengers	Lecrae, for KING & COUNTRY
+55300	2	i pick loneliness	Delanie Leclerc, Munn
+58900	5	Cry For You	Lecrae, Taylor Hill
+59193	2	El lechero	Bersuit Vergarabat
+62408	2	Trampas	La Banda De Lechuga
+62699	3	Whatchu Mean	Aha Gazelle, Lecrae
+64054	2	Don't Waste Your Life	Dwayne Tryumf, Lecrae
+64097	3	Drown	John Legend, Lecrae
+68578	4	Broke	Lecrae
+70009	4	Hammer Time	1K Phew, Lecrae
+71234	7	Masterpiece	Lecrae, Tori Kelly
+80618	2	Arroz con Leche	Popular
+81294	2	Come Home	Delanie Leclerc, Munn
+83270	3	Joyful Noise	FLAME, John Reilly, Lecrae
+87404	1	Awake My Soul	Chris Tomlin, Lecrae
+94099	5	Cray Button	Family Force 5, Lecrae
+96008	2	Just Like You	J. Paul, Lecrae
+96291	3	Lecho de rosas	Revólver
+97676	2	Que Mala Leche	Mala Fama
+97832	1	River Of Jordan	Breyan Isaac, Lecrae
+100951	5	Come and Get Me	Lecrae
+104462	5	Reckless with my heart	LEC
+104510	5	Restore Me	Lecrae
+108440	3	Entra lectrico	Sui Generis
+108549	3	Facts	Lecrae
+124653	4	Ich mag	Volker Lechtenbrink
+125245	2	Le frigidaire	Tex Lecor
+125264	5	Lecho de Rosas	Bon Jovi
+135051	2	Rich And Famous	Lecrae, Ty Brasel, WHATUPRG
+138483	2	Brown Eyed Girl	Candace Leca, Michael Paglia
+139503	2	El dulce de leche	Tryo
+139531	4	El satiro de la Mala Leche	La Renga
+141945	3	Lucille	Tex Lecor
+141946	5	Lucked Up	Lecrae, Nija
+141998	2	Mala Leche	Cami
+146392	4	Arroz Con Leche	Canticuentos
+149829	1	La Fuerza del Amor	La Banda De Lechuga
+164430	2	Chase That (Ambition)	Lecrae
+167371	3	Lecha Dodi	Baruch Levine
+181327	5	Children of the Light	Dillavou, Lecrae, Sonny Sandoval
+193375	1	Leben so wie ich es mag	Volker Lechtenbrink
+198886	2	Ballada Counter-Strike'owa	Martin Lechowicz
+199868	1	Dame Amor	La Banda De Lechuga
+202921	6	Looking For America	Lecrae, Switchfoot
+204881	3	Send Me to the 'Lectric Chair	Bessie Smith
+211621	1	La théière	Tex Lecor
+212318	3	Mentirosa	La Banda De Lechuga
+212688	2	Niewalczyk	Lech Janerka
+227425	1	El Shaddai	Cam, Lecrae
+237580	4	I Will Find You	Jimmy Needham, Lecrae
+246969	3	La caissière de chez Leclerc	Elmer Food Beat
+246994	4	La Guitarra	Azúcar, Cacao y Leche
+264008	3	Keep Changing The World	Lecrae, MIKESCHAIR
+264155	3	La Leche al teg	Zambayonny
+270070	1	Curita	La Banda De Lechuga
+271268	2	Harbour LeCou	Great Big Sea
+280534	2	La Leçon De Twist	Les Chaussettes Noires
+290325	4	Send Me to the 'lectric Chair	David Bromberg
+309387	3	El Inocente	La Banda De Lechuga
+311593	2	Me Quieres o Me Dejas	La Banda De Lechuga
+334833	2	Chica Enamorada	La Banda De Lechuga
+335581	3	Esponja	La Leche
+337155	1	La Calesita	La Banda De Lechuga
+344978	4	Mis Lagrimitas	La Banda De Lechuga
+346085	5	Rower	Lech Janerka, Męskie Granie Orkiestra, Wojciech Waglewski
+350568	3	Frank Black	La Leche
+352776	2	Mistress (Debt I Owe)	Peter Leclair
+361550	2	Piscina	La Leche
+368856	3	No Te Quiero Ver	La Banda De Lechuga
+374347	3	Fuiste Tu	La Banda De Lechuga
+376449	4	Mentalismo	Astrud, Col•lectiu Brossa
+377237	2	Pentotal	La Leche
+381876	3	Dolores	Caballo con leche
+384211	5	Lèche-cocu	Georges Brassens
+384212	4	Leck mich	Zeltinger Band
+384213	5	Lectura Veloz	Jirafa Ardiendo
+387850	3	Vete a la Mierda	La Leche

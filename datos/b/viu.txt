@@ -1,17 +1,20 @@
-57594	5	O Namorado Da Viúva	Jorge Ben Jor
-145099	5	Besos Encadenados (La Viuda Negra)	Samo
-146356	1	El Gato Viudo	Chava Flores
-154712	2	Estoy Tocando Fondo	Viuda e Hijas de Roque Enroll
-168362	3	Viu	Roba Estesa
-172686	4	Isus e viu	eldad
-225939	5	La Familia Argentina	Viuda e Hijas de Roque Enroll
-238336	3	Un Hombre Confrontando a Su Alma	Viuda Negra
-245023	3	Roihuamaan	Maksetut Viulut
-248338	6	Bikini a Lunares Amarillo, Diminuto, Justo, Justo	Viuda e Hijas de Roque Enroll
-257192	4	Copla del viudo submarino	Juan Antonio Canta
-263395	5	Viuhahdus	Irwin Goodman
-293957	2	Tras la Medianera	Viuda e Hijas de Roque Enroll
-298089	3	La Silicona No Perdona	Viuda e Hijas de Roque Enroll
-298101	2	La Viuda Abandonada	Amalia Mendoza
-298324	3	Lista de Casamiento	Viuda e Hijas de Roque Enroll
-315514	2	Balada para una Viuda	Burning
+44616	4	Viudita de clicquot	Joaquín Sabina
+61054	5	O Namorado Da Viúva	Jorge Ben Jor
+78333	10	Quem te viu Quem te ve	Chico Buarque
+111214	4	Ninguém viu	Caetano Veloso
+155051	5	Besos Encadenados (La Viuda Negra)	Samo
+156404	1	El Gato Viudo	Chava Flores
+165429	2	Estoy Tocando Fondo	Viuda e Hijas de Roque Enroll
+179422	3	Viu	Roba Estesa
+183847	4	Isus e viu	eldad
+238144	5	La Familia Argentina	Viuda e Hijas de Roque Enroll
+250898	3	Un Hombre Confrontando a Su Alma	Viuda Negra
+257644	3	Roihuamaan	Maksetut Viulut
+260969	6	Bikini a Lunares Amarillo, Diminuto, Justo, Justo	Viuda e Hijas de Roque Enroll
+269969	4	Copla del viudo submarino	Juan Antonio Canta
+276177	5	Viuhahdus	Irwin Goodman
+306879	2	Tras la Medianera	Viuda e Hijas de Roque Enroll
+311020	3	La Silicona No Perdona	Viuda e Hijas de Roque Enroll
+311032	2	La Viuda Abandonada	Amalia Mendoza
+311255	3	Lista de Casamiento	Viuda e Hijas de Roque Enroll
+328445	2	Balada para una Viuda	Burning

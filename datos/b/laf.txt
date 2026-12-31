@@ -2,192 +2,246 @@
 867	2	Forever Ever	Reese LAFLARE, Trippie Redd, Young Thug
 1183	3	Amor Completo	Mon Laferte
 1339	3	Supermercado	Mon Laferte
-2165	3	Pa’ Dónde Se Fue	Mon Laferte
-2276	2	Antes De Ti	Mon Laferte
-2495	4	Nunca Es Suficiente	Natalia Lafourcade
-2854	3	Lo Que Construimos	Natalia Lafourcade
-3213	3	Flaco	Mon Laferte
-3685	2	En el 2000	Natalia Lafourcade
-4613	8	Soledad y el Mar	Los Macorinos, Natalia Lafourcade
-5380	2	Tú Sí Sabes Quererme	Los Macorinos, Natalia Lafourcade
-5632	2	El lugar correcto	Natalia Lafourcade
-5947	3	Palmar	Caloncho, Mon Laferte
-6123	3	Tormento	Mon Laferte
-7052	3	Amor, Amor de Mis Amores	Devendra Banhart, Natalia Lafourcade
-7672	2	Química Mayor	Mon Laferte
-8027	1	Amor	Los Auténticos Decadentes, Mon Laferte
-8667	3	Quisiera Saber	Los Daniels, Natalia Lafourcade
-9673	2	No Soy Para Ti	Mon Laferte
-12905	3	Bonita	Mon Laferte
-13898	8	Se Portaba Mal	Kany García, Mon Laferte
-14403	3	Asilo	Jorge Drexler, Mon Laferte
-14681	4	El Cristal	Mon Laferte
-16188	3	Caderas Blancas	Mon Laferte
-16902	5	Mamita	Natalia Lafourcade, Rawayana
-17176	5	Que la Vida Vale	Natalia Lafourcade
-17623	3	Vuelve por Favor	Mon Laferte
-18418	2	Golpes en el Corazón	Los Auténticos Decadentes, Natalia Lafourcade
-19088	4	Para Qué Sufrir	Natalia Lafourcade
-19133	4	Por Qué Me Fui A Enamorar de Ti	Mon Laferte
-19699	3	Yo Te Qui	Mon Laferte
-22345	6	Diazepam	Leiva, Natalia Lafourcade
-22946	5	Le géant de papier	Jean-Jacques Lafon
-24245	10	Alma Mía	Los Macorinos, Natalia Lafourcade
-25561	4	Mi Lugar Favorito	Natalia Lafourcade
-25814	4	Piensa en Mí	Natalia Lafourcade, Vicentico
-26011	6	Se Me Va A Quemar El Corazón	Mon Laferte
-26468	3	Vendaval	Mon Laferte
-26691	1	Zombie	Mon Laferte
-28311	2	Mon amour, mon ami	Marie Laforêt
-29557	4	Amigos Simplemente	Mon Laferte
-29586	2	Antes de Huir	Natalia Lafourcade
-30025	5	De todas las flores	Natalia Lafourcade
-34060	6	Mexicana Hermosa	Los Macorinos, Natalia Lafourcade
-34069	2	Mi Tierra Veracruzana	Los Macorinos, Natalia Lafourcade
-35949	2	Cielito De Abril	Manuel García, Mon Laferte
-37737	3	Prinzesschen	LaFee
-41911	4	Timidez	Gepe, Natalia Lafourcade
-43309	4	EN MI MENTE SOLO TÚ	LaftØne, Mario Santander
-44501	7	Mujer Divina	Adrian Dargelos, Natalia Lafourcade
-45848	3	Un Alma En Pena	Mon Laferte
-45923	3	Vine solita	Natalia Lafourcade
-46336	1	Algo Es Mejor	Mon Laferte
-46943	3	Constellations	Laffey, Oatmello
-49244	2	Salvador	Mon Laferte
-49861	2	This Train is Bound for Glory	Donovan, Jimmy LaFave, Joel Rafael
-50905	4	Busco a Alguien	Flor Amargo, Mon Laferte
-51374	4	Duele	Natalia Lafourcade
-51966	4	Horizon	Laffey, softy
-52665	5	Luz de Luna	Los Macorinos, Natalia Lafourcade
-53955	2	Te Quiero Ver	Natalia Lafourcade
-54242	2	Tonada de Luna Llena	Los Macorinos, Natalia Lafourcade
-54654	3	Ya No Te Puedo Querer	Natalia Lafourcade
-57690	3	Orgasmo para Dos	Mon Laferte
-57734	4	Palomas Blancas	Natalia Lafourcade
-57929	5	Que Se Sepa Nuestro Amor	Alejandro Fernández, Mon Laferte
-58038	6	Rocío de Todos los Campos	Los Macorinos, Natalia Lafourcade
-60280	5	Danza de Gardenias	Los Macorinos, Natalia Lafourcade
-62020	2	Marie douceur - Marie colère	Marie Laforêt
-62723	5	Qué He Sacado Con Quererte	Los Macorinos, Natalia Lafourcade
-63143	4	Something In The Water	Pokey LaFarge
-63367	4	Te Vi Pasar	Los Macorinos, Natalia Lafourcade
-65446	4	Estoy Lista	Natalia Lafourcade
-65676	3	Gare du Nord	Claire Laffut
-66307	3	Imposible	León Larregui, Natalia Lafourcade
-66404	3	Jangan Lafazkan	KRU
-71927	3	Lafayette	Orville Peck
-74995	3	Alexis m'attend	Philippe Lafontaine
-76193	4	El Destino	Natalia Lafourcade
-77669	3	Limosna)	Meme (Emmanuel Del Real), Natalia Lafourcade
-78507	4	Partir de Mí	Natalia Lafourcade
-79299	3	Soy	Mon Laferte
-79540	3	Te Quiero Dar	Natalia Lafourcade
-79948	2	Tus Ojitos (Vals de la Guardia Vieja)	Los Macorinos, Natalia Lafourcade
-82051	5	Farolito	Gilberto Gil, Natalia Lafourcade
-83674	4	Me Voy de Casa	Natalia Lafourcade
-85811	4	Vámonos Negrito	Natalia Lafourcade
-85842	2	Viens, viens	Marie Laforêt
-86817	3	Beweg dein Arsch	LaFee
-87815	5	Étrange Mélange	Claire Laffut
-94991	5	Hu Hu Hu	Julieta Venegas, Natalia Lafourcade
-95373	3	Ivan, Boris et moi	Marie Laforêt
-98365	4	Tombée dans un rêve	Claire Laffut
-98750	4	Wer bin ich	LaFee
-100635	4	Duerme Negrito	Los Macorinos, Natalia Lafourcade
-100663	10	Eclipse	Los Macorinos, Natalia Lafourcade
-101828	2	Ich bin ich	LaFee
-102778	2	Man Lafanga	Mohit Chauhan, R. Anandh, Swanand Kirkire
-106253	4	Ángel Negro	Mon Laferte
-109612	2	Lo Que Pido	Mon Laferte
-111030	3	Rock me Amadeus (Duett mit Falco) - Coverversion	Falco, LaFee
-116498	6	L'amant tequila	Philippe Lafontaine
-120994	7	Ballade	Philippe Lafontaine
-122701	2	Funcional	Mon Laferte, Okills
-122845	1	Going Home	Jimmy LaFave
-123795	9	Je suis folle de vous	Marie Laforêt
-124061	2	La Malquerida	Natalia Lafourcade
-124682	2	Mi Religión	Natalia Lafourcade
-127317	2	Tornasol	Mon Laferte, Renee Mooi
-131864	2	Lafayette Blues	The White Stripes
-132366	3	Manchester et Liverpool	Marie Laforêt
-132915	1	No Viniste	Natalia Lafourcade
-135581	3	Walk Away Renée	Jimmy LaFave
-137260	5	Central Time	Pokey LaFarge
-140948	1	Nada Es Verdad	Los Cojolites, Natalia Lafourcade
-143628	4	Under the Storm	The LaFontaines
-144549	3	Adrénaline	Claire Laffut
-147322	2	Hiroshima	Claire Laffut
-149665	4	Otra Vez	Natalia Lafourcade
-151227	2	Teardrops	Laffey, softy
-158639	5	Scotland, Bonnie Scotland	The LaFontaines
-167948	3	Tiempo al Viento	Natalia Lafourcade
-171545	5	Georgina	Natalia Lafourcade
-173102	2	Lafz	Auj
-175842	2	Sterben für dich	LaFee
-177039	6	Viens sur la montagne	Marie Laforêt
-180469	2	Goodbye, Barcelona	Pokey LaFarge
-181356	4	In a Hurry	Thom LaFond
-182875	2	Never Alone	Greg LaFollette
-184534	5	Someone To You	Harry Laffontien
-184964	6	Tamisez Londres	Philippe Lafontaine
-185890	2	Vertige	Claire Laffut
-187608	4	Bowlegged Woman	Pokey LaFarge
-188846	4	Et j’ai ri	Claire Laffut
-189986	2	I Fought the Law	Jacobo Lieberman, Leonardo Heiblum, Natalia Lafourcade
-191821	5	Never Is a Moment	Jimmy LaFave
-200624	5	Must Be A Reason	Pokey LaFarge
-201173	3	Osmose	Claire Laffut
-202823	3	The Beauty of You	Jimmy LaFave
-206069	3	Day After Day	Pokey LaFarge
-208677	3	Let's Get Lost	Pokey LaFarge
-209084	5	Maine Montparnasse	Marie Laforêt
-209729	5	No Tiene Nombre	Kevin Johansen, Natalia Lafourcade
-209776	2	Not Dark Yet	Jimmy LaFave
-209847	4	O Pato - El Pato	Natalia Lafourcade
-217388	1	Lafayette	Lucinda Williams
-219180	1	Rain in Lafayette	Pat Green
-220387	4	Tell Me Why	LaFee
-230172	6	What The Rain Will Bring	Pokey LaFarge
-231667	2	Cairo, Illinois	Pokey LaFarge
-231823	2	Château Lafite	Bonaparte
-234565	5	La bague au doigt	Marie Laforêt
-234626	4	Laffitte Don't Fail Me Now	Spoon
-236876	2	She Carried Me so Far	Emmett Hercule Lafave
-239962	1	Blanca Mujer	Draco Rosa, Natalia Lafourcade
-248796	2	Close The Door	Pokey LaFarge
-249140	3	Desperate Men Do Desperate Things	Jimmy LaFave
-250322	2	Heart of a Woman	Jimmy LaFave
-251492	4	Lafaz Yang Tersimpan	Unic
-252758	2	Only One Angel	Jimmy LaFave
-256417	1	Bad Bad Girl	Jimmy LaFave
-259601	4	Knockin' The Dust Off The Rust Belt Tonight	Pokey LaFarge
-259888	5	Liever Laf Dan Dood	Pater Moeskroen
-261537	1	River Road	Jimmy LaFave
-266006	2	Far Away	Pokey LaFarge
-267648	5	Kentucky Mae	Pokey LaFarge
-268516	3	Moje lala girl	Lafi
-270579	5	The Agony of Laffitte	Spoon
-272240	1	Allons à Lafayette	Captain Gumbo
-276221	3	Mon village au fond de l'eau	Marie Laforêt
-284055	1	Never Be Mine	Jimmy LaFave
-284762	5	Qu'est ce qui fait pleurer les filles	Marie Laforêt
-294260	3	Warum - Orchesterversion	LaFee
-295852	4	Clear Blue Sky	Jimmy LaFave
-299208	5	On a Bus to St. Cloud	Jimmy LaFave
-299344	4	Pack It Up	Pokey LaFarge
-305008	3	Josephine	Pokey LaFarge
-306257	6	On n'oublie jamais	Marie Laforêt
-322217	2	Deep South 61 Delta Highway Blues	Jimmy LaFave
-324109	3	Kartenhaus	LaFee
-325742	3	Restless Spirits	Jimmy LaFave
-325791	3	Rock and Roll Music to the World	Jimmy LaFave
-334491	2	Thru the Neon Night	Jimmy LaFave
-343313	2	9th & Lafayette	Brent Cowles
-345926	8	Harmonie	Marie Laforêt
-347762	2	Minstrel Boy Howling at the Moon	Jimmy LaFave
-353307	2	Fan It	Pokey LaFarge
-356919	1	She Belongs to Me	Jimmy LaFave
-358914	4	Ya No Vivo Por Vivir	Juan Gabriel, Natalia Lafourcade
-367358	2	Ain't No More Cane On the Brazos	Gretchen Peters, Jimmy LaFave, Tom Russell
-372628	8	Pauvres enfants	Philippe Lafontaine
-374299	2	The Open Road	Jimmy LaFave
+2225	3	Pa’ Dónde Se Fue	Mon Laferte
+2348	2	Antes De Ti	Mon Laferte
+2574	4	Nunca Es Suficiente	Natalia Lafourcade
+2964	3	Lo Que Construimos	Natalia Lafourcade
+3416	3	Flaco	Mon Laferte
+4045	2	En el 2000	Natalia Lafourcade
+4973	8	Soledad y el Mar	Los Macorinos, Natalia Lafourcade
+5740	2	Tú Sí Sabes Quererme	Los Macorinos, Natalia Lafourcade
+6031	2	El lugar correcto	Natalia Lafourcade
+6396	3	Palmar	Caloncho, Mon Laferte
+6597	3	Tormento	Mon Laferte
+7605	3	Amor, Amor de Mis Amores	Devendra Banhart, Natalia Lafourcade
+8225	2	Química Mayor	Mon Laferte
+8581	1	Amor	Los Auténticos Decadentes, Mon Laferte
+9235	3	Quisiera Saber	Los Daniels, Natalia Lafourcade
+10345	2	No Soy Para Ti	Mon Laferte
+13675	3	Bonita	Mon Laferte
+14711	8	Se Portaba Mal	Kany García, Mon Laferte
+15235	3	Asilo	Jorge Drexler, Mon Laferte
+15537	4	El Cristal	Mon Laferte
+16950	3	A Crying Diamond	Mon Laferte
+16957	3	A mi Madre	Mon Laferte
+16990	3	Alelí	Mon Laferte
+17020	5	Amado mio	Mon Laferte
+17021	9	Amantes Suicidas	Mon Laferte
+17022	5	Amarram	Mon Laferte
+17023	5	Amarrame	Mon Laferte
+17031	2	Ana	Mon Laferte
+17065	5	Aunque te mueras por Volver	Mon Laferte
+17079	3	Bachata Rosa	Mon Laferte
+17132	2	Biutiful	Mon Laferte
+17186	3	Caderas Blancas	Mon Laferte
+17192	2	Calma	Mon Laferte
+17199	5	Canción de Mierda	Mon Laferte
+17200	5	Canción Feliz	Mon Laferte
+17235	3	Chilango Blue	Mon Laferte
+17236	3	Chilango Blues	Mon Laferte
+17290	2	Cuando Era Flor	Mon Laferte
+17295	6	Culpable o no	Mon Laferte
+17296	4	Cumbia para Olvidar	Mon Laferte
+17338	3	Desechable	Mon Laferte
+17415	2	El Beso	Mon Laferte
+17417	4	El Diablo	Mon Laferte
+17443	4	Esta Bien Ser lo Peor	Mon Laferte
+17444	2	Esta Morra no se Vende	Mon Laferte
+17502	4	Flor de Amapola	Mon Laferte
+17534	7	Funeral	Mon Laferte
+17653	4	Hospital	Mon Laferte
+17661	2	Hoy no	Mon Laferte
+17729	2	Igual que Yo	Mon Laferte
+17757	2	Inventame	Mon Laferte
+17828	2	La Gata Bajo la Lluvia	Mon Laferte
+17833	4	La Mujer	Mon Laferte
+17837	3	La trenza	Mon Laferte
+17840	4	La Visita	Mon Laferte
+17954	5	Mamita	Natalia Lafourcade, Rawayana
+17987	2	Mew Shiny	Mon Laferte
+17989	2	Mi Buen Amor	Mon Laferte
+18015	3	Mon Laferte	Mon Laferte
+18091	2	No lo Vi Venir	Mon Laferte
+18095	3	No me Quites de Aca	Mon Laferte
+18102	5	No te Fumes mi mariguana	Mon Laferte
+18103	5	No te Fumes mi Marihuana	Mon Laferte
+18168	3	Paisaje Japones	Mon Laferte
+18169	4	Palomita	Mon Laferte
+18208	5	Placer Hollywood	Mon Laferte
+18236	4	Primaveral	Mon Laferte
+18249	4	Que He Sacado con Quererte	Mon Laferte
+18250	5	Que la Vida Vale	Natalia Lafourcade
+18252	3	Que si	Mon Laferte
+18255	3	Quedate Esta Noche	Mon Laferte
+18315	5	Ronroneo	Mon Laferte
+18410	3	Si Alguna Vez	Mon Laferte
+18413	3	Si tu me Quisieras	Mon Laferte
+18541	4	Te Vas	Mon Laferte
+18543	3	Te Vi	Mon Laferte
+18697	3	Un Solo Hombre no Puedo Tener	Mon Laferte
+18723	3	Vuelve por Favor	Mon Laferte
+19565	2	Golpes en el Corazón	Los Auténticos Decadentes, Natalia Lafourcade
+20276	4	Para Qué Sufrir	Natalia Lafourcade
+20325	4	Por Qué Me Fui A Enamorar de Ti	Mon Laferte
+20928	3	Yo Te Qui	Mon Laferte
+23784	6	Diazepam	Leiva, Natalia Lafourcade
+24448	5	Le géant de papier	Jean-Jacques Lafon
+25859	10	Alma Mía	Los Macorinos, Natalia Lafourcade
+27244	4	Mi Lugar Favorito	Natalia Lafourcade
+27505	4	Piensa en Mí	Natalia Lafourcade, Vicentico
+27719	6	Se Me Va A Quemar El Corazón	Mon Laferte
+28210	3	Vendaval	Mon Laferte
+28445	1	Zombie	Mon Laferte
+30120	2	Mon amour, mon ami	Marie Laforêt
+31421	4	Amigos Simplemente	Mon Laferte
+31455	2	Antes de Huir	Natalia Lafourcade
+31953	5	De todas las flores	Natalia Lafourcade
+36222	6	Mexicana Hermosa	Los Macorinos, Natalia Lafourcade
+36231	2	Mi Tierra Veracruzana	Los Macorinos, Natalia Lafourcade
+38138	2	Cielito De Abril	Manuel García, Mon Laferte
+40000	3	Prinzesschen	LaFee
+44447	4	Timidez	Gepe, Natalia Lafourcade
+46021	4	EN MI MENTE SOLO TÚ	LaftØne, Mario Santander
+47373	7	Mujer Divina	Adrian Dargelos, Natalia Lafourcade
+48864	3	Un Alma En Pena	Mon Laferte
+48954	3	Vine solita	Natalia Lafourcade
+49395	1	Algo Es Mejor	Mon Laferte
+50021	3	Constellations	Laffey, Oatmello
+52402	2	Salvador	Mon Laferte
+53038	2	This Train is Bound for Glory	Donovan, Jimmy LaFave, Joel Rafael
+54103	4	Busco a Alguien	Flor Amargo, Mon Laferte
+54582	4	Duele	Natalia Lafourcade
+55180	4	Horizon	Laffey, softy
+55887	5	Luz de Luna	Los Macorinos, Natalia Lafourcade
+57198	2	Te Quiero Ver	Natalia Lafourcade
+57488	2	Tonada de Luna Llena	Los Macorinos, Natalia Lafourcade
+57909	3	Ya No Te Puedo Querer	Natalia Lafourcade
+61154	3	Orgasmo para Dos	Mon Laferte
+61205	4	Palomas Blancas	Natalia Lafourcade
+61419	5	Que Se Sepa Nuestro Amor	Alejandro Fernández, Mon Laferte
+61533	6	Rocío de Todos los Campos	Los Macorinos, Natalia Lafourcade
+63881	5	Danza de Gardenias	Los Macorinos, Natalia Lafourcade
+65690	2	Marie douceur - Marie colère	Marie Laforêt
+66420	5	Qué He Sacado Con Quererte	Los Macorinos, Natalia Lafourcade
+66854	4	Something In The Water	Pokey LaFarge
+67085	4	Te Vi Pasar	Los Macorinos, Natalia Lafourcade
+69524	4	Estoy Lista	Natalia Lafourcade
+69795	3	Gare du Nord	Claire Laffut
+70474	3	Imposible	León Larregui, Natalia Lafourcade
+70579	3	Jangan Lafazkan	KRU
+76961	3	Lafayette	Orville Peck
+80430	3	Alexis m'attend	Philippe Lafontaine
+81927	4	El Destino	Natalia Lafourcade
+83704	3	Limosna)	Meme (Emmanuel Del Real), Natalia Lafourcade
+84751	4	Partir de Mí	Natalia Lafourcade
+85716	3	Soy	Mon Laferte
+85969	3	Te Quiero Dar	Natalia Lafourcade
+86412	2	Tus Ojitos (Vals de la Guardia Vieja)	Los Macorinos, Natalia Lafourcade
+88646	5	Farolito	Gilberto Gil, Natalia Lafourcade
+90300	4	Me Voy de Casa	Natalia Lafourcade
+92492	4	Vámonos Negrito	Natalia Lafourcade
+92524	2	Viens, viens	Marie Laforêt
+93559	3	Beweg dein Arsch	LaFee
+94722	5	Étrange Mélange	Claire Laffut
+102338	5	Hu Hu Hu	Julieta Venegas, Natalia Lafourcade
+102724	3	Ivan, Boris et moi	Marie Laforêt
+105759	4	Tombée dans un rêve	Claire Laffut
+106155	4	Wer bin ich	LaFee
+108287	4	Duerme Negrito	Los Macorinos, Natalia Lafourcade
+108320	10	Eclipse	Los Macorinos, Natalia Lafourcade
+109605	2	Ich bin ich	LaFee
+110687	2	Man Lafanga	Mohit Chauhan, R. Anandh, Swanand Kirkire
+114594	4	Ángel Negro	Mon Laferte
+118026	2	Lo Que Pido	Mon Laferte
+119469	3	Rock me Amadeus (Duett mit Falco) - Coverversion	Falco, LaFee
+125113	6	L'amant tequila	Philippe Lafontaine
+129853	7	Ballade	Philippe Lafontaine
+131702	2	Funcional	Mon Laferte, Okills
+131858	1	Going Home	Jimmy LaFave
+132881	9	Je suis folle de vous	Marie Laforêt
+133162	2	La Malquerida	Natalia Lafourcade
+133841	2	Mi Religión	Natalia Lafourcade
+136682	2	Tornasol	Mon Laferte, Renee Mooi
+141495	2	Lafayette Blues	The White Stripes
+142021	3	Manchester et Liverpool	Marie Laforêt
+142604	1	No Viniste	Natalia Lafourcade
+145388	3	Walk Away Renée	Jimmy LaFave
+147106	5	Central Time	Pokey LaFarge
+150816	1	Nada Es Verdad	Los Cojolites, Natalia Lafourcade
+153524	4	Under the Storm	The LaFontaines
+154461	3	Adrénaline	Claire Laffut
+157431	2	Hiroshima	Claire Laffut
+160033	4	Otra Vez	Natalia Lafourcade
+161677	2	Teardrops	Laffey, softy
+169512	5	Scotland, Bonnie Scotland	The LaFontaines
+179004	3	Tiempo al Viento	Natalia Lafourcade
+182695	5	Georgina	Natalia Lafourcade
+184274	2	Lafz	Auj
+187073	2	Sterben für dich	LaFee
+188288	6	Viens sur la montagne	Marie Laforêt
+191838	2	Goodbye, Barcelona	Pokey LaFarge
+192749	4	In a Hurry	Thom LaFond
+194321	2	Never Alone	Greg LaFollette
+196038	5	Someone To You	Harry Laffontien
+196475	6	Tamisez Londres	Philippe Lafontaine
+197436	2	Vertige	Claire Laffut
+199215	4	Bowlegged Woman	Pokey LaFarge
+200540	4	Et j’ai ri	Claire Laffut
+201691	2	I Fought the Law	Jacobo Lieberman, Leonardo Heiblum, Natalia Lafourcade
+203582	5	Never Is a Moment	Jimmy LaFave
+212510	5	Must Be A Reason	Pokey LaFarge
+213061	3	Osmose	Claire Laffut
+214722	3	The Beauty of You	Jimmy LaFave
+218014	3	Day After Day	Pokey LaFarge
+220688	3	Let's Get Lost	Pokey LaFarge
+221103	5	Maine Montparnasse	Marie Laforêt
+221771	5	No Tiene Nombre	Kevin Johansen, Natalia Lafourcade
+221819	2	Not Dark Yet	Jimmy LaFave
+221890	4	O Pato - El Pato	Natalia Lafourcade
+229532	1	Lafayette	Lucinda Williams
+231328	1	Rain in Lafayette	Pat Green
+232542	4	Tell Me Why	LaFee
+242401	6	What The Rain Will Bring	Pokey LaFarge
+243943	2	Cairo, Illinois	Pokey LaFarge
+244120	2	Château Lafite	Bonaparte
+246960	5	La bague au doigt	Marie Laforêt
+247046	4	Laffitte Don't Fail Me Now	Spoon
+249409	2	She Carried Me so Far	Emmett Hercule Lafave
+252554	1	Blanca Mujer	Draco Rosa, Natalia Lafourcade
+261435	2	Close The Door	Pokey LaFarge
+261790	3	Desperate Men Do Desperate Things	Jimmy LaFave
+263007	2	Heart of a Woman	Jimmy LaFave
+264201	4	Lafaz Yang Tersimpan	Unic
+265496	2	Only One Angel	Jimmy LaFave
+269194	1	Bad Bad Girl	Jimmy LaFave
+272380	4	Knockin' The Dust Off The Rust Belt Tonight	Pokey LaFarge
+272667	5	Liever Laf Dan Dood	Pater Moeskroen
+274317	1	River Road	Jimmy LaFave
+278788	2	Far Away	Pokey LaFarge
+280430	5	Kentucky Mae	Pokey LaFarge
+281298	3	Moje lala girl	Lafi
+283361	5	The Agony of Laffitte	Spoon
+285022	1	Allons à Lafayette	Captain Gumbo
+289003	3	Mon village au fond de l'eau	Marie Laforêt
+296837	1	Never Be Mine	Jimmy LaFave
+297544	5	Qu'est ce qui fait pleurer les filles	Marie Laforêt
+307190	3	Warum - Orchesterversion	LaFee
+308783	4	Clear Blue Sky	Jimmy LaFave
+312139	5	On a Bus to St. Cloud	Jimmy LaFave
+312275	4	Pack It Up	Pokey LaFarge
+317939	3	Josephine	Pokey LaFarge
+319188	6	On n'oublie jamais	Marie Laforêt
+335148	2	Deep South 61 Delta Highway Blues	Jimmy LaFave
+337040	3	Kartenhaus	LaFee
+338673	3	Restless Spirits	Jimmy LaFave
+338722	3	Rock and Roll Music to the World	Jimmy LaFave
+347422	2	Thru the Neon Night	Jimmy LaFave
+356244	2	9th & Lafayette	Brent Cowles
+358857	8	Harmonie	Marie Laforêt
+360693	2	Minstrel Boy Howling at the Moon	Jimmy LaFave
+366238	2	Fan It	Pokey LaFarge
+369850	1	She Belongs to Me	Jimmy LaFave
+371845	4	Ya No Vivo Por Vivir	Juan Gabriel, Natalia Lafourcade
+380289	2	Ain't No More Cane On the Brazos	Gretchen Peters, Jimmy LaFave, Tom Russell
+385559	8	Pauvres enfants	Philippe Lafontaine
+387230	2	The Open Road	Jimmy LaFave

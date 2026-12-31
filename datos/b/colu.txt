@@ -1,58 +1,59 @@
-3186	1	El Columpio	Los Rieleros Del Norte
-11236	5	Toro	El Columpio Asesino
-20055	1	Columbia	Oasis
-24477	2	C'est pas grave	Columbine
-24480	2	Cache-Cache	Columbine
-27525	2	Flight of the Bumblebee	Columbia Symphony Orchestra, Isaac Stern, Milton Katims
-42953	6	Come On! Feel the Illinoise! Part I: The World's Columbian Exposition Part II: Carl Sandburg Visits Me In A Dream	Sufjan Stevens
-46903	3	Columbus	kent
-83508	4	Love No More	The Durutti Column
-84383	5	Preparada	El Columpio Asesino
-87240	2	Columbia River	Lomelda
-88954	3	Jacqueline	The Durutti Column
-89023	2	Jrefaiscequejevois	Columbine
-100160	2	Columbus Stockade Blues	Doc Watson, Richard Watson
-113421	7	An American in Paris	Columbia Symphony Orchestra, George Gershwin, Leonard Bernstein
-115831	3	Huus vom Lob	Columbus
-119924	3	Virgin Suicide	Columbine
-120603	2	Advice Column	88 Fingers Louie
-121455	1	Catalunya bondage	El Columpio Asesino, Love of Lesbian
-121769	2	Culebra, Columna y Estatua	El Último Vecino, Javiera Mena
-129269	2	Christopher Columbus	Burning Spear
-129346	3	Columbus Avenue	Lawrence
-132794	6	Never Known	The Durutti Column
-136974	5	Bordeaux	The Durutti Column
-137411	3	Columbus	Snowmine
-138111	5	En vain	Columbine
-144533	3	According to Columbus	A Skylit Drive
-154577	2	El Columpio	Los Alegres de la Sierra
-167710	5	The Missing Boy	The Durutti Column
-179733	2	El Coludo	Tamara Castro
-180471	6	Goodbye Columbus	The Association
-184440	8	Sleep Will Come	The Durutti Column
-188708	5	EL COLUMPIO	Los Huracanes del Norte
-196399	2	Black Eyes from Columbus	McCafferty
-196974	3	Columbus	The Church
-197595	2	Dying Rebel	Flying Column
-201723	4	Road Outside Columbus	O.A.R.
-201763	3	Roses for Columbus	Mark Fry
-219349	3	Roll On Columbia	Woody Guthrie
-231937	2	Columb (II)	Alternosfera
-237020	2	Sketch For Dawn - II	The Durutti Column
-245027	1	Roll On Columbia	Country Joe McDonald
-248842	3	Columbus Day	Miel
-249148	8	Detail For Paul	The Durutti Column
-266489	5	Hail, Columbia	Arthur Press, Empire Brass, G. W. E. Friederich
-267487	4	Jeanie with the Light Brown Hair	Columbia Symphony Orchestra, Isaac Stern, Milton Katims
-272925	5	Can't Hide From What Hurts	Columbus
-274131	5	For Mimi	The Durutti Column
-288409	2	Columbus Day	Human Kitten
-295881	6	Columbia Lows	Banner Pilot
-300325	2	Spinal Column	Stereolab
-309763	3	Columbia, The Gem Of The Ocean	David Shaw, Eugene Ormandy, Philadelphia Orchestra
-321996	2	Columbo	The Verve
-331673	3	Lonely In Columbus	Stephen Kellogg and The Sixers
-352488	4	Columbo	Wanda
-354724	9	Journeys by Vespa	The Durutti Column
-362090	2	I Am Columbus	Guided By Voices
-374290	1	The Note That Lingers On	Colum Sands
+3377	1	El Columpio	Los Rieleros Del Norte
+12000	5	Toro	El Columpio Asesino
+21307	1	Columbia	Oasis
+26109	2	C'est pas grave	Columbine
+26112	2	Cache-Cache	Columbine
+29314	2	Flight of the Bumblebee	Columbia Symphony Orchestra, Isaac Stern, Milton Katims
+45604	6	Come On! Feel the Illinoise! Part I: The World's Columbian Exposition Part II: Carl Sandburg Visits Me In A Dream	Sufjan Stevens
+49980	3	Columbus	kent
+68689	3	Canción de Le Columna Juvenil del centenario	Silvio Rodríguez
+90133	4	Love No More	The Durutti Column
+91027	5	Preparada	El Columpio Asesino
+94014	2	Columbia River	Lomelda
+95907	3	Jacqueline	The Durutti Column
+95979	2	Jrefaiscequejevois	Columbine
+107742	2	Columbus Stockade Blues	Doc Watson, Richard Watson
+121909	7	An American in Paris	Columbia Symphony Orchestra, George Gershwin, Leonard Bernstein
+124416	3	Huus vom Lob	Columbus
+128693	3	Virgin Suicide	Columbine
+129416	2	Advice Column	88 Fingers Louie
+130357	1	Catalunya bondage	El Columpio Asesino, Love of Lesbian
+130700	2	Culebra, Columna y Estatua	El Último Vecino, Javiera Mena
+138747	2	Christopher Columbus	Burning Spear
+138828	3	Columbus Avenue	Lawrence
+142480	6	Never Known	The Durutti Column
+146816	5	Bordeaux	The Durutti Column
+147259	3	Columbus	Snowmine
+147968	5	En vain	Columbine
+154442	3	According to Columbus	A Skylit Drive
+165273	2	El Columpio	Los Alegres de la Sierra
+178766	5	The Missing Boy	The Durutti Column
+191073	2	El Coludo	Tamara Castro
+191840	6	Goodbye Columbus	The Association
+195940	8	Sleep Will Come	The Durutti Column
+200369	5	EL COLUMPIO	Los Huracanes del Norte
+208244	2	Black Eyes from Columbus	McCafferty
+208825	3	Columbus	The Church
+209458	2	Dying Rebel	Flying Column
+213620	4	Road Outside Columbus	O.A.R.
+213660	3	Roses for Columbus	Mark Fry
+231497	3	Roll On Columbia	Woody Guthrie
+244240	2	Columb (II)	Alternosfera
+249564	2	Sketch For Dawn - II	The Durutti Column
+257648	1	Roll On Columbia	Country Joe McDonald
+261481	3	Columbus Day	Miel
+261799	8	Detail For Paul	The Durutti Column
+279271	5	Hail, Columbia	Arthur Press, Empire Brass, G. W. E. Friederich
+280269	4	Jeanie with the Light Brown Hair	Columbia Symphony Orchestra, Isaac Stern, Milton Katims
+285707	5	Can't Hide From What Hurts	Columbus
+286913	5	For Mimi	The Durutti Column
+301216	2	Columbus Day	Human Kitten
+308812	6	Columbia Lows	Banner Pilot
+313256	2	Spinal Column	Stereolab
+322694	3	Columbia, The Gem Of The Ocean	David Shaw, Eugene Ormandy, Philadelphia Orchestra
+334927	2	Columbo	The Verve
+344604	3	Lonely In Columbus	Stephen Kellogg and The Sixers
+365419	4	Columbo	Wanda
+367655	9	Journeys by Vespa	The Durutti Column
+375021	2	I Am Columbus	Guided By Voices
+387221	1	The Note That Lingers On	Colum Sands

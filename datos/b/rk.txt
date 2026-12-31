@@ -1,42 +1,42 @@
-7455	3	LA CODA DEL DIAVOLO	Elodie, Rkomi
-7614	3	NUOVO RANGE	Junior K, Rkomi, Sfera Ebbasta
-9586	2	LUNA PIENA	Irama, Rkomi, Shablo
-10952	3	PARTIRE DA TE	Rkomi
-16944	2	Milano Bachata	Marracash, Rkomi
-17165	2	Prometto	Luchè, Night Skinny, Rkomi
-17810	2	Aeroplanini Di Carta	Izi, Rkomi
-17876	2	Apnea	Rkomi
-19718	4	10 RAGAZZE	Ernia, MACE, Rkomi
-27911	4	INSUPERABILE	Rkomi
-32357	3	Acqua Calda E Limone	Ernia, Rkomi
-35219	2	Visti Dall'Alto	Rkomi
-39171	3	Blu	Elisa, Rkomi
-39229	4	BUGIE	Carl Brave, Madame, Rkomi
-39501	3	Diavolo	Ghali, Night Skinny, Rkomi
-39562	2	Dove Gli Occhi Non Arrivano	Rkomi
-40699	3	Maldito Día	Elettra Lamborghini, Rkomi
-40996	3	Oh Mama	Rkomi
-44395	3	ME O LE MIE CANZONI?	Gazzelle, Night Skinny, Rkomi
-47724	3	HO SPENTO IL CIELO	Rkomi, Tommaso Paradiso
-48436	5	Mai Più	Rkomi
-48462	4	MARE CHE NON SEI	Gaia, Rkomi
-53102	2	Ossigeno	Rkomi
-67710	3	QUALCOSA CHE MANCA	Ernia, Rkomi
-68232	4	SOPRA LE CANZONI	Rkomi
-72287	5	MALEDUCATA	Dargen D'Amico, Rkomi
-74863	2	31 / 10	Dave Gibson, RKCB
-76213	2	Elevated	RKCB
-79533	2	TAXI DRIVER	Rkomi
-81167	2	Brr Brr	Rkomi
-86444	3	Alice	Rkomi
-87090	3	Canzone	Jovanotti, Rkomi
-88842	2	Impressione	Carl Brave, Rkomi
-91136	3	SOLO CON ME	Rkomi, TOMMY DALI
-93095	2	Baptize	RKCB
-116914	3	Love You Lately	Ariana and the Rose, RKCB, Roosevelt
-139502	4	Ignite	RKCB
-154670	3	Enough	RKCB
-214680	2	COSÌ SOLI / quando trovo me stesso	Rkomi, Sina
-222370	2	AMICO DOVE SEI?	Rkomi
-227916	5	Restless	RKCB
-291825	5	Oakley	RK7
+8008	3	LA CODA DEL DIAVOLO	Elodie, Rkomi
+8167	3	NUOVO RANGE	Junior K, Rkomi, Sfera Ebbasta
+10243	2	LUNA PIENA	Irama, Rkomi, Shablo
+11708	3	PARTIRE DA TE	Rkomi
+17998	2	Milano Bachata	Marracash, Rkomi
+18238	2	Prometto	Luchè, Night Skinny, Rkomi
+18915	2	Aeroplanini Di Carta	Izi, Rkomi
+18985	2	Apnea	Rkomi
+20948	4	10 RAGAZZE	Ernia, MACE, Rkomi
+29701	4	INSUPERABILE	Rkomi
+34516	3	Acqua Calda E Limone	Ernia, Rkomi
+37383	2	Visti Dall'Alto	Rkomi
+41499	3	Blu	Elisa, Rkomi
+41560	4	BUGIE	Carl Brave, Madame, Rkomi
+41872	3	Diavolo	Ghali, Night Skinny, Rkomi
+41941	2	Dove Gli Occhi Non Arrivano	Rkomi
+43150	3	Maldito Día	Elettra Lamborghini, Rkomi
+43481	3	Oh Mama	Rkomi
+47250	3	ME O LE MIE CANZONI?	Gazzelle, Night Skinny, Rkomi
+50827	3	HO SPENTO IL CIELO	Rkomi, Tommaso Paradiso
+51551	5	Mai Più	Rkomi
+51578	4	MARE CHE NON SEI	Gaia, Rkomi
+56332	2	Ossigeno	Rkomi
+72162	3	QUALCOSA CHE MANCA	Ernia, Rkomi
+72802	4	SOPRA LE CANZONI	Rkomi
+77354	5	MALEDUCATA	Dargen D'Amico, Rkomi
+80249	2	31 / 10	Dave Gibson, RKCB
+82008	2	Elevated	RKCB
+85960	2	TAXI DRIVER	Rkomi
+87726	2	Brr Brr	Rkomi
+93152	3	Alice	Rkomi
+93856	3	Canzone	Jovanotti, Rkomi
+95790	2	Impressione	Carl Brave, Rkomi
+98323	3	SOLO CON ME	Rkomi, TOMMY DALI
+100408	2	Baptize	RKCB
+125556	3	Love You Lately	Ariana and the Rose, RKCB, Roosevelt
+149363	4	Ignite	RKCB
+165379	3	Enough	RKCB
+226813	2	COSÌ SOLI / quando trovo me stesso	Rkomi, Sina
+234536	2	AMICO DOVE SEI?	Rkomi
+240130	5	Restless	RKCB
+304713	5	Oakley	RK7

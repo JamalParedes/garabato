@@ -1,82 +1,82 @@
-43281	3	El diablo	Litfiba
-55997	3	Fata Morgana	Litfiba
-62681	2	Proibito	Litfiba
-71018	3	Gioconda	Litfiba
-72329	2	Maudit	Litfiba
-96965	1	Prima guardia	Litfiba
-104803	3	Tex	Litfiba
-116121	4	Il volo	Litfiba
-120846	6	Apapaia	Litfiba
-123617	4	Il mistero di Giulia	Litfiba
-123731	4	Istanbul	Litfiba
-125755	3	Regina di cuori	Litfiba
-138338	2	Firenze sogna	Litfiba
-141812	3	Ragazzo	Litfiba
-142320	2	Siamo umani	Litfiba
-143578	3	Tziganata	Litfiba
-145777	5	Corri	Litfiba
-146093	3	Dinosauro	Litfiba
-148556	3	Linea d'ombra	Litfiba
-150760	3	Soldi	Litfiba
-154690	5	Eroi nel vento	Litfiba
-158278	4	Re del silenzio	Litfiba
-159109	5	Spirito	Litfiba
-164580	3	La preda	Litfiba
-169636	6	Ballata	Litfiba
-172569	3	Il vento	Litfiba
-173062	2	La Mia Valigia	Litfiba
-173461	4	Louisiana	Litfiba
-174574	5	Paname - Nuova versione	Litfiba
-175023	3	Resisti	Litfiba
-183518	5	Pierrot e la luna	Litfiba
-184095	5	Santiago	Litfiba
-198256	2	Goccia a goccia	Litfiba
-203711	2	Vivere il mio tempo	Litfiba
-211556	1	Suona fratello	Litfiba
-215302	2	Elettrica	Litfiba
-216860	2	Il mio corpo che cambia	Litfiba
-217383	4	Lacio drom (Buon Viaggio)	Litfiba
-218997	3	Pioggia di luce	Litfiba
-223306	4	Come un Dio	Litfiba
-224639	4	Grande Nazione	Litfiba
-230949	3	Amigo	Litfiba
-237256	2	Squalo	Litfiba
-238372	2	Univers	Litfiba
-238440	4	Vendetta	Litfiba
-240391	5	Ci sei solo tu	Litfiba
-240647	3	Cuore di vetro	Litfiba
-241645	4	Gira nel mio cerchio	Litfiba
-243383	2	Lo spettacolo	Litfiba
-243569	3	Luna Dark	Litfiba
-244987	6	Ritmo 2#	Litfiba
-248645	3	Cangaceiro	Litfiba
-249742	4	Febbre	Litfiba
-253981	1	Sparami	Litfiba
-254126	3	Sulla terra	Litfiba
-254259	5	Tango	Litfiba
-260715	2	No frontiere	Litfiba
-269075	1	Oro nero	Litfiba
-269247	3	Peste	Litfiba
-270326	3	Straniero	Litfiba
-281101	2	Diavolo illuso	Litfiba
-283173	3	La musica fa	Litfiba
-288089	4	Brado	Litfiba
-291806	2	Nuovi rampanti	Litfiba
-296677	3	Fiesta Tosta	Litfiba
-302274	3	Animale di zona	Litfiba
-306572	3	Prendi in mano i tuoi anni	Litfiba
-322410	2	Dottor M.	Litfiba
-322779	3	Ferito	Litfiba
-333984	2	Tammuria	Litfiba
-337752	3	Giorni Di Vento	Gian Luigi Cavallo, Litfiba
-338673	3	Il tempo di morire	Litfiba
-339162	4	La Tela Del Ragno	Gian Luigi Cavallo, Litfiba
-346669	7	Incantesimo	Litfiba
-349195	5	Sexy Dream	Litfiba
-352298	2	Canto di gioia	Litfiba
-355450	2	Mascherina	Litfiba
-359323	3	Alba E Tempesta	Gian Luigi Cavallo, Litfiba
-364446	2	Prendere O Lasciare	Gian Luigi Cavallo, Litfiba
-364939	3	Sette Vite	Gian Luigi Cavallo, Litfiba
-365300	3	Sottile Ramo	G. Colzi, Litfiba
-365379	3	Stasera	Gian Luigi Cavallo, Litfiba
+45982	3	El diablo	Litfiba
+59351	3	Fata Morgana	Litfiba
+66378	2	Proibito	Litfiba
+75989	3	Gioconda	Litfiba
+77401	2	Maudit	Litfiba
+104338	1	Prima guardia	Litfiba
+113012	3	Tex	Litfiba
+124714	4	Il volo	Litfiba
+129686	6	Apapaia	Litfiba
+132679	4	Il mistero di Giulia	Litfiba
+132810	4	Istanbul	Litfiba
+135001	3	Regina di cuori	Litfiba
+148197	2	Firenze sogna	Litfiba
+151693	3	Ragazzo	Litfiba
+152203	2	Siamo umani	Litfiba
+153474	3	Tziganata	Litfiba
+155783	5	Corri	Litfiba
+156115	3	Dinosauro	Litfiba
+158851	3	Linea d'ombra	Litfiba
+161181	3	Soldi	Litfiba
+165401	5	Eroi nel vento	Litfiba
+169141	4	Re del silenzio	Litfiba
+169995	5	Spirito	Litfiba
+175597	3	La preda	Litfiba
+180728	6	Ballata	Litfiba
+183728	3	Il vento	Litfiba
+184231	2	La Mia Valigia	Litfiba
+184638	4	Louisiana	Litfiba
+185775	5	Paname - Nuova versione	Litfiba
+186240	3	Resisti	Litfiba
+194986	5	Pierrot e la luna	Litfiba
+195586	5	Santiago	Litfiba
+210127	2	Goccia a goccia	Litfiba
+215610	2	Vivere il mio tempo	Litfiba
+223643	1	Suona fratello	Litfiba
+227438	2	Elettrica	Litfiba
+228998	2	Il mio corpo che cambia	Litfiba
+229527	4	Lacio drom (Buon Viaggio)	Litfiba
+231145	3	Pioggia di luce	Litfiba
+235485	4	Come un Dio	Litfiba
+236840	4	Grande Nazione	Litfiba
+243204	3	Amigo	Litfiba
+249803	2	Squalo	Litfiba
+250939	2	Univers	Litfiba
+251012	4	Vendetta	Litfiba
+252987	5	Ci sei solo tu	Litfiba
+253245	3	Cuore di vetro	Litfiba
+254251	4	Gira nel mio cerchio	Litfiba
+255995	2	Lo spettacolo	Litfiba
+256182	3	Luna Dark	Litfiba
+257608	6	Ritmo 2#	Litfiba
+261281	3	Cangaceiro	Litfiba
+262419	4	Febbre	Litfiba
+266736	1	Sparami	Litfiba
+266882	3	Sulla terra	Litfiba
+267015	5	Tango	Litfiba
+273494	2	No frontiere	Litfiba
+281857	1	Oro nero	Litfiba
+282029	3	Peste	Litfiba
+283108	3	Straniero	Litfiba
+293883	2	Diavolo illuso	Litfiba
+295955	3	La musica fa	Litfiba
+300881	4	Brado	Litfiba
+304694	2	Nuovi rampanti	Litfiba
+309608	3	Fiesta Tosta	Litfiba
+315205	3	Animale di zona	Litfiba
+319503	3	Prendi in mano i tuoi anni	Litfiba
+335341	2	Dottor M.	Litfiba
+335710	3	Ferito	Litfiba
+346915	2	Tammuria	Litfiba
+350683	3	Giorni Di Vento	Gian Luigi Cavallo, Litfiba
+351604	3	Il tempo di morire	Litfiba
+352093	4	La Tela Del Ragno	Gian Luigi Cavallo, Litfiba
+359600	7	Incantesimo	Litfiba
+362126	5	Sexy Dream	Litfiba
+365229	2	Canto di gioia	Litfiba
+368381	2	Mascherina	Litfiba
+372254	3	Alba E Tempesta	Gian Luigi Cavallo, Litfiba
+377377	2	Prendere O Lasciare	Gian Luigi Cavallo, Litfiba
+377870	3	Sette Vite	Gian Luigi Cavallo, Litfiba
+378231	3	Sottile Ramo	G. Colzi, Litfiba
+378310	3	Stasera	Gian Luigi Cavallo, Litfiba

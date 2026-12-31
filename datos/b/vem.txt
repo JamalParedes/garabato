@@ -1,34 +1,38 @@
-2883	3	Mejor No Nos Vemos	Rels B
-10463	2	Eu Sei Que Vem	Isadora Pompeo
-12815	4	Amor Vem Cá	Armandinho
-25341	2	Lá Vem O Alemão	Mamonas Assassinas
-30810	3	Lá Vem Você	Criolo
-35208	2	Vem vet?	Lisa Ekdahl
-42051	3	Vem Andar Comigo	Jota Quest
-45906	3	Vem tänder stjärnorna	Eva Dahlgren
-48808	3	Oba, Lá Vem Ela	Jorge Ben Jor
-54407	5	Vem Me Socorrer	Palavrantiga
-54408	2	Vem Tranquilo	Chris MC, Froid, Santzu
-68956	4	Vem e Vai	5 a Seco, Tó Brandileone
-68957	7	Vem Esta é a Hora	Ministério Vineyard
-70652	4	Ele Vem Pra Te Salvar	Adhemar De Campos, Rachel Novaes
-80033	5	Vai e Vem	Mallu Magalhães
-96529	4	Nos Vemos Luego	Colectivo Da Silva, dani dicostas
-98582	2	Vem får nu se alla tårar?	Wilmer X
-143713	6	Vem (Além de toda a solidão)	Madredeus
-143714	3	Vem lämnade vem	Melissa Horn
-168301	2	Vem Tror Du Att Du E	Matinbum
-177006	5	Vem	Lisa Nilsson
-199405	2	Jag vet vem jag är när jag är hos dig	Melissa Horn
-211348	1	Speak Up	VEMM
-212591	4	Vem kan segla förutan vind	Elliot Gordon
-229887	1	Vazei o Douce Tin Stoli Tou (Βάζει Ο Ντούτσε Τη Στολή Του)	Sofia Vempo
-281387	5	Ele Vem	Felipe Valente
-284491	3	Pappa vem har gjort	Jerusalem
-294152	3	Vem de novo	Samuel Úria
-308268	3	Vem Espírito De Deus	Padre Marcelo Rossi
-320468	2	Vem vill kramas	Mattias Alkberg, Slowgold
-332391	3	Nos vemos en abril	Los Secretos
-340213	2	Nos Vemos	Killer Burritos
-366733	2	What's Next in Me?	VEMM
-374903	4	Vem tror du att du är	Ville Pusa
+2997	3	Mejor No Nos Vemos	Rels B
+11202	2	Eu Sei Que Vem	Isadora Pompeo
+13583	4	Amor Vem Cá	Armandinho
+27018	2	Lá Vem O Alemão	Mamonas Assassinas
+32820	3	Lá Vem Você	Criolo
+37372	2	Vem vet?	Lisa Ekdahl
+44597	3	Vem Andar Comigo	Jota Quest
+46131	9	Felicidade Vem Depois	Gilberto Gil
+46949	3	La Vem Ela	Gilberto Gil
+48931	4	Vem Colombina	Gilberto Gil
+48932	2	Vem Morena	Gilberto Gil
+48933	3	Vem tänder stjärnorna	Eva Dahlgren
+51950	3	Oba, Lá Vem Ela	Jorge Ben Jor
+57656	5	Vem Me Socorrer	Palavrantiga
+57657	2	Vem Tranquilo	Chris MC, Froid, Santzu
+73631	4	Vem e Vai	5 a Seco, Tó Brandileone
+73632	7	Vem Esta é a Hora	Ministério Vineyard
+75580	4	Ele Vem Pra Te Salvar	Adhemar De Campos, Rachel Novaes
+86524	5	Vai e Vem	Mallu Magalhães
+103897	4	Nos Vemos Luego	Colectivo Da Silva, dani dicostas
+105980	2	Vem får nu se alla tårar?	Wilmer X
+153609	6	Vem (Além de toda a solidão)	Madredeus
+153610	3	Vem lämnade vem	Melissa Horn
+179361	2	Vem Tror Du Att Du E	Matinbum
+188254	5	Vem	Lisa Nilsson
+211278	2	Jag vet vem jag är när jag är hos dig	Melissa Horn
+223433	1	Speak Up	VEMM
+224699	4	Vem kan segla förutan vind	Elliot Gordon
+242115	1	Vazei o Douce Tin Stoli Tou (Βάζει Ο Ντούτσε Τη Στολή Του)	Sofia Vempo
+294169	5	Ele Vem	Felipe Valente
+297273	3	Pappa vem har gjort	Jerusalem
+307078	3	Vem de novo	Samuel Úria
+321199	3	Vem Espírito De Deus	Padre Marcelo Rossi
+333399	2	Vem vill kramas	Mattias Alkberg, Slowgold
+345322	3	Nos vemos en abril	Los Secretos
+353144	2	Nos Vemos	Killer Burritos
+379664	2	What's Next in Me?	VEMM
+387834	4	Vem tror du att du är	Ville Pusa

@@ -1,85 +1,85 @@
-4774	5	Asmalibrasi	Soegi Bornean
-23521	5	Sampai Jumpa	Endank Soekamti
-31318	4	Pijaraya	Soegi Bornean
-32588	4	Benci Untuk Mencinta	Endank Soekamti, Naif
-33941	3	Lotus	Soen
-37912	2	Savia	Soen
-37942	4	Semoga Kau Dineraka	Endank Soekamti
-47928	2	Illusion	Soen
-52656	3	Lucidity	Soen
-62155	3	Monarch	Soen
-67968	4	Sebusur Pelangi	Junior Soemantri, NonaRia
-69801	3	Because He Lives I Can Face Tomorrow	Soew Rose
-70411	2	Deceiver	Soen
-78835	3	River	Soen
-83692	2	Melawan Senja	Soenji
-89144	3	Kunang Kunang	E'snanas, Endank Soekamti
-93995	3	Dominique	The Singing Nun (Soeur Sourire)
-97345	3	Sectarian	Soen
-99463	4	Angka 8	Endank Soekamti
-110022	4	Modesty	Soen
-113666	4	Batas Mimpi	Noh Salleh, Soenji
-117731	3	Orison	Soen
-128529	4	Apatis	Benny Soebardja
-128587	4	Audisi	Endank Soekamti
-132166	3	Long Live My Family	Endank Soekamti
-135280	2	Trials	Soen
-136302	3	Aku Gak Pulang	Endank Soekamti
-138434	5	Fortune	Soen
-141248	4	Ojo Nesu	Endank Soekamti
-149804	4	Pejantan Tambun	Endank Soekamti
-156319	5	Kampung Halaman	Endank Soekamti
-160246	3	Waktu	Endank Soekamti
-161423	3	Bandar Jakarta	Sundari Soekotjo
-165174	6	Masa Kecil	Endank Soekamti, Tom Kill Jerry
-165940	2	Op Soek Na Jou	Theuns Jordaan
-170568	5	De Soep Is Aangebrand.	Anja Yelles
-175783	4	Sssttt...	Endank Soekamti
-177892	1	Aku Bukan Hidangan	Hetty Soendjaya
-181263	4	Ideate	Soen
-197918	3	Fatherhood	Endank Soekamti
-201975	4	Selamatkan Aku	Endank Soekamti
-202775	3	Terima Kasih	Endank Soekamti
-205744	4	Coba Lagi	Endank Soekamti
-208711	3	Liburan	Endank Soekamti
-209028	4	Luar Biasa	Endank Soekamti, Kemal Palevi
-211206	1	Soekamti Day	Endank Soekamti
-211611	4	Syubidu	Endank Soekamti, Jarwo
-212700	4	Wanita	Endank Soekamti
-225499	4	In De Hoy	Endank Soekamti
-236172	4	Petite soeur	Andy, Eyma
-241973	4	Heavy Birthday	Endank Soekamti
-257980	4	Fantasiku	Endank Soekamti
-259387	4	Jangan Lupa Bahagia	Endank Soekamti
-267699	3	Kode	Endank Soekamti
-269975	3	Siapa Namamu	Endank Soekamti
-272665	4	Bintang Jatuhku	Endank Soekamti
-277007	7	Pöördumatult soe	Vaiko Eplik
-277433	5	Samen Zijn	Waylon, Wibi Soerjadi, Willeke Alberti
-286604	4	Unstoppable	Endank Soekamti
-293304	2	Tak Mau Menunggu	Endank Soekamti
-294293	3	We Are Fine	Endank Soekamti
-295332	3	Bau Mulut	Endank Soekamti
-295604	5	Bukan Aku	Endank Soekamti
-299576	6	Punya Indonesia	Endank Soekamti
-300523	3	Tak Terlupakan	Endank Soekamti
-301056	3	Tidak Semua Laki-Laki	Basofi Soedirman
-304952	2	Jangan Ke Lombok	Endank Soekamti
-305783	4	Mimpi	Endank Soekamti
-307469	1	Ta Soeur	Les VRP
-309392	2	Berpetualang	Endank Soekamti
-310203	3	Ek Soek	Brendan Peyper
-312200	3	Mendaki	Endank Soekamti
-312958	2	Podo Podo	Endank Soekamti
-316997	3	Hanyalah Satu	Tito Soemarsono
-317137	3	Hilang	Endank Soekamti
-323656	4	I'm In Love With You	Endank Soekamti
-326550	3	Tawuran Pelajar	Endank Soekamti
-336667	5	Comme Une Soeur	Georges Brassens
-349464	3	Soeur Adèle	The Singing Nun (Soeur Sourire)
-356383	4	Plume De Radis	The Singing Nun (Soeur Sourire)
-356889	3	Sesaat	Benny Soebardja
-362756	2	Kamu	Tito Soemarsono
-365202	4	Soekie	Tijs Vanneste
-366333	2	Tuhan Tolonglah	Tito Soemarsono
-374805	2	Un moustique tique tique	The Singing Nun (Soeur Sourire)
+5134	5	Asmalibrasi	Soegi Bornean
+25074	5	Sampai Jumpa	Endank Soekamti
+33384	4	Pijaraya	Soegi Bornean
+34747	4	Benci Untuk Mencinta	Endank Soekamti, Naif
+36103	3	Lotus	Soen
+40183	2	Savia	Soen
+40214	4	Semoga Kau Dineraka	Endank Soekamti
+51033	2	Illusion	Soen
+55878	3	Lucidity	Soen
+65827	3	Monarch	Soen
+72495	4	Sebusur Pelangi	Junior Soemantri, NonaRia
+74621	3	Because He Lives I Can Face Tomorrow	Soew Rose
+75302	2	Deceiver	Soen
+85165	3	River	Soen
+90318	2	Melawan Senja	Soenji
+96103	3	Kunang Kunang	E'snanas, Endank Soekamti
+101327	3	Dominique	The Singing Nun (Soeur Sourire)
+104721	3	Sectarian	Soen
+106929	4	Angka 8	Endank Soekamti
+118445	4	Modesty	Soen
+122165	4	Batas Mimpi	Noh Salleh, Soenji
+126411	3	Orison	Soen
+137972	4	Apatis	Benny Soebardja
+138033	4	Audisi	Endank Soekamti
+141813	3	Long Live My Family	Endank Soekamti
+145074	2	Trials	Soen
+146139	3	Aku Gak Pulang	Endank Soekamti
+148294	5	Fortune	Soen
+151116	4	Ojo Nesu	Endank Soekamti
+160180	4	Pejantan Tambun	Endank Soekamti
+167063	5	Kampung Halaman	Endank Soekamti
+171172	3	Waktu	Endank Soekamti
+172374	3	Bandar Jakarta	Sundari Soekotjo
+176197	6	Masa Kecil	Endank Soekamti, Tom Kill Jerry
+176975	2	Op Soek Na Jou	Theuns Jordaan
+181685	5	De Soep Is Aangebrand.	Anja Yelles
+187014	4	Sssttt...	Endank Soekamti
+189154	1	Aku Bukan Hidangan	Hetty Soendjaya
+192654	4	Ideate	Soen
+209789	3	Fatherhood	Endank Soekamti
+213873	4	Selamatkan Aku	Endank Soekamti
+214674	3	Terima Kasih	Endank Soekamti
+217680	4	Coba Lagi	Endank Soekamti
+220722	3	Liburan	Endank Soekamti
+221043	4	Luar Biasa	Endank Soekamti, Kemal Palevi
+223286	1	Soekamti Day	Endank Soekamti
+223701	4	Syubidu	Endank Soekamti, Jarwo
+224815	4	Wanita	Endank Soekamti
+237702	4	In De Hoy	Endank Soekamti
+248680	4	Petite soeur	Andy, Eyma
+254581	4	Heavy Birthday	Endank Soekamti
+270757	4	Fantasiku	Endank Soekamti
+272165	4	Jangan Lupa Bahagia	Endank Soekamti
+280481	3	Kode	Endank Soekamti
+282757	3	Siapa Namamu	Endank Soekamti
+285447	4	Bintang Jatuhku	Endank Soekamti
+289789	7	Pöördumatult soe	Vaiko Eplik
+290215	5	Samen Zijn	Waylon, Wibi Soerjadi, Willeke Alberti
+299386	4	Unstoppable	Endank Soekamti
+306219	2	Tak Mau Menunggu	Endank Soekamti
+307223	3	We Are Fine	Endank Soekamti
+308263	3	Bau Mulut	Endank Soekamti
+308535	5	Bukan Aku	Endank Soekamti
+312507	6	Punya Indonesia	Endank Soekamti
+313454	3	Tak Terlupakan	Endank Soekamti
+313987	3	Tidak Semua Laki-Laki	Basofi Soedirman
+317883	2	Jangan Ke Lombok	Endank Soekamti
+318714	4	Mimpi	Endank Soekamti
+320400	1	Ta Soeur	Les VRP
+322323	2	Berpetualang	Endank Soekamti
+323134	3	Ek Soek	Brendan Peyper
+325131	3	Mendaki	Endank Soekamti
+325889	2	Podo Podo	Endank Soekamti
+329928	3	Hanyalah Satu	Tito Soemarsono
+330068	3	Hilang	Endank Soekamti
+336587	4	I'm In Love With You	Endank Soekamti
+339481	3	Tawuran Pelajar	Endank Soekamti
+349598	5	Comme Une Soeur	Georges Brassens
+362395	3	Soeur Adèle	The Singing Nun (Soeur Sourire)
+369314	4	Plume De Radis	The Singing Nun (Soeur Sourire)
+369820	3	Sesaat	Benny Soebardja
+375687	2	Kamu	Tito Soemarsono
+378133	4	Soekie	Tijs Vanneste
+379264	2	Tuhan Tolonglah	Tito Soemarsono
+387736	2	Un moustique tique tique	The Singing Nun (Soeur Sourire)

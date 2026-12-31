@@ -3,765 +3,1028 @@
 1067	3	La Media Vuelta	Luis Miguel
 1440	2	Échame La Culpa	Demi Lovato, Luis Fonsi
 1519	7	No Sé Tú	Luis Miguel
-1638	3	Aloha	Beéle, DJ Luian, Darell
-1647	6	Bachata En Fukuoka	Juan Luis Guerra 4.40
-1933	2	¿Y Cómo Es Él?	José Luis Perales
-1965	3	Bachata Rosa	Juan Luis Guerra 4.40
-2153	3	No Me Doy Por Vencido	Luis Fonsi
-2192	6	Sabes Una Cosa	Luis Miguel
-2429	2	La Bilirrubina	Juan Luis Guerra 4.40
-2739	2	Esta Cayendo	Jose Luis Reyes
-2844	2	Las Avispas	Juan Luis Guerra 4.40
-2994	4	Suave	Luis Miguel
-3293	8	La bikina	Luis Miguel
-3318	3	Llegaste Tú	Juan Luis Guerra 4.40, Luis Fonsi
-3436	5	Si tú te atreves	Luis Miguel
-4235	4	Cuando Calienta El Sol	Luis Miguel
-4272	5	El Niágara en Bicicleta	Juan Luis Guerra 4.40
-4354	5	Historia De Un Amor	Luis Miguel
-4393	8	Inolvidable	Luis Miguel
-4418	1	La Mentira	Luis Miguel
-4518	7	Oro De Ley	Luis Miguel
-4591	4	Seguir Viviendo Sin Tu Amor	Luis Alberto Spinetta
-4637	6	Te necesito	Luis Miguel
-4947	4	Gata Oficial	Luigi 21 Plus
-4997	3	Hotel Caro	Baco Exu do Blues, Luísa Sonza
-5057	10	La Barca	Luis Miguel
-5108	5	Mawar Jingga	Juicy Luicy
-5384	6	Un Hombre Busca a Una Mujer	Luis Miguel
-5601	2	Di Balik Layar	Juicy Luicy
-5754	6	Hoy El Aire Huele a Ti	Luis Miguel
-5881	7	Motivos	Luis Miguel
-5926	3	O Tu O Ninguna	Luis Miguel
-5978	3	¿Qué Pasará Mañana?	José Luis Perales
-6008	6	Será Que No Me Amas (Blame It on the Boogie)	Luis Miguel
-6067	5	Tak Terbaca	Juicy Luicy
-6179	5	Y Te Vas	José Luis Perales
-6419	10	El Día Que Me Quieras	Luis Miguel
-6560	1	Imposible	Luis Fonsi, Ozuna
-6595	6	Lagu Nikah	Juicy Luicy
-6753	4	¿Quién Te Dijo Eso?	Luis Fonsi
-6844	5	Soy lo prohibido	Luis Miguel
-6866	3	Système	Luidji
-6874	2	Tanto	Jesse & Joy, Luis Fonsi
-6876	7	Te Extraño	Luis Miguel
-6939	4	Tus Besos	Juan Luis Guerra 4.40
-7002	5	Yo Que No Vivo Sin Ti	Luis Miguel
-7028	1	A Pedir Su Mano	Juan Luis Guerra 4.40
-7165	7	Como Yo Te Amé	Luis Miguel
-7270	4	Estrellitas y Duendes	Juan Luis Guerra 4.40
-7764	3	Somos Novios	Luis Miguel
-8148	5	Contigo En La Distancia	Luis Miguel
-8489	5	Llamarada	Luis Miguel
-9600	5	Más Allá De Todo	Luis Miguel
-10230	5	Ayer	Luis Miguel
-10350	5	Como Abeja al Panal	Juan Luis Guerra 4.40
-11010	2	Quisiera Decir Tu Nombre	José Luis Perales
-11739	3	Esa Niña	Luis Miguel
-11876	2	Hoja en Blanco	Luis Cortés
-12011	5	La Puerta	Luis Miguel
-12185	3	Nada Es Para Siempre	Luis Fonsi
-13407	4	Jemari	Juicy Luicy
-13819	5	Qué Nivel De Mujer	Luis Miguel
-13893	6	Sayangnya	Juicy Luicy
-14272	7	Yo Se Que Volverás	Luis Miguel
-14583	4	Cuando Vuelva a Tu Lado	Luis Miguel
-14700	2	Entrega Total	Luis Miguel
-15047	4	Kitipun	Juan Luis Guerra 4.40
-15799	5	Tú Y Yo	Luis Miguel
-16239	4	Cielo Rojo	Luis Miguel
-16371	9	Dormir contigo	Luis Miguel
-16723	2	Isabel	Luis Miguel
-16811	3	Le remède	Luidji
-17345	3	Skidamarink	Luis Diseminado
-17416	4	Sunny	Luis Miguel
-18116	3	Cruz De Olvido	Luis Miguel
-18156	5	Delirio	Luis Miguel
-18731	3	La Hormiguita	Juan Luis Guerra 4.40
-18808	5	Llueve Por Dentro	Luis Fonsi
-18878	5	Me Niego Estar Solo	Luis Miguel
-19032	5	O Xote das Meninas - Ela Só Quer Só Pensa em Namorar	Luiz Gonzaga
-19083	3	Pambiche de novia	Juan Luis Guerra 4.40
-19104	2	Penhasco2	Demi Lovato, Luísa Sonza
-19131	7	Por Debajo De La Mesa	Luis Miguel
-19135	3	Por Ti Me Quedo en San Luis	Kevin Kaarl, Un León Marinero
-19356	7	Soy yo	Luis Miguel
-20069	2	Compraré	José Luis Perales
-20979	2	Muchachita Linda	Juan Luis Guerra 4.40
-21157	9	Perfidia	Luis Miguel
-21260	5	Rezo por Vos	Charly García, Luis Alberto Spinetta
-21368	3	Sin Tu Latido	Luis Eduardo Aute
-22438	5	El Viajero	Luis Miguel
-23016	5	Los Últimos	Luis Vargas, Romeo Santos
-23115	3	melhor sozinha :-)-:	Luísa Sonza, Marília Mendonça
-23235	2	No Me Puedes Dejar Asi	Luis Miguel
-23340	2	Paloma Querida	Luis Miguel
-23387	2	Por Amor	José Luis Perales
-23644	4	Solamente Una Vez	Luis Miguel
-24196	2	Abba Padre	Luis Morales Jr., Marcela Gandara, Miel San Marcos
-24264	7	Amorcito corazón	Luis Miguel
-24344	6	Barro Tal Vez	Luis Alberto Spinetta
-24516	6	Chacun fait (c'qui lui plait)	Chagrin D'amour
-24657	5	Desesperado	Luis Enrique
-24750	2	El Costo de la Vida	Juan Luis Guerra 4.40
-25484	2	Luz De Luna	Luis Miguel
-25984	5	Santa Claus Llegó a La Ciudad	Luis Miguel
-26150	6	Soy Como Quiero Ser	Luis Miguel
-26244	3	Te Desean	Luis Miguel
-26616	4	Woman del Callao	Juan Luis Guerra 4.40
-26640	5	Ya No Mires Atrás	Luis Alberto Spinetta
-28072	6	Labios de miel	Luis Miguel
-29612	2	Asa Branca	Luiz Gonzaga
-30413	6	Hasta que vuelvas	Luis Miguel
-30887	3	Lluvia	Luis Angel
-31303	10	Perdido de Amor [Lost in Love]	Luiz Bonfá
-31378	7	Que Tú Te Vas	Luis Miguel
-31419	3	Respira	Luis Fonsi
-31794	5	Te propongo esta noche	Luis Miguel
-31808	3	Tenerte	Luis Coronel
-32071	5	Vale la Pena	Juan Luis Guerra 4.40
-32349	3	A Ti Mujer	José Luis Perales
-32399	1	Alevosía	Luis Eduardo Aute
-32529	2	Ay Amor	José Luis Perales, Mocedades
-32875	6	Dame Tu Amor	Luis Miguel
-32953	3	Dios Asi Lo Quiso	Juan Luis Guerra 4.40, Ricardo Montaner
-32955	2	Directo Al Corazon	Luis Miguel
-33078	4	En El Cielo No Hay Hospital	Juan Luis Guerra 4.40
-34021	2	Marie Jeanne	Luidji
-34063	4	Mi Ciudad	Luis Miguel
-34331	4	Palomita Blanca	Juan Luis Guerra 4.40
-34466	3	Que Dios Te Bendiga (Cancion De Cumpleaños)	Peter Manjarrés, Sergio Luis Rodríguez
-35535	7	Ahora que te vas	Luis Miguel
-35550	2	Al Tocarlo	Jose Luis Reyes
-36243	5	El Reloj	Luis Miguel
-36594	2	Haz Llover	Jose Luis Reyes
-37277	5	Me Gustas Tal Como Eres	Luis Miguel
-37475	5	No Te Alejes Tanto De Mí	Luis Alberto Spinetta
-37656	3	Pepe Lui	Divididos
-38017	4	Sin sangre en las venas	Luis Miguel
-38260	1	Tentación	José Luis Perales
-38538	2	Vamos a Marte	Helene Fischer, Luis Fonsi
-38991	3	Anhelo Conocerte Espiritu Santo	Luigi Castro
-39312	3	Cholo Soy y No Me Compadezcas	Luis Abanto Morales
-39673	5	Eroe (Storia Di Luigi Delle Bicocche)	Caparezza
-39678	3	Espiritu Santo	Jose Luis Reyes
-40770	5	Mi Mundo	Luis Enrique
-41532	5	Sola	Luis Fonsi
-42079	8	Voy a Apagar La Luz / Contigo Aprendí	Luis Miguel
-42852	6	Cancion para los Días de la Vida	Luis Alberto Spinetta
-43079	5	De Tu Boca	Juan Luis Guerra 4.40
-43288	5	El tiempo que te quede libre	Luis Miguel
-43779	4	Hoy Me Acordé De Ti	José Luis Perales
-44319	10	Luiza	Antônio Carlos Jobim, Nova Banda
-44365	6	Manhã de Carnaval	Luiz Bonfá
-44629	4	No Te Puedo Perdonar	Luis Miguel Del Amargue
-45153	5	Se Supone	Luis Fonsi
-46398	3	Amarte Así	José Luis Perales
-46694	3	Borra Mi Mensaje	Alfonso Ordoñez, Felipe Peláez, Jorge Luis Chacin
-47961	4	Invencible	Luis Morales Jr., Miel San Marcos
-48224	3	Lei, Lui, Firenze	Brunori Sas
-48482	3	Mauvaise Nouvelle	Luidji
-48565	2	Mil Razones	El Miedo, LUIS BREA
-48741	3	No Me Puedo Escapar De Ti	Luis Miguel
-48942	4	Para Que Sepas	Juan Luis Guerra 4.40
-49079	6	Que tristeza	Luis Miguel
-49093	6	Quisiera Ser	Luis Silva
-49128	2	Recuerdos Encadenados	Luis Miguel
-49389	6	Sin Hablar	Luis Miguel
-50565	5	Amapola	Juan Luis Guerra 4.40
-51212	4	¿De quién es usted?	Luis Miguel
-51253	3	Diamante lei e luce lui	Annalisa
-51724	6	Girasoles	Luis Fonsi
-52339	4	Katapatan Mo	Luis Baldomaro
-52342	4	Kay Buti-Buti Mo Panginoon	Luis Baldomaro
-52754	5	Mereces la Gloria	Luigi Castro
-52969	2	No Te Vayas Nunca	José Luis Perales
-53322	3	Qué Hacer	Luis Miguel
-53716	4	Soldado	Juan Luis Guerra 4.40
-54291	4	Tu mirada	Luis Miguel
-54451	4	Vuelve	Luis Miguel
-54651	3	Y Sigo Enamorado	José Luis Perales
-54951	5	Amar a Muerte	Luis Angel
-54971	2	Amor De Hecho	Luis Miguel
-55229	5	Blanca Navidad	Luis Miguel
-55927	2	Ese momento	Luis Miguel
-56223	2	Good Things	Kenzie Walker, Luis Vicens, SEU Worship
-56897	3	La Primera Vez	José Luis Perales
-57794	3	Per Le Strade Una Canzone	Eros Ramazzotti, Luis Fonsi
-57800	6	Perfecta	Farruko, Luis Fonsi
-57816	6	Piel Canela	Luis Silva
-57946	3	Quisiera	Juan Luis Guerra 4.40
-58317	3	Solo Hay Uno	Luis Morales Jr., Miel San Marcos
-59343	4	110	Luis Fercán
-59408	3	Abrazar La Vida	Luis Fonsi
-59720	2	Balada para una Despedida	José Luis Perales
-59804	5	Besame Mucho	Luis Miguel
-60186	4	Contento	Jorge Luis Chacin
-60734	6	Fina Ropa Blanca	Luis Alberto Spinetta
-60970	3	Gritar	Luis Fonsi
-61666	2	La Belleza	Luis Eduardo Aute
-61674	5	La Espera	José Luis Perales
-61886	3	Los Dinteles	Juan Luis Guerra 4.40
-61888	4	Los Muchachos De Hoy	Luis Miguel
-62098	4	Mi sono innamorato di te	Luigi Tenco
-62385	2	o conto dos dois mundos (hipocrisia)	Luísa Sonza
-62744	3	Quiero Ser Agua Fresca	José Luis Perales
-62952	2	Se Mueven las Aguas	Luis Santiago
-63796	3	Venezuela	Luis Silva
-64339	4	Alma De Diamante	Luis Alberto Spinetta
-64835	3	Canta	Jorge Luis Chacin
-66029	4	Ho Capito Che Ti Amo	Luigi Tenco
-66610	4	Lámpara Pa' Mis Pies	Juan Luis Guerra 4.40
-67123	5	Muro	Luigi Strangis
-67379	3	Ojalá Que Llueva Café	Juan Luis Guerra 4.40
-67518	4	Parlez-moi de lui	Nicole Croisille
-68068	1	Si Tu Me Dejas	Luis Vargas
-68069	7	Si Usted la Viera	Jorge Luis Chacin
-68440	3	Tan Solo He Venido	Juan Luis Guerra 4.40
-68758	2	Tienimi stanotte	Luigi Strangis
-70433	4	Desde Que Te Quiero	José Luis Perales
-72114	5	Llegó La Navidad	Luis Miguel
-72115	4	Llena De Amor	Luis Fonsi
-72340	2	Me Acerco	Luis Morales Jr., Miel San Marcos
-72400	6	Mi Eterno Amor Secreto	Luis Fonsi
-72507	5	Mover Tu Corazón	Josh Morales, Luis Morales Jr., Miel San Marcos
-72682	2	Noche De Paz	Luis Miguel
-73376	8	Se Amaban	Luis Miguel
-75663	5	Claridad	Luis Fonsi
-75766	5	Coronita de Flores	Juan Luis Guerra 4.40
-75770	3	Cosas Nuevas	Jose Luis Reyes
-75835	7	Cuando Te Beso	Juan Luis Guerra 4.40
-76232	7	Encadenados	Luis Miguel
-76497	2	Frente a una Copa de Vino	Luisito Rey
-77200	2	Imán de mujer	Luis Eduardo Aute
-77565	3	Le Pido Al Cielo	Luis Fonsi
-78614	3	Poco A Poco	Luis Fonsi
-79224	5	Soledades	José Luis Perales
-79927	3	Tu Me Quemas	Luis Angel
-81606	2	De Alguna Manera	Luis Eduardo Aute
-81877	2	El Palmar	Luis Fercán
-81887	2	El Tema	Jorge Luis Chacin, Nacho
-82008	3	Extiende Tu Mano	Juan Luis Guerra 4.40
-83043	2	Je lui dirai	Céline Dion
-83355	4	Ley De Gravedad	Cali Y El Dandee, Luis Fonsi
-83638	3	Marlon Brando è sempre lui	Ligabue
-83720	2	Mi Padre Me Ama	Juan Luis Guerra 4.40
-84613	4	Rosa Vermelha	Luiz De Carvalho
-85308	2	Testimonio	Juan Luis Guerra 4.40
-85683	3	Tu Loco Soy Yo	Peter Manjarrés, Sergio Luis Rodríguez
-85687	4	Tu Nombre	Juan Luis Guerra 4.40, Marcos Vidal
-85804	5	Va a Nevar	Luis Miguel
-85843	4	Viento	Luis Angel
-86154	2	Ya Lo Sabes	Antonio Orozco, Luis Fonsi
-86514	2	Amada Mía	José Luis Perales
-86539	3	Amor Prohibido	Luis Fonsi
-87264	3	Como Me Duele	Gusi & Beto, Luis Enrique
-87521	3	Dios Está Aquí	''El Obama'' Carlos Anderson, Luis Angel "El Flaco"
-87532	2	Disfraces	Luis Miguel
-87682	4	Echao Pa Lante	Luifer Cuello, Manuel Julian Martinez
-87728	4	El Vampiro Negro	Luis Pescetti
-88256	2	Gustito a Mistol	Franco Barrionuevo, Los Changos, Luis Paredes
-88285	4	Halo Lunar	Luis Alberto Spinetta
-89431	2	Lo Mejor Que Me Ha Pasado	Luis Coronel
-89728	4	Mexico	Luis Mariano
-91848	5	Toi Seul Es Digne	Dan Luiten
-92445	3	Y el Amor	Joan Manuel Serrat, Luis Eduardo Aute
-92915	3	Anda	Luis Eduardo Aute
-93967	2	Divino Companheiro	Luiz De Carvalho
-94139	2	El Ángel	Peter Manjarrés, Sergio Luis Rodríguez
-95588	10	La Bengala Perdida	Luis Alberto Spinetta
-96036	5	Macondo	Sexual Democracia duo Luisin Landáez
-96949	2	Prefiero amar	Luis Eduardo Aute
-98371	4	Tondo	Luigi Strangis
-98694	4	Wave Your Flag	AFROJACK, Luis Fonsi
-99270	2	After Crisalida	El Miedo, LUIS BREA
-100106	4	Cielo De Ti	Luis Alberto Spinetta
-100164	2	Combien Dieu Est Grand	Dan Luiten
-100358	2	De Colores	José-Luis Orozco
-101191	3	Gloria	Juan Luis Guerra 4.40
-101385	4	Hay Un Algo	Luis Miguel
-103330	3	O Leão Da Tribo De Judá / Nosso Comandante	Adhemar De Campos, Davi Sacer, Luiz Arcanjo
-104648	4	Sway	Luis Fonsi
-105225	2	Tranquilo	Luispo
-105272	3	Tu Me Levantas	Luis Santiago
-105353	2	Una de Dos	Luis Eduardo Aute
-106114	2	Aleluya	Juan Luis Guerra 4.40
-107056	2	Color Miel	Iseo, Luis Fercán
-107305	7	De Quererte Así (De T'Avoir Aimee)	Luis Miguel
-107444	2	Disimulando	Gerardo Ortiz, Luis R Conriquez
-107727	5	Envidia	Luis Jara
-109893	5	Me Gustas Mucho	Luis Mateus Y La Nueva Generacion
-109940	9	Mi Humilde Oración	Luis Miguel
-109984	3	Mini Amor	Luis Miguel
-110764	4	Por Una Mujer	Luis Fonsi
-111424	2	Slowly - Tributo a Luis Eduardo Aute	Duncan Dhu
-112406	3	Tu es ma source	Dan Luiten, Mirella
-112551	7	Veinte Ciudades	Luis Alberto Spinetta
-112997	6	Yo Te Propongo	Luis Fonsi
-113204	3	¿A Quién Le Importará?	José Luis Perales
-113815	5	Black Orpheus: Manha de Carnaval	Itzhak Perlman, John Williams, Luiz Bonfá
-114342	3	Corazón Multicolor	Luis Fonsi
-114633	2	Dime Que No Te Iras	Luis Fonsi
-114815	4	Durazno Sangrando	Luis Alberto Spinetta
-114888	1	Ella Dijo	Mario Luis
-114947	6	Escondido en Èl - Spanish	Luigi Castro
-116942	4	Luigi il pugilista	Elio e le Storie Tese
-116944	6	Luna	Luis Fonsi
-117003	2	Maman, la plus belle du monde	Luis Mariano
-117074	3	Me Va la Vida en Ello	Luis Eduardo Aute
-117911	3	Pin Pon Pan	Luifer Cuello
-118088	4	Quiero Enamorarme de Ti	Luis Silva
-118159	2	Regálame Un Minuto Más	Luis Fonsi
-119740	6	Tú Me Vas Sanando	Jorge Luis Del Hierro
-120586	3	Acacia Amarela	Luiz Gonzaga
-120622	2	¡Ah!...Basta de Pensar	Luis Alberto Spinetta
-120763	2	América, América	Luis Miguel
-120781	2	Amor De Escuela	Luis Miguel
-120930	5	Ay Corazón	José Luis Perales
-121643	5	Comment lui dire	France Gall
-121758	3	Cuando Me Dejes De Amar	Luis Fonsi
-122371	1	Et tu danses avec lui	C. Jérôme
-124053	4	La Gran Ciudad	Luisito Rey
-124501	4	Madeiro Lavrado	Luiz De Carvalho
-125009	3	No Aguanta	Luifer Cuello
-125357	2	Pa' que Luis	Gaiteros de Pillopo
-125441	3	Penas Juveniles	Luis Dimas
-125555	2	Por Isso Que Eu Bebo	Luis Fonsi, Thyy, Zé Neto & Cristiano
-125648	2	Purmamarca	Franco Barrionuevo, Los Changos, Luis Paredes
-125672	5	Quererte Mucho	Jorge Luis Cabrera
-127545	4	Vestida De Blanco	Luis Santiago
-127989	2	Y Soñará	José Luis Perales
-129281	2	Cinco minutos	Luis Eduardo Aute
-129288	4	Cintura Fina	Luiz Gonzaga
-130259	2	Fiez-vous en lui	Taizé
-131803	3	La Cárcel del Amor	Ana Gabriel, José Luis Perales
-131857	5	Lacrimosa	Juan Luis Guerra 4.40
-131879	4	Las Horas Más Lindas	Luis Silva
-132525	5	Mientras Duermen los Niños	José Luis Perales
-133576	6	Quiero Amanecerte Lentamente	Luis Jara
-135307	3	Tu Amor	Luis Fonsi
-135481	4	Vallenato Reggae	Luifer Cuello, Manuel Julián
-135536	3	Vivo	Luigi Strangis
-137054	3	Brindaremos por El	José Luis Perales
-137145	5	C'est magnifique	Luis Mariano
-138136	3	Equivocada	Luis Fonsi
-139974	3	La Madre	José Luis Perales
-140014	4	Laissons Entrer	Dan Luiten
-140710	4	Mientras Tenga Vida	Luis Campos
-141119	2	No Vuelve A Brillar	Jose Luis Carrascal
-141613	2	Podré Olvidar	José Luis Perales
-141756	4	Qué Puedo Hacer	Luis Jara
-141757	2	Que Quieres De Mi	Luis Fonsi
-141761	3	Qué Triste Se Te Ve	José Luis Perales
-141775	2	Quien Le Va A Decir	Luis Fonsi
-142872	4	Te Echo De Menos	Luis Fonsi
-143595	3	Un Día Más	José Luis Perales
-143604	4	Un souffle nouveau	Dan Luiten, Priscille Lawson
-144868	5	Así Te Quiero Yo	José Luis Perales
-145821	3	Cristo	Luis Enrique Espinosa
-145941	3	Date un Chance	Luis Enrique
-146085	3	Dile	Luis Aguile
-146336	2	El Aparecido	Inti-Illimani, Luis Le Bert
-150188	2	Rezo por Ti	Luis Enrique Ascoy
-150343	2	Samaritanas del Amor	José Luis Perales
-150580	3	Si Pudiera	Luis Jara
-150871	2	Soy Aquel	Luis Santiago
-152754	4	A Mi Padre	José Luis Perales
-152845	4	Aguas Abril	Bebe, Luis Pastor
-153712	4	Cantar una Canción	José Luis Perales
-153742	4	Castillo de Piedra	Luis Alberto Spinetta
-153849	5	Ciudad Solitaria	Luis Aguile
-153930	3	Como No Voy A Decirlo, Quisiera Ser, La Diosa Y El Pecador	Luis Silva
-154161	2	De la Luz y la Sombra	Luis Eduardo Aute
-154574	3	El Caminante	Luis Silva
-154578	1	El Diablo de los Bombos	Franco Barrionuevo, Los Changos, Luis Paredes
-155093	3	Giraluna	Luis Eduardo Aute
-156452	3	La Mentira	Luis Fonsi
-156479	5	La Vida Pasa Felizmente	Luis Aguile
-156937	6	Luigi's Lament	Alex Walker Smith
-156938	3	Luigi's Lament 2	Alex Walker Smith
-157017	4	Mal de Amor	Juan Luis Guerra 4.40
-158210	2	Que padre es las vida	Luis Aguilar
-158218	3	Queda la Musica	Luis Eduardo Aute
-160051	3	Umweg	Luis Ake
-160178	7	Viejas Mascarillas	Luis Alberto Spinetta
-161802	3	Cada Vez Que Me Amas	Luis Eduardo Aute
-162096	3	Como Lluvia	Juan Luis Guerra 4.40, Nelly Furtado
-162364	2	Dentro	Luis Eduardo Aute
-162493	3	Domo Tu	Luis Alberto Spinetta
-162757	3	Entre Tú y Yo	José Luis Perales
-163632	3	His Name Was King - Main Theme	Luis Bacalov
-164403	2	Juanita Banana	Luis Aguile
-164554	5	La Aventura de la Abeja Reina	Luis Alberto Spinetta
-165196	2	Me Gusta Ese Tajo	Luis Alberto Spinetta, Pescado Rabioso
-165231	2	Melodía Perdida	José Luis Perales
-165658	3	No Es Permitido	Luis Miguel
-166864	4	Siento Que Te Estoy Perdiendo	Luis Eduardo Aute
-167383	1	Take a Chance	Luigi D' Avola
-168369	2	Vivo Muriendo	Luis Fonsi
-168376	3	Volver a Verte	Luis Eduardo Aute
-168820	4	Xico	Luísa Sobral
-170091	2	Camión de Ruta 100	José Luis D.F.
-172732	2	Itataas Kita	Luis Baldomaro
-173551	2	Luisa's Bones	Crooked Fingers
-173728	2	Medias Rotas	Luis Fercán
-174231	2	No Vas a Volver	Luis Fernando
-174333	4	Oboi	Luis Alberto Spinetta
-175449	3	Si Ves a Mi Chica, Dile Que La Amo	Luis Miguel
-176738	2	Tout Puissant	Dan Luiten
-178434	2	Besos como balas	Luis Eduardo Aute
-178860	3	Caprichitos	Luis Dimas
-178899	3	Casas Marcadas	Luis Alberto Spinetta
-179331	3	De Su Mano	Jose Luis Reyes
-179460	2	Dime Que Te Paso	Luis Coronel
-179482	7	Dis-lui de revenir	Véronique Sanson
-179861	3	Eso Que Llaman Amor	Luis Fonsi
-180065	5	Filosofía Barata y Zapatos de Goma	Luis Alberto Spinetta
-181826	3	La Chatunga	Luis Aguile
-182331	2	Luisje	Arne Vanhaecke
-183534	4	Pinocho	Luis Aguile
-183574	4	Plumita de Cardenal	Franco Barrionuevo, Los Changos, Luis Paredes
-183585	6	Poderoso es nuestro Dios	Luis Enrique Espinosa
-184607	1	Soy De San Luis	Texas Tornados
-185584	4	Todo el Miedo	Ainoa Buitrago, Luis Fercán
-186866	8	Al Ver Verás	Luis Alberto Spinetta
-187028	4	Amor Secreto	Luis Fonsi
-188725	3	El Marcapiel	Luis Alberto Spinetta
-189079	2	Fishin'	Luisa Marion
-189526	4	Halina't Purihin Ang Diyos	Luis Baldomaro
-190353	5	Infiel	Luis Aguile
-190815	3	La Pileta de Vino	Damas Gratis, Luis Ornella
-191640	3	Morir de Amor	José Luis Perales
-192056	3	Obra Santa	Luiz De Carvalho
-192386	2	Persiguiendo El Paraiso	Luis Fonsi
-192720	2	Recibe La Promesa	Jose Luis Reyes
-192884	2	Rossignol	Luis Mariano
-193856	5	Te Amo, Tanto	Luis Santiago
-196720	9	Canción De Noche	Luis Alberto Spinetta
-196751	2	Carola	El Mimoso Luis Antonio López, La Sonora Dinamita
-197277	2	Dear Peter - Te debo esta canción	Luis Eduardo Aute
-197311	2	Denle la Viada	José Luis D.F.
-197372	2	Dime Como	Luis Fonsi
-197675	3	El viento, el tiempo	Luis Eduardo Aute
-197749	2	Escondido	Luis Fonsi
-199692	4	La Búsqueda de la Estrella	Luis Alberto Spinetta
-199727	2	La Música	José Luis Perales
-200467	2	Mi Soledad	José Luis Perales
-201279	3	Pas pour lui	Soan
-201307	4	Penas y Alegrías del Amor	Franco Barrionuevo, Los Changos, Luis Paredes
-202708	2	Tan Sólo Necesito	José Luis Perales
-202731	4	Te Prometo Duo	Luis Santiago
-203565	3	Un Presentimiento	Luis Fonsi
-203570	3	Una Sola Cosa	Luis Alberto Spinetta
-204236	5	Yo Quiero Ver Un Tren	Luis Alberto Spinetta
-204769	3	Amor de Locos	Carmen Durán, Luis Miguel Del Amargue
-204770	6	Amor de Primavera (Que Anda Dando Vueltas)	Luis Alberto Spinetta
-206014	3	Dama de Azul	Luis Enrique Ascoy
-209189	3	Me Han Contado Que Existe un Paraíso	José Luis Perales
-209191	3	Me Llamaste	Luis Pedraza
-209680	7	No Habrá Un Destino Incierto	Luis Alberto Spinetta
-209695	2	No Me Quiero Olvidar	Franco Barrionuevo, Los Changos, Luis Paredes
-210146	4	Paso A Paso	Luis Fonsi
-210656	3	Roi Des Cieux	Dan Luiten
-211037	2	Si A Ti Te Hubieran Dicho	José Luis Perales
-214633	7	Comme Lui	Robert Lebel
-215273	4	El Loco	Luis Angel
-215278	3	El Mono Tremendo	Luis Alberto Spinetta
-215365	8	Es la Medianoche	Luis Alberto Spinetta
-215392	3	Etude "Tristesse", Op. 10: No. 3	Frédéric Chopin, Jean-Marc Luisada
-217377	6	La Tregua	Luis Jara
-217965	7	Maribel Se Durmió	Luis Alberto Spinetta
-219192	5	Ranile Lui Isus	Diana Scridon
-219265	5	Rest Your Head	Luisa Marion
-219304	4	Rio Verde	Los Iracundos, Luigi Mega
-219365	5	Ropa Violeta	Luis Alberto Spinetta
-219442	4	Sabia Lui Zorro	Ultimu Nivel
-219742	4	Siete Minutos	Luis Enrique Ascoy
-219971	4	Sonde-moi	Dan Luiten
-221285	1	Verde Verde	Luis Pescetti
-223038	2	Camarero Champagne	Luis Aguile
-223351	4	Contigo	Claudio Estrada, José Luis Rodríguez, Los Panchos
-223683	5	Dito Ka Lang	Keiko Necesario, Luis Cortez
-223981	3	El Tren	Luis Fonsi
-224074	4	Eu & o Rio	Luiz Marenco
-224785	3	He Decidido Creer	Jose Luis Reyes
-225081	3	Hoy, ahora, ya	Luis Eduardo Aute
-225566	10	Io Lui E La Cana Femmina	Claudio Baglioni
-226668	3	Mi Linda Chica	Jose Luis Carrascal
-226943	3	Nana para Mi Madre	José Luis Perales, Steve Taylor
-228989	2	Te Sigo Amando	Luis Vargas
-229892	4	Veinte Años	José Luis Perales
-232003	4	Como el Viento Voy a Ver	Luis Alberto Spinetta
-232630	2	El Exito	Luisito Rey
-234616	3	La Torta Rica	José Luis D.F.
-234956	9	Lontano Lontano	Luigi Tenco
-235729	2	No Supo Decir No	José Luis Perales
-235814	8	Nunca Me Oíste En Tiempo	Luis Alberto Spinetta
-236254	4	Por Ella	Luis Fonsi
-236292	3	Preciosa Dama Azul	Luis Alberto Spinetta
-237114	3	Sólo Quiero Darte Amor	Luis Fonsi
-237170	2	Somos Puercos	Luis Pescetti
-237392	4	Sukuvika - Suksi ei luista	Veikko Lavi
-238419	1	Vamos al Bosque	Luis Alberto Spinetta
-238970	2	Yo También Tuve Quince Años	José Luis Perales
-239214	2	A Más de Mil Kilómetros de Ti	José Luis Perales
-239229	3	A por el Mar	Luis Eduardo Aute
-239440	3	Alors c'était lui	César et les Romains
-240823	4	Dimmi cosa pensi di me	Olmo (Fabio De Luigi), Paola Cortellesi
-240836	5	Dis-lui non	Françoise Hardy
-241101	2	El Jefe - Enriquecimiento Ilícito	Ricky Luis
-242312	3	I Feel You	Luisa Marion
-242588	3	Ik Weet Dat Je Dit Luistert	Bizzey, Danique
-243049	5	La belle de Cadix	Luis Mariano
-243083	2	La Nave P.v.c	José Luis D.F
-243566	5	Luis Pulido	Antonio Aguilar
-243718	2	Me Hablaba de Ti	José Luis Perales
-243865	3	Miss You Already	Luisa Marion
-244076	2	Necesito	Luis Angel
-244818	4	Querencia	Luis Eduardo Aute
-245199	2	Se Abren los Cielos	Jose Luis Reyes
-248025	3	Antes Que Se Acabe el Día	Luis Enrique Ascoy
-248068	4	Arrebato	Luis Eduardo Aute
-248194	3	Barnie B	Luisa Marion
-248874	3	Cómo Llenar Mi Tiempo	José Luis Perales
-249529	2	En el Funeral del Río	Luis Rico
-249588	6	Esta Es La Sombra	Luis Alberto Spinetta
-251432	1	La Barca En La Playa	Luis Pescetti
-252253	2	Motivos Para Amarte	Luis Santiago
-252917	4	Pastel De Chocolate Sin Cáscara	Luis Pescetti
-252955	3	Pequeño Gorrión	José Luis Perales
-253433	2	Rutas Argentinas	Luis Alberto Spinetta
-253718	3	Siempre	Luis del Toro
-254273	3	Te Has Quedado en Mí	José Luis Perales
-254277	4	Te Prometo	Jose Luis Carrascal, Roland Urbina
-254321	3	Terca noche	Luis Eduardo Aute
-254842	2	Tiro por la culata	Luis Eduardo Aute
-254980	3	Tú Me Pareces	José Luis Perales
-255142	3	Verde Bosque	Luis Alberto Spinetta
-255674	4	Y Ahora Ve	Los Ajenos, Luisga
-256910	2	Carne de Presidio	José Luis D.F.
-257147	2	Como Te Explico	Luis Enrique Ascoy
-257161	5	Compro	José Luis Perales
-257292	3	Cupido	Luísa Sobral
-257741	3	El Ciego	José Luis Perales
-257932	5	Exaltado Sea Dios	Luigi Castro
-260744	4	No Sé Si Es Cierto	José Luis Perales
-261300	6	Próximamente Nada	Luis Coronel
-261362	3	Quen poidera namorala	Luis Emilio Batallan
-261689	2	Santiago de los Duendes	Franco Barrionuevo, Los Changos, Luis Paredes
-261921	4	Si seulement je pouvais lui manquer	Calogero
-261935	2	Siempre Seremos Amigos	Luis Enrique Espinosa
-263195	2	Tu Timidez	Luis Coronel
-263855	3	Yo Soy Tu Padre	Jose Luis Reyes
-264912	4	Cadalso Temporal	Luis Alberto Spinetta
-265301	4	Crisantemo	Luis Alberto Spinetta
-265525	5	Dime Si Tu	Luis Fonsi
-265536	4	Dis lui toi que je t'aime	Vanessa Paradis
-267555	3	Juazeiro	Luiz Gonzaga
-267585	3	Just Go	Lui Peng
-267740	2	La Dama De Rojo	Luis Angel
-268203	2	Luismi	Zambayonny
-268780	4	No Es por Casualidad	Buika, José Luis Perales
-269078	2	Otra Mujer en Mi Vida	Luis Enrique Ascoy
-269340	3	Por Haberte Amado Tanto	Luis Angel
-272024	4	A el sea La Gloria	Luis Enrique Espinosa
-272033	2	A La Derecha	Jose Luis Melgar
-272290	3	Amor Adolescente	José Luis Perales
-272438	4	Aventura	Luis Enrique
-272932	4	Canción de Cuna para un Gitano	José Luis Perales
-273308	2	Cuerpo a Cuerpo	Luis Eduardo Aute
-273436	3	Decidieron Volar	José Luis Perales
-273579	3	Doctor Luis	El Reno Renardo
-273788	4	El Primer Amor	Luis Enrique, Pablo Milanés
-275019	8	Iba Ka Na Pala Ngayon	Mike Luis
-275937	3	Luie Reet	De Hardheid
-276003	4	Mão E Luva	Adriana Calcanhotto, Pedro Luis E A Parede
-276069	5	Me Lo Dijo El Silencio	Luis Fonsi
-276126	3	Mermaid Island	Luisa Marion
-276505	6	No Soy Buen Partido	San Luisito Norte
-277136	1	Quiero Vivir Contigo	Luis Eduardo Aute
-277436	3	San Luis Obispo	Scissor Sisters
-278155	2	Tacita de Plata	Franco Barrionuevo, Los Changos, Luis Paredes
-278770	3	Todos Gozam	Luísa Sobral
-279006	6	Ven	Juan Luis Cavazos
-279879	3	Aliento	Luis Lauro
-280068	1	Aquella Mujer	José Luis Perales
-280269	3	Bella Idiota	Luis Vargas
-280624	2	Cantad	Luigi Castro
-281368	5	El Escultor Y Ella	José Luis Perales
-281369	3	El Hombre y la Sirena	José Luis Perales
-281386	2	El Vuelo	Franco Barrionuevo, Los Changos, Luis Paredes
-281451	7	Eres Tan Real	Luis Campos
-281463	4	Escuchando Esa Música	José Luis Perales
-281891	5	Gloriosa santidad	Luis Enrique Espinosa
-282131	2	Haz Llover	Luigi Castro
-282826	3	Invisible	A.B. Quintanilla's All Starz, DJ Kane, Luis Enrique
-283445	2	Lo Que Fue de los Dos	José Luis Perales
-283729	2	Me Dijo, Le Dije	Luis Coronel
-285286	4	Si Volvieras	Jose Luis Carrascal, Roland Urbina
-286440	6	Trampaluz	Luis Alberto Spinetta
-287767	3	Augen zu	Luisa Babarro
-288357	3	Ciao Amore Ciao	Luigi Tenco
-288457	5	Con Amor o Sin Amor	Luis Aguile
-288699	1	Desempleado	José Luis D.F.
-288977	2	El Mariachi	Luis Aguilar
-289234	3	Fichead Bliadhna - Na Luing Air Seoladh	Runrig
-289957	2	Hoy Se Casa Mi Amor	Jorge Luis Cabrera
-291424	3	Mira Que Eres Canalla	Luis Eduardo Aute
-291876	2	Olhar Somente a Ti	Luiz De Carvalho
-292320	4	Quiero Adorarte	Luis Campos
-292324	1	Quiero una Mujer Moderna	Luis Vargas
-293966	9	Tristeza - Brazilian Blues	Lalo Schifrin, Luiz Bonfá, Oscar Castro-Neves
-294186	6	Violetas Imperiales	Luis Mariano
-294859	2	A La Vera	Juan Luis Guerra 4.40
-294927	3	Accidente	Luis Pescetti
-296455	1	El Incendio Azul	Franco Barrionuevo, Los Changos, Luis Paredes
-296637	1	Fanny	Luis Aguile
-298021	5	Kleine Zeemeermin	Luisterverhalen Loulou en Lou, Sprookjes Loulou en Lou
-298065	4	La Cita	Jorge Luis Chacin, Karina
-298438	2	Los Sapitos De La Noche	Luis Pescetti
-298538	3	Luisito	Cadena Perpetua
-299572	2	Puedo Confiar	Luis Pedraza
-299598	3	Que Sea por Amor	Luis Enrique Ascoy
-299741	3	Ricardito No Me Come Nada	Luis Pescetti
-301201	2	Tu Fidelidad	Luis Pedraza
-301210	3	Tú Puedes Salvarme	Luis Fonsi
-301983	3	A Dios Cantad	Luigi Castro
-302255	4	Ang Diyos Ay Mabuti	Luis Baldomaro
-302395	2	Ay de Ti, Ay de Mi	Luis Eduardo Aute
-303911	3	Fui Creado para Ti	Luigi Castro
-304838	3	Inevitable	Luis Lauro
-304987	3	Jésus Sauve	Dan Luiten
-305737	3	Mi Felicidad	Luis Enrique Ascoy
-305965	4	Ne lui dis pas	Dalida
-306423	3	Patria	Luis Enrique Ascoy
-309008	2	Agardarei	Luis Emilio Batallan
-309893	2	Dame Veneno	Luigy Luigi
-309943	4	De Piel a Piel	Franco Barrionuevo, Los Changos, Luis Paredes
-310206	3	El Anillo Y La Flor	Luis Fonsi
-310302	3	Esta Noche	Luis Eduardo Aute
-310559	1	Fuera De Control	Luis Fonsi
-311477	4	Jesucristo Vive	Luis Enrique Espinosa
-312528	4	No Nos Digan Siempre No	Luis Pescetti
-312834	2	Para Saber de Amor	José Luis Perales
-312835	3	Para Sanar el Corazón	Luis Enrique Ascoy
-313051	6	Quando Te Vi	Luísa Sobral
-313437	1	Si no Hubiera Sido por el Señor	Luis Urzúa Sanhueza
-314539	5	Vas a Cumplir Feliz	Gonzalo Aloras, Luis Alberto Spinetta
-314647	3	Was It Meaningless (Stripped)	Luisa Marion
-315374	4	Amores de Farmacia	Luis Quintana
-316114	2	Cuando Vuelvas	Luifer Cuello
-316137	2	Dame Una Oportunidad	Luis Santiago
-316451	3	El Cielo Se Rompe	Luis Albert Segura
-317144	2	Historia de un Cantante Sin Futuro	Luis Enrique Ascoy
-317827	1	La Adormecida	Franco Barrionuevo, Los Changos, Luis Paredes
-318172	5	Luid gejuich (490)	Stichting Opwekking
-318962	4	Piedras a un Inocente	Luis Enrique Ascoy
-319029	3	Por el Mar de Mi Mano	Luis Pastor, Pedro Guerra
-319338	3	San Francisco Nights	Luisa Babarro, Philipp Poisel
-320394	3	Un giorno dopo l'altro	Luigi Tenco
-322604	2	Enganado	Luis Santiago
-323476	7	Huella Mora	Carlos Aguirre, Fernando Silva, Luis Barbiero
-324247	2	La mina Maria Luisa	Ontuak
-324851	3	Mom Says	Luísa Sobral
-324881	1	Morir En La Calle	José Luis D.F
-325526	2	Pobre Humanidad	José Luis D.F
-325832	3	Rossini: Il barbiere di Siviglia, Act 1: "Se il mio nome saper voi bramate" (Conte, Rosina, Figaro)	Alceo Galliera, Gioachino Rossini, Luigi Alva
-326553	3	Te Amo	Luis Enrique Ascoy
-326560	4	Te Voy a Olvidar	Luis Miguel Fuentes
-327216	4	Una Brava Ragazza	Luigi Tenco
-327723	2	Ya No Sos Mi Margarita	Luis Pescetti
-328613	3	Blues in E	Luisa Marion
-329163	3	Dame De Tu Boca	Luis Enrique
-329184	2	Danza a Mi País	Luis Enrique Ascoy
-329330	2	Dibujos Animados	Luis Enrique Ascoy
-329677	2	Encargado	Luis Pescetti
-330588	2	Hoyos En La Mente	José Luis D.F
-331107	2	je pense à lui	Flore, Kaleeh, petit roi
-332141	3	Mujer Enamorada	Luis Villegas
-332215	2	Nada Hay	Luis Pedraza
-332360	4	No Te Calles Nunca	Luis Campos
-332371	4	¿No Ves Que Ya No Somos Chiquitos?	Luis Alberto Spinetta
-332402	1	Notas necroloxicas	Luis Emilio Batallan
-332737	8	Per te Per me Per lui Per noi	Toto Cutugno
-332947	3	Quiero Ser Quien Soy	Jorge Luis Del Hierro
-333313	2	Se Sapessi Come Fai	Luigi Tenco
-333314	5	Se Stasera Sono Qui	Luigi Tenco
-335495	4	80s Rom-Com	Luisa Siorou
-335632	3	Ahora Que Tu Amor Se Vá	Franco Barrionuevo, Los Changos, Luis Paredes
-335839	4	Anna Luisa	Olaf
-336673	3	Como la Ves	Luis Enrique Ascoy
-336685	3	Con Mis Rodillas	Luis Santiago
-337443	2	Fado da despedida	Luiz Goes
-337752	3	Giorni Di Vento	Gian Luigi Cavallo, Litfiba
-339162	4	La Tela Del Ragno	Gian Luigi Cavallo, Litfiba
-339497	2	Los Burgueses	Luis Eduardo Aute
-339584	5	Lui	Katri Helena
-339585	3	Luis y Juan	Otro Mambo
-339721	2	Me Lo Dice El Alma	Luis Fonsi
-340168	3	No Pegas Conmigo	Luifer Cuello, Manuel Julian Martinez
-340182	4	No Todo Es Azul	José Luis D.F
-340522	1	Pastore di Nuvole	Luigi Grechi
-340852	3	Recuerdos de Ypacarai (Arr. for Guitar by João Luiz)	Demetrio Ortiz, Plínio Fernandes, Zulema De Mirkin
-341714	2	Supongamos - Canción de amor y anarquía	Luis Eduardo Aute
-341828	3	Te Quiero	Luis Lauro
-342532	3	Un Soltero Empedernido	Luis Enrique Ascoy
-343347	4	A la Quinta Verde	Estefanía Perdomo, Luis Morera, Maite Robaina
-343779	2	Ascensores al cielo	Diego Vasallo, Luis Eduardo Aute
-344348	6	Cara Maestra	Luigi Tenco
-344638	2	Coraje	Luis Rico
-344641	4	Coronado	Luis Campos
-344932	3	Dis-lui	Roch Voisine
-345177	2	El Milagrito	Luifer Cuello, Manuel Julian Martinez
-346125	2	Hoja en Blanco	Mario Luis
-346705	2	Intro De La Mayonesa, Hablada	Luis Pescetti
-347131	1	Las leyes del amor	Luis Vargas
-347664	3	Me Hiciste Peregrino	Angel Fernando, Grupo Siembra, Luis Enrique Ascoy
-348119	4	No He De Temer	Luis Santiago
-348563	4	Pendiente De Vos	Luis Pescetti
-348733	3	Prodigios	Luis Eduardo Aute
-349348	3	Sin ti	Luis Eduardo Aute
-350410	8	Tra Tanta Gente	Luigi Tenco
-351774	3	Aquel Nunca Fui Yo	Luis Enrique Ascoy
-352529	3	Cómo Pude Amarla	Mario Luis
-352700	2	De Par en Par	Luis Eduardo Aute
-354930	2	La Misma Historia	José Luis D.F
-356509	8	Quando	Luigi Tenco
-357037	3	Sin Rencor	Luisa Molina
-358118	3	Todo Es Diferente	Luifer Cuello, Manuel Julian Martinez
-358256	3	Tus Ojos Me Iluminan	Daniel Poli, Luis Enrique Ascoy, Martin Valverde
-358387	3	Ven Sígueme	Luis Enrique Ascoy
-359323	3	Alba E Tempesta	Gian Luigi Cavallo, Litfiba
-359558	3	Arica	Luis Faundez
-359564	1	ARRE CARLOS LUIS	Ateos Gracias a Dios
-359629	2	Ayer, Hoy y Siempre	Luis Enrique Ascoy
-360905	6	Eccolo lo Stronzo!	Luigi Grechi
-362538	2	Io Sono Uno	Luigi Tenco
-362917	2	La Triste Conquista	José Luis D.F
-363334	1	Luis y Su Mujer	Los Suaves
-363942	5	No Te Imaginas	Luis Silva
-364061	3	Ojos Verdes	Luis Villegas
-364446	2	Prendere O Lasciare	Gian Luigi Cavallo, Litfiba
-364785	2	Sacado De Onda	José Luis D.F
-364939	3	Sette Vite	Gian Luigi Cavallo, Litfiba
-365379	3	Stasera	Gian Luigi Cavallo, Litfiba
-366211	2	Todo Está Igual	José Luis D.F
-367860	4	Beautiful Things	Funky Worship, Luisa Köhler
-368496	2	Come to dance	Luis Trindade
-368825	6	Deseos	Luis Enrique
-370580	5	Ieri	Luigi Tenco
-371345	2	Letting Go Now	Luis Dannewitz
-371635	2	Luis	La Banda Desafinada
-371636	3	Luisa	Los Heladeros Del Tiempo
-371637	3	Luisito, Cortate el Pelo	Arco Iris
-371646	4	Luz Artificial	La Trifullka, Luis Rueda
-371650	3	Ma Che Vuoi da Me	Luigi Grechi
-371753	2	Masacre Oficial	José Luis D.F
-371770	3	Me Juego por la Libertad	Luis Enrique Ascoy
-371859	1	Milagro	Luis Rojas
-372899	3	Quello Che Conta	Luigi Tenco
-373037	3	Rey Sin Reina	David Rendon, Luis Mateus Y La Nueva Generacion
-373212	1	Sangue e Carbone (la pasiun de la mina)	Luigi "Grechi" De Gregori
-373769	4	Stivali E Tequila	Luigi Grechi
-373852	2	Supergatto	Luigi Grechi
-374800	2	Un Domingo Cualquiera	Luis Enrique Ascoy
+1640	3	Aloha	Beéle, DJ Luian, Darell
+1650	6	Bachata En Fukuoka	Juan Luis Guerra 4.40
+1978	2	¿Y Cómo Es Él?	José Luis Perales
+2013	3	Bachata Rosa	Juan Luis Guerra 4.40
+2211	3	No Me Doy Por Vencido	Luis Fonsi
+2253	6	Sabes Una Cosa	Luis Miguel
+2505	2	La Bilirrubina	Juan Luis Guerra 4.40
+2837	2	Esta Cayendo	Jose Luis Reyes
+2952	2	Las Avispas	Juan Luis Guerra 4.40
+3122	4	Suave	Luis Miguel
+3532	8	La bikina	Luis Miguel
+3559	3	Llegaste Tú	Juan Luis Guerra 4.40, Luis Fonsi
+3728	5	Si tú te atreves	Luis Miguel
+4595	4	Cuando Calienta El Sol	Luis Miguel
+4632	5	El Niágara en Bicicleta	Juan Luis Guerra 4.40
+4714	5	Historia De Un Amor	Luis Miguel
+4753	8	Inolvidable	Luis Miguel
+4778	1	La Mentira	Luis Miguel
+4878	7	Oro De Ley	Luis Miguel
+4951	4	Seguir Viviendo Sin Tu Amor	Luis Alberto Spinetta
+4997	6	Te necesito	Luis Miguel
+5307	4	Gata Oficial	Luigi 21 Plus
+5357	3	Hotel Caro	Baco Exu do Blues, Luísa Sonza
+5417	10	La Barca	Luis Miguel
+5468	5	Mawar Jingga	Juicy Luicy
+5744	6	Un Hombre Busca a Una Mujer	Luis Miguel
+5991	2	Di Balik Layar	Juicy Luicy
+6171	6	Hoy El Aire Huele a Ti	Luis Miguel
+6319	7	Motivos	Luis Miguel
+6372	3	O Tu O Ninguna	Luis Miguel
+6434	3	¿Qué Pasará Mañana?	José Luis Perales
+6472	6	Será Que No Me Amas (Blame It on the Boogie)	Luis Miguel
+6535	5	Tak Terbaca	Juicy Luicy
+6658	5	Y Te Vas	José Luis Perales
+6915	10	El Día Que Me Quieras	Luis Miguel
+7074	1	Imposible	Luis Fonsi, Ozuna
+7112	6	Lagu Nikah	Juicy Luicy
+7289	4	¿Quién Te Dijo Eso?	Luis Fonsi
+7385	5	Soy lo prohibido	Luis Miguel
+7408	3	Système	Luidji
+7416	2	Tanto	Jesse & Joy, Luis Fonsi
+7418	7	Te Extraño	Luis Miguel
+7485	4	Tus Besos	Juan Luis Guerra 4.40
+7554	5	Yo Que No Vivo Sin Ti	Luis Miguel
+7581	1	A Pedir Su Mano	Juan Luis Guerra 4.40
+7718	7	Como Yo Te Amé	Luis Miguel
+7823	4	Estrellitas y Duendes	Juan Luis Guerra 4.40
+8317	3	Somos Novios	Luis Miguel
+8703	5	Contigo En La Distancia	Luis Miguel
+9053	5	Llamarada	Luis Miguel
+10257	5	Más Allá De Todo	Luis Miguel
+10957	5	Ayer	Luis Miguel
+11081	5	Como Abeja al Panal	Juan Luis Guerra 4.40
+11767	2	Quisiera Decir Tu Nombre	José Luis Perales
+12505	3	Esa Niña	Luis Miguel
+12642	2	Hoja en Blanco	Luis Cortés
+12777	5	La Puerta	Luis Miguel
+12951	3	Nada Es Para Siempre	Luis Fonsi
+14197	4	Jemari	Juicy Luicy
+14629	5	Qué Nivel De Mujer	Luis Miguel
+14706	6	Sayangnya	Juicy Luicy
+15093	7	Yo Se Que Volverás	Luis Miguel
+15131	4	A Hora te Puedes marchar	Luis Miguel
+15139	3	A Mis Años Ya te Amo	Luis Miguel
+15165	4	Ahora te Puedes marchar	Luis Miguel
+15175	4	Al que me Siga	Luis Miguel
+15203	4	Amanecer	Luis Miguel
+15204	7	Amante del Amor	Luis Miguel
+15205	3	Amarte es un Placer	Luis Miguel
+15208	3	America	Luis Miguel
+15315	2	Bravo Amor Bravo	Luis Miguel
+15350	2	Carmen Carmela	Luis Miguel
+15401	5	Como Duele	Luis Miguel
+15405	5	Con Tus Besos	Luis Miguel
+15411	6	Contigo	Luis Miguel
+15412	9	Contigo Aprendí	Luis Miguel
+15430	4	Cuando Vuelva a Tu Lado	Luis Miguel
+15431	6	Culpable o no	Luis Miguel
+15455	5	De que Manera te Olvido	Luis Miguel
+15456	5	De Quererte Así	Luis Miguel
+15476	3	Devuélveme el Amor	Luis Miguel
+15528	2	Échame a mi la Culpa	Luis Miguel
+15544	3	El Primero	Luis Miguel
+15545	3	El Rey	Luis Miguel
+15554	4	En japon	Luis Miguel
+15559	2	Entrega Total	Luis Miguel
+15560	3	Entrégate	Luis Miguel
+15562	6	Eres tu	Luis Miguel
+15574	6	Eu que Não Vivo Sem Você	Luis Miguel
+15590	3	Fallaste Corazón	Luis Miguel
+15605	2	Fiebre de Amor	Luis Miguel
+15650	5	Fría como el Viento	Luis Miguel
+15718	5	Háblame	Luis Miguel
+15735	4	Hasta que me Olvides	Luis Miguel
+15770	3	Historia de um Amor	Luis Miguel
+15898	3	Juego de Amigos	Luis Miguel
+15901	4	Júrame	Luis Miguel
+15928	4	Kitipun	Juan Luis Guerra 4.40
+15940	2	La Fiesta del Mariachi	Luis Miguel
+15941	6	La Gloria Eres tu	Luis Miguel
+15942	6	La Incondicional	Luis Miguel
+15943	2	La Juventud	Luis Miguel
+16007	4	Lili	Luis Miguel
+16023	2	Lo Lei en tu Diario	Luis Miguel
+16064	5	Luz Verde	Luis Miguel
+16087	2	Marcela	Luis Miguel
+16092	2	Más	Luis Miguel
+16093	2	Más Alla	Luis Miguel
+16099	1	Me Muero por Ti	Luis Miguel
+16108	2	Mentira	Luis Miguel
+16112	4	Mexico en la Piel	Luis Miguel
+16119	5	Mia	Luis Miguel
+16122	4	Mienteme	Luis Miguel
+16139	3	Mistérios del Amor	Luis Miguel
+16153	2	Morse Moose and The Grey Goose	Luis Miguel
+16161	6	Mucho Corazón	Luis Miguel
+16165	2	Muñeca Rota	Luis Miguel
+16179	9	Nada es Igual	Luis Miguel
+16210	3	No Discutamos	Luis Miguel
+16222	4	No me Fio	Luis Miguel
+16225	7	No me Platiques Más	Luis Miguel
+16238	3	Noche de Ronda	Luis Miguel
+16244	6	Nos Hizo Falta Tiempo	Luis Miguel
+16245	5	Nosotros	Luis Miguel
+16290	4	Ora pronobis	Luis Miguel
+16301	3	Palabra de Honor	Luis Miguel
+16319	4	Pensar en Ti	Luis Miguel
+16323	3	Perdóname	Luis Miguel
+16366	5	Que Sabes tu	Luis Miguel
+16367	4	Que Seas Feliz	Luis Miguel
+16368	1	Que te Vaya Bonito	Luis Miguel
+16394	2	Recuerdos encantados	Luis Miguel
+16399	4	Reloj	Luis Miguel
+16421	1	Rock de la Nina Cruel	Luis Miguel
+16480	4	Sera que no me Amas	Luis Miguel
+16507	5	Si Nos Dejan	Luis Miguel
+16508	3	Si Nos Dejan Chords	Luis Miguel
+16509	6	Si te perdiera	Luis Miguel
+16511	4	Siempre me Quedo Siempre me Voy	Luis Miguel
+16512	8	Siento	Luis Miguel
+16521	4	Sin Sangre en oas Venas	Luis Miguel
+16523	5	Sin Ti	Luis Miguel
+16591	4	Suena	Luis Miguel
+16640	3	Te Voy a Olvidar	Luis Miguel
+16649	4	Tengo Todo excepto a Ti	Luis Miguel
+16650	4	Tengo Todo exepto a Ti	Luis Miguel
+16725	2	Toda una Vida	Luis Miguel
+16743	2	Tres Regalos	Luis Miguel
+16748	5	Tu Imaginación	Luis Miguel
+16750	6	Tu me Acostumbraste	Luis Miguel
+16752	4	Tu mi Delirio	Luis Miguel
+16754	4	Tu no Tienes Corazón	Luis Miguel
+16755	8	Tu Solo tu	Luis Miguel
+16756	5	Tú Y Yo	Luis Miguel
+16766	2	Um Mais um Dois apaixonados	Luis Miguel
+16770	4	Un Dia Más	Luis Miguel
+16773	4	Un te Amo	Luis Miguel
+16787	7	Uno	Luis Miguel
+16794	5	Usted	Luis Miguel
+16813	6	Volver	Luis Miguel
+16814	3	Volver Volver	Luis Miguel
+16880	4	Y Sigo	Luis Miguel
+16883	4	Ya Nunca Más	Luis Miguel
+16893	4	Yo que no Vivo	Luis Miguel
+17243	4	Cielo Rojo	Luis Miguel
+17384	9	Dormir contigo	Luis Miguel
+17763	2	Isabel	Luis Miguel
+17857	3	Le remède	Luidji
+18431	3	Skidamarink	Luis Diseminado
+18506	4	Sunny	Luis Miguel
+19239	3	Cruz De Olvido	Luis Miguel
+19279	5	Delirio	Luis Miguel
+19893	3	La Hormiguita	Juan Luis Guerra 4.40
+19977	5	Llueve Por Dentro	Luis Fonsi
+20051	5	Me Niego Estar Solo	Luis Miguel
+20219	5	O Xote das Meninas - Ela Só Quer Só Pensa em Namorar	Luiz Gonzaga
+20271	3	Pambiche de novia	Juan Luis Guerra 4.40
+20292	2	Penhasco2	Demi Lovato, Luísa Sonza
+20323	7	Por Debajo De La Mesa	Luis Miguel
+20327	3	Por Ti Me Quedo en San Luis	Kevin Kaarl, Un León Marinero
+20564	7	Soy yo	Luis Miguel
+21322	2	Compraré	José Luis Perales
+22302	2	Muchachita Linda	Juan Luis Guerra 4.40
+22489	9	Perfidia	Luis Miguel
+22601	5	Rezo por Vos	Charly García, Luis Alberto Spinetta
+22723	3	Sin Tu Latido	Luis Eduardo Aute
+23886	5	El Viajero	Luis Miguel
+24523	5	Los Últimos	Luis Vargas, Romeo Santos
+24630	3	melhor sozinha :-)-:	Luísa Sonza, Marília Mendonça
+24760	2	No Me Puedes Dejar Asi	Luis Miguel
+24878	2	Paloma Querida	Luis Miguel
+24929	2	Por Amor	José Luis Perales
+25206	4	Solamente Una Vez	Luis Miguel
+25808	2	Abba Padre	Luis Morales Jr., Marcela Gandara, Miel San Marcos
+25879	7	Amorcito corazón	Luis Miguel
+25965	6	Barro Tal Vez	Luis Alberto Spinetta
+26152	6	Chacun fait (c'qui lui plait)	Chagrin D'amour
+26300	5	Desesperado	Luis Enrique
+26396	2	El Costo de la Vida	Juan Luis Guerra 4.40
+27164	2	Luz De Luna	Luis Miguel
+27691	5	Santa Claus Llegó a La Ciudad	Luis Miguel
+27871	6	Soy Como Quiero Ser	Luis Miguel
+27967	3	Te Desean	Luis Miguel
+28367	4	Woman del Callao	Juan Luis Guerra 4.40
+28393	5	Ya No Mires Atrás	Luis Alberto Spinetta
+29874	6	Labios de miel	Luis Miguel
+31483	2	Asa Branca	Luiz Gonzaga
+32383	6	Hasta que vuelvas	Luis Miguel
+32899	3	Lluvia	Luis Angel
+33369	10	Perdido de Amor [Lost in Love]	Luiz Bonfá
+33453	7	Que Tú Te Vas	Luis Miguel
+33498	3	Respira	Luis Fonsi
+33897	5	Te propongo esta noche	Luis Miguel
+33915	3	Tenerte	Luis Coronel
+34200	5	Vale la Pena	Juan Luis Guerra 4.40
+34508	3	A Ti Mujer	José Luis Perales
+34558	1	Alevosía	Luis Eduardo Aute
+34688	2	Ay Amor	José Luis Perales, Mocedades
+35035	6	Dame Tu Amor	Luis Miguel
+35113	3	Dios Asi Lo Quiso	Juan Luis Guerra 4.40, Ricardo Montaner
+35115	2	Directo Al Corazon	Luis Miguel
+35239	4	En El Cielo No Hay Hospital	Juan Luis Guerra 4.40
+36183	2	Marie Jeanne	Luidji
+36225	4	Mi Ciudad	Luis Miguel
+36493	4	Palomita Blanca	Juan Luis Guerra 4.40
+36628	3	Que Dios Te Bendiga (Cancion De Cumpleaños)	Peter Manjarrés, Sergio Luis Rodríguez
+37704	7	Ahora que te vas	Luis Miguel
+37719	2	Al Tocarlo	Jose Luis Reyes
+38449	5	El Reloj	Luis Miguel
+38821	2	Haz Llover	Jose Luis Reyes
+39522	5	Me Gustas Tal Como Eres	Luis Miguel
+39727	5	No Te Alejes Tanto De Mí	Luis Alberto Spinetta
+39914	3	Pepe Lui	Divididos
+40292	4	Sin sangre en las venas	Luis Miguel
+40542	1	Tentación	José Luis Perales
+40831	2	Vamos a Marte	Helene Fischer, Luis Fonsi
+41305	3	Anhelo Conocerte Espiritu Santo	Luigi Castro
+41653	3	Cholo Soy y No Me Compadezcas	Luis Abanto Morales
+41994	5	Eclipse de mar	Joaquín Sabina, Luis Eduardo Aute
+42073	5	Eroe (Storia Di Luigi Delle Bicocche)	Caparezza
+42080	3	Espiritu Santo	Jose Luis Reyes
+43231	5	Mi Mundo	Luis Enrique
+44056	5	Sola	Luis Fonsi
+44629	8	Voy a Apagar La Luz / Contigo Aprendí	Luis Miguel
+45483	6	Cancion para los Días de la Vida	Luis Alberto Spinetta
+45746	5	De Tu Boca	Juan Luis Guerra 4.40
+45998	5	El tiempo que te quede libre	Luis Miguel
+46544	4	Hoy Me Acordé De Ti	José Luis Perales
+46953	5	La Vida sin Luis	Fito Paez
+47159	10	Luiza	Antônio Carlos Jobim, Nova Banda
+47213	6	Manhã de Carnaval	Luiz Bonfá
+47517	4	No Te Puedo Perdonar	Luis Miguel Del Amargue
+48117	5	Se Supone	Luis Fonsi
+49457	3	Amarte Así	José Luis Perales
+49761	3	Borra Mi Mensaje	Alfonso Ordoñez, Felipe Peláez, Jorge Luis Chacin
+51067	4	Invencible	Luis Morales Jr., Miel San Marcos
+51335	3	Lei, Lui, Firenze	Brunori Sas
+51598	3	Mauvaise Nouvelle	Luidji
+51687	2	Mil Razones	El Miedo, LUIS BREA
+51869	3	No Me Puedo Escapar De Ti	Luis Miguel
+52086	4	Para Que Sepas	Juan Luis Guerra 4.40
+52232	6	Que tristeza	Luis Miguel
+52248	6	Quisiera Ser	Luis Silva
+52283	2	Recuerdos Encadenados	Luis Miguel
+52555	6	Sin Hablar	Luis Miguel
+53759	5	Amapola	Juan Luis Guerra 4.40
+54416	4	¿De quién es usted?	Luis Miguel
+54460	3	Diamante lei e luce lui	Annalisa
+54936	6	Girasoles	Luis Fonsi
+55555	4	Katapatan Mo	Luis Baldomaro
+55558	4	Kay Buti-Buti Mo Panginoon	Luis Baldomaro
+55979	5	Mereces la Gloria	Luigi Castro
+56199	2	No Te Vayas Nunca	José Luis Perales
+56555	3	Qué Hacer	Luis Miguel
+56956	4	Soldado	Juan Luis Guerra 4.40
+57538	4	Tu mirada	Luis Miguel
+57702	4	Vuelve	Luis Miguel
+57904	3	Y Sigo Enamorado	José Luis Perales
+58221	5	Amar a Muerte	Luis Angel
+58241	2	Amor De Hecho	Luis Miguel
+58511	5	Blanca Navidad	Luis Miguel
+59277	2	Ese momento	Luis Miguel
+59586	2	Good Things	Kenzie Walker, Luis Vicens, SEU Worship
+60294	3	La Primera Vez	José Luis Perales
+61271	3	Per Le Strade Una Canzone	Eros Ramazzotti, Luis Fonsi
+61278	6	Perfecta	Farruko, Luis Fonsi
+61296	6	Piel Canela	Luis Silva
+61437	3	Quisiera	Juan Luis Guerra 4.40
+61827	3	Solo Hay Uno	Luis Morales Jr., Miel San Marcos
+62917	4	110	Luis Fercán
+62984	3	Abrazar La Vida	Luis Fonsi
+63301	2	Balada para una Despedida	José Luis Perales
+63386	5	Besame Mucho	Luis Miguel
+63783	4	Contento	Jorge Luis Chacin
+64359	6	Fina Ropa Blanca	Luis Alberto Spinetta
+64600	3	Gritar	Luis Fonsi
+65317	2	La Belleza	Luis Eduardo Aute
+65325	5	La Espera	José Luis Perales
+65549	3	Los Dinteles	Juan Luis Guerra 4.40
+65552	4	Los Muchachos De Hoy	Luis Miguel
+65769	4	Mi sono innamorato di te	Luigi Tenco
+66071	2	o conto dos dois mundos (hipocrisia)	Luísa Sonza
+66442	3	Quiero Ser Agua Fresca	José Luis Perales
+66655	2	Se Mueven las Aguas	Luis Santiago
+67528	3	Venezuela	Luis Silva
+68129	4	Alma De Diamante	Luis Alberto Spinetta
+68711	3	Canta	Jorge Luis Chacin
+70177	4	Ho Capito Che Ti Amo	Luigi Tenco
+70837	4	Lámpara Pa' Mis Pies	Juan Luis Guerra 4.40
+71441	5	Muro	Luigi Strangis
+71765	3	Ojalá Que Llueva Café	Juan Luis Guerra 4.40
+71931	4	Parlez-moi de lui	Nicole Croisille
+72102	2	Prefiero amar	El Kanka, Luis Eduardo Aute
+72613	1	Si Tu Me Dejas	Luis Vargas
+72615	7	Si Usted la Viera	Jorge Luis Chacin
+73025	3	Tan Solo He Venido	Juan Luis Guerra 4.40
+73372	2	Tienimi stanotte	Luigi Strangis
+75330	4	Desde Que Te Quiero	José Luis Perales
+77161	5	Llegó La Navidad	Luis Miguel
+77162	4	Llena De Amor	Luis Fonsi
+77311	10	Luiza	Chico Buarque
+77413	2	Me Acerco	Luis Morales Jr., Miel San Marcos
+77486	6	Mi Eterno Amor Secreto	Luis Fonsi
+77610	5	Mover Tu Corazón	Josh Morales, Luis Morales Jr., Miel San Marcos
+77822	2	Noche De Paz	Luis Miguel
+78614	8	Se Amaban	Luis Miguel
+81238	5	Claridad	Luis Fonsi
+81370	5	Coronita de Flores	Juan Luis Guerra 4.40
+81376	3	Cosas Nuevas	Jose Luis Reyes
+81453	7	Cuando Te Beso	Juan Luis Guerra 4.40
+81961	2	El monstruo del armario	Luis Ramiro
+81973	2	El Pozo Maria Luisa	Popular
+82037	7	Encadenados	Luis Miguel
+82345	2	Frente a una Copa de Vino	Luisito Rey
+83102	2	Imán de mujer	Luis Eduardo Aute
+83522	4	La sirena	Luis Ramiro
+83593	3	Le Pido Al Cielo	Luis Fonsi
+84803	3	Perfecta	Luis Ramiro
+84882	3	Poco A Poco	Luis Fonsi
+85629	5	Soledades	José Luis Perales
+86388	3	Tu Me Quemas	Luis Angel
+88180	2	De Alguna Manera	Luis Eduardo Aute
+88464	2	El Palmar	Luis Fercán
+88475	2	El Tema	Jorge Luis Chacin, Nacho
+88601	3	Extiende Tu Mano	Juan Luis Guerra 4.40
+89659	2	Je lui dirai	Céline Dion
+89976	4	Ley De Gravedad	Cali Y El Dandee, Luis Fonsi
+90264	3	Marlon Brando è sempre lui	Ligabue
+90348	2	Mi Padre Me Ama	Juan Luis Guerra 4.40
+91262	4	Rosa Vermelha	Luiz De Carvalho
+91975	2	Testimonio	Juan Luis Guerra 4.40
+92363	3	Tu Loco Soy Yo	Peter Manjarrés, Sergio Luis Rodríguez
+92367	4	Tu Nombre	Juan Luis Guerra 4.40, Marcos Vidal
+92485	5	Va a Nevar	Luis Miguel
+92525	4	Viento	Luis Angel
+92843	2	Ya Lo Sabes	Antonio Orozco, Luis Fonsi
+92963	2	16	Luis Fonsi
+93063	4	A un Paso de Tenerte	Luis Fonsi
+93117	5	Ahi Estás tu	Luis Fonsi
+93225	2	Amada Mía	José Luis Perales
+93253	3	Amor Prohibido	Luis Fonsi
+93272	3	Andalucia	Luis Fonsi
+93291	5	Anónimos	Luis Fonsi
+93318	2	Aprendí	Luis Fonsi
+93319	4	Aquí Estoy Yo	Luis Fonsi
+93328	2	Arropame	Luis Fonsi
+93344	3	Así Debe Ser	Luis Fonsi
+93359	2	Aunque Estes con el	Luis Fonsi
+93810	3	Calypso	Luis Fonsi
+94030	2	Comenzare	Luis Fonsi
+94039	3	Como Me Duele	Gusi & Beto, Luis Enrique
+94071	3	Corazón en la Maleta	Luis Fonsi
+94137	4	Cuento con tu Corazón	Luis Fonsi
+94294	2	Despasito Tout Doucement Par Sarah	Luis Fonsi
+94338	4	Dime como Vuelvo a Tener tu Corazón	Luis Fonsi
+94340	2	Dime que no	Luis Fonsi
+94343	3	Dios Está Aquí	''El Obama'' Carlos Anderson, Luis Angel "El Flaco"
+94355	2	Díselo Ya	Luis Fonsi
+94356	2	Disfraces	Luis Miguel
+94475	4	Duele Perderte	Luis Fonsi
+94515	4	Echao Pa Lante	Luifer Cuello, Manuel Julian Martinez
+94602	4	El Vampiro Negro	Luis Pescetti
+94614	5	Eligeme	Luis Fonsi
+94671	4	Entre tu y Yo	Luis Fonsi
+94714	2	Estoy Perdido	Luis Fonsi
+94720	6	Eterno	Luis Fonsi
+94771	5	Extraño Sentimiento	Luis Fonsi
+95182	2	Gustito a Mistol	Franco Barrionuevo, Los Changos, Luis Paredes
+95211	4	Halo Lunar	Luis Alberto Spinetta
+95785	4	Imagíname sin Ti	Luis Fonsi
+95786	4	Imaginate sin mi	Luis Fonsi
+96142	5	La Fuerza de mi Corazón	Luis Fonsi
+96210	2	Lágrimas del Mar	Luis Fonsi
+96435	2	Lo Mejor Que Me Ha Pasado	Luis Coronel
+96715	3	Me Matas	Luis Fonsi
+96765	4	Mexico	Luis Mariano
+97098	2	No lo Digas Más	Luis Fonsi
+97125	1	No te Cambio por Ninguna	Luis Fonsi
+97128	5	No te pertence	Luis Fonsi
+97129	2	No te pertenece	Luis Fonsi
+97147	6	Noelia	Luis Fonsi
+97196	3	Nuestro Amor Eterno	Luis Fonsi
+97198	2	Nunca Digas Siempre	Luis Fonsi
+97331	2	Otro Dia Sera	Luis Fonsi
+97415	2	Para mi	Luis Fonsi
+97466	2	Perdóname	Luis Fonsi
+97571	2	Por que es tu Amor	Luis Fonsi
+97573	5	Por Ti Podría Morir	Luis Fonsi
+97698	5	Quien Diría	Luis Fonsi
+97702	3	Quien te Dijo	Luis Fonsi
+97711	3	Quisiera Poder Olvidarme de Ti	Luis Fonsi
+97789	3	Renacer	Luis Fonsi
+98066	7	Seria Fácil	Luis Fonsi
+98155	2	Si en Tus Sueños	Luis Fonsi
+98163	5	Si no te Hubiera Conocido	Luis Fonsi
+98171	3	Si tu Quisieras	Luis Fonsi
+98657	2	Tanto para Nada	Luis Fonsi
+98658	2	Tanto que te Di	Luis Fonsi
+98712	1	Tentación	Luis Fonsi
+99034	3	Tienes Razón	Luis Fonsi
+99075	5	Todo Vuelve a Empezar	Luis Fonsi
+99081	5	Toi Seul Es Digne	Dan Luiten
+99359	2	Victima	Luis Fonsi
+99385	4	Vives en mi	Luis Fonsi
+99388	2	Viviendo en el Ayer	Luis Fonsi
+99408	4	Vuelve a mi Lado	Luis Fonsi
+99724	3	Y el Amor	Joan Manuel Serrat, Luis Eduardo Aute
+99734	5	Ya no se Amar	Luis Fonsi
+99755	3	Yo	Luis Fonsi
+99758	5	Yo no me Doy Pro Vencido	Luis Fonsi
+99761	3	Yo te Quiero	Luis Fonsi
+100221	3	Anda	Luis Eduardo Aute
+101299	2	Divino Companheiro	Luiz De Carvalho
+101472	2	El Ángel	Peter Manjarrés, Sergio Luis Rodríguez
+102941	10	La Bengala Perdida	Luis Alberto Spinetta
+103398	5	Macondo	Sexual Democracia duo Luisin Landáez
+104322	2	Prefiero amar	Luis Eduardo Aute
+105765	4	Tondo	Luigi Strangis
+106099	4	Wave Your Flag	AFROJACK, Luis Fonsi
+106706	2	After Crisalida	El Miedo, LUIS BREA
+107676	4	Cielo De Ti	Luis Alberto Spinetta
+107747	2	Combien Dieu Est Grand	Dan Luiten
+107970	2	De Colores	José-Luis Orozco
+108918	3	Gloria	Juan Luis Guerra 4.40
+109125	4	Hay Un Algo	Luis Miguel
+111346	3	O Leão Da Tribo De Judá / Nosso Comandante	Adhemar De Campos, Davi Sacer, Luiz Arcanjo
+112833	4	Sway	Luis Fonsi
+113469	2	Tranquilo	Luispo
+113522	3	Tu Me Levantas	Luis Santiago
+113617	2	Una de Dos	Luis Eduardo Aute
+114448	2	Aleluya	Juan Luis Guerra 4.40
+115414	2	Color Miel	Iseo, Luis Fercán
+115676	7	De Quererte Así (De T'Avoir Aimee)	Luis Miguel
+115821	2	Disimulando	Gerardo Ortiz, Luis R Conriquez
+116116	5	Envidia	Luis Jara
+118313	5	Me Gustas Mucho	Luis Mateus Y La Nueva Generacion
+118362	9	Mi Humilde Oración	Luis Miguel
+118406	3	Mini Amor	Luis Miguel
+119198	4	Por Una Mujer	Luis Fonsi
+119871	2	Slowly - Tributo a Luis Eduardo Aute	Duncan Dhu
+120869	3	Tu es ma source	Dan Luiten, Mirella
+121020	7	Veinte Ciudades	Luis Alberto Spinetta
+121472	6	Yo Te Propongo	Luis Fonsi
+121686	3	¿A Quién Le Importará?	José Luis Perales
+122320	5	Black Orpheus: Manha de Carnaval	Itzhak Perlman, John Williams, Luiz Bonfá
+122867	3	Corazón Multicolor	Luis Fonsi
+123166	2	Dime Que No Te Iras	Luis Fonsi
+123355	4	Durazno Sangrando	Luis Alberto Spinetta
+123434	1	Ella Dijo	Mario Luis
+123499	6	Escondido en Èl - Spanish	Luigi Castro
+125585	4	Luigi il pugilista	Elio e le Storie Tese
+125587	6	Luna	Luis Fonsi
+125650	2	Maman, la plus belle du monde	Luis Mariano
+125726	3	Me Va la Vida en Ello	Luis Eduardo Aute
+126595	3	Pin Pon Pan	Luifer Cuello
+126780	4	Quiero Enamorarme de Ti	Luis Silva
+126854	2	Regálame Un Minuto Más	Luis Fonsi
+128501	6	Tú Me Vas Sanando	Jorge Luis Del Hierro
+129396	3	Acacia Amarela	Luiz Gonzaga
+129435	2	¡Ah!...Basta de Pensar	Luis Alberto Spinetta
+129590	2	América, América	Luis Miguel
+129610	2	Amor De Escuela	Luis Miguel
+129777	5	Ay Corazón	José Luis Perales
+130560	5	Comment lui dire	France Gall
+130688	3	Cuando Me Dejes De Amar	Luis Fonsi
+131349	1	Et tu danses avec lui	C. Jérôme
+133153	4	La Gran Ciudad	Luisito Rey
+133647	4	Madeiro Lavrado	Luiz De Carvalho
+134195	3	No Aguanta	Luifer Cuello
+134564	2	Pa' que Luis	Gaiteros de Pillopo
+134652	3	Penas Juveniles	Luis Dimas
+134780	2	Por Isso Que Eu Bebo	Luis Fonsi, Thyy, Zé Neto & Cristiano
+134879	2	Purmamarca	Franco Barrionuevo, Los Changos, Luis Paredes
+134910	5	Quererte Mucho	Jorge Luis Cabrera
+136924	4	Vestida De Blanco	Luis Santiago
+137399	2	Y Soñará	José Luis Perales
+138759	2	Cinco minutos	Luis Eduardo Aute
+138766	4	Cintura Fina	Luiz Gonzaga
+139814	2	Fiez-vous en lui	Taizé
+141426	3	La Cárcel del Amor	Ana Gabriel, José Luis Perales
+141488	5	Lacrimosa	Juan Luis Guerra 4.40
+141511	4	Las Horas Más Lindas	Luis Silva
+142190	5	Mientras Duermen los Niños	José Luis Perales
+143300	6	Quiero Amanecerte Lentamente	Luis Jara
+145103	3	Tu Amor	Luis Fonsi
+145281	4	Vallenato Reggae	Luifer Cuello, Manuel Julián
+145338	3	Vivo	Luigi Strangis
+146896	3	Brindaremos por El	José Luis Perales
+146987	5	C'est magnifique	Luis Mariano
+147993	3	Equivocada	Luis Fonsi
+149836	3	La Madre	José Luis Perales
+149877	4	Laissons Entrer	Dan Luiten
+150576	4	Mientras Tenga Vida	Luis Campos
+150987	2	No Vuelve A Brillar	Jose Luis Carrascal
+151487	2	Podré Olvidar	José Luis Perales
+151636	4	Qué Puedo Hacer	Luis Jara
+151637	2	Que Quieres De Mi	Luis Fonsi
+151641	3	Qué Triste Se Te Ve	José Luis Perales
+151655	2	Quien Le Va A Decir	Luis Fonsi
+152761	4	Te Echo De Menos	Luis Fonsi
+153491	3	Un Día Más	José Luis Perales
+153500	4	Un souffle nouveau	Dan Luiten, Priscille Lawson
+154810	5	Así Te Quiero Yo	José Luis Perales
+155829	3	Cristo	Luis Enrique Espinosa
+155957	3	Date un Chance	Luis Enrique
+156107	3	Dile	Luis Aguile
+156383	2	El Aparecido	Inti-Illimani, Luis Le Bert
+160587	2	Rezo por Ti	Luis Enrique Ascoy
+160750	2	Samaritanas del Amor	José Luis Perales
+160997	3	Si Pudiera	Luis Jara
+161300	2	Soy Aquel	Luis Santiago
+163252	3	200 Años	Luis Alberto Spinetta
+163309	5	A Estos Hombres Tristes	Luis Alberto Spinetta
+163335	4	A Mi Padre	José Luis Perales
+163360	8	A su Amor Alli	Luis Alberto Spinetta
+163432	3	Agnus Dei	Luis Alberto Spinetta
+163435	3	Agua de Rio	Luis Alberto Spinetta
+163437	4	Aguas Abril	Bebe, Luis Pastor
+163438	5	Águila de Trueno Parte 2	Luis Alberto Spinetta
+163470	4	Alfin Ella no Cambia Nada	Luis Alberto Spinetta
+163583	3	Amor de Primavera	Luis Alberto Spinetta
+163603	4	Ana no Duerme	Luis Alberto Spinetta
+163731	6	Asilo en tu Corazón	Luis Alberto Spinetta
+163848	5	Bajan	Luis Alberto Spinetta
+164307	4	Campos Verdes	Luis Alberto Spinetta
+164345	4	Cantar una Canción	José Luis Perales
+164346	5	Cantata de Puentes amarillos	Luis Alberto Spinetta
+164382	4	Castillo de Piedra	Luis Alberto Spinetta
+164399	6	Cementerio Club	Luis Alberto Spinetta
+164490	5	Cisne	Luis Alberto Spinetta
+164495	5	Ciudad Solitaria	Luis Aguile
+164579	3	Como No Voy A Decirlo, Quisiera Ser, La Diosa Y El Pecador	Luis Silva
+164588	5	Como un Perro	Luis Alberto Spinetta
+164632	5	Correr Frente a Ti	Luis Alberto Spinetta
+164690	6	Credulidad	Luis Alberto Spinetta
+164711	2	Cruzaras	Luis Alberto Spinetta
+164719	4	Cuando el Arte Ataque	Luis Alberto Spinetta
+164771	3	Dale Gracias	Luis Alberto Spinetta
+164777	3	Dame Dame Pan	Luis Alberto Spinetta
+164837	2	De la Luz y la Sombra	Luis Eduardo Aute
+164878	4	Dedos de mimbre	Luis Alberto Spinetta
+164938	6	Despierta en la Brisa	Luis Alberto Spinetta
+164939	2	Despiertate Nena	Luis Alberto Spinetta
+164959	6	Diadema	Luis Alberto Spinetta
+164963	5	Dias de Silencio	Luis Alberto Spinetta
+165270	3	El Caminante	Luis Silva
+165277	1	El Diablo de los Bombos	Franco Barrionuevo, Los Changos, Luis Paredes
+165280	4	El Enemigo	Luis Alberto Spinetta
+165290	3	El Mar es de Llanto	Luis Alberto Spinetta
+165296	3	El Mundo entre las Manos	Luis Alberto Spinetta
+165334	4	Ella También	Luis Alberto Spinetta
+165396	5	Era de Tontos	Luis Alberto Spinetta
+165397	7	Era de uranio	Luis Alberto Spinetta
+165574	5	Fermin	Luis Alberto Spinetta
+165584	3	Figuracion	Luis Alberto Spinetta
+165755	5	Ganges	Luis Alberto Spinetta
+165817	3	Giraluna	Luis Eduardo Aute
+166181	4	Heridas de Paris	Luis Alberto Spinetta
+166239	5	Historias de la inteligencia	Luis Alberto Spinetta
+166287	3	Hombre de Luz	Luis Alberto Spinetta
+166924	4	Jabalies conejines	Luis Alberto Spinetta
+167061	6	Kamikaze	Luis Alberto Spinetta
+167193	4	La Flor	Luis Alberto Spinetta
+167199	2	La Guitarra	Luis Alberto Spinetta
+167202	6	La Herida de Paris	Luis Alberto Spinetta
+167209	7	La Luz de la Manzana	Luis Alberto Spinetta
+167215	3	La Mentira	Luis Fonsi
+167219	4	La Montana	Luis Alberto Spinetta
+167223	2	La Navidad de Luis	Mercedes Sosa
+167243	3	La Sed Verdadera	Luis Alberto Spinetta
+167258	5	La Vida Pasa Felizmente	Luis Aguile
+167297	4	Las Tardes del Sol las Noches del Agua	Luis Alberto Spinetta
+167328	5	Laura Va	Luis Alberto Spinetta
+167381	3	Lejisimo	Luis Alberto Spinetta
+167560	4	Lo Siento en mi Corazón	Luis Alberto Spinetta
+167606	3	Los Elefantes	Luis Alberto Spinetta
+167607	3	Los Libros de la Buena Memoria	Luis Alberto Spinetta
+167731	3	Ludmila	Luis Alberto Spinetta
+167732	6	Luigi's Lament	Alex Walker Smith
+167733	3	Luigi's Lament 2	Alex Walker Smith
+167734	2	Lulu Toma el Taxi	Luis Alberto Spinetta
+167815	4	Mal de Amor	Juan Luis Guerra 4.40
+167836	3	Mañana Despertar	Luis Alberto Spinetta
+167946	7	Merecer	Luis Alberto Spinetta
+168142	3	Muchacha Ojos de Papel	Luis Alberto Spinetta
+168153	6	Mundo disperso	Luis Alberto Spinetta
+168329	4	Nino Condenado	Luis Alberto Spinetta
+168373	4	No Quiere Decir	Luis Alberto Spinetta
+168471	10	Nueva Luna Mundo arjo	Luis Alberto Spinetta
+168623	5	Only Love Can sustain	Luis Alberto Spinetta
+168672	4	Oso del Sueño	Luis Alberto Spinetta
+168739	5	Panacea	Luis Alberto Spinetta
+168755	4	Para Ir	Luis Alberto Spinetta
+168823	2	Pequeño Angel	Luis Alberto Spinetta
+168913	4	Plegaria para un Nino Dormido	Luis Alberto Spinetta
+168988	6	Preso Ventanilla	Luis Alberto Spinetta
+169065	2	Que padre es las vida	Luis Aguilar
+169075	1	Que Ves el Cielo	Luis Alberto Spinetta
+169076	3	Queda la Musica	Luis Eduardo Aute
+169077	1	Quedandote o yendote	Luis Alberto Spinetta
+169295	3	Rock de la Madre Selva	Luis Alberto Spinetta
+169399	3	Sacrificio Japones	Luis Alberto Spinetta
+169587	3	Sera que la Canción Llego hasta el Sol	Luis Alberto Spinetta
+169602	6	Sexo	Luis Alberto Spinetta
+170170	4	Suspension	Luis Alberto Spinetta
+170292	5	Tema de Titania	Luis Alberto Spinetta
+170790	6	Tocando sin Sentir	Luis Alberto Spinetta
+170791	5	Toda la Vida Tiene Música	Luis Alberto Spinetta
+170792	3	Todas las Hojas Son del Viento	Luis Alberto Spinetta
+170798	4	Todos Estos Años de Gente	Luis Alberto Spinetta
+170806	2	Toma el Tren Hacia el Sur	Luis Alberto Spinetta
+170819	3	Tonta Luz	Luis Alberto Spinetta
+170869	9	Tres Agujas	Luis Alberto Spinetta
+170904	7	Tu Cuerpo mediodia	Luis Alberto Spinetta
+170965	3	Umweg	Luis Ake
+170977	3	Un Mañana	Luis Alberto Spinetta
+170979	4	Un Nino Nace	Luis Alberto Spinetta
+171055	7	Vacío Sideral	Luis Alberto Spinetta
+171094	2	Vete de mi Cuervo Negro	Luis Alberto Spinetta
+171097	3	Viajero naciendo	Luis Alberto Spinetta
+171102	7	Viejas Mascarillas	Luis Alberto Spinetta
+171569	5	Y tu Amor es una Vieja Medalla	Luis Alberto Spinetta
+172757	3	Cada Vez Que Me Amas	Luis Eduardo Aute
+173055	3	Como Lluvia	Juan Luis Guerra 4.40, Nelly Furtado
+173325	2	Dentro	Luis Eduardo Aute
+173454	3	Domo Tu	Luis Alberto Spinetta
+173728	3	Entre Tú y Yo	José Luis Perales
+174615	3	His Name Was King - Main Theme	Luis Bacalov
+175418	2	Juanita Banana	Luis Aguile
+175571	5	La Aventura de la Abeja Reina	Luis Alberto Spinetta
+176220	2	Me Gusta Ese Tajo	Luis Alberto Spinetta, Pescado Rabioso
+176255	2	Melodía Perdida	José Luis Perales
+176687	3	No Es Permitido	Luis Miguel
+177910	4	Siento Que Te Estoy Perdiendo	Luis Eduardo Aute
+178434	1	Take a Chance	Luigi D' Avola
+179429	2	Vivo Muriendo	Luis Fonsi
+179436	3	Volver a Verte	Luis Eduardo Aute
+179891	4	Xico	Luísa Sobral
+181192	2	Camión de Ruta 100	José Luis D.F.
+183893	2	Itataas Kita	Luis Baldomaro
+184728	2	Luisa's Bones	Crooked Fingers
+184910	2	Medias Rotas	Luis Fercán
+185426	2	No Vas a Volver	Luis Fernando
+185529	4	Oboi	Luis Alberto Spinetta
+185874	3	Perfecta	Conchita, Luis Ramiro
+186674	3	Si Ves a Mi Chica, Dile Que La Amo	Luis Miguel
+187977	2	Tout Puissant	Dan Luiten
+189715	2	Besos como balas	Luis Eduardo Aute
+190159	3	Caprichitos	Luis Dimas
+190199	3	Casas Marcadas	Luis Alberto Spinetta
+190653	3	De Su Mano	Jose Luis Reyes
+190789	2	Dime Que Te Paso	Luis Coronel
+190811	7	Dis-lui de revenir	Véronique Sanson
+191212	3	Eso Que Llaman Amor	Luis Fonsi
+191418	5	Filosofía Barata y Zapatos de Goma	Luis Alberto Spinetta
+193230	3	La Chatunga	Luis Aguile
+193757	2	Luisje	Arne Vanhaecke
+195002	4	Pinocho	Luis Aguile
+195043	4	Plumita de Cardenal	Franco Barrionuevo, Los Changos, Luis Paredes
+195054	6	Poderoso es nuestro Dios	Luis Enrique Espinosa
+196113	1	Soy De San Luis	Texas Tornados
+197118	4	Todo el Miedo	Ainoa Buitrago, Luis Fercán
+198454	8	Al Ver Verás	Luis Alberto Spinetta
+198621	4	Amor Secreto	Luis Fonsi
+200389	3	El Marcapiel	Luis Alberto Spinetta
+200774	2	Fishin'	Luisa Marion
+201229	4	Halina't Purihin Ang Diyos	Luis Baldomaro
+202058	5	Infiel	Luis Aguile
+202553	3	La Pileta de Vino	Damas Gratis, Luis Ornella
+203399	3	Morir de Amor	José Luis Perales
+203819	3	Obra Santa	Luiz De Carvalho
+204160	2	Persiguiendo El Paraiso	Luis Fonsi
+204508	2	Recibe La Promesa	Jose Luis Reyes
+204674	2	Rossignol	Luis Mariano
+205657	5	Te Amo, Tanto	Luis Santiago
+208566	9	Canción De Noche	Luis Alberto Spinetta
+208601	2	Carola	El Mimoso Luis Antonio López, La Sonora Dinamita
+209137	2	Dear Peter - Te debo esta canción	Luis Eduardo Aute
+209171	2	Denle la Viada	José Luis D.F.
+209233	2	Dime Como	Luis Fonsi
+209541	3	El viento, el tiempo	Luis Eduardo Aute
+209617	2	Escondido	Luis Fonsi
+211567	4	La Búsqueda de la Estrella	Luis Alberto Spinetta
+211604	2	La Música	José Luis Perales
+212351	2	Mi Soledad	José Luis Perales
+213168	3	Pas pour lui	Soan
+213196	4	Penas y Alegrías del Amor	Franco Barrionuevo, Los Changos, Luis Paredes
+214607	2	Tan Sólo Necesito	José Luis Perales
+214630	4	Te Prometo Duo	Luis Santiago
+215464	3	Un Presentimiento	Luis Fonsi
+215469	3	Una Sola Cosa	Luis Alberto Spinetta
+216135	5	Yo Quiero Ver Un Tren	Luis Alberto Spinetta
+216685	3	Amor de Locos	Carmen Durán, Luis Miguel Del Amargue
+216686	6	Amor de Primavera (Que Anda Dando Vueltas)	Luis Alberto Spinetta
+217958	3	Dama de Azul	Luis Enrique Ascoy
+221214	3	Me Han Contado Que Existe un Paraíso	José Luis Perales
+221216	3	Me Llamaste	Luis Pedraza
+221720	7	No Habrá Un Destino Incierto	Luis Alberto Spinetta
+221736	2	No Me Quiero Olvidar	Franco Barrionuevo, Los Changos, Luis Paredes
+222191	4	Paso A Paso	Luis Fonsi
+222724	3	Roi Des Cieux	Dan Luiten
+223113	2	Si A Ti Te Hubieran Dicho	José Luis Perales
+226765	7	Comme Lui	Robert Lebel
+227409	4	El Loco	Luis Angel
+227414	3	El Mono Tremendo	Luis Alberto Spinetta
+227501	8	Es la Medianoche	Luis Alberto Spinetta
+227528	3	Etude "Tristesse", Op. 10: No. 3	Frédéric Chopin, Jean-Marc Luisada
+229520	6	La Tregua	Luis Jara
+230110	7	Maribel Se Durmió	Luis Alberto Spinetta
+231340	5	Ranile Lui Isus	Diana Scridon
+231413	5	Rest Your Head	Luisa Marion
+231452	4	Rio Verde	Los Iracundos, Luigi Mega
+231514	5	Ropa Violeta	Luis Alberto Spinetta
+231591	4	Sabia Lui Zorro	Ultimu Nivel
+231893	4	Siete Minutos	Luis Enrique Ascoy
+232123	4	Sonde-moi	Dan Luiten
+233442	1	Verde Verde	Luis Pescetti
+235208	2	Camarero Champagne	Luis Aguile
+235531	4	Contigo	Claudio Estrada, José Luis Rodríguez, Los Panchos
+235872	5	Dito Ka Lang	Keiko Necesario, Luis Cortez
+236177	3	El Tren	Luis Fonsi
+236274	4	Eu & o Rio	Luiz Marenco
+236986	3	He Decidido Creer	Jose Luis Reyes
+237282	3	Hoy, ahora, ya	Luis Eduardo Aute
+237770	10	Io Lui E La Cana Femmina	Claudio Baglioni
+238879	3	Mi Linda Chica	Jose Luis Carrascal
+239154	3	Nana para Mi Madre	José Luis Perales, Steve Taylor
+241215	2	Te Sigo Amando	Luis Vargas
+242120	4	Veinte Años	José Luis Perales
+244306	4	Como el Viento Voy a Ver	Luis Alberto Spinetta
+244979	2	El Exito	Luisito Rey
+247014	2	La Navidad de Luis	León Gieco
+247032	3	La Torta Rica	José Luis D.F.
+247389	9	Lontano Lontano	Luigi Tenco
+248206	2	No Supo Decir No	José Luis Perales
+248298	8	Nunca Me Oíste En Tiempo	Luis Alberto Spinetta
+248766	4	Por Ella	Luis Fonsi
+248805	3	Preciosa Dama Azul	Luis Alberto Spinetta
+249661	3	Sólo Quiero Darte Amor	Luis Fonsi
+249717	2	Somos Puercos	Luis Pescetti
+249941	4	Sukuvika - Suksi ei luista	Veikko Lavi
+250988	1	Vamos al Bosque	Luis Alberto Spinetta
+251553	2	Yo También Tuve Quince Años	José Luis Perales
+251802	2	A Más de Mil Kilómetros de Ti	José Luis Perales
+251817	3	A por el Mar	Luis Eduardo Aute
+252029	3	Alors c'était lui	César et les Romains
+253424	4	Dimmi cosa pensi di me	Olmo (Fabio De Luigi), Paola Cortellesi
+253437	5	Dis-lui non	Françoise Hardy
+253704	2	El Jefe - Enriquecimiento Ilícito	Ricky Luis
+254920	3	I Feel You	Luisa Marion
+255196	3	Ik Weet Dat Je Dit Luistert	Bizzey, Danique
+255658	5	La belle de Cadix	Luis Mariano
+255693	2	La Nave P.v.c	José Luis D.F
+256179	5	Luis Pulido	Antonio Aguilar
+256333	2	Me Hablaba de Ti	José Luis Perales
+256482	3	Miss You Already	Luisa Marion
+256694	2	Necesito	Luis Angel
+257439	4	Querencia	Luis Eduardo Aute
+257820	2	Se Abren los Cielos	Jose Luis Reyes
+260653	3	Antes Que Se Acabe el Día	Luis Enrique Ascoy
+260696	4	Arrebato	Luis Eduardo Aute
+260823	3	Barnie B	Luisa Marion
+261514	3	Cómo Llenar Mi Tiempo	José Luis Perales
+262197	2	En el Funeral del Río	Luis Rico
+262262	6	Esta Es La Sombra	Luis Alberto Spinetta
+264120	1	La Barca En La Playa	Luis Pescetti
+264443	1	Lo recagaron a trompadas a Luisito	Zambayonny
+264986	2	Motivos Para Amarte	Luis Santiago
+265659	4	Pastel De Chocolate Sin Cáscara	Luis Pescetti
+265697	3	Pequeño Gorrión	José Luis Perales
+266183	2	Rutas Argentinas	Luis Alberto Spinetta
+266470	3	Siempre	Luis del Toro
+267030	3	Te Has Quedado en Mí	José Luis Perales
+267034	4	Te Prometo	Jose Luis Carrascal, Roland Urbina
+267081	3	Terca noche	Luis Eduardo Aute
+267602	2	Tiro por la culata	Luis Eduardo Aute
+267744	3	Tú Me Pareces	José Luis Perales
+267912	3	Verde Bosque	Luis Alberto Spinetta
+268448	4	Y Ahora Ve	Los Ajenos, Luisga
+269687	2	Carne de Presidio	José Luis D.F.
+269924	2	Como Te Explico	Luis Enrique Ascoy
+269938	5	Compro	José Luis Perales
+270069	3	Cupido	Luísa Sobral
+270518	3	El Ciego	José Luis Perales
+270709	5	Exaltado Sea Dios	Luigi Castro
+273524	4	No Sé Si Es Cierto	José Luis Perales
+274080	6	Próximamente Nada	Luis Coronel
+274142	3	Quen poidera namorala	Luis Emilio Batallan
+274469	2	Santiago de los Duendes	Franco Barrionuevo, Los Changos, Luis Paredes
+274701	4	Si seulement je pouvais lui manquer	Calogero
+274715	2	Siempre Seremos Amigos	Luis Enrique Espinosa
+275976	2	Tu Timidez	Luis Coronel
+276637	3	Yo Soy Tu Padre	Jose Luis Reyes
+277694	4	Cadalso Temporal	Luis Alberto Spinetta
+278083	4	Crisantemo	Luis Alberto Spinetta
+278307	5	Dime Si Tu	Luis Fonsi
+278318	4	Dis lui toi que je t'aime	Vanessa Paradis
+280337	3	Juazeiro	Luiz Gonzaga
+280367	3	Just Go	Lui Peng
+280522	2	La Dama De Rojo	Luis Angel
+280985	2	Luismi	Zambayonny
+281562	4	No Es por Casualidad	Buika, José Luis Perales
+281860	2	Otra Mujer en Mi Vida	Luis Enrique Ascoy
+282122	3	Por Haberte Amado Tanto	Luis Angel
+284806	4	A el sea La Gloria	Luis Enrique Espinosa
+284815	2	A La Derecha	Jose Luis Melgar
+285072	3	Amor Adolescente	José Luis Perales
+285220	4	Aventura	Luis Enrique
+285714	4	Canción de Cuna para un Gitano	José Luis Perales
+286090	2	Cuerpo a Cuerpo	Luis Eduardo Aute
+286218	3	Decidieron Volar	José Luis Perales
+286361	3	Doctor Luis	El Reno Renardo
+286570	4	El Primer Amor	Luis Enrique, Pablo Milanés
+287801	8	Iba Ka Na Pala Ngayon	Mike Luis
+288719	3	Luie Reet	De Hardheid
+288785	4	Mão E Luva	Adriana Calcanhotto, Pedro Luis E A Parede
+288851	5	Me Lo Dijo El Silencio	Luis Fonsi
+288908	3	Mermaid Island	Luisa Marion
+289287	6	No Soy Buen Partido	San Luisito Norte
+289918	1	Quiero Vivir Contigo	Luis Eduardo Aute
+290218	3	San Luis Obispo	Scissor Sisters
+290937	2	Tacita de Plata	Franco Barrionuevo, Los Changos, Luis Paredes
+291552	3	Todos Gozam	Luísa Sobral
+291788	6	Ven	Juan Luis Cavazos
+292661	3	Aliento	Luis Lauro
+292850	1	Aquella Mujer	José Luis Perales
+293051	3	Bella Idiota	Luis Vargas
+293406	2	Cantad	Luigi Castro
+294150	5	El Escultor Y Ella	José Luis Perales
+294151	3	El Hombre y la Sirena	José Luis Perales
+294168	2	El Vuelo	Franco Barrionuevo, Los Changos, Luis Paredes
+294233	7	Eres Tan Real	Luis Campos
+294245	4	Escuchando Esa Música	José Luis Perales
+294673	5	Gloriosa santidad	Luis Enrique Espinosa
+294913	2	Haz Llover	Luigi Castro
+295608	3	Invisible	A.B. Quintanilla's All Starz, DJ Kane, Luis Enrique
+296227	2	Lo Que Fue de los Dos	José Luis Perales
+296511	2	Me Dijo, Le Dije	Luis Coronel
+298068	4	Si Volvieras	Jose Luis Carrascal, Roland Urbina
+299222	6	Trampaluz	Luis Alberto Spinetta
+300557	3	Augen zu	Luisa Babarro
+301164	3	Ciao Amore Ciao	Luigi Tenco
+301265	5	Con Amor o Sin Amor	Luis Aguile
+301512	1	Desempleado	José Luis D.F.
+301798	2	El Mariachi	Luis Aguilar
+302069	3	Fichead Bliadhna - Na Luing Air Seoladh	Runrig
+302795	2	Hoy Se Casa Mi Amor	Jorge Luis Cabrera
+304301	3	Mira Que Eres Canalla	Luis Eduardo Aute
+304764	2	Olhar Somente a Ti	Luiz De Carvalho
+305220	4	Quiero Adorarte	Luis Campos
+305224	1	Quiero una Mujer Moderna	Luis Vargas
+306888	9	Tristeza - Brazilian Blues	Lalo Schifrin, Luiz Bonfá, Oscar Castro-Neves
+307114	6	Violetas Imperiales	Luis Mariano
+307790	2	A La Vera	Juan Luis Guerra 4.40
+307858	3	Accidente	Luis Pescetti
+309386	1	El Incendio Azul	Franco Barrionuevo, Los Changos, Luis Paredes
+309568	1	Fanny	Luis Aguile
+310952	5	Kleine Zeemeermin	Luisterverhalen Loulou en Lou, Sprookjes Loulou en Lou
+310996	4	La Cita	Jorge Luis Chacin, Karina
+311369	2	Los Sapitos De La Noche	Luis Pescetti
+311469	3	Luisito	Cadena Perpetua
+312503	2	Puedo Confiar	Luis Pedraza
+312529	3	Que Sea por Amor	Luis Enrique Ascoy
+312672	3	Ricardito No Me Come Nada	Luis Pescetti
+314132	2	Tu Fidelidad	Luis Pedraza
+314141	3	Tú Puedes Salvarme	Luis Fonsi
+314914	3	A Dios Cantad	Luigi Castro
+315186	4	Ang Diyos Ay Mabuti	Luis Baldomaro
+315326	2	Ay de Ti, Ay de Mi	Luis Eduardo Aute
+316842	3	Fui Creado para Ti	Luigi Castro
+317769	3	Inevitable	Luis Lauro
+317918	3	Jésus Sauve	Dan Luiten
+318668	3	Mi Felicidad	Luis Enrique Ascoy
+318896	4	Ne lui dis pas	Dalida
+319354	3	Patria	Luis Enrique Ascoy
+321939	2	Agardarei	Luis Emilio Batallan
+322824	2	Dame Veneno	Luigy Luigi
+322874	4	De Piel a Piel	Franco Barrionuevo, Los Changos, Luis Paredes
+323137	3	El Anillo Y La Flor	Luis Fonsi
+323233	3	Esta Noche	Luis Eduardo Aute
+323490	1	Fuera De Control	Luis Fonsi
+324408	4	Jesucristo Vive	Luis Enrique Espinosa
+325459	4	No Nos Digan Siempre No	Luis Pescetti
+325765	2	Para Saber de Amor	José Luis Perales
+325766	3	Para Sanar el Corazón	Luis Enrique Ascoy
+325982	6	Quando Te Vi	Luísa Sobral
+326368	1	Si no Hubiera Sido por el Señor	Luis Urzúa Sanhueza
+327470	5	Vas a Cumplir Feliz	Gonzalo Aloras, Luis Alberto Spinetta
+327578	3	Was It Meaningless (Stripped)	Luisa Marion
+328305	4	Amores de Farmacia	Luis Quintana
+329045	2	Cuando Vuelvas	Luifer Cuello
+329068	2	Dame Una Oportunidad	Luis Santiago
+329382	3	El Cielo Se Rompe	Luis Albert Segura
+330075	2	Historia de un Cantante Sin Futuro	Luis Enrique Ascoy
+330758	1	La Adormecida	Franco Barrionuevo, Los Changos, Luis Paredes
+331103	5	Luid gejuich (490)	Stichting Opwekking
+331893	4	Piedras a un Inocente	Luis Enrique Ascoy
+331960	3	Por el Mar de Mi Mano	Luis Pastor, Pedro Guerra
+332269	3	San Francisco Nights	Luisa Babarro, Philipp Poisel
+333325	3	Un giorno dopo l'altro	Luigi Tenco
+335535	2	Enganado	Luis Santiago
+336407	7	Huella Mora	Carlos Aguirre, Fernando Silva, Luis Barbiero
+337178	2	La mina Maria Luisa	Ontuak
+337782	3	Mom Says	Luísa Sobral
+337812	1	Morir En La Calle	José Luis D.F
+338457	2	Pobre Humanidad	José Luis D.F
+338763	3	Rossini: Il barbiere di Siviglia, Act 1: "Se il mio nome saper voi bramate" (Conte, Rosina, Figaro)	Alceo Galliera, Gioachino Rossini, Luigi Alva
+339484	3	Te Amo	Luis Enrique Ascoy
+339491	4	Te Voy a Olvidar	Luis Miguel Fuentes
+340147	4	Una Brava Ragazza	Luigi Tenco
+340654	2	Ya No Sos Mi Margarita	Luis Pescetti
+341544	3	Blues in E	Luisa Marion
+342094	3	Dame De Tu Boca	Luis Enrique
+342115	2	Danza a Mi País	Luis Enrique Ascoy
+342261	2	Dibujos Animados	Luis Enrique Ascoy
+342608	2	Encargado	Luis Pescetti
+343519	2	Hoyos En La Mente	José Luis D.F
+344038	2	je pense à lui	Flore, Kaleeh, petit roi
+345072	3	Mujer Enamorada	Luis Villegas
+345146	2	Nada Hay	Luis Pedraza
+345291	4	No Te Calles Nunca	Luis Campos
+345302	4	¿No Ves Que Ya No Somos Chiquitos?	Luis Alberto Spinetta
+345333	1	Notas necroloxicas	Luis Emilio Batallan
+345668	8	Per te Per me Per lui Per noi	Toto Cutugno
+345878	3	Quiero Ser Quien Soy	Jorge Luis Del Hierro
+346244	2	Se Sapessi Come Fai	Luigi Tenco
+346245	5	Se Stasera Sono Qui	Luigi Tenco
+348426	4	80s Rom-Com	Luisa Siorou
+348563	3	Ahora Que Tu Amor Se Vá	Franco Barrionuevo, Los Changos, Luis Paredes
+348770	4	Anna Luisa	Olaf
+349604	3	Como la Ves	Luis Enrique Ascoy
+349616	3	Con Mis Rodillas	Luis Santiago
+350374	2	Fado da despedida	Luiz Goes
+350683	3	Giorni Di Vento	Gian Luigi Cavallo, Litfiba
+352093	4	La Tela Del Ragno	Gian Luigi Cavallo, Litfiba
+352428	2	Los Burgueses	Luis Eduardo Aute
+352515	5	Lui	Katri Helena
+352516	3	Luis y Juan	Otro Mambo
+352652	2	Me Lo Dice El Alma	Luis Fonsi
+353099	3	No Pegas Conmigo	Luifer Cuello, Manuel Julian Martinez
+353113	4	No Todo Es Azul	José Luis D.F
+353453	1	Pastore di Nuvole	Luigi Grechi
+353783	3	Recuerdos de Ypacarai (Arr. for Guitar by João Luiz)	Demetrio Ortiz, Plínio Fernandes, Zulema De Mirkin
+354645	2	Supongamos - Canción de amor y anarquía	Luis Eduardo Aute
+354759	3	Te Quiero	Luis Lauro
+355463	3	Un Soltero Empedernido	Luis Enrique Ascoy
+356278	4	A la Quinta Verde	Estefanía Perdomo, Luis Morera, Maite Robaina
+356710	2	Ascensores al cielo	Diego Vasallo, Luis Eduardo Aute
+357279	6	Cara Maestra	Luigi Tenco
+357569	2	Coraje	Luis Rico
+357572	4	Coronado	Luis Campos
+357863	3	Dis-lui	Roch Voisine
+358108	2	El Milagrito	Luifer Cuello, Manuel Julian Martinez
+359056	2	Hoja en Blanco	Mario Luis
+359636	2	Intro De La Mayonesa, Hablada	Luis Pescetti
+360062	1	Las leyes del amor	Luis Vargas
+360595	3	Me Hiciste Peregrino	Angel Fernando, Grupo Siembra, Luis Enrique Ascoy
+361050	4	No He De Temer	Luis Santiago
+361494	4	Pendiente De Vos	Luis Pescetti
+361664	3	Prodigios	Luis Eduardo Aute
+362279	3	Sin ti	Luis Eduardo Aute
+363341	8	Tra Tanta Gente	Luigi Tenco
+364705	3	Aquel Nunca Fui Yo	Luis Enrique Ascoy
+365460	3	Cómo Pude Amarla	Mario Luis
+365631	2	De Par en Par	Luis Eduardo Aute
+367861	2	La Misma Historia	José Luis D.F
+369440	8	Quando	Luigi Tenco
+369968	3	Sin Rencor	Luisa Molina
+371049	3	Todo Es Diferente	Luifer Cuello, Manuel Julian Martinez
+371187	3	Tus Ojos Me Iluminan	Daniel Poli, Luis Enrique Ascoy, Martin Valverde
+371318	3	Ven Sígueme	Luis Enrique Ascoy
+372254	3	Alba E Tempesta	Gian Luigi Cavallo, Litfiba
+372489	3	Arica	Luis Faundez
+372495	1	ARRE CARLOS LUIS	Ateos Gracias a Dios
+372560	2	Ayer, Hoy y Siempre	Luis Enrique Ascoy
+373836	6	Eccolo lo Stronzo!	Luigi Grechi
+375469	2	Io Sono Uno	Luigi Tenco
+375848	2	La Triste Conquista	José Luis D.F
+376265	1	Luis y Su Mujer	Los Suaves
+376873	5	No Te Imaginas	Luis Silva
+376992	3	Ojos Verdes	Luis Villegas
+377377	2	Prendere O Lasciare	Gian Luigi Cavallo, Litfiba
+377716	2	Sacado De Onda	José Luis D.F
+377870	3	Sette Vite	Gian Luigi Cavallo, Litfiba
+378310	3	Stasera	Gian Luigi Cavallo, Litfiba
+379142	2	Todo Está Igual	José Luis D.F
+380791	4	Beautiful Things	Funky Worship, Luisa Köhler
+381427	2	Come to dance	Luis Trindade
+381756	6	Deseos	Luis Enrique
+383511	5	Ieri	Luigi Tenco
+384276	2	Letting Go Now	Luis Dannewitz
+384566	2	Luis	La Banda Desafinada
+384567	3	Luisa	Los Heladeros Del Tiempo
+384568	3	Luisito, Cortate el Pelo	Arco Iris
+384577	4	Luz Artificial	La Trifullka, Luis Rueda
+384581	3	Ma Che Vuoi da Me	Luigi Grechi
+384684	2	Masacre Oficial	José Luis D.F
+384701	3	Me Juego por la Libertad	Luis Enrique Ascoy
+384790	1	Milagro	Luis Rojas
+385830	3	Quello Che Conta	Luigi Tenco
+385968	3	Rey Sin Reina	David Rendon, Luis Mateus Y La Nueva Generacion
+386143	1	Sangue e Carbone (la pasiun de la mina)	Luigi "Grechi" De Gregori
+386700	4	Stivali E Tequila	Luigi Grechi
+386783	2	Supergatto	Luigi Grechi
+387731	2	Un Domingo Cualquiera	Luis Enrique Ascoy

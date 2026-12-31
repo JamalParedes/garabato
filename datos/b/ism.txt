@@ -1,82 +1,161 @@
-11478	4	Bas Gaza	İsmail YK
-12945	3	Caretas	Ismael Miranda
-14981	4	Incomprendido	Ismael Rivera
-18158	3	Demi Kita	Ismail Izzani
-22104	3	Bidadari	Ismail Izzani
-25772	5	Papá Cuéntame Otra Vez	Ismael Serrano
-27287	4	Dime Por Qué	Ismael Rivera
-28283	3	Mi Negrita Me Espera	Ismael Rivera, Kako y Su Orquesta
-38900	2	Ahora Que Te Encuentro	Ismael Serrano
-40670	2	Luar Biasa	ALYPH, Ismail Izzani
-48756	3	No Soy Para Ti	Ismael Rivera
-56693	3	Ismael	kent
-57265	1	Mi Problema	Ismael Serrano
-59561	5	Amo Tanto La Vida	Ismael Serrano
-72729	5	Nuk Ta Fal	Poni, Shkumbin Ismaili
-75098	4	Ana	Ismael Serrano
-90113	2	Nueces	Coti, Ismael Serrano
-92088	6	Vértigo	Ismael Serrano
-107634	3	El Camino De Regreso	Ismael Serrano
-110390	2	Nyawa	Ismail Izzani
-111127	2	Sajzeza	Adelina Ismaili, Elita 5
-111771	2	Taare	Shamoon Ismail
-118600	3	Si Se Callase el Ruido	Ismael Serrano, Rozalén
-131712	5	Kepulangan	Razis Ismail
-135335	3	Tuntuna	Shamoon Ismail
-135938	2	Ya Nada Es Lo Que Era	Ismael Serrano
-137208	4	Caperucita	Ismael Serrano
-139970	4	La LLamada	Ismael Serrano
-144574	1	Ahí Na' Má'	Cortijo Y Su Combo, Ismael Rivera
-148237	1	L'Amour A Tous Les Droits	Ismaël Lô
-150829	6	Somos	Ismael Serrano
-157158	2	México Insurgente	Ismael Serrano
-168212	3	Un Destello De Felicidad	Ismael Serrano
-168980	7	Zamba Del Emigrante Con Mercedes Sosa	Ismael Serrano
-170148	6	Casandra	Ismael Serrano
-170536	3	Darling	Cero Ismael
-183655	4	Principio De Incertidumbre	Ismael Serrano
-192440	3	Plaza Garibaldi - Include speech by Ismael Serrano	Ismael Serrano
-207235	2	Gugur Bunga	Diana Susanti, Ismail Marzuki
-209722	5	No Soy	Ismael Serrano
-212654	3	Vuelvo A Madrid	Ismael Serrano
-218490	3	No Me Digas Que Es Muy Tarde	Ismael Miranda
-226435	7	Luces Errantes	Ismael Serrano
-238968	2	Yo Quiero Ser Muy Promiscuo	Ismael Serrano
-244885	4	Recuerdo	Ismael Serrano
-246501	3	Tierna Y Dulce Historia De Amor	Ismael Serrano
-246878	3	Vine Del Norte	Ismael Serrano
-248166	6	Balance	Ismael Serrano
-248883	3	Con Santana	Ismaïla, Santana, Sixu Toure
-253358	2	Robi plaket kur don vet	Ismet Peja, Labinot Rexha
-254327	5	Testamento Vital	Ismael Serrano
-258130	5	Fragilidad	Ismael Serrano
-265480	2	Derita	Isma Sane
-267360	4	Instrucciones Para Salvar El Odio Etemamente	Ismael Serrano
-268403	5	Mensaje En El Contestador	Ismael Serrano
-268818	4	No Reconozco	Ismael Serrano
-269238	2	Pergi Jauh	Isma Sane
-277234	4	Regresa	Ismael Serrano
-279662	6	Zona Cero - Include speech by Ismael Serrano	Ismael Serrano
-283746	3	Medley Ismael Miranda Todo de Mi/Nervios de Acero / La Copa Rota / Tu Me Abandonaste / Confidencia / Sálvame / Las Cuarenta / Me Voy Ahora	ZAPEROKO La Resistencia Salsera del Callao
-285135	6	Se Ha Enredado En Tu Cabello	Ismael Serrano
-288461	2	Con Una Pena De Muerte	Ismael Serrano
-296454	4	El Hueco En El Que Anido	Ismael Serrano
-297780	5	Ismigul	O'ktam Hakimov
-298715	2	Mi Vida No Hay Derecho	Ismael Serrano
-299941	4	Se	Ismo Alanko
-302113	5	Alicia	Ismael Serrano
-305198	1	La Femme Sans Haine	Ismaël Lô
-306571	3	Prende La Luz - Include speech by Ismael Serrano	Ismael Serrano
-310771	2	Habitantes De Alfa Centauro Encuentran La Sonda Voyager	Ismael Serrano
-318513	5	Navidad Es Amor	Ismael Miranda, José Nogueras, Lourdes Robles
-324228	6	La Cordura	Ismael Serrano
-331377	4	La Mujer Más Vieja Del Mundo	Ismael Serrano
-333090	5	Risteys	Ismo Alanko
-333124	6	Roihupelto	Ismo Alanko
-341080	5	Sauna	Ismo Alanko Teholla
-347074	2	La Huida	Ismael Serrano
-350528	8	Un Hombre Espera En El Desierto	Ismael Serrano
-353965	5	Hetki hautausmaalla -	Ismo Alanko
-362846	4	Kun Suomi putos puusta	Ismo Alanko, Jaakko Kuusisto, Oulu Sinfonia
-362869	5	La Cita	Ismael Serrano
-373912	4	Taiteilijaelämää	Ismo Alanko, Jaakko Kuusisto, Oulu Sinfonia
+12244	4	Bas Gaza	İsmail YK
+13717	3	Caretas	Ismael Miranda
+15858	4	Incomprendido	Ismael Rivera
+19282	3	Demi Kita	Ismail Izzani
+23515	3	Bidadari	Ismail Izzani
+27462	5	Papá Cuéntame Otra Vez	Ismael Serrano
+29064	4	Dime Por Qué	Ismael Rivera
+30091	3	Mi Negrita Me Espera	Ismael Rivera, Kako y Su Orquesta
+41211	2	Ahora Que Te Encuentro	Ismael Serrano
+43121	2	Luar Biasa	ALYPH, Ismail Izzani
+51884	3	No Soy Para Ti	Ismael Rivera
+60078	3	Ismael	kent
+60703	1	Mi Problema	Ismael Serrano
+63137	5	Amo Tanto La Vida	Ismael Serrano
+77875	5	Nuk Ta Fal	Poni, Shkumbin Ismaili
+80551	4	Ana	Ismael Serrano
+97194	2	Nueces	Coti, Ismael Serrano
+99351	6	Vértigo	Ismael Serrano
+116016	3	El Camino De Regreso	Ismael Serrano
+118819	2	Nyawa	Ismail Izzani
+119568	2	Sajzeza	Adelina Ismaili, Elita 5
+120221	2	Taare	Shamoon Ismail
+127312	3	Si Se Callase el Ruido	Ismael Serrano, Rozalén
+141333	5	Kepulangan	Razis Ismail
+145131	3	Tuntuna	Shamoon Ismail
+145758	2	Ya Nada Es Lo Que Era	Ismael Serrano
+147053	4	Caperucita	Ismael Serrano
+149831	4	La LLamada	Ismael Serrano
+154487	1	Ahí Na' Má'	Cortijo Y Su Combo, Ismael Rivera
+158502	1	L'Amour A Tous Les Droits	Ismaël Lô
+161255	6	Somos	Ismael Serrano
+167967	2	México Insurgente	Ismael Serrano
+179272	3	Un Destello De Felicidad	Ismael Serrano
+180057	7	Zamba Del Emigrante Con Mercedes Sosa	Ismael Serrano
+181251	6	Casandra	Ismael Serrano
+181650	3	Darling	Cero Ismael
+195128	4	Principio De Incertidumbre	Ismael Serrano
+198281	3	A las madres de mayo	Ismael Serrano
+198375	4	Absoluto	Ismael Serrano
+198414	3	Agua y aceite	Ismael Serrano
+198416	3	Aguas abril	Ismael Serrano
+198420	6	Ahora	Ismael Serrano
+198448	3	Al bando vencido	Ismael Serrano
+198548	3	Allí	Ismael Serrano
+198626	4	Amores imposibles	Ismael Serrano
+198718	5	Apenas sé nada de la vida	Ismael Serrano
+198778	4	Atrapados en azul	Ismael Serrano
+199289	3	Buenos Aires 2001	Ismael Serrano
+199408	4	Canción de amor propio	Ismael Serrano
+199409	8	Canción de amor y oficina	Ismael Serrano
+199410	6	Canción para un viejo amigo	Ismael Serrano
+199412	3	Candombe para olvidar	Ismael Serrano
+199581	6	Cien días	Ismael Serrano
+199617	3	Cobertura 95 % del territorio nacional	Ismael Serrano
+199974	4	Déjate convencer	Ismael Serrano
+200194	3	Dónde estarás	Ismael Serrano
+200279	7	Duermes	Ismael Serrano
+200371	3	El día de la ira	Ismael Serrano
+200378	3	El espejismo	Ismael Serrano
+200414	3	El vals de los jubilados	Ismael Serrano
+200415	5	El virus del miedo	Ismael Serrano
+200420	3	Elegía	Ismael Serrano
+200499	4	Éramos tan jóvenes	Ismael Serrano
+200502	5	Eres	Ismael Serrano
+200913	5	Fue terrible aquel año	Ismael Serrano
+201289	7	Has de saber	Ismael Serrano
+201465	2	Hija de Lilith	Ismael Serrano
+202080	3	Instrucciones para salvar el odio eternamente	Ismael Serrano
+202421	5	Kilómetro cero	Ismael Serrano
+202500	4	La casa encantada	Ismael Serrano
+202501	2	La casa y el lobo	Ismael Serrano
+202509	2	La ciudad de los muertos	Ismael Serrano
+202510	6	La ciudad parece un mundo	Ismael Serrano
+202520	4	La extraña pareja	Ismael Serrano
+202608	2	Las cuatro y diez	Ismael Serrano
+202876	3	Lo que hay que aguantar	Ismael Serrano
+203122	5	Mañana porteña en Madrid	Ismael Serrano
+203285	7	Mientras tú llegas	Ismael Serrano
+203523	4	Nana para un niño indígena	Ismael Serrano
+203627	3	Nieve	Ismael Serrano
+203660	3	No estarás sola	Ismael Serrano
+203873	5	Ojalá	Ismael Serrano
+204054	9	Pájaros en la cabeza	Ismael Serrano
+204070	7	Para médicos y amantes	Ismael Serrano
+204141	4	Pequeña bachata mediterránea	Ismael Serrano
+204142	4	Pequeña criatura	Ismael Serrano
+204215	3	Plaza Garibaldi	Ismael Serrano
+204216	3	Plaza Garibaldi - Include speech by Ismael Serrano	Ismael Serrano
+204239	3	Podría ser	Ismael Serrano
+204256	6	Por fin te encontré	Ismael Serrano
+204295	4	Preguntas	Ismael Serrano
+204298	3	Prende la luz	Ismael Serrano
+204398	5	Qué andarás haciendo ahora	Ismael Serrano
+204413	4	Qué va a ser de mí	Ismael Serrano
+204533	4	Regalo para un primer cumpleaños	Ismael Serrano
+204874	4	Semana	Ismael Serrano
+204893	4	Será	Ismael Serrano
+204905	6	Sesión continua	Ismael Serrano
+205002	5	Si Peter Pan viniera	Ismael Serrano
+205062	3	Sin ti a mi lado	Ismael Serrano
+205457	4	Sucede que a veces	Ismael Serrano
+205646	5	Tantas cosas	Ismael Serrano
+205659	7	Te conocí	Ismael Serrano
+205660	2	Te debo una canción	Ismael Serrano
+205664	6	Te odio	Ismael Serrano
+205673	7	Te vas	Ismael Serrano
+205675	4	Te vi	Ismael Serrano
+206284	3	Todo empieza y todo acaba en ti	Ismael Serrano
+206461	4	Últimamente	Ismael Serrano
+206472	4	Un muerto encierras	Ismael Serrano
+206589	6	Ven	Ismael Serrano
+206656	4	Volveremos	Ismael Serrano
+206669	8	Vuelvo	Ismael Serrano
+207155	6	Ya llegó la primavera	Ismael Serrano
+207158	3	Ya quisiera yo	Ismael Serrano
+207159	6	Ya ves	Ismael Serrano
+207337	8	Zamba del emigrante	Ismael Serrano, Mercedes Sosa
+219222	2	Gugur Bunga	Diana Susanti, Ismail Marzuki
+221763	5	No Soy	Ismael Serrano
+224769	3	Vuelvo A Madrid	Ismael Serrano
+230637	3	No Me Digas Que Es Muy Tarde	Ismael Miranda
+238645	7	Luces Errantes	Ismael Serrano
+251550	2	Yo Quiero Ser Muy Promiscuo	Ismael Serrano
+257506	4	Recuerdo	Ismael Serrano
+259122	3	Tierna Y Dulce Historia De Amor	Ismael Serrano
+259499	3	Vine Del Norte	Ismael Serrano
+260795	6	Balance	Ismael Serrano
+261526	3	Con Santana	Ismaïla, Santana, Sixu Toure
+266107	2	Robi plaket kur don vet	Ismet Peja, Labinot Rexha
+267087	5	Testamento Vital	Ismael Serrano
+270907	5	Fragilidad	Ismael Serrano
+278262	2	Derita	Isma Sane
+280142	4	Instrucciones Para Salvar El Odio Etemamente	Ismael Serrano
+281185	5	Mensaje En El Contestador	Ismael Serrano
+281600	4	No Reconozco	Ismael Serrano
+282020	2	Pergi Jauh	Isma Sane
+290016	4	Regresa	Ismael Serrano
+292444	6	Zona Cero - Include speech by Ismael Serrano	Ismael Serrano
+296528	3	Medley Ismael Miranda Todo de Mi/Nervios de Acero / La Copa Rota / Tu Me Abandonaste / Confidencia / Sálvame / Las Cuarenta / Me Voy Ahora	ZAPEROKO La Resistencia Salsera del Callao
+297917	6	Se Ha Enredado En Tu Cabello	Ismael Serrano
+301269	2	Con Una Pena De Muerte	Ismael Serrano
+309385	4	El Hueco En El Que Anido	Ismael Serrano
+310711	5	Ismigul	O'ktam Hakimov
+311646	2	Mi Vida No Hay Derecho	Ismael Serrano
+312872	4	Se	Ismo Alanko
+315044	5	Alicia	Ismael Serrano
+318129	1	La Femme Sans Haine	Ismaël Lô
+319502	3	Prende La Luz - Include speech by Ismael Serrano	Ismael Serrano
+323702	2	Habitantes De Alfa Centauro Encuentran La Sonda Voyager	Ismael Serrano
+331444	5	Navidad Es Amor	Ismael Miranda, José Nogueras, Lourdes Robles
+337159	6	La Cordura	Ismael Serrano
+344308	4	La Mujer Más Vieja Del Mundo	Ismael Serrano
+346021	5	Risteys	Ismo Alanko
+346055	6	Roihupelto	Ismo Alanko
+354011	5	Sauna	Ismo Alanko Teholla
+360005	2	La Huida	Ismael Serrano
+363459	8	Un Hombre Espera En El Desierto	Ismael Serrano
+366896	5	Hetki hautausmaalla -	Ismo Alanko
+375777	4	Kun Suomi putos puusta	Ismo Alanko, Jaakko Kuusisto, Oulu Sinfonia
+375800	5	La Cita	Ismael Serrano
+386843	4	Taiteilijaelämää	Ismo Alanko, Jaakko Kuusisto, Oulu Sinfonia

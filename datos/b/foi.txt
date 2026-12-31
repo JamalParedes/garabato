@@ -1,76 +1,80 @@
-19543	4	Toute première fois	Jeanne Mas
-22835	4	J'ai encore rêvé d'elle	Il Etait Une Fois
-29568	4	Anaveis Foties	Despina Vandi, Foivos
-33199	3	Foi Mal	Urias
-33256	2	Girismata	Despina Vandi, Foivos
-42876	6	Cent fois	Iliona
-43333	3	Erota Mou	Elli Kokkinou, Foivos
-43432	4	Foil	"Weird Al" Yankovic
-54156	4	Theos	Foivos, Nino Xypolitas
-54852	5	Adiorthoti	Foivos, Thanos Petrelis
-56638	3	Il était une fois nous deux	Joe Dassin
-58244	3	Si on n'aime qu'une fois / I Leksi S' Agapo	Amir, Nikos Vertis
-58741	2	Thelo Na Se Do	Despina Vandi, Foivos
-61652	3	Kosmotheoria	Elli Kokkinou, Foivos
-70875	5	Foi Um Rio Que Passou Em Minha Vida	Paulinho Da Viola
-72769	4	Ola Odigoun Se Sena	Despina Vandi, Foivos
-73118	2	Quand j'aime une fois j'aime pour toujours	Francis Cabrel
-73729	3	Stin Avli Tou Paradisou	Despina Vandi, Foivos
-77035	2	I Gi Ki I Selini	Despina Vandi, Foivos
-78721	2	Que Tiro Foi Esse	Jojo Maronttinni
-80005	7	Une dernière fois	Gerry Boulet
-84144	3	On ne meurt pas (en une seule fois)	Gaëtan Roussel
-87764	3	Encore une fois	Patrick Bruel
-90515	1	Psychic Sobriety	Foie Gras
-95337	3	Iparhi Zoi	Despina Vandi, Foivos
-98339	4	To Kalokeri	Dionisis Shinas, Foivos
-103729	2	Quand j'aime une fois j'aime pour toujours	Richard Desjardins
-107366	2	Des fois	Babylon Circus
-114595	4	Deuxième fois	La Ley
-114940	3	Eroteftika	Elli Kokkinou, Foivos
-129654	5	Des fois, j'ai peur (Cannelle, Pruneau)	Passe-Partout
-133084	4	Omorfenis Ti Zoi Mou	Dionisis Shinas, Foivos
-135202	2	To Nisi	Despina Vandi, Foivos
-143755	9	Viens faire un tour sous la pluie	Il Etait Une Fois
-144566	3	Afto To Kalokairi	Elli Kokkinou, Foivos
-150196	6	Rien qu'un ciel	Il Etait Une Fois
-154925	4	Foi Na Cruz	Nick Cave & The Bad Seeds
-155635	2	Hristougenna	Despina Vandi, Foivos
-158087	4	Pomme	Il Etait Une Fois
-161270	3	Apohoro	Elli Kokkinou, Foivos
-164531	2	Koritsi Prama, Pt. 1	Despina Vandi, Foivos
-186637	2	14 Flevari	Foivos, Nino Xypolitas
-186831	5	Agori Mou	Elli Kokkinou, Foivos
-194488	2	Tomber 7 Fois	Mylène Farmer
-196135	3	Baba und foi ned	Wolfgang Ambros
-216093	6	Hartaetos	Elli Kokkinou, Foivos
-223000	2	C'est toujours la première fois	Jean Ferrat
-223929	4	Eimai Kala	Elli Kokkinou, Foivos
-226046	1	Latex Sun (For Una)	Foie Gras
-239201	2	A la foire de l'Est	Angelo Branduardi
-239204	2	A Life Preserved	Steve Taylor & The Perfect Foil
-239592	6	Apokalipsi	Elli Kokkinou, Foivos
-254834	2	Tin Foil Hat Crew at the Student House Party	Crywank
-257449	2	Des fois j'me demande	Les Hay Babies
-258331	4	Goliath	Steve Taylor & The Perfect Foil
-259666	4	La dernière fois - Des espoirs nostalgiques	Pigalle
-262663	3	The Foil (Malfoy)	Harry and the Potters
-275111	1	In Layers	Steve Taylor & The Perfect Foil
-278751	2	To Refren	Foivos, Nino Xypolitas
-281421	6	Encore Une Fois	Catherine Lara
-281593	2	Fazer O Que Ainda Não Foi Feito	Comité Caviar, Pedro Abrunhosa
-285010	5	Rubberneck	Steve Taylor & The Perfect Foil
-286358	2	Tin Foil	The Handsome Family
-289297	4	Foi Deus	Amália Rodrigues
-291474	3	Moonshot	Steve Taylor & The Perfect Foil
-303815	1	Foi no Teu Amor	Foge Foge Bandido
-309764	1	Combien de fois	Irvin Blais
-311662	3	La Crise De Foi - Scorbut Christi	Parabellum
-315192	5	A toutes les fois - Edition Remixée	Beau Dommage, Ghyslain-Luc Lavigne
-320250	3	Tin Foil Hat	Whisper
-333955	2	Ta Mauvaise Foi	La Grande Sophie
-336805	3	D. Quixote foi-se embora	Jorge Palma
-337588	3	Foin	Seiler und Speer
-350687	4	Você Foi Longe Demais	Ramirez
-366422	1	Une autre fois	Dani Daraîche
-367548	3	Anifora	Foivos, Thanos Petrelis
+20761	4	Toute première fois	Jeanne Mas
+24332	4	J'ai encore rêvé d'elle	Il Etait Une Fois
+31432	4	Anaveis Foties	Despina Vandi, Foivos
+33252	6	O que Foi Feito devera	Milton Nascimento
+35360	3	Foi Mal	Urias
+35417	2	Girismata	Despina Vandi, Foivos
+45516	6	Cent fois	Iliona
+46054	3	Erota Mou	Elli Kokkinou, Foivos
+46172	4	Foil	"Weird Al" Yankovic
+57400	4	Theos	Foivos, Nino Xypolitas
+58114	5	Adiorthoti	Foivos, Thanos Petrelis
+60015	3	Il était une fois nous deux	Joe Dassin
+61750	3	Si on n'aime qu'une fois / I Leksi S' Agapo	Amir, Nikos Vertis
+62271	2	Thelo Na Se Do	Despina Vandi, Foivos
+65303	3	Kosmotheoria	Elli Kokkinou, Foivos
+68890	5	Como Foi	Roberto Carlos
+75836	5	Foi Um Rio Que Passou Em Minha Vida	Paulinho Da Viola
+77327	8	Madalena Foi Pro Mar	Chico Buarque
+77931	4	Ola Odigoun Se Sena	Despina Vandi, Foivos
+78315	2	Quand j'aime une fois j'aime pour toujours	Francis Cabrel
+79006	3	Stin Avli Tou Paradisou	Despina Vandi, Foivos
+82931	2	I Gi Ki I Selini	Despina Vandi, Foivos
+85026	2	Que Tiro Foi Esse	Jojo Maronttinni
+86492	7	Une dernière fois	Gerry Boulet
+90784	3	On ne meurt pas (en une seule fois)	Gaëtan Roussel
+94648	3	Encore une fois	Patrick Bruel
+97633	1	Psychic Sobriety	Foie Gras
+102688	3	Iparhi Zoi	Despina Vandi, Foivos
+105732	4	To Kalokeri	Dionisis Shinas, Foivos
+111812	2	Quand j'aime une fois j'aime pour toujours	Richard Desjardins
+112356	4	Sim Foi Você	Caetano Veloso
+115739	2	Des fois	Babylon Circus
+123128	4	Deuxième fois	La Ley
+123490	3	Eroteftika	Elli Kokkinou, Foivos
+139163	5	Des fois, j'ai peur (Cannelle, Pruneau)	Passe-Partout
+142777	4	Omorfenis Ti Zoi Mou	Dionisis Shinas, Foivos
+144993	2	To Nisi	Despina Vandi, Foivos
+153651	9	Viens faire un tour sous la pluie	Il Etait Une Fois
+154479	3	Afto To Kalokairi	Elli Kokkinou, Foivos
+160596	6	Rien qu'un ciel	Il Etait Une Fois
+165645	4	Foi Na Cruz	Nick Cave & The Bad Seeds
+166371	2	Hristougenna	Despina Vandi, Foivos
+168932	4	Pomme	Il Etait Une Fois
+172221	3	Apohoro	Elli Kokkinou, Foivos
+175548	2	Koritsi Prama, Pt. 1	Despina Vandi, Foivos
+198206	2	14 Flevari	Foivos, Nino Xypolitas
+198413	5	Agori Mou	Elli Kokkinou, Foivos
+206295	2	Tomber 7 Fois	Mylène Farmer
+207980	3	Baba und foi ned	Wolfgang Ambros
+228231	6	Hartaetos	Elli Kokkinou, Foivos
+235170	2	C'est toujours la première fois	Jean Ferrat
+236118	4	Eimai Kala	Elli Kokkinou, Foivos
+238255	1	Latex Sun (For Una)	Foie Gras
+251789	2	A la foire de l'Est	Angelo Branduardi
+251792	2	A Life Preserved	Steve Taylor & The Perfect Foil
+252182	6	Apokalipsi	Elli Kokkinou, Foivos
+267594	2	Tin Foil Hat Crew at the Student House Party	Crywank
+270226	2	Des fois j'me demande	Les Hay Babies
+271108	4	Goliath	Steve Taylor & The Perfect Foil
+272445	4	La dernière fois - Des espoirs nostalgiques	Pigalle
+275443	3	The Foil (Malfoy)	Harry and the Potters
+287893	1	In Layers	Steve Taylor & The Perfect Foil
+291533	2	To Refren	Foivos, Nino Xypolitas
+294203	6	Encore Une Fois	Catherine Lara
+294375	2	Fazer O Que Ainda Não Foi Feito	Comité Caviar, Pedro Abrunhosa
+297792	5	Rubberneck	Steve Taylor & The Perfect Foil
+299140	2	Tin Foil	The Handsome Family
+302132	4	Foi Deus	Amália Rodrigues
+304351	3	Moonshot	Steve Taylor & The Perfect Foil
+316746	1	Foi no Teu Amor	Foge Foge Bandido
+322695	1	Combien de fois	Irvin Blais
+324593	3	La Crise De Foi - Scorbut Christi	Parabellum
+328123	5	A toutes les fois - Edition Remixée	Beau Dommage, Ghyslain-Luc Lavigne
+333181	3	Tin Foil Hat	Whisper
+346886	2	Ta Mauvaise Foi	La Grande Sophie
+349736	3	D. Quixote foi-se embora	Jorge Palma
+350519	3	Foin	Seiler und Speer
+363618	4	Você Foi Longe Demais	Ramirez
+379353	1	Une autre fois	Dani Daraîche
+380479	3	Anifora	Foivos, Thanos Petrelis

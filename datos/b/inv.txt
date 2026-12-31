@@ -1,488 +1,508 @@
 1446	5	Feel Invincible	Skillet
-1773	2	invisible string	Taylor Swift
-2082	3	INVISIBLE	Duran Duran
-2083	4	Invisible Touch	Genesis
-3550	2	A Mí, ¿Qué Me Quedó?	Los Invasores De Nuevo León
-3803	4	Invincible	Daniel Caesar, Omar Apollo
-4421	3	La Que Me Gusta	Los Amigos Invisibles
-5027	4	Inventor dos Amores	Gusttavo Lima, Jorge & Mateus
-5118	3	Mentiras	Los Amigos Invisibles
-6074	3	Te Invito	Aventura
-8412	2	Invierno del 92	El Cuarteto De Nos
-8970	3	Ya No Te Amo	Los Invasores De Nuevo León
-9171	1	Clave 7	Los Invasores De Nuevo León
-9445	4	I’m invincible	Ado
-10002	3	Total Ya Se Fue	Los Invasores De Nuevo León
-10338	2	Cita con un Invento	El Coyote Y Su Banda Tierra Santa
-10660	4	Invierno	Reik
-11610	3	Corazones Invencibles	Aleks Syntek
-11943	2	Invitation	Ashnikko, Kodie Shane
-13628	2	Moneda Sin Valor	Los Invasores De Nuevo León
-14704	5	Eslabón Por Eslabón	Los Invasores De Nuevo León
-14990	3	Invisible	El Cuarteto De Nos
-15214	2	Mi Caballo Pobre	Los Invasores De Nuevo León
-15344	5	O Nosso Amor A Gente Inventa (Estória Romântica)	Cazuza
-15448	2	Rafael Caro Quintero	Los Invasores De Nuevo León
-15532	3	Se Acabó	Los Invasores De Nuevo León
-17829	4	Alien Invasion	Disney, ZOMBIES – Cast
-18648	4	Invisible	Linkin Park
-18649	2	Invite Me	Brent Faiyaz
-19159	5	Que No Se Apague La Lumbre	Los Invasores De Nuevo León
-19309	3	Sin aliento	Danza Invisible
-20645	2	Inventas	Vanesa Martín
-20646	3	Invisible	Anna Clendening
-20820	3	Lo Callaré	Los Invasores De Nuevo León
-20958	4	Monstro invisível	O Rappa
-22289	4	Cuarteles de Invierno	Vetusta Morla
-22319	2	De Vida O Muerte	Los Invasores De Nuevo León
-22437	1	El Ultimo Cartucho	Los Invasores De Nuevo León
-25665	2	Ni Que Tuvieras Tanta Suerte	Los Invasores De Nuevo León
-25776	3	Para Ti Mi Amor	Los Invasores De Nuevo León
-26202	1	Suzanne	Hope Sandoval & The Warm Inventions
-26584	2	why did you invite me to your wedding	Kevin Atwater
-27920	3	Invincible	Muse
-28369	6	Ni Dada La Quiero	Los Invasores De Nuevo León
-30663	5	Invisible	Zara Larsson
-30902	4	Los Libros de la Buena Memoria	Invisible
-30903	5	Lose Me On the Way	Hope Sandoval & The Warm Inventions
-31083	5	MUSA DO INVERNO	Lagum
-31151	2	No Lloraré	Los Invasores De Nuevo León
-31471	2	Sabor de amor	Danza Invisible
-33047	2	El Amor De Nosotros	Los Invasores De Nuevo León
-33635	2	Invisible Things	Lauv
-33803	3	La Vieja Banca	Los Invasores De Nuevo León
-34040	2	Me Refiero A Tí	Los Invasores De Nuevo León
-34064	3	Mi Flor De Naranjo	Los Invasores De Nuevo León
-35704	1	Bajo Mil Llaves	Los Invasores De Nuevo León
-39581	3	Drop	Hope Sandoval & The Warm Inventions
-39598	3	Durazno Sangrando	Invisible
-40311	2	Invincible	Michael Jackson
-40489	2	La Viviana	Los Herederos De Nuevo León, Los Invasores De Nuevo León
-41999	5	Umaasa Lang Sayo	Six Part Invention
-43971	4	Invece no	Laura Pausini
-43972	2	Invisibles	Elenco de Soy Luna
-44144	3	La Tumba Será El Final	Los Invasores De Nuevo León
-44940	2	Quando Dio ti ha inventata	Emanuele Aloia
-44948	3	Que Poca	Los Invasores De Nuevo León
-45557	4	Te Quiero Para Mi	Los Invasores De Nuevo León
-46671	2	Blue Bird	Hope Sandoval & The Warm Inventions
-47961	4	Invencible	Luis Morales Jr., Miel San Marcos
-47962	2	Invencibles	Els Catarres
-47963	2	Invincible	Ester Dean, mgk
-47964	3	Invisible	5 Seconds of Summer
-48244	2	Let Me Get There	Hope Sandoval & The Warm Inventions, Kurt Vile
-48540	6	Mi Casa Nueva	Los Invasores De Nuevo León
-48840	2	On the Low	Hope Sandoval & The Warm Inventions
-49663	3	Te Sorprendí Llorando	Los Invasores De Nuevo León
-49810	5	The Unicorn Invasion of Dundee	Gloryhammer
-50777	2	Beyond The Invisible	Enigma
-51430	2	El Profugo De Tijuana	Los Invasores De Nuevo León
-52896	1	Ne m'invite pas	Poupie
-53151	5	Para Que Te Explico	Los Invasores De Nuevo León
-55027	5	Around My Smile	Hope Sandoval & The Warm Inventions
-56684	5	Invisible Enemy	August Burns Red
-56685	4	Invitation	Why Don't We
-57549	2	Nós Vamos Invadir Sua Praia	Ultraje a Rigor
-59201	3	Wild Roses	Hope Sandoval & The Warm Inventions
-60346	5	Derrotado Corazón	Los Invasores De Nuevo León
-61456	2	Inventario	Joan Sebastian
-61457	1	Invincible	Eddie Vedder
-61887	3	Los Invisibles	Callejeros
-63031	3	Si La Invitará Esta Noche	Alberto Vazquez
-63119	3	Sol de Invierno	Gepe, Javiera Mena
-65406	1	En Invierno	Las Ligas Menores
-66358	2	Invencible	ChocQuibTown
-66359	6	Inverno dei fiori	Michele Bravi
-69418	3	A este lado de la carretera	Danza Invisible
-69593	5	Amor A La Ligera	Los Invasores De Nuevo León
-69701	5	Aunque Te Extrañe	Los Invasores De Nuevo León
-70012	1	Butterfly Mornings	Hope Sandoval & The Warm Inventions
-70056	1	Can't Do This Anymore	Invent
-71281	5	Hierba, Polvo Y Plomo	Los Invasores De Nuevo León
-71347	1	Hours	inverness, soupandreas
-71660	1	Invento	Erreway
-71661	4	Inverno	Cynthia Luz, Froid
-71662	3	Inverno	Fabrizio De André
-71663	3	Invisible	Jonas Brothers
-71664	6	Invisible Monster	Dream Theater
-71665	3	Invite Me In	Wild Ones
-71897	2	La Fuga De Reynosa	Los Invasores De Nuevo León
-72586	5	Necesito Verte	Los Invasores De Nuevo León
-73024	2	Ponle Ventanas Al Viento	Los Invasores De Nuevo León
-74272	2	Trouble Every Day	The Mothers Of Invention
-77212	4	In Mezzo A Questo Inverno	Tiziano Ferro
-77252	2	Invincible	OK Go
-77253	3	Invisible	Alison Moyet
-78723	4	Que Ves el Cielo	Invisible
-81209	3	Cada Segundo	Guille El Invencible
-81319	1	Charlotte	Hope Sandoval & The Warm Inventions
-81351	2	Cielo	Los Invasores De Nuevo León
-82958	5	Invaders	Iron Maiden
-82959	3	Invincible	Hedley
-82960	2	Invisible	Disciple
-82961	4	Invited	Marcus & Martinus
-83076	2	JOY INVINCIBLE	Switchfoot
-83230	3	La Piedra Invisible	IZAL
-87078	4	Canción de Invierno	Silvio Rodríguez
-87208	3	Clear Day	Hope Sandoval & The Warm Inventions
-87709	3	El Disco Anal	Los Amigos Invisibles
-87915	1	Feeling of Gaze	Hope Sandoval & The Warm Inventions
-88905	8	Invincible	Twelve Foot Ninja
-89237	3	Las Golondrinas de Plaza de Mayo	Invisible
-89684	2	Me Rompieron Tu Retrato	Los Invasores De Nuevo León
-90503	8	Private Investigations	Dire Straits
-91631	2	The Invisible Man	Queen
-91938	5	Tu Tuviste La Culpa	Los Invasores De Nuevo León
-92335	2	Who Invited You	The Donnas
-95004	5	Hungry Freaks, Daddy	The Mothers Of Invention
-95266	2	Immortal, Invisible, God Only Wise	Jaron & Katherine Kamin
-95335	5	Invencible	Matisse
-95661	2	Las Sigues Dando	Los Invasores De Nuevo León
-96908	1	Po-Jama People	Frank Zappa, The Mothers Of Invention
-97019	2	Que La Dejen Ir Al Baile Sola	Los Invasores De Nuevo León
-100386	3	Decias Que No	Los Invasores De Nuevo León
-101952	5	Invertebrado	Ricardo Arjona
-101953	3	Invierno	Alejandro Fernández
-101954	3	Invierno a la Vista	IZARO, Xoel López
-101955	3	Invincible	No Use For A Name
-101956	3	Invisible	Prince Royce
-101957	4	Invisible City	The Wallflowers
-101958	5	Invitation To The Blues	Tom Waits
-103201	2	Ni Me Debes Ni Te Debo	Los Invasores De Nuevo León
-103283	1	Not Invincible	Bullet For My Valentine
-103438	4	Open Invitation	Santana
-103620	9	Playa Azul	Los Amigos Invisibles
-104049	3	Se Está Muriendo Un Corazón	Los Invasores De Nuevo León
-106073	3	Aferrado	Los Invasores De Nuevo León
-106860	2	California Open Invitation	The Damn Quails
-109022	5	Invierno Triste (Azul)	Connie Francis
-109023	4	Invincible	Avantasia, Geoff Tate
-109024	2	Invincible	Borgeous
-109025	4	Invisible	Citizen Soldier
-109026	3	Invisible	Grouper
-109027	6	Invitación al Vals	Paté de Fuá
-110208	5	Never Let You Down	Invadhertz
-110862	3	Que Lastima	Los Invasores De Nuevo León
-112009	2	The Invisible Parade	Tom DeLonge
-112071	1	The Peasant	Hope Sandoval & The Warm Inventions
-114314	5	Con Tu Imagen	Los Invasores De Nuevo León
-116206	2	Invencible	Libido
-116207	2	Invictus	Within Reason
-116208	3	Invisible	La Ley
-116209	6	Invisible	Carajo
-116210	3	Invisible Chains	Lauren Jauregui
-118083	5	Questlords of Inverness, Ride to the Galactic Fortress!	Gloryhammer
-118366	3	San Ber'dino	Frank Zappa, The Mothers Of Invention
-121888	2	Deadlock	InVisions
-122309	1	En Mi Propia Cama	Los Invasores De Nuevo León
-123704	4	Invisible Man	Theory of a Deadman
-123705	2	Invisible Sun	Liam Gallagher
-124297	2	Liquid Lady	Hope Sandoval & The Warm Inventions
-128937	2	Born for This (Inspired by "Invincible")	Divide Music
-129978	1	El hambre invisible	Love of Lesbian
-131013	4	How To Be Invisible	Kate Bush
-131063	2	I Am Invincible	Cassadee Pope
-131463	3	Invested	Lauren Dunn, Loving Caliber
-131464	3	Invisible	Ashlee Simpson
-132434	2	Me Movigone... (I've Invented...)	Mgzavrebi
-134260	5	Sol de Inverno	Paulinho Moska, Tiago Nacarato
-134891	3	The Invite	Pepper
-135961	1	Yolanda	Danza Invisible
-136469	5	Andy	Frank Zappa, The Mothers Of Invention
-136731	4	Bavarian Fruit Bread	Hope Sandoval & The Warm Inventions
-139617	1	Invincible Summer	Dangerkids
-139618	2	Invitat	Dirty Nano, The Motans
-144606	3	Albator le Corsaire de l'Espace	Super Heros Invasion
-144804	4	Ants Invasion	Adam & The Ants
-147908	7	Invencible	1915
-147909	4	Invisible Ink	Mandy Moore
-151423	5	The Invisible Boy	W.A.S.P.
-152012	1	Valarie	Frank Zappa, The Mothers Of Invention
-154213	3	Del Invierno	Zahara
-155995	3	Il mare d'inverno	Enrico Ruggeri
-156090	2	Invejoso	Arnaldo Antunes
-156091	2	Invincible	The Unlikely Candidates
-156092	2	Invisible	Florida Georgia Line
-156093	3	Invisible	Jesse & Joy
-156094	3	Invisible	Muerdo
-156095	2	Invisible Movement	John Frusciante
-159995	4	Tu Verano, Mi Invierno	Kanaku y El Tigre
-160753	5	You're Probably Wondering Why I'm Here	Frank Zappa, The Mothers Of Invention
-161283	2	Aquele inverno	Delfins
-163812	4	I Ain't Got No Heart	The Mothers Of Invention
-164245	3	Inventari	Pau Alabajos
-164246	2	Invented	Jimmy Eat World
-164247	4	Invisible Exit	Broken Bells
-166541	7	Rooftops And Invitations	Dashboard Confessional
-167857	2	There's A Willow	Hope Sandoval & The Warm Inventions
-168702	2	Who Invented the Wheel	Blackberry Smoke
-168898	2	You'll Be Bright (Invocation Part 1)	Cloud Cult
-170988	4	El Gran Circ Dels Invisibles	Obrint Pas, Rude
-171456	5	Fresas En Invierno	Maskatesta
-172335	2	I Invented the Night	Electric Six
-172659	4	Invictus	Frédéric Lo, Peter Doherty
-172660	4	Invincible	Floor Jansen
-172661	2	Invincible	Icon For Hire
-172662	1	Invisible	Switchblade Symphony
-172663	4	Invisible Ink	Aimee Mann
-172664	3	Invitada De Honor	Intocable
-175925	8	Subtle Invitation	Mariah Carey
-177910	4	Algo No Ha Terminado	Mi Amigo Invencible, Ruzzi
-179073	3	Come Again, Sweet Love Doth Now Invite	David Mayoral, John Dowland, Taracea
-180932	3	Hunter of Invisible Game	Bruce Springsteen
-181436	6	Invincible	Carola
-181437	2	Invitation to the Blues	Ray Price
-181438	4	Invito Al Viaggio	Franco Battiato
-189386	1	Going Invisible 2	The Mountain Goats
-190388	6	Invasoras Amazonas	Massacre
-190389	5	Invierno Tibio	Salta La Banca
-190390	3	Invincible	Deuce
-190391	5	Invisible	Aranda
-190392	3	Invisible Girl	The King Khan & BBQ Show
-190393	5	Invisible God	Andrew Peterson
-190394	4	Invisibly Shaken	Rodney Atkins
-190395	3	Invitation To Understanding	MxPx
-191114	4	Llegaste Tarde	Los Amigos Invisibles
-197657	3	El Invisible	Ricardo Arjona
-199206	6	Immortal, Invisible	Laura Story
-199314	3	Invincible Rainbow Arrow -Grand Finale- - ENG ver.	A-set and Her Fantastic Friends
-199315	5	Invisible	Grace Davies
-199747	2	La Verdad	Los Invasores De Nuevo León
-200052	4	Lo que quedaba del invierno	Bely Basarte, Despistaos
-200317	4	Manuscrito en Invierno	Carlos Sadness, David Otero
-202728	3	Te Invito	84
-203282	3	Time Machine Invention	Cloud Cult
-206175	4	Desperate Invasion	Rain on Fridays
-207082	4	Gli invisibili	Ermal Meta
-207541	4	Holy Invaders	U.D.O.
-207825	5	I'm Not Satisfied	The Mothers Of Invention
-208099	2	Invece tu	Dente
-208100	6	Inventaire 66	Michel Delpech
-208101	5	Invincible	Def Leppard
-208102	6	Invisible Enemies	Esseks, Tsimba
-208103	3	Invisible Hands	The Stanfields
-208104	2	Invisible Ink (Hein Hods Hoddle)	Twiddle
-208105	3	Invitation	Kjwan
-208420	2	Kneel to the Cross	Sol Invictus
-209842	3	O Church of Christ, Invincible	Matt Boswell
-213815	5	Aunque Seas De Otro	Los Invasores De Nuevo León
-214918	2	Descanso Sobre Ruinas	Mi Amigo Invencible
-215632	3	Flor De Invernadero	Nino Bravo
-216878	2	Immortal, Invisible, God Only Wise	Walter C. Smith
-216949	4	Invidia	Delain
-216950	1	Invisible	Christina Grimmie
-216951	5	Invisible	Palomo
-216952	2	Invisible	Gabrielle Aplin
-216953	2	Invisible	Jason Chen
-216954	2	Invisible Man	Coopertheband
-216955	5	Invisibles	Kyosko
-220438	5	That Summer, At Home I Had Become the Invisible Boy	The Twilight Sad
-220590	5	The Invisible Man	Lush
-221492	4	West Bay Invitational	Jawbreaker
-222437	4	Another Invented Disease	Manic Street Preachers
-222951	9	Brown Shoes Don't Make It	Frank Zappa, The Mothers Of Invention
-223272	3	Colmillos	Mi Amigo Invencible
-223543	1	De Ramones a Terán	Los Invasores De Nuevo León
-225562	5	Invincible	Jesse McCartney
-225563	5	Invisible	Pet Shop Boys
-225564	2	Invisible	Gian Marco
-225565	1	Involuntary Movement	Fischer-Z
-226584	4	Mateo	Mi Amigo Invencible
-227703	3	Prova a star con me un altro inverno a Pordenone	Tre Allegri Ragazzi Morti
-228092	6	Salamat Musika	Nanette Inventor
-228605	2	Son Of Suzy Creamcheese	Frank Zappa, The Mothers Of Invention
-230972	3	Anche se fuori è inverno	Deborah Iurato
-234192	6	Invade	SEU Worship
-234193	9	Investigate	Delirious?
-234194	2	Invisible Things	Handmade Moments
-234195	2	Invulnerable	Eclipse Rock
-234789	1	Leyendas	Los Invasores De Nuevo León
-234900	3	Liviana De Cascos	Beto Zapata, Los Invasores De Nuevo León
-236076	2	Para Siempre	Buceo Invisible
-240512	3	Confesiones de Invierno	Pedro Aznar
-242699	3	Invisible	Plumb
-242700	2	Invisible	Amanda Fagan
-242701	3	Invisible Thread	Griffin Matthews, Matt Gould
-242702	3	Invitation to Happiness	Rafael Witt
-244207	5	No quiero bailar	Danza Invisible
-244738	2	Praise The Invisible	Third Day
-246538	4	To Be Invisible	Curtis Mayfield
-246766	3	Uncle Bernie's Farm	Frank Zappa, The Mothers Of Invention
-246862	2	Verde invierno	Lucybell
-247420	2	Ya Pa' Que	Los Invasores De Nuevo León
-247986	6	Ancora qui	L'invasione Degli Omini Verdi
-249556	3	Engraved Invitation	Ben Harper
-251074	3	Invalid Corps	2nd South Carolina String Band
-251075	3	Inverted Bronc Fighter Blues	Kody Lamb
-251076	5	Invisible Things	Natalie Imbruglia
-253979	3	Space Invaders	Pornophonique
-254476	4	The Invisible Man	Elvis Costello & The Attractions
-254837	3	Tinta Invisible	GIT
-257196	3	Cordial Invitation	Giant Drag
-257871	1	Espuelas	Danza Invisible
-259209	3	Immortal, Invisible	Fernando Ortega
-259291	3	Invader Zim	Covey
-259292	3	Invasores en Mi Cama	Expulsados
-259293	4	InVerano	Julio y Agosto
-259294	4	Invisible Empire	KT Tunstall
-259295	2	Invocando Tu Nombre	Sudarshana
-262072	3	Sol invisible	Lucybell
-262703	1	The Invisible Girl	Parov Stelar
-263060	1	Todo Inventamos	Julieta Venegas
-263251	5	Un invasor en la capital	Ilegales
-265482	3	Desensitized	Invertigo
-267370	3	Invaded	Tokio Hotel
-267371	3	Invincible	Malukah
-267372	3	Invisible	Reba McEntire
-267373	3	Invisible Love	JJ Heller
-267374	3	Invisible Riverside	Ryan Adams
-270659	3	The Elephant Song	Eric Herman and the Invisible Band
-270715	1	The Inventor's Daughter	The Cog is Dead
-273748	4	Effetto memoria - Inverno	Elio e le Storie Tese
-273972	3	Failed Invasion	Direct Hit!
-275172	3	Invencible	Marco Barrientos
-275173	1	Investment 7	Bilderbuch
-275174	2	Invisible	Stars Go Dim
-275175	3	Invisible	Josh Gracin
-275176	3	Inviting All Of You	JayDon
-275639	2	Les choses invisibles	Alfa Rococo
-276476	3	No Hay Monstruos Invencibles	Gustavo Cordera
-278270	5	Thanks but the Answer's No	The St Pierre Snake Invasion
-279178	1	We Are Invincible	The Last Resort
-280189	3	Balada Del Hombre Invisible	La Mano Ajena
-282448	3	I Don't Get Invited To Parties Anymore	Alex Lahey
-282823	3	Invincible	Donots
-282824	3	Invincible	Christian Bautista
-282825	3	Invincible	Jay Page
-282826	3	Invisible	A.B. Quintanilla's All Starz, DJ Kane, Luis Enrique
-282827	3	Invisible	Poisonblack
-282828	3	Invitation Only	Stryper
-282829	2	Invitation To The Blues	Roger Miller
-284178	2	North Star, Inverted	Circle Takes the Square
-285319	7	Since God Invented Girls	Elton John
-288778	2	Dodging Invisible Rays	Guided By Voices
-290318	4	Il mare d'inverno	Loredana Bertè
-290406	2	Inverno	Riccardo Cocciante
-290407	1	Invincible	Joe Moore
-290408	2	Invisible	Juana La Loca
-290409	3	Invisible	Michael Penn
-290410	4	Invitation	Earth & Fire
-290411	3	Invitations: I'm dreaming of home	Calum Anthony Beaton/David Bruce/Griogair Lawrie/Ivan McDonald/London Symphony Orchestra/Philippe Rombi, London Symphony Orchestra, Philippe Rombi
-290749	3	La Invasion	Sergio Arau
-291909	4	Onder invloed	Roosbeef
-293559	6	The Invasion from Within	Tsunami Bomb
-293560	4	The Invocation	Matt Maher
-295261	3	(Baby, Baby) Can I Invade Your Country	Sparks
-295694	7	Canzone per l'Inverno	Pooh
-297698	3	In Days to Come	Sol Invictus
-297766	4	Invention	Pedro The Lion
-297767	4	Invisible Power	Warmen
-300572	1	Te Invito A Cantar	Jesús Adrián Romero, Pecos Romero
-303120	2	Credimi	L'invasione Degli Omini Verdi
-303573	2	En Eso No Quedamos Corazon	Los Invasores De Nuevo León
-303808	5	Flores de Invierno	La Barranca
-304862	4	Invasion Hit Parade	Elvis Costello
-304863	5	Invencibles	Erik Rubin
-304864	6	Invincible Rainbow Arrow - Instrumental	Keisuke Ito
-304865	2	Invisible	Trey Anastasio
-304866	2	Invisible	Jillian Shea, Ky Baldwin
-304867	2	Invitación A La Pesadilla - Obligada	Barricada
-306566	3	Preaching to the Choir Invisible, Pt. 1 (What Do You Think Happens When We Die?)	Quiet Company
-307732	2	The Invitation	Josh White
-308162	2	Two Invitations	Little Kid
-310219	3	El invierno es mujer	Mikel Erentxun
-311381	4	Invierno	Amparo Sánchez, Bongo Botrako
-311382	2	Invincible	Disco Inc., fredo disco
-311383	6	Invisible Girl	Brie Larson
-311647	3	L'Inviato su Marte	Cecco e Cipo
-311912	3	Live Forever / I Am Invincible	Cimorelli
-314824	3	Who Invented The Wheel	Trisha Yearwood
-317565	4	Invitation to the Funeral	Two Gallants
-317566	1	Involuntary Movement	John Watts
-318652	3	Nos has invitado a tu mesa	Marco López
-319163	3	Re-Invent Myself?	The Holloways
-320107	3	The Return of Captain Invincible: Name Your Poison	Christopher Lee
-320502	2	Viola D'Inverno	Roberto Vecchioni
-321828	5	Cariño	Los Invasores De Nuevo León
-323914	4	Invierno	Los Tres Caballeros
-323915	3	Invisible (Acoustic)	Stephanie Mabey
-324587	4	Love Invades	Robbie Seay Band
-325789	5	Roble inverso	Egon Soda
-326595	4	Tes Invectives	Ariane Moffatt
-326737	2	The Invitation	Logh
-327574	3	Who Invented The Wheel	Anthony Smith
-327712	4	Written Invitation	The Whigs
-329396	1	Domingo	Buceo Invisible
-329612	4	El hombre invisible	091
-331012	2	Invisible	Chester See
-331013	8	Invisible Boy	Tori Amos
-331404	2	Laberinto de fortuna	Danza Invisible
-332219	1	Nada Peor Que la Sed	Mi Amigo Invencible
-332578	2	Only for the Love of Thee (Invocation)	Tyler Lyle
-332833	4	Por Invadir Tu Cuerpo	Los Nocheros
-334170	4	The Girl Who Invented Love	Cassidy Civet
-334303	3	The Promise	INVSN
-334969	3	We Are the Dead Men	Sol Invictus
-335500	4	(A Belated) Invite to Eternity	Stornoway
-338772	2	Invasion Night	The Rentals
-338773	2	Invent	Peter Searcy
-338774	2	Invisible Song	White Lighters
-338775	5	Invisible Tears (Rerecorded)	Ned Miller
-338776	2	Invitation To The Blues	Chris Hillman, Herb Pedersen
-338777	4	Invitation To The Ping-Pong Ball	The Wombles
-340697	4	Preaching to the Choir Invisible, Pt. 2	Quiet Company
-342021	5	The Invisibles	The London Suede
-342736	3	Waste	Thanks for the Invite
-343875	3	Bahía do Point Olive	Mi Amigo Invencible
-344075	3	Blackbeard, Bluebeard and Redbeard	Eric Herman and the Invisible Band
-346611	4	Il Palazzo d'Inverno	Banda Bassotti
-346707	4	Invincible	Shed Seven
-346708	9	Invitation	Rosemary Clooney
-351985	3	Beso Invertido	Alejandro Filio
-353260	2	Expuesto	Invierno
-354562	2	Inventamos El Amor	Emilio Navaira
-354563	5	Inventi	Renato Zero
-354564	3	Inverigo	Thea Gilmore
-354565	2	Invierno	Arturo Meza
-354566	2	Invincible Fortress	K.S. Rhoads
-354567	3	Invisible Boy	John Smith
-354568	3	Invisible (To Me)	Bobby Birdman
-354897	2	L'inverno e le nuvole	Delta V
-355737	3	My Invisible Gun	John Gorka
-356476	5	Puente Invisible	Sandra Mihanovich
-357788	2	The Invaders	Ray Davies
-358314	5	Une vie invisible	Romain Humeau
-358451	4	Voy a Acabar Con el Invierno	Airbag
-358936	2	Yo Si La Supe Amar	Los Invasores De Nuevo León
-360956	4	El fin del verano	Danza Invisible
-361527	4	Gli invisibili	Park Avenue
-362443	3	Immortal, Invisible	Chris McClarney
-362530	2	Invierno	Los Violadores
-362531	2	Invierno En El Desierto	Annette Moreno
-362532	3	Invierno En Marte	Los Marty
-362533	5	Invincible	The Icarus Account
-362534	3	Invincible	Cowboy Mouth
-362535	3	Invisible Strings	Ian Hunter
-362536	3	Invisible to Automatic Doors	Sivilian
-362537	3	Invitation	Merpire
-362897	3	La nostra storia	L'invasione Degli Omini Verdi
-365823	5	The Invitation	Trevor Morgan
-365937	4	The Return of Captain Invincible: Evil Midnight	Alan Arkin, Christopher Lee
-366395	5	Un nuovo giorno	L'invasione Degli Omini Verdi
-367151	2	142	Invisibles
-367611	2	Apostando	Invencibles
-369448	4	Fine	L'invasione Degli Omini Verdi
-369956	4	Hasta el cielo	Invencibles
-370758	2	Invierno	Diego Vasallo
-370759	4	Invisible	Elias Dummer
-370760	1	Invisible Hands	Hank Snow
-370761	3	Invitation	Among Thorns
-370762	5	Invite les animaux dans ta maison	P'tit Belliveau
-371145	4	La linea del tempo	L'invasione Degli Omini Verdi
-371830	3	Mi Derrota Invicta	Superlasciva
-372797	2	Praise The Invisible	Daniel Bashta
-372803	3	Pre-invasion Jitters	David Dondero
-372835	3	Probably Babylon	Invisibles
-373207	6	Sana'y Ako Na Lang	Six Part Invention
-373593	2	Sol en invierno	Hilario Camacho
-374184	2	The Fool	Sol Invictus
+1795	2	invisible string	Taylor Swift
+2138	3	INVISIBLE	Duran Duran
+2139	4	Invisible Touch	Genesis
+3507	1	Invisible	Taylor Swift
+3910	2	A Mí, ¿Qué Me Quedó?	Los Invasores De Nuevo León
+4163	4	Invincible	Daniel Caesar, Omar Apollo
+4781	3	La Que Me Gusta	Los Amigos Invisibles
+5387	4	Inventor dos Amores	Gusttavo Lima, Jorge & Mateus
+5478	3	Mentiras	Los Amigos Invisibles
+6542	3	Te Invito	Aventura
+8976	2	Invierno del 92	El Cuarteto De Nos
+9542	3	Ya No Te Amo	Los Invasores De Nuevo León
+9768	1	Clave 7	Los Invasores De Nuevo León
+10081	4	I’m invincible	Ado
+10714	3	Total Ya Se Fue	Los Invasores De Nuevo León
+11069	2	Cita con un Invento	El Coyote Y Su Banda Tierra Santa
+11403	4	Invierno	Reik
+12376	3	Corazones Invencibles	Aleks Syntek
+12709	2	Invitation	Ashnikko, Kodie Shane
+14426	2	Moneda Sin Valor	Los Invasores De Nuevo León
+15565	5	Eslabón Por Eslabón	Los Invasores De Nuevo León
+15868	3	Invisible	El Cuarteto De Nos
+16115	2	Mi Caballo Pobre	Los Invasores De Nuevo León
+16262	5	O Nosso Amor A Gente Inventa (Estória Romântica)	Cazuza
+16376	2	Rafael Caro Quintero	Los Invasores De Nuevo León
+16466	3	Se Acabó	Los Invasores De Nuevo León
+17757	2	Inventame	Mon Laferte
+18937	4	Alien Invasion	Disney, ZOMBIES – Cast
+19805	4	Invisible	Linkin Park
+19806	2	Invite Me	Brent Faiyaz
+20353	5	Que No Se Apague La Lumbre	Los Invasores De Nuevo León
+20515	3	Sin aliento	Danza Invisible
+21005	6	Al Olvido Invito Yo	Alejandro Sanz
+21944	2	Inventas	Vanesa Martín
+21945	3	Invisible	Anna Clendening
+22129	3	Lo Callaré	Los Invasores De Nuevo León
+22279	4	Monstro invisível	O Rappa
+23723	4	Cuarteles de Invierno	Vetusta Morla
+23756	2	De Vida O Muerte	Los Invasores De Nuevo León
+23885	1	El Ultimo Cartucho	Los Invasores De Nuevo León
+27350	2	Ni Que Tuvieras Tanta Suerte	Los Invasores De Nuevo León
+27466	3	Para Ti Mi Amor	Los Invasores De Nuevo León
+27924	1	Suzanne	Hope Sandoval & The Warm Inventions
+28333	2	why did you invite me to your wedding	Kevin Atwater
+29710	3	Invincible	Muse
+30179	6	Ni Dada La Quiero	Los Invasores De Nuevo León
+32666	5	Invisible	Zara Larsson
+32915	4	Los Libros de la Buena Memoria	Invisible
+32916	5	Lose Me On the Way	Hope Sandoval & The Warm Inventions
+33118	5	MUSA DO INVERNO	Lagum
+33188	2	No Lloraré	Los Invasores De Nuevo León
+33554	2	Sabor de amor	Danza Invisible
+35208	2	El Amor De Nosotros	Los Invasores De Nuevo León
+35796	2	Invisible Things	Lauv
+35965	3	La Vieja Banca	Los Invasores De Nuevo León
+36202	2	Me Refiero A Tí	Los Invasores De Nuevo León
+36226	3	Mi Flor De Naranjo	Los Invasores De Nuevo León
+37880	1	Bajo Mil Llaves	Los Invasores De Nuevo León
+41961	3	Drop	Hope Sandoval & The Warm Inventions
+41978	3	Durazno Sangrando	Invisible
+42735	2	Invincible	Michael Jackson
+42926	2	La Viviana	Los Herederos De Nuevo León, Los Invasores De Nuevo León
+44543	5	Umaasa Lang Sayo	Six Part Invention
+46745	4	Invece no	Laura Pausini
+46746	2	Invisibles	Elenco de Soy Luna
+46947	3	La Tumba Será El Final	Los Invasores De Nuevo León
+47873	2	Quando Dio ti ha inventata	Emanuele Aloia
+47885	3	Que Poca	Los Invasores De Nuevo León
+48552	4	Te Quiero Para Mi	Los Invasores De Nuevo León
+49737	2	Blue Bird	Hope Sandoval & The Warm Inventions
+51067	4	Invencible	Luis Morales Jr., Miel San Marcos
+51068	2	Invencibles	Els Catarres
+51069	2	Invincible	Ester Dean, mgk
+51070	3	Invisible	5 Seconds of Summer
+51355	2	Let Me Get There	Hope Sandoval & The Warm Inventions, Kurt Vile
+51662	6	Mi Casa Nueva	Los Invasores De Nuevo León
+51983	2	On the Low	Hope Sandoval & The Warm Inventions
+52837	3	Te Sorprendí Llorando	Los Invasores De Nuevo León
+52987	5	The Unicorn Invasion of Dundee	Gloryhammer
+53974	2	Beyond The Invisible	Enigma
+54638	2	El Profugo De Tijuana	Los Invasores De Nuevo León
+56122	1	Ne m'invite pas	Poupie
+56383	5	Para Que Te Explico	Los Invasores De Nuevo León
+58302	5	Around My Smile	Hope Sandoval & The Warm Inventions
+60068	5	Invisible Enemy	August Burns Red
+60069	4	Invitation	Why Don't We
+61008	2	Nós Vamos Invadir Sua Praia	Ultraje a Rigor
+62762	3	Wild Roses	Hope Sandoval & The Warm Inventions
+63949	5	Derrotado Corazón	Los Invasores De Nuevo León
+65103	2	Inventario	Joan Sebastian
+65104	1	Invincible	Eddie Vedder
+65550	3	Los Invisibles	Callejeros
+66374	6	Private investigation	Dire Straits
+66740	3	Si La Invitará Esta Noche	Alberto Vazquez
+66830	3	Sol de Invierno	Gepe, Javiera Mena
+69461	1	En Invierno	Las Ligas Menores
+70528	2	Invencible	ChocQuibTown
+70529	6	Inverno dei fiori	Michele Bravi
+73993	2	Yo te Invito a Caminar Conmigo	Silvio Rodríguez
+74155	3	A este lado de la carretera	Danza Invisible
+74372	5	Amor A La Ligera	Los Invasores De Nuevo León
+74509	5	Aunque Te Extrañe	Los Invasores De Nuevo León
+74849	1	Butterfly Mornings	Hope Sandoval & The Warm Inventions
+74895	1	Can't Do This Anymore	Invent
+75118	1	Confesiones de Invierno	Charly García
+75119	3	Confesiones de invirno	Charly García
+76263	5	Hierba, Polvo Y Plomo	Los Invasores De Nuevo León
+76337	1	Hours	inverness, soupandreas
+76666	1	Invento	Erreway
+76667	4	Inverno	Cynthia Luz, Froid
+76668	3	Inverno	Fabrizio De André
+76669	3	Invisible	Jonas Brothers
+76670	6	Invisible Monster	Dream Theater
+76671	3	Invite Me In	Wild Ones
+76920	2	La Fuga De Reynosa	Los Invasores De Nuevo León
+77709	5	Necesito Verte	Los Invasores De Nuevo León
+78214	2	Ponle Ventanas Al Viento	Los Invasores De Nuevo León
+79590	2	Trouble Every Day	The Mothers Of Invention
+81458	3	Cuarteles de Invierno	Andrés Calamaro
+83114	4	In Mezzo A Questo Inverno	Tiziano Ferro
+83163	2	Invincible	OK Go
+83164	3	Invisible	Alison Moyet
+85029	4	Que Ves el Cielo	Invisible
+87769	3	Cada Segundo	Guille El Invencible
+87884	1	Charlotte	Hope Sandoval & The Warm Inventions
+87918	2	Cielo	Los Invasores De Nuevo León
+89572	5	Invaders	Iron Maiden
+89573	3	Invincible	Hedley
+89574	2	Invisible	Disciple
+89575	6	Invisible	U2
+89576	4	Invited	Marcus & Martinus
+89692	2	JOY INVINCIBLE	Switchfoot
+89849	3	La Piedra Invisible	IZAL
+93842	4	Canción de Invierno	Silvio Rodríguez
+93981	3	Clear Day	Hope Sandoval & The Warm Inventions
+94560	3	El Disco Anal	Los Amigos Invisibles
+94826	1	Feeling of Gaze	Hope Sandoval & The Warm Inventions
+95856	8	Invincible	Twelve Foot Ninja
+96232	3	Las Golondrinas de Plaza de Mayo	Invisible
+96720	2	Me Rompieron Tu Retrato	Los Invasores De Nuevo León
+97621	8	Private Investigations	Dire Straits
+98313	4	Sol de invierno	Revólver
+98849	2	The Invisible Man	Queen
+99187	5	Tu Tuviste La Culpa	Los Invasores De Nuevo León
+99611	2	Who Invited You	The Donnas
+102351	5	Hungry Freaks, Daddy	The Mothers Of Invention
+102616	2	Immortal, Invisible, God Only Wise	Jaron & Katherine Kamin
+102686	5	Invencible	Matisse
+103017	2	Las Sigues Dando	Los Invasores De Nuevo León
+104281	1	Po-Jama People	Frank Zappa, The Mothers Of Invention
+104392	2	Que La Dejen Ir Al Baile Sola	Los Invasores De Nuevo León
+107483	6	Cada Quien con su Invierno	Ricardo Arjona
+107807	3	Confesiones de Invierno	Sui Generis
+108004	3	Decias Que No	Los Invasores De Nuevo León
+109748	4	Inventario	Ricardo Arjona
+109749	5	Invertebrado	Ricardo Arjona
+109750	3	Invierno	Alejandro Fernández
+109751	3	Invierno a la Vista	IZARO, Xoel López
+109752	3	Invierno de Cristal	Ricardo Arjona
+109753	3	Invincible	No Use For A Name
+109754	3	Invisible	Prince Royce
+109755	4	Invisible City	The Wallflowers
+109756	5	Invitation To The Blues	Tom Waits
+111186	2	Ni Me Debes Ni Te Debo	Los Invasores De Nuevo León
+111288	1	Not Invincible	Bullet For My Valentine
+111472	4	Open Invitation	Santana
+111689	9	Playa Azul	Los Amigos Invisibles
+112171	3	Se Está Muriendo Un Corazón	Los Invasores De Nuevo León
+114405	3	Aferrado	Los Invasores De Nuevo León
+115211	2	California Open Invitation	The Damn Quails
+117426	5	Invierno Triste (Azul)	Connie Francis
+117427	4	Invincible	Avantasia, Geoff Tate
+117428	2	Invincible	Borgeous
+117429	4	Invisible	Citizen Soldier
+117430	3	Invisible	Grouper
+117431	6	Invitación al Vals	Paté de Fuá
+118634	5	Never Let You Down	Invadhertz
+119298	3	Que Lastima	Los Invasores De Nuevo León
+120465	2	The Invisible Parade	Tom DeLonge
+120528	1	The Peasant	Hope Sandoval & The Warm Inventions
+122837	5	Con Tu Imagen	Los Invasores De Nuevo León
+124810	2	Invencible	Libido
+124811	2	Invictus	Within Reason
+124812	3	Invisible	La Ley
+124813	6	Invisible	Carajo
+124814	3	Invisible Chains	Lauren Jauregui
+125723	3	Me inventaré	Funambulista, Dani Martín
+126775	5	Questlords of Inverness, Ride to the Galactic Fortress!	Gloryhammer
+127071	3	San Ber'dino	Frank Zappa, The Mothers Of Invention
+130827	2	Deadlock	InVisions
+131285	1	En Mi Propia Cama	Los Invasores De Nuevo León
+132782	4	Invisible Man	Theory of a Deadman
+132783	2	Invisible Sun	Liam Gallagher
+133419	2	Liquid Lady	Hope Sandoval & The Warm Inventions
+138404	2	Born for This (Inspired by "Invincible")	Divide Music
+139506	1	El hambre invisible	Love of Lesbian
+140599	4	How To Be Invisible	Kate Bush
+140651	2	I Am Invincible	Cassadee Pope
+141072	2	Inventa un Mañana	La Renga
+141073	3	Invested	Lauren Dunn, Loving Caliber
+141074	3	Invisible	Ashlee Simpson
+142094	2	Me Movigone... (I've Invented...)	Mgzavrebi
+144014	5	Sol de Inverno	Paulinho Moska, Tiago Nacarato
+144667	3	The Invite	Pepper
+145786	1	Yolanda	Danza Invisible
+146306	5	Andy	Frank Zappa, The Mothers Of Invention
+146571	4	Bavarian Fruit Bread	Hope Sandoval & The Warm Inventions
+149478	1	Invincible Summer	Dangerkids
+149479	2	Invitat	Dirty Nano, The Motans
+154523	3	Albator le Corsaire de l'Espace	Super Heros Invasion
+154738	4	Ants Invasion	Adam & The Ants
+158123	7	Invencible	1915
+158124	4	Invisible Ink	Mandy Moore
+161889	5	The Invisible Boy	W.A.S.P.
+162519	1	Valarie	Frank Zappa, The Mothers Of Invention
+164897	3	Del Invierno	Zahara
+166732	3	Il mare d'inverno	Enrico Ruggeri
+166828	2	Invejoso	Arnaldo Antunes
+166829	2	Invincible	The Unlikely Candidates
+166830	2	Invisible	Florida Georgia Line
+166831	3	Invisible	Jesse & Joy
+166832	3	Invisible	Muerdo
+166833	2	Invisible Movement	John Frusciante
+170908	4	Tu Verano, Mi Invierno	Kanaku y El Tigre
+171685	5	You're Probably Wondering Why I'm Here	Frank Zappa, The Mothers Of Invention
+172234	2	Aquele inverno	Delfins
+174800	4	I Ain't Got No Heart	The Mothers Of Invention
+175252	3	Inventari	Pau Alabajos
+175253	2	Invented	Jimmy Eat World
+175254	4	Invisible Exit	Broken Bells
+177580	7	Rooftops And Invitations	Dashboard Confessional
+178913	2	There's A Willow	Hope Sandoval & The Warm Inventions
+179766	2	Who Invented the Wheel	Blackberry Smoke
+179972	2	You'll Be Bright (Invocation Part 1)	Cloud Cult
+182119	4	El Gran Circ Dels Invisibles	Obrint Pas, Rude
+182605	5	Fresas En Invierno	Maskatesta
+183493	2	I Invented the Night	Electric Six
+183818	4	Invasiones	Conchita
+183819	4	Invictus	Frédéric Lo, Peter Doherty
+183820	4	Invincible	Floor Jansen
+183821	2	Invincible	Icon For Hire
+183822	1	Invisible	Switchblade Symphony
+183823	4	Invisible Ink	Aimee Mann
+183824	3	Invitada De Honor	Intocable
+187156	8	Subtle Invitation	Mariah Carey
+188125	2	Un Dia de Invierno	Attaque 77
+189173	4	Algo No Ha Terminado	Mi Amigo Invencible, Ruzzi
+190381	3	Come Again, Sweet Love Doth Now Invite	David Mayoral, John Dowland, Taracea
+192313	3	Hunter of Invisible Game	Bruce Springsteen
+192830	6	Invincible	Carola
+192831	2	Invitation to the Blues	Ray Price
+192832	4	Invito Al Viaggio	Franco Battiato
+201085	1	Going Invisible 2	The Mountain Goats
+202094	6	Invasoras Amazonas	Massacre
+202095	5	Invierno Tibio	Salta La Banca
+202096	3	Invincible	Deuce
+202097	5	Invisible	Aranda
+202098	3	Invisible Girl	The King Khan & BBQ Show
+202099	5	Invisible God	Andrew Peterson
+202100	4	Invisibly Shaken	Rodney Atkins
+202101	3	Invitation To Understanding	MxPx
+202863	4	Llegaste Tarde	Los Amigos Invisibles
+209523	3	El Invisible	Ricardo Arjona
+211079	6	Immortal, Invisible	Laura Story
+211187	3	Invincible Rainbow Arrow -Grand Finale- - ENG ver.	A-set and Her Fantastic Friends
+211188	5	Invisible	Grace Davies
+211625	2	La Verdad	Los Invasores De Nuevo León
+211933	4	Lo que quedaba del invierno	Bely Basarte, Despistaos
+212199	4	Manuscrito en Invierno	Carlos Sadness, David Otero
+214627	3	Te Invito	84
+215181	3	Time Machine Invention	Cloud Cult
+218127	4	Desperate Invasion	Rain on Fridays
+219066	4	Gli invisibili	Ermal Meta
+219534	4	Holy Invaders	U.D.O.
+219823	5	I'm Not Satisfied	The Mothers Of Invention
+220098	2	Invece tu	Dente
+220099	6	Inventaire 66	Michel Delpech
+220100	5	Invincible	Def Leppard
+220101	6	Invisible Enemies	Esseks, Tsimba
+220102	3	Invisible Hands	The Stanfields
+220103	2	Invisible Ink (Hein Hods Hoddle)	Twiddle
+220104	3	Invitation	Kjwan
+220421	2	Kneel to the Cross	Sol Invictus
+221885	3	O Church of Christ, Invincible	Matt Boswell
+225940	5	Aunque Seas De Otro	Los Invasores De Nuevo León
+227053	2	Descanso Sobre Ruinas	Mi Amigo Invencible
+227769	3	Flor De Invernadero	Nino Bravo
+229016	2	Immortal, Invisible, God Only Wise	Walter C. Smith
+229087	4	Invidia	Delain
+229088	1	Invisible	Christina Grimmie
+229089	5	Invisible	Palomo
+229090	2	Invisible	Gabrielle Aplin
+229091	2	Invisible	Jason Chen
+229092	2	Invisible Man	Coopertheband
+229093	5	Invisibles	Kyosko
+232593	5	That Summer, At Home I Had Become the Invisible Boy	The Twilight Sad
+232745	5	The Invisible Man	Lush
+233652	4	West Bay Invitational	Jawbreaker
+234605	4	Another Invented Disease	Manic Street Preachers
+235120	9	Brown Shoes Don't Make It	Frank Zappa, The Mothers Of Invention
+235451	3	Colmillos	Mi Amigo Invencible
+235729	1	De Ramones a Terán	Los Invasores De Nuevo León
+237766	5	Invincible	Jesse McCartney
+237767	5	Invisible	Pet Shop Boys
+237768	2	Invisible	Gian Marco
+237769	1	Involuntary Movement	Fischer-Z
+238794	4	Mateo	Mi Amigo Invencible
+239917	3	Prova a star con me un altro inverno a Pordenone	Tre Allegri Ragazzi Morti
+240308	6	Salamat Musika	Nanette Inventor
+240826	2	Son Of Suzy Creamcheese	Frank Zappa, The Mothers Of Invention
+243232	3	Anche se fuori è inverno	Deborah Iurato
+246582	6	Invade	SEU Worship
+246583	9	Investigate	Delirious?
+246584	2	Invisible Things	Handmade Moments
+246585	2	Invulnerable	Eclipse Rock
+247216	1	Leyendas	Los Invasores De Nuevo León
+247328	3	Liviana De Cascos	Beto Zapata, Los Invasores De Nuevo León
+248572	2	Para Siempre	Buceo Invisible
+252836	3	Canción de invierno	M Clan
+253109	3	Confesiones de Invierno	Pedro Aznar
+255308	3	Invisible	Plumb
+255309	2	Invisible	Amanda Fagan
+255310	3	Invisible Thread	Griffin Matthews, Matt Gould
+255311	3	Invitation to Happiness	Rafael Witt
+256825	5	No quiero bailar	Danza Invisible
+257359	2	Praise The Invisible	Third Day
+259159	4	To Be Invisible	Curtis Mayfield
+259387	3	Uncle Bernie's Farm	Frank Zappa, The Mothers Of Invention
+259483	2	Verde invierno	Lucybell
+260041	2	Ya Pa' Que	Los Invasores De Nuevo León
+260613	6	Ancora qui	L'invasione Degli Omini Verdi
+262225	3	Engraved Invitation	Ben Harper
+262640	2	Gallegos involuntario	Zambayonny
+263761	3	Invalid Corps	2nd South Carolina String Band
+263762	3	Inverted Bronc Fighter Blues	Kody Lamb
+263763	5	Invisible Things	Natalie Imbruglia
+266734	3	Space Invaders	Pornophonique
+267236	4	The Invisible Man	Elvis Costello & The Attractions
+267597	3	Tinta Invisible	GIT
+269973	3	Cordial Invitation	Giant Drag
+270648	1	Espuelas	Danza Invisible
+271986	3	Immortal, Invisible	Fernando Ortega
+272069	3	Invader Zim	Covey
+272070	3	Invasores en Mi Cama	Expulsados
+272071	4	InVerano	Julio y Agosto
+272072	4	Invisible Empire	KT Tunstall
+272073	2	Invocando Tu Nombre	Sudarshana
+274852	3	Sol invisible	Lucybell
+275483	1	The Invisible Girl	Parov Stelar
+275841	1	Todo Inventamos	Julieta Venegas
+276032	5	Un invasor en la capital	Ilegales
+278264	3	Desensitized	Invertigo
+280152	3	Invaded	Tokio Hotel
+280153	3	Invincible	Malukah
+280154	3	Invisible	Reba McEntire
+280155	3	Invisible Love	JJ Heller
+280156	3	Invisible Riverside	Ryan Adams
+283441	3	The Elephant Song	Eric Herman and the Invisible Band
+283497	1	The Inventor's Daughter	The Cog is Dead
+286530	4	Effetto memoria - Inverno	Elio e le Storie Tese
+286754	3	Failed Invasion	Direct Hit!
+287954	3	Invencible	Marco Barrientos
+287955	1	Investment 7	Bilderbuch
+287956	2	Invisible	Stars Go Dim
+287957	3	Invisible	Josh Gracin
+287958	3	Inviting All Of You	JayDon
+288421	2	Les choses invisibles	Alfa Rococo
+289258	3	No Hay Monstruos Invencibles	Gustavo Cordera
+291052	5	Thanks but the Answer's No	The St Pierre Snake Invasion
+291960	1	We Are Invincible	The Last Resort
+292971	3	Balada Del Hombre Invisible	La Mano Ajena
+295230	3	I Don't Get Invited To Parties Anymore	Alex Lahey
+295605	3	Invincible	Donots
+295606	3	Invincible	Christian Bautista
+295607	3	Invincible	Jay Page
+295608	3	Invisible	A.B. Quintanilla's All Starz, DJ Kane, Luis Enrique
+295609	3	Invisible	Poisonblack
+295610	3	Invitation Only	Stryper
+295611	2	Invitation To The Blues	Roger Miller
+296960	2	North Star, Inverted	Circle Takes the Square
+298101	7	Since God Invented Girls	Elton John
+301593	2	Dodging Invisible Rays	Guided By Voices
+303159	4	Il mare d'inverno	Loredana Bertè
+303249	2	Inverno	Riccardo Cocciante
+303250	1	Invincible	Joe Moore
+303251	2	Invisible	Juana La Loca
+303252	3	Invisible	Michael Penn
+303253	4	Invitation	Earth & Fire
+303254	3	Invitations: I'm dreaming of home	Calum Anthony Beaton/David Bruce/Griogair Lawrie/Ivan McDonald/London Symphony Orchestra/Philippe Rombi, London Symphony Orchestra, Philippe Rombi
+303600	3	La Invasion	Sergio Arau
+304798	4	Onder invloed	Roosbeef
+306478	6	The Invasion from Within	Tsunami Bomb
+306479	4	The Invocation	Matt Maher
+308192	3	(Baby, Baby) Can I Invade Your Country	Sparks
+308625	7	Canzone per l'Inverno	Pooh
+310629	3	In Days to Come	Sol Invictus
+310697	4	Invention	Pedro The Lion
+310698	4	Invisible Power	Warmen
+313503	1	Te Invito A Cantar	Jesús Adrián Romero, Pecos Romero
+316051	2	Credimi	L'invasione Degli Omini Verdi
+316504	2	En Eso No Quedamos Corazon	Los Invasores De Nuevo León
+316739	5	Flores de Invierno	La Barranca
+317793	4	Invasion Hit Parade	Elvis Costello
+317794	5	Invencibles	Erik Rubin
+317795	6	Invincible Rainbow Arrow - Instrumental	Keisuke Ito
+317796	2	Invisible	Trey Anastasio
+317797	2	Invisible	Jillian Shea, Ky Baldwin
+317798	2	Invitación A La Pesadilla - Obligada	Barricada
+319497	3	Preaching to the Choir Invisible, Pt. 1 (What Do You Think Happens When We Die?)	Quiet Company
+320663	2	The Invitation	Josh White
+321093	2	Two Invitations	Little Kid
+323150	3	El invierno es mujer	Mikel Erentxun
+324312	4	Invierno	Amparo Sánchez, Bongo Botrako
+324313	2	Invincible	Disco Inc., fredo disco
+324314	6	Invisible Girl	Brie Larson
+324578	3	L'Inviato su Marte	Cecco e Cipo
+324843	3	Live Forever / I Am Invincible	Cimorelli
+327755	3	Who Invented The Wheel	Trisha Yearwood
+330496	4	Invitation to the Funeral	Two Gallants
+330497	1	Involuntary Movement	John Watts
+331583	3	Nos has invitado a tu mesa	Marco López
+332094	3	Re-Invent Myself?	The Holloways
+333038	3	The Return of Captain Invincible: Name Your Poison	Christopher Lee
+333433	2	Viola D'Inverno	Roberto Vecchioni
+334759	5	Cariño	Los Invasores De Nuevo León
+336845	4	Invierno	Los Tres Caballeros
+336846	3	Invisible (Acoustic)	Stephanie Mabey
+337518	4	Love Invades	Robbie Seay Band
+338720	5	Roble inverso	Egon Soda
+339526	4	Tes Invectives	Ariane Moffatt
+339668	2	The Invitation	Logh
+340505	3	Who Invented The Wheel	Anthony Smith
+340643	4	Written Invitation	The Whigs
+342327	1	Domingo	Buceo Invisible
+342543	4	El hombre invisible	091
+343943	2	Invisible	Chester See
+343944	8	Invisible Boy	Tori Amos
+344335	2	Laberinto de fortuna	Danza Invisible
+345150	1	Nada Peor Que la Sed	Mi Amigo Invencible
+345509	2	Only for the Love of Thee (Invocation)	Tyler Lyle
+345764	4	Por Invadir Tu Cuerpo	Los Nocheros
+347101	4	The Girl Who Invented Love	Cassidy Civet
+347234	3	The Promise	INVSN
+347900	3	We Are the Dead Men	Sol Invictus
+348431	4	(A Belated) Invite to Eternity	Stornoway
+351703	2	Invasion Night	The Rentals
+351704	2	Invent	Peter Searcy
+351705	2	Invisible Song	White Lighters
+351706	5	Invisible Tears (Rerecorded)	Ned Miller
+351707	2	Invitation To The Blues	Chris Hillman, Herb Pedersen
+351708	4	Invitation To The Ping-Pong Ball	The Wombles
+353628	4	Preaching to the Choir Invisible, Pt. 2	Quiet Company
+354952	5	The Invisibles	The London Suede
+355667	3	Waste	Thanks for the Invite
+356806	3	Bahía do Point Olive	Mi Amigo Invencible
+357006	3	Blackbeard, Bluebeard and Redbeard	Eric Herman and the Invisible Band
+359542	4	Il Palazzo d'Inverno	Banda Bassotti
+359638	4	Invincible	Shed Seven
+359639	9	Invitation	Rosemary Clooney
+364916	3	Beso Invertido	Alejandro Filio
+366191	2	Expuesto	Invierno
+367493	2	Inventamos El Amor	Emilio Navaira
+367494	5	Inventi	Renato Zero
+367495	3	Inverigo	Thea Gilmore
+367496	2	Invierno	Arturo Meza
+367497	2	Invincible Fortress	K.S. Rhoads
+367498	3	Invisible Boy	John Smith
+367499	3	Invisible (To Me)	Bobby Birdman
+367828	2	L'inverno e le nuvole	Delta V
+368668	3	My Invisible Gun	John Gorka
+369407	5	Puente Invisible	Sandra Mihanovich
+370719	2	The Invaders	Ray Davies
+371245	5	Une vie invisible	Romain Humeau
+371382	4	Voy a Acabar Con el Invierno	Airbag
+371867	2	Yo Si La Supe Amar	Los Invasores De Nuevo León
+373887	4	El fin del verano	Danza Invisible
+374458	4	Gli invisibili	Park Avenue
+375374	3	Immortal, Invisible	Chris McClarney
+375461	2	Invierno	Los Violadores
+375462	2	Invierno En El Desierto	Annette Moreno
+375463	3	Invierno En Marte	Los Marty
+375464	5	Invincible	The Icarus Account
+375465	3	Invincible	Cowboy Mouth
+375466	3	Invisible Strings	Ian Hunter
+375467	3	Invisible to Automatic Doors	Sivilian
+375468	3	Invitation	Merpire
+375828	3	La nostra storia	L'invasione Degli Omini Verdi
+378754	5	The Invitation	Trevor Morgan
+378868	4	The Return of Captain Invincible: Evil Midnight	Alan Arkin, Christopher Lee
+379326	5	Un nuovo giorno	L'invasione Degli Omini Verdi
+380082	2	142	Invisibles
+380542	2	Apostando	Invencibles
+382379	4	Fine	L'invasione Degli Omini Verdi
+382887	4	Hasta el cielo	Invencibles
+383689	2	Invierno	Diego Vasallo
+383690	4	Invisible	Elias Dummer
+383691	1	Invisible Hands	Hank Snow
+383692	3	Invitation	Among Thorns
+383693	5	Invite les animaux dans ta maison	P'tit Belliveau
+384076	4	La linea del tempo	L'invasione Degli Omini Verdi
+384761	3	Mi Derrota Invicta	Superlasciva
+385728	2	Praise The Invisible	Daniel Bashta
+385734	3	Pre-invasion Jitters	David Dondero
+385766	3	Probably Babylon	Invisibles
+386138	6	Sana'y Ako Na Lang	Six Part Invention
+386524	2	Sol en invierno	Hilario Camacho
+387115	2	The Fool	Sol Invictus

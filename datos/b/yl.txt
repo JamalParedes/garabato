@@ -1,52 +1,52 @@
-25711	4	O Pag-ibig	Bailey May, Ylona Garcia
-29382	4	Ylivoimainen	KUUMAA
-37211	2	Lshoja Zanin	Yll Limani
-46144	4	Yli susta	costee
-50048	1	Vaillante	YL
-52395	5	Krejt ti fala	Majk, Yll Limani
-88964	3	Jan Egeland	Ylvis
-91911	4	Trucker`s Hitch	Ylvis
-121795	2	Dahan Dahan Dahan Lang	Ylona Garcia
-126860	9	The Cabin	Ylvis
-133056	2	Oikeiden luona	Ylva Haru
-139428	4	I Will Never Be A Star	Ylvis
-147907	5	Intolerant	Ylvis
-148898	9	Massachusetts	Ylvis
-149539	3	Old Friends	Ylvis
-163613	2	High off You	Lil Noodle, YLA Howe
-167042	10	Someone Like Me	Ylvis
-177354	6	Who Can It Be	Ylvis
-177826	3	Aamuaurinkoon	Katri Ylander
-184033	5	Russian Government Process	Ylvis
-203518	3	Tuulensuoja	Ylva Haru
-208431	4	Koditon	Antti Ketonen, Katri Ylander
-214766	7	Da vet du at det er jul	Ylvis
-236854	5	Shabby Chic	Ylvis
-236972	3	Silta yli synkän virran -Bridge Over Troubled Water-	Kirka
-238697	4	What Will I Say	Lasse Kolsrud, Ylvis
-241149	3	En koskaan	Katri Ylander
-241826	4	Guard Rail	Ylvis
-263109	4	Tor Kraft	Ylvis
-263853	5	Yleisessä saunassa	Juha Vainio
-265848	7	Engine For Gabriel	Ylvis
-266110	3	Fly Tonight	Ylona Garcia
-267650	3	Kerrasta poikki	Tarja Ylitalo
-268706	7	Never Again	Ylvis
-274465	3	Hamar Town	Ylvis
-274617	7	Hey Judy	Araignée Du Soir, Yllogique
-279336	4	Where Did He Go	Ylvis
-279531	5	Yksi nimi ylitse muiden	Anna-Mari Kaskinen, Pekka Simojoki
-279532	2	Yksinkertaista	Ylva Haru
-281413	2	En elä talven yli - Acoustic	Mokoma
-286147	2	The Smell Of Money	Ylvis
-298046	2	Kunnes katsomme	Ylva Haru
-302381	2	Autio talo	Katri Ylander
-303635	2	Eteen ja Ylös	Elastinen
-308732	4	Ylitse Merten	Hanna Ekola
-320605	3	We're All To Blame	Ylvis
-324281	2	Lappeenrannan-Lahden teknillinen yliopisto LUT-yliopisto	LaTe-Duo ja pari muuttujaa
-339100	4	Kullan ylistys (Minun kultani kaunis on)	Meiju Suvas
-350625	3	Valvojat	Katri Ylander
-363881	4	Niilo Yli-Mainio	Eppu Normaali
-371204	2	Laot ’t mer ins los	Ylka
-374853	4	Unta	Katri Ylander
+27398	4	O Pag-ibig	Bailey May, Ylona Garcia
+31228	4	Ylivoimainen	KUUMAA
+39453	2	Lshoja Zanin	Yll Limani
+49192	4	Yli susta	costee
+53234	1	Vaillante	YL
+55611	5	Krejt ti fala	Majk, Yll Limani
+95917	3	Jan Egeland	Ylvis
+99149	4	Trucker`s Hitch	Ylvis
+130727	2	Dahan Dahan Dahan Lang	Ylona Garcia
+136187	9	The Cabin	Ylvis
+142749	2	Oikeiden luona	Ylva Haru
+149289	4	I Will Never Be A Star	Ylvis
+158122	5	Intolerant	Ylvis
+159222	9	Massachusetts	Ylvis
+159898	3	Old Friends	Ylvis
+174596	2	High off You	Lil Noodle, YLA Howe
+178088	10	Someone Like Me	Ylvis
+188604	6	Who Can It Be	Ylvis
+189086	3	Aamuaurinkoon	Katri Ylander
+195522	5	Russian Government Process	Ylvis
+215417	3	Tuulensuoja	Ylva Haru
+220432	4	Koditon	Antti Ketonen, Katri Ylander
+226900	7	Da vet du at det er jul	Ylvis
+249387	5	Shabby Chic	Ylvis
+249512	3	Silta yli synkän virran -Bridge Over Troubled Water-	Kirka
+251273	4	What Will I Say	Lasse Kolsrud, Ylvis
+253752	3	En koskaan	Katri Ylander
+254433	4	Guard Rail	Ylvis
+275890	4	Tor Kraft	Ylvis
+276635	5	Yleisessä saunassa	Juha Vainio
+278630	7	Engine For Gabriel	Ylvis
+278892	3	Fly Tonight	Ylona Garcia
+280432	3	Kerrasta poikki	Tarja Ylitalo
+281488	7	Never Again	Ylvis
+287247	3	Hamar Town	Ylvis
+287399	7	Hey Judy	Araignée Du Soir, Yllogique
+292118	4	Where Did He Go	Ylvis
+292313	5	Yksi nimi ylitse muiden	Anna-Mari Kaskinen, Pekka Simojoki
+292314	2	Yksinkertaista	Ylva Haru
+294195	2	En elä talven yli - Acoustic	Mokoma
+298929	2	The Smell Of Money	Ylvis
+310977	2	Kunnes katsomme	Ylva Haru
+315312	2	Autio talo	Katri Ylander
+316566	2	Eteen ja Ylös	Elastinen
+321663	4	Ylitse Merten	Hanna Ekola
+333536	3	We're All To Blame	Ylvis
+337212	2	Lappeenrannan-Lahden teknillinen yliopisto LUT-yliopisto	LaTe-Duo ja pari muuttujaa
+352031	4	Kullan ylistys (Minun kultani kaunis on)	Meiju Suvas
+363556	3	Valvojat	Katri Ylander
+376812	4	Niilo Yli-Mainio	Eppu Normaali
+384135	2	Laot ’t mer ins los	Ylka
+387784	4	Unta	Katri Ylander

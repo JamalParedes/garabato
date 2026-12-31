@@ -1,16 +1,16 @@
-48480	3	Matkustaja	AHTI, Aksel Kankaanranta
-77906	7	Matkalaulu	PMMP
-89658	2	Matka	Tublatanka
-125207	4	Olen matkalla kaatamaan patsaita	Lyyti
-157421	2	Näin minä vihellän matkallani	Scandinavian Music Group
-209170	2	Matkamuistot	Samuli Putro
-226585	5	Matkalla tapaamaan Dalai Lamaa	Edu Kettunen
-243694	5	Matkalla pohjoiseen	Juha Vainio
-243695	3	Matkan lopussa	Moonsorrow
-252030	3	Matkhafsh	Massar Egbari
-267606	3	Kahden Hullun Matka	Kirka
-283804	3	Miehet matkalla	Klamydia
-291299	3	Matka	Klamydia
-305662	3	Maryjo, Matko mojego wezwania	Mocni W Duchu
-339698	2	Matkalla Kaupunkiin	Bablo
-354888	3	Kurja matkamies maan	FOLX, Tuomari Nurmio
+51596	3	Matkustaja	AHTI, Aksel Kankaanranta
+84007	7	Matkalaulu	PMMP
+96686	2	Matka	Tublatanka
+134408	4	Olen matkalla kaatamaan patsaita	Lyyti
+168236	2	Näin minä vihellän matkallani	Scandinavian Music Group
+221195	2	Matkamuistot	Samuli Putro
+238796	5	Matkalla tapaamaan Dalai Lamaa	Edu Kettunen
+256308	5	Matkalla pohjoiseen	Juha Vainio
+256309	3	Matkan lopussa	Moonsorrow
+264754	3	Matkhafsh	Massar Egbari
+280388	3	Kahden Hullun Matka	Kirka
+296586	3	Miehet matkalla	Klamydia
+304173	3	Matka	Klamydia
+318593	3	Maryjo, Matko mojego wezwania	Mocni W Duchu
+352629	2	Matkalla Kaupunkiin	Bablo
+367819	3	Kurja matkamies maan	FOLX, Tuomari Nurmio

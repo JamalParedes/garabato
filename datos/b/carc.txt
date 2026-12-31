@@ -1,17 +1,22 @@
-2600	2	Tu Carcel	Los Enanitos Verdes
-121433	2	Carcass	Siouxsie and the Banshees
-122352	2	Escaleras de la Cárcel	Los Humildes
-131803	3	La Cárcel del Amor	Ana Gabriel, José Luis Perales
-135309	3	Tu cárcel	Gilda
-137213	4	Carcassonne	Angelo De Augustine
-205547	1	Carcere	24 Grana
-219445	3	Saca Mi Alma de la Carcel	Eddie Rivera Candelita
-231748	4	Carcinogen Crush	AFI
-252526	7	No Tengo Otro Lugar	Roberto Carcassés, Yusa
-294618	4	Y Te Apareces	Roberto Carcassés, Yusa
-302831	4	Cárcel de Amor	Llajtaymanta
-316529	2	Escaleras De La Carcel	Cuco Sánchez
-328801	5	Carcassonne	Guerilla Poubelle
-336455	7	Carcassonne	Michel Sardou
-369174	1	El Rock de la Carcel	Los Iracundos
-369427	3	Festejemos el Verano	Carca
+2685	2	Tu Carcel	Los Enanitos Verdes
+58687	3	Carcel Hospital o Muerte	Bersuit Vergarabat
+70754	2	La carcachita	Roberto Carlos
+74927	2	Carcara	Chico Buarque
+107549	5	Carcara	Caetano Veloso
+130334	2	Carcass	Siouxsie and the Banshees
+131330	2	Escaleras de la Cárcel	Los Humildes
+141426	3	La Cárcel del Amor	Ana Gabriel, José Luis Perales
+145105	3	Tu cárcel	Gilda
+147058	4	Carcassonne	Angelo De Augustine
+209628	6	Estamos Prisioneros carcelero	Horacio Guarany
+217479	1	Carcere	24 Grana
+231594	3	Saca Mi Alma de la Carcel	Eddie Rivera Candelita
+244036	4	Carcinogen Crush	AFI
+265263	7	No Tengo Otro Lugar	Roberto Carcassés, Yusa
+307548	4	Y Te Apareces	Roberto Carcassés, Yusa
+315762	4	Cárcel de Amor	Llajtaymanta
+329460	2	Escaleras De La Carcel	Cuco Sánchez
+341732	5	Carcassonne	Guerilla Poubelle
+349386	7	Carcassonne	Michel Sardou
+382105	1	El Rock de la Carcel	Los Iracundos
+382358	3	Festejemos el Verano	Carca

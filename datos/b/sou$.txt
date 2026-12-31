@@ -1,35 +1,40 @@
-6840	4	Sorri, Sou Rei	Claudia Leitte, Natiruts
-15612	6	Sou Teu Fã	Bruno Martini, DENNIS, Vitin
-17371	2	Sou Casa	Elizeu Alves
-36297	3	Eu Sou do Mar	Armandinho, Vitor Isensee
-43341	7	Ese Tipo Soy Yo (Esse Cara Sou Eu)	Roberto Carlos
-43347	5	Eu Vim De Santos Sou Charlie Brown	Charlie Brown Jr.
-45368	3	Sou Dela	Nando Reis
-47053	2	De Sou Kano Ton Agio	Giorgos Tsalikis
-48678	2	Não Sou O Único	Xutos & Pontapés
-48806	2	O Vythos Sou	Michalis Hatzigiannis
-49642	1	Tal Como Sou	Fernando Daniel
-52729	3	Mazi Sou	Konstantinos Argiros
-58365	1	Sou Favela	Dany Bala, Ruanzinho
-60337	6	Den Ehi Sidera I Kardia Sou	Sakis Rouvas
-74170	2	Ti Sou 'Kana Kai Pineis	Marios Kostoglou, Poly Panou
-75142	2	Apopse Fora Ta Kala Sou	Panos Kiamos
-78586	1	Pios Na Sigrithi Mazi Sou	Giannis Parios
-102941	4	Minha Mulher Acha Que Eu Sou o Brad Pitt	Nill
-108283	5	Hakushi no haru	Eve, Sou
-111770	4	Ta Mavra Matia Sou	Zafeiris Melas
-115916	2	I Kardia Sou Petra	Helena Paparizou
-118824	3	Sou Milo Kai Kokkinizeis	Dionysis Savvopoulos
-122225	3	Eho trelathi mazi sou	Giorgos Mais
-136384	3	Alla Mou Len Ta Matia Sou	Gadjo Dilo
-138170	5	Eu Sou Teu	Adhemar De Campos, Asaph Borba, Gerson Ortega
-209250	2	Mesa Sta Matia Sou	Giorgos Hristou
-228630	4	Sou Eu	Malta
-237204	6	Sou Imune Ao Teu Charme	Anaquim
-243712	3	Mazi Sou	Helena Paparizou
-261738	3	Se Ena Fili Sou	Nikiforos Vithoulkas
-262162	6	Sou Do Bem	Aleh
-273886	3	Eu Não Sou Homem (Pra Você)	Cueio Limão
-313649	2	Sou Como um Rio	Delfins
-329588	1	Ek Sou Wou	Die Heuwels Fantasties
-348007	4	Não Sou um Só	Ramirez
+7381	4	Sorri, Sou Rei	Claudia Leitte, Natiruts
+16438	7	Saber Quem Sou	Disney
+16556	6	Sou Teu Fã	Bruno Martini, DENNIS, Vitin
+18458	2	Sou Casa	Elizeu Alves
+38514	3	Eu Sou do Mar	Armandinho, Vitor Isensee
+46064	7	Ese Tipo Soy Yo (Esse Cara Sou Eu)	Roberto Carlos
+46077	5	Eu Vim De Santos Sou Charlie Brown	Charlie Brown Jr.
+48352	3	Sou Dela	Nando Reis
+50134	2	De Sou Kano Ton Agio	Giorgos Tsalikis
+51805	2	Não Sou O Único	Xutos & Pontapés
+51948	2	O Vythos Sou	Michalis Hatzigiannis
+52814	1	Tal Como Sou	Fernando Daniel
+55954	3	Mazi Sou	Konstantinos Argiros
+61881	1	Sou Favela	Dany Bala, Ruanzinho
+63940	6	Den Ehi Sidera I Kardia Sou	Sakis Rouvas
+69547	3	Eu Sou fa Do monoquini	Roberto Carlos
+78920	9	Sou Eu	Chico Buarque
+79472	2	Ti Sou 'Kana Kai Pineis	Marios Kostoglou, Poly Panou
+80600	2	Apopse Fora Ta Kala Sou	Panos Kiamos
+84851	1	Pios Na Sigrithi Mazi Sou	Giannis Parios
+108483	2	Eu Sou neguinha	Caetano Veloso
+110883	4	Minha Mulher Acha Que Eu Sou o Brad Pitt	Nill
+112573	10	Sou Seu Sabia	Caetano Veloso
+116679	5	Hakushi no haru	Eve, Sou
+120220	4	Ta Mavra Matia Sou	Zafeiris Melas
+124503	2	I Kardia Sou Petra	Helena Paparizou
+127544	3	Sou Milo Kai Kokkinizeis	Dionysis Savvopoulos
+131191	3	Eho trelathi mazi sou	Giorgos Mais
+146221	3	Alla Mou Len Ta Matia Sou	Gadjo Dilo
+148028	5	Eu Sou Teu	Adhemar De Campos, Asaph Borba, Gerson Ortega
+221277	2	Mesa Sta Matia Sou	Giorgos Hristou
+240852	4	Sou Eu	Malta
+249751	6	Sou Imune Ao Teu Charme	Anaquim
+256327	3	Mazi Sou	Helena Paparizou
+274518	3	Se Ena Fili Sou	Nikiforos Vithoulkas
+274942	6	Sou Do Bem	Aleh
+286668	3	Eu Não Sou Homem (Pra Você)	Cueio Limão
+326580	2	Sou Como um Rio	Delfins
+342519	1	Ek Sou Wou	Die Heuwels Fantasties
+360938	4	Não Sou um Só	Ramirez

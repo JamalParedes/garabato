@@ -1,9 +1,9 @@
-51476	4	Epiphany	Mammoth WVH
-55710	3	Distance	Mammoth WVH
-102773	2	Mammoth	Mammoth WVH
-138281	3	Feel	Mammoth WVH
-141909	5	Resolve	Mammoth WVH
-169430	3	Angry or Sad	WVNDER
-179167	4	Counterpart	WVNDER
-189428	3	Goodbye	WVNDER
-231339	1	Bethlehem, WV	mewithoutYou
+54685	4	Epiphany	Mammoth WVH
+59034	3	Distance	Mammoth WVH
+110682	2	Mammoth	Mammoth WVH
+148139	3	Feel	Mammoth WVH
+151791	5	Resolve	Mammoth WVH
+180515	3	Angry or Sad	WVNDER
+190482	4	Counterpart	WVNDER
+201127	3	Goodbye	WVNDER
+243609	1	Bethlehem, WV	mewithoutYou

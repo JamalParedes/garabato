@@ -1,86 +1,98 @@
 1222	2	El Mismo Aire	Camilo, Pablo Alborán
-2426	3	Kho Gaye	Mismatched - Cast, Taaruk Raina
-4907	2	El Mismo Sol	Alvaro Soler
-6347	4	Con la Misma Piedra	Julio Iglesias
-7875	3	Tú Y Yo Somos Uno Mismo	Timbiriche
-21041	7	No es lo mismo	Alejandro Sanz
-22923	3	La Misma Luna	Matisse
-28598	2	Qué Bonito	Los Mismos
-33819	1	Las Mismas Piedras	Montez de Durango
-33912	3	Lo Mismo Que Yo	Bacilos
-34926	5	Te Llevas Mi Vida	Los Mismos
-35998	2	Con la Misma Tijera	Vicente Fernández
-38003	4	Siendo Uno Mismo	Manuel Carrasco
-40793	2	Mismo Dios (Same God)	Elevation Español, Elevation Worship
-40907	2	Ni Como Amigos	Los Mismos
-45150	2	Se Fue Mi Paloma	Los Mismos
-68945	2	Valemos Lo Mismo	Gerardo Reyes
-87088	2	Canto... el mismo dolor	Bunbury
-87651	3	Durmiendo En La Misma Cama	Manolo Galvan
-87756	5	En El Mismo Lugar	Los Acosta
-95869	2	Lo Mismo Me Da	Colacho Mendoza, Diomedes Diaz
-97288	1	Santos Valdez	Los Mismos de Linares
-100142	2	Cobarde	Los Mismos
-106442	3	Bajo El Mismo Cielo	Los Pericos
-109611	3	Lo Mismo	Alvaro Soler, GIMS, Jugglerz
-113629	3	Bajo el Mismo Techo	Carlos Sadness, Zahara
-118603	3	Si Te Da lo Mismo	Los Cafres
-122305	2	En El Mismo Lugar	Rosario
-124087	2	La Vida No Es la Misma Sin Futbol	Jauregui
-124338	4	Lo Mismo Que Usted	Pantoja
-126197	3	Siempre Es Lo Mismo Nena	Pappo's Blues
-139978	3	La Misma Mujer	Kanner Morales Troya, Keyner Morales, Los K Morales
-153938	5	Con Tu Misma Moneda	Los terribles Del Norte
-154223	3	Demasiado tarde (Ahorita mismo)	Bunbury
-156514	2	Las Mismas Costumbres	Los Tigres Del Norte
-162675	3	El Hombre del Tiempo	Los Mismos
-164867	3	Lo Mismo Que a Usted	Palito Ortega
-173063	2	La Misma	Los Rancheros
-173064	5	La Misma Luna	Los Enanitos Verdes
-177897	3	Al mismo tiempo	Vanesa Martín
-191123	3	Lo mismo	No way out
-198654	1	Hijos de un Mismo Dios	Macaco
-210295	2	Popurock (Panic Show, Somos los Mismos de Siempre, Buseca y Vino Tinto, Noche Vudú, El Revelde)	La Renga
-212406	2	Tu Sigues Siendo La Misma	Los Garcia Bros.
-218465	2	No Es Lo Mismo	La Kinky Beat
-218466	2	No Es Lo Mismo	Morbo
-219048	4	Por mi mismo	Zona Ganjah
-223971	6	El Mismo Poder	Coalo Zamorano
-235580	2	Nada	Mauricio Redoles, Son Ellos Mismos
-240539	4	Conversaciones Conmigo Mismo	Juan Pardo
-255700	2	Yo Soy Tú Mismo	Arturo Meza
-259969	2	Lluvia	LA MISMA GENTE
-261171	3	Pez Y Mismo	Natalia Doco
-261934	2	Siempre Es Lo Mismo	2 minutos
-269170	2	Para Toda la Vida	Los Mismos
-275517	2	La Misma Espina	Grupo Anhelo
-275518	3	La Misma Luz	La Triple Nelson
-283171	4	La Misma Luna	Rafa Tarsicio
-288449	3	Como el Mismo Diablo	Los Buitres De Culiacan Sinaloa
-288979	2	El Mismo Juego	Los Enanitos Verdes
-291436	6	Mismatch	Harry Chapin
-294007	2	Tula Misma de Siempre	Los Picantes
-295917	1	Con La Misma Indiferencia	Fabian Corrales
-303542	2	El Mismo Amor	Danilo Montero
-306020	2	Ni el mismo Dios	Albertucho
-307070	1	Siempre la Misma	Jinete Lendrix
-311678	2	La Misma Canción	Buitres
-311679	4	La Misma Suerte	Charlie Desidney, Jake Falby, Leo García
-311700	3	La Verdad del Amor	Los Mismos
-311928	2	Lo Mismo Que Yo (If Only)	Alex Cuba, Ron Sexsmith
-321444	2	Bajo el Mismo Cielo	Jorge Morel
-322543	4	El Mismo Romántico	Alberto Plaza
-326075	3	Siempre a Lo Mismo	Ricardo Arjona
-331374	5	La Misma Guerra	Alejandro Filio
-332682	2	Par de Flamenquines (Mucho de Lo Mismo)	Grupo de expertos Solynieve
-334728	5	Una sobre el Mismo Mar	Benito Cabrera, Cuarteto Capriccio
-337223	3	El abismo de uno mismo	Joan Colomo
-337244	4	El Mismo Mandamiento	Transfer
-339161	4	La Tarde, Tus Ojos y Quien Sabe	LA MISMA GENTE
-341534	4	Soy el mismo	David Filio
-348112	3	No Es Lo Mismo	Vino Nuevo
-354930	2	La Misma Historia	José Luis D.F
-358230	4	Tú Mismo	Gigatron
-360619	6	Del Mismo Lado	Enrique Quezadas
-373653	2	Somos Parte de lo Mismo	Sandra Mihanovich
-375415	3	Yo mismo	Shuarma
+2502	3	Kho Gaye	Mismatched - Cast, Taaruk Raina
+5267	2	El Mismo Sol	Alvaro Soler
+6835	4	Con la Misma Piedra	Julio Iglesias
+8428	3	Tú Y Yo Somos Uno Mismo	Timbiriche
+22364	7	No es lo mismo	Alejandro Sanz
+24423	3	La Misma Luna	Matisse
+30420	2	Qué Bonito	Los Mismos
+35981	1	Las Mismas Piedras	Montez de Durango
+36074	3	Lo Mismo Que Yo	Bacilos
+37090	5	Te Llevas Mi Vida	Los Mismos
+38189	2	Con la Misma Tijera	Vicente Fernández
+40278	4	Siendo Uno Mismo	Manuel Carrasco
+43256	2	Mismo Dios (Same God)	Elevation Español, Elevation Worship
+43375	2	Ni Como Amigos	Los Mismos
+48113	2	Se Fue Mi Paloma	Los Mismos
+61760	4	Siempre el Mismo	Bersuit Vergarabat
+65551	3	Los mismos clavos	Marea
+70239	3	Hoy Soy el Mismo que Yo He Sido	Silvio Rodríguez
+73618	2	Valemos Lo Mismo	Gerardo Reyes
+76922	4	La Gente es la Misma	Charly García
+81609	2	Desde el Mismo Infinito	José Larralde
+81610	1	Desde el Mismo Silencio	José Larralde
+93854	2	Canto... el mismo dolor	Bunbury
+94481	3	Durmiendo En La Misma Cama	Manolo Galvan
+94576	2	El mismo hombre	Revólver
+94638	5	En El Mismo Lugar	Los Acosta
+103227	2	Lo Mismo Me Da	Colacho Mendoza, Diomedes Diaz
+104664	1	Santos Valdez	Los Mismos de Linares
+107719	2	Cobarde	Los Mismos
+108366	3	El Mismo de Ayer	Ricardo Arjona
+114789	3	Bajo El Mismo Cielo	Los Pericos
+118025	3	Lo Mismo	Alvaro Soler, GIMS, Jugglerz
+119711	2	Serás aún la misma	Pereza
+122128	3	Bajo el Mismo Techo	Carlos Sadness, Zahara
+127315	3	Si Te Da lo Mismo	Los Cafres
+131281	2	En El Mismo Lugar	Rosario
+133190	2	La Vida No Es la Misma Sin Futbol	Jauregui
+133462	4	Lo Mismo Que Usted	Pantoja
+135479	3	Siempre Es Lo Mismo Nena	Pappo's Blues
+144083	1	Somos los Mismos de Siempre	La Renga
+149840	3	La Misma Mujer	Kanner Morales Troya, Keyner Morales, Los K Morales
+164594	5	Con Tu Misma Moneda	Los terribles Del Norte
+164907	3	Demasiado tarde (Ahorita mismo)	Bunbury
+167296	2	Las Mismas Costumbres	Los Tigres Del Norte
+173643	3	El Hombre del Tiempo	Los Mismos
+175887	3	Lo Mismo Que a Usted	Palito Ortega
+184232	2	La Misma	Los Rancheros
+184233	5	La Misma Luna	Los Enanitos Verdes
+189160	3	Al mismo tiempo	Vanesa Martín
+202543	3	La Misma Estrella	Los Chalchaleros
+202873	3	Lo mismo	No way out
+210527	1	Hijos de un Mismo Dios	Macaco
+222344	2	Popurock (Panic Show, Somos los Mismos de Siempre, Buseca y Vino Tinto, Noche Vudú, El Revelde)	La Renga
+224503	2	Tu Sigues Siendo La Misma	Los Garcia Bros.
+230612	2	No Es Lo Mismo	La Kinky Beat
+230613	2	No Es Lo Mismo	Morbo
+231196	4	Por mi mismo	Zona Ganjah
+236163	6	El Mismo Poder	Coalo Zamorano
+244595	4	Del Mismo Barro	León Gieco
+248050	2	Nada	Mauricio Redoles, Son Ellos Mismos
+253136	4	Conversaciones Conmigo Mismo	Juan Pardo
+268476	2	Yo Soy Tú Mismo	Arturo Meza
+272748	2	Lluvia	LA MISMA GENTE
+273951	3	Pez Y Mismo	Natalia Doco
+274714	2	Siempre Es Lo Mismo	2 minutos
+281952	2	Para Toda la Vida	Los Mismos
+288299	2	La Misma Espina	Grupo Anhelo
+288300	3	La Misma Luz	La Triple Nelson
+295953	4	La Misma Luna	Rafa Tarsicio
+301256	3	Como el Mismo Diablo	Los Buitres De Culiacan Sinaloa
+301800	2	El Mismo Juego	Los Enanitos Verdes
+304313	6	Mismatch	Harry Chapin
+306931	2	Tula Misma de Siempre	Los Picantes
+308848	1	Con La Misma Indiferencia	Fabian Corrales
+316473	2	El Mismo Amor	Danilo Montero
+318951	2	Ni el mismo Dios	Albertucho
+320001	1	Siempre la Misma	Jinete Lendrix
+324609	2	La Misma Canción	Buitres
+324610	4	La Misma Suerte	Charlie Desidney, Jake Falby, Leo García
+324631	3	La Verdad del Amor	Los Mismos
+324859	2	Lo Mismo Que Yo (If Only)	Alex Cuba, Ron Sexsmith
+334375	2	Bajo el Mismo Cielo	Jorge Morel
+335474	4	El Mismo Romántico	Alberto Plaza
+339006	3	Siempre a Lo Mismo	Ricardo Arjona
+344305	5	La Misma Guerra	Alejandro Filio
+345613	2	Par de Flamenquines (Mucho de Lo Mismo)	Grupo de expertos Solynieve
+347659	5	Una sobre el Mismo Mar	Benito Cabrera, Cuarteto Capriccio
+350154	3	El abismo de uno mismo	Joan Colomo
+350175	4	El Mismo Mandamiento	Transfer
+352092	4	La Tarde, Tus Ojos y Quien Sabe	LA MISMA GENTE
+354465	4	Soy el mismo	David Filio
+361043	3	No Es Lo Mismo	Vino Nuevo
+367861	2	La Misma Historia	José Luis D.F
+371161	4	Tú Mismo	Gigatron
+373550	6	Del Mismo Lado	Enrique Quezadas
+386584	2	Somos Parte de lo Mismo	Sandra Mihanovich
+388346	3	Yo mismo	Shuarma

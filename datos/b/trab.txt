@@ -1,25 +1,32 @@
-90814	4	Sáro! (Sara!)	Traband
-102910	5	Mi Trabajo Es Creer	Marcos Yaroide
-114129	3	Cernej Pasažér	Traband
-119679	5	Trabajo Por Mi Cuenta	Los Tigres Del Norte
-122370	5	Estudiar y Trabajar	Ases Falsos
-128656	3	BAD	trabbey
-164615	5	Lano, Co K Nebi Nás Poutá	Traband
-183714	2	Que Trabaje el Rey	Skaparapid
-185639	2	Trabajo Forzado	Pappo
-186760	4	A trabajos forzados	Antonio Vega
-200740	4	Neuquén Trabun Mapu	Los Hermanos Berbel
-201223	2	Pa' Que Trabajar	La Santa Cecilia
-201864	4	Samba do Trabalhador	Martinho Da Vila
-238488	4	Vlaštovky	Traband
-243662	2	Marie	Traband
-246625	3	Trabajar para el enemigo	Siniestro Total
-251296	3	Kalná řeka / Muddy river	Traband
-263121	3	Trabaja En el Cabaret	Mal Momento
-271350	2	Voy a Trabajar	Los Prisioneros
-287261	3	Zasněžená / Snow covered	Traband
-290693	2	Koleda / Carol	Traband
-327088	3	Trabajando	Takillakkta
-344340	5	Canto De Trabajos	Pedro Guerra
-360925	6	Ein himmelblauer Trabant	Sonja Schmidt
-361004	5	Empezar del Final	Trabajo Sucio
+78121	3	Pedro Trabaja en el Cine	Charly García
+79729	7	Vai trabalhar Vagabundo	Chico Buarque
+81456	4	Cuando Voy al Trabajo	Victor Jara
+97975	4	Sáro! (Sara!)	Traband
+110849	5	Mi Trabajo Es Creer	Marcos Yaroide
+116494	2	Gil trabajador	Almafuerte
+122649	3	Cernej Pasažér	Traband
+128440	5	Trabajo Por Mi Cuenta	Los Tigres Del Norte
+131348	5	Estudiar y Trabajar	Ases Falsos
+138106	3	BAD	trabbey
+145078	3	Trimm trabb	Blur
+151380	3	Pato Trabaja en una carniceria	Moris
+164727	2	Cuanto Trabajo	Mercedes Sosa
+175632	5	Lano, Co K Nebi Nás Poutá	Traband
+195196	2	Que Trabaje el Rey	Skaparapid
+197179	2	Trabajo Forzado	Pappo
+198339	4	A trabajos forzados	Antonio Vega
+212627	4	Neuquén Trabun Mapu	Los Hermanos Berbel
+213111	2	Pa' Que Trabajar	La Santa Cecilia
+213761	4	Samba do Trabalhador	Martinho Da Vila
+251060	4	Vlaštovky	Traband
+256276	2	Marie	Traband
+259246	3	Trabajar para el enemigo	Siniestro Total
+263984	3	Kalná řeka / Muddy river	Traband
+275902	3	Trabaja En el Cabaret	Mal Momento
+284132	2	Voy a Trabajar	Los Prisioneros
+300043	3	Zasněžená / Snow covered	Traband
+303537	2	Koleda / Carol	Traband
+340019	3	Trabajando	Takillakkta
+357271	5	Canto De Trabajos	Pedro Guerra
+373856	6	Ein himmelblauer Trabant	Sonja Schmidt
+373935	5	Empezar del Final	Trabajo Sucio

@@ -1,77 +1,78 @@
-10270	6	BLACKOUT	Turnstile
-19916	1	Blackout	Scorpions
-22120	2	Blackout	Breathe Carolina
-23561	3	Selalu Ada	Blackout
-29738	5	Blackout	Freya Ridings
-30310	2	French Press	Rolling Blackouts Coastal Fever
-32620	4	Blackout	Sublime With Rome
-45542	4	Talking Straight	Rolling Blackouts Coastal Fever
-50802	4	Blackout	Linkin Park
-63428	3	The Blackout	U2
-69882	2	BLACKOUT	The Kolors
-69883	3	BLACKOUT	AViVA
-75397	2	Blackout	David Bowie
-82161	5	Fountain of Good Fortune	Rolling Blackouts Coastal Fever
-83091	2	Julie's Place	Rolling Blackouts Coastal Fever
-93496	4	Cars In Space	Rolling Blackouts Coastal Fever
-97194	4	Rome	Blackout Problems
-98555	5	Up Against (Blackout)	Taking Back Sunday
-99766	2	Blackout	Milk Inc.
-112633	1	Wait for the Blackout	The Damned
-128861	3	Blackout	zebrahead
-128862	1	Blackout Blues	Widespread Panic
-135127	6	This Is Why We Can't Have Nice Things	The Blackout
-136890	2	Blackout Control	Spendtime Palace
-138678	2	Gonna Be A Blackout Tonight	Dropkick Murphys
-152488	2	Wrong Turn	Blackout City Kids
-153439	5	Blackout	The Falcon
-161600	2	Blackout	Senses Fail
-165103	2	Mainland	Rolling Blackouts Coastal Fever
-170224	5	Children Of The Night	The Blackout
-172135	2	Home	Blackout Problems
-187512	3	Blackout	Ruston Kelly
-187513	4	Blackout	Heatmiser
-187514	4	Blackout	Lush
-196396	3	Black Coffee	Blackout Problems
-196413	4	Blackout	Garbage
-205536	4	Cappuccino City	Rolling Blackouts Coastal Fever
-206235	5	Dig Up	Rolling Blackouts Coastal Fever
-210489	1	Read My Mind	Rolling Blackouts Coastal Fever
-217617	3	Limit	Blackout Problems
-222800	4	Blackout	Anna Calvi
-223232	1	Clean Slate	Rolling Blackouts Coastal Fever
-228295	2	She's There	Rolling Blackouts Coastal Fever
-229601	5	Top Of The World	The Blackout
-231318	2	Bellarine	Rolling Blackouts Coastal Fever
-233892	3	I'm A Riot? You're A Fucking Riot!	The Blackout
-236389	4	Queen	Blackout Problems
-240056	5	Boys Without a Home	Blackout Problems, Nathan Gray
-240811	3	Difference	Blackout Problems
-246099	3	The City Won't Sleep Tonight	Blackout Problems
-251397	3	Kontrol	Blackout Problems
-256634	5	Blackout	Lillix
-258548	1	Heard You're Moving	Rolling Blackouts Coastal Fever
-259527	5	Kaos	Blackout Problems
-262755	3	The National	Blackout Problems
-275468	3	Kraftwerk in a Blackout	The Magnetic Fields
-285300	2	Silent (When We Speak)	The Blackout
-302605	1	Blackout	Stryper
-304859	2	Into the Wild	Blackout Problems
-309451	2	Blackout	Destrends
-309452	2	Blackout	The Bouncing Souls
-319010	5	Poets of Protest	Blackout Problems
-319231	2	River City Blackout	Banner Pilot
-319949	3	The Blackout	Sam Airey
-320039	1	The King	Blackout Problems
-325050	2	New York Blackout	Soul Asylum
-326336	2	Step Up	Blackout Problems
-336178	3	Blackout	Voxhaul Broadcast
-344077	4	Blackout	Alec Wigdahl
-344078	5	Blackout	Break Fate
-345649	1	GERMANY, GERMANY	Blackout Problems
-352050	3	Blackout	I Am Empire
-352051	3	Blackout/ Flashback	Fishboy
-359883	2	Blackout	Eyeshine
-359884	3	Blackout	Football, Etc.
-361828	2	HEAVEN	Blackout Problems
-367996	4	Blackout Sam	The Hold Steady
+10997	6	BLACKOUT	Turnstile
+21160	1	Blackout	Scorpions
+23535	2	Blackout	Breathe Carolina
+25116	3	Selalu Ada	Blackout
+31621	5	Blackout	Freya Ridings
+32266	2	French Press	Rolling Blackouts Coastal Fever
+34779	4	Blackout	Sublime With Rome
+37954	4	Blackout	Muse
+48534	4	Talking Straight	Rolling Blackouts Coastal Fever
+53999	4	Blackout	Linkin Park
+67148	3	The Blackout	U2
+74707	2	BLACKOUT	The Kolors
+74708	3	BLACKOUT	AViVA
+80895	2	Blackout	David Bowie
+88757	5	Fountain of Good Fortune	Rolling Blackouts Coastal Fever
+89707	2	Julie's Place	Rolling Blackouts Coastal Fever
+100814	4	Cars In Space	Rolling Blackouts Coastal Fever
+104569	4	Rome	Blackout Problems
+105952	5	Up Against (Blackout)	Taking Back Sunday
+107280	2	Blackout	Milk Inc.
+121105	1	Wait for the Blackout	The Damned
+138320	3	Blackout	zebrahead
+138321	1	Blackout Blues	Widespread Panic
+144911	6	This Is Why We Can't Have Nice Things	The Blackout
+146731	2	Blackout Control	Spendtime Palace
+148538	2	Gonna Be A Blackout Tonight	Dropkick Murphys
+163033	2	Wrong Turn	Blackout City Kids
+164057	5	Blackout	The Falcon
+172553	2	Blackout	Senses Fail
+176125	2	Mainland	Rolling Blackouts Coastal Fever
+181328	5	Children Of The Night	The Blackout
+183292	2	Home	Blackout Problems
+199118	3	Blackout	Ruston Kelly
+199119	4	Blackout	Heatmiser
+199120	4	Blackout	Lush
+208241	3	Black Coffee	Blackout Problems
+208258	4	Blackout	Garbage
+217468	4	Cappuccino City	Rolling Blackouts Coastal Fever
+218189	5	Dig Up	Rolling Blackouts Coastal Fever
+222554	1	Read My Mind	Rolling Blackouts Coastal Fever
+229761	3	Limit	Blackout Problems
+234969	4	Blackout	Anna Calvi
+235411	1	Clean Slate	Rolling Blackouts Coastal Fever
+240513	2	She's There	Rolling Blackouts Coastal Fever
+241827	5	Top Of The World	The Blackout
+243586	2	Bellarine	Rolling Blackouts Coastal Fever
+246281	3	I'm A Riot? You're A Fucking Riot!	The Blackout
+248904	4	Queen	Blackout Problems
+252648	5	Boys Without a Home	Blackout Problems, Nathan Gray
+253412	3	Difference	Blackout Problems
+258720	3	The City Won't Sleep Tonight	Blackout Problems
+264085	3	Kontrol	Blackout Problems
+269411	5	Blackout	Lillix
+271325	1	Heard You're Moving	Rolling Blackouts Coastal Fever
+272306	5	Kaos	Blackout Problems
+275535	3	The National	Blackout Problems
+288250	3	Kraftwerk in a Blackout	The Magnetic Fields
+298082	2	Silent (When We Speak)	The Blackout
+315536	1	Blackout	Stryper
+317790	2	Into the Wild	Blackout Problems
+322382	2	Blackout	Destrends
+322383	2	Blackout	The Bouncing Souls
+331941	5	Poets of Protest	Blackout Problems
+332162	2	River City Blackout	Banner Pilot
+332880	3	The Blackout	Sam Airey
+332970	1	The King	Blackout Problems
+337981	2	New York Blackout	Soul Asylum
+339267	2	Step Up	Blackout Problems
+349109	3	Blackout	Voxhaul Broadcast
+357008	4	Blackout	Alec Wigdahl
+357009	5	Blackout	Break Fate
+358580	1	GERMANY, GERMANY	Blackout Problems
+364981	3	Blackout	I Am Empire
+364982	3	Blackout/ Flashback	Fishboy
+372814	2	Blackout	Eyeshine
+372815	3	Blackout	Football, Etc.
+374759	2	HEAVEN	Blackout Problems
+380927	4	Blackout Sam	The Hold Steady

@@ -13,535 +13,588 @@
 1541	3	Quién Es Usted	Sergio Vega "El Shaka"
 1554	2	Shake That	Eminem, Nate Dogg
 1558	3	Si Te Vas	Shakira
-1835	3	Ojos Así	Shakira
-1889	3	Te Felicito	Rauw Alejandro, Shakira
-2168	5	Perro Fiel	Nicky Jam, Shakira
-2318	4	Clandestino	Maluma, Shakira
-2680	5	Beautiful Liar	Beyoncé, Shakira
-2714	3	Deja vu	Prince Royce, Shakira
-2952	4	Rabiosa	Pitbull, Shakira
-3352	2	Moscas en la Casa	Shakira
-3866	3	Me Gusta	Anuel AA, Shakira
-3881	3	Millonario De Amor	Sergio Vega "El Shaka"
-4037	6	Te lo agradezco, pero no	Alejandro Sanz, Shakira
-4597	3	Shakin' Hands	Nickelback
-4896	4	DON'T YOU WORRY	Black Eyed Peas, David Guetta, Shakira
-5141	3	Naan Nee	Dhee, Santhosh Narayanan, Shakthisree Gopalan
-5273	2	Shake It Out	Florence + The Machine
-5909	3	No Creo	Shakira
-5977	4	Que Me Quedes Tú	Shakira
-6370	2	Dearly Departed	Shakey Graves
-6845	5	Soy Tu Amante Y Que	Sergio Vega "El Shaka"
-6977	3	When Will I See You Again	Shakka
-7225	2	Don't Bother	Shakira
-7232	4	Dónde Están los Ladrones	Shakira
-8333	3	Heart Shaker	TWICE
-8461	5	La Número 20	Sergio Vega "El Shaka"
-8726	5	Shake Your Groove Thing	Peaches & Herb
-9035	1	Always Alright	Alabama Shakes
-9048	3	Antes de las Seis	Shakira
-9762	3	Que Vuelvas	Shakira
-9806	3	Sale el Sol	Shakira
-9833	2	Shake It Off	Mariah Carey
-11113	4	Sound & Color	Alabama Shakes
-11165	6	Te Dejo Madrid	Shakira
-11261	4	Un Poco de Amor	Shakira
-12301	2	Poem to a Horse	Shakira
-13581	2	Me Gusta Estar Contigo	Sergio Vega "El Shaka"
-13648	2	My Name Is Stain	Shaka Ponk
-13865	2	Roll The Bones	Audiotree, Shakey Graves
-13917	3	Shake Me	Cinderella
-13918	2	Shake My Sillies Out	Raffi
-14648	3	Don't Wait Up	Shakira
-15554	2	Shake	The Head And The Heart
-15555	5	(Shake, Shake, Shake) Shake Your Booty	KC & The Sunshine Band
-15687	3	Te Espero Sentada	Shakira
-15689	2	Te Necesito	Shakira
-15751	2	This Feeling	Alabama Shakes
-15928	4	You Drive Me Crazy	Shakin' Stevens
-16904	5	Man Down	Aluna, AlunaGeorge, Shakka
-17182	2	Quiero	Shakira
-17308	4	Shake Ya Ass	Mystikal, Pharrell Williams
-17309	3	Shakerando	Rhove
-17572	4	Trap	Maluma, Shakira
-17797	4	A World So Full of Love	Shakey Graves
-18402	2	Glitter	070 Shake
-18515	4	Hippie Shake	K3
-18556	4	Hush	Kula Shaker
-19284	1	Shake, Rattle And Roll	Bill Haley & His Comets
-19285	7	Shakedown Street	Grateful Dead
-19286	3	Shakin'	Eddie Money
-20098	3	Cuando Te Lavas la Cara	Sergio Vega "El Shaka"
-20355	3	Future People	Alabama Shakes
-20757	6	La Pared	Shakira
-21744	2	Vuelve	Shakira
-22199	2	Can't Go to Hell	Sin Shake Sin
-22271	1	Cosas Raras	Sergio Vega "El Shaka"
-23371	2	Pienso en Ti	Shakira
-24927	2	Give Me Your Heart Tonight	Shakin' Stevens
-25598	3	Morrow	070 Shake
-26043	4	Shake a Leg	AC/DC
-26044	2	Shake Up Christmas	Train
-26045	2	Shakedown	Bob Seger
-28753	3	Shake It Up	The Cars
-28754	5	Shake Your Body (Down to the Ground)	The Jacksons
-28755	2	Shakedown	The Score
-28756	3	Shaky in the Knees	Grizfolk
-28800	3	Skin and Bones	070 Shake
-28957	4	Tattva	Kula Shaker
-29309	2	When Will I See You Again	Amtrac, Shakka
-30132	1	Early Morning Shakes	Whiskey Myers
-30343	2	Gimme All Your Love	Alabama Shakes
-31551	2	Shake, Shake, Shake	Bronze Radio Return
-31552	2	Shake The Sugar Tree	Pam Tillis
-31553	5	Shaken	LP
-31554	3	Shakermaker	Oasis
-34685	1	Shakin' All Over	Johnny Kidd & The Pirates
-34897	2	Taakey Olpo Kachhe Dakchhi	Mahtim Shakib
-35181	4	Under The Moon	070 Shake
-35771	3	Blackbird	Shake Shake Go
-36634	5	Hey Dude	Kula Shaker
-37385	2	Muchachita de Ojos Tristes	Sergio Vega "El Shaka"
-38527	5	Use Me	070 Shake, PVRIS
-38622	4	We Won't Be Shaken	Building 429
-39202	3	Break Me Shake Me	Savage Garden
-39902	4	God, I Hate Shakespeare	'Something Rotten' Male Ensemble, Brian D'Arcy James, John Cariani
-40144	6	I Cry Just a Little Bit	Shakin' Stevens
-41157	2	Pour Your Heart Out	070 Shake, RL Grime
-41416	2	Sex Ball	Shaka Ponk
-41428	4	Shakespeare in Love	Layla Kaylif
-41450	1	Shoegaze	Alabama Shakes
-42378	1	A Rockin' Good Way (to Mess Around and Fall in Love)	Shakin' Stevens
-43280	1	El Condor	Sergio Vega Y Sus Shakas Del Norte
-43723	3	Hipster Shakes	Black Pistol Fire
-45040	3	Rio Grande	Ikebe Shakedown
-45202	3	Shakalaka	K3
-45203	4	Shaky Ground	Freedom Fry
-46271	7	A Love Worth Waiting For	Shakin' Stevens
-46922	2	Como la Lluvia	Sergio Vega "El Shaka"
-48718	3	Nice To Have	070 Shake
-49327	4	Shake, Rattle and Roll	Big Joe Turner
-49328	7	Shake & Shake	sumika
-49329	4	Shake Your Love	Debbie Gibson
-49343	2	Shenandoah Shakedown	John R. Miller
-49922	2	Toneladas	Shakira
-50888	2	Built To Roam	Shakey Graves
-53589	5	Shake	Jesse McCartney
-53590	4	Shake Down	Jules Gaia
-53591	3	Shake It Out	Manchester Orchestra
-53592	2	Shake Your Bon-Bon	Ricky Martin
-53615	3	Shiver And Shake	Ryan Adams
-54784	1	5 Ways	Shakewell
-55409	3	Caught On Fire	Holmes, Roy Shakked
-55970	5	Eyes Like Yours (Ojos Así)	Shakira
-56043	3	Flight319	070 Shake
-56339	6	Hello	Shakespears Sister
-58210	3	Shake & Tumble	Firehouse
-58211	3	Shakin' Hands With the Holy Ghost	Blackberry Smoke
-58733	1	The Wayside	Tyler Bryant & the Shakedown
-60306	6	Dead Girl! (Shake My Head)	Alan Walker, Au/Ra
-60978	4	Guess Who	Alabama Shakes
-61130	1	Hippy Hippy Shake	Big Soul
-62023	2	Mariposas	Shakira
-62988	2	Shake Some Action	Flamin' Groovies
-65184	7	Devil's Keep	Tyler Bryant & the Shakedown
-65312	5	Dunes	Alabama Shakes
-66946	2	Marie, Marie	Shakin' Stevens
-67865	2	Rules	Shakira
-68022	3	Shake It Out	Glee Cast
-68023	5	Shake Me Like a Monkey	Dave Matthews Band
-68024	1	Shake Sugaree	Elizabeth Cotten and Brenda Evans
-68025	1	Shakin' In Them Boots	Jade Eagleson
-68026	3	Shakkhi	HIGHWAY
-68645	2	The Shakes	The Menzingers
-68854	2	Tu Boca	Shakira
-69694	3	Au, sza la la la	Shakin' Dudi
-70879	2	Fool	Shakira
-72117	5	Loca por Ti	Shakira
-72943	1	Pearl River	Johnny Shaker, Karney, Three 'N One
-72988	2	Piel de Angel	Sergio Vega Y Sus Shakas Del Norte
-73440	3	Shake It	Sakis Rouvas
-73441	2	Shaky Hands	The Vegabonds
-73894	4	Teardrops	Shakin' Stevens
-74603	5	When a Woman	Shakira
-75112	5	Animal City	Shakira
-75685	5	Coconut Tree	Shakira
-75769	2	Cosas del Amor	Sergio Vega "El Shaka"
-76106	4	Dreams for Plans	Shakira
-76687	1	Green Door	Shakin' Stevens
-78874	4	Rotten Ol' me	Shakey Graves
-79069	2	Shake Yer Head	Eraserheads
-79070	2	Shake Your Lonely	Twin Peaks
-79108	5	Shower Your Love	Kula Shaker
-79657	6	The Greatest Man That Ever Lived (Variations On A Shaker Hymn)	Weezer
-80216	3	What We Said	MAGIC!, Shakira
-80334	2	Word Of Mouth	Audiotree, Shakey Graves
-81065	2	Blood On The Bluegrass	Legendary Shack Shakers
-81217	4	California Shake	Margo Guryan
-82541	3	Hey You	Shakira
-82560	2	Hippy Hippy Shake	The Swinging Blue Jeans
-82974	6	Islands	Shakira
-83065	2	Joe	Alabama Shakes
-83442	6	Lonely Afternoon	Shakatak
-84041	3	Not For Radio	070 Shake, Diddy, Nas
-84050	4	Nothing Else Matters/Despedida Medley	Shakira
-84413	6	Protein Shake	Mickey Darling
-84788	3	Shake It	David Bowie
-84789	3	Shakespeare	Fink
-84790	3	Shaky Town	Jackson Browne
-85509	3	The Wind That Shakes the Barley	Solas
-85563	3	This Ole House	Shakin' Stevens
-85911	3	Watch Me	Bella Thorne, Cast of Shake It Up: Break It Down, Zendaya
-86210	3	You're History	Shakespears Sister
-86232	3	Your Embrace	Shakira
-87296	3	Costume Makes the Clown	Shakira
-87777	2	England Skies	Anaa, Shake Shake Go
-88225	2	Great Hosannah	Kula Shaker
-88712	4	I Might	Shakin' Stevens
-89693	3	Medicine	Blake Shelton, Shakira
-89779	3	Miss You	Alabama Shakes
-90923	2	Shake It	Big & Rich, The Lacs
-90924	1	Shakey Ground	The Temptations
-90925	1	Shaky Bridges	Sean McConnell, The McCrary Sisters
-91298	5	Streetwalkin'	Shakatak
-91504	2	Terminal B	070 Shake
-91584	4	The Earth Will Shake	Thrice
-92449	2	Ya No Me Preguntes	Sergio Vega "El Shaka"
-97388	3	Shake	Mando Diao
-97389	2	Shake It Out	Free Cake For Every Creature
-97390	3	Shaktimaan	Seedhe Maut, Sez on the Beat
-97567	2	So Long Baby Goodbye	Shakin' Stevens
-98185	3	The Shimmie Shake!	The Wiggles
-98487	5	Twist It, Shake It. Rock & Roll	Trudy and the Romance
-99810	5	Boig per Tu	Shakira
-101696	5	I Just Want to Feel Something	The Shakes
-103327	2	O Death	Monica Martin, Shakey Graves
-103471	5	Over My Head	Alabama Shakes
-103716	1	Purple Walls	070 Shake
-104113	4	Shake It	Iain Matthews
-104114	2	Shake, Rattle and Roll	Elvis Presley
-104115	1	Shake Your Money Maker	Elmore James
-104155	3	Shirley	Shakin' Stevens
-105158	3	Timor	Shakira
-106725	2	Boom Shak A-Tack	Born Jamericans
-110752	2	Pop It, Shake It	Mustard, YG
-112880	6	Why	Shakra
-113251	3	Adi Shakti	Snatam Kaur
-113933	3	Breaking Up My Heart	Shakin' Stevens
-114486	9	Dark Is the Night	Shakatak
-116673	4	Let's Shake	Teenage Head
-117986	3	Prayas	Pratik Shakya, Yabesh Thapa
-118524	7	Shake for Me	Stevie Ray Vaughan
-118525	1	Shake It Off	Ryan Adams
-118526	1	Shakedown on 9th Street	Ryan Adams
-118527	1	Shaking The Tree	Peter Gabriel
-121404	5	Can't Stop Myself from Loving You	William Shakespeare
-123368	2	I Don't Care	Shakespears Sister
-123507	1	I've Got A Secret (Didn't We Shake Sugaree)	Fred Neil
-123750	3	It's Raining	Shakin' Stevens
-125211	2	Om Shakti Om	Trevor Hall
-125721	2	Rattlesnake Shake	Fleetwood Mac
-126077	2	Shake	Otis Redding
-126078	4	Shake It For Me	2 Chainz, Austin Mahone
-126079	1	Shake Sugaree	Rhiannon Giddens
-128421	3	Altered Native Soul	Shaka Ponk
-131615	2	Jontrona	Ahmed Shakib, Tanveer Evan
-131753	1	Knight on the Town	Kula Shaker
-132462	3	Menaklukkan Dunia	Once Mekel, Shakira Jasmine
-134031	4	Shake 'Em on Down	R.L. Burnside
-134032	10	Shaker Song	The Manhattan Transfer
-135189	2	Tired of Toein' the Line	Shakin' Stevens
-137882	3	Don't Tell Me Your Troubles	Shakin' Stevens
-138043	3	El Capo del Desierto	Sergio Vega Y Sus Shakas Del Norte
-138554	4	Get It Started	Pitbull, Shakira
-139295	2	I'll Be Satisfied	Shakin' Stevens
-140771	2	Modern Shakes	Banner Pilot
-140778	2	Mona Lisa	Shakin' Stevens
-141305	3	One in a Million	Buffalo Hunt, Shakey Graves, Texino
-142241	4	SHAKE	CNBLUE
-142242	4	Shakin' It Loose	REO Speedwagon
-142243	2	Shaking Through	R.E.M.
-143957	7	What Do You Want to Make Those Eyes at Me For?	Shakin' Stevens
-145155	4	Billy Shakes	The Symposium
-145501	2	CB Song	Legendary Shack Shakers
-149774	3	Pase Y Pase	Sergio Vega "El Shaka"
-150436	3	Sea of Love	Shakin' Stevens
-150513	3	Shake It Off	Wilco
-150514	5	Shake Shake Shake	The Sounds
-150515	2	Shake Your Magnolia	Blackberry Smoke
-151407	3	The Greatest	Alabama Shakes
-151880	6	Tu Sais Je T'aime	Dato Shake
-154426	2	Doors to Heaven	Shake Shake Go
-156521	4	Last Alone	Shaka Ponk
-156716	1	Lipstick, Powder and Paint	Shakin' Stevens
-157191	2	Mientras Me Llega La Hora	Sergio Vega "El Shaka"
-157364	4	My Hands Are Shaking	Sondre Lerche
-158731	2	Shaka Slack Key - Instrumental	Keola Beamer, George Winston
-158732	5	Shake Dog Shake	The Cure
-158733	5	Shakedown Cruise	Jay Ferguson
-160016	2	Turning Away	Shakin' Stevens
-161078	3	All in Time	Shake Shake Go
-163223	3	Gitana	Shakira
-163630	2	Hippy Hippy Shake	The Georgia Satellites
-163796	5	Hurts So Bad	Holmes, Roy Shakked
-166019	1	Para Amarte	Sergio Vega "El Shaka"
-166020	2	Para Reconquistarte	Sergio Vega Y Sus Shakas Del Norte
-166685	3	Scarify	Shaka Ponk
-166785	3	Shake It Off	Walk off the Earth
-166786	2	Shake the Foundation	Joe Pace
-166787	3	Shake The Sand	Luke Bryan
-166788	3	Shake This Feeling	Switchfoot
-166789	2	Shake Your Money-Maker	The Paul Butterfield Blues Band
-166790	2	Shakers and Movers	Midnight Oil
-166791	4	Shakin' All Over	The Who
-171004	2	El Shakes	Idlehands
-172176	1	Hot Dog	Shakin' Stevens
-175359	5	Shake And Crawl	The House of Love
-175360	2	Shake Your Moneymaker	Fleetwood Mac
-175361	1	Shakin' All Over	Eilen Jewell
-176448	6	The Shaking of Leaves	Into It. Over It.
-176593	3	This Town	Shakey Graves, Trixie Mattel
-176717	2	Too Good to Be True	Shakra
-177696	2	108 Battles (Of The Mind)	Kula Shaker
-177730	2	500 (Shake Baby Shake)	Lush
-179076	3	Come Back and Shake Me	Clodagh Rodgers
-179731	3	El Barranquillero	Sergio Vega "El Shaka"
-181461	2	It All Comes Round	Shakin' Stevens
-181944	4	Le monologue shakespearien	Vincent Delerm
-182516	2	Mendigo De Amor	Sergio Vega "El Shaka"
-183176	2	Oh so Shaky	Charley Crockett
-184250	8	Shake Me Awake	Early Eyes
-184251	2	Shakin' Shakin' Shakes	Los Lobos
-184252	2	Shakin' Street	MC5
-184253	3	Shaking	Hazel English
-184254	2	Shaking Paper	Cat Power
-186606	2	Zapatos Nuevos	Sergio Vega "El Shaka"
-187996	3	Coexist	Sin Shake Sin
-188881	2	Every Time Our Earth Shakes	Our Last Night
-189432	2	Goodbye Cruel World	Shakespears Sister
-190394	4	Invisibly Shaken	Rodney Atkins
-190453	2	It's Late	Shakin' Stevens
-193130	5	Shake a Tail Feather	James & Bobby Purify
-193131	2	Shaky Hands	VACAY
-193188	1	Shiver and Shake	The Cure
-193637	2	Strictly Game	Harlem Shakes
-194089	2	The Hippy Hippy Shake	The Beatles
-194219	4	The Shakes	Atlas Sound
-194946	2	We Are Now	Shake Shake Go
-195053	4	What's Shakin' on the Hill	Nick Lowe
-198801	1	Hum Ko Man Ki Shakti Dena	Vani Jairam
-198859	1	I Can't Shake the Stranger Out of You	Lavender Country
-199918	2	Let's Shake Hands	The White Stripes
-202035	4	Shake Me (Awake)	The Dear Hunter
-202036	1	Shake Me Up	MAGIC GIANT
-202037	5	Shake Your Heads	Accept
-202038	3	Shakespeare	Canova
-202039	3	Shaking the Can	Peach Fuzz
-202071	3	She Shakes Me	Great White
-207535	3	Hollow Man - Pts. 1 & 2	Kula Shaker
-208337	2	Kaha Ma Jaau	Rohit Shakya, Swoopna Suman, Yodda
-210446	3	Quisiera Gritar	Sergio Vega "El Shaka"
-210947	4	Shake	The Creepshow
-210948	4	Shake a Hand	Elvis Presley
-210949	3	Shake The Dust Off	Sean Curran
-210950	2	Shake the World	Finding Favour
-210951	2	Shake Up The Shadows	Hot Water Music
-210952	2	Shaker Hymns	Dry the River
-210953	2	Shakin'	Sawyer Brown
-211314	2	Soul Shake	Danielle Nicole, The Painkillers, Tommy Castro
-216304	4	Hip Shakin' Mama	Irma Thomas
-216494	4	I Can't Shake	Tiny Moving Parts
-217714	3	Long Tall Sally / Whole Lotta Shakin' Goin' On / Your Mama Don't Dance / Flip Flop and Fly / Jailhouse Rock / Hound Dog	Elvis Presley
-219409	4	Run Silent	Shakespears Sister
-219648	2	Shake	Small Faces
-219649	1	Shake It	Yeah Yeah Yeahs
-219650	2	Shake the Ground	Cherri Bomb
-221277	5	Velkommen Hjem	Shaka Loveless, Suspekt
-222852	1	Bonnie Taylor Shake Down...2K4	Hellogoodbye
-223481	3	Dance In Your Shadow	Kula Shaker
-223862	3	Drop In The Sea	Kula Shaker
-226571	2	Mary Anne With The Shaky Hand	The Who
-227009	3	Never Shakes Never Will	Kirk Sauers, The Wood Drake Sessions
-228269	3	Shake and Tremble	Django Django
-228270	2	Shake Me	Millencolin
-228271	4	Shake My Heart	YUI
-228272	6	Shaking	Our Lady Peace
-236613	5	Rompan Todo (Break It All)	Los Shakers
-236858	2	Shake A Hand	Paul McCartney
-236859	2	Shaking Hands With Elvis	Allison Ponthier
-236860	3	Shaking My Hips	Eliott
-237119	3	Somebody	The Shakes
-237504	3	Take Me to the Sea	Shake Shake Go
-237929	2	The Sad Bag Of Shaky Jake	Humble Pie
-243491	2	Love in Separation	Kula Shaker
-245275	2	Shake and Pop	Nick Lowe
-245276	1	Shake That Thing	The Sensational Alex Harvey Band
-245277	2	Shakin'	HAPPY LANDING
-245278	3	Shaking in the Dead of Night	Vinyl Theatre
-245830	3	Sunlight	Harlem Shakes
-246373	6	The Way You Make Me Shake	Patent Pending
-250759	2	I Lost Myself	Roy Shakked
-252558	1	Not Alone	Shaker Hymns
-253635	3	Shake off the Demon	Brewer & Shipley
-253636	2	Shaking Hands	Senses Fail
-254309	5	Temptation	Shakka
-255230	1	Wake Me, Shake Me	The Coasters
-255540	2	Whole Lot Of Shakin' Goin' On	Wanda Jackson
-257423	1	Deep in the West	Shake Russell
-259271	5	Infinite Sun	Kula Shaker
-261836	3	Shake Our Tree	The Rosebuds
-261837	5	Shake That Tambourine	Elvis Presley
-261838	4	Shake the Foundation	Clint Brown
-261839	4	Shakin'	Remo Drive
-261840	4	Shaking up Orange Street	Prince Buster
-261841	4	Shaky Jesus	Dave Hause
-261873	3	She Wolf	Shakira
-263705	1	Whole Lotta Shakin' Goin' On	Ricky Nelson
-265579	3	Doin' Time	Imani Williams, Shakka
-266733	2	Hippy Hippy Shake	The Ronski Gang
-269424	5	Pulanglah	Dato Shake
-269886	4	Shake A Little	Bonnie Raitt
-269887	1	Shake the Sugar Tree - The Voice Performance	Danielle Bradbery
-269924	4	She's My Shaker	Jon Fratelli
-270085	2	Snow Days	Trip Shakespeare
-270189	2	Soon	Shake Shake Go
-270301	4	Stitch It Up	Tyler Bryant & the Shakedown
-270596	4	The Best Christmas of Them All	Shakin' Stevens
-271084	3	Toolmaster Of Brainerd	Trip Shakespeare
-271930	5	Yours to Shake	Greylag
-273279	1	Crooked Shake	Ryan Adams
-275590	1	Lawdy Miss Clawdy	Shakin' Stevens
-275674	3	Let's Shake	Dan Zanes, Friends
-277578	3	Shake A Heartache	Aaron Watson
-277579	4	Shake a Tail Feather	Mitch Ryder and The Detroit Wheels
-277580	3	Shake Her	Fickle Friends
-277581	3	Shake Up Your Soul	Vega
-278620	2	There's Nothing Better	REAL DAZE, Shake Shake Go
-278898	3	Two Silver Hearts	Shake Russell
-280321	3	Bible, Candle and Skull	Legendary Shack Shakers
-281178	4	Does Your Mother Know	The Shaken Bakers
-283921	2	Moving, Shaking	Great Lake Swimmers
-285206	2	Shake the Ground	Authority Zero
-285207	2	Shaken	Jackie Greene
-285208	5	Shaken	Hawk Nelson
-285209	2	Shakin' That Tailgate	Trailer Choir
-285210	3	Shaking	Melissa Etheridge
-286529	3	Turtledove	Trip Shakespeare
-291236	3	Malas Mo	Protein Shake
-292736	3	Shake It Up	Lee Aaron
-292737	2	Shake the Walls	Amanda Shires
-293404	2	Thank You	Shakka
-293471	4	The Crane	Trip Shakespeare
-293769	2	These White Walls	Swear and Shake
-295441	3	Beyond the Illusion	Shakin' Stevens
-296615	2	Fair Shake	Foster And Lloyd
-297489	5	I'll Be Home This Christmas	Shakin' Stevens
-298742	3	Milk Shakin' Mama	Dan Hicks & His Hot Licks
-300016	1	Shake It Off	The Gospel Whiskey Runners
-300017	6	Shake That Brass	Amber Liu
-300018	3	Shake That Bubble	Young & Divine
-300019	3	Shake the Tree	Autograph
-302260	1	Angel Lust	Legendary Shack Shakers
-302806	4	Can't Shake Jesus	Ricky Skaggs
-303453	3	Drummer Like Me	Trip Shakespeare
-304997	4	Johnnie	Swear and Shake
-305388	2	Like The Old Me	Tyler Bryant & the Shakedown
-305642	4	Marbles	Swear and Shake
-307001	2	Shake, Rattle And Roll	Patsy Cline
-310942	2	High Noon	Kula Shaker
-313387	3	Shake It Out	Tilly And The Wall
-313388	3	Shaking Feeling	The Swinging Blue Jeans
-314138	3	The Shake	Kisschasy
-314139	2	The Shakes	A Will Away
-314496	2	Unlucky Lady	Trip Shakespeare
-317088	1	Help Me Shake It	Graham Parker & The Rumour
-319442	3	Shake	Sam Cooke
-319443	3	Shaker	Acetone
-319444	3	Shaking Someone's Outstretched Hand	Trey Anastasio
-320026	2	The Hippy Hippy Shake	Mud
-321794	5	Can't Shake It	Kate Miller-Heidke
-324308	3	Late	Trip Shakespeare
-325331	3	Only Love	Kula Shaker
-325997	2	Shake It	The Wedding Present
-325998	3	Shake It Off	Krystal Meyers
-325999	1	Shake Your Diamonds	The Rentals
-326000	4	Shakedown	Bobby Fuller
-326001	3	Shakespeare Lied	Red Goodbye
-326002	2	Shakey Ground	Will And The People
-326044	3	Shimmy Shake	The Velveteins
-326438	4	Sunburns	The Shaky Hands
-326562	1	Tear Us Apart	Swear and Shake
-327198	3	Um Pouco De Amor (Un Poco De Amor) - Portugues	Shakira
-327845	2	Your Ma Said You Cried in Your Sleep Last Night	Shakin' Stevens
-330044	4	Ganyan	Protein Shake
-330920	2	If You Miss Me	Trip Shakespeare
-331154	3	Jill Can Drive	Trip Shakespeare
-332247	2	Nena Baila Shake	Los Datsuns
-333007	3	Reception	Trip Shakespeare
-333404	5	Shake Hands with Your Uncle Max	Allan Sherman
-333405	4	Shake Tramp	Marianas Trench
-333406	2	Shakin' All Over (Rerecorded)	Chad Allan & The Guess Who
-334336	3	The Shake of Big Hands	Poi Dog Pondering
-335482	2	33 Crows	Kula Shaker
-335900	3	As The World Shakes	Hillsong Kids
-336390	2	California Earthquake (A Whole Lotta Shakin' Goin' On)	Rodney Crowell
-337069	2	Don't Knock Upon My Door	Shakin' Stevens
-339475	2	Look At The Moon	Trip Shakespeare
-339850	3	Modern Blues	Kula Shaker
-340979	5	Ruby	Kula Shaker
-341193	2	Shake It Off	Tiffany Alvord
-341194	1	Shake The Dust	Highway Women
-341195	5	Shake the Ground	Glenn Hughes
-341196	1	Shake Your Money Maker	George Thorogood & The Destroyers
-341197	4	Shakespeare Songs, Op. 80: I. Under the Greenwood Tree	Chœur de chambre Les Eléments, Corine Durous, Joël Suhubiette
-341198	1	Shaking Of The Sheets	Steeleye Span
-342040	2	The Light	Swear and Shake
-342357	2	Today You Move	Trip Shakespeare
-343205	2	You Wouldn't Know Me	Shake Russell
-343967	6	Being and Time	Swear and Shake
-344189	4	Breaking and Shaking	Hippie Sabotage, Linnea Olsson
-344398	3	Cavalry	Kula Shaker
-344632	1	Cool Shake	The Del-Vikings
-344994	2	Don't Shake Me Lucifer	Roky Erickson
-347120	2	Lady Shakespeare's Bomb	Kingmaker
-348199	5	Not Be Shaken	Vineyard Music
-349202	2	Shake	The Hound + The Fox
-349203	2	Shake It and Break It	Devil in a Woodpile
-349204	2	Shake That Devil	Joan Osborne
-349205	3	Shake & twist	Spazzys
-349206	2	Shake You Loose	Spafford
-349802	4	Take Me, Shake Me, Wake Me	Silver Convention
-350158	2	The Sleepless	The Shaky Hands
-350376	2	Tomorrow	Shakey Graves
-351036	3	Will You Be Found	Trip Shakespeare
-353289	1	Fakey Shaky Parts (Parody of "Achy Breaky Heart")	ApologetiX
-353354	3	Figure It Out	Kula Shaker
-353936	4	Here Come My Demons	Kula Shaker
-354615	2	It's Good for You Baby	Shakin' Stevens
-354636	2	It was a Lover and his Lass	Royal Shakespeare Company
-355680	4	Move	Shakin' Stevens
-356906	3	Shake	The Stone Coyotes
-356907	5	Shake	Heavy English
-356908	2	Shake a Heartache	Sam Outlaw
-356909	2	Shake A Shot	Miles Benjamin Anthony Robinson
-358837	3	Winters Call	Kula Shaker
-359695	3	Barbara Ella	Kula Shaker
-359854	1	Birthday Ni BJ	Protein Shake
-360161	2	Case of the Shakes	Dr. Feelgood
-360678	2	Did It Again	Shakira
-362806	2	King Snake Shake	Dr. Hector, The Groove Injectors
-364956	2	Shake Me	Melissa Payne
-365098	2	Sing a Worried Song	Legendary Shack Shakers
-365562	2	Take It, Shake It, Break My Heart	Vanity Fare
-366711	2	Whales Sing	The Shaky Hands
-366850	3	Why and How Come	The Shaky Hands
-367233	4	A Letter to You	Shakin' Stevens
-368250	3	Can't Shake It	The Push Stars
-368495	2	Come See About Me	Shakin' Stevens
-368951	3	Don't Ask Me Love	The Shakers
-369700	1	Give It Up To Me	Lil Wayne, Shakira
-370415	2	I'm Alive	The Shaky Hands
-373340	1	Shake It	Rick Danko
-373341	4	Shake It Off	El Perro del Mar
-373342	4	Shakespeare's Got a Gun	Dan Bern
-375522	4	You Shake Me Up	Shakin' Stevens
+1865	3	Ojos Así	Shakira
+1923	3	Te Felicito	Rauw Alejandro, Shakira
+2229	5	Perro Fiel	Nicky Jam, Shakira
+2392	4	Clandestino	Maluma, Shakira
+2771	5	Beautiful Liar	Beyoncé, Shakira
+2811	3	Deja vu	Prince Royce, Shakira
+3073	4	Rabiosa	Pitbull, Shakira
+3615	2	Moscas en la Casa	Shakira
+4226	3	Me Gusta	Anuel AA, Shakira
+4241	3	Millonario De Amor	Sergio Vega "El Shaka"
+4397	6	Te lo agradezco, pero no	Alejandro Sanz, Shakira
+4957	3	Shakin' Hands	Nickelback
+5256	4	DON'T YOU WORRY	Black Eyed Peas, David Guetta, Shakira
+5501	3	Naan Nee	Dhee, Santhosh Narayanan, Shakthisree Gopalan
+5633	2	Shake It Out	Florence + The Machine
+6348	3	No Creo	Shakira
+6433	4	Que Me Quedes Tú	Shakira
+6699	4	Acrostico	Shakira
+6721	2	Amarillo	Shakira
+6736	2	Antologia	Shakira
+6785	4	Broken Record	Shakira
+6787	3	Bruta Ciega Sordomuda	Shakira
+6810	4	Chantaje	Shakira
+6812	1	Chasing Shadows	Shakira
+6848	4	Cut me Deep	Shakira
+6857	1	Dare la la la	Shakira
+6860	2	Dearly Departed	Shakey Graves
+6870	2	Devocion	Shakira
+6871	5	Dia de Enero	Shakira
+6872	2	Dia Especial	Shakira
+6894	2	Donde Estás Corazón	Shakira
+6895	1	Dont Bother	Shakira
+6896	5	Dont Wait Up	Shakira
+6920	5	El octavo Dia	Shakira
+6930	5	En Tus Pupilas	Shakira
+6932	4	Escondite Ingles	Shakira
+6933	3	Estoy Aquí	Shakira
+6989	5	Gypsy	Shakira
+7007	4	Hay Amores	Shakira
+7035	2	How Do You Do	Shakira
+7073	3	Illegal	Shakira
+7078	1	Inevitable	Shakira
+7085	2	Je laime a Mourir la Quiero a Morir	Shakira
+7114	1	Las Caderas no Mienten	Shakira
+7115	3	Las de la intuicion	Shakira
+7129	6	Lo Hecho Esta Hecho	Shakira
+7130	3	Lo Imprescindible	Shakira
+7132	6	Lo que Más	Shakira
+7175	2	Me Enamoré	Shakira
+7193	2	Mon amour	Shakira
+7201	5	Nada	Shakira
+7209	5	No	Shakira
+7214	5	No Joke	Shakira
+7225	3	Nunca me Acuerdo de Olvidarte	Shakira
+7232	7	Obtener un si	Shakira
+7254	2	Para Amarte	Shakira
+7328	2	Se Quiere se Mata	Shakira
+7374	2	Soltera	Shakira
+7375	5	Sombra de Ti	Shakira
+7386	5	Soy Tu Amante Y Que	Sergio Vega "El Shaka"
+7437	5	The Day and The Time	Shakira
+7450	4	The One Thing	Shakira
+7478	5	Try Everything	Shakira
+7479	5	Tu	Shakira
+7488	1	Ultima	Shakira
+7527	3	When Will I See You Again	Shakka
+7529	4	Whenever Wherever	Shakira
+7558	5	You Dont Care About me	Shakira
+7778	2	Don't Bother	Shakira
+7785	4	Dónde Están los Ladrones	Shakira
+8896	3	Heart Shaker	TWICE
+9025	5	La Número 20	Sergio Vega "El Shaka"
+9294	5	Shake Your Groove Thing	Peaches & Herb
+9614	1	Always Alright	Alabama Shakes
+9628	3	Antes de las Seis	Shakira
+10448	3	Que Vuelvas	Shakira
+10496	3	Sale el Sol	Shakira
+10526	2	Shake It Off	Mariah Carey
+11874	4	Sound & Color	Alabama Shakes
+11927	6	Te Dejo Madrid	Shakira
+12026	4	Un Poco de Amor	Shakira
+13067	2	Poem to a Horse	Shakira
+14378	2	Me Gusta Estar Contigo	Sergio Vega "El Shaka"
+14450	2	My Name Is Stain	Shaka Ponk
+14676	2	Roll The Bones	Audiotree, Shakey Graves
+14732	3	Shake Me	Cinderella
+14733	2	Shake My Sillies Out	Raffi
+15501	3	Don't Wait Up	Shakira
+16489	2	Shake	The Head And The Heart
+16490	5	(Shake, Shake, Shake) Shake Your Booty	KC & The Sunshine Band
+16633	3	Te Espero Sentada	Shakira
+16635	2	Te Necesito	Shakira
+16701	2	This Feeling	Alabama Shakes
+16902	4	You Drive Me Crazy	Shakin' Stevens
+17956	5	Man Down	Aluna, AlunaGeorge, Shakka
+18258	2	Quiero	Shakira
+18390	4	Shake Ya Ass	Mystikal, Pharrell Williams
+18391	3	Shakerando	Rhove
+18670	4	Trap	Maluma, Shakira
+18902	4	A World So Full of Love	Shakey Graves
+19549	2	Glitter	070 Shake
+19662	4	Hippie Shake	K3
+19707	4	Hush	Kula Shaker
+20485	1	Shake, Rattle And Roll	Bill Haley & His Comets
+20486	7	Shakedown Street	Grateful Dead
+20487	3	Shakin'	Eddie Money
+21353	3	Cuando Te Lavas la Cara	Sergio Vega "El Shaka"
+21633	3	Future People	Alabama Shakes
+22059	6	La Pared	Shakira
+23124	2	Vuelve	Shakira
+23621	2	Can't Go to Hell	Sin Shake Sin
+23704	1	Cosas Raras	Sergio Vega "El Shaka"
+24913	2	Pienso en Ti	Shakira
+26577	2	Give Me Your Heart Tonight	Shakin' Stevens
+27281	3	Morrow	070 Shake
+27752	4	Shake a Leg	AC/DC
+27753	2	Shake Up Christmas	Train
+27754	2	Shakedown	Bob Seger
+27755	2	Shakespeare Sister	The Smiths
+30579	3	Shake It Up	The Cars
+30580	5	Shake Your Body (Down to the Ground)	The Jacksons
+30581	2	Shakedown	The Score
+30582	3	Shaky in the Knees	Grizfolk
+30627	3	Skin and Bones	070 Shake
+30788	4	Tattva	Kula Shaker
+31155	2	When Will I See You Again	Amtrac, Shakka
+32076	1	Early Morning Shakes	Whiskey Myers
+32301	2	Gimme All Your Love	Alabama Shakes
+33638	2	Shake, Shake, Shake	Bronze Radio Return
+33639	2	Shake The Sugar Tree	Pam Tillis
+33640	5	Shaken	LP
+33641	3	Shakermaker	Oasis
+36848	1	Shakin' All Over	Johnny Kidd & The Pirates
+37061	2	Taakey Olpo Kachhe Dakchhi	Mahtim Shakib
+37345	4	Under The Moon	070 Shake
+37951	3	Blackbird	Shake Shake Go
+38861	5	Hey Dude	Kula Shaker
+39630	2	Muchachita de Ojos Tristes	Sergio Vega "El Shaka"
+40820	5	Use Me	070 Shake, PVRIS
+40918	4	We Won't Be Shaken	Building 429
+41532	3	Break Me Shake Me	Savage Garden
+42311	4	God, I Hate Shakespeare	'Something Rotten' Male Ensemble, Brian D'Arcy James, John Cariani
+42562	6	I Cry Just a Little Bit	Shakin' Stevens
+43660	2	Pour Your Heart Out	070 Shake, RL Grime
+43935	2	Sex Ball	Shaka Ponk
+43947	4	Shakespeare in Love	Layla Kaylif
+43970	1	Shoegaze	Alabama Shakes
+44951	1	A Rockin' Good Way (to Mess Around and Fall in Love)	Shakin' Stevens
+45980	1	El Condor	Sergio Vega Y Sus Shakas Del Norte
+46484	3	Hipster Shakes	Black Pistol Fire
+47992	3	Rio Grande	Ikebe Shakedown
+48173	3	Shakalaka	K3
+48174	4	Shaky Ground	Freedom Fry
+49326	7	A Love Worth Waiting For	Shakin' Stevens
+49999	2	Como la Lluvia	Sergio Vega "El Shaka"
+51846	3	Nice To Have	070 Shake
+52493	4	Shake, Rattle and Roll	Big Joe Turner
+52494	7	Shake & Shake	sumika
+52495	4	Shake Your Love	Debbie Gibson
+52509	2	Shenandoah Shakedown	John R. Miller
+53099	2	Toneladas	Shakira
+54086	2	Built To Roam	Shakey Graves
+56826	5	Shake	Jesse McCartney
+56827	4	Shake Down	Jules Gaia
+56828	3	Shake It Out	Manchester Orchestra
+56829	2	Shake Your Bon-Bon	Ricky Martin
+56852	3	Shiver And Shake	Ryan Adams
+58042	1	5 Ways	Shakewell
+58709	3	Caught On Fire	Holmes, Roy Shakked
+59324	5	Eyes Like Yours (Ojos Así)	Shakira
+59401	3	Flight319	070 Shake
+59707	6	Hello	Shakespears Sister
+61712	3	Shake & Tumble	Firehouse
+61713	3	Shakin' Hands With the Holy Ghost	Blackberry Smoke
+62263	1	The Wayside	Tyler Bryant & the Shakedown
+63908	6	Dead Girl! (Shake My Head)	Alan Walker, Au/Ra
+64608	4	Guess Who	Alabama Shakes
+64763	1	Hippy Hippy Shake	Big Soul
+65693	2	Mariposas	Shakira
+66693	2	Shake Some Action	Flamin' Groovies
+69164	7	Devil's Keep	Tyler Bryant & the Shakedown
+69308	5	Dunes	Alabama Shakes
+71216	2	Marie, Marie	Shakin' Stevens
+72370	2	Rules	Shakira
+72556	3	Shake It Out	Glee Cast
+72557	5	Shake Me Like a Monkey	Dave Matthews Band
+72558	1	Shake Sugaree	Elizabeth Cotten and Brenda Evans
+72559	1	Shakin' In Them Boots	Jade Eagleson
+72560	3	Shakkhi	HIGHWAY
+73257	2	The Shakes	The Menzingers
+73490	2	Tu Boca	Shakira
+74501	3	Au, sza la la la	Shakin' Dudi
+75841	2	Fool	Shakira
+77170	5	Loca por Ti	Shakira
+78119	1	Pearl River	Johnny Shaker, Karney, Three 'N One
+78173	2	Piel de Angel	Sergio Vega Y Sus Shakas Del Norte
+78688	3	Shake It	Sakis Rouvas
+78689	2	Shaky Hands	The Vegabonds
+79186	4	Teardrops	Shakin' Stevens
+79970	5	When a Woman	Shakira
+80570	5	Animal City	Shakira
+81263	5	Coconut Tree	Shakira
+81375	2	Cosas del Amor	Sergio Vega "El Shaka"
+81804	4	Dreams for Plans	Shakira
+82552	1	Green Door	Shakin' Stevens
+85221	4	Rotten Ol' me	Shakey Graves
+85440	2	Shake Yer Head	Eraserheads
+85441	2	Shake Your Lonely	Twin Peaks
+85483	5	Shower Your Love	Kula Shaker
+86091	6	The Greatest Man That Ever Lived (Variations On A Shaker Hymn)	Weezer
+86740	3	What We Said	MAGIC!, Shakira
+86860	2	Word Of Mouth	Audiotree, Shakey Graves
+87624	2	Blood On The Bluegrass	Legendary Shack Shakers
+87778	4	California Shake	Margo Guryan
+89145	3	Hey You	Shakira
+89164	2	Hippy Hippy Shake	The Swinging Blue Jeans
+89589	6	Islands	Shakira
+89681	2	Joe	Alabama Shakes
+90064	6	Lonely Afternoon	Shakatak
+90680	3	Not For Radio	070 Shake, Diddy, Nas
+90689	4	Nothing Else Matters/Despedida Medley	Shakira
+91058	6	Protein Shake	Mickey Darling
+91442	3	Shake It	David Bowie
+91443	3	Shakespeare	Fink
+91444	3	Shaky Town	Jackson Browne
+92182	3	The Wind That Shakes the Barley	Solas
+92237	3	This Ole House	Shakin' Stevens
+92595	3	Watch Me	Bella Thorne, Cast of Shake It Up: Break It Down, Zendaya
+92900	3	You're History	Shakespears Sister
+92923	3	Your Embrace	Shakira
+94082	3	Costume Makes the Clown	Shakira
+94661	2	England Skies	Anaa, Shake Shake Go
+95149	2	Great Hosannah	Kula Shaker
+95653	4	I Might	Shakin' Stevens
+96729	3	Medicine	Blake Shelton, Shakira
+96824	3	Miss You	Alabama Shakes
+98091	2	Shake It	Big & Rich, The Lacs
+98092	1	Shakey Ground	The Temptations
+98093	1	Shaky Bridges	Sean McConnell, The McCrary Sisters
+98493	5	Streetwalkin'	Shakatak
+98722	2	Terminal B	070 Shake
+98802	4	The Earth Will Shake	Thrice
+99732	2	Ya No Me Preguntes	Sergio Vega "El Shaka"
+104766	3	Shake	Mando Diao
+104767	2	Shake It Out	Free Cake For Every Creature
+104768	3	Shaktimaan	Seedhe Maut, Sez on the Beat
+104948	2	So Long Baby Goodbye	Shakin' Stevens
+105577	3	The Shimmie Shake!	The Wiggles
+105882	5	Twist It, Shake It. Rock & Roll	Trudy and the Romance
+107331	5	Boig per Tu	Shakira
+109461	5	I Just Want to Feel Something	The Shakes
+111340	2	O Death	Monica Martin, Shakey Graves
+111513	5	Over My Head	Alabama Shakes
+111798	1	Purple Walls	070 Shake
+112246	4	Shake It	Iain Matthews
+112247	2	Shake, Rattle and Roll	Elvis Presley
+112248	1	Shake Your Money Maker	Elmore James
+112293	3	Shirley	Shakin' Stevens
+113390	3	Timor	Shakira
+115075	2	Boom Shak A-Tack	Born Jamericans
+119186	2	Pop It, Shake It	Mustard, YG
+121352	6	Why	Shakra
+121734	3	Adi Shakti	Snatam Kaur
+122444	3	Breaking Up My Heart	Shakin' Stevens
+123015	9	Dark Is the Night	Shakatak
+125298	4	Let's Shake	Teenage Head
+126673	3	Prayas	Pratik Shakya, Yabesh Thapa
+127234	7	Shake for Me	Stevie Ray Vaughan
+127235	1	Shake It Off	Ryan Adams
+127236	1	Shakedown on 9th Street	Ryan Adams
+127237	1	Shaking The Tree	Peter Gabriel
+130303	5	Can't Stop Myself from Loving You	William Shakespeare
+132416	2	I Don't Care	Shakespears Sister
+132565	1	I've Got A Secret (Didn't We Shake Sugaree)	Fred Neil
+132831	3	It's Raining	Shakin' Stevens
+134412	2	Om Shakti Om	Trevor Hall
+134963	2	Rattlesnake Shake	Fleetwood Mac
+135351	2	Shake	Otis Redding
+135352	4	Shake It For Me	2 Chainz, Austin Mahone
+135353	1	Shake Sugaree	Rhiannon Giddens
+135354	4	Shake The Disease	Depeche Mode
+137860	3	Altered Native Soul	Shaka Ponk
+141233	2	Jontrona	Ahmed Shakib, Tanveer Evan
+141374	1	Knight on the Town	Kula Shaker
+142124	3	Menaklukkan Dunia	Once Mekel, Shakira Jasmine
+143774	4	Shake 'Em on Down	R.L. Burnside
+143775	2	Shake Sugaree	Bob Dylan
+143776	10	Shaker Song	The Manhattan Transfer
+144978	2	Tired of Toein' the Line	Shakin' Stevens
+147732	3	Don't Tell Me Your Troubles	Shakin' Stevens
+147898	3	El Capo del Desierto	Sergio Vega Y Sus Shakas Del Norte
+148414	4	Get It Started	Pitbull, Shakira
+149156	2	I'll Be Satisfied	Shakin' Stevens
+150638	2	Modern Shakes	Banner Pilot
+150645	2	Mona Lisa	Shakin' Stevens
+151175	3	One in a Million	Buffalo Hunt, Shakey Graves, Texino
+152124	4	SHAKE	CNBLUE
+152125	4	Shakin' It Loose	REO Speedwagon
+152126	2	Shaking Through	R.E.M.
+153853	7	What Do You Want to Make Those Eyes at Me For?	Shakin' Stevens
+155110	4	Billy Shakes	The Symposium
+155489	2	CB Song	Legendary Shack Shakers
+159211	3	Mary Anne With The Shaky Hands	The Who
+160146	3	Pase Y Pase	Sergio Vega "El Shaka"
+160847	3	Sea of Love	Shakin' Stevens
+160926	3	Shake It Off	Wilco
+160927	5	Shake Shake Shake	The Sounds
+160928	2	Shake Your Magnolia	Blackberry Smoke
+161872	3	The Greatest	Alabama Shakes
+162382	6	Tu Sais Je T'aime	Dato Shake
+162905	3	Whole Lotta Shakin Going On	Elvis Presley
+165121	2	Doors to Heaven	Shake Shake Go
+167304	4	Last Alone	Shaka Ponk
+167502	1	Lipstick, Powder and Paint	Shakin' Stevens
+168002	2	Mientras Me Llega La Hora	Sergio Vega "El Shaka"
+168179	4	My Hands Are Shaking	Sondre Lerche
+169609	2	Shaka Slack Key - Instrumental	Keola Beamer, George Winston
+169610	5	Shake Dog Shake	The Cure
+169611	5	Shakedown Cruise	Jay Ferguson
+170930	2	Turning Away	Shakin' Stevens
+172020	3	All in Time	Shake Shake Go
+174200	3	Gitana	Shakira
+174613	2	Hippy Hippy Shake	The Georgia Satellites
+174784	5	Hurts So Bad	Holmes, Roy Shakked
+177054	1	Para Amarte	Sergio Vega "El Shaka"
+177055	2	Para Reconquistarte	Sergio Vega Y Sus Shakas Del Norte
+177726	3	Scarify	Shaka Ponk
+177830	3	Shake It Off	Walk off the Earth
+177831	2	Shake the Foundation	Joe Pace
+177832	3	Shake The Sand	Luke Bryan
+177833	3	Shake This Feeling	Switchfoot
+177834	2	Shake Your Money-Maker	The Paul Butterfield Blues Band
+177835	2	Shakers and Movers	Midnight Oil
+177836	4	Shakin' All Over	The Who
+182139	2	El Shakes	Idlehands
+183333	1	Hot Dog	Shakin' Stevens
+186583	5	Shake And Crawl	The House of Love
+186584	2	Shake Your Moneymaker	Fleetwood Mac
+186585	1	Shakin' All Over	Eilen Jewell
+187681	6	The Shaking of Leaves	Into It. Over It.
+187826	3	This Town	Shakey Graves, Trixie Mattel
+187956	2	Too Good to Be True	Shakra
+188950	2	108 Battles (Of The Mind)	Kula Shaker
+188987	2	500 (Shake Baby Shake)	Lush
+190385	3	Come Back and Shake Me	Clodagh Rodgers
+191071	3	El Barranquillero	Sergio Vega "El Shaka"
+192855	2	It All Comes Round	Shakin' Stevens
+193358	4	Le monologue shakespearien	Vincent Delerm
+193949	2	Mendigo De Amor	Sergio Vega "El Shaka"
+194633	2	Oh so Shaky	Charley Crockett
+195745	8	Shake Me Awake	Early Eyes
+195746	2	Shakin' Shakin' Shakes	Los Lobos
+195747	2	Shakin' Street	MC5
+195748	3	Shaking	Hazel English
+195749	2	Shaking Paper	Cat Power
+198175	2	Zapatos Nuevos	Sergio Vega "El Shaka"
+199626	3	Coexist	Sin Shake Sin
+200575	2	Every Time Our Earth Shakes	Our Last Night
+201131	2	Goodbye Cruel World	Shakespears Sister
+202100	4	Invisibly Shaken	Rodney Atkins
+202159	2	It's Late	Shakin' Stevens
+204924	5	Shake a Tail Feather	James & Bobby Purify
+204925	2	Shaky Hands	VACAY
+204982	1	Shiver and Shake	The Cure
+205436	2	Strictly Game	Harlem Shakes
+205895	2	The Hippy Hippy Shake	The Beatles
+206025	4	The Shakes	Atlas Sound
+206766	2	We Are Now	Shake Shake Go
+206873	4	What's Shakin' on the Hill	Nick Lowe
+210674	1	Hum Ko Man Ki Shakti Dena	Vani Jairam
+210732	1	I Can't Shake the Stranger Out of You	Lavender Country
+211796	2	Let's Shake Hands	The White Stripes
+213933	4	Shake Me (Awake)	The Dear Hunter
+213934	1	Shake Me Up	MAGIC GIANT
+213935	5	Shake Your Heads	Accept
+213936	3	Shakespeare	Canova
+213937	3	Shaking the Can	Peach Fuzz
+213969	3	She Shakes Me	Great White
+219528	3	Hollow Man - Pts. 1 & 2	Kula Shaker
+220338	2	Kaha Ma Jaau	Rohit Shakya, Swoopna Suman, Yodda
+222509	3	Quisiera Gritar	Sergio Vega "El Shaka"
+223023	4	Shake	The Creepshow
+223024	4	Shake a Hand	Elvis Presley
+223025	3	Shake The Dust Off	Sean Curran
+223026	2	Shake the World	Finding Favour
+223027	2	Shake Up The Shadows	Hot Water Music
+223028	2	Shaker Hymns	Dry the River
+223029	2	Shakin'	Sawyer Brown
+223396	2	Soul Shake	Danielle Nicole, The Painkillers, Tommy Castro
+228442	4	Hip Shakin' Mama	Irma Thomas
+228632	4	I Can't Shake	Tiny Moving Parts
+229858	3	Long Tall Sally / Whole Lotta Shakin' Goin' On / Your Mama Don't Dance / Flip Flop and Fly / Jailhouse Rock / Hound Dog	Elvis Presley
+231558	4	Run Silent	Shakespears Sister
+231799	2	Shake	Small Faces
+231800	1	Shake It	Yeah Yeah Yeahs
+231801	2	Shake the Ground	Cherri Bomb
+233434	5	Velkommen Hjem	Shaka Loveless, Suspekt
+235021	1	Bonnie Taylor Shake Down...2K4	Hellogoodbye
+235665	3	Dance In Your Shadow	Kula Shaker
+236051	3	Drop In The Sea	Kula Shaker
+238781	2	Mary Anne With The Shaky Hand	The Who
+239220	3	Never Shakes Never Will	Kirk Sauers, The Wood Drake Sessions
+240487	3	Shake and Tremble	Django Django
+240488	2	Shake Me	Millencolin
+240489	4	Shake My Heart	YUI
+240490	6	Shaking	Our Lady Peace
+249141	5	Rompan Todo (Break It All)	Los Shakers
+249391	2	Shake A Hand	Paul McCartney
+249392	2	Shaking Hands With Elvis	Allison Ponthier
+249393	3	Shaking My Hips	Eliott
+249666	3	Somebody	The Shakes
+250053	3	Take Me to the Sea	Shake Shake Go
+250482	2	The Sad Bag Of Shaky Jake	Humble Pie
+256104	2	Love in Separation	Kula Shaker
+257896	2	Shake and Pop	Nick Lowe
+257897	1	Shake That Thing	The Sensational Alex Harvey Band
+257898	2	Shakin'	HAPPY LANDING
+257899	3	Shaking in the Dead of Night	Vinyl Theatre
+258451	3	Sunlight	Harlem Shakes
+258994	6	The Way You Make Me Shake	Patent Pending
+263445	2	I Lost Myself	Roy Shakked
+265295	1	Not Alone	Shaker Hymns
+266387	3	Shake off the Demon	Brewer & Shipley
+266388	2	Shaking Hands	Senses Fail
+267068	5	Temptation	Shakka
+268004	1	Wake Me, Shake Me	The Coasters
+268314	2	Whole Lot Of Shakin' Goin' On	Wanda Jackson
+270200	1	Deep in the West	Shake Russell
+272048	5	Infinite Sun	Kula Shaker
+274616	3	Shake Our Tree	The Rosebuds
+274617	5	Shake That Tambourine	Elvis Presley
+274618	4	Shake the Foundation	Clint Brown
+274619	4	Shakin'	Remo Drive
+274620	4	Shaking up Orange Street	Prince Buster
+274621	4	Shaky Jesus	Dave Hause
+274653	3	She Wolf	Shakira
+276487	1	Whole Lotta Shakin' Goin' On	Ricky Nelson
+278361	3	Doin' Time	Imani Williams, Shakka
+279515	2	Hippy Hippy Shake	The Ronski Gang
+282206	5	Pulanglah	Dato Shake
+282668	4	Shake A Little	Bonnie Raitt
+282669	1	Shake the Sugar Tree - The Voice Performance	Danielle Bradbery
+282706	4	She's My Shaker	Jon Fratelli
+282867	2	Snow Days	Trip Shakespeare
+282971	2	Soon	Shake Shake Go
+283083	4	Stitch It Up	Tyler Bryant & the Shakedown
+283378	4	The Best Christmas of Them All	Shakin' Stevens
+283866	3	Toolmaster Of Brainerd	Trip Shakespeare
+284712	5	Yours to Shake	Greylag
+286061	1	Crooked Shake	Ryan Adams
+288372	1	Lawdy Miss Clawdy	Shakin' Stevens
+288456	3	Let's Shake	Dan Zanes, Friends
+290360	3	Shake A Heartache	Aaron Watson
+290361	4	Shake a Tail Feather	Mitch Ryder and The Detroit Wheels
+290362	3	Shake Her	Fickle Friends
+290363	3	Shake Up Your Soul	Vega
+291402	2	There's Nothing Better	REAL DAZE, Shake Shake Go
+291680	3	Two Silver Hearts	Shake Russell
+293103	3	Bible, Candle and Skull	Legendary Shack Shakers
+293960	4	Does Your Mother Know	The Shaken Bakers
+296703	2	Moving, Shaking	Great Lake Swimmers
+297988	2	Shake the Ground	Authority Zero
+297989	2	Shaken	Jackie Greene
+297990	5	Shaken	Hawk Nelson
+297991	2	Shakin' That Tailgate	Trailer Choir
+297992	3	Shaking	Melissa Etheridge
+299311	3	Turtledove	Trip Shakespeare
+304107	3	Malas Mo	Protein Shake
+305647	3	Shake It Up	Lee Aaron
+305648	2	Shake the Walls	Amanda Shires
+306323	2	Thank You	Shakka
+306390	4	The Crane	Trip Shakespeare
+306688	2	These White Walls	Swear and Shake
+308372	3	Beyond the Illusion	Shakin' Stevens
+309546	2	Fair Shake	Foster And Lloyd
+310420	5	I'll Be Home This Christmas	Shakin' Stevens
+311673	3	Milk Shakin' Mama	Dan Hicks & His Hot Licks
+312947	1	Shake It Off	The Gospel Whiskey Runners
+312948	6	Shake That Brass	Amber Liu
+312949	3	Shake That Bubble	Young & Divine
+312950	3	Shake the Tree	Autograph
+315191	1	Angel Lust	Legendary Shack Shakers
+315737	4	Can't Shake Jesus	Ricky Skaggs
+316384	3	Drummer Like Me	Trip Shakespeare
+317928	4	Johnnie	Swear and Shake
+318319	2	Like The Old Me	Tyler Bryant & the Shakedown
+318573	4	Marbles	Swear and Shake
+319932	2	Shake, Rattle And Roll	Patsy Cline
+323873	2	High Noon	Kula Shaker
+326318	3	Shake It Out	Tilly And The Wall
+326319	3	Shaking Feeling	The Swinging Blue Jeans
+327069	3	The Shake	Kisschasy
+327070	2	The Shakes	A Will Away
+327427	2	Unlucky Lady	Trip Shakespeare
+330019	1	Help Me Shake It	Graham Parker & The Rumour
+332373	3	Shake	Sam Cooke
+332374	3	Shaker	Acetone
+332375	3	Shaking Someone's Outstretched Hand	Trey Anastasio
+332957	2	The Hippy Hippy Shake	Mud
+334725	5	Can't Shake It	Kate Miller-Heidke
+337239	3	Late	Trip Shakespeare
+338262	3	Only Love	Kula Shaker
+338928	2	Shake It	The Wedding Present
+338929	3	Shake It Off	Krystal Meyers
+338930	1	Shake Your Diamonds	The Rentals
+338931	4	Shakedown	Bobby Fuller
+338932	3	Shakespeare Lied	Red Goodbye
+338933	2	Shakey Ground	Will And The People
+338975	3	Shimmy Shake	The Velveteins
+339369	4	Sunburns	The Shaky Hands
+339493	1	Tear Us Apart	Swear and Shake
+340129	3	Um Pouco De Amor (Un Poco De Amor) - Portugues	Shakira
+340776	2	Your Ma Said You Cried in Your Sleep Last Night	Shakin' Stevens
+342975	4	Ganyan	Protein Shake
+343851	2	If You Miss Me	Trip Shakespeare
+344085	3	Jill Can Drive	Trip Shakespeare
+345178	2	Nena Baila Shake	Los Datsuns
+345938	3	Reception	Trip Shakespeare
+346335	5	Shake Hands with Your Uncle Max	Allan Sherman
+346336	4	Shake Tramp	Marianas Trench
+346337	2	Shakin' All Over (Rerecorded)	Chad Allan & The Guess Who
+347267	3	The Shake of Big Hands	Poi Dog Pondering
+348413	2	33 Crows	Kula Shaker
+348831	3	As The World Shakes	Hillsong Kids
+349321	2	California Earthquake (A Whole Lotta Shakin' Goin' On)	Rodney Crowell
+350000	2	Don't Knock Upon My Door	Shakin' Stevens
+352406	2	Look At The Moon	Trip Shakespeare
+352781	3	Modern Blues	Kula Shaker
+353910	5	Ruby	Kula Shaker
+354124	2	Shake It Off	Tiffany Alvord
+354125	1	Shake The Dust	Highway Women
+354126	5	Shake the Ground	Glenn Hughes
+354127	1	Shake Your Money Maker	George Thorogood & The Destroyers
+354128	4	Shakespeare Songs, Op. 80: I. Under the Greenwood Tree	Chœur de chambre Les Eléments, Corine Durous, Joël Suhubiette
+354129	1	Shaking Of The Sheets	Steeleye Span
+354971	2	The Light	Swear and Shake
+355288	2	Today You Move	Trip Shakespeare
+356136	2	You Wouldn't Know Me	Shake Russell
+356898	6	Being and Time	Swear and Shake
+357120	4	Breaking and Shaking	Hippie Sabotage, Linnea Olsson
+357329	3	Cavalry	Kula Shaker
+357563	1	Cool Shake	The Del-Vikings
+357925	2	Don't Shake Me Lucifer	Roky Erickson
+360051	2	Lady Shakespeare's Bomb	Kingmaker
+361130	5	Not Be Shaken	Vineyard Music
+362133	2	Shake	The Hound + The Fox
+362134	2	Shake It and Break It	Devil in a Woodpile
+362135	2	Shake That Devil	Joan Osborne
+362136	3	Shake & twist	Spazzys
+362137	2	Shake You Loose	Spafford
+362733	4	Take Me, Shake Me, Wake Me	Silver Convention
+363089	2	The Sleepless	The Shaky Hands
+363307	2	Tomorrow	Shakey Graves
+363967	3	Will You Be Found	Trip Shakespeare
+366220	1	Fakey Shaky Parts (Parody of "Achy Breaky Heart")	ApologetiX
+366285	3	Figure It Out	Kula Shaker
+366867	4	Here Come My Demons	Kula Shaker
+367546	2	It's Good for You Baby	Shakin' Stevens
+367567	2	It was a Lover and his Lass	Royal Shakespeare Company
+368611	4	Move	Shakin' Stevens
+369837	3	Shake	The Stone Coyotes
+369838	5	Shake	Heavy English
+369839	2	Shake a Heartache	Sam Outlaw
+369840	2	Shake A Shot	Miles Benjamin Anthony Robinson
+371768	3	Winters Call	Kula Shaker
+372626	3	Barbara Ella	Kula Shaker
+372785	1	Birthday Ni BJ	Protein Shake
+373092	2	Case of the Shakes	Dr. Feelgood
+373609	2	Did It Again	Shakira
+375737	2	King Snake Shake	Dr. Hector, The Groove Injectors
+377887	2	Shake Me	Melissa Payne
+378029	2	Sing a Worried Song	Legendary Shack Shakers
+378493	2	Take It, Shake It, Break My Heart	Vanity Fare
+379642	2	Whales Sing	The Shaky Hands
+379781	3	Why and How Come	The Shaky Hands
+380164	4	A Letter to You	Shakin' Stevens
+381181	3	Can't Shake It	The Push Stars
+381426	2	Come See About Me	Shakin' Stevens
+381882	3	Don't Ask Me Love	The Shakers
+382631	1	Give It Up To Me	Lil Wayne, Shakira
+383346	2	I'm Alive	The Shaky Hands
+386271	1	Shake It	Rick Danko
+386272	4	Shake It Off	El Perro del Mar
+386273	4	Shakespeare's Got a Gun	Dan Bern
+388453	4	You Shake Me Up	Shakin' Stevens

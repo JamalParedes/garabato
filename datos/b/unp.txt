@@ -1,41 +1,43 @@
-26581	4	Whole Wide World - Unpeeled	Cage The Elephant
-30659	5	Instant Crush - Unpeeled	Cage The Elephant
-32053	4	Unpaid Intern	Bo Burnham
-32054	3	Unplanned	Matthew West
-34542	5	Right Before My Eyes - Unpeeled	Cage The Elephant
-35192	6	Unperson	Nothing But Thieves
-40165	2	I Feel Pretty / Unpretty	Glee Cast
-42024	3	Unpredictable	5 Seconds of Summer
-45880	4	Unpack Your Heart	Phillip Phillips
-54367	5	Unpredictable	Louisa Johnson, Olly Murs
-54368	4	Unpublished Critics	Australian Crawl
-98545	7	Unpeopled Space	Daniel Rossen
-112494	1	Unpoliddisch	Wizo
-119353	4	The Last Of The Unplucked Gems	The Tragically Hip
-135436	3	Unprotected Sex with Multiple Partners	Against Me!
-137678	3	Death Of An Unpopular Poet	Jimmy Buffett
-151678	1	Thrash	Unprocessed
-151982	2	Unperfekt	Maeckes
-176936	5	Unprecedented Time	Alborosie
-177651	3	Your Unpleasant Family	Porcupine Tree
-185812	1	Unpredictable	Becky Hill
-194716	3	Unpredictable	Francesca Battistelli
-212531	3	Unpleasant Breakfast	The Hold Steady
-212532	4	Unpronounceable	They Might Be Giants
-221224	7	Unpack Your Adjectives	Daniel Johnston
-221225	3	Unpredictable	Angelica Hale
-226949	3	Narcissistic Cannibal	Bandit Unplugged
-227740	4	Q18 Will God Allow Our Disobedience and Idolatry to Go Unpunished?	The Gospel Coalition
-237351	2	Strange And Unprepared	Copeland
-252487	2	No Good Deed Goes Unpunished	Van Morrison
-255093	2	Unpredictable	BBMAK
-270138	3	Somebody Else	Covers Unplugged
-271257	2	Unpopular Kid	Lintang Ariani
-271258	2	Unproud Warrior	Cass McCombs
-286598	2	Unpromised Land	Bob Schneider
-324483	2	Livin´On A Prayer	Bandit Unplugged
-327251	2	Unpredictable	The Icarus Account
-334766	2	Unpredictable	Calyco
-358326	4	Unpacking My Suitcase	Vic Chesnutt
-358327	5	Unpredictable	KSM
-359209	3	A Most Unpleasant Way, Sir	Gordon Bok
+3849	2	Unperfect	Taylor Swift
+3850	2	Unpretty	Taylor Swift
+28330	4	Whole Wide World - Unpeeled	Cage The Elephant
+32662	5	Instant Crush - Unpeeled	Cage The Elephant
+34182	4	Unpaid Intern	Bo Burnham
+34183	3	Unplanned	Matthew West
+36705	5	Right Before My Eyes - Unpeeled	Cage The Elephant
+37356	6	Unperson	Nothing But Thieves
+42584	2	I Feel Pretty / Unpretty	Glee Cast
+44569	3	Unpredictable	5 Seconds of Summer
+48901	4	Unpack Your Heart	Phillip Phillips
+57616	5	Unpredictable	Louisa Johnson, Olly Murs
+57617	4	Unpublished Critics	Australian Crawl
+105942	7	Unpeopled Space	Daniel Rossen
+120963	1	Unpoliddisch	Wizo
+128097	4	The Last Of The Unplucked Gems	The Tragically Hip
+145236	3	Unprotected Sex with Multiple Partners	Against Me!
+147528	3	Death Of An Unpopular Poet	Jimmy Buffett
+162164	1	Thrash	Unprocessed
+162488	2	Unperfekt	Maeckes
+188182	5	Unprecedented Time	Alborosie
+188905	3	Your Unpleasant Family	Porcupine Tree
+197354	1	Unpredictable	Becky Hill
+206530	3	Unpredictable	Francesca Battistelli
+224638	3	Unpleasant Breakfast	The Hold Steady
+224639	4	Unpronounceable	They Might Be Giants
+233381	7	Unpack Your Adjectives	Daniel Johnston
+233382	3	Unpredictable	Angelica Hale
+239160	3	Narcissistic Cannibal	Bandit Unplugged
+239954	4	Q18 Will God Allow Our Disobedience and Idolatry to Go Unpunished?	The Gospel Coalition
+249899	2	Strange And Unprepared	Copeland
+265221	2	No Good Deed Goes Unpunished	Van Morrison
+267862	2	Unpredictable	BBMAK
+282920	3	Somebody Else	Covers Unplugged
+284039	2	Unpopular Kid	Lintang Ariani
+284040	2	Unproud Warrior	Cass McCombs
+299380	2	Unpromised Land	Bob Schneider
+337414	2	Livin´On A Prayer	Bandit Unplugged
+340182	2	Unpredictable	The Icarus Account
+347697	2	Unpredictable	Calyco
+371257	4	Unpacking My Suitcase	Vic Chesnutt
+371258	5	Unpredictable	KSM
+372140	3	A Most Unpleasant Way, Sir	Gordon Bok

@@ -1,595 +1,814 @@
-2059	1	Hit 'Em Up Style (Oops!)	Blu Cantrell
-4904	6	El Cantante	Héctor Lavoe
-5799	1	Kamu Cantik Kamu Baik	Lyla
-8076	3	Besos	El Canto Del Loco
-8113	5	Canter	Gerry Cinnamon
-8765	2	Sopa	Palavra Cantada
-9129	4	Breathe	Blu Cantrell, Sean Paul
-9813	2	Scarborough Fair / Canticle	Simon & Garfunkel
-10656	3	Insoportable	El Canto Del Loco
-10973	3	Peter Pan	El Canto Del Loco
-10975	3	Pibe Cantina	Yerba Brava
-11264	5	Una Foto en Blanco y Negro	El Canto Del Loco
-11555	3	Canta Canta, Minha Gente	Martinho Da Vila
-12013	3	La Suerte de Mi Vida	El Canto Del Loco
-14407	5	Aunque Tu No Lo Sepas	El Canto Del Loco
-15494	1	Ronda De Las Vocales	Canticuentos
-17131	2	Perempuan Paling Cantik Di Negriku Indonesia	Dewa 19
-20225	1	El Cantador	Antonio Aguilar
-20831	5	Look Into My Eyes	Brando, HUGEL, Hugo Cantarra
-24776	3	Eres Tonto	El Canto Del Loco
-26486	6	Volver a Disfrutar	El Canto Del Loco
-27032	2	Broken Coastline	Caitlin Canty, Down Like Silver, Peter Bradley Adams
-28122	3	Libre	Alvaro Soler, Paty Cantú
-28686	4	Sad Boy	Ava Max, Jonas Blue, Kylie Cantrall
-28948	3	Tal Como Eres	El Canto Del Loco
-29494	4	Add a Little Fancy (Fancy Nancy Main Title)	Rob Cantor
-29602	6	Aquellos Años Locos	El Canto Del Loco
-29655	5	Bahagia	GAC (Gamaliél Audrey Cantika)
-30986	5	Mary Poppins y el deshollinador	Fabiana Cantilo
-31292	2	Pater noster	Cantori Gregoriani
-32326	6	A Contracorriente	El Canto Del Loco
-32725	5	Canto Danzo Salto	Miel San Marcos
-32726	5	Canto Das Três Raças	Clara Nunes
-32727	2	Canto Della Terra	Andrea Bocelli, Sarah Brightman
-33049	3	El Cantar de la Luna Oscura	Mägo de Oz
-34072	5	Mickey Mouse Clubhouse Theme	Rob Cantor
-34165	3	Nada es para siempre	Eduardo Bergallo, Fabiana Cantilo
-35209	2	Ven A Cantar	Arianna, Daniela Romo, Denise De Kalafe
-35887	1	Cantador	Mandingo
-36175	2	Dos Palabras	Motel, Paty Cantú
-36632	4	Hey Cantik	Shaggydog
-37406	4	My Song	Jerry Cantrell
-39078	4	Bamboleo / Cantinero de Cuba / Djobí, Djobá / Se Pasaban los Días / Me Va, Me Va / Mi Guitarra / Color Moreno / Ay Peregrina!	Raya Real
-39275	6	Canteiros	Fagner
-39626	2	El Cantor de Fonseca	Carlos Vives
-40475	7	La Mujer de Mi Vida	Maurizio Macchioni and Renato Cantelle, Ricardo Montaner
-40993	2	Oh Cantik	Momonon
-41065	1	Oye cantinero	El Tri
-42666	3	Berlari Tanpa Kaki	GAC (Gamaliél Audrey Cantika)
-42857	4	Cantinero	Juancho De La Espriella, Silvestre Dangond
-45946	3	Vuelve	El Canto Del Loco
-46351	2	All in All / My Jesus	Capital City Music, Jacob Cantrell
-46796	4	Cantar Hasta Morir	Diego Torres
-46797	1	Cantik Tapi Tak Menarik	Dhyo Haw
-49018	3	Por Ti	El Canto Del Loco
-49127	7	Recordando a Bob	Javi Cantero
-50008	1	Un Cántico Nuevo	Josué Del Cid
-50062	3	Ven y Canta	Alba Rico, Candelaria Molfese, Facundo Gambandé
-50949	4	Canticle	Jon Guerra, TAYA
-50954	3	Caramelillos de Menta	Javi Cantero
-53627	2	Si Se Calla El Cantor	Horacio Guarany
-54326	4	U cantu di l'orsu	Cuscenza
-54841	3	Acalanto pra Você	Palavra Cantada
-55381	5	Canta	VI-EM
-56008	2	Feo, Fuerte y Formal	El Canto Del Loco
-57338	1	Morango do Nordeste	Canta Bahia
-57940	2	Quiero Aprender de Ti	El Canto Del Loco
-59583	3	Angel Eyes	Jerry Cantrell
-60018	1	Cantos De Júbilo	Jaime Murrell
-60821	3	Fue En Diciembre	Arturo Jaimes Y Los Cantantes
-64835	3	Canta	Jorge Luis Chacin
-64836	4	Cantinero de Cuba	Sergio Y Estibaliz
-65360	2	El Fantasma de Canterville	Sui Generis
-66085	4	Hoy Canto por Cantar	Nydia Caro
-67105	2	Motel	Caitlin Canty
-70074	3	Canto de Ossanha	Baden Powell, Quarteto Em Cy
-70075	4	Canto Nochero	Los Nocheros, Los Tekis
-70083	2	Carpas De Salta	Los Cantores del Alba
-70323	5	Cuando Llora Mi Guitarra	Los Cantores del Alba
-71002	2	Get Up	Caitlin Canty
-72307	2	Marcha de la Bronca	Alejandro Lerner, Andrés Calamaro, Fabiana Cantilo
-74521	5	We Are The World	Ars Canto G. Verdi, B.B. King, Boyzone
-75569	7	Cantico dei drogati	Fabrizio De André
-75761	4	Copper Canteen	James McMurtry
-76144	5	Dulce Condena	Fabiana Cantilo
-78210	2	No canto yo	Gorka Urbizu, La Maravillosa Orquesta del Alcohol
-79006	4	Seberapa Pantas	GAC (Gamaliél Audrey Cantika)
-81260	4	Canto Para Minha Morte	Raul Seixas
-81653	5	Desaparece	El Canto Del Loco
-81868	3	El Fantasma De Canterville	León Gieco
-82103	3	First Light	Caitlin Canty, Down Like Silver, Peter Bradley Adams
-82935	5	Inconsciente Colectivo	Fabiana Cantilo
-84258	4	Para Eso Canto	El Kanka
-87087	5	Cant Let Go	Indigo Waves
-87088	2	Canto... el mismo dolor	Bunbury
-87089	4	Cantos de sirena	Inma Serrano
-87664	2	E cantava le canzoni	Rino Gaetano
-88514	3	Honky Tonks And Cantinas	Michael Salgado
-89018	2	Joulun kanssas jaan	Cantores Minores, Haloo Helsinki!
-89155	2	La Cantinera	Antonio Aguilar
-89599	1	Maja	Cantoma
-90779	3	Sai Preguiça	Palavra Cantada
-91844	2	Todos a bailar	Canto 4
-92446	3	Y Si el Miedo	El Canto Del Loco
-92722	2	Adesso Mi Diverto	Cecilia Cantarano, Ludwig
-92776	3	Alguien Cantó	Matt Monro
-93149	2	Belgium To Bordeaux	Canteen
-93476	4	Canto	El Jose, María del Tango
-93581	4	Cinta	GAC (Gamaliél Audrey Cantika)
-93596	3	Clean Up	The Canton Spirituals
-94229	2	Eres un Canalla	El Canto Del Loco
-96189	3	Met by Love (Wonder)	Capital City Music, Jacob Cantrell
-96822	4	Pedras Que Cantam	Fagner, Zé Ramalho
-99204	2	A morir cantando	Fito y Fitipaldis
-99988	3	Cantemos	EMI, La Beriso
-99989	2	Canto al Aire	Laguna Pai
-100683	4	El Cantar de Nuva	Marcos Vidal
-101276	2	Granito De Mostaza	Alabanzas A Cristo, Cantos catolicos, Musica Catolica
-101959	4	Io canto	Riccardo Cocciante
-102603	3	Los Cantantes	Leiva
-103568	1	Perdonen Mi Canto	Los Tigres Del Norte
-104619	2	Suomi	Cantoma
-105334	4	Ubi Caritas	The Schola Cantorum of St. John XXIII Parish
-105342	4	Un canto a la vida	Vanesa Martín
-106778	7	Brillante Sobre el Mic	Fabiana Cantilo
-106893	2	Canta	Lucas Alberti
-106894	1	Canta Che Ti Passa	The Zen Circus
-106895	2	Canta y Sé Feliz	Peret
-106907	3	Carnaval das Minhocas	Palavra Cantada
-108377	1	He Vuelto a Caer	El Canto Del Loco
-108942	5	Il cantico delle creature	Angelo Branduardi
-108943	8	Il canto del mare	Michele Zarrillo
-109362	4	La Llama Que Baila	La Cantada
-111791	2	Take Me for a Ride	Caitlin Canty
-112616	6	Voy a quedarme	Blas Cantó
-113947	4	Brighten	Jerry Cantrell
-114080	3	Cantare	Soolking, Soprano
-114730	5	Donde Manda Marinero	Fabiana Cantilo
-115117	2	Feeling Some Kinda Way	Kylie Cantrall
-116511	4	La Bestia Pop	Fabiana Cantilo
-117470	3	No Reason	Kylie Cantrall
-117807	2	Para Cantar He Nacido	Abel Pintos
-119578	1	Tierra De Cantores	Los Hermanos Zuleta
-120086	3	What He Didn't Do	Landry Cantrell
-120160	2	Where is the Heart of My Country	Caitlin Canty
-120787	2	Amor Fati	Bertrand Cantat
-121421	5	Canticle of the Sun	Marty Haugen
-121422	4	Cantiga d' Amor (Mesmo Assim)	Rádio Macau
-121423	2	Canto Arena	Silvio Rodríguez
-121424	2	Canto Lunero	Flo Delavega
-123577	5	If I Die in Battle	Van Canto
-124194	3	Les pluies diluviennes	Bertrand Cantat
-124675	3	Mi casita	Javi Cantero
-124903	4	Nada de Nada	El Canto Del Loco
-125937	9	Sali (Canto dell'anima)	Anna Oxa
-125938	5	Salmo 96 (Cantai ao Senhor)	Vencedores por Cristo
-126254	2	Siren Song	Jerry Cantrell
-126439	3	Spaghetti del Rock	Fabiana Cantilo
-127460	3	Universo	Blas Cantó
-128021	4	Yo Vivo en Una Ciudad	Miguel Cantilo, Ruben Rada
-128375	2	All My Delight	Ben Cantelon, The Belonging Co
-128909	6	Boa Noite	Palavra Cantada
-129131	4	Canta AL Señor	Ingrid Rosario
-129132	3	Canta, Canta	Juan Gabriel
-129133	1	Cantamos Aleluya	Marco Barrientos
-129134	5	Canto al Avila	Ilan Chester
-130082	2	escúchala	Alba Reche, Çantamarta
-130645	3	Gravity	Landry Cantrell
-132524	3	Mientras Cantaba	Los Payasonicos
-133171	5	Ora ti canto il mare	Negramaro
-133497	3	Primo Victoria	Van Canto
-133556	3	Que Tango Hay Que Cantar	Cacho Castaña, Raúl Lavié
-134358	1	Southern Man	Caitlin Canty
-134736	6	Tempo Para Cantar	B Fachada
-136553	4	Arroz Con Leche	Canticuentos
-136704	4	Bamboleo: Bamboleo / Cantinero de Cuba / Djobí Djobá / La Novia del Campesino / Me Va, Me Va / Mi Guitarra / Color Moreno	Raya Real
-137206	2	Cantarina	Milton Cortez, Willy Claure
-137461	3	Companero	Canta U Populu Corsu
-138088	1	Ella No Se Me Olvida (Señor Cantinero)	Viento Y Sol
-138495	3	Fuente de la Vida Eterna	Cánticos de Alabanza
-138792	4	Had to Know	Jerry Cantrell
-139619	2	Io canto	Laura Pausini
-141571	1	Pindorama	Palavra Cantada
-141663	2	Praise The Lord (Evermore)	Ben Cantelon, Worship Central
-141667	2	Prayer Of St. Fancis	The Schola Cantorum of St. Peter's in the Loop
-142314	5	Si Se Calla El Cantor	Mercedes Sosa
-142852	2	Tantos bailes	Blas Cantó, Marta Soto
-143368	2	Time Rolls By	Caitlin Canty
-145457	3	Cantalou	Thierry Larose
-145458	3	Canto del servo pastore	Fabrizio De André
-146033	2	Desaparecidos / Otra Voz Canta / Esa Batalla	Daniel Viglietti, Mario Benedetti
-146687	2	Flamingo	Rob Cantor
-146829	5	Garden of Eden	Rob Cantor
-148298	5	La regina dei sogni	Emiliana Cantone, Tony Colombo
-148805	5	Madrid	El Canto Del Loco
-148971	4	Mengapa Sahabat Pacarku Lebih Cantik dari Pacarku ?!	The Changcuters
-150581	3	Si Se Calla el Cantor	Camilo Sesto
-153379	2	Between	Jerry Cantrell
-153433	2	Black Hearts and Evil Done	Jerry Cantrell
-153499	2	Bolacha de Água e Sal	Palavra Cantada
-153711	6	Cantamos al rey	Coalo Zamorano
-153712	4	Cantar una Canción	José Luis Perales
-153713	2	Canto de Tierra Seca II	Marea
-153714	2	Canto Do Povo De Um Lugar / Um Tom	Caetano Veloso, Moreno Veloso, Tom Veloso
-153978	3	Costumbres Argentinas	Fabiana Cantilo
-154582	4	El fantasma de Canterville	Porsuigieco
-154672	1	Enough About Hard Times	Caitlin Canty
-155989	4	Il canto delle sirene	Francesco De Gregori
-156430	2	La Del Otro Carnaval	Cantares
-156580	5	Leave Me Alone	Jerry Cantrell
-156628	3	Let Love Light the Way	Rob Cantor
-156784	3	Lonely (But Not Alone)	Rob Cantor
-157581	3	Non dovete badare al cantante	Ligabue
-157706	4	Old Bike	Rob Cantor
-157890	3	Pa' que yo la cantara	Melendi
-158204	3	Quando canterai la tua canzone	Ligabue
-158415	2	River Alone	Caitlin Canty
-159963	1	Triste canción / Renuncio / Oye cantinero	El Tri
-161272	2	Aprendiendo a Cantar	Jah Nattoh
-161286	3	Arcos	Fabiana Cantilo
-161889	2	Cartas Sin Marcar	Fabiana Cantilo
-162395	5	Devil By His Side	Jerry Cantrell
-163245	2	Glad I've Got Jesus	The Canton Spirituals
-164587	2	La Tierra Canta	Barak
-165363	1	Money Cant Buy	Howard
-166097	2	Perfecta	Kobi Cantillo, Lenny Tavárez
-166245	1	Prism of Doubt	Jerry Cantrell
-166308	3	Que Cante la Vida	Alberto Plaza
-166327	6	Quero Cantar	Grupo Logos
-166860	4	Siempre Cerca	El Canto Del Loco
-168307	4	Vengan cantemos al Señor	Marco Barrientos
-169366	2	Americana	Blas Cantó, Echosmith
-170121	2	Canto de Gratitud	Polo Negrete
-170471	4	Cuando los Angeles Cantan Gloria	Martín Valverde
-171311	2	Fiore de niente	Il Muro Del Canto
-172964	3	Kitty	Fabiana Cantilo
-173034	5	La Casa de la Bomba	El Canto Del Loco
-173538	3	Lu jornu ca cantavanu li manu	Olivia Sellerio
-175448	4	Si un Dia Fui Tu Cantor	Chaqueño Palavecino
-178030	2	Alternativa Libertaria	Canteca de macao, Toni Mangas
-178854	3	Cant de lluita	Roba Estesa
-178855	3	Canta	Intoxicados
-178856	2	Canta, Vive y Sueña	Juan Gabriel
-178857	2	Cantec pentru prieteni	COMPACT
-179000	4	Chuis con	Bertrand Cantat
-180329	5	Ghost	Rob Cantor
-181081	5	I'll stay	Blas Cantó
-181617	2	Joy in Your Waters	Capital City Music, Jacob Cantrell
-183153	2	Ode al cantautore	Brunori Sas
-183388	5	Para Cantar He Nacido	Mercedes Sosa
-185585	2	Todo Lo Hago Mal	El Canto Del Loco
-187016	2	Amie nuit	Bertrand Cantat
-187810	1	Canta Conmigo	Diomedes Diaz, Juancho Rois
-187864	4	Cautivo Mi Canto	Juancho De La Espriella, Silvestre Dangond
-188067	2	Cómo No Cantarte	Libertad Divina
-189404	1	Gone	Jerry Cantrell
-189461	2	Gracias	El Canto Del Loco
-189761	4	Hija del Rigor	Fabiana Cantilo
-190825	5	La Telenovela	Jhameel, Rob Cantor
-191508	2	Mi Querido Viejo	Mariachi Vargas de Guadalajara, Niños Cantores de América, Piero
-192078	1	Oh Amadou	Amadou & Mariam, Bertrand Cantat
-192303	3	Para cantar he nacido	Horacio Banegas
-193864	2	Te Recuerdo	El Canto Del Loco
-195358	2	Yo Cantare	Kendji Girac
-196058	3	Arrancacorazones	Fabiana Cantilo
-196731	3	Cantad Alegres a Dios	Espiry Jimenez
-196732	2	Cantar y Cantar	Joan Sebastian
-196774	5	Catalina Bahía	León Gieco, Miguel Cantilo
-197025	2	Con Tu Mano Me Tocaste (Canto Espontáneo)	Marco Barrientos
-197644	2	El Canto del Tero Tero	Chaqueño Palavecino
-197645	3	El cantor	Mal de Parkinson
-198961	10	I'll Find A Way	Blu Cantrell
-199169	8	If You Knew Susie (Like I Know Susie)	Eddie Cantor
-199726	3	La Multi Ani	HeyKids Cantece Pentru Copii
-199820	1	Le bout du canton	Orloge Simard
-199821	8	Le cantique mécanique	Laurent Voulzy
-200417	3	Memoria	Blas Cantó
-200455	3	Mi alma canta	Gen Verde
-200573	1	More Than Know	Canterbury
-200882	3	Nobody Breaks You	Jerry Cantrell
-202281	3	Sólo Canto por Vos / El Beso / Quisiera	Abel Pintos
-203765	3	Waking Will	bel canto
-204623	4	Algo mejor	Fabiana Cantilo
-205226	2	Bilang Cinta	GAC (Gamaliél Audrey Cantika)
-205528	1	Canta, Canta A Mi Gente	Nana Mouskouri
-205529	2	Canta cucu bata-l vina (Cantec despre Bucovina)	Grigore Leșe
-205530	2	Cántico De Las Criaturas	Kairoi
-205531	2	Canto de tu amor	Coalo Zamorano
-205532	2	Canto dei Sanfedisti	Peppe Barra
-206257	2	Dismembered	Jerry Cantrell
-206608	3	Esta Noche Canta Salta	Daniel Toro
-206957	2	Fuego	Fabiana Cantilo
-208489	3	La Hora del Cantor	Luciano Pereyra
-209274	1	Mi votu e mi rivotu (Canto d'amore)	Rosa Balistreri
-210263	6	Pobre del Cantor	Pablo Milanés
-212347	2	Tremendo	El Canto Del Loco
-212484	2	Un Insolente Cantor	Leo Mattioli
-214379	1	Cant Take It Back	Lissie
-214380	6	Cantiga de Amigo	B Fachada
-216031	3	Hada Naranja	Fabiana Cantilo
-216856	6	Il Canto Nella Prigione	Dario De Marco
-218004	5	Maybe I	Bertrand Cantat
-218079	2	Mi Adoración / Con Cantos De Libertad	Marcos Brunet, Toma Tu Lugar
-220121	4	Still Here	Caitlin Canty
-220787	1	The Whiskey Makes You Sweeter	Laura Cantrell
-221116	5	Tú Eres Mi Paz (Canto Espontáneo)	Marco Barrientos
-221720	4	With a Cantaloupe Girlfriend	The Three O'Clock
-223070	3	Canta	Abel Pintos
-223071	4	Canta Una Canción De Amor	Cristian Castro
-223072	2	Cantarei ao Senhor	Taizé
-223368	3	Cosas que pasan	Fabiana Cantilo, Mariano Lopez
-223621	1	Devil's Thunder	Rachael Cantu
-223745	2	Don't Leave the Light On	REVOKE, Tom Cantillon
-223947	2	El Cantarito	Beto Quintanilla
-223976	2	El que nadie conoce	Javi Cantero
-223978	4	El Tiempo De Cantar Llegó	Iglesia Rey De Reyes & Claudio Freidzon
-228013	1	Rosa canta e cunta	Rosa Balistreri
-228985	2	Te quiero	Juan Antonio Canta
-229215	6	The Keys of Canterbury	Show Of Hands
-229960	2	Voy Cantando	Conquistando Fronteras
-231060	5	Apremios Ilegales	Charly García, Miguel Cantilo
-231692	2	Caminan Las Nubes	Los Cantores de Bayamón
-232698	2	En la Cantina	Liran' Roll
-233940	4	I Stand Alone	Van Canto
-234683	3	Le cose che canto	Giusy Ferreri
-235148	2	Mama Vieja	Los Cantores del Alba
-235297	2	Mi Canto Extranjero	La Pandilla
-236040	4	Oye Este Mi Canto	Buika, Santana
-236058	1	Pal Cantor	Dalmiro Cuellar
-238233	4	Traidora	El Canto Del Loco
-238339	4	Un Pájaro Canta	Raly Barrionuevo
-238364	7	Une petite cantate	Barbara
-239683	3	Avanzo de Cantiere	Banda Bassotti
-240164	2	Busco la Vida	El Canto Del Loco
-242269	3	I Cant Wait	Cocoon, Freddy Verano
-243793	2	Mi Canto	Schwenke Y Nilo
-246661	2	Trilhares	Palavra Cantada
-247078	1	West Canterbury Subdivision Blues	Johnny Cash
-248648	2	Canta La Vita (Let Your Love Be Known)	Zucchero
-248649	2	Cantamos Gloria A Tí	Job González
-248650	3	CANTAUTORE	MOBRICI
-248651	3	Canto	Patxi Andion
-248652	4	Canto Canto	Natalia Oreiro
-249467	4	El Canto Del Bute (Tientos)	Los Planetas
-249535	4	En las Cantinas	Hermanas Huerta
-249591	4	Esta Noche Canta Salta	Los Nocheros
-250901	2	Idaho	Caitlin Canty
-252974	2	Peste e corna	Il Muro Del Canto
-253605	6	Sempre que Lisboa canta	Carlos Ramos
-253634	8	Shaffy Cantate	Liesbeth List, Ramses Shaffy
-254545	3	The Mountain	Ben Cantelon
-254568	3	The Other Ones	Van Canto
-255377	1	Wenn Ein Schiff Vorüberfährt (Un Canto A Galicia)	Julio Iglesias
-256038	5	Al Cantar del gallo	Tata Barahona
-256893	5	Canta ragazzina	Mina
-256894	6	Cantar	Beto Guedes, Cláudia Benitez, Tavinho Moura
-256895	4	Canto Cetrino	Aquelarre
-257192	4	Copla del viudo submarino	Juan Antonio Canta
-257730	5	El Agricultor	El Canto Del Loco
-257826	2	Enamorado del Amor	La Cantada
-258026	2	Figli come noi	Il Muro Del Canto
-258746	2	Hospital	Canterbury
-259872	3	Levanten un Cántico Nuevo	Marco Barrientos
-260134	5	Ludo Real	Chico Buarque, Vinicius Cantuaria
-260142	2	Lupa	Il Muro Del Canto
-260261	2	Master of the Wind	Van Canto
-261920	4	Si Se Calla El Cantor	Los Huayra
-261967	3	Sin Mitad	El Canto Del Loco
-262474	4	Tarantella del gargano	Nuova Compagnia Di Canto Popolare
-262932	3	Thieves and Their Hands	Rachael Cantu
-263349	2	Ven a Cantar	Villancicos de Navidad y Canciones de Navidad
-264967	2	Cante	Area 23, Obrint Pas, Raynald Colom
-265027	3	Cerquita de esa mujer	Javi Cantero
-265760	5	El Cantor de Buenos Aires	Roberto Goyeneche
-265793	3	El Tiempo de Cantar Llego	Gerry Marquez
-266702	4	Hey Kau Yang Cantik	Mawang
-266876	3	Hoy No Puedo Cantar - XX Aniversario	Envidia Kotxina
-266957	3	I Dare You (Te Reto A Amar)	Blas Cantó, Kelly Clarkson
-267198	4	Ibuku Cantik	Maisha Kanna
-268245	2	Make a Name for Me and You	Rachael Cantu
-268260	1	Makin' Whoopee	Eddie Cantor
-271049	4	Toda Criança Quer	Palavra Cantada
-272580	2	Bees	Laura Cantrell
-272938	4	Cantai Ao Senhor	Adhemar De Campos
-272939	2	Canteen Full of Dreams	Roger Alan Wade
-273194	1	Con Cantos Voy - Espontáneo	Iglesia Rey De Reyes & Claudio Freidzon
-276526	3	Non sparate sul cantante	Enrico Ruggeri
-277014	2	Por Tu Sangre (Canto Espontaneo)	Marco Barrientos
-278850	4	Tú Conoces Mi Canto	Hermana Glenda
-279564	2	You Cant 2 Step In Mid Air	Stuck In Your Radio
-280050	7	Anton	Los Niños Cantores De Navidad
-280089	7	Art School Canteen	Godley & Creme
-280624	2	Cantad	Luigi Castro
-280625	4	Cantatierra	Arak Pacha
-280626	3	Canto di Sacco Andrea - Tarantella del Gargano	I Cantori Di Carpino
-280627	2	Cantorcito De Contramano	León Gieco, Los Fabulosos Cadillacs
-280702	3	Che Ciruja	Miguel Cantilo
-281607	3	Feels Like I'm Already Flying	bel canto
-282044	3	Guacho Cantina	El Indio
-282624	2	I've Got The Blues And I Cant' Be Satisfied	Mississippi John Hurt
-282726	7	Il canto libero del mare	Massimo Ranieri
-282810	4	Intanto er sole se nasconne	Il Muro Del Canto
-283164	2	La Flamenca	Canteca de macao
-283777	2	Meteoritos	Fabiana Cantilo
-284312	5	Omero Al Cantagiro	Francesco De Gregori
-286555	3	Ubriaco canta amore	Bandabardò
-286639	5	Vamos Cantad	Martín Valverde
-287166	2	You Cant Trust Anyone These Days	The Red Jumpsuit Apparatus
-288233	3	Can't Stop Your Love	Ben Cantelon, Worship Central
-288240	5	Cantando, Santo	Job González Band
-288241	4	Cantautore	Edoardo Bennato
-288242	2	Cantemos tu nombre	Aquelarre
-288524	1	Cristo de legno	Il Muro Del Canto
-288961	5	El Canto De Las Aves	Azul Azul
-288981	6	El mundo	Cantores De Hispalis
-290775	2	La vela	Andy Heermans, Fabiana Cantilo
-291040	7	Loca Tuca de Dios	Eduardo Bergallo, Fabiana Cantilo
-291211	2	Mago en Prosa	Fabiana Cantilo
-291679	1	Ninna nanna di Carpino - Tradizionale Carpino, Foggia	I Cantori Di Carpino
-291994	1	Otra Voz Canta	Pareceres
-292214	3	Por Culpa de Ser Cantor - Zmaba	Chaqueño Palavecino
-292623	2	Saviour of the World	Ben Cantelon
-292816	3	Si tú, si yo	Juan Antonio Canta
-293845	4	Tiempo de Guitarra	Miguel Cantilo, Moris
-294601	2	Worth It All	Ben Cantelon
-294620	4	Ya Cant Stay Here	Derek Ryan
-295321	3	Bares río arriba	Fabiana Cantilo
-295689	5	Canta Una Canción De Amor	Alejandro Lerner
-295690	2	Canteen of Water	David Allan Coe
-295691	2	Canto a Mi Pueblo	Los Guaraguao
-295692	3	Canto En La Rama	D-Mente, León Gieco
-295693	2	Cantor de Contrabando	Jaime Guevara
-295741	3	Cena para Dos	Iskander, Paty Cantú
-295937	2	Cookie Trip	Fabiana Cantilo
-296091	2	De Las Montañas Venimos	Los Cantores de Puerto Rico
-296161	2	Des Ballons Rouges	Guillaume Cantillon
-296444	3	El Cantante De Tango	Cruks en Karnak
-296536	5	Está naciendo un cantor	Illapu
-298541	3	Luna de Azahar	Los Cantores del Alba
-300037	1	She's a Flame	Canterbury
-300572	1	Te Invito A Cantar	Jesús Adrián Romero, Pecos Romero
-301983	3	A Dios Cantad	Luigi Castro
-302323	3	Apenas Si Soy Cantor	Emmanuel
-302821	4	Canto a Brazil	Gipsy Kings
-302822	3	Canto Que Amabas	Dulce y Agraz
-303286	2	Destino Marcado	Fabiana Cantilo
-303533	2	El Cantinazo	Armando Palomas
-303578	1	En la Cantina	Los Mareados
-303922	4	Gadis Cantik	Sudhobool
-303931	2	Garden Grows	Canterbury
-304134	4	Guardian	Ben Cantelon
-304238	5	He Lives	Ben Cantelon, Worship Central
-304773	3	Il Cielo Capovolto (Ultimo Canto Di Saffo)	Roberto Vecchioni
-305218	1	La Rabia	Canteca de macao
-305752	2	Micrón de Segundo	Fabiana Cantilo
-305938	2	My World	Fabiana Cantilo
-305948	3	Nada Malo	Fabiana Cantilo
-308263	3	Vamos a Cantar	Conquistando Fronteras
-308733	2	Yo Canto	Ricardo Montaner
-308892	2	A cantiga do campo	Madredeus
-309148	2	Añoranzas / La Sixto Violín / Si de Cantar Se Trata / Piel de Rancho / Aspa Sumaj / Chacarera del Finado	Los Chalchaleros
-309624	3	Canto Dorado	León Gieco
-309870	4	Cuando Ellos Cantan	Motor Loco
-310210	4	El Canto	Banda de Turistas
-310277	3	Enloquecerte	Eduardo Bergallo, Fabiana Cantilo
-310306	1	Este oficio de cantante	Los Dinos
-310312	2	Estrofas de Amor	Los Cantores De Quilla Huasi
-311736	2	Late Que Late	Arturo Jaimes Y Los Cantantes
-312833	4	Para Recuperar la Risa	Marciano Cantero
-313062	2	Queen of the Coast	Laura Cantrell
-313270	2	Salve, Salve Cantando a Maria	Cantores De Maria
-313481	4	Sing Again (Canto Ancora)	Jonathan Cilia Faro, Michael W. Smith
-315267	4	Al que fuma, bebe y canta	Ray Fernandez
-315832	2	Canto alla luna	Nomadi
-316450	2	El canto de la sirena	Los Limones
-317144	2	Historia de un Cantante Sin Futuro	Luis Enrique Ascoy
-317860	1	La Reyna del Carnaval	Canto Sur
-318321	4	Mi Cuento Es Cantar	Alejandro Balbis, Los Porciúncula, Lucía Aramburu
-318657	3	Not by Might	Ben Cantelon
-320845	2	Yo Canto El Blues	El Tri
-321121	3	Aimone e Camihawke	Cantautore Misterioso
-321137	3	Al Gallo Que Me Cante - Directo Sala Changó Madrid	Belo Y Los Susodichos
-321400	3	Baby Love	Eduardo Bergallo, Fabiana Cantilo
-321816	3	Canta a la Luz	Alberto Lozano
-321817	2	Cantale Chango a mi tierra	Los Chalchaleros
-321818	2	Canto de la Sangre	Arturo Meza
-321819	4	Canto de Maria Clara	The Camerawalls
-322052	3	Copla del Cantor	Bruno Arias
-322113	4	Cuidado	Fabiana Cantilo
-322180	3	De Cantante a Yerbatero	Damaso Figueredo
-322531	3	El Beso	Los Cantores del Alba
-322535	5	¡el Cielo Canta Alegría!	Pablo Sosa
-322776	2	Felt the Same	Chris Canterbury
-324220	4	La arena del amor	Eduardo Bergallo, Fabiana Cantilo
-324577	2	Love Came Down	Ben Cantelon
-325197	3	Nunca Digas Nunca	Fabiana Cantilo
-327183	2	Two Smiles Collide	Chris Canterbury
-328169	5	Alza Tu Voz y Canta	Eric Perdomo, Kristy Motta, Marcos Witt
-328228	3	Ángulo Recto	Fabiana Cantilo
-328786	2	Cantador da noite	Madredeus
-328787	2	Canto	Rocio Crooke
-329225	3	De Lo Que Te Canto	Alejandro Filio
-329593	2	El Baile Del Caballo - Nunca Cantaron Mejor	Buitres
-331883	2	Mantelito Blanco / Paloma / Cuando Llora Mi Guitarra / Puentecito de Mi Río / Esta Navidad Sin Ti / No Me Toquen Ese Vals	Los Cantores del Alba
-332321	2	No Dejes de Cantar	Teresa Parodi
-332352	5	No Quiero Ser Tu Amiga	Fabiana Cantilo
-334165	2	The Ghost of Canterville	Fans Of The Dark
-335771	1	Altfel de colind	TraLaLa - Cantece pentru copii
-336041	2	Be Exalted	Ben Cantelon
-336436	4	Cant Save Her	Chantal Claret
-336437	3	Canta el Viento	Carmen Paris, Suburbano
-336438	2	Cantando al Amanecer	La Guardia
-336439	3	Cantate al Signore, alleluia	Marco Frisina
-336440	5	Canto A Victoria	Pablo Milanés
-336441	3	Canto sull'aborto	Massimo Morsello
-336442	2	Cantor de la calle	Illapu
-336631	3	Collide	Landry Cantrell
-336899	2	De una vez	Fabiana Cantilo
-339112	2	L'orto delle stelle	Il Muro Del Canto
-339148	1	La Patria (Canto a la Revolución de Octubre)	Osvaldo Rodriguez
-339737	2	Medley Un Rayo de Sol: Un Rayo de Sol|Fin de semana|Oh, Oh, July|Mi Talisman|Rosana|Niña de Papá|Que suene ya la Banda|Acalorado|Cantar y cantar|Un Rayo de Sol	Los Diablos
-339803	5	Miguel el canastero	Javi Cantero
-340336	2	On Aimerait Bien - En Duo Avec Doriand	Guillaume Cantillon
-341175	2	Serenata Otoñal / Nuestro Juramento / No Te Olvides de Mí / Te Esperaré Cantando / Por Qué Volviste a Mí? / Pajarillo Pajarillo	Los Cantores del Alba
-342411	3	Trasnochados Espineles	Los Cantores De Quilla Huasi
-343094	6	Yes Sir, That's My Baby	Eddie Cantor
-343458	1	Afrika - Canto del rastaman	Ke No Falte
-343858	1	Back on the Pills	Chris Canterbury
-343982	3	Bendita Marca	Fabiana Cantilo
-344163	2	Bottom of a Glass	Chris Canterbury
-344231	3	Bruja	Ana Contreras Cantautora
-344332	3	Cant Stand the Heat	Lee Aaron
-344333	2	Cantamos Aleluya	Ingrid Rosario
-344334	5	Cantando	Mercedes Simone
-344335	1	Cantares	Rolas
-344336	2	Cantecul Zorilor	Pasha Parfeni
-344337	2	Canto a los Valles	La Yunta
-344338	1	Canto al Mate Amargo	Tacuruses
-344339	2	Canto de Abril	Mexicanto
-344340	5	Canto De Trabajos	Pedro Guerra
-344341	2	Canturbury Song	Lucy Wainwright Roche
-344472	2	Choque de Brujos	Fabiana Cantilo
-344576	2	Come To Me, O Weary Traveler	J Michael Thompson, The Schola Cantorum of St. Peter's in the Loop
-344603	1	Con un canto en los dientes	Tontxu
-345630	2	Gatito para Mi Canto	Los Chalchaleros
-345736	2	God Most High	Ben Cantelon, Worship Central
-347436	3	Los cisnes no cantan cuando mueren	Raul Porchetto
-348989	2	Rosas Negras	Los Cantores del Alba
-349072	3	Santiago Es Pueblo Que Canta	Horacio Banegas
-352297	5	Canten La Tierra y El Cielo	Codigo Eterno
-352298	2	Canto di gioia	Litfiba
-352423	2	Chumau I' Cantar	Grupo Los Amigos
-353018	4	Duende	Fabiana Cantilo
-354309	1	I Made a Hundred in the Backyard at Mum's	Cantabile – The London Quartet, Greg Champion
-354474	4	Il canto dell'amore	Fra Federico Russo
-355202	3	Llorando Estoy / Chaya Borracha / Niña de Animaná / Pantaleón el Bagualero / Río Rebelde / Lamento Mataco	Los Cantores del Alba
-355528	2	Mi Alma Canta	Job González
-357172	3	Someday Sparrow	Laura Cantrell
-357316	2	Starry Skies	Laura Cantrell
-358452	4	Voy A Cantar	Industria del Amor
-359042	3	Your Hips Are Bad	Rachael Cantu
-360133	3	Canta Muchacho Canta	La Tropa Loca
-360134	3	Cantar de las alianzas	Eduardo Meana
-360135	4	Canticle of the Free	Janèt Sullivan Whitaker
-360136	3	Canto al amor	Diego Vasallo
-360751	2	Don't Be Crazy	Chris Canterbury
-360935	1	El Amor Que Siento	La Cantada
-360954	2	El espejo de mi vida	Los Cantores del Alba
-361016	3	En el alma del cantor	Brotes de Olivo
-361038	2	Enough Light	Ben Cantelon, Worship Central
-361285	2	Flores del alma	Los Cantores del Alba
-362775	3	Keep Young and Beautiful	Eddie Cantor
-362902	1	La parranda larga	Los Cantores del Alba
-363017	2	Lee Harvey was a Friend of Mine	Laura Cantrell
-363806	2	Natale per tutti	Le mele canterine
-365284	2	Song of the Redeemed	Christ For The Nations Worship, Naomi Akuchie-Cantwell
-366141	3	Through The Cross	Ben Cantelon
-366495	2	Vas-y Parle !	Guillaume Cantillon
-366674	2	We're the Rebels	Rachael Cantu
-367232	3	A la Vuelta de la Esquina	Los Cantores de Bayamón
-368003	2	Bleibe bei uns, o Herr	CANTO LOMA, Lorenz Maierhofer
-368264	2	Cant Complain	Hindsight
-368265	4	Cantautores	Ignacio Copani
-368266	3	Cantinero de Cuba	Jorge & Techi
-368267	3	Canto Liso	Quetzal
-368268	4	Canto Moreno	Roberto Galarza
-368630	3	Cupido ciego	Ana Contreras Cantautora
-369853	4	Grita, Canta, Danza (Instrumental)	Elim Guatemala
-371004	3	Kanfei Ruach	Cantor Andrea Rae Markowicz, David Berger
-371530	1	Lord Strong And Mighty	Ben Cantelon
-371652	5	Ma Tovu	The Beth Hallel Cantorial Choir
-372260	1	Non, Non, Non	Guillaume Cantillon
-372273	5	Not Ashamed	Ben Cantelon, Worship Central
-373000	2	Remain	Ben Cantelon
-375066	2	We Cant Let Al Qaeda Get Their Hands On This	Robin Laing
+2114	1	Hit 'Em Up Style (Oops!)	Blu Cantrell
+3026	3	Never Say You Cant	Bruno Mars
+3306	3	Cant Stop Loving You	Taylor Swift
+3824	3	This Is Why We Cant Have Nice Things	Taylor Swift
+5264	6	El Cantante	Héctor Lavoe
+6218	1	Kamu Cantik Kamu Baik	Lyla
+8630	3	Besos	El Canto Del Loco
+8668	5	Canter	Gerry Cinnamon
+9334	2	Sopa	Palavra Cantada
+9722	4	Breathe	Blu Cantrell, Sean Paul
+10498	5	Santa Cant You Hear me	Ariana Grande
+10506	2	Scarborough Fair / Canticle	Simon & Garfunkel
+11399	3	Insoportable	El Canto Del Loco
+11730	3	Peter Pan	El Canto Del Loco
+11732	3	Pibe Cantina	Yerba Brava
+12030	5	Una Foto en Blanco y Negro	El Canto Del Loco
+12321	3	Canta Canta, Minha Gente	Martinho Da Vila
+12779	3	La Suerte de Mi Vida	El Canto Del Loco
+15239	5	Aunque Tu No Lo Sepas	El Canto Del Loco
+16427	1	Ronda De Las Vocales	Canticuentos
+18199	2	Perempuan Paling Cantik Di Negriku Indonesia	Dewa 19
+19002	2	Aún los escuchamos Cantar	Los Fabulosos Cadillacs
+21491	1	El Cantador	Antonio Aguilar
+21830	9	I Cant Help It	Michael Jackson
+21831	2	I Cant Make It Another Day	Michael Jackson
+21842	8	I Just Cant Stop Loving You	Michael Jackson
+22143	5	Look Into My Eyes	Brando, HUGEL, Hugo Cantarra
+23624	4	Cant Make You Love me	Britney Spears
+23625	3	Cant Stop Rock N Roll	AC/DC
+24201	4	I Cant Get no Satisfaction	Britney Spears
+26422	3	Eres Tonto	El Canto Del Loco
+26818	3	I Want The One I Cant Have	The Smiths
+28229	6	Volver a Disfrutar	El Canto Del Loco
+28799	2	Broken Coastline	Caitlin Canty, Down Like Silver, Peter Bradley Adams
+29925	3	Libre	Alvaro Soler, Paty Cantú
+30511	4	Sad Boy	Ava Max, Jonas Blue, Kylie Cantrall
+30778	3	Tal Como Eres	El Canto Del Loco
+31352	4	Add a Little Fancy (Fancy Nancy Main Title)	Rob Cantor
+31471	6	Aquellos Años Locos	El Canto Del Loco
+31532	5	Bahagia	GAC (Gamaliél Audrey Cantika)
+31741	3	Cant Buy me Love	The Beatles
+31742	10	Canto Latino	Milton Nascimento
+33008	5	Mary Poppins y el deshollinador	Fabiana Cantilo
+33355	2	Pater noster	Cantori Gregoriani
+34398	2	You Cant Do That	The Beatles
+34485	6	A Contracorriente	El Canto Del Loco
+34885	5	Canto Danzo Salto	Miel San Marcos
+34886	5	Canto Das Três Raças	Clara Nunes
+34887	2	Canto Della Terra	Andrea Bocelli, Sarah Brightman
+35210	3	El Cantar de la Luna Oscura	Mägo de Oz
+36234	5	Mickey Mouse Clubhouse Theme	Rob Cantor
+36327	3	Nada es para siempre	Eduardo Bergallo, Fabiana Cantilo
+37373	2	Ven A Cantar	Arianna, Daniela Romo, Denise De Kalafe
+37667	3	A los Pájaros que Cantan sobre las selvas de Internet	Indio Solari
+38072	4	Cant Stand Losing You	The Police
+38073	1	Cant Take My Eyes Off You	Muse
+38074	1	Cantador	Mandingo
+38375	2	Dos Palabras	Motel, Paty Cantú
+38859	4	Hey Cantik	Shaggydog
+39652	4	My Song	Jerry Cantrell
+41399	4	Bamboleo / Cantinero de Cuba / Djobí, Djobá / Se Pasaban los Días / Me Va, Me Va / Mi Guitarra / Color Moreno / Ay Peregrina!	Raya Real
+41609	2	Cant Find My Way	Phil Collins
+41610	5	Cant Stop Loving You	Phil Collins
+41611	3	Cant Turn Back The Years	Phil Collins
+41612	6	Canteiros	Fagner
+42015	2	El Cantor de Fonseca	Carlos Vives
+42911	7	La Mujer de Mi Vida	Maurizio Macchioni and Renato Cantelle, Ricardo Montaner
+43478	2	Oh Cantik	Momonon
+43555	1	Oye cantinero	El Tri
+44974	2	Acabado en A	El Canto del Loco
+45002	4	Ahora que Soy Cantante	Miranda!
+45114	3	Años 80	El Canto del Loco, Los Piratas
+45133	5	Aquellas pequeñas cosas	El Canto del Loco, Joan Manuel Serrat
+45283	3	Berlari Tanpa Kaki	GAC (Gamaliél Audrey Cantika)
+45486	2	Canciones	El Canto del Loco
+45491	2	Cantiga Do Sapo	Gilberto Gil
+45492	4	Cantinero	Juancho De La Espriella, Silvestre Dangond
+45493	8	Canto Da Ema	Gilberto Gil
+45623	3	Como un perro ladrando	El Canto del Loco
+45639	3	Contigo	El Canto del Loco
+45647	3	Corazón	El Canto del Loco
+45661	1	Crash	El Canto del Loco
+45782	5	Dentro de mí	El Canto del Loco
+45800	2	Despiértame	El Canto del Loco
+45961	2	Eh, tú	El Canto del Loco
+45993	3	El pescao	El Canto del Loco
+46049	5	Equis	El Canto del Loco
+46140	2	Fin de semana	El Canto del Loco
+46275	4	Gigante	El Canto del Loco
+46566	4	I Cant See Your Face In My Mind	The Doors
+46925	3	La madre de José	El Canto del Loco
+46950	3	La vida	El Canto del Loco
+46976	2	Laura	El Canto del Loco
+47069	3	Llueve en mí	El Canto del Loco
+47264	2	Mejor	El Canto del Loco, Los Brincos
+47510	2	No puedo vivir sin ti	El Canto del Loco, Los Ronaldos
+47511	3	No quiero nada	El Canto del Loco
+47674	4	Otra vez	El Canto del Loco
+47705	3	Para siempre	El Canto del Loco
+47726	3	Pasión	El Canto del Loco
+47753	2	Pequeñita	El Canto del Loco
+48984	3	Vuelve	El Canto Del Loco
+49410	2	All in All / My Jesus	Capital City Music, Jacob Cantrell
+49869	4	Cantar Hasta Morir	Diego Torres
+49870	1	Cantik Tapi Tak Menarik	Dhyo Haw
+52167	3	Por Ti	El Canto Del Loco
+52282	7	Recordando a Bob	Javi Cantero
+53192	1	Un Cántico Nuevo	Josué Del Cid
+53251	3	Ven y Canta	Alba Rico, Candelaria Molfese, Facundo Gambandé
+54149	4	Canticle	Jon Guerra, TAYA
+54154	3	Caramelillos de Menta	Javi Cantero
+56865	2	Si Se Calla El Cantor	Horacio Guarany
+57573	4	U cantu di l'orsu	Cuscenza
+58103	3	Acalanto pra Você	Palavra Cantada
+58679	5	Canta	VI-EM
+59362	2	Feo, Fuerte y Formal	El Canto Del Loco
+60782	1	Morango do Nordeste	Canta Bahia
+61431	2	Quiero Aprender de Ti	El Canto Del Loco
+63160	3	Angel Eyes	Jerry Cantrell
+63606	1	Cantos De Júbilo	Jaime Murrell
+64448	3	Fue En Diciembre	Arturo Jaimes Y Los Cantantes
+65677	2	Manuela canta saetas	Marea
+68711	3	Canta	Jorge Luis Chacin
+68712	4	Canteme	Silvio Rodríguez
+68713	4	Cantinero de Cuba	Sergio Y Estibaliz
+68714	3	Canto y Arena	Silvio Rodríguez
+69377	2	El Fantasma de Canterville	Sui Generis
+70234	4	Hoy Canto por Cantar	Nydia Caro
+71411	2	Motel	Caitlin Canty
+72200	3	Quiero Cantarte un Beso	Silvio Rodríguez
+73695	3	Voy a cantarle al Porvenir	Silvio Rodríguez
+74919	10	Cantando no Toro	Chico Buarque
+74920	3	Canto de Ossanha	Baden Powell, Quarteto Em Cy
+74921	4	Canto Nochero	Los Nocheros, Los Tekis
+74934	2	Carpas De Salta	Los Cantores del Alba
+75203	5	Cuando Llora Mi Guitarra	Los Cantores del Alba
+75555	3	El Fantasma de Canterville	Charly García
+75972	2	Get Up	Caitlin Canty
+76386	5	I Cant Be With You	The Cranberries
+77378	2	Marcha de la Bronca	Alejandro Lerner, Andrés Calamaro, Fabiana Cantilo
+78070	3	Para Quien Canto Yo Entonces	Charly García
+78999	2	Still Cant	The Cranberries
+79618	9	Tua Cantiga	Chico Buarque
+79799	10	Voltei a Cantar	Chico Buarque
+79886	5	We Are The World	Ars Canto G. Verdi, B.B. King, Boyzone
+80278	1	A Cantar una Nina	Popular
+81102	7	Cantico dei drogati	Fabrizio De André
+81103	1	Canto Libre	Victor Jara
+81361	4	Copper Canteen	James McMurtry
+81846	5	Dulce Condena	Fabiana Cantilo
+81908	6	El Cantante	Andrés Calamaro
+81909	3	El cantaor	Andrés Calamaro
+84386	2	No canto yo	Gorka Urbizu, La Maravillosa Orquesta del Alcohol
+85367	4	Seberapa Pantas	GAC (Gamaliél Audrey Cantika)
+86904	3	Yo no Canto por Cantar	Victor Jara
+87822	2	Cant Help Falling In Love	U2
+87823	4	Canto Para Minha Morte	Raul Seixas
+88231	5	Desaparece	El Canto Del Loco
+88455	3	El Fantasma De Canterville	León Gieco
+88698	3	First Light	Caitlin Canty, Down Like Silver, Peter Bradley Adams
+89548	5	Inconsciente Colectivo	Fabiana Cantilo
+90899	4	Para Eso Canto	El Kanka
+91806	4	Stuck In a Moment You Cant Get Out of	U2
+93358	4	Aún Sigo Cantando	Los Enanitos Verdes
+93851	5	Cant Let Go	Indigo Waves
+93852	2	Canta Canta	José Alfredo Jiménez
+93853	1	Cantinero	José Alfredo Jiménez
+93854	2	Canto... el mismo dolor	Bunbury
+93855	4	Cantos de sirena	Inma Serrano
+94496	2	E cantava le canzoni	Rino Gaetano
+95453	3	Honky Tonks And Cantinas	Michael Salgado
+95973	2	Joulun kanssas jaan	Cantores Minores, Haloo Helsinki!
+96115	2	La Cantinera	Antonio Aguilar
+96618	1	Maja	Cantoma
+97934	3	Sai Preguiça	Palavra Cantada
+99076	2	Todos a bailar	Canto 4
+99727	3	Y Si el Miedo	El Canto Del Loco
+100022	2	Adesso Mi Diverto	Cecilia Cantarano, Ludwig
+100081	3	Alguien Cantó	Matt Monro
+100463	2	Belgium To Bordeaux	Canteen
+100793	4	Cant Stop Messin	Aerosmith
+100794	4	Canto	El Jose, María del Tango
+100901	4	Cinta	GAC (Gamaliél Audrey Cantika)
+100917	3	Clean Up	The Canton Spirituals
+101566	2	Eres un Canalla	El Canto Del Loco
+103552	3	Met by Love (Wonder)	Capital City Music, Jacob Cantrell
+104192	4	Pedras Que Cantam	Fagner, Zé Ramalho
+106625	2	A morir cantando	Fito y Fitipaldis
+106771	4	Alguém Cantando	Caetano Veloso
+107531	1	Cant Be Seen	The Rolling Stones
+107532	3	Cant Help Thinking About me	David Bowie
+107533	5	Cantar	Caetano Veloso
+107534	3	Cantemos	EMI, La Beriso
+107535	9	Cantiga de Boi	Caetano Veloso
+107536	2	Canto al Aire	Laguna Pai
+107537	2	Canto de um Povo de um Lugar	Caetano Veloso
+107538	8	Canto Do Mundo	Caetano Veloso
+108344	4	El Cantar de Nuva	Marcos Vidal
+108393	1	Elevemos un Canto Hacia el Viento	Palito Ortega
+109005	2	Granito De Mostaza	Alabanzas A Cristo, Cantos catolicos, Musica Catolica
+109400	6	I Cant Believe im Losing You	Frank Sinatra
+109401	3	I Cant Explain	David Bowie
+109402	6	I Cant Give Everything Away	David Bowie
+109403	4	I Cant Read	David Bowie
+109642	1	If You Cant Rock me	The Rolling Stones
+109757	4	Io canto	Riccardo Cocciante
+110487	3	Los Cantantes	Leiva
+110599	3	Lucy Cant Dance	David Bowie
+111552	3	Para Quien Canto Yo Entonces	Sui Generis
+111631	1	Perdonen Mi Canto	Los Tigres Del Norte
+111814	8	Quando o Galo cantou	Caetano Veloso
+112803	2	Suomi	Cantoma
+113303	7	They Cant Take That Away From me	Frank Sinatra
+113591	4	Ubi Caritas	The Schola Cantorum of St. John XXIII Parish
+113606	4	Un canto a la vida	Vanesa Martín
+114135	4	Yo Canto Porque me Gusta	Palito Ortega
+114164	3	You Cant Always Get What You Want	The Rolling Stones
+114165	3	You Cant Catch me	The Rolling Stones
+114449	3	Algo para cantar	Pereza
+115128	7	Brillante Sobre el Mic	Fabiana Cantilo
+115246	2	Canta	Lucas Alberti
+115247	1	Canta Che Ti Passa	The Zen Circus
+115248	2	Canta y Sé Feliz	Peret
+115260	3	Carnaval das Minhocas	Palavra Cantada
+116774	1	He Vuelto a Caer	El Canto Del Loco
+117342	5	Il cantico delle creature	Angelo Branduardi
+117343	8	Il canto del mare	Michele Zarrillo
+117768	4	La Llama Que Baila	La Cantada
+120241	2	Take Me for a Ride	Caitlin Canty
+121088	6	Voy a quedarme	Blas Cantó
+122458	4	Brighten	Jerry Cantrell
+122596	5	Cant Get There From Here	R.E.M.
+122597	3	Cantare	Soolking, Soprano
+123266	5	Donde Manda Marinero	Fabiana Cantilo
+123676	2	Feeling Some Kinda Way	Kylie Cantrall
+125127	4	La Bestia Pop	Fabiana Cantilo
+126142	3	No Reason	Kylie Cantrall
+126489	2	Para Cantar He Nacido	Abel Pintos
+128334	1	Tierra De Cantores	Los Hermanos Zuleta
+128870	3	What He Didn't Do	Landry Cantrell
+128946	2	Where is the Heart of My Country	Caitlin Canty
+129616	2	Amor Fati	Bertrand Cantat
+130322	5	Canticle of the Sun	Marty Haugen
+130323	4	Cantiga d' Amor (Mesmo Assim)	Rádio Macau
+130324	2	Canto Arena	Silvio Rodríguez
+130325	2	Canto Lunero	Flo Delavega
+132637	5	If I Die in Battle	Van Canto
+132968	2	Just Cant Get Enough	Depeche Mode
+133302	3	Les pluies diluviennes	Bertrand Cantat
+133834	3	Mi casita	Javi Cantero
+134085	4	Nada de Nada	El Canto Del Loco
+135198	9	Sali (Canto dell'anima)	Anna Oxa
+135199	5	Salmo 96 (Cantai ao Senhor)	Vencedores por Cristo
+135539	2	Siren Song	Jerry Cantrell
+135739	3	Spaghetti del Rock	Fabiana Cantilo
+136507	3	This Guitar Cant Keep From Crying	George Harrison
+136833	3	Universo	Blas Cantó
+137431	4	Yo Vivo en Una Ciudad	Miguel Cantilo, Ruben Rada
+137809	2	All My Delight	Ben Cantelon, The Belonging Co
+138372	6	Boa Noite	Palavra Cantada
+138603	4	Cant Help Falling In Love	Bob Dylan
+138604	4	Cant Leave Her Behind	Bob Dylan
+138605	2	Cant Wait	Bob Dylan
+138606	4	Canta AL Señor	Ingrid Rosario
+138607	3	Canta, Canta	Juan Gabriel
+138608	1	Cantamos Aleluya	Marco Barrientos
+138609	5	Canto al Avila	Ilan Chester
+139629	2	escúchala	Alba Reche, Çantamarta
+140217	3	Gravity	Landry Cantrell
+140680	2	I Cant Come In With a Broken Heart	Bob Dylan
+142189	3	Mientras Cantaba	Los Payasonicos
+142869	5	Ora ti canto il mare	Negramaro
+143218	3	Primo Victoria	Van Canto
+143279	3	Que Tango Hay Que Cantar	Cacho Castaña, Raúl Lavié
+144117	1	Southern Man	Caitlin Canty
+144507	6	Tempo Para Cantar	B Fachada
+146392	4	Arroz Con Leche	Canticuentos
+146544	4	Bamboleo: Bamboleo / Cantinero de Cuba / Djobí Djobá / La Novia del Campesino / Me Va, Me Va / Mi Guitarra / Color Moreno	Raya Real
+147051	2	Cantarina	Milton Cortez, Willy Claure
+147309	3	Companero	Canta U Populu Corsu
+147945	1	Ella No Se Me Olvida (Señor Cantinero)	Viento Y Sol
+148355	3	Fuente de la Vida Eterna	Cánticos de Alabanza
+148652	4	Had to Know	Jerry Cantrell
+149480	2	Io canto	Laura Pausini
+151308	5	Pajaro Cantor	Abel Pintos
+151445	1	Pindorama	Palavra Cantada
+151542	2	Praise The Lord (Evermore)	Ben Cantelon, Worship Central
+151546	2	Prayer Of St. Fancis	The Schola Cantorum of St. Peter's in the Loop
+151661	3	Quiero Cantar	Abel Pintos
+152197	5	Si Se Calla El Cantor	Mercedes Sosa
+152355	4	Solo Canto por Vos	Abel Pintos
+152741	2	Tantos bailes	Blas Cantó, Marta Soto
+153259	2	Time Rolls By	Caitlin Canty
+155440	3	Cant Get You Outta My Mind	Ramones
+155441	5	Cant Seem To Make You Mine	Ramones
+155442	3	Cant Stay Alone Tonight	Elton John
+155443	3	Cantalou	Thierry Larose
+155444	2	Cante Señor	Jorge Cafrune
+155445	3	Canto del servo pastore	Fabrizio De André
+156053	2	Desaparecidos / Otra Voz Canta / Esa Batalla	Daniel Viglietti, Mario Benedetti
+156750	2	Flamingo	Rob Cantor
+156903	5	Garden of Eden	Rob Cantor
+157625	2	I Cant Be	Ramones
+157626	2	I Cant Explain	The Who
+157627	2	I Cant Give You Anything	Ramones
+157628	2	I Cant Make It On Time	Ramones
+157629	5	I Cant Reach You	The Who
+157630	2	I Cant Stop Loving You	Elvis Presley
+157701	5	I Just Cant Help Believing	Elvis Presley
+158573	5	La regina dei sogni	Emiliana Cantone, Tony Colombo
+159119	5	Madrid	El Canto Del Loco
+159163	7	Mama Cant Buy You Love	Elton John
+159299	4	Mengapa Sahabat Pacarku Lebih Cantik dari Pacarku ?!	The Changcuters
+160998	3	Si Se Calla el Cantor	Camilo Sesto
+162683	3	We Cant Go On Living Like This	Elvis Presley
+163087	3	You Cant Say no In Acapulco	Elvis Presley
+163185	3	Your Sister Cant Twist But She Can Rock N Roll	Elton John
+163997	2	Between	Jerry Cantrell
+164051	2	Black Hearts and Evil Done	Jerry Cantrell
+164117	2	Bolacha de Água e Sal	Palavra Cantada
+164330	2	Canción de las Cantinas	Mercedes Sosa
+164341	5	Canta Conmigo	Los Nocheros
+164342	8	Canta tu Canción	Mercedes Sosa
+164343	6	Cantamos al rey	Coalo Zamorano
+164344	3	Cantando Salta	Los Nocheros
+164345	4	Cantar una Canción	José Luis Perales
+164346	5	Cantata de Puentes amarillos	Luis Alberto Spinetta
+164347	2	Canto a mi America	Mercedes Sosa
+164348	2	Canto de Tierra Seca II	Marea
+164349	2	Canto Do Povo De Um Lugar / Um Tom	Caetano Veloso, Moreno Veloso, Tom Veloso
+164350	7	Cantor de oficio	Mercedes Sosa
+164351	4	Cantor del obraje	Mercedes Sosa
+164641	3	Costumbres Argentinas	Fabiana Cantilo
+165282	4	El fantasma de Canterville	Porsuigieco
+165381	1	Enough About Hard Times	Caitlin Canty
+166726	4	Il canto delle sirene	Francesco De Gregori
+167183	2	La Del Otro Carnaval	Cantares
+167364	5	Leave Me Alone	Jerry Cantrell
+167413	3	Let Love Light the Way	Rob Cantor
+167573	3	Lonely (But Not Alone)	Rob Cantor
+168403	3	Non dovete badare al cantante	Ligabue
+168533	4	Old Bike	Rob Cantor
+168719	3	Pa' que yo la cantara	Melendi
+169059	3	Quando canterai la tua canzone	Ligabue
+169283	2	River Alone	Caitlin Canty
+170872	1	Triste canción / Renuncio / Oye cantinero	El Tri
+172223	2	Aprendiendo a Cantar	Jah Nattoh
+172237	3	Arcos	Fabiana Cantilo
+172844	2	Cartas Sin Marcar	Fabiana Cantilo
+173356	5	Devil By His Side	Jerry Cantrell
+174222	2	Glad I've Got Jesus	The Canton Spirituals
+174839	6	I Cant Let You Go	Bee Gees
+174840	1	I Cant See Nobody	Bee Gees
+175604	2	La Tierra Canta	Barak
+176388	1	Money Cant Buy	Howard
+177134	2	Perfecta	Kobi Cantillo, Lenny Tavárez
+177282	1	Prism of Doubt	Jerry Cantrell
+177345	3	Que Cante la Vida	Alberto Plaza
+177364	6	Quero Cantar	Grupo Logos
+177906	4	Siempre Cerca	El Canto Del Loco
+179367	4	Vengan cantemos al Señor	Marco Barrientos
+180449	2	Americana	Blas Cantó, Echosmith
+181223	2	Cantares	Joan Manuel Serrat
+181224	2	Canto de Gratitud	Polo Negrete
+181581	4	Cuando los Angeles Cantan Gloria	Martín Valverde
+182133	4	El Pajaro Canta hasta Morir	Attaque 77
+182460	2	Fiore de niente	Il Muro Del Canto
+184130	3	Kitty	Fabiana Cantilo
+184200	5	La Casa de la Bomba	El Canto Del Loco
+184715	3	Lu jornu ca cantavanu li manu	Olivia Sellerio
+186673	4	Si un Dia Fui Tu Cantor	Chaqueño Palavecino
+189295	2	Alternativa Libertaria	Canteca de macao, Toni Mangas
+190151	2	Cant Buy me Love	Paul McCartney
+190152	3	Cant de lluita	Roba Estesa
+190153	3	Canta	Intoxicados
+190154	2	Canta, Vive y Sueña	Juan Gabriel
+190155	2	Cantec pentru prieteni	COMPACT
+190156	2	Cantores que reflexionan	Violeta Parra
+190306	4	Chuis con	Bertrand Cantat
+191692	5	Ghost	Rob Cantor
+192364	4	I Cant Imagine	Paul McCartney
+192467	5	I'll stay	Blas Cantó
+193019	2	Joy in Your Waters	Capital City Music, Jacob Cantrell
+194607	2	Ode al cantautore	Brunori Sas
+194854	5	Para Cantar He Nacido	Mercedes Sosa
+197119	2	Todo Lo Hago Mal	El Canto Del Loco
+198006	4	Yo Canto a la Indiferencia	Violeta Parra
+198044	2	You Cant Do It Right With The One You Love	Deep Purple
+198609	2	Amie nuit	Bertrand Cantat
+198740	4	Argentina que Canta	Los Chalchaleros
+199425	1	Canta Conmigo	Diomedes Diaz, Juancho Rois
+199426	1	Cantando cruzo el Rio Dulce	Los Chalchaleros
+199427	1	Cantar	Los Chalchaleros
+199428	2	Cantare cuando me Muera	Los Chalchaleros
+199484	4	Cautivo Mi Canto	Juancho De La Espriella, Silvestre Dangond
+199697	2	Cómo No Cantarte	Libertad Divina
+200404	2	El Sacha Cantor	Los Chalchaleros
+201103	1	Gone	Jerry Cantrell
+201160	2	Gracias	El Canto Del Loco
+201466	4	Hija del Rigor	Fabiana Cantilo
+202568	5	La Telenovela	Jhameel, Rob Cantor
+203266	2	Mi Querido Viejo	Mariachi Vargas de Guadalajara, Niños Cantores de América, Piero
+203841	1	Oh Amadou	Amadou & Mariam, Bertrand Cantat
+204069	3	Para cantar he nacido	Horacio Banegas
+204995	1	Si de Cantar se Trata	Los Chalchaleros
+205668	2	Te Recuerdo	El Canto Del Loco
+207181	2	Yo Cantare	Kendji Girac
+207903	3	Arrancacorazones	Fabiana Cantilo
+208579	1	Canta Gallito	Horacio Guarany
+208580	3	Canta Zamba	Horacio Guarany
+208581	3	Cantad Alegres a Dios	Espiry Jimenez
+208582	2	Cantar y Cantar	Joan Sebastian
+208624	5	Catalina Bahía	León Gieco, Miguel Cantilo
+208878	2	Con Tu Mano Me Tocaste (Canto Espontáneo)	Marco Barrientos
+209115	2	De Puro Cantor Nomas	Horacio Guarany
+209508	2	El Canto del Tero Tero	Chaqueño Palavecino
+209509	3	El cantor	Mal de Parkinson
+210834	10	I'll Find A Way	Blu Cantrell
+211042	8	If You Knew Susie (Like I Know Susie)	Eddie Cantor
+211603	3	La Multi Ani	HeyKids Cantece Pentru Copii
+211698	1	Le bout du canton	Orloge Simard
+211699	8	Le cantique mécanique	Laurent Voulzy
+212300	3	Memoria	Blas Cantó
+212339	3	Mi alma canta	Gen Verde
+212458	1	More Than Know	Canterbury
+212770	3	Nobody Breaks You	Jerry Cantrell
+214005	4	Si Alguna Vez Fui tu Cantor	Horacio Guarany
+214180	3	Sólo Canto por Vos / El Beso / Quisiera	Abel Pintos
+215664	3	Waking Will	bel canto
+216319	4	4 Brazos 4 Piernas	Fabiana Cantilo
+216340	2	A Aonde Quiera que Voy	Fabiana Cantilo
+216408	5	A Punto de Caer	Fabiana Cantilo
+216536	4	Algo mejor	Fabiana Cantilo
+216663	2	Amanece en la Ruta	Fabiana Cantilo
+216689	3	Amor Equivocado	Fabiana Cantilo
+216883	4	Ayer Soñé con Walter	Fabiana Cantilo
+217150	2	Bilang Cinta	GAC (Gamaliél Audrey Cantika)
+217345	2	Brujos	Fabiana Cantilo
+217378	5	Buscando Siempre	Fabiana Cantilo
+217452	5	Canción para Carito	Fabiana Cantilo
+217460	1	Canta, Canta A Mi Gente	Nana Mouskouri
+217461	2	Canta cucu bata-l vina (Cantec despre Bucovina)	Grigore Leșe
+217462	2	Cántico De Las Criaturas	Kairoi
+217463	2	Canto de tu amor	Coalo Zamorano
+217464	2	Canto dei Sanfedisti	Peppe Barra
+217932	4	Curiosidad	Fabiana Cantilo
+218040	2	De que se rien	Fabiana Cantilo
+218089	3	Deja que Suba	Fabiana Cantilo
+218120	2	Desde el Cielo	Fabiana Cantilo
+218137	5	Detectives	Fabiana Cantilo
+218212	2	Dismembered	Jerry Cantrell
+218296	5	Donde Manda el Marinero	Fabiana Cantilo
+218307	3	Dos Veinte a tu Amor	Fabiana Cantilo
+218437	5	Eiti Leda	Fabiana Cantilo
+218468	7	El Mundo Contra mi	Fabiana Cantilo
+218480	3	El Tiempo no para	Fabiana Cantilo
+218499	3	Ella me Toca y se Va	Fabiana Cantilo
+218516	3	Empire State	Fabiana Cantilo
+218584	3	Esta Noche Canta Salta	Daniel Toro
+218586	6	Estás Perdido	Fabiana Cantilo
+218936	3	Fue Amor	Fabiana Cantilo
+218938	2	Fuego	Fabiana Cantilo
+219218	3	Guapas	Fabiana Cantilo
+219219	6	Guarden mi Secreto	Fabiana Cantilo
+219251	4	Hagamos Algo	Fabiana Cantilo
+219473	3	Hija	Fabiana Cantilo
+219583	2	Horneros Cantantes	Estelares
+220300	2	Jupiter	Fabiana Cantilo
+220476	1	La Carta	Fabiana Cantilo
+220495	3	La Hora del Cantor	Luciano Pereyra
+220835	5	Llaves	Fabiana Cantilo
+220839	3	Llego Tarde	Fabiana Cantilo
+221059	4	Lunes y no Estás	Fabiana Cantilo
+221163	2	Marciel	Fabiana Cantilo
+221187	5	Mary Poppins y el desollinador	Fabiana Cantilo
+221295	2	Mi Enfermedad	Fabiana Cantilo
+221303	1	Mi votu e mi rivotu (Canto d'amore)	Rosa Balistreri
+221495	3	Mujer Problema	Fabiana Cantilo
+221496	3	Mujeres	Fabiana Cantilo
+221594	3	Nada	Fabiana Cantilo
+222248	2	Persiana Americana	Fabiana Cantilo
+222280	3	Piojos del submundo	Fabiana Cantilo
+222312	6	Pobre del Cantor	Pablo Milanés
+222349	2	Por que	Fabiana Cantilo
+222413	3	Prófugos	Fabiana Cantilo
+222454	3	Pupilas Lejanas	Fabiana Cantilo
+222494	3	Querida Toto	Fabiana Cantilo
+222548	2	Rayo de Luz	Fabiana Cantilo
+222837	5	Saludo a la Bandera	Fabiana Cantilo
+222963	3	Seguime si queres	Fabiana Cantilo
+223138	3	Siento Llegar	Fabiana Cantilo
+223282	4	Sobredosis de Amor	Fabiana Cantilo
+223313	3	Solo Dame un Poco	Fabiana Cantilo
+223314	3	Solo me Tengo a mi	Fabiana Cantilo
+223646	3	Superamor	Fabiana Cantilo
+223759	6	Te amare sin Flores	Fabiana Cantilo
+224327	2	Tiro de Gracia	Fabiana Cantilo
+224380	4	Tontos Pies	Fabiana Cantilo
+224443	2	Tremendo	El Canto Del Loco
+224486	4	Tu Arma en el Sur	Fabiana Cantilo
+224574	2	Ultimamente	Fabiana Cantilo
+224583	2	Un Insolente Cantor	Leo Mattioli
+224585	2	Un Pasaje hasta Ahi	Fabiana Cantilo
+224592	5	Una Canción Diferente	Fabiana Cantilo
+224600	3	Una Tregua	Fabiana Cantilo
+224601	2	Una Vez Más	Fabiana Cantilo
+224727	3	Viento del Oeste	Fabiana Cantilo
+225218	3	Ya Fue	Fabiana Cantilo
+225220	2	Ya no Creo en tu Amor	Fabiana Cantilo
+225245	4	Yo Vivo en una cuidad	Fabiana Cantilo
+225394	3	Zona de Promesas	Fabiana Cantilo
+226507	1	Cant Take It Back	Lissie
+226508	6	Cantiga de Amigo	B Fachada
+228169	3	Hada Naranja	Fabiana Cantilo
+228994	6	Il Canto Nella Prigione	Dario De Marco
+230149	5	Maybe I	Bertrand Cantat
+230224	2	Mi Adoración / Con Cantos De Libertad	Marcos Brunet, Toma Tu Lugar
+232273	4	Still Here	Caitlin Canty
+232942	1	The Whiskey Makes You Sweeter	Laura Cantrell
+233273	5	Tú Eres Mi Paz (Canto Espontáneo)	Marco Barrientos
+233880	4	With a Cantaloupe Girlfriend	The Three O'Clock
+235247	3	Canta	Abel Pintos
+235248	4	Canta Una Canción De Amor	Cristian Castro
+235249	2	Cantarei ao Senhor	Taizé
+235250	4	Canto a Rosario	Eduardo Falú
+235251	3	Canto al Sueño Americano	Eduardo Falú
+235549	3	Cosas que pasan	Fabiana Cantilo, Mariano Lopez
+235807	1	Devil's Thunder	Rachael Cantu
+235934	2	Don't Leave the Light On	REVOKE, Tom Cantillon
+236138	2	El Cantarito	Beto Quintanilla
+236169	2	El que nadie conoce	Javi Cantero
+236174	4	El Tiempo De Cantar Llegó	Iglesia Rey De Reyes & Claudio Freidzon
+240228	1	Rosa canta e cunta	Rosa Balistreri
+241210	2	Te quiero	Juan Antonio Canta
+241441	6	The Keys of Canterbury	Show Of Hands
+241909	4	Tu Eres la Música que Tengo que Cantar	Pablo Milanés
+242189	2	Voy Cantando	Conquistando Fronteras
+243322	5	Apremios Ilegales	Charly García, Miguel Cantilo
+243968	2	Caminan Las Nubes	Los Cantores de Bayamón
+245057	2	En la Cantina	Liran' Roll
+246329	4	I Stand Alone	Van Canto
+246970	1	La Canción del Cantor	Alfredo Zitarrosa
+247110	3	Le cose che canto	Giusy Ferreri
+247590	2	Mama Vieja	Los Cantores del Alba
+247748	2	Mi Canto Extranjero	La Pandilla
+248532	4	Oye Este Mi Canto	Buika, Santana
+248552	1	Pal Cantor	Dalmiro Cuellar
+250788	4	Traidora	El Canto Del Loco
+250903	4	Un Pájaro Canta	Raly Barrionuevo
+250931	7	Une petite cantate	Barbara
+252274	3	Avanzo de Cantiere	Banda Bassotti
+252756	2	Busco la Vida	El Canto Del Loco
+254877	3	I Cant Wait	Cocoon, Freddy Verano
+256409	2	Mi Canto	Schwenke Y Nilo
+259282	2	Trilhares	Palavra Cantada
+259699	1	West Canterbury Subdivision Blues	Johnny Cash
+261284	2	Canta La Vita (Let Your Love Be Known)	Zucchero
+261285	2	Cantamos Gloria A Tí	Job González
+261286	3	CANTAUTORE	MOBRICI
+261287	3	Canto	Patxi Andion
+261288	4	Canto Canto	Natalia Oreiro
+262122	4	El Canto Del Bute (Tientos)	Los Planetas
+262203	4	En las Cantinas	Hermanas Huerta
+262265	4	Esta Noche Canta Salta	Los Nocheros
+263587	2	Idaho	Caitlin Canty
+265716	2	Peste e corna	Il Muro Del Canto
+266356	6	Sempre que Lisboa canta	Carlos Ramos
+266386	8	Shaffy Cantate	Liesbeth List, Ramses Shaffy
+267305	3	The Mountain	Ben Cantelon
+267328	3	The Other Ones	Van Canto
+268151	1	Wenn Ein Schiff Vorüberfährt (Un Canto A Galicia)	Julio Iglesias
+268815	5	Al Cantar del gallo	Tata Barahona
+269670	5	Canta ragazzina	Mina
+269671	6	Cantar	Beto Guedes, Cláudia Benitez, Tavinho Moura
+269672	4	Canto Cetrino	Aquelarre
+269969	4	Copla del viudo submarino	Juan Antonio Canta
+270507	5	El Agricultor	El Canto Del Loco
+270603	2	Enamorado del Amor	La Cantada
+270803	2	Figli come noi	Il Muro Del Canto
+271523	2	Hospital	Canterbury
+272651	3	Levanten un Cántico Nuevo	Marco Barrientos
+272913	5	Ludo Real	Chico Buarque, Vinicius Cantuaria
+272921	2	Lupa	Il Muro Del Canto
+273040	2	Master of the Wind	Van Canto
+274700	4	Si Se Calla El Cantor	Los Huayra
+274747	3	Sin Mitad	El Canto Del Loco
+275254	4	Tarantella del gargano	Nuova Compagnia Di Canto Popolare
+275712	3	Thieves and Their Hands	Rachael Cantu
+276131	2	Ven a Cantar	Villancicos de Navidad y Canciones de Navidad
+277749	2	Cante	Area 23, Obrint Pas, Raynald Colom
+277809	3	Cerquita de esa mujer	Javi Cantero
+278542	5	El Cantor de Buenos Aires	Roberto Goyeneche
+278575	3	El Tiempo de Cantar Llego	Gerry Marquez
+279484	4	Hey Kau Yang Cantik	Mawang
+279658	3	Hoy No Puedo Cantar - XX Aniversario	Envidia Kotxina
+279739	3	I Dare You (Te Reto A Amar)	Blas Cantó, Kelly Clarkson
+279980	4	Ibuku Cantik	Maisha Kanna
+281027	2	Make a Name for Me and You	Rachael Cantu
+281042	1	Makin' Whoopee	Eddie Cantor
+283831	4	Toda Criança Quer	Palavra Cantada
+285362	2	Bees	Laura Cantrell
+285720	4	Cantai Ao Senhor	Adhemar De Campos
+285721	2	Canteen Full of Dreams	Roger Alan Wade
+285976	1	Con Cantos Voy - Espontáneo	Iglesia Rey De Reyes & Claudio Freidzon
+289308	3	Non sparate sul cantante	Enrico Ruggeri
+289796	2	Por Tu Sangre (Canto Espontaneo)	Marco Barrientos
+291632	4	Tú Conoces Mi Canto	Hermana Glenda
+292346	2	You Cant 2 Step In Mid Air	Stuck In Your Radio
+292832	7	Anton	Los Niños Cantores De Navidad
+292871	7	Art School Canteen	Godley & Creme
+293406	2	Cantad	Luigi Castro
+293407	4	Cantatierra	Arak Pacha
+293408	3	Canto di Sacco Andrea - Tarantella del Gargano	I Cantori Di Carpino
+293409	2	Cantorcito De Contramano	León Gieco, Los Fabulosos Cadillacs
+293484	3	Che Ciruja	Miguel Cantilo
+294389	3	Feels Like I'm Already Flying	bel canto
+294826	3	Guacho Cantina	El Indio
+295406	2	I've Got The Blues And I Cant' Be Satisfied	Mississippi John Hurt
+295508	7	Il canto libero del mare	Massimo Ranieri
+295592	4	Intanto er sole se nasconne	Il Muro Del Canto
+295946	2	La Flamenca	Canteca de macao
+296559	2	Meteoritos	Fabiana Cantilo
+297094	5	Omero Al Cantagiro	Francesco De Gregori
+299337	3	Ubriaco canta amore	Bandabardò
+299421	5	Vamos Cantad	Martín Valverde
+299948	2	You Cant Trust Anyone These Days	The Red Jumpsuit Apparatus
+301033	3	Can't Stop Your Love	Ben Cantelon, Worship Central
+301043	5	Cantando, Santo	Job González Band
+301044	4	Cantautore	Edoardo Bennato
+301045	2	Cantemos tu nombre	Aquelarre
+301334	1	Cristo de legno	Il Muro Del Canto
+301781	5	El Canto De Las Aves	Azul Azul
+301802	6	El mundo	Cantores De Hispalis
+303637	2	La vela	Andy Heermans, Fabiana Cantilo
+303905	7	Loca Tuca de Dios	Eduardo Bergallo, Fabiana Cantilo
+304081	2	Mago en Prosa	Fabiana Cantilo
+304561	1	Ninna nanna di Carpino - Tradizionale Carpino, Foggia	I Cantori Di Carpino
+304884	1	Otra Voz Canta	Pareceres
+305108	3	Por Culpa de Ser Cantor - Zmaba	Chaqueño Palavecino
+305219	3	Quien Va a Cantar	Ruben Rada
+305529	2	Saviour of the World	Ben Cantelon
+305728	3	Si tú, si yo	Juan Antonio Canta
+306764	4	Tiempo de Guitarra	Miguel Cantilo, Moris
+307531	2	Worth It All	Ben Cantelon
+307550	4	Ya Cant Stay Here	Derek Ryan
+308252	3	Bares río arriba	Fabiana Cantilo
+308620	5	Canta Una Canción De Amor	Alejandro Lerner
+308621	2	Canteen of Water	David Allan Coe
+308622	2	Canto a Mi Pueblo	Los Guaraguao
+308623	3	Canto En La Rama	D-Mente, León Gieco
+308624	2	Cantor de Contrabando	Jaime Guevara
+308672	3	Cena para Dos	Iskander, Paty Cantú
+308868	2	Cookie Trip	Fabiana Cantilo
+309022	2	De Las Montañas Venimos	Los Cantores de Puerto Rico
+309092	2	Des Ballons Rouges	Guillaume Cantillon
+309375	3	El Cantante De Tango	Cruks en Karnak
+309467	5	Está naciendo un cantor	Illapu
+311472	3	Luna de Azahar	Los Cantores del Alba
+312968	1	She's a Flame	Canterbury
+313503	1	Te Invito A Cantar	Jesús Adrián Romero, Pecos Romero
+314914	3	A Dios Cantad	Luigi Castro
+315254	3	Apenas Si Soy Cantor	Emmanuel
+315752	4	Canto a Brazil	Gipsy Kings
+315753	3	Canto Que Amabas	Dulce y Agraz
+316217	2	Destino Marcado	Fabiana Cantilo
+316464	2	El Cantinazo	Armando Palomas
+316509	1	En la Cantina	Los Mareados
+316853	4	Gadis Cantik	Sudhobool
+316862	2	Garden Grows	Canterbury
+317065	4	Guardian	Ben Cantelon
+317169	5	He Lives	Ben Cantelon, Worship Central
+317704	3	Il Cielo Capovolto (Ultimo Canto Di Saffo)	Roberto Vecchioni
+318149	1	La Rabia	Canteca de macao
+318683	2	Micrón de Segundo	Fabiana Cantilo
+318869	2	My World	Fabiana Cantilo
+318879	3	Nada Malo	Fabiana Cantilo
+321194	3	Vamos a Cantar	Conquistando Fronteras
+321664	2	Yo Canto	Ricardo Montaner
+321823	2	A cantiga do campo	Madredeus
+322079	2	Añoranzas / La Sixto Violín / Si de Cantar Se Trata / Piel de Rancho / Aspa Sumaj / Chacarera del Finado	Los Chalchaleros
+322555	3	Canto Dorado	León Gieco
+322801	4	Cuando Ellos Cantan	Motor Loco
+323141	4	El Canto	Banda de Turistas
+323208	3	Enloquecerte	Eduardo Bergallo, Fabiana Cantilo
+323237	1	Este oficio de cantante	Los Dinos
+323243	2	Estrofas de Amor	Los Cantores De Quilla Huasi
+324667	2	Late Que Late	Arturo Jaimes Y Los Cantantes
+325764	4	Para Recuperar la Risa	Marciano Cantero
+325993	2	Queen of the Coast	Laura Cantrell
+326201	2	Salve, Salve Cantando a Maria	Cantores De Maria
+326412	4	Sing Again (Canto Ancora)	Jonathan Cilia Faro, Michael W. Smith
+328198	4	Al que fuma, bebe y canta	Ray Fernandez
+328763	2	Canto alla luna	Nomadi
+329381	2	El canto de la sirena	Los Limones
+330075	2	Historia de un Cantante Sin Futuro	Luis Enrique Ascoy
+330791	1	La Reyna del Carnaval	Canto Sur
+331252	4	Mi Cuento Es Cantar	Alejandro Balbis, Los Porciúncula, Lucía Aramburu
+331588	3	Not by Might	Ben Cantelon
+333776	2	Yo Canto El Blues	El Tri
+334052	3	Aimone e Camihawke	Cantautore Misterioso
+334068	3	Al Gallo Que Me Cante - Directo Sala Changó Madrid	Belo Y Los Susodichos
+334331	3	Baby Love	Eduardo Bergallo, Fabiana Cantilo
+334747	3	Canta a la Luz	Alberto Lozano
+334748	2	Cantale Chango a mi tierra	Los Chalchaleros
+334749	2	Canto de la Sangre	Arturo Meza
+334750	4	Canto de Maria Clara	The Camerawalls
+334983	3	Copla del Cantor	Bruno Arias
+335044	4	Cuidado	Fabiana Cantilo
+335111	3	De Cantante a Yerbatero	Damaso Figueredo
+335462	3	El Beso	Los Cantores del Alba
+335466	5	¡el Cielo Canta Alegría!	Pablo Sosa
+335707	2	Felt the Same	Chris Canterbury
+337151	4	La arena del amor	Eduardo Bergallo, Fabiana Cantilo
+337508	2	Love Came Down	Ben Cantelon
+338128	3	Nunca Digas Nunca	Fabiana Cantilo
+340114	2	Two Smiles Collide	Chris Canterbury
+341100	5	Alza Tu Voz y Canta	Eric Perdomo, Kristy Motta, Marcos Witt
+341159	3	Ángulo Recto	Fabiana Cantilo
+341717	2	Cantador da noite	Madredeus
+341718	2	Canto	Rocio Crooke
+342156	3	De Lo Que Te Canto	Alejandro Filio
+342524	2	El Baile Del Caballo - Nunca Cantaron Mejor	Buitres
+344814	2	Mantelito Blanco / Paloma / Cuando Llora Mi Guitarra / Puentecito de Mi Río / Esta Navidad Sin Ti / No Me Toquen Ese Vals	Los Cantores del Alba
+345252	2	No Dejes de Cantar	Teresa Parodi
+345283	5	No Quiero Ser Tu Amiga	Fabiana Cantilo
+347096	2	The Ghost of Canterville	Fans Of The Dark
+348702	1	Altfel de colind	TraLaLa - Cantece pentru copii
+348972	2	Be Exalted	Ben Cantelon
+349367	4	Cant Save Her	Chantal Claret
+349368	3	Canta el Viento	Carmen Paris, Suburbano
+349369	2	Cantando al Amanecer	La Guardia
+349370	3	Cantate al Signore, alleluia	Marco Frisina
+349371	5	Canto A Victoria	Pablo Milanés
+349372	3	Canto sull'aborto	Massimo Morsello
+349373	2	Cantor de la calle	Illapu
+349562	3	Collide	Landry Cantrell
+349830	2	De una vez	Fabiana Cantilo
+352043	2	L'orto delle stelle	Il Muro Del Canto
+352079	1	La Patria (Canto a la Revolución de Octubre)	Osvaldo Rodriguez
+352668	2	Medley Un Rayo de Sol: Un Rayo de Sol|Fin de semana|Oh, Oh, July|Mi Talisman|Rosana|Niña de Papá|Que suene ya la Banda|Acalorado|Cantar y cantar|Un Rayo de Sol	Los Diablos
+352734	5	Miguel el canastero	Javi Cantero
+353267	2	On Aimerait Bien - En Duo Avec Doriand	Guillaume Cantillon
+354106	2	Serenata Otoñal / Nuestro Juramento / No Te Olvides de Mí / Te Esperaré Cantando / Por Qué Volviste a Mí? / Pajarillo Pajarillo	Los Cantores del Alba
+355342	3	Trasnochados Espineles	Los Cantores De Quilla Huasi
+356025	6	Yes Sir, That's My Baby	Eddie Cantor
+356389	1	Afrika - Canto del rastaman	Ke No Falte
+356789	1	Back on the Pills	Chris Canterbury
+356913	3	Bendita Marca	Fabiana Cantilo
+357094	2	Bottom of a Glass	Chris Canterbury
+357162	3	Bruja	Ana Contreras Cantautora
+357263	3	Cant Stand the Heat	Lee Aaron
+357264	2	Cantamos Aleluya	Ingrid Rosario
+357265	5	Cantando	Mercedes Simone
+357266	1	Cantares	Rolas
+357267	2	Cantecul Zorilor	Pasha Parfeni
+357268	2	Canto a los Valles	La Yunta
+357269	1	Canto al Mate Amargo	Tacuruses
+357270	2	Canto de Abril	Mexicanto
+357271	5	Canto De Trabajos	Pedro Guerra
+357272	2	Canturbury Song	Lucy Wainwright Roche
+357403	2	Choque de Brujos	Fabiana Cantilo
+357507	2	Come To Me, O Weary Traveler	J Michael Thompson, The Schola Cantorum of St. Peter's in the Loop
+357534	1	Con un canto en los dientes	Tontxu
+358561	2	Gatito para Mi Canto	Los Chalchaleros
+358667	2	God Most High	Ben Cantelon, Worship Central
+360367	3	Los cisnes no cantan cuando mueren	Raul Porchetto
+361920	2	Rosas Negras	Los Cantores del Alba
+362003	3	Santiago Es Pueblo Que Canta	Horacio Banegas
+365228	5	Canten La Tierra y El Cielo	Codigo Eterno
+365229	2	Canto di gioia	Litfiba
+365354	2	Chumau I' Cantar	Grupo Los Amigos
+365949	4	Duende	Fabiana Cantilo
+367240	1	I Made a Hundred in the Backyard at Mum's	Cantabile – The London Quartet, Greg Champion
+367405	4	Il canto dell'amore	Fra Federico Russo
+368133	3	Llorando Estoy / Chaya Borracha / Niña de Animaná / Pantaleón el Bagualero / Río Rebelde / Lamento Mataco	Los Cantores del Alba
+368459	2	Mi Alma Canta	Job González
+370103	3	Someday Sparrow	Laura Cantrell
+370247	2	Starry Skies	Laura Cantrell
+371383	4	Voy A Cantar	Industria del Amor
+371973	3	Your Hips Are Bad	Rachael Cantu
+373064	3	Canta Muchacho Canta	La Tropa Loca
+373065	3	Cantar de las alianzas	Eduardo Meana
+373066	4	Canticle of the Free	Janèt Sullivan Whitaker
+373067	3	Canto al amor	Diego Vasallo
+373682	2	Don't Be Crazy	Chris Canterbury
+373866	1	El Amor Que Siento	La Cantada
+373885	2	El espejo de mi vida	Los Cantores del Alba
+373947	3	En el alma del cantor	Brotes de Olivo
+373969	2	Enough Light	Ben Cantelon, Worship Central
+374216	2	Flores del alma	Los Cantores del Alba
+375706	3	Keep Young and Beautiful	Eddie Cantor
+375833	1	La parranda larga	Los Cantores del Alba
+375948	2	Lee Harvey was a Friend of Mine	Laura Cantrell
+376737	2	Natale per tutti	Le mele canterine
+378215	2	Song of the Redeemed	Christ For The Nations Worship, Naomi Akuchie-Cantwell
+379072	3	Through The Cross	Ben Cantelon
+379426	2	Vas-y Parle !	Guillaume Cantillon
+379605	2	We're the Rebels	Rachael Cantu
+380163	3	A la Vuelta de la Esquina	Los Cantores de Bayamón
+380934	2	Bleibe bei uns, o Herr	CANTO LOMA, Lorenz Maierhofer
+381195	2	Cant Complain	Hindsight
+381196	4	Cantautores	Ignacio Copani
+381197	3	Cantinero de Cuba	Jorge & Techi
+381198	3	Canto Liso	Quetzal
+381199	4	Canto Moreno	Roberto Galarza
+381561	3	Cupido ciego	Ana Contreras Cantautora
+382784	4	Grita, Canta, Danza (Instrumental)	Elim Guatemala
+383935	3	Kanfei Ruach	Cantor Andrea Rae Markowicz, David Berger
+384461	1	Lord Strong And Mighty	Ben Cantelon
+384583	5	Ma Tovu	The Beth Hallel Cantorial Choir
+385191	1	Non, Non, Non	Guillaume Cantillon
+385204	5	Not Ashamed	Ben Cantelon, Worship Central
+385931	2	Remain	Ben Cantelon
+387997	2	We Cant Let Al Qaeda Get Their Hands On This	Robin Laing

@@ -3,45 +3,47 @@
 1267	5	La Mitad	Camilo, Christian Nodal
 1520	3	No Te Contaron Mal	Christian Nodal
 1537	3	Probablemente	Christian Nodal
-1962	4	Aquí Abajo	Christian Nodal
-2511	2	Pa' Olvidarme De Ella	Christian Nodal, Piso 21
-3334	3	Me Dejé Llevar	Christian Nodal
-3435	4	Si Te Falta Alguien	Christian Nodal
-3471	3	Te Fallé	Christian Nodal
-3661	2	Dime Cómo Quieres	Christian Nodal, Ángela Aguilar
-5897	3	Nace Un Borracho	Christian Nodal
-6741	5	Poco	Christian Nodal, Reik
-6952	2	Vas A Querer Regresar	Christian Nodal
-7817	3	Te Voy A Olvidar	Christian Nodal
-9764	4	¿Quién Es Usted?	Christian Nodal
-10206	2	Amor Tóxico	Christian Nodal
-11460	2	AYAYAY!	Christian Nodal
-11738	2	Eres	Christian Nodal
-12527	3	Tequila	Christian Nodal, Juanes
-18283	1	Esta Noche	Christian Nodal, Sebastian Yatra
-20228	5	El Dolor Con El Licor	Christian Nodal
-20352	6	Fuego de Noche, Nieve de Día	Christian Nodal, Ricky Martin
-26745	2	Aguardiente	Christian Nodal
-28447	3	Ojalá Fuera Cierto	Christian Nodal
-31023	5	Mi Chula	Christian Nodal
-40924	3	No Es Justo X Él	Christian Nodal
-47598	2	Gudugudiya Sedi Nodo	Raghu Dixit
-48050	2	Juro Por Esta	Christian Nodal
-51421	4	El Karma	Christian Nodal
-60564	3	El Rey De Corazones	Christian Nodal, Los Plebes del Rancho de Ariel Camacho
-70235	3	Coming Attractions	Nodaway
-86872	2	Black Suits Comin' (Nod Ya Head)	Traknox, Will Smith
-154427	5	Doppio Nodo	Giorgio Poi
-165704	4	Nodding Off	Wavves
-218713	3	On The Nod	Avail
-267212	7	Iedereen heeft iemand nodig	Will Tura
-268836	5	Nod Off	Ceschi
-268837	5	Nod Your Head	Paul McCartney
-276452	2	Niet Nodig	Doe Maar
-298196	5	Led Astray	Caned By Nod
-325143	3	Noddin' Off	Pulley
-327631	3	Winkin', Blinkin' And Nod	The Simon Sisters
-348176	3	Nod over Coffee	Pierce Pettis
-357798	3	The Land Of Nod	Judy Collins
-358049	5	Thoughts From Your Car	nodisco.
-366976	2	Wynken, Blynken and Nod	Donovan
+2010	4	Aquí Abajo	Christian Nodal
+2591	2	Pa' Olvidarme De Ella	Christian Nodal, Piso 21
+3592	3	Me Dejé Llevar	Christian Nodal
+3727	4	Si Te Falta Alguien	Christian Nodal
+3780	3	Te Fallé	Christian Nodal
+4021	2	Dime Cómo Quieres	Christian Nodal, Ángela Aguilar
+6336	3	Nace Un Borracho	Christian Nodal
+7277	5	Poco	Christian Nodal, Reik
+7500	2	Vas A Querer Regresar	Christian Nodal
+8370	3	Te Voy A Olvidar	Christian Nodal
+10450	4	¿Quién Es Usted?	Christian Nodal
+10932	2	Amor Tóxico	Christian Nodal
+12226	2	AYAYAY!	Christian Nodal
+12504	2	Eres	Christian Nodal
+13293	3	Tequila	Christian Nodal, Juanes
+19419	1	Esta Noche	Christian Nodal, Sebastian Yatra
+21494	5	El Dolor Con El Licor	Christian Nodal
+21630	6	Fuego de Noche, Nieve de Día	Christian Nodal, Ricky Martin
+28501	2	Aguardiente	Christian Nodal
+30260	3	Ojalá Fuera Cierto	Christian Nodal
+33051	5	Mi Chula	Christian Nodal
+43393	3	No Es Justo X Él	Christian Nodal
+50700	2	Gudugudiya Sedi Nodo	Raghu Dixit
+51157	2	Juro Por Esta	Christian Nodal
+54629	4	El Karma	Christian Nodal
+64179	3	El Rey De Corazones	Christian Nodal, Los Plebes del Rancho de Ariel Camacho
+69371	7	El día de suerte de Pierre Nodoyuna	El Kanka
+75102	3	Coming Attractions	Nodaway
+93615	2	Black Suits Comin' (Nod Ya Head)	Traknox, Will Smith
+134271	2	Nodisco	Depeche Mode
+165122	5	Doppio Nodo	Giorgio Poi
+176734	4	Nodding Off	Wavves
+230861	3	On The Nod	Avail
+279994	7	Iedereen heeft iemand nodig	Will Tura
+281618	5	Nod Off	Ceschi
+281619	5	Nod Your Head	Paul McCartney
+289234	2	Niet Nodig	Doe Maar
+311127	5	Led Astray	Caned By Nod
+338074	3	Noddin' Off	Pulley
+340562	3	Winkin', Blinkin' And Nod	The Simon Sisters
+361107	3	Nod over Coffee	Pierce Pettis
+370729	3	The Land Of Nod	Judy Collins
+370980	5	Thoughts From Your Car	nodisco.
+379907	2	Wynken, Blynken and Nod	Donovan

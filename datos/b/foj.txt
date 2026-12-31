@@ -1,10 +1,10 @@
-84090	3	'o sciore e 'o viento	Foja
-144479	1	'a malia	Foja
-146283	5	Duorme	Foja
-204440	3	A chi appartieni	Foja
-232464	4	Donna Maria	Foja, Francesco Di Bella
-251973	2	Maletiempo	Foja, Ilaria Graziano
-279719	3	'a ballata do diavolo	Foja
-288333	2	Chin'e pensieri	Foja
-336807	4	Da quale parte staje	Foja
-349634	5	Stella	Foja, Lorenzo Hengeller
+90729	3	'o sciore e 'o viento	Foja
+154386	1	'a malia	Foja
+156329	5	Duorme	Foja
+216346	3	A chi appartieni	Foja
+244799	4	Donna Maria	Foja, Francesco Di Bella
+264695	2	Maletiempo	Foja, Ilaria Graziano
+292501	3	'a ballata do diavolo	Foja
+301139	2	Chin'e pensieri	Foja
+349738	4	Da quale parte staje	Foja
+362565	5	Stella	Foja, Lorenzo Hengeller

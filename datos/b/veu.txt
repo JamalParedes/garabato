@@ -1,50 +1,51 @@
-15839	3	Veuve	Paula Hartmann
-22849	2	Je veux y croire - De "Raiponce"/Bande Originale Française du Film	Emmanuel Dahl, Maéva Méline
-33666	3	Je ne veux qu'elle	Claire Keim, Marc Lavoine
-37995	5	Si tu veux m'essayer	Florent Pagny
-56720	2	J'Veux Qu'On Baise Sur Ma Tombe	Saez
-61512	4	Je n'veux pas rester sage	Dolly
-77321	2	Je Veux Tout	Ariane Moffatt
-83018	3	J'm'en veux	Mélanie Renaud
-91884	9	Tout ce qu'on veut dans la vie	Louis Chedid
-109100	2	J'Veux M'En Aller	Saez
-109101	4	J'veux pas vieillir	Boom Desjardins
-116276	4	J'veux du cuir	Alain Souchon
-126680	5	Sympathique (Je ne veux pas travailler)	Pink Martini
-131565	5	Je ne veux de l'amour	Zoufris Maracas
-131570	5	Je veux l'épouser pour un soir	Michel Sardou
-131571	5	Je veux vivre	Arno, Sofiane Pamart
-132984	2	Nous, on veut vivre nous (I want it all)	Louise Attaque, Texas
-139724	4	Je veux du sale	David Castello-Lopes
-142318	5	Si tu veux (Que je chante)	Stephan Eicher
-148780	2	M'en veux pas	Marie-Flore
-156211	3	Je veux nager	Arno
-164342	4	Je ne veux pas de toi	Joyce Jonathan
-164346	1	Je veux un enfant	Brigitte
-167493	1	Tes parents veulent plus me voir	Salebarbes
-176737	4	Tout ce que tu veux	Bazbaz
-181514	4	J'veux du soleil	Au P'Tit Bonheur
-181550	6	Je veux cette fille	Jacques Higelin
-182850	4	Ne m'en veux pas	La Rue Kétanou
-187816	2	Car je veux	Salvatore Adamo
-199680	2	L’amour Fait Ce Qu’il Veut	MIKA
-208186	2	J'veux du soleil	Kids United Nouvelle Generation
-208538	3	La vie fait ce qu'elle veut	Julie Zenatti
-234300	3	Je veux vivre	Faudel
-246704	3	Tu veux ou tu veux pas ?	Marcel Zanini
-252703	2	On veut choquer personne	Mcfly & Carlito
-275246	4	J'veux m'en r'tourner chez nous ( Alcohol...)	Plume Latraverse
-277636	2	Si tu veux / Regarde moi bien en face	De Palmas
-311469	3	Je Veux De L'Amour	Raymond Van Het Groenewoud
-323991	3	Je ne veux pas être grand (en concert)	Arno
-331110	3	Je veux être une star	Didier Super
-332535	4	On veut plus que de l'amour	Natasha St-Pier
-333489	5	Si tu veux mon coeur	Tina Arena
-342399	2	Tout le monde veut y croire	Pierre Rapsat
-354480	4	Il veut faire un film	Philippe Katerine
-356127	3	On veut pas payer	Madame
-361082	2	Et je m'en veux	Patricia Kaas
-361085	2	Et si moi je ne veux pas	Hugues Aufray
-362637	2	Je n'veux pas rester sage	Manu
-362641	3	Je veux chanter ton amour, Seigneur	Chorale de la communauté de l'Emmanuel, Frankie Jazz Band, The City of Prague Philharmonic Orchestra
-370864	7	Je Te Veux	Lieu of You
+16804	3	Veuve	Paula Hartmann
+24346	2	Je veux y croire - De "Raiponce"/Bande Originale Française du Film	Emmanuel Dahl, Maéva Méline
+35827	3	Je ne veux qu'elle	Claire Keim, Marc Lavoine
+40270	5	Si tu veux m'essayer	Florent Pagny
+42775	3	Je veux Savoir	Phil Collins
+60106	2	J'Veux Qu'On Baise Sur Ma Tombe	Saez
+65160	4	Je n'veux pas rester sage	Dolly
+83234	2	Je Veux Tout	Ariane Moffatt
+89633	3	J'm'en veux	Mélanie Renaud
+99118	9	Tout ce qu'on veut dans la vie	Louis Chedid
+117505	2	J'Veux M'En Aller	Saez
+117506	4	J'veux pas vieillir	Boom Desjardins
+124886	4	J'veux du cuir	Alain Souchon
+135992	5	Sympathique (Je ne veux pas travailler)	Pink Martini
+141181	5	Je ne veux de l'amour	Zoufris Maracas
+141186	5	Je veux l'épouser pour un soir	Michel Sardou
+141187	5	Je veux vivre	Arno, Sofiane Pamart
+142676	2	Nous, on veut vivre nous (I want it all)	Louise Attaque, Texas
+149585	4	Je veux du sale	David Castello-Lopes
+152201	5	Si tu veux (Que je chante)	Stephan Eicher
+159094	2	M'en veux pas	Marie-Flore
+166951	3	Je veux nager	Arno
+175355	4	Je ne veux pas de toi	Joyce Jonathan
+175359	1	Je veux un enfant	Brigitte
+178546	1	Tes parents veulent plus me voir	Salebarbes
+187976	4	Tout ce que tu veux	Bazbaz
+192912	4	J'veux du soleil	Au P'Tit Bonheur
+192949	6	Je veux cette fille	Jacques Higelin
+194296	4	Ne m'en veux pas	La Rue Kétanou
+199434	2	Car je veux	Salvatore Adamo
+211555	2	L’amour Fait Ce Qu’il Veut	MIKA
+220186	2	J'veux du soleil	Kids United Nouvelle Generation
+220545	3	La vie fait ce qu'elle veut	Julie Zenatti
+246694	3	Je veux vivre	Faudel
+259325	3	Tu veux ou tu veux pas ?	Marcel Zanini
+265441	2	On veut choquer personne	Mcfly & Carlito
+288028	4	J'veux m'en r'tourner chez nous ( Alcohol...)	Plume Latraverse
+290418	2	Si tu veux / Regarde moi bien en face	De Palmas
+324400	3	Je Veux De L'Amour	Raymond Van Het Groenewoud
+336922	3	Je ne veux pas être grand (en concert)	Arno
+344041	3	Je veux être une star	Didier Super
+345466	4	On veut plus que de l'amour	Natasha St-Pier
+346420	5	Si tu veux mon coeur	Tina Arena
+355330	2	Tout le monde veut y croire	Pierre Rapsat
+367411	4	Il veut faire un film	Philippe Katerine
+369058	3	On veut pas payer	Madame
+374013	2	Et je m'en veux	Patricia Kaas
+374016	2	Et si moi je ne veux pas	Hugues Aufray
+375568	2	Je n'veux pas rester sage	Manu
+375572	3	Je veux chanter ton amour, Seigneur	Chorale de la communauté de l'Emmanuel, Frankie Jazz Band, The City of Prague Philharmonic Orchestra
+383795	7	Je Te Veux	Lieu of You

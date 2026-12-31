@@ -1,20 +1,20 @@
-36641	2	Hidup Adalah Perjuangan	Dewa
-38431	3	Titian Perjalanan	Xpdc
-44856	4	Pikiran dan Perjalanan	Barasuara
-84308	2	Perjalanan Ini	Padi
-84309	3	Perjalanan Terindah	Aska Pratama, Hoolahoop
-84310	2	Perjantai	Dingo
-133349	2	Perjalanan Hidup	Ramli Sarip
-169654	4	Barka Iz Perja	Jan Plestenjak
-173751	3	Meniti Perjalanan	Hattan
-201345	3	Perjalanan Cinta	Poppy Mercury
-218951	3	Perjantai 13. (Vain elämää kausi 6)	Samu Haber
-236159	2	Perjudicados	Gatillazo
-252969	4	Perjalanan Cinta (Terima Kasih Sayang)	Armand Maulana, Dewi Gita
-269240	9	Perjalanan Menuju Ke Sana	Gerald Situmorang, Ify Alyssa, Sri Hanuraga
-269241	4	Perjantai	Aston Kalmari
-318940	5	Perjalanan	Patty
-318941	2	Perjalanan Berharga	Gisel
-332746	3	Perjura	Jorge Negrete
-355696	2	Mujer Perjura	Virulo
-362697	3	Joulupukin perjantai	Irwin Goodman
+38868	2	Hidup Adalah Perjuangan	Dewa
+40715	3	Titian Perjalanan	Xpdc
+47785	4	Pikiran dan Perjalanan	Barasuara
+90950	2	Perjalanan Ini	Padi
+90951	3	Perjalanan Terindah	Aska Pratama, Hoolahoop
+90952	2	Perjantai	Dingo
+143057	2	Perjalanan Hidup	Ramli Sarip
+180746	4	Barka Iz Perja	Jan Plestenjak
+184935	3	Meniti Perjalanan	Hattan
+213234	3	Perjalanan Cinta	Poppy Mercury
+231099	3	Perjantai 13. (Vain elämää kausi 6)	Samu Haber
+248666	2	Perjudicados	Gatillazo
+265711	4	Perjalanan Cinta (Terima Kasih Sayang)	Armand Maulana, Dewi Gita
+282022	9	Perjalanan Menuju Ke Sana	Gerald Situmorang, Ify Alyssa, Sri Hanuraga
+282023	4	Perjantai	Aston Kalmari
+331871	5	Perjalanan	Patty
+331872	2	Perjalanan Berharga	Gisel
+345677	3	Perjura	Jorge Negrete
+368627	2	Mujer Perjura	Virulo
+375628	3	Joulupukin perjantai	Irwin Goodman

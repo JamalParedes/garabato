@@ -1,42 +1,42 @@
-17647	4	Watermelon Man	Herbie Hancock
-63615	2	Thunderstorms and Neon Signs	Wayne Hancock
-67016	3	Mes mains sur tes hanches	Salvatore Adamo
-77114	8	I Thought It Was You	Herbie Hancock
-88290	3	Hancur	Ari Lasso
-109831	1	Man Of The Road	Wayne Hancock
-142290	1	Shootin' Star From Texas	Wayne Hancock
-177740	1	87 Southbound	Wayne Hancock
-196955	2	Cold Lonesome Wind	Wayne Hancock
-201688	1	Ride	Wayne Hancock
-208285	1	Juke Joint Jumping	Wayne Hancock
-209057	3	Machine	Herbie Hancock, Josh Groban
-240984	1	Drinkin' Blues	Wayne Hancock
-244848	1	Railroad Blues	Wayne Hancock
-251220	1	Johnny Law	Wayne Hancock
-253655	1	She's My Baby	Wayne Hancock
-255553	2	Why Don't You Leave Me Alone	Wayne Hancock
-264508	1	Back To Hancock County	Dailey & Vincent
-275842	1	Lord Take My Pain	Wayne Hancock
-277360	1	Route 23	Wayne Hancock
-280573	1	California Blues	Wayne Hancock
-288840	2	Double A Daddy	Wayne Hancock
-296959	1	Going Back To Texas	Wayne Hancock
-298779	1	Moanin' of the Midnight Train	Butch Hancock, Jimmie Dale Gilmore, Joe Ely
-299037	1	No Loving Tonight	Wayne Hancock
-301652	1	Wild, Free And Reckless	Wayne Hancock
-303888	1	Friday and Saturday Night	Wayne Hancock
-304188	6	Happy Birthday Julie	Wayne Hancock
-307470	3	Tag Along	Wayne Hancock
-317134	6	Highway Bound	Wayne Hancock
-321410	1	Back Home	Wayne Hancock
-326033	1	She Smiles Like a River	Butch Hancock, Jimmie Dale Gilmore, Joe Ely
-330290	3	Hancur	Piyu, The Frontmen
-332051	3	Misery	Wayne Hancock
-335634	3	Ain't Gonna Worry No More	Wayne Hancock
-336326	2	Brother Music, Sister Rhythm	Wayne Hancock
-342701	1	Walkin' The Dog	Wayne Hancock
-345060	2	Drive On	Wayne Hancock
-350840	2	Welcome to the Real World	Butch Hancock
-353694	4	Gonna Be Some Trouble Tonight	Wayne Hancock
-359603	2	Au long de tes hanches	Louis-Jean Cormier
-369016	1	Draggin' Me Down	Wayne Hancock
+18747	4	Watermelon Man	Herbie Hancock
+67339	2	Thunderstorms and Neon Signs	Wayne Hancock
+71301	3	Mes mains sur tes hanches	Salvatore Adamo
+83010	8	I Thought It Was You	Herbie Hancock
+95216	3	Hancur	Ari Lasso
+118247	1	Man Of The Road	Wayne Hancock
+152173	1	Shootin' Star From Texas	Wayne Hancock
+188997	1	87 Southbound	Wayne Hancock
+208806	2	Cold Lonesome Wind	Wayne Hancock
+213585	1	Ride	Wayne Hancock
+220285	1	Juke Joint Jumping	Wayne Hancock
+221075	3	Machine	Herbie Hancock, Josh Groban
+253587	1	Drinkin' Blues	Wayne Hancock
+257469	1	Railroad Blues	Wayne Hancock
+263908	1	Johnny Law	Wayne Hancock
+266407	1	She's My Baby	Wayne Hancock
+268327	2	Why Don't You Leave Me Alone	Wayne Hancock
+277290	1	Back To Hancock County	Dailey & Vincent
+288624	1	Lord Take My Pain	Wayne Hancock
+290142	1	Route 23	Wayne Hancock
+293355	1	California Blues	Wayne Hancock
+301656	2	Double A Daddy	Wayne Hancock
+309890	1	Going Back To Texas	Wayne Hancock
+311710	1	Moanin' of the Midnight Train	Butch Hancock, Jimmie Dale Gilmore, Joe Ely
+311968	1	No Loving Tonight	Wayne Hancock
+314583	1	Wild, Free And Reckless	Wayne Hancock
+316819	1	Friday and Saturday Night	Wayne Hancock
+317119	6	Happy Birthday Julie	Wayne Hancock
+320401	3	Tag Along	Wayne Hancock
+330065	6	Highway Bound	Wayne Hancock
+334341	1	Back Home	Wayne Hancock
+338964	1	She Smiles Like a River	Butch Hancock, Jimmie Dale Gilmore, Joe Ely
+343221	3	Hancur	Piyu, The Frontmen
+344982	3	Misery	Wayne Hancock
+348565	3	Ain't Gonna Worry No More	Wayne Hancock
+349257	2	Brother Music, Sister Rhythm	Wayne Hancock
+355632	1	Walkin' The Dog	Wayne Hancock
+357991	2	Drive On	Wayne Hancock
+363771	2	Welcome to the Real World	Butch Hancock
+366625	4	Gonna Be Some Trouble Tonight	Wayne Hancock
+372534	2	Au long de tes hanches	Louis-Jean Cormier
+381947	1	Draggin' Me Down	Wayne Hancock

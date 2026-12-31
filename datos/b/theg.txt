@@ -1,25 +1,25 @@
-13823	4	Questa nostra stupida canzone d'amore	Thegiornalisti
-38061	4	Sold Out	Thegiornalisti
-44584	3	New York	Thegiornalisti
-50378	4	Zero stare sereno	Thegiornalisti
-70840	2	Fine dell'estate	Thegiornalisti
-85647	2	Tra la strada e le stelle	Thegiornalisti
-87905	3	Fatto di te	Thegiornalisti
-95950	3	Love	Thegiornalisti
-118494	2	Senza	Thegiornalisti
-127558	2	Vieni e cambiami la vita	Thegiornalisti
-131794	3	L'ultimo grido della notte	Thegiornalisti
-147910	4	Io non esisto	Thegiornalisti
-148244	4	L'ultimo giorno della Terra	Thegiornalisti
-149819	5	Per lei	Thegiornalisti
-155741	4	I giorni migliori	Thegiornalisti, Tiromancino
-158624	4	Sbagliare a vivere	Thegiornalisti
-179141	4	Controllo	Thegiornalisti
-179489	2	Disperato	Thegiornalisti
-179614	2	Dr. House	Thegiornalisti
-180386	2	Gli alberi	Thegiornalisti
-182427	2	Mare Balotelli	Thegiornalisti
-183053	3	Non odiarmi	Thegiornalisti
-239679	3	Autostrade umane	Thegiornalisti
-241887	3	Happy Christmas John	Thegiornalisti
-252878	4	Pamplona	Fabri Fibra, Thegiornalisti
+14633	4	Questa nostra stupida canzone d'amore	Thegiornalisti
+40336	4	Sold Out	Thegiornalisti
+47467	3	New York	Thegiornalisti
+53569	4	Zero stare sereno	Thegiornalisti
+75799	2	Fine dell'estate	Thegiornalisti
+92324	2	Tra la strada e le stelle	Thegiornalisti
+94816	3	Fatto di te	Thegiornalisti
+103309	3	Love	Thegiornalisti
+127204	2	Senza	Thegiornalisti
+136938	2	Vieni e cambiami la vita	Thegiornalisti
+141416	3	L'ultimo grido della notte	Thegiornalisti
+158125	4	Io non esisto	Thegiornalisti
+158509	4	L'ultimo giorno della Terra	Thegiornalisti
+160195	5	Per lei	Thegiornalisti
+166477	4	I giorni migliori	Thegiornalisti, Tiromancino
+169497	4	Sbagliare a vivere	Thegiornalisti
+190453	4	Controllo	Thegiornalisti
+190818	2	Disperato	Thegiornalisti
+190949	2	Dr. House	Thegiornalisti
+191749	2	Gli alberi	Thegiornalisti
+193857	2	Mare Balotelli	Thegiornalisti
+194506	3	Non odiarmi	Thegiornalisti
+252270	3	Autostrade umane	Thegiornalisti
+254494	3	Happy Christmas John	Thegiornalisti
+265618	4	Pamplona	Fabri Fibra, Thegiornalisti

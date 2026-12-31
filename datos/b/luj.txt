@@ -1,28 +1,32 @@
-16407	2	El Lujo de Tenerte	Régulo Caro
-25835	5	Poupée Russe	Lujipeka
-34347	2	Pas à ma place	Lujipeka
-66103	3	Huuda Lujempaa	KUUMAA
-107630	2	El Ángel de la Lujuria	Luzbel
-116354	1	Juno	Lujipeka
-148277	3	La Lune	Lujipeka
-148371	4	Laula lujempaa (Show Must Go On)	Haloo Helsinki!
-157902	1	Palapalaba	Lujipeka
-161671	5	Bordel	Lujipeka
-173878	5	Mon Poto	Coyote Jo Bastard, Lujipeka
-192684	2	Rampalampam	Lujipeka
-199834	5	Le Soleil	Lujipeka
-209461	3	Mujer de Lujo	Ricardo Arjona
-210032	6	Oublier	Lujipeka
-214804	3	Dans la Ciudad	Lujipeka
-214851	2	De Quoi Tu Parles ?	Lujipeka
-219831	7	Slow Hot Wind (Lujon)	Henry Mancini & His Concert Orchestra
-275926	4	Luag Ntxhi Tos Leej Twg	Luj Yaj
-312347	3	Muaj Ib Hnub	Luj Yaj
-347077	2	La Lujanera	Horacio Guarany
-362850	2	Kuv Tus Kwvluag Yog Tswv Yexus	Luj Yaj
-363335	2	Lujuria	Burning
-363888	2	Nkauj Qhuas Yexus Lub Npe	Luj Yaj
-363950	4	Noche de Lujo	Boomerang
-366319	3	Tswv Yexus Yog Kuv Tug Phoojywg	Luj Yaj
-368562	3	Cov Ntseeg Yuav Tau Moog	Luj Yaj
-371077	2	Koj Yog Vajtswv Koj Tsim Ntiajteb	Luj Yaj
+17423	2	El Lujo de Tenerte	Régulo Caro
+27528	5	Poupée Russe	Lujipeka
+36509	2	Pas à ma place	Lujipeka
+70257	3	Huuda Lujempaa	KUUMAA
+82063	1	Era mi Lujo	Los Redonditos De Ricota
+82072	2	Esa Estrella Era mi Lujo	Los Redonditos De Ricota
+82073	2	Esa Estrella es mi Lujo	Los Redonditos De Ricota
+116012	2	El Ángel de la Lujuria	Luzbel
+124965	1	Juno	Lujipeka
+158547	3	La Lune	Lujipeka
+158651	4	Laula lujempaa (Show Must Go On)	Haloo Helsinki!
+168732	1	Palapalaba	Lujipeka
+172624	5	Bordel	Lujipeka
+185064	5	Mon Poto	Coyote Jo Bastard, Lujipeka
+204472	2	Rampalampam	Lujipeka
+209626	2	Esta Lloviendo en lujan	Horacio Guarany
+211712	5	Le Soleil	Lujipeka
+221493	3	Mujer de Lujo	Ricardo Arjona
+222075	6	Oublier	Lujipeka
+226938	3	Dans la Ciudad	Lujipeka
+226986	2	De Quoi Tu Parles ?	Lujipeka
+231982	7	Slow Hot Wind (Lujon)	Henry Mancini & His Concert Orchestra
+288708	4	Luag Ntxhi Tos Leej Twg	Luj Yaj
+325278	3	Muaj Ib Hnub	Luj Yaj
+360008	2	La Lujanera	Horacio Guarany
+375781	2	Kuv Tus Kwvluag Yog Tswv Yexus	Luj Yaj
+376266	2	Lujuria	Burning
+376819	2	Nkauj Qhuas Yexus Lub Npe	Luj Yaj
+376881	4	Noche de Lujo	Boomerang
+379250	3	Tswv Yexus Yog Kuv Tug Phoojywg	Luj Yaj
+381493	3	Cov Ntseeg Yuav Tau Moog	Luj Yaj
+384008	2	Koj Yog Vajtswv Koj Tsim Ntiajteb	Luj Yaj

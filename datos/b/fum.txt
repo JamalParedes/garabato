@@ -1,42 +1,45 @@
-18372	2	Fumando Mota	Los Lara
-22563	2	Fumo Da Solo	Izi
-27379	5	E Fumo Ancora	Mostro, Ultimo
-31331	3	Pleurs de fumoir	Benjamin Biolay, Hoshi
-39848	5	Fumo bianco	Chadia
-43476	2	fumas?	shego
-51682	4	Fumari	Peach Tree Rascals
-51683	1	Fumemos un Cigarrillo	Piero
-56116	4	Fumbled the Bag	Jenna Raine
-60329	3	Dejando de Fumar	Alan Sutton y las criaturitas de la ansiedad
-60823	4	Fumando Espero	Alfredo De Angelis, Carlos Dante
-68844	3	True Love	Fumiya Fujii
-76513	1	Fume fume	Cayouche
-87665	2	É Proibido Fumar	Roberto Carlos
-88058	3	Fumigator	Los Piojos
-93938	4	Dieu fumeur de havanes - Bande originale du film "Je vous aime"	Catherine Deneuve, Serge Gainsbourg
-100715	6	El vago Fumanchu	Damas Gratis
-101094	2	Fumando Espero	Sara Montiel
-106947	3	Cerchi con il fumo	Coez, Neffa
-108048	2	Fumbling Prayer	RY X
-175748	4	Soy Moderno, No Fumo	Virus
-189223	1	Fumando Espero	Marisa Monte
-189224	2	Fumes	Grizfolk
-210432	6	Quem Quer Fumar com o B Fachada	B Fachada
-210745	3	Sai che bevo sai che fumo	Nicola Di Bari
-224410	3	Fumando Espero	Los Cocineros
-224411	2	Fumbling Toward Ecstasy	Sarah McLachlan
-241566	3	Fum, Fum, Fum	Papa Noel "Villancicos"
-249946	2	Fume	Beck
-261603	3	Running On Fumes	Jon Hopkins, King Creosote
-264293	5	Alza las manos, Danza de los mirlos, Quieren bajarme, El humo de este facito, Triste palomita, Lamento de la selva, El vago fumanchu, Los dueños del pabellon, Solo aspirina, Pileta de vino, y mas	Damas Gratis
-286108	4	The Perfumer's Perfect Fumes	Oliver, Steampianist
-311659	3	La complainte de l'ex-fumeur	Aldebert
-315267	4	Al que fuma, bebe y canta	Ray Fernandez
-315370	4	Amor No Fumes en la Cama (Bolero)	Los Tres Reyes
-326157	3	Smoke (La Vie En Fumer)	The Tubes
-330029	2	Fumadores	Leo Quinteros
-340487	3	Papi Deja de Fumar - 20 Años de Chabelos	Chabelos
-347879	2	Mujeres Que Fuman	Buitres
-353679	1	Going Hollow	The Fumblebuckers
-361168	2	Faith & Fumes	The Trews
-369411	5	Fee Fi Fo Fum	Sarah Mai
+18102	5	No te Fumes mi mariguana	Mon Laferte
+18103	5	No te Fumes mi Marihuana	Mon Laferte
+19516	2	Fumando Mota	Los Lara
+24024	2	Fumo Da Solo	Izi
+29158	5	E Fumo Ancora	Mostro, Ultimo
+33400	3	Pleurs de fumoir	Benjamin Biolay, Hoshi
+42256	5	Fumo bianco	Chadia
+46220	2	fumas?	shego
+54894	4	Fumari	Peach Tree Rascals
+54895	1	Fumemos un Cigarrillo	Piero
+59475	4	Fumbled the Bag	Jenna Raine
+63931	3	Dejando de Fumar	Alan Sutton y las criaturitas de la ansiedad
+64450	4	Fumando Espero	Alfredo De Angelis, Carlos Dante
+73479	3	True Love	Fumiya Fujii
+82364	1	Fume fume	Cayouche
+94497	2	É Proibido Fumar	Roberto Carlos
+94566	2	El fumanchero	Damas Gratis
+94977	3	Fumigator	Los Piojos
+101269	4	Dieu fumeur de havanes - Bande originale du film "Je vous aime"	Catherine Deneuve, Serge Gainsbourg
+108382	6	El vago Fumanchu	Damas Gratis
+108810	2	Fumando Espero	Sara Montiel
+115301	3	Cerchi con il fumo	Coez, Neffa
+116441	2	Fumbling Prayer	RY X
+186979	4	Soy Moderno, No Fumo	Virus
+200921	1	Fumando Espero	Marisa Monte
+200922	2	Fumes	Grizfolk
+222493	6	Quem Quer Fumar com o B Fachada	B Fachada
+222815	3	Sai che bevo sai che fumo	Nicola Di Bari
+236611	3	Fumando Espero	Los Cocineros
+236612	2	Fumbling Toward Ecstasy	Sarah McLachlan
+254172	3	Fum, Fum, Fum	Papa Noel "Villancicos"
+262626	2	Fume	Beck
+274383	3	Running On Fumes	Jon Hopkins, King Creosote
+277075	5	Alza las manos, Danza de los mirlos, Quieren bajarme, El humo de este facito, Triste palomita, Lamento de la selva, El vago fumanchu, Los dueños del pabellon, Solo aspirina, Pileta de vino, y mas	Damas Gratis
+298890	4	The Perfumer's Perfect Fumes	Oliver, Steampianist
+324590	3	La complainte de l'ex-fumeur	Aldebert
+328198	4	Al que fuma, bebe y canta	Ray Fernandez
+328301	4	Amor No Fumes en la Cama (Bolero)	Los Tres Reyes
+339088	3	Smoke (La Vie En Fumer)	The Tubes
+342960	2	Fumadores	Leo Quinteros
+353418	3	Papi Deja de Fumar - 20 Años de Chabelos	Chabelos
+360810	2	Mujeres Que Fuman	Buitres
+366610	1	Going Hollow	The Fumblebuckers
+374099	2	Faith & Fumes	The Trews
+382342	5	Fee Fi Fo Fum	Sarah Mai

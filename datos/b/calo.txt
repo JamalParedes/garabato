@@ -1,88 +1,91 @@
-2543	2	Sexo, Sudor y Calor	J Alvarez, Ñejo & Dalmata
-5176	3	Optimista	Caloncho
-5377	3	Tu Calorro	Estopa
-5947	3	Palmar	Caloncho, Mon Laferte
-6300	3	Brillo Mio	Caloncho
-6838	4	Somos Instantes	Caloncho
-10770	4	Loco	Caloncho, Siddhartha
-11637	5	Dame Tu Calor	Eslabon Armado
-13481	3	Le portrait	Calogero
-15958	4	1987	Calogero
-22846	5	Je joue de la musique	Calogero
-24261	4	Amigo Mujer	Caloncho
-27396	1	El Derroche	Caloncho
-29563	2	Amor Papaya	Caloncho, Carlos Sadness
-35670	5	Avant toi	Calogero
-41675	3	T'Aggio Purtato Na Rosa	Marco Calone
-45178	3	Sensei	Caloncho
-48233	2	Les feux d'artifice	Calogero
-51893	1	Hedonista	Caloncho
-56057	3	Fondamental	Calogero
-56760	2	Julia	Caloncho
-59021	3	Voler de nuit	Calogero
-65854	5	Hace Calor (Cuando Sale el Sol)	EME BE, Fran Leuna
-73404	3	Semilla Negra	Caloncho, Carlos Sadness
-84140	4	On fait comme si	Calogero
-87034	6	C'était mieux après	Calogero
-91039	2	Sinceridad No Pedida	Ojete Calor
-91925	5	Tu Calor	Kameleba
-107729	3	Equipo	Caloncho
-109839	1	Mango Taco	Caloncho
-116835	1	Los Animales	Caloncho
-117620	2	Ola De Calor	Supersubmarina
-117726	3	Opino De Que	Ojete Calor
-120340	3	Yo No Quiero Más Calor	Caramelos De Cianuro
-121445	3	Cars & Calories	Saves The Day
-123856	5	Julie	Calogero
-125224	5	On se sait par cœur	Calogero, Clara Luciani
-133269	6	Par choix ou par hasard	Calogero
-148396	2	Le monde moderne	Calogero
-148808	4	Magento	Caloncho
-153761	3	Centre ville	Calogero
-161956	3	Che Calore	Pino Daniele
-165987	2	Pa calor	Rosana
-177797	2	À perte de vue	Calogero
-180547	2	Hace Calor	Sonora Skandalo
-199684	3	L'homme de la Mancha	Jacques Brel, Jean Claude Calon
-204603	4	Al Calor de la Cumbia	Pastor Lopez Y Su Combo
-217467	5	Le temps	Calogero, Rufus Wainwright
-217867	3	Ma maison	Calogero
-218248	6	Mucho Calor	Stefania
-232642	2	El nuevo calor	Duncan Dhu
-238333	3	Un Agradable Calor	Sentimiento Muerto
-239491	4	Amiga En Las Estrellas	Ojete Calor
-239668	2	Au pays des calottes	Richard Desjardins
-241089	1	El Calor Me Mata	Kiko Veneno
-248623	3	Calore	Emma
-250216	3	Hace Calor	Juan Ingaramo
-252664	2	Ola de calor	Mikel Erentxun
-260271	4	Mauvais perdant	Calogero
-261170	7	Peut-être	Calogero
-261921	4	Si seulement je pouvais lui manquer	Calogero
-263838	3	Y Aunque Te Haga Calor	Julio Iglesias
-263845	1	Yalla	Calogero
-264142	3	Agüita Pa'l Calor	Rio
-277004	7	Pomme C	Calogero
-286323	5	Tien An Men	Calogero
-288208	2	Calon Lan	David Rowland, John Hughes, Katherine Jenkins
-295241	4	Aussi libre que moi	Calogero
-298060	2	La Bourgeoisie Des Sensations	Calogero
-306573	2	Prendre Racine	Calogero
-311702	3	La vraie vie	Calogero
-314304	7	Titanic	Calogero
-316161	6	Danser encore	Calogero
-318901	4	Passage Des Cyclones	Calogero
-321770	3	Calor de Hielo	Alberto Plaza
-321771	3	Calor que dar	Ella Baila Sola
-333853	5	Stylo vert	Calogero
-336403	3	Calor	Chicos de Barrio
-350957	1	Where My Love Grows	Calobo
-351883	4	Bajo el Calor	Blues Motel
-351891	1	Ballad of a Sad Cafe	Calobo
-354099	2	How Bout You	Calobo
-356936	1	She's Gone	Calobo
-360104	2	Calor humano de hierba	Celtas Cortos
-360174	5	Cautivo en Tu Calor	Mexicanto
-361913	1	Highway 59	Calobo
-371318	2	Let it Roll	Calobo
-372889	3	Que calor	El Polaco
+2626	2	Sexo, Sudor y Calor	J Alvarez, Ñejo & Dalmata
+5536	3	Optimista	Caloncho
+5737	3	Tu Calorro	Estopa
+6396	3	Palmar	Caloncho, Mon Laferte
+6784	3	Brillo Mio	Caloncho
+7379	4	Somos Instantes	Caloncho
+11299	2	Hace Calor	Los Rodríguez
+11517	4	Loco	Caloncho, Siddhartha
+12403	5	Dame Tu Calor	Eslabon Armado
+14275	3	Le portrait	Calogero
+16932	4	1987	Calogero
+24343	5	Je joue de la musique	Calogero
+25876	4	Amigo Mujer	Caloncho
+29175	1	El Derroche	Caloncho
+31427	2	Amor Papaya	Caloncho, Carlos Sadness
+37845	5	Avant toi	Calogero
+44204	3	T'Aggio Purtato Na Rosa	Marco Calone
+48145	3	Sensei	Caloncho
+51344	2	Les feux d'artifice	Calogero
+55106	1	Hedonista	Caloncho
+59415	3	Fondamental	Calogero
+60146	2	Julia	Caloncho
+62577	3	Voler de nuit	Calogero
+69987	5	Hace Calor (Cuando Sale el Sol)	EME BE, Fran Leuna
+78647	3	Semilla Negra	Caloncho, Carlos Sadness
+80636	4	Así es el Calor	Andrés Calamaro
+90780	4	On fait comme si	Calogero
+93787	6	C'était mieux après	Calogero
+93809	3	Calor y tiempo	Revólver
+98221	2	Sinceridad No Pedida	Ojete Calor
+99163	5	Tu Calor	Kameleba
+116118	3	Equipo	Caloncho
+118255	1	Mango Taco	Caloncho
+125471	1	Los Animales	Caloncho
+126298	2	Ola De Calor	Supersubmarina
+126406	3	Opino De Que	Ojete Calor
+129132	3	Yo No Quiero Más Calor	Caramelos De Cianuro
+130347	3	Cars & Calories	Saves The Day
+132947	5	Julie	Calogero
+134425	5	On se sait par cœur	Calogero, Clara Luciani
+142972	6	Par choix ou par hasard	Calogero
+158676	2	Le monde moderne	Calogero
+159122	4	Magento	Caloncho
+164402	3	Centre ville	Calogero
+172912	3	Che Calore	Pino Daniele
+177022	2	Pa calor	Rosana
+189056	2	À perte de vue	Calogero
+191917	2	Hace Calor	Sonora Skandalo
+211559	3	L'homme de la Mancha	Jacques Brel, Jean Claude Calon
+216513	4	Al Calor de la Cumbia	Pastor Lopez Y Su Combo
+229611	5	Le temps	Calogero, Rufus Wainwright
+230011	3	Ma maison	Calogero
+230394	6	Mucho Calor	Stefania
+244994	2	El nuevo calor	Duncan Dhu
+250894	3	Un Agradable Calor	Sentimiento Muerto
+252080	4	Amiga En Las Estrellas	Ojete Calor
+252259	2	Au pays des calottes	Richard Desjardins
+253692	1	El Calor Me Mata	Kiko Veneno
+261257	3	Calore	Emma
+262901	3	Hace Calor	Juan Ingaramo
+265402	2	Ola de calor	Mikel Erentxun
+273050	4	Mauvais perdant	Calogero
+273950	7	Peut-être	Calogero
+274701	4	Si seulement je pouvais lui manquer	Calogero
+276620	3	Y Aunque Te Haga Calor	Julio Iglesias
+276627	1	Yalla	Calogero
+276924	3	Agüita Pa'l Calor	Rio
+289786	7	Pomme C	Calogero
+299105	5	Tien An Men	Calogero
+301004	2	Calon Lan	David Rowland, John Hughes, Katherine Jenkins
+308172	4	Aussi libre que moi	Calogero
+310991	2	La Bourgeoisie Des Sensations	Calogero
+319504	2	Prendre Racine	Calogero
+324633	3	La vraie vie	Calogero
+327235	7	Titanic	Calogero
+329092	6	Danser encore	Calogero
+331832	4	Passage Des Cyclones	Calogero
+334701	3	Calor de Hielo	Alberto Plaza
+334702	3	Calor que dar	Ella Baila Sola
+346784	5	Stylo vert	Calogero
+349334	3	Calor	Chicos de Barrio
+363888	1	Where My Love Grows	Calobo
+364814	4	Bajo el Calor	Blues Motel
+364822	1	Ballad of a Sad Cafe	Calobo
+367030	2	How Bout You	Calobo
+369867	1	She's Gone	Calobo
+373035	2	Calor humano de hierba	Celtas Cortos
+373105	5	Cautivo en Tu Calor	Mexicanto
+374844	1	Highway 59	Calobo
+384249	2	Let it Roll	Calobo
+385820	3	Que calor	El Polaco

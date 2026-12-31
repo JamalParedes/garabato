@@ -1,45 +1,45 @@
-9870	2	Sous le vent	Céline Dion, Garou
-19763	2	Agua Con Chia	Sous-Sol
-21414	6	Sous le ciel de Paris	Yves Montand
-21649	3	Tombé sous le charme	Christophe Maé
-23662	3	Sous les apparences	Ana Ka
-24782	3	Espacio	Sous-Sol
-26147	6	Sous le Ciel de Paris	Pomplamoose, Ross Garren
-27246	3	Déjate Querer	Sous-Sol, Vannia
-34792	8	Sous le ciel de Paris	Pablo Alborán, Zaz
-36094	1	Des p'tits sous	Saez
-45374	4	Sous le soleil de Bodega	Les Négresses Vertes
-45375	3	Sous les jupes des filles	Alain Souchon
-60592	10	En septembre sous la pluie	Jill Barber
-69850	4	Bien	Sous-Sol
-72314	4	Marilou sous la neige	Serge Gainsbourg
-73651	6	Sous la Pluie	Juliette Armanet
-97668	2	Sous les aquarelles	Ingrid St-Pierre
-119801	3	Un cœur sous la neige	Princesse
-124022	3	L'île à vingt-cinq sous	Thierry Larose
-132459	9	Même sous la pluie	Françoise Hardy
-143755	9	Viens faire un tour sous la pluie	Il Etait Une Fois
-144554	4	Aeroplanos	Mi Sobrino Memo, Sous-Sol
-150861	2	Sous quelle étoile suis-je né?	Michel Polnareff
-159077	1	Sous la douche	Spider ZED
-159078	4	Sous-sol	Les Cowboys Fringants
-159079	3	Sousa: The Liberty Bell March	John Philip Sousa, Philip Ellis, Royal Philharmonic Orchestra
-175014	10	Rendez-vous sous la pluie	Jean Sablon
-184599	6	Sous Ton Aile	Eiffel
-190730	3	Kitchen Floor	Sous-Sol
-244048	3	Nada Sousou	Arina Mocca, Hiroaki Kato
-253965	5	Sous les ponts de Paris	Lucienne Delyle
-265380	1	Dans le sous-sol	Les Petites Tounes
-269692	4	S'aimer sous la pluie	Joe Dassin
-285349	4	Six Pieds Sous Terre	The Alan Peters Orchestra And Chorus
-290514	8	Je suis sous...	Claude Nougaro
-303347	2	Dix Sous Dans Ma Poche	Pen of Chaos Et Le Naheulband
-318893	2	Paris sous la neige	Demi Mondaine
-319659	5	Sous les pas	Bertrand Belin
-319660	3	Sous Tes Mains/You Got Me	Emma Daumas
-324209	4	L'appareil A Sous	Stereo Total
-325765	2	Rien De Neuf Sous Le Soleil	Jali
-328325	5	Au bord de la mer sous la pluie	Dominique A
-331081	3	J'Irai Pleurer Sous La Pluie	Richard Anthony
-338856	4	J'irai pleurer sous la pluier	Richard Anthony
-354910	4	La fille à cent sous	Georges Brassens
+10570	2	Sous le vent	Céline Dion, Garou
+20997	2	Agua Con Chia	Sous-Sol
+22773	6	Sous le ciel de Paris	Yves Montand
+23019	3	Tombé sous le charme	Christophe Maé
+25228	3	Sous les apparences	Ana Ka
+26428	3	Espacio	Sous-Sol
+27868	6	Sous le Ciel de Paris	Pomplamoose, Ross Garren
+29021	3	Déjate Querer	Sous-Sol, Vannia
+36955	8	Sous le ciel de Paris	Pablo Alborán, Zaz
+38290	1	Des p'tits sous	Saez
+48359	4	Sous le soleil de Bodega	Les Négresses Vertes
+48360	3	Sous les jupes des filles	Alain Souchon
+64211	10	En septembre sous la pluie	Jill Barber
+74673	4	Bien	Sous-Sol
+77385	4	Marilou sous la neige	Serge Gainsbourg
+78924	6	Sous la Pluie	Juliette Armanet
+105052	2	Sous les aquarelles	Ingrid St-Pierre
+128566	3	Un cœur sous la neige	Princesse
+133119	3	L'île à vingt-cinq sous	Thierry Larose
+142121	9	Même sous la pluie	Françoise Hardy
+153651	9	Viens faire un tour sous la pluie	Il Etait Une Fois
+154466	4	Aeroplanos	Mi Sobrino Memo, Sous-Sol
+161290	2	Sous quelle étoile suis-je né?	Michel Polnareff
+169962	1	Sous la douche	Spider ZED
+169963	4	Sous-sol	Les Cowboys Fringants
+169964	3	Sousa: The Liberty Bell March	John Philip Sousa, Philip Ellis, Royal Philharmonic Orchestra
+186231	10	Rendez-vous sous la pluie	Jean Sablon
+196105	6	Sous Ton Aile	Eiffel
+202442	3	Kitchen Floor	Sous-Sol
+256666	3	Nada Sousou	Arina Mocca, Hiroaki Kato
+266719	5	Sous les ponts de Paris	Lucienne Delyle
+278162	1	Dans le sous-sol	Les Petites Tounes
+282474	4	S'aimer sous la pluie	Joe Dassin
+298131	4	Six Pieds Sous Terre	The Alan Peters Orchestra And Chorus
+303357	8	Je suis sous...	Claude Nougaro
+316278	2	Dix Sous Dans Ma Poche	Pen of Chaos Et Le Naheulband
+331824	2	Paris sous la neige	Demi Mondaine
+332590	5	Sous les pas	Bertrand Belin
+332591	3	Sous Tes Mains/You Got Me	Emma Daumas
+337140	4	L'appareil A Sous	Stereo Total
+338696	2	Rien De Neuf Sous Le Soleil	Jali
+341256	5	Au bord de la mer sous la pluie	Dominique A
+344012	3	J'Irai Pleurer Sous La Pluie	Richard Anthony
+351787	4	J'irai pleurer sous la pluier	Richard Anthony
+367841	4	La fille à cent sous	Georges Brassens

@@ -1,13 +1,13 @@
-105369	3	Undertiden	Søren Huss
-119901	8	Verden Er I Farver	Lis Sørensen
-131432	3	Inden Du Falder I Søvn	Mikael Simpson
-134630	3	Taberens søn	Allan Olsen
-184894	2	Søndag Morgen	John Mogensen
-200577	3	Morgensol	Lis Sørensen
-212198	5	Tiden	Mathilde Falch, Søren Huss
-232677	3	Elske Som Dig	Line Reckweg, Nicolai Sørensen
-265462	1	Den Er Fin Med Kompasset	Sømændene
-275445	3	Kjerkeklokka	Lewi Bergrud, Sølvguttene
-300515	3	Søren Banjomus	Otto Brandenburg, Spilopperne
-326244	3	Song for Sybil	Karen Jo Fields, Lina Marie Årnes, Lise Sørensen
-330608	2	Hvor end jeg går hen	Søs Fenger
+113634	3	Undertiden	Søren Huss
+128670	8	Verden Er I Farver	Lis Sørensen
+141041	3	Inden Du Falder I Søvn	Mikael Simpson
+144392	3	Taberens søn	Allan Olsen
+196404	2	Søndag Morgen	John Mogensen
+212462	3	Morgensol	Lis Sørensen
+224290	5	Tiden	Mathilde Falch, Søren Huss
+245035	3	Elske Som Dig	Line Reckweg, Nicolai Sørensen
+278244	1	Den Er Fin Med Kompasset	Sømændene
+288227	3	Kjerkeklokka	Lewi Bergrud, Sølvguttene
+313446	3	Søren Banjomus	Otto Brandenburg, Spilopperne
+339175	3	Song for Sybil	Karen Jo Fields, Lina Marie Årnes, Lise Sørensen
+343539	2	Hvor end jeg går hen	Søs Fenger

@@ -1,94 +1,95 @@
-2871	3	Luxurious	Gwen Stefani
-8508	3	Love No More	Loud Luxury, anders
-12834	4	Ashes of Luxury	$uicideboy$
-14022	3	Sun Is Shining	Funkstar De Luxe
-18589	4	I'm Not Alright	Bryce Vine, Loud Luxury
-25412	2	Like Gold	Frank Walker, Loud Luxury, Stephen Puth
-29097	8	This Is A Life	David Byrne, Mitski, Son Lux
-29914	3	Cold Feet	Loud Luxury
-30945	1	Luxury	Audra Mae, Jon Bellion
-37093	4	Let Me Follow	Son Lux
-37179	1	Lost It To Trying	Lily & Madeleine, Son Lux
-37425	5	Nem Luxo Nem Lixo	Rita Lee, Roberto De Carvalho
-42545	2	Are You in Love?	Kyle Lux
-49196	4	Rollin' Stone	Kyle Lux
-52268	1	Jazz on the Clock!!	Luxiem
-61163	2	Hope in the dark	Luxiem
-63093	3	Smoke	BOBI ANDONOV, Son Lux
-76423	2	Flickers	Son Lux
-91040	6	Sind Sie der Graf von Luxemburg?	Dorthe
-96026	3	Lux	Antoine Bradford
-96027	4	Luxury Problem	Lunachicks
-114477	5	Dangerous	Son Lux
-126111	4	She Looks Like Hell	Luxus Leverpostei
-129364	4	Come Recover (Empathy Fight)	Son Lux
-132308	4	Lux Lisbon	Casper, Tom Smith
-132309	2	Luxury Liner	The International Submarine Band
-136903	5	Bleeding Is A Luxury	Atreyu
-145113	4	Betray	Son Lux
-148776	3	Lux	Bazart
-150314	2	Sado	Luxus Leverpostei
-150944	5	Staub	Panda Lux
-156561	6	Le jardin du Luxembourg	Dominique Poulain, Joe Dassin
-156944	2	lux	Alba Reche
-160847	2	§195	Luxus Leverpostei
-160922	2	A Road Too Long	Allan Taylor, Chris Jones, Christina Lux
-174224	1	No Roof Access	Kyle Lux
-174493	2	Optimist	Luxus Leverpostei
-180225	5	Freedom	Anthony Ramos, Broken Luxury, Jasmine Cephas-Jones
-182341	4	Luxury Liner	Emmylou Harris
-184187	3	Secrets 2017	Fiat Lux
-185267	3	The Luxury of a Grave	Sentenced
-187296	5	Bar Franca	Panda Lux
-189208	3	Fru Anderson	Luxus Leverpostei
-191298	3	Luxury	The Rolling Stones
-199416	6	Jardin Du Luxembourg	The GOASTT (The Ghost Of A Saber Tooth Tiger)
-210673	1	Rosario, Toca el Pito	Kaka de Luxe
-217862	4	Luxury	Small Forward
-228974	3	Taxi nach Paris	Felix De Luxe
-232542	2	Du Er Grei	Luxus Leverpostei
-236205	2	Pipes	Lux Thugs
-241080	4	Eins mit seinem Willen	Kevin Lux
-244635	2	Phantasma De Luxe	Tiamat
-246295	1	The Punishment of Luxury	Orchestral Manoeuvres In The Dark
-248622	2	Calm It Down	Serengeti, Sisyphus, Son Lux
-251920	2	Luxury	The Ready Set
-251921	2	Luxusproblem	Kerstin Ott
-260144	2	Luxus	Ideal
-265129	4	Claws	Son Lux
-267731	3	La Alegría de Vivir	Kaka de Luxe
-268214	4	Luxembourg	Elvis Costello & The Attractions
-268215	2	Luxusproblem	Warum Lila
-270752	3	The Luxury Of Knowing	Keith Urban
-274122	3	Fools and Luxury	Lydia
-275097	4	In Ale Gasn || Daloy Politsey	Fully Automated Luxury Kosher Space Kibbutz
-278456	2	The Luxury	The Tragically Hip
-280449	1	Borracho No Se Puede Conducir por la Ciudad (Peligrosos Sociales)	Kaka de Luxe
-281112	4	Die Kinder dieser Welt 2014	Gary Lux
-284481	2	Pampers	Luxus Leverpostei
-287869	5	Be Hard on Yourself (II) Lust for Luxury	Marillion
-288836	2	Dop	Luxus Leverpostei
-300421	8	Strindberg	Jan Akkerman, Kaz Lux
-302045	3	ABC Teateret	Luxus Leverpostei
-302623	3	Bloody Luxury	Whitesnake
-307763	3	The Luxury of Knowing	Lori McKenna
-311745	2	Laut, Lauter, Lauterbach	Almklausi, Andy Luxx
-324646	2	Luxury Liner	Gram Parsons' International Submarine Band
-325571	5	Prada (The Luxury Of Suffering)	Jimi Cravity
-331819	4	Luxusprobleme	Jakob Heymann
-337723	3	Get Some Scars	Lux Lisbon
-339017	3	Keep Me Wild	Lux Lisbon
-343329	4	A Different Kind of Love	Son Lux
-355361	2	Luxurious	Sarah Blasko
-355499	4	Memento Mori	Lux Lisbon
-356371	3	Planet Luxury	Jeff Rosenstock
-360660	3	Devil Got Me Dancing	Lux Lisbon
-362077	2	Hva Med Meg	Luxus Leverpostei
-363341	3	Luxembourg	Kevin Devine
-365036	1	Show Me the Money	Lux Lisbon
-367397	5	All I Know	Loaded Lux
-367821	1	Bare 48 Måneder	Luxus Leverpostei
-368510	4	Coming Home At Last	Christina Lux
-368798	2	Demons You Show	Lux Lisbon
-369573	3	Freddy's Tune (Song For Nietzsche)	Sophe Lux
-371201	3	Language Of Luxury	The Tisburys
+2984	3	Luxurious	Gwen Stefani
+9072	3	Love No More	Loud Luxury, anders
+13603	4	Ashes of Luxury	$uicideboy$
+14838	3	Sun Is Shining	Funkstar De Luxe
+19740	4	I'm Not Alright	Bryce Vine, Loud Luxury
+27091	2	Like Gold	Frank Walker, Loud Luxury, Stephen Puth
+30929	8	This Is A Life	David Byrne, Mitski, Son Lux
+31828	3	Cold Feet	Loud Luxury
+32962	1	Luxury	Audra Mae, Jon Bellion
+39332	4	Let Me Follow	Son Lux
+39421	1	Lost It To Trying	Lily & Madeleine, Son Lux
+39671	5	Nem Luxo Nem Lixo	Rita Lee, Roberto De Carvalho
+45140	2	Are You in Love?	Kyle Lux
+52352	4	Rollin' Stone	Kyle Lux
+55484	1	Jazz on the Clock!!	Luxiem
+64797	2	Hope in the dark	Luxiem
+66803	3	Smoke	BOBI ANDONOV, Son Lux
+82263	2	Flickers	Son Lux
+98222	6	Sind Sie der Graf von Luxemburg?	Dorthe
+103386	3	Lux	Antoine Bradford
+103387	4	Luxury Problem	Lunachicks
+123005	5	Dangerous	Son Lux
+135388	4	She Looks Like Hell	Luxus Leverpostei
+138846	4	Come Recover (Empathy Fight)	Son Lux
+141959	4	Lux Lisbon	Casper, Tom Smith
+141960	2	Luxury Liner	The International Submarine Band
+146744	5	Bleeding Is A Luxury	Atreyu
+155065	4	Betray	Son Lux
+159090	3	Lux	Bazart
+160720	2	Sado	Luxus Leverpostei
+161379	5	Staub	Panda Lux
+167345	6	Le jardin du Luxembourg	Dominique Poulain, Joe Dassin
+167741	2	lux	Alba Reche
+171784	2	§195	Luxus Leverpostei
+171862	2	A Road Too Long	Allan Taylor, Chris Jones, Christina Lux
+185418	1	No Roof Access	Kyle Lux
+185691	2	Optimist	Luxus Leverpostei
+191581	5	Freedom	Anthony Ramos, Broken Luxury, Jasmine Cephas-Jones
+193767	4	Luxury Liner	Emmylou Harris
+195681	3	Secrets 2017	Fiat Lux
+196792	3	The Luxury of a Grave	Sentenced
+198901	5	Bar Franca	Panda Lux
+200905	3	Fru Anderson	Luxus Leverpostei
+203051	3	Luxury	The Rolling Stones
+211289	6	Jardin Du Luxembourg	The GOASTT (The Ghost Of A Saber Tooth Tiger)
+221061	3	Luxemburgues	Estelares
+222741	1	Rosario, Toca el Pito	Kaka de Luxe
+230006	4	Luxury	Small Forward
+241198	3	Taxi nach Paris	Felix De Luxe
+244880	2	Du Er Grei	Luxus Leverpostei
+248715	2	Pipes	Lux Thugs
+253683	4	Eins mit seinem Willen	Kevin Lux
+257256	2	Phantasma De Luxe	Tiamat
+258916	1	The Punishment of Luxury	Orchestral Manoeuvres In The Dark
+261256	2	Calm It Down	Serengeti, Sisyphus, Son Lux
+264640	2	Luxury	The Ready Set
+264641	2	Luxusproblem	Kerstin Ott
+272923	2	Luxus	Ideal
+277911	4	Claws	Son Lux
+280513	3	La Alegría de Vivir	Kaka de Luxe
+280996	4	Luxembourg	Elvis Costello & The Attractions
+280997	2	Luxusproblem	Warum Lila
+283534	3	The Luxury Of Knowing	Keith Urban
+286904	3	Fools and Luxury	Lydia
+287879	4	In Ale Gasn || Daloy Politsey	Fully Automated Luxury Kosher Space Kibbutz
+291238	2	The Luxury	The Tragically Hip
+293231	1	Borracho No Se Puede Conducir por la Ciudad (Peligrosos Sociales)	Kaka de Luxe
+293894	4	Die Kinder dieser Welt 2014	Gary Lux
+297263	2	Pampers	Luxus Leverpostei
+300660	5	Be Hard on Yourself (II) Lust for Luxury	Marillion
+301652	2	Dop	Luxus Leverpostei
+313352	8	Strindberg	Jan Akkerman, Kaz Lux
+314976	3	ABC Teateret	Luxus Leverpostei
+315554	3	Bloody Luxury	Whitesnake
+320694	3	The Luxury of Knowing	Lori McKenna
+324676	2	Laut, Lauter, Lauterbach	Almklausi, Andy Luxx
+337577	2	Luxury Liner	Gram Parsons' International Submarine Band
+338502	5	Prada (The Luxury Of Suffering)	Jimi Cravity
+344750	4	Luxusprobleme	Jakob Heymann
+350654	3	Get Some Scars	Lux Lisbon
+351948	3	Keep Me Wild	Lux Lisbon
+356260	4	A Different Kind of Love	Son Lux
+368292	2	Luxurious	Sarah Blasko
+368430	4	Memento Mori	Lux Lisbon
+369302	3	Planet Luxury	Jeff Rosenstock
+373591	3	Devil Got Me Dancing	Lux Lisbon
+375008	2	Hva Med Meg	Luxus Leverpostei
+376272	3	Luxembourg	Kevin Devine
+377967	1	Show Me the Money	Lux Lisbon
+380328	5	All I Know	Loaded Lux
+380752	1	Bare 48 Måneder	Luxus Leverpostei
+381441	4	Coming Home At Last	Christina Lux
+381729	2	Demons You Show	Lux Lisbon
+382504	3	Freddy's Tune (Song For Nietzsche)	Sophe Lux
+384132	3	Language Of Luxury	The Tisburys

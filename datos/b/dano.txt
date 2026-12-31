@@ -1,10 +1,12 @@
-3683	2	El Recuento de los Daños	Gloria Trevi
-153756	1	Cave Ballad	Andy Hull and Robert McDowell, Paul Dano
-158418	1	River Rocket	Andy Hull and Robert McDowell, Daniel Radcliffe, Paul Dano
-251643	2	Levitation	Danon Hill
-277585	2	She Came Along	Danon Hill
-296056	3	Dano's The Man	Moses Campbell
-325121	2	No Quise Hacerle Daño	Albert Pla
-336853	3	Daño	Los Panchos
-336854	3	Danos Pie	Mexicanto
-361681	6	Guarda Esa Rosa	Joe Danova
+4043	2	El Recuento de los Daños	Gloria Trevi
+112360	4	Sin Daños a terceros	Ricardo Arjona
+164396	1	Cave Ballad	Andy Hull and Robert McDowell, Paul Dano
+169286	1	River Rocket	Andy Hull and Robert McDowell, Daniel Radcliffe, Paul Dano
+244492	3	Dano	Trio Los Panchos
+264354	2	Levitation	Danon Hill
+290367	2	She Came Along	Danon Hill
+308987	3	Dano's The Man	Moses Campbell
+338052	2	No Quise Hacerle Daño	Albert Pla
+349784	3	Daño	Los Panchos
+349785	3	Danos Pie	Mexicanto
+374612	6	Guarda Esa Rosa	Joe Danova

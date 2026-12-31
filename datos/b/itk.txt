@@ -1,7 +1,7 @@
-110744	3	Pojatki itkee	JVG, Lauri Haav
-187086	2	Anna pois itkuista puolet	Juha Tapio
-303510	5	Ei itketä lauantaina	Tapani Kansa
-312365	4	Muut jotka itkee	Plutonium 74
-323970	5	Itkupilli	Neljä Ruusua
-333956	2	Taivas itkee hiljaa	Jonne Aaron
-345129	5	Ei auta itku markkinoilla	Tapio Rautavaara
+119178	3	Pojatki itkee	JVG, Lauri Haav
+198682	2	Anna pois itkuista puolet	Juha Tapio
+316441	5	Ei itketä lauantaina	Tapani Kansa
+325296	4	Muut jotka itkee	Plutonium 74
+336901	5	Itkupilli	Neljä Ruusua
+346887	2	Taivas itkee hiljaa	Jonne Aaron
+358060	5	Ei auta itku markkinoilla	Tapio Rautavaara

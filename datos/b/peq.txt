@@ -1,22 +1,45 @@
-10728	2	Las Cosas Pequeñas	Prince Royce
-22934	4	Las Pequeñas Cosas	Amanda Miguel
-25797	4	Pequena Flor	Gabriel Elias
-40839	5	Mujer Pequeña - Mulher Pequena	Roberto Carlos
-48547	3	Mi Pequeño Chernóbil	Leiva
-84298	5	Pequeño amor	Pesado
-117863	3	Pequeno Gran Amor	Claudio Baglioni
-124679	7	Mi pequeño tesoro	Presuntos Implicados
-140692	4	Mi Pequeña Infinidad	Cabezones
-153082	5	Aquellas Pequeñas Cosas	Nicho Hinojosa
-170293	2	Coisas pequenas	Madredeus
-188730	2	El pequeño comediante	El Canijo de Jerez
-201323	1	Pequenas Alegrias da Vida Adulta	Emicida, Marcos Valle, Thiago Ventura
-232114	1	Cuando Era Pequeño	Apostoles De La Palabra Vol.1
-252955	3	Pequeño Gorrión	José Luis Perales
-263147	3	Tribunal De Causas Realmente Pequenas	Pato Fu
-269225	3	Pequeno Gigante	Paulo Novaes, Tiago Nacarato
-288985	5	El Resplandor - II. B. Pasa De Querer Comerse El Mundo A Esconderse En Una Pequeña Parcela	Standstill
-292122	4	Pequeno Zé	Cueio Limão
-295462	3	Biquini De Bolinha Amarelinha Tão Pequenininho	Blitz
-340561	2	Pequeñas Aclaraciones	Piero
-355046	4	Les Jo Du Péquin	La Chanson Du Dimanche
+11475	2	Las Cosas Pequeñas	Prince Royce
+24435	4	Las Pequeñas Cosas	Amanda Miguel
+27488	4	Pequena Flor	Gabriel Elias
+38041	2	Cada Pequeña Muerte	Indio Solari
+39267	2	La Pequeña Mamba	Indio Solari
+43303	5	Mujer Pequeña - Mulher Pequena	Roberto Carlos
+45133	5	Aquellas pequeñas cosas	El Canto del Loco, Joan Manuel Serrat
+47752	3	Pequeña gran revolución	Izal
+47753	2	Pequeñita	El Canto del Loco
+51669	3	Mi Pequeño Chernóbil	Leiva
+53185	5	Um Pequeño imprevisto	Os Paralamas Do Sucesso
+60700	4	Mi pequeño gran valiente	La Oreja de Van Gogh
+69411	3	El Tiempo Esta a Favor de los pequenos	Silvio Rodríguez
+71309	4	Meu Pequeño cachoeiro	Roberto Carlos
+71434	2	Mujer Pequeña	Roberto Carlos
+71972	2	Pequeña Serenata Diurna	Silvio Rodríguez
+71973	2	Pequeña serenato Diurna	Silvio Rodríguez
+75633	10	Essa Pequeña	Chico Buarque
+77893	3	O casamento Dos pequenos Burgueses	Chico Buarque
+90940	5	Pequeño amor	Pesado
+99033	4	Tiempo pequeño	Revólver
+104206	5	Pequeña historia de Marina	Andrés Suárez
+111001	2	Mr Jones o Pequeña semblanza de una Familia	Sui Generis
+111628	5	Pequeñas Delicias de la Vida conyugal	Sui Generis
+126545	3	Pequeno Gran Amor	Claudio Baglioni
+128581	2	Una pequeña parte del mundo	Amaral
+133838	7	Mi pequeño tesoro	Presuntos Implicados
+150557	4	Mi Pequeña Infinidad	Cabezones
+163689	5	Aquellas Pequeñas Cosas	Nicho Hinojosa
+168822	5	Pequeña	Mercedes Sosa
+168823	2	Pequeño Angel	Luis Alberto Spinetta
+181400	2	Coisas pequenas	Madredeus
+200395	2	El pequeño comediante	El Canijo de Jerez
+204141	4	Pequeña bachata mediterránea	Ismael Serrano
+204142	4	Pequeña criatura	Ismael Serrano
+213212	1	Pequenas Alegrias da Vida Adulta	Emicida, Marcos Valle, Thiago Ventura
+244429	1	Cuando Era Pequeño	Apostoles De La Palabra Vol.1
+265697	3	Pequeño Gorrión	José Luis Perales
+275928	3	Tribunal De Causas Realmente Pequenas	Pato Fu
+282007	3	Pequeno Gigante	Paulo Novaes, Tiago Nacarato
+301811	5	El Resplandor - II. B. Pasa De Querer Comerse El Mundo A Esconderse En Una Pequeña Parcela	Standstill
+305013	4	Pequeno Zé	Cueio Limão
+308393	3	Biquini De Bolinha Amarelinha Tão Pequenininho	Blitz
+353492	2	Pequeñas Aclaraciones	Piero
+367977	4	Les Jo Du Péquin	La Chanson Du Dimanche

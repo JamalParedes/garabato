@@ -1,59 +1,99 @@
-12519	4	Teka Teki	Raisa
-21852	2	Yahweh Elyon	Nathan Staggers, Tekoa
-26379	2	To Be Known	Rory Mckenna, Shady Gendy, Tekoa
-27600	4	GO	Tekno
-32434	4	Altar	Rory Mckenna, Tekoa
-33709	3	Kar Beyaz	Kerim Tekin
-39116	4	Bende Bir Problem Var	Deniz Tekin
-49107	6	Rapids	Rory Mckenna, Tekoa
-50085	1	Viva Jujuy	Los Huayra, Los Tekis
-70075	4	Canto Nochero	Los Nocheros, Los Tekis
-85655	2	Tresno Tekane Mati	Happy Asmara
-93652	2	Cómo Has Hecho	Los Tekis
-97945	2	Teka Lang	Siakol
-97946	4	Teknikens under	Wilmer X
-102552	3	Llorar, Llorar, Llorar	Los Nocheros, Los Tekis
-104770	2	Teken van leven	Mama's Jasje
-109329	5	Kuolema Tekee Taiteilijan	Nightwish
-127983	3	Y Eres Tú	La K'onga, Los Tekis
-139528	3	Imillitay / Sra. Chichera / Hermanos	Los Tekis
-150380	2	Satu Tekad	Unic
-151238	5	Tekken 5	BabyTron, Trdee
-152463	4	Woorden tekort	Claudia De Breij
-154555	2	Een Teken Van Leven	De Kast
-154679	3	Entra a Mi Hogar	Los Tekis
-167453	5	Teka Teki	Anggun, Kotak
-177080	2	Wacht Nog Wat (Geef Wel Een Teken)	Paul de Leeuw
-177894	2	Aku Dalam Teka Teki	Wann
-194607	3	Tuhatvuotinen harharetki	Teksti-TV 666
-198072	2	Frank und die Jungs	TEKA, Veedel Kaztro
-217669	1	Llorar, Llorar, Llorar / Himno Del Cucumelo / Yo Tomo	Los Tekis
-221067	3	Tresno Tekane Mati	Via Vallen
-248159	4	Bailecito	Los Tekis
-254290	3	Teka Muna	The Juans
-262508	3	Teka Muna	The Mongols
-267753	2	La Luna y la Cabra	Los Tekis
-281097	2	Diablero	Los Tekis
-286776	3	Was Ich Mein'	Nosliw, TEKA
-298681	3	Melawan Tekanan Perasaan Tertekan Kenyataan	The Changcuters
-299980	1	Sen Eki teki vaan - Achy Breaky Heart	Kari Tapio
-300582	2	Teka	Paraluman
-308271	2	Veneno para Olvidar	Los Tekis
-316530	3	Escondiditos	Los Tekis
-321920	3	Cholita de Ojos Azules	Los Tekis
-324281	2	Lappeenrannan-Lahden teknillinen yliopisto LUT-yliopisto	LaTe-Duo ja pari muuttujaa
-328354	2	Ay Amor	Los Tekis
-329568	6	Een Teken Van Leven	Corry Konings
-329619	4	El Orgulloso	Los Tekis
-331355	3	La Fiesta	Los Tekis
-332372	2	No Vuelvo a Amar	Los Tekis
-336709	2	Coplas Sueltas	Los Tekis
-336792	2	Cuando Voy por la Quebrada	Los Tekis
-339579	3	Lucerito	Los Tekis
-347434	2	Los Borrachos / Cuñado Bandido / Antawara / Una Cosita	Los Tekis
-349297	5	Si Me Pudieras Perdonar	Los Tekis
-349834	2	Tanto Amor	Los Tekis
-355547	2	Mi Verdad	Los Tekis
-355924	3	No Te Olvidaré	Los Tekis
-357000	2	Siempre He de Adorarte	Los Tekis
-367119	1	Zamba del Tiempo Amor	Los Tekis
+13285	4	Teka Teki	Raisa
+23243	2	Yahweh Elyon	Nathan Staggers, Tekoa
+28116	2	To Be Known	Rory Mckenna, Shady Gendy, Tekoa
+29390	4	GO	Tekno
+34593	4	Altar	Rory Mckenna, Tekoa
+35870	3	Kar Beyaz	Kerim Tekin
+41439	4	Bende Bir Problem Var	Deniz Tekin
+52262	6	Rapids	Rory Mckenna, Tekoa
+53274	1	Viva Jujuy	Los Huayra, Los Tekis
+74921	4	Canto Nochero	Los Nocheros, Los Tekis
+92333	2	Tresno Tekane Mati	Happy Asmara
+100973	2	Cómo Has Hecho	Los Tekis
+105334	2	Teka Lang	Siakol
+105335	4	Teknikens under	Wilmer X
+110427	3	Llorar, Llorar, Llorar	Los Nocheros, Los Tekis
+112974	2	Teken van leven	Mama's Jasje
+117734	5	Kuolema Tekee Taiteilijan	Nightwish
+137392	3	Y Eres Tú	La K'onga, Los Tekis
+149389	3	Imillitay / Sra. Chichera / Hermanos	Los Tekis
+160788	2	Satu Tekad	Unic
+161689	5	Tekken 5	BabyTron, Trdee
+163005	4	Woorden tekort	Claudia De Breij
+165250	2	Een Teken Van Leven	De Kast
+165388	3	Entra a Mi Hogar	Los Tekis
+178505	5	Teka Teki	Anggun, Kotak
+188330	2	Wacht Nog Wat (Geef Wel Een Teken)	Paul de Leeuw
+189156	2	Aku Dalam Teka Teki	Wann
+206418	3	Tuhatvuotinen harharetki	Teksti-TV 666
+209943	2	Frank und die Jungs	TEKA, Veedel Kaztro
+216347	3	A Cholita de Ojos Azules	Los Tekis
+216535	2	Algo de Ti	Los Tekis
+216840	1	Así Soy Yo	Los Tekis
+216882	3	Ay Corazoncito	Los Tekis
+217453	3	Canción para mi Muerte	Los Tekis
+217484	2	Cariñito	Los Tekis
+217776	2	Como Quieres	Los Tekis
+218033	3	De Madrugada	Los Tekis
+218092	2	Deje mi Querer Alla en la Quebrada	Los Tekis
+218195	3	Dile que no	Los Tekis
+218563	3	Eres	Los Tekis
+219311	2	Hasta el Otro Carnaval	Los Tekis
+219632	2	Hoy me Ire	Los Tekis
+220009	3	Imillitay	Los Tekis
+220507	2	La maimarena	Los Tekis
+220555	2	Lágrimas	Los Tekis
+220838	1	Llego el Carnaval	Los Tekis
+221494	2	Mujer Hermosa	Los Tekis
+221701	4	Nina Camba	Los Tekis
+221769	2	No te Puedo Olvidar	Los Tekis
+222227	2	Pensando en Ti	Los Tekis
+222455	3	Pupilas Lejanas	Los Tekis
+222481	3	Que no Daria	Los Tekis
+222501	3	Quien	Los Tekis
+222599	2	Regresa	Los Tekis
+222828	2	Salaque	Los Tekis
+222970	3	Selección de carnavalitos	Los Tekis
+223413	2	Soy	Los Tekis
+223415	3	Soy Pobre	Los Tekis
+223765	3	Te Pido en Agosto	Los Tekis
+224293	4	Tierra Mia	Los Tekis
+224350	2	Todo Cambia	Los Tekis
+224692	3	Varios carnavales	Los Tekis
+224725	3	Vienes y te Vas	Los Tekis
+224765	3	Voy Herido por Ti	Los Tekis
+224766	2	Voz Ancestral	Los Tekis
+224851	2	Way Ay Ay	Los Tekis
+225216	2	Y te Voy a Amar	Los Tekis
+225222	3	Ya no Juegues Conmigo	Los Tekis
+225243	2	Yo no me sentaria en tu Mesa	Los Tekis
+229813	1	Llorar, Llorar, Llorar / Himno Del Cucumelo / Yo Tomo	Los Tekis
+233224	3	Tresno Tekane Mati	Via Vallen
+260788	4	Bailecito	Los Tekis
+267048	3	Teka Muna	The Juans
+275288	3	Teka Muna	The Mongols
+280535	2	La Luna y la Cabra	Los Tekis
+293879	2	Diablero	Los Tekis
+299558	3	Was Ich Mein'	Nosliw, TEKA
+311612	3	Melawan Tekanan Perasaan Tertekan Kenyataan	The Changcuters
+312911	1	Sen Eki teki vaan - Achy Breaky Heart	Kari Tapio
+313513	2	Teka	Paraluman
+321202	2	Veneno para Olvidar	Los Tekis
+329461	3	Escondiditos	Los Tekis
+334851	3	Cholita de Ojos Azules	Los Tekis
+337212	2	Lappeenrannan-Lahden teknillinen yliopisto LUT-yliopisto	LaTe-Duo ja pari muuttujaa
+341285	2	Ay Amor	Los Tekis
+342499	6	Een Teken Van Leven	Corry Konings
+342550	4	El Orgulloso	Los Tekis
+344286	3	La Fiesta	Los Tekis
+345303	2	No Vuelvo a Amar	Los Tekis
+349640	2	Coplas Sueltas	Los Tekis
+349723	2	Cuando Voy por la Quebrada	Los Tekis
+352510	3	Lucerito	Los Tekis
+360365	2	Los Borrachos / Cuñado Bandido / Antawara / Una Cosita	Los Tekis
+362228	5	Si Me Pudieras Perdonar	Los Tekis
+362765	2	Tanto Amor	Los Tekis
+368478	2	Mi Verdad	Los Tekis
+368855	3	No Te Olvidaré	Los Tekis
+369931	2	Siempre He de Adorarte	Los Tekis
+380050	1	Zamba del Tiempo Amor	Los Tekis

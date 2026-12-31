@@ -1,79 +1,80 @@
-4996	2	Hot Air Balloon	AR/CO, Don Diablo
-12121	3	Mannen i den vita hatten (16 år senare)	kent
-27716	5	Himlen är oskyldigt blå	Ted Gärdestad
-35826	2	Bright Lights	AR/CO, Kaskade, Kx5
-36910	2	Jag är en vampyr	Markus Krunegård
-39024	3	Askan är den bästa jorden	Markus Krunegård
-49485	3	Sommaren är kort	Tomas Ledin
-56421	5	Hon är så söt	Bo Kaspers Orkester
-60256	2	Dacă ploaia s-ar opri (ploaia)	Cargo
-60590	5	En flicka som är stark	Mimikry
-62631	7	Polaren Per är kärlekskrank	Cornelis Vreeswijk
-65171	3	Det är över nu	Gyllene Tider
-66487	5	Kärleken är evig	Lena Philipsson
-70441	2	Det Är Hit Man Kommer När Man Kommer Hem	Euskefeurat
-74741	1	Yma O Hyd	Ar Log, Dafydd Iwan
-75040	3	Alla drömmar är uppfyllda	Håkan Hellström
-75179	5	Athair Ar Neamh	Enya
-76930	7	Hon är sexton år idag	Flamingokvintetten
-77403	2	Kärlek är ett brev skickat tusen gånger	Håkan Hellström, Veronica Maggio
-96589	2	O son do ar	Luar Na Lubre
-102017	5	Jag är ingen älskling	Lena Philipsson
-107691	4	En dålig dag är också bra	Franska Trion
-112541	2	Var är du min vän	Lisa Nilsson
-118593	3	Si de-ar fi	Ducu Bertzi
-121956	3	Det är en nåd	Lisa Ekdahl
-136203	3	A seita tem um radar	Cabecas No Ar
-145274	2	Borders of Salt	Dan Ar Braz
-150317	3	Säg att du är min	Arvingarna
-157643	8	Nu är det gott att leva	Olle Adolphson
-161120	4	Allt syns när man är naken	Benny Anderssons Orkester, Helen Sjöholm, Kalle Moraeus
-161284	2	Ar Hyd Y Nos	2002
-162597	4	Du är fantastisk	Uno Svenningsson
-165535	5	När showen är slut	Ted Gärdestad
-176993	3	Varför är du så tyst	Thåström
-179412	5	Det är bara ord	Lisa Nilsson
-181527	2	Jag är det fulaste som finns	Jojje Wadenius
-196036	3	Är det där vi är nu	Bo Kaspers Orkester
-199405	2	Jag vet vem jag är när jag är hos dig	Melissa Horn
-200685	3	Mysterium: Du är en bön	Annasara Johansson, Hakan Mjornheim, Ingemar Berglind
-209223	5	Melns Ar Baltu	Kristīne Prauliņa, Raimonds Pauls, Sinfonietta Rīga Stīgu Grupa
-210720	4	Så många mil, så många år	Sven-Ingvars
-213753	5	Ar	Visconde
-221272	5	Varför Är Det Så Skönt Att Knulla Bakifrån?	Mats Götherskjöld
-225667	3	Jag är vacker ikväll	Bo Kaspers Orkester
-227201	5	Nu är det jul igen	David Schultz
-230967	1	An Poc Ar Buile - Medley	Gaelic Storm
-230995	6	Angela - inkl. intro Ted 3 år	Ted Gärdestad
-231064	1	Ar Lan Y Mor	Elin Fflur
-232538	5	Du är min sommar Marie	Vikingarna
-239598	1	Är det kärlek du behöver	Lasse Stefanz
-245077	5	Så länge du älskar är du ung	Hootenanny Singers
-257665	2	Dröm är dröm och saga saga	Agnetha Fältskog
-264398	5	Är du som han	Agnetha Fältskog
-264399	2	Ar Eireann Ni Neosainn Ce Hi	Liam Clancy
-266899	7	Hvor Er Alle Drømmene Du Drømte (Vart Ar Alla Vackra Drömmar Vägen)	Bullerfnis
-267625	4	Ke Ar Bajate Pare	Ahmed Hasan Sunny, Arafat Mohsin
-273391	1	De kommende år	Allan Olsen
-273697	3	Du är på repeat	Little Marbles
-281311	3	Dydd ar ôl Dydd	big leaves
-281619	3	Fica no Ar	Darvin
-282916	2	Jag är en liten gosse	Laleh, Pugh Rogefeldt
-282995	1	Jultomten är faktiskt död	Cornelis Vreeswijk
-285111	3	Sbia Ar Y Seren	Gorky's Zygotic Mynci
-287840	2	Balladen om det stora slagsmålet på Tegelbacken (Mellan Stockholms samtliga busar en januarikväll år 1903	Olle Adolphson
-291276	2	Maria många mil och år från här	John Holm
-302432	3	Baile da biblioteca	Cabecas No Ar
-305624	7	Mamma är lik sin mamma	Siw Malmkvist
-306868	5	Sånt är livet	Anita Lindblom
-310316	3	Ett Barn är fött	Noah Jacob
-318057	3	Livet är en fest	Nationalteatern
-324242	3	La légende de Connors	Bagad Ar Meilhou Glaz, Sonerien Du
-327949	4	A fonte das palavras	Cabecas No Ar
-330270	1	Halleluja, jag är frisk igen	Cornelis Vreeswijk
-334808	6	Var är tvålen	Povel Ramel
-338748	4	Innan sommaren är slut	Niclas Wahlgren
-339267	3	Left in Peace	Dan Ar Braz
-351800	2	Asado Ar Y Paith	Bryn Fôn a'r Band
-369870	2	Gwaed ar eu dwylo	Plethyn
-374903	4	Vem tror du att du är	Ville Pusa
+5356	2	Hot Air Balloon	AR/CO, Don Diablo
+12887	3	Mannen i den vita hatten (16 år senare)	kent
+29506	5	Himlen är oskyldigt blå	Ted Gärdestad
+38009	2	Bright Lights	AR/CO, Kaskade, Kx5
+39145	2	Jag är en vampyr	Markus Krunegård
+41340	3	Askan är den bästa jorden	Markus Krunegård
+52657	3	Sommaren är kort	Tomas Ledin
+59792	5	Hon är så söt	Bo Kaspers Orkester
+63857	2	Dacă ploaia s-ar opri (ploaia)	Cargo
+64208	5	En flicka som är stark	Mimikry
+66325	7	Polaren Per är kärlekskrank	Cornelis Vreeswijk
+68245	4	Är de moco Bom	Roberto Carlos
+69148	3	Det är över nu	Gyllene Tider
+70674	5	Kärleken är evig	Lena Philipsson
+75341	2	Det Är Hit Man Kommer När Man Kommer Hem	Euskefeurat
+80118	1	Yma O Hyd	Ar Log, Dafydd Iwan
+80483	3	Alla drömmar är uppfyllda	Håkan Hellström
+80647	5	Athair Ar Neamh	Enya
+82815	7	Hon är sexton år idag	Flamingokvintetten
+83324	2	Kärlek är ett brev skickat tusen gånger	Håkan Hellström, Veronica Maggio
+103958	2	O son do ar	Luar Na Lubre
+109835	5	Jag är ingen älskling	Lena Philipsson
+116076	4	En dålig dag är också bra	Franska Trion
+121010	2	Var är du min vän	Lisa Nilsson
+127303	3	Si de-ar fi	Ducu Bertzi
+130904	3	Det är en nåd	Lisa Ekdahl
+146038	3	A seita tem um radar	Cabecas No Ar
+155241	2	Borders of Salt	Dan Ar Braz
+160723	3	Säg att du är min	Arvingarna
+168465	8	Nu är det gott att leva	Olle Adolphson
+172066	4	Allt syns när man är naken	Benny Anderssons Orkester, Helen Sjöholm, Kalle Moraeus
+172235	2	Ar Hyd Y Nos	2002
+173564	4	Du är fantastisk	Uno Svenningsson
+176562	5	När showen är slut	Ted Gärdestad
+188241	3	Varför är du så tyst	Thåström
+190740	5	Det är bara ord	Lisa Nilsson
+192926	2	Jag är det fulaste som finns	Jojje Wadenius
+207881	3	Är det där vi är nu	Bo Kaspers Orkester
+211278	2	Jag vet vem jag är när jag är hos dig	Melissa Horn
+212571	3	Mysterium: Du är en bön	Annasara Johansson, Hakan Mjornheim, Ingemar Berglind
+221249	5	Melns Ar Baltu	Kristīne Prauliņa, Raimonds Pauls, Sinfonietta Rīga Stīgu Grupa
+222789	4	Så många mil, så många år	Sven-Ingvars
+225878	5	Ar	Visconde
+233429	5	Varför Är Det Så Skönt Att Knulla Bakifrån?	Mats Götherskjöld
+237871	3	Jag är vacker ikväll	Bo Kaspers Orkester
+239413	5	Nu är det jul igen	David Schultz
+243227	1	An Poc Ar Buile - Medley	Gaelic Storm
+243255	6	Angela - inkl. intro Ted 3 år	Ted Gärdestad
+243327	1	Ar Lan Y Mor	Elin Fflur
+244876	5	Du är min sommar Marie	Vikingarna
+252188	1	Är det kärlek du behöver	Lasse Stefanz
+257698	5	Så länge du älskar är du ung	Hootenanny Singers
+270442	2	Dröm är dröm och saga saga	Agnetha Fältskog
+277180	5	Är du som han	Agnetha Fältskog
+277181	2	Ar Eireann Ni Neosainn Ce Hi	Liam Clancy
+279681	7	Hvor Er Alle Drømmene Du Drømte (Vart Ar Alla Vackra Drömmar Vägen)	Bullerfnis
+280407	4	Ke Ar Bajate Pare	Ahmed Hasan Sunny, Arafat Mohsin
+286173	1	De kommende år	Allan Olsen
+286479	3	Du är på repeat	Little Marbles
+294093	3	Dydd ar ôl Dydd	big leaves
+294401	3	Fica no Ar	Darvin
+295698	2	Jag är en liten gosse	Laleh, Pugh Rogefeldt
+295777	1	Jultomten är faktiskt död	Cornelis Vreeswijk
+297893	3	Sbia Ar Y Seren	Gorky's Zygotic Mynci
+300631	2	Balladen om det stora slagsmålet på Tegelbacken (Mellan Stockholms samtliga busar en januarikväll år 1903	Olle Adolphson
+304148	2	Maria många mil och år från här	John Holm
+315363	3	Baile da biblioteca	Cabecas No Ar
+318555	7	Mamma är lik sin mamma	Siw Malmkvist
+319799	5	Sånt är livet	Anita Lindblom
+323247	3	Ett Barn är fött	Noah Jacob
+330988	3	Livet är en fest	Nationalteatern
+337173	3	La légende de Connors	Bagad Ar Meilhou Glaz, Sonerien Du
+340880	4	A fonte das palavras	Cabecas No Ar
+343201	1	Halleluja, jag är frisk igen	Cornelis Vreeswijk
+347739	6	Var är tvålen	Povel Ramel
+351679	4	Innan sommaren är slut	Niclas Wahlgren
+352198	3	Left in Peace	Dan Ar Braz
+364731	2	Asado Ar Y Paith	Bryn Fôn a'r Band
+382801	2	Gwaed ar eu dwylo	Plethyn
+387834	4	Vem tror du att du är	Ville Pusa

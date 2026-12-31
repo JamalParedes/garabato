@@ -1,35 +1,41 @@
-28238	1	Maquillaje A Granel	Julián Mercado
-52701	3	Maquiladora	Radiohead
-64215	4	A máquina (acordou)	Amor Electro
-64378	2	Amor Sin Maquillaje	Joan Sebastian
-132376	3	Maquis	Ska-P
-145605	1	Chupacabra	La Maquinaria Norteña, Randy Rogers Band
-150337	3	Saludos a los Maquis	Eterna Inocencia
-156450	2	La Maquinita	Tierra Seca
-158366	2	Respiras y yo - Maqueta	Rosana
-184385	4	Sin maquillaje	Los Palmeras
-226544	6	Maquillaje	Roberto Goyeneche
-243651	5	Maquillaje Perverso	Kyosko
-259688	3	La Maquina de Escribir	Los Planetas
-273130	2	Cold Summer	Georgia Maq
-273783	3	El otro lado - Maqueta	Hombres G
-276290	4	Multiplicados por 9 - Maqueta	Hombres G
-287739	4	Aruni	Maquiavelia
-296004	2	Cuando suena un blues - Maqueta	Rosana
-306463	4	Petite chanson du maquis	Melissmell
-307098	3	Sin agua - Maqueta	Rosana
-319322	3	Salta La Rana - Maqueta	Kiko Veneno
-319511	2	Sin Maquillaje	Interpuesto
-321199	2	Alma Errante - Maqueta	El Canijo de Jerez
-322642	2	Escalera de mar - Maqueta	Rosana
-331890	4	Maquiavelo	Loquero
-335609	2	Adolescentes - Maqueta	Lorca
-345387	3	Falso Paraíso - Maqueta	Asto Pituak
-347620	4	Máquina do Tempo	Aggeu Marques
-348651	2	Pocos Tanto, Muchos Tan Poco - Maqueta	Asto Pituak
-350396	3	Tormenta - Maqueta Piedras	Duncan Dhu
-354993	3	Le 15 juillet à cinq heures - Maquette Piano-Voix	Serge Lama
-355418	3	Maquinaria	Los Blops
-363426	3	Maquinaria	Los Violadores
-363460	5	Mata a un Jubilado - Maqueta	Seguridad Social
-371124	2	La colina del amor - Maqueta	Duncan Dhu
+30043	1	Maquillaje A Granel	Julián Mercado
+47217	10	Máquina de Ritmo	Gilberto Gil
+55924	3	Maquiladora	Radiohead
+60280	3	La máquina de impedir	Bersuit Vergarabat
+67974	4	A máquina (acordou)	Amor Electro
+68184	2	Amor Sin Maquillaje	Joan Sebastian
+76932	3	La máquina de Ser Feliz	Charly García
+94693	3	Es una máquina	Los Enanitos Verdes
+117771	4	La máquina de picar Carne	Almafuerte
+141448	2	La Maldita máquina de Matar	La Renga
+142031	3	Maquis	Ska-P
+155601	1	Chupacabra	La Maquinaria Norteña, Randy Rogers Band
+160744	3	Saludos a los Maquis	Eterna Inocencia
+167212	2	La Maquinita	Tierra Seca
+169232	2	Respiras y yo - Maqueta	Rosana
+195884	4	Sin maquillaje	Los Palmeras
+238754	6	Maquillaje	Roberto Goyeneche
+256265	5	Maquillaje Perverso	Kyosko
+272467	3	La Maquina de Escribir	Los Planetas
+285912	2	Cold Summer	Georgia Maq
+286565	3	El otro lado - Maqueta	Hombres G
+289072	4	Multiplicados por 9 - Maqueta	Hombres G
+300527	4	Aruni	Maquiavelia
+308935	2	Cuando suena un blues - Maqueta	Rosana
+319394	4	Petite chanson du maquis	Melissmell
+320029	3	Sin agua - Maqueta	Rosana
+332253	3	Salta La Rana - Maqueta	Kiko Veneno
+332442	2	Sin Maquillaje	Interpuesto
+334130	2	Alma Errante - Maqueta	El Canijo de Jerez
+335573	2	Escalera de mar - Maqueta	Rosana
+344821	4	Maquiavelo	Loquero
+348540	2	Adolescentes - Maqueta	Lorca
+358318	3	Falso Paraíso - Maqueta	Asto Pituak
+360551	4	Máquina do Tempo	Aggeu Marques
+361582	2	Pocos Tanto, Muchos Tan Poco - Maqueta	Asto Pituak
+363327	3	Tormenta - Maqueta Piedras	Duncan Dhu
+367924	3	Le 15 juillet à cinq heures - Maquette Piano-Voix	Serge Lama
+368349	3	Maquinaria	Los Blops
+376357	3	Maquinaria	Los Violadores
+376391	5	Mata a un Jubilado - Maqueta	Seguridad Social
+384055	2	La colina del amor - Maqueta	Duncan Dhu

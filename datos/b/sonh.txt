@@ -1,20 +1,38 @@
-6942	4	Um Sonhador	Leandro & Leonardo
-9743	4	Pra Sonhar	Laura Lavieri, Marcelo Jeneci
-23316	4	Os Sonhos de Deus	Nani Azevedo
-35155	4	Um Sonho Eu Tenho	Mauro Ramos, Raphael Rossato, Renato Rabello
-38269	3	Teus Sonhos	Fernandinho
-58360	3	Sonhos E Planos	CPM 22
-87819	4	Eu Tive um Sonho	Kid Abelha
-90880	2	Sempre Sonhei	Rui Orlando, Yasmine
-92118	8	Vivo Sonhando (Dreamer)	Antônio Carlos Jobim
-97648	1	Sonho de um Louco	Ventania
-98468	2	Tudo Que Eu Sempre Sonhei	Pullovers
-111523	6	Sonho Bossa Nova	Jovem Dionisio
-111524	5	Sonho Meu	Gal Costa, Maria Bethânia
-124189	4	Lembra-Me Um Sonho Lindo	Fausto
-150838	6	Sonhos Colonizados	Dead Fish
-157667	4	O sonho	Madredeus
-183144	3	O Sonho Não Acabou	Catch Side
-277872	5	Sonhadores	Grupo Logos, Paulo Cézar
-332695	2	Parece um Sonho	Grupo Logos
-372841	4	Prolongamos O Sonho	Os Pontos Negros
+7490	4	Um Sonhador	Leandro & Leonardo
+10425	4	Pra Sonhar	Laura Lavieri, Marcelo Jeneci
+24852	4	Os Sonhos de Deus	Nani Azevedo
+33749	7	Sonho Do moco	Milton Nascimento
+34161	4	Um Sonho Na Correnteza	Milton Nascimento
+37319	4	Um Sonho Eu Tenho	Mauro Ramos, Raphael Rossato, Renato Rabello
+40551	3	Teus Sonhos	Fernandinho
+47582	7	O Sonho Acabou	Gilberto Gil
+48347	8	Sonho molhado	Gilberto Gil
+48859	2	Um Sonho	Gilberto Gil
+51657	4	Meu Sonho	Os Paralamas Do Sucesso
+61875	3	Sonhos E Planos	CPM 22
+68685	8	Canção Do Sonho Bom	Roberto Carlos
+70507	6	Ingenuo E Sonhador	Roberto Carlos
+72796	8	Sonho Lindo	Roberto Carlos
+73514	4	Tudo que Sonhei	Roberto Carlos
+74181	10	A Moça Do Sonho	Chico Buarque
+77692	8	Não Sonho Mais	Chico Buarque
+78032	10	Outros Sonhos	Chico Buarque
+78909	8	Sonho de um Carnaval	Chico Buarque
+78910	10	Sonhos Sonhos São	Chico Buarque
+94726	4	Eu Tive um Sonho	Kid Abelha
+98044	2	Sempre Sonhei	Rui Orlando, Yasmine
+99391	8	Vivo Sonhando (Dreamer)	Antônio Carlos Jobim
+105031	1	Sonho de um Louco	Ventania
+105863	2	Tudo Que Eu Sempre Sonhei	Pullovers
+112551	8	Sonhos	Caetano Veloso
+113598	10	Um Sonho	Caetano Veloso
+119970	6	Sonho Bossa Nova	Jovem Dionisio
+119971	5	Sonho Meu	Gal Costa, Maria Bethânia
+119972	1	Sonhos	Genesis
+133297	4	Lembra-Me Um Sonho Lindo	Fausto
+161265	6	Sonhos Colonizados	Dead Fish
+168493	4	O sonho	Madredeus
+194598	3	O Sonho Não Acabou	Catch Side
+290654	5	Sonhadores	Grupo Logos, Paulo Cézar
+345626	2	Parece um Sonho	Grupo Logos
+385772	4	Prolongamos O Sonho	Os Pontos Negros

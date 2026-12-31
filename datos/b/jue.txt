@@ -1,85 +1,102 @@
-3280	4	Jueves	La Oreja de Van Gogh
-5928	5	Oh Boy	Cam'ron, Juelz Santana
-8886	3	Tu Jueguito	Aventura
-10518	3	Fue Un Juego	Los Temerarios
-24592	3	Conteo	Don Omar, Juelz Santana
-29204	2	Un Juego De Amor	Grupo Bryndis
-36942	6	Juego Peligroso	Duelo
-40735	3	Me La Juego Toda	Kaleth Morales
-41968	3	Tu Juego	Miranda!
-42316	3	Zullen wij een sneeuwpop maken	Chelsea Hegener, Manou Jue Cardoso, Noortje Herlaar
-43665	3	Heal My Heart	Ecclesia, Sarah Juers
-44799	3	Parte de Este Juego	Gian Marco
-56757	2	Juerga	Kaotiko
-58388	2	Splendor of Life	Antoine Bradford, Sarah Juers
-64942	2	Close to Me - Acoustic	Isla Vista Worship, John Jin Han, Sarah Juers
-70624	1	Eden	Juelz, fussy
-71763	4	Juego Que Me Regalo un 6 de Enero	Silvio Rodríguez
-71764	3	Juegos Incompletos	Virus
-72349	2	Me la Juego Toda	Juancho De La Espriella, Silvestre Dangond
-77358	3	Juego De Ajedrez	Ricky Martin
-80737	4	Anchor	Sarah Juers
-83087	4	Juegos de Seducción	Soda Stereo
-89028	3	Juegos de Amor	Neon
-89203	2	La Vida Es Un Juego	Justin Morales
-90150	4	Oil	Logan Histed, Sarah Juers
-105026	4	The Sun	Antoine Bradford, Sarah Juers
-107201	1	Cuando Juegue el Albur	José Alfredo Jimenez
-116343	2	Juegos De Amor	Belanova
-117451	4	No Juegue Con el Diablo	Bareto
-122259	2	El Juego De La Vida	Twister
-123850	5	Juegos Prohibidos	Nicky Jam
-140334	2	Los Juegos Del Amor	Pablo Ruiz
-140615	4	Me juego entero por vos	Mezgaya
-142599	1	Sr. Juez	Gatillazo
-145855	7	Cuando Juega Uruguay	Falta y Resto, Jaime Roos
-147474	2	I Am a Living Sacrifice	Sarah Juers
-148066	5	Jueves en el Colectivo	Los Outsaiders
-149364	2	No Juegues Con Mi Amor	Los Chichos
-156277	3	Juegas Conmigo	La Kostumbre
-170688	3	Dime Cómo Pude	El Juego
-182792	1	My Problem (Jealousy)	Juelz Santana
-185763	3	Un Nuevo Juego	Libido
-188720	2	El Juego De Sandy	Gianluca Grignani
-191906	5	No Juegues Con Mi Alma	La Barra
-195838	5	All Was a Fairy Tale	Logan Histed, Sarah Juers
-197117	2	Crowded	Sarah Juers
-202328	3	Somos Amigos (Solo Te Quiero para Que Juegues Conmigo)	Mi Sobrino Memo
-208828	3	Llueve el Jueves	Expulsados
-209190	4	Me Juego Entero por Tu Amor	Sandro
-225749	3	Juego de seducción	Lucybell
-227087	3	No Juegues Con Mi Soledad	Buena Fe
-229761	4	Un Juego	Los Rieleros Del Norte
-232569	2	Earth	Sarah Juers
-234371	5	Juego Cruel	Avalanch
-234372	3	Juego sucio	Nacha Pop
-234373	2	Juegos Nocturnos	Marcelo Macri, Riff
-242887	4	Juegas	El Coyote Y Su Banda Tierra Santa
-243707	3	Maybe Tables Turn	Sarah Juers
-259470	2	Juego mufado	Pier
-259471	5	Juegos y Miedos	Gaby Moreno
-265775	4	El Juego Del Amor	Miguel Bosé
-267561	3	Juego de Ajedrez	Banda Generasion
-269564	2	Rest	Sarah Juers
-282989	3	Juerga general	M-Clan
-288979	2	El Mismo Juego	Los Enanitos Verdes
-289022	2	Encadenado A Tus Juegos	Doctor Deseo
-296457	2	El Juego del Amor	Daniela Aleuy
-297934	2	Just to Be	Sarah Juers
-305016	3	Juegos ocultos	Barricada
-308125	4	Tu Juego	Smitten
-314798	3	Where Is the Peace	Sarah Juers
-317690	3	Juegan Con Vidas	Asto Pituak
-321712	4	Broken Record	Sarah Juers
-322187	5	De Niña Aquellos Juegos Te Importaban Poco	Pablo Milanés
-324745	2	Me Duele El Amor	El Juego
-331188	1	Juego de Locos	Mancha De Rolando
-331189	3	Juegos Malabares	Doctor Deseo
-333857	1	Sucio Juego	Motor Loco
-340143	2	No Juegues Con Tu Suerte	Motor Loco
-342530	2	Un Nuevo Juego	Pez
-346775	2	It's True (We're Alright)	Sarah Juers
-349073	1	Sapen Los Gatos	El Juego
-358228	4	Tu Juego	Dosis Punk
-362704	2	Juego Cruel	Coverheads
-371770	3	Me Juego por la Libertad	Luis Enrique Ascoy
+3517	4	Jueves	La Oreja de Van Gogh
+6374	5	Oh Boy	Cam'ron, Juelz Santana
+9456	3	Tu Jueguito	Aventura
+11258	3	Fue Un Juego	Los Temerarios
+15898	3	Juego de Amigos	Luis Miguel
+26232	3	Conteo	Don Omar, Juelz Santana
+29843	2	La Bebida el Juego y las Mujeres	Los Auténticos Decadentes
+31043	2	Un Juego De Amor	Grupo Bryndis
+39178	6	Juego Peligroso	Duelo
+41285	3	Amor se Llama el Juego	Joaquín Sabina
+41286	4	Amor se Llama Juego	Joaquín Sabina
+42010	4	El Amor se Llama Juego	Joaquín Sabina
+42799	4	Juegos de azar	Joaquín Sabina
+43192	3	Me La Juego Toda	Kaleth Morales
+43542	3	Otro Jueves Cobarde	Joaquín Sabina
+44509	3	Tu Juego	Miranda!
+44875	3	Zullen wij een sneeuwpop maken	Chelsea Hegener, Manou Jue Cardoso, Noortje Herlaar
+46424	3	Heal My Heart	Ecclesia, Sarah Juers
+47718	3	Parte de Este Juego	Gian Marco
+60143	2	Juerga	Kaotiko
+61905	2	Splendor of Life	Antoine Bradford, Sarah Juers
+68837	2	Close to Me - Acoustic	Isla Vista Worship, John Jin Han, Sarah Juers
+70630	5	Juego de Damas	Roberto Carlos
+73642	3	Verbos en Juego	Silvio Rodríguez
+75309	4	Déjame participar en tu Juego	Camilo Sesto
+75537	1	Eden	Juelz, fussy
+76778	4	Juego Que Me Regalo un 6 de Enero	Silvio Rodríguez
+76779	3	Juegos Incompletos	Virus
+77424	2	Me la Juego Toda	Juancho De La Espriella, Silvestre Dangond
+83274	3	Juego De Ajedrez	Ricky Martin
+87287	4	Anchor	Sarah Juers
+89703	4	Juegos de Seducción	Soda Stereo
+95984	3	Juegos de Amor	Neon
+96192	2	La Vida Es Un Juego	Justin Morales
+97233	4	Oil	Logan Histed, Sarah Juers
+110130	3	La Nina Juega en el Gran jardin	Sui Generis
+112219	4	Señor Juez	Ricardo Arjona
+113250	4	The Sun	Antoine Bradford, Sarah Juers
+115566	1	Cuando Juegue el Albur	José Alfredo Jimenez
+124954	2	Juegos De Amor	Belanova
+126122	4	No Juegue Con el Diablo	Bareto
+131230	2	El Juego De La Vida	Twister
+132941	5	Juegos Prohibidos	Nicky Jam
+142091	4	Me Juego por tu Amor	Sandro
+150198	2	Los Juegos Del Amor	Pablo Ruiz
+150479	4	Me juego entero por vos	Mezgaya
+152486	1	Sr. Juez	Gatillazo
+155865	7	Cuando Juega Uruguay	Falta y Resto, Jaime Roos
+157598	2	I Am a Living Sacrifice	Sarah Juers
+158320	5	Jueves en el Colectivo	Los Outsaiders
+159714	2	No Juegues Con Mi Amor	Los Chichos
+167020	3	Juegas Conmigo	La Kostumbre
+168349	4	No Juegues Más	Los Nocheros
+181812	3	Dime Cómo Pude	El Juego
+194234	1	My Problem (Jealousy)	Juelz Santana
+194773	2	Otro Jueves Cobarde	Los Caballeros De La Quema
+197304	3	Un Nuevo Juego	Libido
+200384	2	El Juego De Sandy	Gianluca Grignani
+203669	5	No Juegues Con Mi Alma	La Barra
+207680	5	All Was a Fairy Tale	Logan Histed, Sarah Juers
+208973	2	Crowded	Sarah Juers
+214227	3	Somos Amigos (Solo Te Quiero para Que Juegues Conmigo)	Mi Sobrino Memo
+220843	3	Llueve el Jueves	Expulsados
+221215	4	Me Juego Entero por Tu Amor	Sandro
+225222	3	Ya no Juegues Conmigo	Los Tekis
+235725	5	De Nina Aquellos Juegos	Pablo Milanés
+237953	3	Juego de seducción	Lucybell
+239298	3	No Juegues Con Mi Soledad	Buena Fe
+241989	4	Un Juego	Los Rieleros Del Norte
+244907	2	Earth	Sarah Juers
+246766	5	Juego Cruel	Avalanch
+246767	3	Juego sucio	Nacha Pop
+246768	2	Juegos Nocturnos	Marcelo Macri, Riff
+255496	4	Juegas	El Coyote Y Su Banda Tierra Santa
+256322	3	Maybe Tables Turn	Sarah Juers
+272248	2	Juego mufado	Pier
+272249	5	Juegos y Miedos	Gaby Moreno
+278557	4	El Juego Del Amor	Miguel Bosé
+280343	3	Juego de Ajedrez	Banda Generasion
+282346	2	Rest	Sarah Juers
+295771	3	Juerga general	M-Clan
+301800	2	El Mismo Juego	Los Enanitos Verdes
+301854	2	Encadenado A Tus Juegos	Doctor Deseo
+309388	2	El Juego del Amor	Daniela Aleuy
+310865	2	Just to Be	Sarah Juers
+317947	3	Juegos ocultos	Barricada
+321056	4	Tu Juego	Smitten
+327729	3	Where Is the Peace	Sarah Juers
+330621	3	Juegan Con Vidas	Asto Pituak
+334643	4	Broken Record	Sarah Juers
+335118	5	De Niña Aquellos Juegos Te Importaban Poco	Pablo Milanés
+337676	2	Me Duele El Amor	El Juego
+344119	1	Juego de Locos	Mancha De Rolando
+344120	3	Juegos Malabares	Doctor Deseo
+346788	1	Sucio Juego	Motor Loco
+353074	2	No Juegues Con Tu Suerte	Motor Loco
+355461	2	Un Nuevo Juego	Pez
+359706	2	It's True (We're Alright)	Sarah Juers
+362004	1	Sapen Los Gatos	El Juego
+371159	4	Tu Juego	Dosis Punk
+375635	2	Juego Cruel	Coverheads
+384701	3	Me Juego por la Libertad	Luis Enrique Ascoy

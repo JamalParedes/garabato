@@ -1,92 +1,103 @@
 1512	5	Ni Parientes Somos	Los Tigres Del Norte
-6838	4	Somos Instantes	Caloncho
-7764	3	Somos Novios	Luis Miguel
-7875	3	Tú Y Yo Somos Uno Mismo	Timbiriche
-9867	3	Somos Los Que Somos	Banda MS de Sergio Lizárraga, Los 2 de la S
-17734	2	You Can Buy Everything	SoMo
-21404	2	Somos el pueblo de Dios	Marcos Witt
-23655	2	Somos Aire	Motel
-31655	4	Somos R	Zona Ganjah
-36713	4	HOY SOMOS NUEVOS SERES (MASTER 2)	Ed Maverick
-37473	2	No Somos Nada	La Polla Records
-50146	4	We Can Make Love	SoMo
-53105	3	Our Past Lives	Far Caspian, SOMOH
-58351	3	Somos Lo Que Fue	Jesse & Joy
-59695	2	Back To The Start	SoMo
-66529	1	Kings & Queens (Throw It Up)	SoMo
-73632	3	Somos Pocos	Laguna Pai
-78234	4	No Somos Nadie	Callejeros
-79268	3	Somos	La Bomba de Tiempo, Los Auténticos Decadentes
-84837	3	Show Off	SoMo
-90416	4	Play	Maty Noyes, SoMo
-90564	2	¿Quienes Somos? ¿De Donde Venimos? ¿A Donde Vamos?	Siniestro Total
-97631	4	Somos Nosotros	Raly Barrionuevo
-102104	2	Just A Man	SoMo
-105306	5	Tuyos Somos	Lorell Quiles
-111516	4	Somos Amigos	Timbiriche
-118796	2	Somos Dos	Gian Marco
-118797	6	Somos tres	Ulises Bueno
-122468	2	Familiar Theme	Somos
-126405	3	Somos Nada	Christina Aguilera
-132400	3	Más de Ti	Pentecostales Somos Uno
-134280	2	Solo Somos Sueños	Jaguares
-141144	3	Nosotros Somos la Venganza	Non Servium
-141868	5	Red Lighter	SoMo
-142524	3	Somos Luz	Lamari, Macaco
-150828	2	Somos	Melendi
-150829	6	Somos	Ismael Serrano
-150830	3	Somos Ajenos	Arnulfo López, Pesado
-158812	2	Si Somos Americanos	Rolando Alarcon
-159037	3	Somos La Semilla	Ricky Martin
-159038	2	Somos Uno en el Espíritu	Generacion De Jesus
-162101	2	Como Somos	Piero
-165041	3	Lower Than the Ground	Leon Somov & Jazzu
-166564	2	Rudens Naktis Sustojo	Leon Somov & Jazzu
-167065	2	Somos	Chavela Vargas
-167066	2	Somos Viento	Amparanoia, Depedro
-175694	4	Somos hoy	Laura Pausini
-175695	2	Somos La Luz	Kari Jobe
-175696	5	Somosierra (Michałowski)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-184565	1	Somos Costeros	Los Gofiones, Los Sabandeños
-184566	5	Somos los Petersellers	Los Petersellers
-191778	1	Nauji metai	Antis, Jazzu, Leon Somov
-193434	3	Somos de colores	Tontxu
-193435	2	Somos los Dos	Chema Ramos Jr., Fabian Corrales
-195992	2	Answers	SoMo
-196060	2	Arrieros Somos	Cuco Sánchez
-199506	6	Juntos somos mais fortes	Amor Electro
-202328	3	Somos Amigos (Solo Te Quiero para Que Juegues Conmigo)	Mi Sobrino Memo
-202329	2	Somos nada	Puerto Seguro
-205273	5	Blind	SoMo
-210295	2	Popurock (Panic Show, Somos los Mismos de Siempre, Buseca y Vino Tinto, Noche Vudú, El Revelde)	La Renga
-211278	3	Somos Dos Tu y Yo	Siempre Me Dejas
-219968	2	Somos Fuego	Bely Basarte
-222290	4	All the Time	SoMo
-228599	3	Somos	Salta La Banca
-228600	2	Somos Dos Para Amar	Leo Mattioli
-228601	5	Somos Grandes O No (Ci Parliamo Da Grandi)	Eros Ramazzotti
-228602	3	Somos Libres	Iglesia Rey De Reyes & Claudio Freidzon
-235211	4	Maybe	SoMo
-237170	2	Somos Puercos	Luis Pescetti
-237171	3	Somos Soldados	Mayra Leal
-245583	2	Somos Tu Pueblo	Miel San Marcos
-277856	2	Somos Prohibidos	Grupo Bandy2
-285483	2	Somos Convocados	Takillakkta
-285484	1	Somos Tan Diferentes	Kabah
-293012	3	Somos Pobres	Eskorzo
-300268	1	Somos	Magos Herrera
-307234	2	Somos El Barco	Peter, Paul and Mary
-314331	1	Todos Somos Piratas	El Tri
-326238	4	Somos el uno para el otro	Astrud
-329726	4	Eu E Tu Somos Iguais	Os Bandemónio, Pedro Abrunhosa
-332371	4	¿No Ves Que Ya No Somos Chiquitos?	Luis Alberto Spinetta
-333685	2	Somos distinta gente	Los Del Maranaho
-333686	1	Somos Un Mundo	OV7
-340172	3	No Somos Nada	Arbolito
-341490	5	Somos Um Corpo	Asaph Borba
-348684	2	Portugal (somos Nós)	UHF
-351149	4	Ya No Somos Nosotros	Jose Ortega, Patricio Manns
-365274	2	Somos diferentes	Julio Jaramillo
-365275	4	Somos los payasos	Sin Ley
-373652	2	Somos	Georgina
-373653	2	Somos Parte de lo Mismo	Sandra Mihanovich
+6502	2	Somos Más Americanos	Maná
+7379	4	Somos Instantes	Caloncho
+8317	3	Somos Novios	Luis Miguel
+8428	3	Tú Y Yo Somos Uno Mismo	Timbiriche
+10567	3	Somos Los Que Somos	Banda MS de Sergio Lizárraga, Los 2 de la S
+18838	2	You Can Buy Everything	SoMo
+22763	2	Somos el pueblo de Dios	Marcos Witt
+25221	2	Somos Aire	Motel
+33747	4	Somos R	Zona Ganjah
+38941	4	HOY SOMOS NUEVOS SERES (MASTER 2)	Ed Maverick
+39725	2	No Somos Nada	La Polla Records
+53336	4	We Can Make Love	SoMo
+56196	3	No Somos Nada	Vilma Palma e Vampiros
+56337	3	Our Past Lives	Far Caspian, SOMOH
+61865	3	Somos Lo Que Fue	Jesse & Joy
+63275	2	Back To The Start	SoMo
+70716	1	Kings & Queens (Throw It Up)	SoMo
+78901	3	Somos Pocos	Laguna Pai
+82850	1	Hoy que somos locos	Sofía Ellar
+84425	4	No Somos Nadie	Callejeros
+84426	4	No somos nadie	Lagarto Amarillo
+85496	2	Si Somos Americanos	Popular
+85679	3	Somos	La Bomba de Tiempo, Los Auténticos Decadentes
+85680	1	Somos Feos	Andrés Calamaro
+86291	2	Todos Somos de Leon	Popular
+91492	3	Show Off	SoMo
+97526	4	Play	Maty Noyes, SoMo
+97703	2	¿Quienes Somos? ¿De Donde Venimos? ¿A Donde Vamos?	Siniestro Total
+99078	5	Todos somos capitanes	Revólver
+105014	4	Somos Nosotros	Raly Barrionuevo
+109933	2	Just A Man	SoMo
+113561	5	Tuyos Somos	Lorell Quiles
+119963	4	Somos Amigos	Timbiriche
+127516	2	Somos Dos	Gian Marco
+127517	6	Somos tres	Ulises Bueno
+131453	2	Familiar Theme	Somos
+135705	3	Somos Nada	Christina Aguilera
+142056	3	Más de Ti	Pentecostales Somos Uno
+144034	2	Solo Somos Sueños	Jaguares
+144083	1	Somos los Mismos de Siempre	La Renga
+151012	3	Nosotros Somos la Venganza	Non Servium
+151749	5	Red Lighter	SoMo
+152410	3	Somos Luz	Lamari, Macaco
+152411	2	Somos Uno	Abel Pintos
+161254	2	Somos	Melendi
+161255	6	Somos	Ismael Serrano
+161256	3	Somos Ajenos	Arnulfo López, Pesado
+169690	2	Si Somos Americanos	Rolando Alarcon
+169922	3	Somos La Semilla	Ricky Martin
+169923	2	Somos Uno en el Espíritu	Generacion De Jesus
+173060	2	Como Somos	Piero
+176063	3	Lower Than the Ground	Leon Somov & Jazzu
+177603	2	Rudens Naktis Sustojo	Leon Somov & Jazzu
+178111	2	Somos	Chavela Vargas
+178112	2	Somos Viento	Amparanoia, Depedro
+186922	4	Somos hoy	Laura Pausini
+186923	2	Somos La Luz	Kari Jobe
+186924	5	Somosierra (Michałowski)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+196071	1	Somos Costeros	Los Gofiones, Los Sabandeños
+196072	5	Somos los Petersellers	Los Petersellers
+203539	1	Nauji metai	Antis, Jazzu, Leon Somov
+205233	3	Somos de colores	Tontxu
+205234	2	Somos los Dos	Chema Ramos Jr., Fabian Corrales
+207837	2	Answers	SoMo
+207905	2	Arrieros Somos	Cuco Sánchez
+211381	6	Juntos somos mais fortes	Amor Electro
+214227	3	Somos Amigos (Solo Te Quiero para Que Juegues Conmigo)	Mi Sobrino Memo
+214228	2	Somos nada	Puerto Seguro
+217197	5	Blind	SoMo
+222344	2	Popurock (Panic Show, Somos los Mismos de Siempre, Buseca y Vino Tinto, Noche Vudú, El Revelde)	La Renga
+223360	3	Somos Dos Tu y Yo	Siempre Me Dejas
+232120	2	Somos Fuego	Bely Basarte
+234455	4	All the Time	SoMo
+240820	3	Somos	Salta La Banca
+240821	2	Somos Dos Para Amar	Leo Mattioli
+240822	5	Somos Grandes O No (Ci Parliamo Da Grandi)	Eros Ramazzotti
+240823	3	Somos Libres	Iglesia Rey De Reyes & Claudio Freidzon
+243936	2	Cada Dia Somos Más	León Gieco
+247659	4	Maybe	SoMo
+249717	2	Somos Puercos	Luis Pescetti
+249718	3	Somos Soldados	Mayra Leal
+258204	2	Somos Tu Pueblo	Miel San Marcos
+290638	2	Somos Prohibidos	Grupo Bandy2
+298265	2	Somos Convocados	Takillakkta
+298266	1	Somos Tan Diferentes	Kabah
+305925	3	Somos Pobres	Eskorzo
+313199	1	Somos	Magos Herrera
+320165	2	Somos El Barco	Peter, Paul and Mary
+327262	1	Todos Somos Piratas	El Tri
+339169	4	Somos el uno para el otro	Astrud
+342657	4	Eu E Tu Somos Iguais	Os Bandemónio, Pedro Abrunhosa
+345302	4	¿No Ves Que Ya No Somos Chiquitos?	Luis Alberto Spinetta
+346616	2	Somos distinta gente	Los Del Maranaho
+346617	1	Somos Un Mundo	OV7
+353103	3	No Somos Nada	Arbolito
+354421	5	Somos Um Corpo	Asaph Borba
+361615	2	Portugal (somos Nós)	UHF
+364080	4	Ya No Somos Nosotros	Jose Ortega, Patricio Manns
+378205	2	Somos diferentes	Julio Jaramillo
+378206	4	Somos los payasos	Sin Ley
+386583	2	Somos	Georgina
+386584	2	Somos Parte de lo Mismo	Sandra Mihanovich

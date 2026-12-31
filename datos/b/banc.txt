@@ -1,38 +1,41 @@
-33803	3	La Vieja Banca	Los Invasores De Nuevo León
-42557	6	Assalto ao Banco	kamaitachi
-59731	3	Bancals	Oques Grasses
-80014	6	Unos Versos	Salta La Banca
-94773	3	Hay Que Saber	Salta La Banca
-104719	7	Tan Blanca, Tan Azul	Salta La Banca
-112361	3	Tren al Edén	Salta La Banca
-133185	4	Otro Domingo	Salta La Banca
-136618	5	Aventura Diurna	Salta La Banca
-140637	7	Mejillas de Amapola	Salta La Banca
-153243	5	Banc de parc	Ariane Roy
-183599	4	Ponele: En el Gran Rex	Salta La Banca
-190389	5	Invierno Tibio	Salta La Banca
-195363	7	Yo Te Culpo	Salta La Banca
-197425	4	Dolores	Salta La Banca
-201997	2	Sentado en el banco	Auryn
-203516	5	Tus Iniciales	Salta La Banca
-206960	8	Fuimos	Salta La Banca
-209364	5	Moby Dick	Banco Del Mutuo Soccorso
-218543	3	Nosotros	Salta La Banca
-221333	4	Vosotros	Salta La Banca
-223566	6	Debo Partirme en Dos	Salta La Banca
-224001	4	Ellos	Salta La Banca
-225938	3	La Espada del Recelo	Salta La Banca
-228599	3	Somos	Salta La Banca
-232302	5	Desnudando un Ángel	Salta La Banca
-243219	5	Les amoureux des bancs publics	Georges Brassens
-249400	6	Duelen	Salta La Banca
-252098	6	Mercedes	Salta La Banca
-270130	5	Solsticio	Salta La Banca
-274525	2	Hay que bancar	Sponsors
-283736	5	Mea Culpa	Salta La Banca
-291747	5	Non mi rompete	Banco Del Mutuo Soccorso
-298408	5	Lontano da	Banco Del Mutuo Soccorso
-333629	6	Soldado	Salta La Banca
-348799	5	R.I.P. - Requiescant in Pace	Banco Del Mutuo Soccorso
-355042	5	Les Bancs	Franck Monnet
-374571	5	Tirami una rete	Banco Del Mutuo Soccorso
+35965	3	La Vieja Banca	Los Invasores De Nuevo León
+45154	6	Assalto ao Banco	kamaitachi
+63312	3	Bancals	Oques Grasses
+74571	10	Bancarrota Blues	Chico Buarque
+74572	5	Bancate Ese Defecto	Charly García
+84432	1	No te bancaste	Andrés Calamaro
+86503	6	Unos Versos	Salta La Banca
+102120	3	Hay Que Saber	Salta La Banca
+112909	7	Tan Blanca, Tan Azul	Salta La Banca
+120820	3	Tren al Edén	Salta La Banca
+142885	4	Otro Domingo	Salta La Banca
+146458	5	Aventura Diurna	Salta La Banca
+150501	7	Mejillas de Amapola	Salta La Banca
+163861	5	Banc de parc	Ariane Roy
+195068	4	Ponele: En el Gran Rex	Salta La Banca
+202095	5	Invierno Tibio	Salta La Banca
+207186	7	Yo Te Culpo	Salta La Banca
+209286	4	Dolores	Salta La Banca
+213895	2	Sentado en el banco	Auryn
+215415	5	Tus Iniciales	Salta La Banca
+218941	8	Fuimos	Salta La Banca
+221395	5	Moby Dick	Banco Del Mutuo Soccorso
+230690	3	Nosotros	Salta La Banca
+233492	4	Vosotros	Salta La Banca
+235752	6	Debo Partirme en Dos	Salta La Banca
+236198	4	Ellos	Salta La Banca
+238143	3	La Espada del Recelo	Salta La Banca
+240820	3	Somos	Salta La Banca
+244631	5	Desnudando un Ángel	Salta La Banca
+255831	5	Les amoureux des bancs publics	Georges Brassens
+262053	6	Duelen	Salta La Banca
+264827	6	Mercedes	Salta La Banca
+282912	5	Solsticio	Salta La Banca
+287307	2	Hay que bancar	Sponsors
+296518	5	Mea Culpa	Salta La Banca
+304633	5	Non mi rompete	Banco Del Mutuo Soccorso
+311339	5	Lontano da	Banco Del Mutuo Soccorso
+346560	6	Soldado	Salta La Banca
+361730	5	R.I.P. - Requiescant in Pace	Banco Del Mutuo Soccorso
+367973	5	Les Bancs	Franck Monnet
+387502	5	Tirami una rete	Banco Del Mutuo Soccorso

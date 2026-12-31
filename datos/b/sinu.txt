@@ -1,42 +1,43 @@
-37341	4	Minä sinua vaan	Jenni Vartiainen
-68122	3	Sinun vuorosi loistaa	Juha Tapio
-90007	2	Niin Minä Sinulle Kuulun	Tauski
-96773	2	Päiväni ilman sinua	Juha Tapio
-104730	3	Tantsin sinuga taevas	Smilers
-126249	3	Sinut Tahtoisin Luokseni	Remix
-140724	2	Minä sinua rakastan	Juha Tapio
-150644	3	Sinungaling Ka	This Band
-150645	3	Sinussa on jotain	Annika Eklund
-166906	4	Sinut Tahdon Kokonaan	Taikakuu
-175512	2	Sinulle, Sofia	J. Karjalainen
-184072	7	Salzwasser	Sinu
-184407	6	Sinun	Marilii
-192044	3	Nyt on sinun aikasi	Joose Keskitalo
-211107	5	Sinun omasi	Tamara Lund
-219788	6	Sinun silmiesi tähden	Olavi Virta
-228129	3	Säröjä sinussa	Teleks
-228418	4	Sinungaling	Backdraft
-228916	5	Tahdon sinut	Meiju Suvas
-237005	7	Sinulle ainoa	Hurma
-253562	5	Se jokin sinulla on	Badding Rockers
-265742	4	Ei paha pysty sinuun koskemaan	Ilpo Kaikkonen
-275085	6	Ilman sinua olen lyijyä	Scandinavian Music Group
-285848	3	Tehty sinulle	Antti Autio
-291875	3	Olen tahtonut sinut	Juha Tapio
-292882	3	Sinule	Uudo Sepp
-292883	3	Sinun kaupunki	Janne Hurme
-320515	3	Voi kuinka me sinua kaivataan	Eppu Normaali
-326103	3	Sinut tulen aina muistamaan	Kari Tapio
-327155	3	Tulkoon Tie Sinua Vastaan	Mustarastas
-337311	3	En Saa Mielestä Sinua	Eppu Normaali
-341116	3	Se jokin sinulla on - You've Got What I Like	Ronny & The Loafers
-341336	4	Sinun Omasi	Marjo Leinonen ja Viranomaiset
-341337	5	Sinus Infection	The Aquadolls
-349361	3	Sinun omasi	Tapani Kansa
-357060	2	Sinusubukan	Mojofly
-357514	3	Tahdon sinua kuin maailmanrauhaa	Jukka Takalo
-364499	6	Puolet Sinusta	Stella
-365550	2	Tahtoisin toivoa sinulle	Matti ja Teppo
-373213	3	Sanon sinulle	DISCO
-373496	5	Sinun kanssasi	Karhukolari
-373497	3	Sinun Talosi	Mikko Kuustonen
+39586	4	Minä sinua vaan	Jenni Vartiainen
+72675	5	Sinuhe	Silvio Rodríguez
+72676	3	Sinun vuorosi loistaa	Juha Tapio
+97068	2	Niin Minä Sinulle Kuulun	Tauski
+104143	2	Päiväni ilman sinua	Juha Tapio
+112922	3	Tantsin sinuga taevas	Smilers
+135534	3	Sinut Tahtoisin Luokseni	Remix
+150591	2	Minä sinua rakastan	Juha Tapio
+161062	3	Sinungaling Ka	This Band
+161063	3	Sinussa on jotain	Annika Eklund
+177952	4	Sinut Tahdon Kokonaan	Taikakuu
+186739	2	Sinulle, Sofia	J. Karjalainen
+195562	7	Salzwasser	Sinu
+195907	6	Sinun	Marilii
+203807	3	Nyt on sinun aikasi	Joose Keskitalo
+223186	5	Sinun omasi	Tamara Lund
+231939	6	Sinun silmiesi tähden	Olavi Virta
+240346	3	Säröjä sinussa	Teleks
+240639	4	Sinungaling	Backdraft
+241140	5	Tahdon sinut	Meiju Suvas
+249549	7	Sinulle ainoa	Hurma
+266313	5	Se jokin sinulla on	Badding Rockers
+278524	4	Ei paha pysty sinuun koskemaan	Ilpo Kaikkonen
+287867	6	Ilman sinua olen lyijyä	Scandinavian Music Group
+298630	3	Tehty sinulle	Antti Autio
+304763	3	Olen tahtonut sinut	Juha Tapio
+305795	3	Sinule	Uudo Sepp
+305796	3	Sinun kaupunki	Janne Hurme
+333446	3	Voi kuinka me sinua kaivataan	Eppu Normaali
+339034	3	Sinut tulen aina muistamaan	Kari Tapio
+340086	3	Tulkoon Tie Sinua Vastaan	Mustarastas
+350242	3	En Saa Mielestä Sinua	Eppu Normaali
+354047	3	Se jokin sinulla on - You've Got What I Like	Ronny & The Loafers
+354267	4	Sinun Omasi	Marjo Leinonen ja Viranomaiset
+354268	5	Sinus Infection	The Aquadolls
+362292	3	Sinun omasi	Tapani Kansa
+369991	2	Sinusubukan	Mojofly
+370445	3	Tahdon sinua kuin maailmanrauhaa	Jukka Takalo
+377430	6	Puolet Sinusta	Stella
+378481	2	Tahtoisin toivoa sinulle	Matti ja Teppo
+386144	3	Sanon sinulle	DISCO
+386427	5	Sinun kanssasi	Karhukolari
+386428	3	Sinun Talosi	Mikko Kuustonen

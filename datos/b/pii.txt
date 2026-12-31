@@ -1,25 +1,25 @@
-7620	1	Oh No	Biig Piig
-10488	1	Feels Right	Biig Piig
-11148	2	Sunny	Biig Piig
-11377	4	405 - Metronomy x Biig Piig	Biig Piig, Metronomy
-22141	4	Body & Soul	Biig Piig, Emotional Oranges
-37660	3	Perdida	Biig Piig
-57817	3	Piilotan mun kyyneleet	Haloo Helsinki!
-57818	3	Piistol Star (Gravity Heals)	Chevelle
-86524	2	American Beauty	Biig Piig
-86573	4	Anna mulle piiskaa	Apulanta
-97060	4	Rakkautta ei piiloon saa	Laura Voutilainen
-152050	2	Viimeinen valo jota puhutaan	Viitasen Piia
-248011	5	Anna mulle piiskaa	Jenni Vartiainen
-269276	4	Piilo	Apulanta
-271187	2	Tuntemattomalle Ainolle	Viitasen Piia
-275086	3	Ilta Skanssissa	Raimo Piipponen, Tulipunaruusut
-284590	3	Piiloon	Jippu
-298317	2	Lintulaulu	Viitasen Piia
-305262	2	Laulumaa	Viitasen Piia
-324049	4	Jouluaamuna	Elisa Piispanen, Johanna Alhola, Lilli Palvalin
-325883	3	Saman virran reunalla	Viitasen Piia
-342516	4	Ukkoslaulu	Viitasen Piia
-345131	3	Ei tunteita voi piilottaa	Reijo Taipale
-358379	4	Vanhassa kodissa	Viitasen Piia
-372687	3	Piilopaikka	Keba
+8173	1	Oh No	Biig Piig
+11228	1	Feels Right	Biig Piig
+11909	2	Sunny	Biig Piig
+12143	4	405 - Metronomy x Biig Piig	Biig Piig, Metronomy
+23558	4	Body & Soul	Biig Piig, Emotional Oranges
+39918	3	Perdida	Biig Piig
+61297	3	Piilotan mun kyyneleet	Haloo Helsinki!
+61298	3	Piistol Star (Gravity Heals)	Chevelle
+93237	2	American Beauty	Biig Piig
+93289	4	Anna mulle piiskaa	Apulanta
+104434	4	Rakkautta ei piiloon saa	Laura Voutilainen
+162558	2	Viimeinen valo jota puhutaan	Viitasen Piia
+260638	5	Anna mulle piiskaa	Jenni Vartiainen
+282058	4	Piilo	Apulanta
+283969	2	Tuntemattomalle Ainolle	Viitasen Piia
+287868	3	Ilta Skanssissa	Raimo Piipponen, Tulipunaruusut
+297372	3	Piiloon	Jippu
+311248	2	Lintulaulu	Viitasen Piia
+318193	2	Laulumaa	Viitasen Piia
+336980	4	Jouluaamuna	Elisa Piispanen, Johanna Alhola, Lilli Palvalin
+338814	3	Saman virran reunalla	Viitasen Piia
+355447	4	Ukkoslaulu	Viitasen Piia
+358062	3	Ei tunteita voi piilottaa	Reijo Taipale
+371310	4	Vanhassa kodissa	Viitasen Piia
+385618	3	Piilopaikka	Keba

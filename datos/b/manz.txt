@@ -1,52 +1,54 @@
-22919	4	La Manzanita	Los Tigres Del Norte
-23197	5	Nada Personal	Armando Manzanero, Lisset
-23940	6	Un Ramito de Violetas	Manzanita
-25507	3	Manzarek	Canova
-28064	3	La Quiero A Morir	Manzanita
-30349	4	Gitana	Manzanita
-42016	3	Uneme	Juan Pablo Manzanero
-53762	7	Soy Gitano	Camaron De La Isla, Charo Manzano, El Pele
-60187	4	Contigo Aprendí	Armando Manzanero
-60622	4	Esta Tarde Vi Llover	Armando Manzanero
-68963	2	Verde	Manzanita
-87336	3	Cuando Estoy Contigo	Armando Manzanero
-90079	4	Nos hizo falta tiempo	Armando Manzanero
-114863	4	El Ciego	Armando Manzanero
-117966	3	Por Tu Ausencia	Manzanita
-133852	5	Salud	Armando Manzanero
-143786	5	Voy a Apagar la Luz	Armando Manzanero
-148288	4	La mujer que me ama	Armando Manzanero Duetos 2
-149358	2	No existen límites	Armando Manzanero, Lydia
-158027	4	Piel de Manzana	Joan Manuel Serrat
-158214	6	Que sea en un parque	Armando Manzanero
-162944	5	Felicidad	Armando Manzanero
-166002	2	Paloma Blanca	Manzanita
-204237	3	Yo Se Que Te Amo	Armando Manzanero Y Su Piano
-209137	3	Manzana	Los Enanitos Verdes
-211723	5	Tengo	Armando Manzanero
-216426	3	Hoy	Armando Manzanero
-218872	3	Para Que	Armando Manzanero, Lucas Arnau
-218895	4	Paso a Pasito	Armando Manzanero
-239248	4	A Ti Levanto Mis Ojos	Miguel Manzano
-241104	4	El Manzano	Manolo Galvan
-256585	3	Big Day	Phil Manzanera
-268299	2	Manzel vodou	Baster
-278488	5	The One Who Owns Your Heart	Jonah Manzano
-305266	3	Law And Order	Phil Manzanera
-305640	3	Manzilen Apni Jagah Hain - Dialogues	Amitabh Bachchan, Kishore Kumar
-322622	4	Eres Tú	Armando Manzanero
-324676	2	Màlaga Gitana	Manzanita
-326607	3	That Falling Feeling	Phil Manzanera
-332843	5	Postcard Love	Phil Manzanera
-339198	1	Las manzanas	Ruben Rada
-346212	7	Hot Spot	Phil Manzanera
-347051	4	La Almohada	Armando Manzanero
-347617	2	Manzanillo Bay	Arlo Guthrie
-358433	4	Viva Mi Tristeza	Armando Manzanero
-360352	3	Comete la Manzana	Angelo Branduardi
-363108	3	Lift High the Cross (arr. P. Manz for pipe organ)	George Kitchin, Paul Manz
-363425	1	Manzanar	Laurie Lewis, Tom Russell
-371569	3	Love Devotion	Phil Manzanera
-371943	3	Mosaico Guarachero: el Tamarindo / la Manzana	Los 50 De Joselito
-374043	3	That's All I Know	Phil Manzanera
-374909	3	Ver las Hojas Caer	Superlasciva, manza / Mariano Esain
+24419	4	La Manzanita	Los Tigres Del Norte
+24721	5	Nada Personal	Armando Manzanero, Lisset
+25530	6	Un Ramito de Violetas	Manzanita
+27188	3	Manzarek	Canova
+29866	3	La Quiero A Morir	Manzanita
+32308	4	Gitana	Manzanita
+44561	3	Uneme	Juan Pablo Manzanero
+57004	7	Soy Gitano	Camaron De La Isla, Charo Manzano, El Pele
+63784	4	Contigo Aprendí	Armando Manzanero
+64242	4	Esta Tarde Vi Llover	Armando Manzanero
+73643	2	Verde	Manzanita
+94124	3	Cuando Estoy Contigo	Armando Manzanero
+97158	4	Nos hizo falta tiempo	Armando Manzanero
+123404	4	El Ciego	Armando Manzanero
+126652	3	Por Tu Ausencia	Manzanita
+143589	5	Salud	Armando Manzanero
+153682	5	Voy a Apagar la Luz	Armando Manzanero
+158559	4	La mujer que me ama	Armando Manzanero Duetos 2
+159707	2	No existen límites	Armando Manzanero, Lydia
+167209	7	La Luz de la Manzana	Luis Alberto Spinetta
+168870	4	Piel de Manzana	Joan Manuel Serrat
+169070	6	Que sea en un parque	Armando Manzanero
+173920	5	Felicidad	Armando Manzanero
+177037	2	Paloma Blanca	Manzanita
+216136	3	Yo Se Que Te Amo	Armando Manzanero Y Su Piano
+221157	3	Manzana	Los Enanitos Verdes
+223815	5	Tengo	Armando Manzanero
+228564	3	Hoy	Armando Manzanero
+231020	3	Para Que	Armando Manzanero, Lucas Arnau
+231043	4	Paso a Pasito	Armando Manzanero
+248954	1	Ramos de manzanillas	León Gieco
+251836	4	A Ti Levanto Mis Ojos	Miguel Manzano
+253707	4	El Manzano	Manolo Galvan
+269362	3	Big Day	Phil Manzanera
+281081	2	Manzel vodou	Baster
+291270	5	The One Who Owns Your Heart	Jonah Manzano
+318197	3	Law And Order	Phil Manzanera
+318571	3	Manzilen Apni Jagah Hain - Dialogues	Amitabh Bachchan, Kishore Kumar
+335553	4	Eres Tú	Armando Manzanero
+337607	2	Màlaga Gitana	Manzanita
+339538	3	That Falling Feeling	Phil Manzanera
+345774	5	Postcard Love	Phil Manzanera
+352129	1	Las manzanas	Ruben Rada
+359143	7	Hot Spot	Phil Manzanera
+359982	4	La Almohada	Armando Manzanero
+360548	2	Manzanillo Bay	Arlo Guthrie
+371364	4	Viva Mi Tristeza	Armando Manzanero
+373283	3	Comete la Manzana	Angelo Branduardi
+376039	3	Lift High the Cross (arr. P. Manz for pipe organ)	George Kitchin, Paul Manz
+376356	1	Manzanar	Laurie Lewis, Tom Russell
+384500	3	Love Devotion	Phil Manzanera
+384874	3	Mosaico Guarachero: el Tamarindo / la Manzana	Los 50 De Joselito
+386974	3	That's All I Know	Phil Manzanera
+387840	3	Ver las Hojas Caer	Superlasciva, manza / Mariano Esain

@@ -1,101 +1,102 @@
-2700	5	Cherry Wine	grentperez
-5081	3	Lionheart (Fearless)	Joel Corry, Tom Grennan
-6303	1	By Your Side	Calvin Harris, Tom Grennan
-6332	6	Clementine	grentperez
-8613	6	(Only) About Love	grentperez
-9643	5	My Heart It Beats for You	grentperez
-10159	6	Absence of You	grentperez
-12243	6	Old With You	grentperez
-15469	3	Remind Me	Tom Grennan
-16840	3	Little Bit of Love	Tom Grennan
-18097	5	Conversations with the Moon	grentperez
-18444	4	Grenadine	Oliver Hazard
-20171	2	Don't Break the Heart	Tom Grennan
-21828	7	Wishful Thinking	grentperez
-26585	4	Why I Love You	grentperez
-28417	2	Not Over Yet	KSI, Tom Grennan
-28810	3	Slow Grenade	Ellie Goulding, Lauv
-29946	4	Confusing Girl	grentperez
-32419	1	All These Nights	Tom Grennan
-34386	6	Pin the Grenade	blink-182
-39571	3	Dreams	grentperez
-39614	5	Ego	grentperez
-47592	5	Grenade Jumper	Fall Out Boy
-51314	5	Don't Grow Up Too Fast	grentperez
-52174	2	In My Heart	grentperez
-53450	3	Royal Highness	Tom Grennan
-54457	7	Wait for You	grentperez
-58345	1	Something in the Water	Tom Grennan
-59739	3	Barbed Wire	Tom Grennan
-65832	5	Grenzenlos	YADA Worship
-71113	4	Grenade	Brielle Von Hugel, Scott Bradlee's Postmodern Jukebox
-71578	5	If Only	Tom Grennan
-73578	6	Sober	Tom Grennan
-75971	3	Die Grenzwacht	Musica Silesia
-78175	2	Never be a Right Time	Tom Grennan
-79778	3	This is the Place	Tom Grennan
-81144	2	Bridge Over Troubled Water	Artists for Grenfell
-83293	5	Le coeur grenadine	Laurent Voulzy, Polo & Pan
-83382	4	Light Grenades	Incubus
-85000	5	Something Better	Tom Grennan
-88233	6	Grenzen	Dota Kehr
-89347	4	Lets Go Home Together	Ella Henderson, Tom Grennan
-94687	5	Grenade	Boyce Avenue
-99017	3	You Are Not Alone	Tom Grennan
-99417	2	Amen	Tom Grennan
-101290	4	Grenzenlos	Sido, Westernhagen
-103947	2	Run in the Rain	Tom Grennan
-108252	3	Grenade	GOAT
-110639	5	Patience	Tom Grennan
-112794	8	When Christmas Comes Again	grentperez
-114213	4	City of Stars	Tom Grennan
-115380	3	Giving It All	Tom Grennan
-115481	6	Grendel	Sunny Day Real Estate
-116719	3	Lighting Matches	Tom Grennan
-119533	2	This Is the Age	Tom Grennan
-123256	2	Horseshoes and Hand Grenades	Mitchell Tenpenny
-128272	4	Aboard	Tom Grennan
-132094	2	Little By Little Love	Tom Grennan
-132334	4	Make 'em Like You	Tom Grennan
-135786	1	Whiskey	Horseshoes & Hand Grenades
-138822	6	Hand Grenade	The Movielife
-142774	3	Sweet Hallelujah	Tom Grennan
-148632	2	Long Live You and I	Tom Grennan
-148760	2	Lucky Ones	Tom Grennan
-152426	5	Wishing On A Star	Tom Grennan
-157007	3	Make My Mind Up	Tom Grennan
-158839	2	Silhouette	Tom Grennan
-169635	5	BallaRe	GrenBaud
-171452	1	Frei und grenzenlos	Daniela Alfinito
-171999	5	Here	The Magician, Tom Grennan
-172579	4	Imaginary Friends	Grenon
-174382	3	Old Man & Me	Horseshoes & Hand Grenades
-176016	4	Sweeter Then	Tom Grennan
-177587	2	You Matter to Me	Tom Grennan
-177628	1	Young Lovers	Love Grenades
-180516	3	Grenzenlos	Glasperlenspiel
-180576	3	Hand Grenade	Thousand Foot Krutch
-189271	2	General Hand Grenade	Trooper
-192098	5	Oh Please	Tom Grennan
-207207	1	Grendel's Mother	The Mountain Goats
-233472	3	Headlights On A Hand Grenade	Tsunami Bomb
-238872	2	Wisconsin Water	Horseshoes & Hand Grenades
-262836	2	The Sprig of Thyme: No. 1. The bold grenadier	Christopher Hooker, City of London Sinfonia, David Rix
-267640	5	Keine Grenzen	Glaubenszentrum Live, Markus Muntean
-271651	2	Wieder jung	Grenzenlos
-273982	3	Falkland Grene	Magna Carta
-282030	5	Grensesprengende	Acta lovsang
-284967	2	Rod's Tune	Horseshoes & Hand Grenades
-285714	3	Sunday Driver	Horseshoes & Hand Grenades
-304126	1	Grenzeloos Chiro	De Chiro
-304177	4	Hand Grenade	Hedley
-304786	2	Imperfection	Horseshoes & Hand Grenades
-310607	2	Get Down to It	Horseshoes & Hand Grenades
-310990	2	Home Again	Horseshoes & Hand Grenades
-316953	3	Grenzeloos	3JS
-321272	2	Analease	Horseshoes & Hand Grenades
-325260	2	Old Songs	Tom Grennan
-336625	3	Cold of October	Horseshoes & Hand Grenades
-342203	2	Then She Threw Me Like a Hand Grenade	Matthew Ryan
-350493	2	Turn Your Lights Back On	Horseshoes & Hand Grenades
-352789	4	Det lyser I stille grender	Espen Gjelstad Gundersen, Julesanger
+2794	5	Cherry Wine	grentperez
+2877	5	Grenade	Bruno Mars
+5441	3	Lionheart (Fearless)	Joel Corry, Tom Grennan
+6789	1	By Your Side	Calvin Harris, Tom Grennan
+6820	6	Clementine	grentperez
+9181	6	(Only) About Love	grentperez
+10308	5	My Heart It Beats for You	grentperez
+10881	6	Absence of You	grentperez
+13009	6	Old With You	grentperez
+16401	3	Remind Me	Tom Grennan
+17888	3	Little Bit of Love	Tom Grennan
+19220	5	Conversations with the Moon	grentperez
+19591	4	Grenadine	Oliver Hazard
+21430	2	Don't Break the Heart	Tom Grennan
+23214	7	Wishful Thinking	grentperez
+28334	4	Why I Love You	grentperez
+30230	2	Not Over Yet	KSI, Tom Grennan
+30637	3	Slow Grenade	Ellie Goulding, Lauv
+31861	4	Confusing Girl	grentperez
+34578	1	All These Nights	Tom Grennan
+36548	6	Pin the Grenade	blink-182
+41951	3	Dreams	grentperez
+41998	5	Ego	grentperez
+50694	5	Grenade Jumper	Fall Out Boy
+54521	5	Don't Grow Up Too Fast	grentperez
+55388	2	In My Heart	grentperez
+56685	3	Royal Highness	Tom Grennan
+57708	7	Wait for You	grentperez
+61858	1	Something in the Water	Tom Grennan
+63320	3	Barbed Wire	Tom Grennan
+69960	5	Grenzenlos	YADA Worship
+76093	4	Grenade	Brielle Von Hugel, Scott Bradlee's Postmodern Jukebox
+76575	5	If Only	Tom Grennan
+78840	6	Sober	Tom Grennan
+81655	3	Die Grenzwacht	Musica Silesia
+84349	2	Never be a Right Time	Tom Grennan
+86213	3	This is the Place	Tom Grennan
+87703	2	Bridge Over Troubled Water	Artists for Grenfell
+89913	5	Le coeur grenadine	Laurent Voulzy, Polo & Pan
+90003	4	Light Grenades	Incubus
+91658	5	Something Better	Tom Grennan
+95157	6	Grenzen	Dota Kehr
+96347	4	Lets Go Home Together	Ella Henderson, Tom Grennan
+102032	5	Grenade	Boyce Avenue
+106424	3	You Are Not Alone	Tom Grennan
+106876	2	Amen	Tom Grennan
+109019	4	Grenzenlos	Sido, Westernhagen
+112061	2	Run in the Rain	Tom Grennan
+116646	3	Grenade	GOAT
+119070	5	Patience	Tom Grennan
+121266	8	When Christmas Comes Again	grentperez
+122734	4	City of Stars	Tom Grennan
+123948	3	Giving It All	Tom Grennan
+124053	6	Grendel	Sunny Day Real Estate
+125347	3	Lighting Matches	Tom Grennan
+128288	2	This Is the Age	Tom Grennan
+132297	2	Horseshoes and Hand Grenades	Mitchell Tenpenny
+137699	4	Aboard	Tom Grennan
+141734	2	Little By Little Love	Tom Grennan
+141986	4	Make 'em Like You	Tom Grennan
+145600	1	Whiskey	Horseshoes & Hand Grenades
+148682	6	Hand Grenade	The Movielife
+152662	3	Sweet Hallelujah	Tom Grennan
+158935	2	Long Live You and I	Tom Grennan
+159074	2	Lucky Ones	Tom Grennan
+162963	5	Wishing On A Star	Tom Grennan
+167805	3	Make My Mind Up	Tom Grennan
+169721	2	Silhouette	Tom Grennan
+180727	5	BallaRe	GrenBaud
+182601	1	Frei und grenzenlos	Daniela Alfinito
+183152	5	Here	The Magician, Tom Grennan
+183738	4	Imaginary Friends	Grenon
+185579	3	Old Man & Me	Horseshoes & Hand Grenades
+187249	4	Sweeter Then	Tom Grennan
+188841	2	You Matter to Me	Tom Grennan
+188882	1	Young Lovers	Love Grenades
+191886	3	Grenzenlos	Glasperlenspiel
+191946	3	Hand Grenade	Thousand Foot Krutch
+200970	2	General Hand Grenade	Trooper
+203861	5	Oh Please	Tom Grennan
+219192	1	Grendel's Mother	The Mountain Goats
+245856	3	Headlights On A Hand Grenade	Tsunami Bomb
+251448	2	Wisconsin Water	Horseshoes & Hand Grenades
+275616	2	The Sprig of Thyme: No. 1. The bold grenadier	Christopher Hooker, City of London Sinfonia, David Rix
+280422	5	Keine Grenzen	Glaubenszentrum Live, Markus Muntean
+284433	2	Wieder jung	Grenzenlos
+286764	3	Falkland Grene	Magna Carta
+294812	5	Grensesprengende	Acta lovsang
+297749	2	Rod's Tune	Horseshoes & Hand Grenades
+298496	3	Sunday Driver	Horseshoes & Hand Grenades
+317057	1	Grenzeloos Chiro	De Chiro
+317108	4	Hand Grenade	Hedley
+317717	2	Imperfection	Horseshoes & Hand Grenades
+323538	2	Get Down to It	Horseshoes & Hand Grenades
+323921	2	Home Again	Horseshoes & Hand Grenades
+329884	3	Grenzeloos	3JS
+334203	2	Analease	Horseshoes & Hand Grenades
+338191	2	Old Songs	Tom Grennan
+349556	3	Cold of October	Horseshoes & Hand Grenades
+355134	2	Then She Threw Me Like a Hand Grenade	Matthew Ryan
+363424	2	Turn Your Lights Back On	Horseshoes & Hand Grenades
+365720	4	Det lyser I stille grender	Espen Gjelstad Gundersen, Julesanger

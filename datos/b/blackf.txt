@@ -1,62 +1,62 @@
-15789	2	Train, Train	Blackfoot
-16602	2	Highway Song	Blackfoot
-56966	3	Left Turn on a Red Light	Blackfoot
-57728	2	Pain	Blackfield
-103883	2	Road Fever	Blackfoot
-115274	3	From 44 to 48	Blackfield
-115895	3	I Got a Line on You	Blackfoot
-137372	4	Cloudy Now	Blackfield
-147440	3	How Was Your Ride?	Blackfield
-153508	2	Boppin' the Blues	Blackfeather
-159380	2	Teenage Idol	Blackfoot
-166127	2	Pills	Blackfield
-170726	5	DNA	Blackfield
-171210	3	Family Man	Blackfield
-171632	5	Glow	Blackfield
-175641	5	Some Day	Blackfield
-180447	6	Good Morning	Blackfoot
-193086	3	Send Me an Angel	Blackfoot
-193526	2	Standing In The Road	Blackfoot Sue
-199507	5	Jupiter	Blackfield
-201292	2	Pay My Dues	Blackfoot
-202566	4	Summer	Blackfield
-206878	2	For the Music	Blackfield
-209412	2	Morning Dew	Blackfoot
-209500	6	My Gift of Silence	Blackfield
-210617	4	Rising of the Tide	Blackfield
-210870	3	Seasons of Change, Pt. 1	Blackfeather
-211889	3	The Hole in Me	Blackfield
-215353	3	Epidemic	Blackfield
-219396	2	Run and Hide	Blackfoot
-221205	2	Under My Skin	Blackfield
-224428	3	Garden of Sin	Blackfield
-227440	3	Oxygen	Blackfield
-229797	4	Undercover Heart	Blackfield
-235350	3	Miss U	Blackfield
-235844	5	October	Blackfield
-238590	2	Waving	Blackfield
-238934	4	X-Ray	Blackfield, Vincent Cavanagh
-240373	4	Christenings	Blackfield
-243402	3	Lonely Soul	Blackfield
-247023	5	We'll Never Be Apart	Blackfield
-251525	4	Lately	Blackfield
-254477	5	The Jackal	Blackfield
-259892	3	Life Is an Ocean	Blackfield
-260164	4	Madness	Blackfoot
-262158	4	Sorrys	Blackfield
-263686	5	White Nights	Blackfield
-263981	4	Zigota	Blackfield
-266619	4	Heart's Grown Cold	Blackfoot
-268126	2	Lost Souls	Blackfield
-271973	6	1000 People	Blackfield
-284331	3	On the Plane	Blackfield
-284810	1	Railroad Man	Blackfoot
-289165	2	Faking	Blackfield
-293227	2	Summer's Gone	Blackfield
-305853	3	Mother	Blackfoot
-309003	3	After the Rain	Blackfield
-321591	1	Blackflies	Gord Downie
-323894	3	Indian World	Blackfoot
-326315	2	Stars	Blackfoot
-332393	4	Not Another Maker	Blackfoot
-354411	3	If I	Blackfish
+16740	2	Train, Train	Blackfoot
+17633	2	Highway Song	Blackfoot
+60371	3	Left Turn on a Red Light	Blackfoot
+61196	2	Pain	Blackfield
+111993	2	Road Fever	Blackfoot
+123840	3	From 44 to 48	Blackfield
+124482	3	I Got a Line on You	Blackfoot
+147220	4	Cloudy Now	Blackfield
+157559	3	How Was Your Ride?	Blackfield
+164126	2	Boppin' the Blues	Blackfeather
+170276	2	Teenage Idol	Blackfoot
+177164	2	Pills	Blackfield
+181850	5	DNA	Blackfield
+182357	3	Family Man	Blackfield
+182783	5	Glow	Blackfield
+186869	5	Some Day	Blackfield
+191814	6	Good Morning	Blackfoot
+204878	3	Send Me an Angel	Blackfoot
+205325	2	Standing In The Road	Blackfoot Sue
+211382	5	Jupiter	Blackfield
+213181	2	Pay My Dues	Blackfoot
+214465	4	Summer	Blackfield
+218858	2	For the Music	Blackfield
+221444	2	Morning Dew	Blackfoot
+221535	6	My Gift of Silence	Blackfield
+222685	4	Rising of the Tide	Blackfield
+222943	3	Seasons of Change, Pt. 1	Blackfeather
+223981	3	The Hole in Me	Blackfield
+227489	3	Epidemic	Blackfield
+231545	2	Run and Hide	Blackfoot
+233362	2	Under My Skin	Blackfield
+236629	3	Garden of Sin	Blackfield
+239652	3	Oxygen	Blackfield
+242025	4	Undercover Heart	Blackfield
+247816	3	Miss U	Blackfield
+248330	5	October	Blackfield
+251166	2	Waving	Blackfield
+251510	4	X-Ray	Blackfield, Vincent Cavanagh
+252969	4	Christenings	Blackfield
+256014	3	Lonely Soul	Blackfield
+259644	5	We'll Never Be Apart	Blackfield
+264236	4	Lately	Blackfield
+267237	5	The Jackal	Blackfield
+272671	3	Life Is an Ocean	Blackfield
+272943	4	Madness	Blackfoot
+274938	4	Sorrys	Blackfield
+276468	5	White Nights	Blackfield
+276763	4	Zigota	Blackfield
+279401	4	Heart's Grown Cold	Blackfoot
+280908	2	Lost Souls	Blackfield
+284755	6	1000 People	Blackfield
+297113	3	On the Plane	Blackfield
+297592	1	Railroad Man	Blackfoot
+302000	2	Faking	Blackfield
+306140	2	Summer's Gone	Blackfield
+318784	3	Mother	Blackfoot
+321934	3	After the Rain	Blackfield
+334522	1	Blackflies	Gord Downie
+336825	3	Indian World	Blackfoot
+339246	2	Stars	Blackfoot
+345324	4	Not Another Maker	Blackfoot
+367342	3	If I	Blackfish

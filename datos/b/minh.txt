@@ -1,46 +1,64 @@
-3345	4	Minha alma (A paz que eu não quero)	O Rappa
-8188	5	Deus da Minha Vida	Thalles Roberto
-9623	3	Minha Morada	Isadora Pompeo
-11555	3	Canta Canta, Minha Gente	Martinho Da Vila
-16947	3	Minha galera	Manu Chao
-25033	2	Hoje Eu Só Procuro A Minha Paz	Charlie Brown Jr.
-32334	2	A Minha Menina	Os Mutantes
-44458	2	Minha Menina Bonita	Fino Coletivo
-52780	5	Minha Flor	Agir
-52781	3	Minha Teimosia, Uma Arma Pra Te Conquistar	Jorge Ben Jor
-53016	4	O pão da minha prima	Raimundos
-54818	2	A Minha Casinha	Xutos & Pontapés
-56026	3	Fique Na Minha Vida	Roberta Campos, Vitor Kley
-57288	5	Minha Historia (Gesubambino)	Chico Buarque
-67963	2	Se Essa Rua Fosse Minha	Anne Liz
-70875	5	Foi Um Rio Que Passou Em Minha Vida	Paulinho Da Viola
-72434	5	Minha Triste Imperfeição	Rosa de Saron
-81260	4	Canto Para Minha Morte	Raul Seixas
-92667	3	A Minha Menina	The Bees
-99200	5	A minha guitarra	Tony Carreira
-102941	4	Minha Mulher Acha Que Eu Sou o Brad Pitt	Nill
-106907	3	Carnaval das Minhocas	Palavra Cantada
-109983	4	Minha Estrela	Restart
-112405	3	Tu en Mi Vida (Você em Minha Vida)	Roberto Carlos
-117152	2	Minha Ciranda	Airto Moreira, Fabiano do Nascimento, Kana Shimanuki
-117809	5	Para Os Braços Da Minha Mãe	Camané, Comité Caviar, Pedro Abrunhosa
-118542	2	She's My Shoo Shoo (A Minha Menina)	Os Mutantes
-127555	2	Vida minha	Daniel
-130063	4	Entrego Minha Vida	Adoradores Novo Tempo
-137695	3	Deixa-te ficar em minha casa	Filarmonica Gil
-149041	1	Minha	Cartola
-165319	1	Minha Herança: Uma Flor	Vanessa Da Mata
-173769	3	Meu Amor, Minha Flor, Minha Menina	Zeca Baleiro
-179879	5	Eu Daria Minha Vida	Roberto Carlos
-209323	10	Minha Namorada	Maria Creuza, Toquinho, Vinícius de Moraes
-233359	5	Hacerte Mi Mujer (Pra Ser Minha Mulher)	Roberto Carlos
-241199	7	Espero A Minha Vez	NX Zero
-249128	5	Derramo Minha Vida	Daniel Lüdtke
-254974	4	Tu És O MDC Da Minha Vida	Raul Seixas
-314425	6	Tua Vida em Minha Vida	Vencedores por Cristo
-318351	3	Minha Rua	La Pegatina
-351726	2	Anh muốn em sống sao	Minh Tuyết
-371868	7	Minha Selva	Bernard Lavilliers
-372158	6	Người Thầy	Duy Khoa, Minh Vương M4U
-373155	2	Sa mạc tình yêu	Minh Tuyết
-374729	4	Tu deves ser minha	Prague Radio Symphony Orchestra, Radůza
+3604	4	Minha alma (A paz que eu não quero)	O Rappa
+8744	5	Deus da Minha Vida	Thalles Roberto
+10283	3	Minha Morada	Isadora Pompeo
+12321	3	Canta Canta, Minha Gente	Martinho Da Vila
+18001	3	Minha galera	Manu Chao
+26692	2	Hoje Eu Só Procuro A Minha Paz	Charlie Brown Jr.
+33000	9	Maria Minha Fe	Milton Nascimento
+34493	2	A Minha Menina	Os Mutantes
+47321	2	Minha Menina Bonita	Fino Coletivo
+47322	3	Minha Princesa cordel	Gilberto Gil
+47323	10	Minha Senhora	Gilberto Gil
+56005	5	Minha Flor	Agir
+56006	3	Minha Teimosia, Uma Arma Pra Te Conquistar	Jorge Ben Jor
+56246	4	O pão da minha prima	Raimundos
+58079	2	A Minha Casinha	Xutos & Pontapés
+59382	3	Fique Na Minha Vida	Roberta Campos, Vitor Kley
+60731	5	Minha Historia (Gesubambino)	Chico Buarque
+67953	8	A deusa Da Minha Rua	Roberto Carlos
+71352	3	Minha Fama de Mau	Roberto Carlos
+71353	2	Minha Historia de Amor	Roberto Carlos
+71354	2	Minha Senhora	Roberto Carlos
+72088	5	Pra Ser So Minha Mulher	Roberto Carlos
+72482	2	Se Essa Rua Fosse Minha	Anne Liz
+72674	7	Sinto Muito Minha Amiga	Roberto Carlos
+73679	3	Você E Minha	Roberto Carlos
+73682	7	Você Na Minha Mente	Roberto Carlos
+74475	10	As minhas Meninas	Chico Buarque
+75836	5	Foi Um Rio Que Passou Em Minha Vida	Paulinho Da Viola
+77527	4	Minha Canção	Chico Buarque
+77528	5	Minha Historia	Chico Buarque
+77529	5	Minha Triste Imperfeição	Rosa de Saron
+87823	4	Canto Para Minha Morte	Raul Seixas
+99966	3	A Minha Menina	The Bees
+106621	5	A minha guitarra	Tony Carreira
+110882	9	Minha Mulher	Caetano Veloso
+110883	4	Minha Mulher Acha Que Eu Sou o Brad Pitt	Nill
+110884	10	Minha Voz Minha Vida	Caetano Veloso
+110885	5	Minhas Lágrimas	Caetano Veloso
+111320	6	Nu Com a Minha Música	Caetano Veloso
+115260	3	Carnaval das Minhocas	Palavra Cantada
+118405	4	Minha Estrela	Restart
+120866	3	Tu en Mi Vida (Você em Minha Vida)	Roberto Carlos
+125807	2	Minha Ciranda	Airto Moreira, Fabiano do Nascimento, Kana Shimanuki
+126491	5	Para Os Braços Da Minha Mãe	Camané, Comité Caviar, Pedro Abrunhosa
+127252	2	She's My Shoo Shoo (A Minha Menina)	Os Mutantes
+136935	2	Vida minha	Daniel
+139610	4	Entrego Minha Vida	Adoradores Novo Tempo
+147545	3	Deixa-te ficar em minha casa	Filarmonica Gil
+159374	1	Minha	Cartola
+176343	1	Minha Herança: Uma Flor	Vanessa Da Mata
+184954	3	Meu Amor, Minha Flor, Minha Menina	Zeca Baleiro
+191230	5	Eu Daria Minha Vida	Roberto Carlos
+221353	10	Minha Namorada	Maria Creuza, Toquinho, Vinícius de Moraes
+245740	5	Hacerte Mi Mujer (Pra Ser Minha Mulher)	Roberto Carlos
+253804	7	Espero A Minha Vez	NX Zero
+261778	5	Derramo Minha Vida	Daniel Lüdtke
+267737	4	Tu És O MDC Da Minha Vida	Raul Seixas
+327356	6	Tua Vida em Minha Vida	Vencedores por Cristo
+331282	3	Minha Rua	La Pegatina
+364657	2	Anh muốn em sống sao	Minh Tuyết
+384799	7	Minha Selva	Bernard Lavilliers
+385089	6	Người Thầy	Duy Khoa, Minh Vương M4U
+386086	2	Sa mạc tình yêu	Minh Tuyết
+387660	4	Tu deves ser minha	Prague Radio Symphony Orchestra, Radůza

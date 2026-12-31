@@ -1,68 +1,71 @@
 1213	3	Dejaría Todo	Chayanne
-3062	2	Yo Te Amo	Chayanne
-3854	4	Madre Tierra (Oye)	Chayanne
-4134	4	23	Chayce Beckham
-5428	1	Ya Me Enteré	Chayín Rubio
-5486	3	Atado a Tu Amor	Chayanne
-5568	7	Completamente Enamorados	Chayanne
-6017	3	Si Nos Quedara Poco Tiempo	Chayanne
-6359	6	Cuidarte el Alma	Chayanne
-6926	2	Torero	Chayanne
-12320	6	Provócame	Chayanne
-12586	2	Tiempo De Vals	Chayanne
-14795	4	Fuiste un Trozo de Hielo en la Escarcha	Chayanne
-17446	2	Te Amo y Punto	Chayanne
-19902	1	Besos Y Copas	Chayito Valdez
-22882	2	Keeping Me Up All Night	Chayce Beckham
-31791	4	Te Echo de Menos	Chayanne
-32090	2	Volver a Nacer	Chayanne
-32888	3	Daría Cualquier Cosa	Chayanne
-35882	3	Candela	Chayanne
-39262	3	Can't Do Without Me	Chayce Beckham, Lindsay Ell
-39311	4	Choka Choka	Chayanne, Ozuna
-46129	3	Y Que Culpa Tengo Yo?	Chayanne
-49643	2	Tal Vez Es Amor (Talvez Seja Amor)	Chayanne
-57784	2	Peligro De Amor	Chayanne
-62018	1	Mariana Mambo	Chayanne
-62097	2	Mi Soldadita	Chayito Valdez
-63129	1	Solo Traigo Mi Ritmo	Chayanne
-68491	2	Tengo Miedo	Chayanne
-69140	2	Where The River Goes	Chayce Beckham
-71005	3	Ghaam Chaya	Tunna Bell Thapa
-73907	2	Tell Me Twice	Chayce Beckham
-76028	2	Doin' It Right	Chayce Beckham
-108756	2	I'll Take The Bar	Chayce Beckham
-112623	5	Vuelve	Chayanne
-118637	5	Simplemente	Chayanne
-118736	4	Solamente Tu Amor	Chayanne
-123029	3	Hasta Que El Alma Resista	Chayanne
-126717	2	Talk To Me	Chayce Beckham
-128343	1	Al Ver Que Te Vas	Chayito Valdez
-129945	5	Eicha	Chayala Neuhaus, Gavriel Pelcovitz
-129965	1	El Amor de Tu Vida	Chayito Valdez
-132264	4	Love To Burn	Chayce Beckham
-138040	4	El Arte De Amar	Chayanne
-143931	2	Welcome To The Zoo	Tommy Chayne
-146332	2	Eishes Chayil	Eitan Katz
-148268	3	La Fuerza De Amar (A Forca Do Amor)	Chayanne
-152985	2	Amor Que Muere	Chayito Valdez
-162437	2	Dime Lo Que Quieres Que Haga	Chayanne
-170990	1	El Hombre Que Fui	Chayanne
-183155	5	Odeh Lakel	Benny Friedman, Chayala Neuhaus
-196269	3	Before He Cheats (Response)	Seckond Chaynce
-202730	2	Te Necesito (Aprender A Amar)	Chayanne
-209267	2	Mi Cafetal	Chayanne
-219771	3	Sin Palabras de Relleno	Chayanne
-231826	2	Chayov Inish	Moshy Kraus
-232700	3	En la Orilla	Chayanne
-243342	6	Little One	Chayala Neuhaus, Gavriel Pelcovitz
-244047	3	Nada Sin Tu Amor	Chayanne
-261616	2	Sabai To Sukhi Hote Chay	Manna Dey
-280701	6	Chaya Para Un Adiós En La Rioja	Los Altamirano
-325122	2	No Se Que Tiene la Chaya	Peteco Carabajal
-329586	3	Eitz Chayim Hi*	Noah Aronson
-334505	3	Tiempo I Chaya	Emiliano Zerbini
-348174	1	Nochecitas Mexicanas	Chayito Valdez
-351009	3	Why Do You Hurt Me	Chayns
-355202	3	Llorando Estoy / Chaya Borracha / Niña de Animaná / Pantaleón el Bagualero / Río Rebelde / Lamento Mataco	Los Cantores del Alba
-368364	2	Chaya de los Pobres	Los Puesteros
+3201	2	Yo Te Amo	Chayanne
+4214	4	Madre Tierra (Oye)	Chayanne
+4494	4	23	Chayce Beckham
+5788	1	Ya Me Enteré	Chayín Rubio
+5853	3	Atado a Tu Amor	Chayanne
+5951	7	Completamente Enamorados	Chayanne
+6482	3	Si Nos Quedara Poco Tiempo	Chayanne
+6847	6	Cuidarte el Alma	Chayanne
+7470	2	Torero	Chayanne
+13086	6	Provócame	Chayanne
+13352	2	Tiempo De Vals	Chayanne
+15663	4	Fuiste un Trozo de Hielo en la Escarcha	Chayanne
+18536	2	Te Amo y Punto	Chayanne
+21144	1	Besos Y Copas	Chayito Valdez
+24382	2	Keeping Me Up All Night	Chayce Beckham
+33894	4	Te Echo de Menos	Chayanne
+34225	2	Volver a Nacer	Chayanne
+35048	3	Daría Cualquier Cosa	Chayanne
+38067	3	Candela	Chayanne
+41594	3	Can't Do Without Me	Chayce Beckham, Lindsay Ell
+41652	4	Choka Choka	Chayanne, Ozuna
+49175	3	Y Que Culpa Tengo Yo?	Chayanne
+52815	2	Tal Vez Es Amor (Talvez Seja Amor)	Chayanne
+61259	2	Peligro De Amor	Chayanne
+65688	1	Mariana Mambo	Chayanne
+65768	2	Mi Soldadita	Chayito Valdez
+66840	1	Solo Traigo Mi Ritmo	Chayanne
+73087	2	Tengo Miedo	Chayanne
+73849	2	Where The River Goes	Chayce Beckham
+75976	3	Ghaam Chaya	Tunna Bell Thapa
+79200	2	Tell Me Twice	Chayce Beckham
+81717	2	Doin' It Right	Chayce Beckham
+117155	2	I'll Take The Bar	Chayce Beckham
+121095	5	Vuelve	Chayanne
+127352	5	Simplemente	Chayanne
+127452	4	Solamente Tu Amor	Chayanne
+132059	3	Hasta Que El Alma Resista	Chayanne
+136030	2	Talk To Me	Chayce Beckham
+137773	1	Al Ver Que Te Vas	Chayito Valdez
+139471	5	Eicha	Chayala Neuhaus, Gavriel Pelcovitz
+139491	1	El Amor de Tu Vida	Chayito Valdez
+141913	4	Love To Burn	Chayce Beckham
+147894	4	El Arte De Amar	Chayanne
+153827	2	Welcome To The Zoo	Tommy Chayne
+156379	2	Eishes Chayil	Eitan Katz
+158536	3	La Fuerza De Amar (A Forca Do Amor)	Chayanne
+163588	2	Amor Que Muere	Chayito Valdez
+164436	2	Chaya de la Soledad	Los Nocheros
+164437	3	Chayita del vidalero	Mercedes Sosa
+173398	2	Dime Lo Que Quieres Que Haga	Chayanne
+182121	1	El Hombre Que Fui	Chayanne
+194610	5	Odeh Lakel	Benny Friedman, Chayala Neuhaus
+199512	2	Chayita del Solitario	Los Chalchaleros
+208114	3	Before He Cheats (Response)	Seckond Chaynce
+214629	2	Te Necesito (Aprender A Amar)	Chayanne
+221294	2	Mi Cafetal	Chayanne
+231922	3	Sin Palabras de Relleno	Chayanne
+244123	2	Chayov Inish	Moshy Kraus
+245060	3	En la Orilla	Chayanne
+255954	6	Little One	Chayala Neuhaus, Gavriel Pelcovitz
+256665	3	Nada Sin Tu Amor	Chayanne
+274396	2	Sabai To Sukhi Hote Chay	Manna Dey
+293483	6	Chaya Para Un Adiós En La Rioja	Los Altamirano
+338053	2	No Se Que Tiene la Chaya	Peteco Carabajal
+342517	3	Eitz Chayim Hi*	Noah Aronson
+347436	3	Tiempo I Chaya	Emiliano Zerbini
+361105	1	Nochecitas Mexicanas	Chayito Valdez
+363940	3	Why Do You Hurt Me	Chayns
+368133	3	Llorando Estoy / Chaya Borracha / Niña de Animaná / Pantaleón el Bagualero / Río Rebelde / Lamento Mataco	Los Cantores del Alba
+381295	2	Chaya de los Pobres	Los Puesteros

@@ -3,66 +3,66 @@
 889	1	I Lived	OneRepublic
 947	3	Secrets	OneRepublic
 1548	4	Run	OneRepublic
-2670	3	Apologize	OneRepublic
-3097	2	All The Right Moves	OneRepublic
-3406	3	Rescue Me	OneRepublic
-5307	2	Someday	OneRepublic
-11314	4	West Coast	OneRepublic
-11746	1	Everybody Loves Me	OneRepublic
-11978	2	Kids	OneRepublic
-12691	6	Wherever I Go	OneRepublic
-13999	4	Start Again	Logic, OneRepublic
-14010	3	Stranger Things	Alan Walker, Kygo, OneRepublic
-14567	4	Connection	OneRepublic
-16129	4	Better Days	OneRepublic
-16150	4	Bones	Galantis, OneRepublic
-23085	1	Marchin On	OneRepublic
-23245	4	No Vacancy	OneRepublic
-24667	4	Didn't I	OneRepublic
-32107	6	Wanted	OneRepublic
-34772	1	Something I Need	OneRepublic
-35426	3	You Were Loved	Gryffin, OneRepublic
-38192	1	Sunshine	MOTi, OneRepublic
-39467	3	Dear Santa	OneRepublic
-39852	2	Future Looks Good	OneRepublic
-43168	5	Distance	OneRepublic
-45346	3	Somebody To Love	OneRepublic
-47674	7	Heaven	OneRepublic
-53519	2	Say (All I Need)	OneRepublic
-54597	3	Wild Life	OneRepublic
-54921	2	All This Time	OneRepublic
-57012	3	Life In Color	OneRepublic
-57018	5	Lift Me Up	OneRepublic
-64918	2	Choke	OneRepublic
-68422	2	Take Care Of You	OneRepublic
-69835	4	Better Days - Giorni Migliori	Negramaro, OneRepublic
-79100	2	Ships + Tides	OneRepublic
-82157	2	Forgot About You	OneRepublic
-83562	3	Made For You	OneRepublic
-84706	3	Savior	OneRepublic
-86937	5	Born	OneRepublic
-87014	2	Burning Bridges	OneRepublic
-92837	3	All We Are	OneRepublic
-96615	8	Oh My My	Cassius, OneRepublic
-99372	4	All These Things	OneRepublic
-100603	3	Dream	OneRepublic
-100953	2	Fingertips	OneRepublic
-102892	3	Mercy	OneRepublic
-103137	3	NbHD	OneRepublic, Santigold
-104692	4	Take It Out On Me	OneRepublic
-105630	1	What You Wanted	OneRepublic
-106370	3	Au Revoir	OneRepublic
-106879	2	Can’t Stop	OneRepublic
-107876	2	Fear	OneRepublic
-108643	5	Human	OneRepublic
-112642	2	Waking Up	OneRepublic
-132566	2	Missing Persons 1 & 2	OneRepublic
-135300	3	Truth To Power	OneRepublic
-140194	4	Light It Up	OneRepublic
-143577	4	Tyrant	OneRepublic
-150804	3	Someone To Save You	OneRepublic
-154393	5	Don't Look Down	OneRepublic
-158157	2	Prodigal	OneRepublic
-196970	5	Colors	OneRepublic
-210149	2	Passenger	OneRepublic
-225608	4	It's A Shame	OneRepublic
+2761	3	Apologize	OneRepublic
+3241	2	All The Right Moves	OneRepublic
+3691	3	Rescue Me	OneRepublic
+5667	2	Someday	OneRepublic
+12080	4	West Coast	OneRepublic
+12512	1	Everybody Loves Me	OneRepublic
+12744	2	Kids	OneRepublic
+13457	6	Wherever I Go	OneRepublic
+14815	4	Start Again	Logic, OneRepublic
+14826	3	Stranger Things	Alan Walker, Kygo, OneRepublic
+15409	4	Connection	OneRepublic
+17122	4	Better Days	OneRepublic
+17145	4	Bones	Galantis, OneRepublic
+24600	1	Marchin On	OneRepublic
+24770	4	No Vacancy	OneRepublic
+26311	4	Didn't I	OneRepublic
+34243	6	Wanted	OneRepublic
+36935	1	Something I Need	OneRepublic
+37590	3	You Were Loved	Gryffin, OneRepublic
+40471	1	Sunshine	MOTi, OneRepublic
+41836	3	Dear Santa	OneRepublic
+42260	2	Future Looks Good	OneRepublic
+45850	5	Distance	OneRepublic
+48327	3	Somebody To Love	OneRepublic
+50776	7	Heaven	OneRepublic
+56754	2	Say (All I Need)	OneRepublic
+57849	3	Wild Life	OneRepublic
+58190	2	All This Time	OneRepublic
+60418	3	Life In Color	OneRepublic
+60424	5	Lift Me Up	OneRepublic
+68807	2	Choke	OneRepublic
+73005	2	Take Care Of You	OneRepublic
+74657	4	Better Days - Giorni Migliori	Negramaro, OneRepublic
+85474	2	Ships + Tides	OneRepublic
+88753	2	Forgot About You	OneRepublic
+90188	3	Made For You	OneRepublic
+91359	3	Savior	OneRepublic
+93684	5	Born	OneRepublic
+93766	2	Burning Bridges	OneRepublic
+100142	3	All We Are	OneRepublic
+103984	8	Oh My My	Cassius, OneRepublic
+106826	4	All These Things	OneRepublic
+108253	3	Dream	OneRepublic
+108655	2	Fingertips	OneRepublic
+110822	3	Mercy	OneRepublic
+111116	3	NbHD	OneRepublic, Santigold
+112880	4	Take It Out On Me	OneRepublic
+113925	1	What You Wanted	OneRepublic
+114713	3	Au Revoir	OneRepublic
+115232	2	Can’t Stop	OneRepublic
+116268	2	Fear	OneRepublic
+117041	5	Human	OneRepublic
+121114	2	Waking Up	OneRepublic
+142234	2	Missing Persons 1 & 2	OneRepublic
+145096	3	Truth To Power	OneRepublic
+150057	4	Light It Up	OneRepublic
+153473	4	Tyrant	OneRepublic
+161228	3	Someone To Save You	OneRepublic
+165087	5	Don't Look Down	OneRepublic
+169009	2	Prodigal	OneRepublic
+208821	5	Colors	OneRepublic
+222194	2	Passenger	OneRepublic
+237812	4	It's A Shame	OneRepublic

@@ -1,41 +1,41 @@
-44818	1	Peikkoäidin kehtolaulu	Suvi Teräsniska
-57290	2	Minne menee, mistä tulee	Suvi Teräsniska
-58268	3	Sininen uni	Arttu Wiskari, Suvi Teräsniska
-61199	3	Hyvin hiljaa	Suvi Teräsniska
-61716	2	Lapin äidin kehtolaulu	Suvi Teräsniska
-72743	3	Nyt kerron mä sulle lapseni	Suvi Teräsniska
-72996	3	Pilvipeiton alla	Suvi Teräsniska
-78961	5	saturn suv	fredo disco
-79456	5	Suojelusenkeli	Suvi Teräsniska
-94836	6	Hento kuiskaus	Suvi Teräsniska
-97005	5	Pure mua	Meiju Suvas
-111927	3	The Bay of Suvla	The Dreadnoughts
-135328	3	Tulkoon joulu	Suvi Teräsniska
-139715	3	Jättiläinen (Vain elämää kausi 12)	Suvi Teräsniska
-148129	3	Kaunotar ja kulkuri	Meiju Suvas
-151090	3	Suvivalssi	Reijo Kallio
-157227	6	Miten sydämet toimii? (Vain elämää kausi 12)	Suvi Teräsniska
-157846	3	Ota kii - You're My Heart, You're My Soul	Meiju Suvas
-160130	2	Uusi aamunkoi	Suvi Teräsniska
-163539	4	Hei mummo	Suvi Teräsniska
-176038	4	Taivas sylissäni	Suvi Teräsniska
-181674	3	Kaikki joiden jäljet säästin	Suvi Teräsniska
-183762	4	Rakkauden talo	Suvi Karjula
-195050	2	What Love Is	Uku Suviste
-201354	3	Pettävällä jäällä	Oskari Teräsniska, Suvi Teräsniska
-202705	4	Tämä maailma tarvitsee rakkautta	Suvi Teräsniska
-203656	3	Varpunen jouluaamuna	Suvi Teräsniska
-203692	3	Vihaton	Suvi Teräsniska
-211577	5	Suvi	STIG
-226049	3	Laulan Halleluja	Northwind Collective, Suvi-Tuulia
-228875	5	Suv's (Stupids Utility Vehicle)	Dead Fish
-228916	5	Tahdon sinut	Meiju Suvas
-230801	3	Älä tyri nyt (Vain elämää kausi 12)	Suvi Teräsniska
-243144	4	Lapsuusjoulut	Suvi Teräsniska
-246581	7	Tonttu	Suvi Teräsniska
-250452	6	Hiljaisuus	Suvi Teräsniska
-274225	2	Garota Suvaqueira	Cueio Limão
-275327	6	Jouluna taas lapsi olla saan	Suvi Teräsniska
-333917	4	Suvenukrus	Urmas Alender
-339100	4	Kullan ylistys (Minun kultani kaunis on)	Meiju Suvas
-349741	2	Suvivalssi	Matti ja Teppo
+47741	1	Peikkoäidin kehtolaulu	Suvi Teräsniska
+60733	2	Minne menee, mistä tulee	Suvi Teräsniska
+61776	3	Sininen uni	Arttu Wiskari, Suvi Teräsniska
+64835	3	Hyvin hiljaa	Suvi Teräsniska
+65370	2	Lapin äidin kehtolaulu	Suvi Teräsniska
+77892	3	Nyt kerron mä sulle lapseni	Suvi Teräsniska
+78181	3	Pilvipeiton alla	Suvi Teräsniska
+85319	5	saturn suv	fredo disco
+85876	5	Suojelusenkeli	Suvi Teräsniska
+102183	6	Hento kuiskaus	Suvi Teräsniska
+104378	5	Pure mua	Meiju Suvas
+120382	3	The Bay of Suvla	The Dreadnoughts
+145124	3	Tulkoon joulu	Suvi Teräsniska
+149576	3	Jättiläinen (Vain elämää kausi 12)	Suvi Teräsniska
+158387	3	Kaunotar ja kulkuri	Meiju Suvas
+161532	3	Suvivalssi	Reijo Kallio
+168040	6	Miten sydämet toimii? (Vain elämää kausi 12)	Suvi Teräsniska
+168675	3	Ota kii - You're My Heart, You're My Soul	Meiju Suvas
+171050	2	Uusi aamunkoi	Suvi Teräsniska
+174521	4	Hei mummo	Suvi Teräsniska
+187271	4	Taivas sylissäni	Suvi Teräsniska
+193077	3	Kaikki joiden jäljet säästin	Suvi Teräsniska
+195247	4	Rakkauden talo	Suvi Karjula
+206870	2	What Love Is	Uku Suviste
+213243	3	Pettävällä jäällä	Oskari Teräsniska, Suvi Teräsniska
+214604	4	Tämä maailma tarvitsee rakkautta	Suvi Teräsniska
+215555	3	Varpunen jouluaamuna	Suvi Teräsniska
+215591	3	Vihaton	Suvi Teräsniska
+223667	5	Suvi	STIG
+238258	3	Laulan Halleluja	Northwind Collective, Suvi-Tuulia
+241099	5	Suv's (Stupids Utility Vehicle)	Dead Fish
+241140	5	Tahdon sinut	Meiju Suvas
+243048	3	Älä tyri nyt (Vain elämää kausi 12)	Suvi Teräsniska
+255754	4	Lapsuusjoulut	Suvi Teräsniska
+259202	7	Tonttu	Suvi Teräsniska
+263138	6	Hiljaisuus	Suvi Teräsniska
+287007	2	Garota Suvaqueira	Cueio Limão
+288109	6	Jouluna taas lapsi olla saan	Suvi Teräsniska
+346848	4	Suvenukrus	Urmas Alender
+352031	4	Kullan ylistys (Minun kultani kaunis on)	Meiju Suvas
+362672	2	Suvivalssi	Matti ja Teppo

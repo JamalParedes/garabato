@@ -1,57 +1,58 @@
-4599	4	Shattered Dreams	Johnny Hates Jazz
-9834	1	Shatter Me Featuring Lzzy Hale	Lindsey Stirling
-9835	5	Shattered (Turn The Car Around)	O.A.R.
-17312	2	Shatter	Maggie Rogers
-31557	3	Shattered	The Rolling Stones
-45211	2	Shattered	Trading Yesterday
-49332	3	Shattered	The Cranberries
-67401	3	On the Hills of Manchuria	First Separate Exemplary Orchestra of USSR Defense Ministry, Ilya Alekseevich Shatrov, Nikolai Nazarov
-68029	3	Shattered	MitiS, RUNN
-73445	2	Shattered By Broken Dreams	Avenged Sevenfold
-79076	3	Shattered & Hollow	First Aid Kit
-98184	8	The Shattered Fortress	Dream Theater
-104122	2	Shatter (All My Dead Friends)	London After Midnight, Sean Brennan
-111295	3	Shattered	Backstreet Boys
-126095	3	Shattered Me	Bass Drum of Death
-126096	2	Shattered Mirrors	Coals
-134041	4	Shatter Together	My Jerusalem
-134042	3	Shattered Glass	Laura Branigan
-142250	1	Shattered Stars	Steam Powered Giraffe
-150527	2	Shatter Me with Hope	HIM
-150528	2	Shattered	Blanca
-158743	3	Shattering The Hourglass	Deep Sea Diver
-166796	4	Shattered	Bella Ruby
-169909	5	Bones Shatter (Never Say Never)	Hedley
-175375	2	Shattered Glass	Brad Paisley
-175376	4	Shattered Youth	Minority Unit
-175377	2	Shattering	Sincere Engineer
-184265	3	Shattered Faith	Bad Religion
-193137	2	Shattered Image	Dolly Parton
-194055	3	The Flower That Shattered The Stone	John Denver
-202047	2	Shattered	Tora Tora
-208133	4	It Hasn't Happened Yet - mixed	William Shatner
-209450	1	Mr. Tambourine Man	William Shatner
-209539	3	My Shattered Belief	Parokya Ni Edgar
-215394	3	Eulogy for an Adolescence Shattered Against Elliot St. Pavement (Here's to Being Young!)	Ramshackle Glory
-236873	4	Shatter	Meredith Brooks
-245288	4	Shattered Pieces Make Me Sharp (Evil-B)	AViVA
-259227	7	In Love	Ben Folds, Fear of Pop, William Shatner
-270563	3	That's Me Trying	William Shatner
-282999	4	June Fourth 1989: From the Shattered Pieces of a Stone It Begins	Moddi
-297620	4	Ideal Woman	William Shatner
-305940	1	My World Shatters by the BQE	Shilpa Ray
-313392	3	Shatter	Briggon Snow, Lana McKissack, Lily Mae Harrington
-316617	5	Familiar Love	William Shatner
-322691	3	Everything I Do, I Do With William Shatner	Warp 11
-329867	2	Feliz Navidad	Dani Bander, William Shatner
-330794	4	I Put a Spell on You	Pat Travers, William Shatner
-333416	3	Shatter My Excuses	Still Morning
-341984	4	The Flower That Shattered The Stone	Steve Wariner
-349212	4	Shattered	Glen Campbell
-349213	1	Shattered	Sick Of Sarah
-349214	3	Shattered	Adam Baldwin
-349215	2	Shattered Shine	Crystal Stilts
-351039	3	William Shatner's Dog	Stephen Fretwell
-354302	4	I'm Shattered Again	Hazel
-356914	2	Shatter	Crimson Riot
-366744	3	What Would William Shatner Do?	Warp 11
+4959	4	Shattered Dreams	Johnny Hates Jazz
+10527	1	Shatter Me Featuring Lzzy Hale	Lindsey Stirling
+10528	5	Shattered (Turn The Car Around)	O.A.R.
+18394	2	Shatter	Maggie Rogers
+25135	2	Shattered Glass	Britney Spears
+33644	3	Shattered	The Rolling Stones
+48183	2	Shattered	Trading Yesterday
+52498	3	Shattered	The Cranberries
+71789	3	On the Hills of Manchuria	First Separate Exemplary Orchestra of USSR Defense Ministry, Ilya Alekseevich Shatrov, Nikolai Nazarov
+72563	3	Shattered	MitiS, RUNN
+78693	2	Shattered By Broken Dreams	Avenged Sevenfold
+85449	3	Shattered & Hollow	First Aid Kit
+105576	8	The Shattered Fortress	Dream Theater
+112255	2	Shatter (All My Dead Friends)	London After Midnight, Sean Brennan
+119741	3	Shattered	Backstreet Boys
+135371	3	Shattered Me	Bass Drum of Death
+135372	2	Shattered Mirrors	Coals
+143785	4	Shatter Together	My Jerusalem
+143786	3	Shattered Glass	Laura Branigan
+152133	1	Shattered Stars	Steam Powered Giraffe
+160940	2	Shatter Me with Hope	HIM
+160941	2	Shattered	Blanca
+169621	3	Shattering The Hourglass	Deep Sea Diver
+177842	4	Shattered	Bella Ruby
+181002	5	Bones Shatter (Never Say Never)	Hedley
+186599	2	Shattered Glass	Brad Paisley
+186600	4	Shattered Youth	Minority Unit
+186601	2	Shattering	Sincere Engineer
+195760	3	Shattered Faith	Bad Religion
+204931	2	Shattered Image	Dolly Parton
+205861	3	The Flower That Shattered The Stone	John Denver
+213945	2	Shattered	Tora Tora
+220132	4	It Hasn't Happened Yet - mixed	William Shatner
+221482	1	Mr. Tambourine Man	William Shatner
+221574	3	My Shattered Belief	Parokya Ni Edgar
+227530	3	Eulogy for an Adolescence Shattered Against Elliot St. Pavement (Here's to Being Young!)	Ramshackle Glory
+249406	4	Shatter	Meredith Brooks
+257909	4	Shattered Pieces Make Me Sharp (Evil-B)	AViVA
+272004	7	In Love	Ben Folds, Fear of Pop, William Shatner
+283345	3	That's Me Trying	William Shatner
+295781	4	June Fourth 1989: From the Shattered Pieces of a Stone It Begins	Moddi
+310551	4	Ideal Woman	William Shatner
+318871	1	My World Shatters by the BQE	Shilpa Ray
+326323	3	Shatter	Briggon Snow, Lana McKissack, Lily Mae Harrington
+329548	5	Familiar Love	William Shatner
+335622	3	Everything I Do, I Do With William Shatner	Warp 11
+342798	2	Feliz Navidad	Dani Bander, William Shatner
+343725	4	I Put a Spell on You	Pat Travers, William Shatner
+346347	3	Shatter My Excuses	Still Morning
+354915	4	The Flower That Shattered The Stone	Steve Wariner
+362143	4	Shattered	Glen Campbell
+362144	1	Shattered	Sick Of Sarah
+362145	3	Shattered	Adam Baldwin
+362146	2	Shattered Shine	Crystal Stilts
+363970	3	William Shatner's Dog	Stephen Fretwell
+367233	4	I'm Shattered Again	Hazel
+369845	2	Shatter	Crimson Riot
+379675	3	What Would William Shatner Do?	Warp 11

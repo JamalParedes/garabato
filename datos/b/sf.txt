@@ -1,60 +1,60 @@
-7614	3	NUOVO RANGE	Junior K, Rkomi, Sfera Ebbasta
-8539	4	MI FAI IMPAZZIRE	BLANCO, Sfera Ebbasta
-8815	3	Tesla	Capo Plaza, DrefGold, Sfera Ebbasta
-12761	3	48H	Izi, Sfera Ebbasta
-15798	3	TU MI HAI CAPITO	Madame, Sfera Ebbasta
-15856	2	Way It Goes	SFB
-16893	5	Mademoiselle	Sfera Ebbasta
-17359	4	SOLITE PARE	Sfera Ebbasta, Sick Luke, thasup
-21335	5	Sfiorivano le viole	Rino Gaetano
-22686	5	Hollywood	Diplo, Sfera Ebbasta
-25069	3	How Do You Do	CHA NI (SF9)
-33248	2	Genethlia	Notis Sfakianakis
-34243	3	O Aetos	Notis Sfakianakis
-35166	3	Un Pobre Con Dinero	SFDK
-36172	5	Dorado	Feid, Mahmood, Sfera Ebbasta
-36471	4	Giftissa Mera	Notis Sfakianakis
-40983	4	O Sole Mio	SF9
-45026	4	Ricchi x Sempre	Sfera Ebbasta
-45702	3	Thelo Na Se Xanado	Notis Sfakianakis
-46999	1	Cupido	Quavo, Sfera Ebbasta
-50418	1	6 AM	Sfera Ebbasta
-51276	1	Dinei Ta Filia	Notis Sfakianakis
-51460	2	Ena Tsinganaki Eipe	Notis Sfakianakis
-57755	3	Parallila	Notis Sfakianakis
-59024	2	Volver	SFDK
-59438	5	Agalmata	Notis Sfakianakis
-66927	2	MAMMA MIA	SF9
-74870	3	6/1 sfigato	883
-74968	3	Agapi Ti Diskolo Pragma	Notis Sfakianakis
-75171	4	Asimenia Sfika	Ypogeia Revmata
-76082	3	Dose Ena Telos	Notis Sfakianakis
-76165	4	Easy Love	SF9
-76368	3	FBYC (Sfortuna)	I Cani
-77979	3	Mi Me Rotate	Notis Sfakianakis
-85264	3	Taxidepse Me	Notis Sfakianakis
-92904	5	An Tha Se Chaso	Notis Sfakianakis
-113989	4	Buona Sfortuna	Lo Stato Sociale
-115068	4	Fall In Love	SF9
-138616	2	Gli Spaesati	Davide Van De Sfroos
-176932	4	Unlimited	SF9
-184156	2	Scooteroni - RMX	Guè, Marracash, Sfera Ebbasta
-197601	4	E si sfarda la negghia (di la vita mia)	Olivia Sellerio
-201269	1	Paranoid	Sfven
-203670	4	Ventanas	Davide Van De Sfroos
-206365	4	Downtown Sf	Acid Ghost
-208498	3	La machina del ziu Toni	Davide Van De Sfroos
-212338	3	Tre corsari	Daniele Ronda, Davide Van De Sfroos, Folklub
-215334	2	End of the Line	SFT3R
-216671	2	I'm Tired	Indiara Sfair, Ricardo Maranhão
-219566	3	Se ti sfigurassero con l'acido	Management
-225471	3	Il camionista Ghost Rider	Davide Van De Sfroos
-242596	2	Il figlio di Guglielmo Tell	Davide Van De Sfroos
-253624	1	SFB	Bella Thorne
-283664	2	Manicomi	Davide Van De Sfroos
-285201	2	Sfearion	Emperor X
-290150	2	I'm Not Enough	Roless, SFINX
-313379	2	SF Song	Gord Downie
-319858	2	talk until we fall asleep	Sfven
-347188	3	Le tue foto sfocate	Cambogia
-364950	1	Sfarsit si inceput de lume	Tapinarii
+8167	3	NUOVO RANGE	Junior K, Rkomi, Sfera Ebbasta
+9105	4	MI FAI IMPAZZIRE	BLANCO, Sfera Ebbasta
+9384	3	Tesla	Capo Plaza, DrefGold, Sfera Ebbasta
+13527	3	48H	Izi, Sfera Ebbasta
+16753	3	TU MI HAI CAPITO	Madame, Sfera Ebbasta
+16824	2	Way It Goes	SFB
+17945	5	Mademoiselle	Sfera Ebbasta
+18446	4	SOLITE PARE	Sfera Ebbasta, Sick Luke, thasup
+22686	5	Sfiorivano le viole	Rino Gaetano
+24161	5	Hollywood	Diplo, Sfera Ebbasta
+26729	3	How Do You Do	CHA NI (SF9)
+35409	2	Genethlia	Notis Sfakianakis
+36405	3	O Aetos	Notis Sfakianakis
+37330	3	Un Pobre Con Dinero	SFDK
+38372	5	Dorado	Feid, Mahmood, Sfera Ebbasta
+38695	4	Giftissa Mera	Notis Sfakianakis
+43467	4	O Sole Mio	SF9
+47977	4	Ricchi x Sempre	Sfera Ebbasta
+48707	3	Thelo Na Se Xanado	Notis Sfakianakis
+50077	1	Cupido	Quavo, Sfera Ebbasta
+53609	1	6 AM	Sfera Ebbasta
+54483	1	Dinei Ta Filia	Notis Sfakianakis
+54669	2	Ena Tsinganaki Eipe	Notis Sfakianakis
+61229	3	Parallila	Notis Sfakianakis
+62580	2	Volver	SFDK
+63014	5	Agalmata	Notis Sfakianakis
+71195	2	MAMMA MIA	SF9
+80259	3	6/1 sfigato	883
+80397	3	Agapi Ti Diskolo Pragma	Notis Sfakianakis
+80639	4	Asimenia Sfika	Ypogeia Revmata
+81778	3	Dose Ena Telos	Notis Sfakianakis
+81869	4	Easy Love	SF9
+82203	3	FBYC (Sfortuna)	I Cani
+84109	3	Mi Me Rotate	Notis Sfakianakis
+91931	3	Taxidepse Me	Notis Sfakianakis
+100210	5	An Tha Se Chaso	Notis Sfakianakis
+122500	4	Buona Sfortuna	Lo Stato Sociale
+123625	4	Fall In Love	SF9
+148476	2	Gli Spaesati	Davide Van De Sfroos
+188178	4	Unlimited	SF9
+195650	2	Scooteroni - RMX	Guè, Marracash, Sfera Ebbasta
+209464	4	E si sfarda la negghia (di la vita mia)	Olivia Sellerio
+213158	1	Paranoid	Sfven
+215569	4	Ventanas	Davide Van De Sfroos
+218323	4	Downtown Sf	Acid Ghost
+220504	3	La machina del ziu Toni	Davide Van De Sfroos
+224434	3	Tre corsari	Daniele Ronda, Davide Van De Sfroos, Folklub
+227470	2	End of the Line	SFT3R
+228809	2	I'm Tired	Indiara Sfair, Ricardo Maranhão
+231717	3	Se ti sfigurassero con l'acido	Management
+237674	3	Il camionista Ghost Rider	Davide Van De Sfroos
+255204	2	Il figlio di Guglielmo Tell	Davide Van De Sfroos
+266376	1	SFB	Bella Thorne
+296446	2	Manicomi	Davide Van De Sfroos
+297983	2	Sfearion	Emperor X
+302991	2	I'm Not Enough	Roless, SFINX
+326310	2	SF Song	Gord Downie
+332789	2	talk until we fall asleep	Sfven
+360119	3	Le tue foto sfocate	Cambogia
+377881	1	Sfarsit si inceput de lume	Tapinarii

@@ -1,80 +1,84 @@
-3009	2	Tequila	Dan + Shay
-4086	3	Walk Away	SadBoyProlific, Aiko, Teqkoi
-5336	5	Tequila Shots	Kid Cudi
-7821	2	Tequila Little Time	Jon Pardi
-12527	3	Tequila	Christian Nodal, Juanes
-12740	6	You Broke My Heart Again	Aiko, Teqkoi
-17254	4	Salsa Tequila	Anders Nilsen
-19441	3	Tequila Does	Miranda Lambert
-20932	2	Mil Tequilas	Chema Rivas
-21532	4	That’s What Tequila Does	Jason Aldean
-22755	2	I'm Not Enough and I'm Sorry	Snøw, Teqkoi
-25555	3	Mexico, Tequila And Me	Alan Jackson
-31812	2	Tequila On A Boat	Chris Lane, Dustin Lynch
-34700	1	Shoot Tequila	Tigirlily Gold
-36125	3	Dime Que Me Quieres	Tequila
-37866	3	Rum n Tequila	John K
-38261	5	Tequila	Vesala
-41336	2	Salt, Lime & Tequila	Ryan Griffin
-45577	2	Tequila Talkin'	Kameron Marlowe
-50838	4	Botellita De Tequila	Pepe Aguilar
-51968	5	Hot Tequila Brown	Jamiroquai
-53974	3	Tequila y Candela	Marlon
-53975	6	Tequilawine	Olivia O'Brien
-58040	1	Rock And Roll en la Plaza del Pueblo	Tequila
-67136	3	My Favorite Wine Is Tequila	Michael Franti & Spearhead
-68452	2	Tattoos and Tequila	Jason Aldean
-76079	2	Dos Tequilas	Taburete
-77928	1	Me Vuelvo Loco	Tequila
-79488	4	Swords and Tequila	Riot
-85298	5	Tequila Mockingbird	The Buttertones
-85299	2	Tequilakahvi	Bee
-97976	3	Tequila Again	Brothers Osborne
-101053	3	Four Tequilas Down	dodie
-103749	2	Quiero Besarte	Tequila
-109170	1	Juan Tequila	Piero
-116498	6	L'amant tequila	Philippe Lafontaine
-118955	4	Straight Tequila Night	Ashley McBryde
-119192	2	Tequila Makes Her Clothes Fall Off	Nathan Carter
-129533	2	Dame Otro Tequila	Paulina Rubio
-134748	2	Tequila Loves Me	Kenny Chesney
-142924	2	Tequila Sunset	Ralph McTell
-143555	6	Tutti Frutti Tequila	Kovacs
-147719	2	I Was Tequila	Alan Jackson
-149928	1	Pour Me Another Tequila	Eddie Rabbitt
-151258	2	Tequila Salt and Time	David Adam Byrnes
-151259	2	Tequila Sheila	Blake Shelton
-151260	1	Tequila Sundown	Jon Wolfe
-153682	3	Campfire Light	Tequila & The Sunrise Gang
-159409	1	Tequila e San Miguel	Loredana Bertè
-162775	2	Escorpiones de Tequila	BAMBIKINA
-164248	3	Io gin tu tequila	Andrea Cerrato
-166310	2	Que el Tiempo No Te Cambie	Tequila
-174076	2	Necesito un Trago	Tequila
-185033	2	Tequila	The Vamps
-190826	1	La Tequilera	Lucha Reyes
-200540	3	Mister Jones	Tequila
-202770	2	Tequila	Brooks & Dunn
-202771	2	Tequila - Vain elämää kausi 10	Samu Haber
-211730	3	Tequila Mockingbird	Frank Ray
-218757	3	One Tequila	Darius Rucker
-222355	3	Amargo Adiós - Tequila	Inspector
-233722	3	Hoy Quisiera Estar a Tu Lado	Tequila
-244090	2	Nena	Tequila
-245998	2	Tequila & Jesus	Amanda Kate Ferris
-252049	3	Me Against the World	Tequila & The Sunrise Gang
-254787	1	Three Fingers Tequila	Mark David Manders
-262530	3	Tequila	Pretenders
-262531	2	Tequila Calling	Big Sandy & His Fly-Rite Boys
-268371	3	Me Voy de Casa	Tequila
-270532	1	Tequila is Good For The Heart	Paul Thorn
-280703	4	Cheap Tequila	Rick Derringer
-300605	3	Tequila in My Blood	Sizzy Rocket
-303061	1	Con Tequila Y Sal	Banda Autentica de Jerez
-305364	2	Life Would Sort of Change	Holly Horror, Three Tequilas
-315304	1	All the Tequila In Tijuana	Kevin Fowler
-316959	1	Guadalajara	Charlie Folks Tequila
-326592	2	Tequila & Me	Kate Wolf
-336066	3	Bebiendo Tequila	Toma II
-373769	4	Stivali E Tequila	Luigi Grechi
-374656	3	Tornadoes and Tequila	Steve Hamby
+3138	2	Tequila	Dan + Shay
+4446	3	Walk Away	SadBoyProlific, Aiko, Teqkoi
+5696	5	Tequila Shots	Kid Cudi
+8374	2	Tequila Little Time	Jon Pardi
+13293	3	Tequila	Christian Nodal, Juanes
+13506	6	You Broke My Heart Again	Aiko, Teqkoi
+18335	4	Salsa Tequila	Anders Nilsen
+20653	3	Tequila Does	Miranda Lambert
+22252	2	Mil Tequilas	Chema Rivas
+22895	4	That’s What Tequila Does	Jason Aldean
+24239	2	I'm Not Enough and I'm Sorry	Snøw, Teqkoi
+27238	3	Mexico, Tequila And Me	Alan Jackson
+33919	2	Tequila On A Boat	Chris Lane, Dustin Lynch
+36863	1	Shoot Tequila	Tigirlily Gold
+38322	3	Dime Que Me Quieres	Tequila
+40136	3	Rum n Tequila	John K
+40543	5	Tequila	Vesala
+43852	2	Salt, Lime & Tequila	Ryan Griffin
+43909	4	Seis Tequilas	Joaquín Sabina
+48580	2	Tequila Talkin'	Kameron Marlowe
+54035	4	Botellita De Tequila	Pepe Aguilar
+55182	5	Hot Tequila Brown	Jamiroquai
+57217	3	Tequila y Candela	Marlon
+57218	6	Tequilawine	Olivia O'Brien
+61536	1	Rock And Roll en la Plaza del Pueblo	Tequila
+71455	3	My Favorite Wine Is Tequila	Michael Franti & Spearhead
+73041	2	Tattoos and Tequila	Jason Aldean
+81775	2	Dos Tequilas	Taburete
+84042	1	Me Vuelvo Loco	Tequila
+85911	4	Swords and Tequila	Riot
+91965	5	Tequila Mockingbird	The Buttertones
+91966	2	Tequilakahvi	Bee
+96673	2	Más tequila	Revólver
+98714	4	Tequila	Los Enanitos Verdes
+105367	3	Tequila Again	Brothers Osborne
+108764	3	Four Tequilas Down	dodie
+111847	2	Quiero Besarte	Tequila
+117575	1	Juan Tequila	Piero
+125113	6	L'amant tequila	Philippe Lafontaine
+127683	4	Straight Tequila Night	Ashley McBryde
+127929	2	Tequila Makes Her Clothes Fall Off	Nathan Carter
+136115	5	Tequila	Ella Baila Sola
+139036	2	Dame Otro Tequila	Paulina Rubio
+144520	2	Tequila Loves Me	Kenny Chesney
+152814	2	Tequila Sunset	Ralph McTell
+153451	6	Tutti Frutti Tequila	Kovacs
+157886	2	I Was Tequila	Alan Jackson
+160315	1	Pour Me Another Tequila	Eddie Rabbitt
+161710	2	Tequila Salt and Time	David Adam Byrnes
+161711	2	Tequila Sheila	Blake Shelton
+161712	1	Tequila Sundown	Jon Wolfe
+164306	3	Campfire Light	Tequila & The Sunrise Gang
+170306	1	Tequila e San Miguel	Loredana Bertè
+173746	2	Escorpiones de Tequila	BAMBIKINA
+175255	3	Io gin tu tequila	Andrea Cerrato
+177347	2	Que el Tiempo No Te Cambie	Tequila
+185266	2	Necesito un Trago	Tequila
+196545	2	Tequila	The Vamps
+202569	1	La Tequilera	Lucha Reyes
+212425	3	Mister Jones	Tequila
+214669	2	Tequila	Brooks & Dunn
+214670	2	Tequila - Vain elämää kausi 10	Samu Haber
+223822	3	Tequila Mockingbird	Frank Ray
+230905	3	One Tequila	Darius Rucker
+234521	3	Amargo Adiós - Tequila	Inspector
+246111	3	Hoy Quisiera Estar a Tu Lado	Tequila
+256708	2	Nena	Tequila
+258619	2	Tequila & Jesus	Amanda Kate Ferris
+264774	3	Me Against the World	Tequila & The Sunrise Gang
+267547	1	Three Fingers Tequila	Mark David Manders
+275310	3	Tequila	Pretenders
+275311	2	Tequila Calling	Big Sandy & His Fly-Rite Boys
+281153	3	Me Voy de Casa	Tequila
+283314	1	Tequila is Good For The Heart	Paul Thorn
+293485	4	Cheap Tequila	Rick Derringer
+313536	3	Tequila in My Blood	Sizzy Rocket
+315992	1	Con Tequila Y Sal	Banda Autentica de Jerez
+318295	2	Life Would Sort of Change	Holly Horror, Three Tequilas
+328235	1	All the Tequila In Tijuana	Kevin Fowler
+329890	1	Guadalajara	Charlie Folks Tequila
+339523	2	Tequila & Me	Kate Wolf
+348997	3	Bebiendo Tequila	Toma II
+386700	4	Stivali E Tequila	Luigi Grechi
+387587	3	Tornadoes and Tequila	Steve Hamby

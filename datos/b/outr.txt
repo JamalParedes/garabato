@@ -1,83 +1,93 @@
-2924	4	Outra Vida	Armandinho
-5180	2	Outro	M83
-5944	3	Outro : Ego	BTS
-6466	5	Garotos II - O Outro Lado	Leoni
-6710	4	Outra Noite Que Se Vai	Armandinho
-8619	3	Outrunnin' Your Memory	Luke Combs, Miranda Lambert
-10227	1	Ayala (Outro)	XXXTENTACION
-12847	7	Back One Day (Outro Song)	NEFFEX, TheFatRat
-19559	4	Tudo outra vez	Belchior
-23328	3	Outro: Love Is Not Over	BTS
-25757	3	Outro	NF
-27906	2	Inferno são os outros	Detonautas
-36566	7	Hand Of God - Outro	Jon Bellion
-37591	2	OutRight	Wild Party
-37592	2	OUTRUN MYSELF	Jack Kays, Travis Barker
-38414	4	Tidal Wave Outro	Tom Misch, Yussef Dayes
-54821	6	A Outra	Los Hermanos
-58714	3	The Silent Boy Cries (Ripsquadd Outro)	Bladee
-60292	4	Day One (Outro)	Roddy Ricch
-62497	4	Outro	Irina Rimes
-73792	5	suojelusenkeli - outro	pehmoaino
-74563	3	Welcome to Paradise // Outro	grandson
-80652	5	all dogs go to heaven - outro	glaive
-84222	1	Outrun the Bear	Matt Maltese
-87229	3	Coisa de Casa	OUTROEU
-90257	6	Outrage	Capital Lights
-90807	2	Sand Outro	Ngahere Wafer, Thom Haha
-103447	6	Os outros	Kid Abelha
-110553	3	Outro	Stephen
-117757	3	Outro	Genetikk, MoTrip
-125340	6	Outrun	Reckless Love
-125807	2	Ricominciare da me (Outro)	Mr.Rain
-130043	4	Encaixe	OUTROEU
-134747	3	Tente Outra Vez	Raul Seixas
-136219	5	A Vida dos Outros	Pluto
-137190	2	Can't Outrun Your Love	Ellie Holcomb
-141403	4	Outrage	The Interrupters
-148902	5	Mata-Me Outra Vez	Ornatos Violeta
-149350	3	Nisi Bio Tu - Outro	Senidah
-152633	4	Zade	OUTROEU
-157870	4	Outro With Bees	Neko Case
-165802	3	Obliviate	That's Outrageous!
-168734	3	Willkommen in der Schule der magischen Tiere (Outro)	Die Schule der magischen Tiere
-170815	5	Dona Cila	OUTROEU
-174525	4	Outro Final Qualquer	Cassete Pirata
-183329	1	Outro	AnnenMayKantereit
-183330	3	outrun the rain	Reuben And The Dark
-183774	6	RAP SHXT Outro	Adam Calhoun
-192254	4	Outra Vez	Cassete Pirata
-207694	5	I Can't Outrun You	Trace Adkins
-208821	5	Livre Outra Vez	Fernando Iglesias
-209944	9	Once Again (Outra Vez)	Antônio Carlos Jobim
-210062	2	Outrageous	Paul Simon
-213148	2	You Can't Outrun 'Em	Jenny Lewis
-213400	3	A Tua E Eu	OUTROEU
-227425	4	Outro (AKA: I'm a Fool to Want You)	M. Ward
-227885	5	Refuge (Outro)	Canyon City
-239236	2	A Resposta	OUTROEU
-244517	2	Outro (Ja, das wurde auch Zeit)	Farin Urlaub
-250655	3	I Can't Outrun You	Thompson Square
-260833	5	Nuvens	Gabriel Gonti, OUTROEU
-261048	4	Outrageous	Bitter Ruin
-261049	2	Outrun the Moon	Lucero
-262261	3	Steeple Outro	Crowder
-263011	3	Time and Space (Outro)	Lido
-268726	2	Never Look Away (W Spontaneous Outro)	Kevin Jones, People & Songs
-272370	5	Aquele Outro Dia	Daniel Lüdtke
-284449	4	Outrageous	Big K.R.I.T., Dizzy Wright
-288222	2	Can't Outrun You	Alexander Ludwig
-291146	2	Love Outran Me	WorshipMob
-303624	2	Espelho (De Outra Agua)	Paulo Gonzo
-312785	4	Outra Ordem	Felipe Valente
-315120	1	*67	That's Outrageous!
-325373	2	Outrageous Grace	Godfrey Birtill
-332640	6	Outrageous	Awaken Generation, Ian Chew
-332641	2	Outrun The Rain	Rachel Lee Roberts
-340445	2	Outro	Jacob Whitesides
-340446	2	Outrun the Sun	Anachronist
-348693	5	Pra Vida Inteira	OUTROEU
-364198	4	Outrageous	The Rubyz
-367656	6	As Vidas dos Outros	Anaquim
-369790	3	Good Thing/Outroduction	Ford Theatre
-372531	5	Outragers	James Kennedy, James Kennedy and The Underdogs
+3044	4	Outra Vida	Armandinho
+5540	2	Outro	M83
+6393	3	Outro : Ego	BTS
+6968	5	Garotos II - O Outro Lado	Leoni
+7244	4	Outra Noite Que Se Vai	Armandinho
+9187	3	Outrunnin' Your Memory	Luke Combs, Miranda Lambert
+10954	1	Ayala (Outro)	XXXTENTACION
+13617	7	Back One Day (Outro Song)	NEFFEX, TheFatRat
+20778	4	Tudo outra vez	Belchior
+24865	3	Outro: Love Is Not Over	BTS
+27447	3	Outro	NF
+29696	2	Inferno são os outros	Detonautas
+33318	10	Outro Lugar	Milton Nascimento
+38792	7	Hand Of God - Outro	Jon Bellion
+39847	2	OutRight	Wild Party
+39848	2	OUTRUN MYSELF	Jack Kays, Travis Barker
+40698	4	Tidal Wave Outro	Tom Misch, Yussef Dayes
+47684	5	Outros Barbaros	Gilberto Gil
+49333	3	A Outra Rota	Os Paralamas Do Sucesso
+52038	2	Outra beleza	Os Paralamas Do Sucesso
+58082	6	A Outra	Los Hermanos
+62242	3	The Silent Boy Cries (Ripsquadd Outro)	Bladee
+63893	4	Day One (Outro)	Roddy Ricch
+66185	4	Outro	Irina Rimes
+69216	4	Do Outro Lado Da Cidade	Roberto Carlos
+71860	10	Outra Vez	Roberto Carlos
+78032	10	Outros Sonhos	Chico Buarque
+79075	5	suojelusenkeli - outro	pehmoaino
+79929	3	Welcome to Paradise // Outro	grandson
+87201	5	all dogs go to heaven - outro	glaive
+90863	1	Outrun the Bear	Matt Maltese
+94003	3	Coisa de Casa	OUTROEU
+97344	6	Outrage	Capital Lights
+97965	2	Sand Outro	Ngahere Wafer, Thom Haha
+106630	8	A Outra Banda Da Terra	Caetano Veloso
+111483	6	Os outros	Kid Abelha
+111505	9	Outras Palavras	Caetano Veloso
+111506	3	Outro	Caetano Veloso
+118983	3	Outro	Stephen
+126437	3	Outro	Genetikk, MoTrip
+134546	6	Outrun	Reckless Love
+135054	2	Ricominciare da me (Outro)	Mr.Rain
+139590	4	Encaixe	OUTROEU
+144519	3	Tente Outra Vez	Raul Seixas
+146054	5	A Vida dos Outros	Pluto
+147035	2	Can't Outrun Your Love	Ellie Holcomb
+151273	4	Outrage	The Interrupters
+159226	5	Mata-Me Outra Vez	Ornatos Violeta
+159699	3	Nisi Bio Tu - Outro	Senidah
+163204	4	Zade	OUTROEU
+168699	4	Outro With Bees	Neko Case
+176833	3	Obliviate	That's Outrageous!
+179798	3	Willkommen in der Schule der magischen Tiere (Outro)	Die Schule der magischen Tiere
+181939	5	Dona Cila	OUTROEU
+185724	4	Outro Final Qualquer	Cassete Pirata
+194792	1	Outro	AnnenMayKantereit
+194793	3	outrun the rain	Reuben And The Dark
+195259	6	RAP SHXT Outro	Adam Calhoun
+204018	4	Outra Vez	Cassete Pirata
+219692	5	I Can't Outrun You	Trace Adkins
+220833	5	Livre Outra Vez	Fernando Iglesias
+221987	9	Once Again (Outra Vez)	Antônio Carlos Jobim
+222105	2	Outrageous	Paul Simon
+225271	2	You Can't Outrun 'Em	Jenny Lewis
+225524	3	A Tua E Eu	OUTROEU
+239637	4	Outro (AKA: I'm a Fool to Want You)	M. Ward
+240099	5	Refuge (Outro)	Canyon City
+251824	2	A Resposta	OUTROEU
+257138	2	Outro (Ja, das wurde auch Zeit)	Farin Urlaub
+263341	3	I Can't Outrun You	Thompson Square
+273613	5	Nuvens	Gabriel Gonti, OUTROEU
+273828	4	Outrageous	Bitter Ruin
+273829	2	Outrun the Moon	Lucero
+275041	3	Steeple Outro	Crowder
+275791	3	Time and Space (Outro)	Lido
+281508	2	Never Look Away (W Spontaneous Outro)	Kevin Jones, People & Songs
+285152	5	Aquele Outro Dia	Daniel Lüdtke
+297231	4	Outrageous	Big K.R.I.T., Dizzy Wright
+301022	2	Can't Outrun You	Alexander Ludwig
+304015	2	Love Outran Me	WorshipMob
+316555	2	Espelho (De Outra Agua)	Paulo Gonzo
+325716	4	Outra Ordem	Felipe Valente
+328051	1	*67	That's Outrageous!
+338304	2	Outrageous Grace	Godfrey Birtill
+345571	6	Outrageous	Awaken Generation, Ian Chew
+345572	2	Outrun The Rain	Rachel Lee Roberts
+353376	2	Outro	Jacob Whitesides
+353377	2	Outrun the Sun	Anachronist
+361624	5	Pra Vida Inteira	OUTROEU
+377129	4	Outrageous	The Rubyz
+380587	6	As Vidas dos Outros	Anaquim
+382721	3	Good Thing/Outroduction	Ford Theatre
+385462	5	Outragers	James Kennedy, James Kennedy and The Underdogs

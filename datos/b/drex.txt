@@ -1,60 +1,125 @@
-14121	5	Tocarte	C. Tangana, Jorge Drexler
-14403	3	Asilo	Jorge Drexler, Mon Laferte
-15325	3	Nominao	C. Tangana, Jorge Drexler
-19136	9	Por Tu Olor	El Kanka, Jorge Drexler
-24962	4	Guitarra y vos	Jorge Drexler
-28787	5	Siento por Ciento	Cardellino, Jorge Drexler, Sebastian Jantos
-31073	5	Movimiento	Jorge Drexler
-31937	5	Tinta y Tiempo	Jorge Drexler
-32052	5	Universos paralelos	Ana Tijoux, Jorge Drexler
-32395	3	Al otro lado del río	Jorge Drexler
-34481	6	Quimera	Jorge Drexler
-36489	5	Go Wild	Drex Carter
-37892	5	Salvapantallas	Jorge Drexler
-43115	2	Deseo	Jorge Drexler
-44156	9	Las transeúntes	Jorge Drexler
-46870	5	Cinturón Blanco	Jorge Drexler
-58119	5	Sanar	Jorge Drexler
-67622	5	Polvo de estrellas	Jorge Drexler
-69648	6	Antes	Jorge Drexler
-79886	2	Transporte	Jorge Drexler
-80905	3	Bailar en la cueva	Jorge Drexler
-86267	4	12 segundos de oscuridad	Jorge Drexler
-86787	5	Bendito Desconcierto	Jorge Drexler, Martín Buscaglia
-87808	4	Estalactitas	Jorge Drexler
-96514	4	Noctiluca	Jorge Drexler
-101467	3	Hermana duda	Jorge Drexler
-117267	7	Mundo abisal	Jorge Drexler
-128140	4	Zamba del olvido	Jorge Drexler
-129991	6	El otro engranaje	Jorge Drexler
-130085	6	Esfera	Jorge Drexler
-130406	3	Frontera	Jorge Drexler
-137650	2	De amor y de casualidad	Jorge Drexler
-140721	2	Milonga de Ojos Dorados (Alfredo Zitarrosa)	Jorge Drexler, Sebastián Prada
-141777	3	Quien quiera que seas	Jorge Drexler
-143649	5	Uno	Jorge Drexler
-146209	5	Dos colores: Blanco y negro	Jorge Drexler
-148289	3	La nieve en la bola de nieve	Jorge Drexler
-149243	3	Nada menos	Jorge Drexler
-151188	2	Tamborero	Jorge Drexler
-151942	4	Un lugar en tu almohada	Jorge Drexler
-160205	2	Voices in My Mind	Drex Carter, autrioly
-166241	4	Princesa bacana	Jorge Drexler
-174358	5	Oh qué será	Jorge Drexler
-178032	3	Alto el fuego	Jorge Drexler
-178823	6	Camino a La Paloma	Jorge Drexler
-189099	4	Flores en el mar	Jorge Drexler
-192975	4	Santo Santo	Coque Malla, Jorge Drexler
-194483	2	Toíto cái lo traigo andao - Cara B	Jorge Drexler
-194662	4	Un país con el nombre de un río - Cara B	Jorge Drexler
-196809	2	Cerca del mar	Jorge Drexler
-197670	2	El sur del sur	Jorge Drexler
-208827	2	Llueve	Jorge Drexler
-214573	2	Club Tonight - Cara B	Jorge Drexler
-225950	3	La huella de tu mirada	Jorge Drexler
-229687	2	Tu voyeur	Jorge Drexler
-232478	5	Dove sei - Cara B	Jorge Drexler
-234564	9	La aparecida	Jorge Drexler
-235488	2	Murga reggae	Jorge Drexler
-257084	10	Codo Con Codo	Jorge Drexler
-277117	5	Que el soneto nos tome por sorpresa	Jorge Drexler
+14938	5	Tocarte	C. Tangana, Jorge Drexler
+15235	3	Asilo	Jorge Drexler, Mon Laferte
+16241	3	Nominao	C. Tangana, Jorge Drexler
+20328	9	Por Tu Olor	El Kanka, Jorge Drexler
+26618	4	Guitarra y vos	Jorge Drexler
+30613	5	Siento por Ciento	Cardellino, Jorge Drexler, Sebastian Jantos
+33107	5	Movimiento	Jorge Drexler
+34056	5	Tinta y Tiempo	Jorge Drexler
+34181	5	Universos paralelos	Ana Tijoux, Jorge Drexler
+34554	3	Al otro lado del río	Jorge Drexler
+36644	6	Quimera	Jorge Drexler
+38714	5	Go Wild	Drex Carter
+40162	5	Salvapantallas	Jorge Drexler
+45793	2	Deseo	Jorge Drexler
+46971	9	Las transeúntes	Jorge Drexler
+49946	5	Cinturón Blanco	Jorge Drexler
+61618	5	Sanar	Jorge Drexler
+72049	5	Polvo de estrellas	Jorge Drexler
+74439	6	Antes	Jorge Drexler
+80234	2	1987	Jorge Drexler
+80265	3	730 Dias	Jorge Drexler
+80349	8	Abracadabra	Jorge Drexler
+80555	3	Anda	Jorge Drexler
+81051	7	Cai Creo que Cai	Jorge Drexler
+81111	6	Cara B	Jorge Drexler
+81256	2	Club Tonight	Jorge Drexler
+81364	7	Corazón impar	Jorge Drexler
+81424	4	Criticas	Jorge Drexler
+81531	4	De Amor y Casualidad	Jorge Drexler
+81558	5	Décimas para el Guernica	Jorge Drexler
+81606	9	Derrumbe	Jorge Drexler
+81620	7	Despedir a los glaciares	Jorge Drexler
+81725	10	Don de fluir	Jorge Drexler
+81783	3	Dove Sei	Jorge Drexler
+81844	8	Duermevela	Jorge Drexler
+81876	6	Eco	Jorge Drexler
+81933	4	El Fuego y el combustible	Jorge Drexler
+81962	3	El Monte y el Rio	Jorge Drexler
+82062	3	Era de Amar	Jorge Drexler
+82363	2	Fuimos lo que Fuimos	Jorge Drexler
+82390	5	Ganando el Tiempo	Jorge Drexler
+82391	2	Ganas de Ti	Jorge Drexler
+82537	4	Gracias	Jorge Drexler
+82585	7	Habitación 316	Jorge Drexler
+82827	4	Hora	Jorge Drexler
+82829	5	Horas	Jorge Drexler
+83080	5	Igual que Siempre	Jorge Drexler
+83148	5	Inoportuna	Jorge Drexler
+83446	6	La Edad del Cielo	Jorge Drexler
+83459	3	La Infidelidad de la Era informatica	Jorge Drexler
+83471	3	La Luna de rasqui	Jorge Drexler
+83506	5	La Plegaria del paparazzo	Jorge Drexler
+83531	4	La Vida es Más compleja de lo que Parece	Jorge Drexler
+83709	5	Lisboa Madrid	Jorge Drexler
+83873	4	Luna Negra	Jorge Drexler
+83896	3	Madera de Deriva	Jorge Drexler
+83900	3	Madre Tierra	Jorge Drexler
+84030	4	Me Haces Bien	Jorge Drexler
+84140	3	Milonga de Ojos Dorados	Jorge Drexler
+84141	5	Milonga del Moro judio	Jorge Drexler
+84143	5	Milonga paraguaya	Jorge Drexler
+84413	2	No Pienses de Más	Jorge Drexler
+84654	4	Organdi	Jorge Drexler
+84901	6	Pongamos que Hablo de Martinez	Jorge Drexler
+85079	3	Raquel	Jorge Drexler
+85153	5	Rio Abajo	Jorge Drexler
+85292	2	Salvavidas de Hielo	Jorge Drexler
+85358	4	Sea	Jorge Drexler
+85628	5	Soledad	Jorge Drexler
+85987	4	Telefonia	Jorge Drexler
+86282	6	Todo Cae	Jorge Drexler
+86287	5	Todo se transforma	Jorge Drexler
+86289	7	Todos a Sus puestos	Jorge Drexler
+86298	3	Toíto Cai lo Traigo andao	Jorge Drexler
+86323	2	Toque de Queda	Jorge Drexler
+86342	4	Transoceanica	Jorge Drexler
+86343	2	Transporte	Jorge Drexler
+86353	4	Tres Mil Millones de Latidos	Jorge Drexler
+86379	5	Tu	Jorge Drexler
+86391	8	Tu Piel	Jorge Drexler
+86443	2	Un Barco de Sueños	Jorge Drexler
+86453	2	Un Instante Antes	Jorge Drexler
+86468	4	Una Canción me Trajo hasta Aquí	Jorge Drexler
+86515	4	Uruguay Nomas	Jorge Drexler
+86525	2	Vaivén	Jorge Drexler
+87462	3	Bailar en la cueva	Jorge Drexler
+92959	4	12 segundos de oscuridad	Jorge Drexler
+93526	5	Bendito Desconcierto	Jorge Drexler, Martín Buscaglia
+94712	4	Estalactitas	Jorge Drexler
+103882	4	Noctiluca	Jorge Drexler
+109211	3	Hermana duda	Jorge Drexler
+125931	7	Mundo abisal	Jorge Drexler
+137560	4	Zamba del olvido	Jorge Drexler
+139523	6	El otro engranaje	Jorge Drexler
+139632	6	Esfera	Jorge Drexler
+139969	3	Frontera	Jorge Drexler
+147500	2	De amor y de casualidad	Jorge Drexler
+150588	2	Milonga de Ojos Dorados (Alfredo Zitarrosa)	Jorge Drexler, Sebastián Prada
+151657	3	Quien quiera que seas	Jorge Drexler
+153545	5	Uno	Jorge Drexler
+156252	5	Dos colores: Blanco y negro	Jorge Drexler
+158560	3	La nieve en la bola de nieve	Jorge Drexler
+159588	3	Nada menos	Jorge Drexler
+161637	2	Tamborero	Jorge Drexler
+162447	4	Un lugar en tu almohada	Jorge Drexler
+171129	2	Voices in My Mind	Drex Carter, autrioly
+177278	4	Princesa bacana	Jorge Drexler
+185554	5	Oh qué será	Jorge Drexler
+189297	3	Alto el fuego	Jorge Drexler
+190120	6	Camino a La Paloma	Jorge Drexler
+200796	4	Flores en el mar	Jorge Drexler
+204765	4	Santo Santo	Coque Malla, Jorge Drexler
+206290	2	Toíto cái lo traigo andao - Cara B	Jorge Drexler
+206475	4	Un país con el nombre de un río - Cara B	Jorge Drexler
+208659	2	Cerca del mar	Jorge Drexler
+209536	2	El sur del sur	Jorge Drexler
+220842	2	Llueve	Jorge Drexler
+226705	2	Club Tonight - Cara B	Jorge Drexler
+238155	3	La huella de tu mirada	Jorge Drexler
+241915	2	Tu voyeur	Jorge Drexler
+244816	5	Dove sei - Cara B	Jorge Drexler
+246959	9	La aparecida	Jorge Drexler
+247958	2	Murga reggae	Jorge Drexler
+269861	10	Codo Con Codo	Jorge Drexler
+289899	5	Que el soneto nos tome por sorpresa	Jorge Drexler

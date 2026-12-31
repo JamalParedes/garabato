@@ -1,416 +1,475 @@
 611	4	La Bachata	Manuel Turizo
 797	1	Vaina Loca	Manuel Turizo, Ozuna
 1431	5	Déjala Que Vuelva	Manuel Turizo, Piso 21
-1785	3	La Distancia	Manuel Medrano
-1851	3	Quiéreme Mientras Se Pueda	Manuel Turizo
-1913	2	Una y Otra Vez	Manuel Medrano
-1967	4	Bajo El Agua	Manuel Medrano
-1981	1	Bongo Bong	Manu Chao
-2611	3	Una Lady Como Tú	Manuel Turizo
-2681	2	Bella Ciao	Manu Pilas
-3089	1	Afuera Del Planeta	Manuel Medrano
-3320	2	Los Cachos	Manuel Turizo, Piso 21
-3521	1	We Know The Way	Disney, Lin-Manuel Miranda, Opetaia Foa'i
-3646	5	Culpables	Manuel Turizo
-3671	6	Donde Nadie Pueda Ir	Manuel Medrano
-4141	4	A Winter's Ball	Leslie Odom Jr., Lin-Manuel Miranda, Original Broadway Cast of Hamilton
-4420	3	La Nota	Manuel Turizo, Myke Towers, Rauw Alejandro
-4460	4	Manusia Biasa (CLB)	Yovie & Nuno
-4461	4	Manusia Kuat	Tulus
-4644	5	Tengo Ganas	Víctor Manuelle
-5105	6	Manusia Bodoh	Ada Band
-6068	8	Take a Break	Anthony Ramos, Lin-Manuel Miranda, Phillipa Soo
-6590	5	La mujer que bota fuego	Manuel Medrano, Natalia Jiménez
-6731	3	Pero Te Vas A Arrepentir	José Manuel Zamacona, K-Paz De La Sierra
-6911	6	The World Was Wide Enough	Leslie Odom Jr., Lin-Manuel Miranda, Original Broadway Cast of Hamilton
-7039	5	Aleluya	Manuel Turizo, Reik
-7201	1	Desaparecido	Manu Chao
-7886	3	Uno X Uno	Manuel Carrasco
-8039	4	Apiádate de Mi	Víctor Manuelle
-9350	3	GAS GAS GAS	Manuel
-9395	2	He Tratado	Víctor Manuelle
-9760	3	Que Nadie	Malú, Manuel Carrasco
-9880	3	Stay Alive - Reprise	Anthony Ramos, Lin-Manuel Miranda, Original Broadway Cast of Hamilton
-10079	4	We Know The Way - Finale	Disney, Lin-Manuel Miranda, Opetaia Foa'i
-11346	1	Ya No	Manuel Carrasco
-12115	2	Mala Costumbre	Manuel Turizo, Wisin & Yandel
-12140	4	Mentira	Manu Chao
-13562	6	Mala y Peligrosa	Bad Bunny, Víctor Manuelle
-13663	2	Nenita	Manuel Medrano
-14282	5	You're Welcome	Disney, Jordan Fisher, Lin-Manuel Miranda
-14354	3	All Alone	Gorillaz, Martina Topley-Bird, Roots Manuva
-14703	2	Esclavo de Tus Besos	Manuel Turizo, Ozuna
-15066	2	La Vida Tombola	Manu Chao
-15185	3	Maldita Foto	Manuel Turizo, TINI
-15776	2	Todo Estaba Bien	Carlos Sadness, Manuel Medrano
-16044	2	Amor en Coma	Maluma, Manuel Turizo
-16264	2	Complicidad	Manuel Medrano, Vanesa Martín
-16936	3	Mi Otra Mitad	Manuel Medrano
-16947	3	Minha galera	Manu Chao
-18739	1	La Primavera	Manu Chao
-19275	3	Senegal Fast Food	Amadou & Mariam, Manu Chao
-19966	5	Bukan Cinta Manusia Biasa	Dewa 19
-20067	5	¿Cómo Hacer Para Olvidarte?	Manuel Medrano
-20186	4	Dos Oruguitas - Instrumental	Lin-Manuel Miranda
-21003	5	Nada Ha Cambiado	Manuel Turizo
-22802	2	In the Heights	'In The Heights' Original Broadway Company, Lin-Manuel Miranda
-22920	3	La Marea	Manu Chao
-25346	4	Lágrimas de oro	Manu Chao
-25531	2	Me Quedo Contigo (Si Me Das A Elegir)	Manu Chao
-25588	1	Moonlight Avenue	Klelia Renesi, Manu Chao, Ti.po.ta
-27042	6	Buena	Manuel Medrano
-27156	4	Cómo Haces	Manuel Medrano, Santiago Cruz
-27408	7	El Swing De La Propuesta	Manuel Medrano
-28387	2	No Encuentro Palabras	Abraham Mateo, Manuel Turizo
-28855	5	Soy Afortunado	Manuel Carrasco
-29522	5	ALGO DEL VACÍO	MANU OLIVA, WOS
-30962	4	Mama Call	Manu Chao
-31078	2	multiverse	Maya Manuela, PEMBROKE
-34016	3	Manuela - Portuguese	Julio Iglesias
-34358	8	Penelope	Joan Manuel Serrat
-34407	1	Por el suelo	Manu Chao
-35549	5	Al Final De Este Viaje En La Vida	Los Bunkers, Manuel García
-35949	2	Cielito De Abril	Manuel García, Mon Laferte
-36033	1	Cuando Te Pensaba	Manuel Medrano
-36285	3	Esos Locos Bajitos	Joan Manuel Serrat
-37034	5	La vie à 2	Manu Chao
-37220	3	Luna y sol	Manu Chao
-37259	4	Manusia	David Bayu
-37324	1	Mi Vida	Manu Chao
-38003	4	Siendo Uno Mismo	Manuel Carrasco
-38769	2	Yo Sólo Nado Contigo	Manuel Medrano
-38849	1	A Cosa	Manu Chao
-40466	3	La despedida	Manu Chao
-42695	2	Bienvenida a Tijuana	Manu Chao
-43230	4	Dos Amores	Manuel Ascanio
-44140	3	La Saeta	Joan Manuel Serrat
-44430	4	Merry Blues	Manu Chao
-44744	3	One Of A Kind	Juan de Marcos González, Lin-Manuel Miranda
-45177	5	Señora	Joan Manuel Serrat
-46119	2	Words of Truth	Manu Chao
-46339	1	Algundiavacaer	Chalart58, Manu Chao
-47077	1	Denia	Manu Chao
-47261	4	El viento	Manu Chao
-48087	4	Keep the Beat	Lin-Manuel Miranda, Ynairaly Simo
-48459	2	Manusia Biasa	Radja
-49283	1	Schuld war nur der Bossa Nova	Manuela
-52407	5	La Cabrita	Manuel Bonilla
-52435	3	La vecina del patio	Chalart58, Manu Chao, Matah
-52699	6	Manuel	Ed Motta
-54887	5	Algo Personal	Calle 13, Joan Manuel Serrat
-55216	4	Bishakto Manush	Fossils
-55525	5	Como una Estrella	Víctor Manuelle
-55709	3	Dispara Lentamente	Manuel Carrasco
-57199	2	Manu dans l'cul	Saez
-57496	5	No Hago Otra Cosa Que Pensar en Ti	Joan Manuel Serrat, Joaquín Sabina
-57659	4	One More Song	Lin-Manuel Miranda
-58798	4	Tiempo	Manuel Turizo
-58977	2	Vagabundear	Joan Manuel Serrat
-59273	5	Yo Te Vi Pasar	Manuel Carrasco
-59512	5	All Things To All Men	Roots Manuva, The Cinematic Orchestra
-59850	4	Bixo	Manu Chao
-60241	3	Cuando Brille el Sol	Manuel España, Melocos
-60301	6	De Vez en Cuando la Vida	Joan Manuel Serrat
-60356	2	Despedida y cierre	Manuel Carrasco, Vanesa Martín
-60550	3	El Cobarde	Víctor Manuel
-62008	3	Manuel Raquel	Tam Tam Go!
-62009	2	Manusia Biasa	Dewa 19
-62682	5	Promiscuity	Manu Chao
-63456	5	The Family Madrigal - Instrumental	Lin-Manuel Miranda
-64425	1	Aprieta	Manuel Carrasco
-66937	2	Manuela	Jacques Herb
-67692	3	Pueblo Blanco	Joan Manuel Serrat
-70389	3	... De Carton Piedra	Joan Manuel Serrat
-70689	3	Es Caprichoso el Azar	Joan Manuel Serrat, Noa
-70828	3	Fighting For?	Roots Manuva
-72570	3	Nanas de la Cebolla	Joan Manuel Serrat
-72981	1	Phone In Heaven	Mike Manuel
-73270	3	Rumba de Barcelona	Manu Chao
-74922	4	A Usted	Joan Manuel Serrat
-75251	4	Bailar El Viento	Manuel Carrasco
-75532	3	Cabinet Battle 3	Lin-Manuel Miranda
-75838	4	Cuma Manusia	Kerispatih
-78495	3	Papito	Manu Chao
-78616	8	Poema de Amor	Joan Manuel Serrat
-78735	2	Quiero Estar A Tu Lado	Manuel Carrasco
-80001	3	(Underneath the) Lovely London Sky	Lin-Manuel Miranda
-81323	8	Cheering For Me Now	John Kander, Lin-Manuel Miranda
-83615	2	Manduda Bayon	Henry Manullang
-83621	3	Manuela Run	TOTO
-83622	3	Manusia Sejuta Perkara	Bondan Prakoso, Fade2Black
-83741	3	Mint egy filmben	Manuel
-84371	4	Porque la Queria	Joan Manuel Serrat
-84398	7	Princesa	Joan Manuel Serrat, Joaquín Sabina
-84863	2	Siempre Fuertes	Manuel Carrasco
-85663	1	Tristeza Maleza	Manu Chao
-87682	4	Echao Pa Lante	Luifer Cuello, Manuel Julian Martinez
-88336	4	He Andado Muchos Caminos	Joan Manuel Serrat
-89202	2	La Vacaloca	Manu Chao
-89613	3	Mala Vida	Manu Chao
-90433	5	Poco Antes de Que Den las Diez	Joan Manuel Serrat
-90453	2	Por Donde Saldra El Sol?	Manu Chao
-92445	3	Y el Amor	Joan Manuel Serrat, Luis Eduardo Aute
-93684	3	Corazon De Bachata	Juan Manuel
-95502	4	Kayak	Farruko, Manuel Turizo
-98516	4	Una de Piratas	Joan Manuel Serrat
-102012	3	J'ai besoin de la lune	Manu Chao
-102298	5	La Rosa	Cia. Petit Príncep, Manu Guix
-102888	4	Menos Tu Vientre	Joan Manuel Serrat
-103452	2	Otro Mundo	Manu Chao
-104687	4	Take Her In Your Arms	Andy M. Stewart and Manus Lunny
-106017	3	A Santiago Voy	Esteban & Manuel, Novedades Carminha
-108636	3	Hoy Por Ti, Mañana Por Mi	Joan Manuel Serrat, Joaquín Sabina
-108904	3	If I Could Give All My Love -Or- Richard Manuel Is Dead	Counting Crows
-109844	4	Manual para Conquistar a Claudia	Armando Palomas
-110705	1	Pinocchio (Viaggio in Groppa al Tonno)	Manu Chao
-110759	4	Por Ella	José Manuel Soto
-111011	2	Riptide	Manu Rios
-113125	1	13 Días	Manu Chao
-117594	1	Odeio	Manu Gavassi
-118838	2	Sozinha	Manu Gavassi
-119156	2	Te Veo Entre La Gente	Manuel Carrasco
-121973	3	Dia Adalah Pusaka Sejuta Umat Manusia Yang Ada Di Seluruh Dunia	Naif
-122307	2	En la Noche	Amparanoia, Manu Chao
-122902	3	Gora Herria	Joseba Tapia, Manu Chao, Negu Gorriak
-124541	1	Mama and Jesus	Mike Manuel
-125785	7	Retrato	Joan Manuel Serrat
-126165	5	Si La Muerte Pisa Mi Huerto	Joan Manuel Serrat
-126184	4	Sian Mulana Pe	Jen manurung
-127278	1	Todo Lo Sabe El Señor	Manuel Bonilla
-129276	1	Cicatriz	Manu Gavassi
-129981	4	El Kitapena	Manu Chao
-134279	6	Sólo Le Pido a Dios	Víctor Manuel
-135481	4	Vallenato Reggae	Luifer Cuello, Manuel Julián
-136536	2	Ara Que Tinc Vint Anys	Joan Manuel Serrat
-139991	2	La Romeria	Víctor Manuel
-141776	2	Quien Puso Mas	Víctor Manuel
-143612	2	Una Mujer Desnuda y en Lo Oscuro	Joan Manuel Serrat
-144980	8	Balada de Otoño	Joan Manuel Serrat
-145719	7	Comiat	Cia. Petit Príncep, Manu Guix
-145916	2	Danko / Manuel	Jason Isbell and the 400 Unit
-148250	5	La Boca	Joan Manuel Serrat
-148338	4	Las Moscas	Joan Manuel Serrat
-148836	4	Mala Fama	Manu Chao
-152088	6	Vull Ser el Teu Amic	Cia. Petit Príncep, Manu Guix
-155279	5	Guitarra del Meson	Joan Manuel Serrat
-156462	1	La Planta 14	Víctor Manuel
-157025	3	Mama Cuchara	Manu Chao
-157041	3	Manuela	Ketekalles, Maruja Limón
-157049	2	María Coraje	Víctor Manuel
-158027	4	Piel de Manzana	Joan Manuel Serrat
-159414	3	Terra Endins	Manu Chao, Txarango
-159478	1	The Bleedin Clown	Manu Chao
-161854	1	Canco de Matinada	Joan Manuel Serrat
-161922	6	Cero	Georgina, Manuel Carrasco
-162680	2	El Mendigo	Víctor Manuel
-162690	3	El Titiritero	Joan Manuel Serrat
-162722	2	En Coulliure	Joan Manuel Serrat
-162755	2	Entiendo	Manuel Carrasco
-163396	3	Hagamos un Trato	Joan Manuel Serrat
-164940	2	Los Cazahuates	Joan Sebastian, José Manuel Figueroa
-165149	2	Manu Chao	Les Wampas
-165366	5	Monsieur Dupont	Manuela
-165702	4	Noches De Bohemia	Manu Tenorio, Nuria Fergó
-166307	2	Que Bonito es Badalona	Joan Manuel Serrat
-166849	3	Si Miras A Tu Alrededor	Manuel Carrasco
-168202	3	Ua E Manumalo	Peace Chapel
-169549	2	Atpogā manu kreklu	Ainars Mielavs
-169626	5	Bailarina	Víctor Manuel
-169937	5	Boulevard Of Broken Dreams	Manuellsen, Vega
-170681	4	Different League	Manu Crooks
-171042	2	En Tres Minuts	Manu Guix
-171086	3	Espera Un Momento	Josemi Carmona, Manuel Carrasco, Miguel Poveda
-171321	3	Firman Jadi Manusia	Grezia Epiphania
-173055	2	La Madre	Víctor Manuel
-173113	4	Las Malas Compañias	Joan Manuel Serrat, Les Luthiers
-173428	6	Los Fantasmas del Roxy	Joan Manuel Serrat
-173538	3	Lu jornu ca cantavanu li manu	Olivia Sellerio
-173811	2	Milano Con La Peste	Manuel Agnelli
-176877	3	Umbrio por la Pena	Joan Manuel Serrat
-179456	5	Digo Amor y Digo Libertad	Víctor Manuel
-182334	2	Luna	Miguel Ríos, Víctor Manuel
-183549	3	Plany al Mar	Joan Manuel Serrat, Sílvia Pérez Cruz
-183722	3	Querida	Joan Manuel Serrat
-184166	9	Se Tu Non Ci Fossi (Finale) - Da "Pocahontas"/Colonna Sonora Originale	Manù, Massimo Di Cataldo
-185025	3	Tengo Experiencia	Manuel Lombo
-188186	3	Cuenta Conmigo - En El Luna Park - Argentina	Joan Manuel Serrat, Joaquín Sabina
-190953	6	Les milles paillettes	Manu Chao
-191116	3	Llego con Tres Heridas	Joan Manuel Serrat
-191938	1	No solo en China hay futuro	Manu Chao
-192631	1	Quemando Mentiras	Manuel Capella
-192858	3	Romancillo de Mayo	Joan Manuel Serrat
-193867	1	Te tromper	Manu Chao
-195951	2	Angel Just For Me	Mike Manuel
-197125	3	Cruzar Los Brazos	Víctor Manuel
-198653	2	Hijo de la Luz y de la Sombra	Joan Manuel Serrat
-200317	4	Manuscrito en Invierno	Carlos Sadness, David Otero
-201917	2	Say It	Johnny Manuel
-205157	2	Besar Allahku	Henry Manuputty
-205200	6	Bienaventurados	Joan Manuel Serrat
-205522	3	Canço de Bressol	Joan Manuel Serrat
-206012	6	Dale Dale Barcelona	Juan Manuel Oleagoitia
-206064	2	Das Lied von Manuel	Manuel & Pony
-208026	3	In manus tuas pater - Accompaniment	Taizé
-208454	3	Kun aika on	Eva + Manu
-208465	3	L'amore merita	Greta Manuzi, Roberta Pompa, Simonetta Spiri
-208836	3	Lo Sposo Sulla Torta	Manuel Agnelli
-209212	2	Meio Sorriso	Manu Gavassi
-210013	2	Operators Manual	Buzzcocks
-210176	2	Pena Mora	Joan Manuel Serrat, Juanito Valderrama
-210599	5	Ridin'	Manu Crooks
-211282	4	Soneto a Mama	Joan Manuel Serrat
-214849	7	De Parto	Joan Manuel Serrat
-215281	1	El Reo	Gambit, Karamelo Santo, Manu Chao
-215282	2	El retrato de Manuela	Chava Flores
-217752	3	Los Macarras de la Moral	Joan Manuel Serrat
-219134	3	Quasi una Dona	Joan Manuel Serrat
-220981	3	Todas Son Como Tu	Víctor Manuel
-223568	5	Decir Amigo	Joan Manuel Serrat
-223970	4	El Meu Carrer	Joan Manuel Serrat, Miguel Poveda
-224066	4	Eternamente Manuela	Alejandro Martínez
-226274	4	Llegar a Viejo	Joan Manuel Serrat
-226318	2	Lontano da te	Manuel Randi
-227481	3	Pare	Joan Manuel Serrat
-227482	2	Parece Mentira	Manny Manuel
-228366	5	Signorina Mani Avanti	Manuel Agnelli
-228873	3	Susanna	Joan Manuel Serrat
-229511	5	Tiempo de Lluvia	Joan Manuel Serrat
-229791	4	Under Pressure	Manu Crooks
-231698	4	Campesina	Joan Manuel Serrat
-232025	5	Conillet de Vellut	Joan Manuel Serrat
-232034	2	Conto de Fadas	Manu Gavassi
-232635	3	El Horizonte	Joan Manuel Serrat
-232656	6	El Tren de Madera	Víctor Manuel
-232689	3	Empty	Eva + Manu
-233538	4	Hera	Alejandro Filio, Victor Manuel
-233608	2	Historia De Un Amor	Manuel Olivera Almada
-235270	4	Menos Mal	Manuel Carrasco
-235344	5	Mis Gaviotas	Joan Manuel Serrat
-238173	4	To Metua Vahine	Nora Manu, O Tahiti E, Teiva LC
-238230	3	Tra Mille Anni Mille Anni Fa	Manuel Agnelli
-239920	2	Bidekhot Apun Manuh	Saju
-240507	5	Con Que Pagaremos	Manuel Bonilla
-241147	3	En Cualquier Lugar	Joan Manuel Serrat
-242068	7	Historia de Vampiros	Joan Manuel Serrat
-243375	4	Lo Bello De Mirarte	Manuel Carrasco
-243444	3	Los Debutantes	Joan Manuel Serrat
-246637	2	Trance Manual	John Vanderslice
-248288	4	Benito	Joan Manuel Serrat
-248898	2	Conversando con la Noche y con el Viento	Joan Manuel Serrat
-249968	2	Garoto Errado	Manu Gavassi
-250194	2	Guantanamera	Manuela
-250398	2	Herido de Amor	Joan Manuel Serrat
-250461	3	Historia Conocida	Joan Manuel Serrat
-251996	5	Manusia	MALIQ & D'Essentials
-252059	2	Me gustan las mujeres locas	El Jose, Manuel de La Corrala
-252500	4	No Me Hagas Sufrir	La Factoria, Manny Manuel
-252888	4	Para Olvidar un Amor	José Manuel Soto
-253679	2	Shohoj Manush	Nonta Biskut
-254711	4	There Is Nobody Like You	Eva + Manu
-256214	1	Ang Manugang At Biyenan	D' Big 3 Sullivans
-256868	2	Caminito de la Obra (... Historia por Rumba)	Joan Manuel Serrat
-257465	2	Detras, Esta la Gente	Joan Manuel Serrat
-257742	2	El Cuerpo Me Pide	Elvis Crespo, Víctor Manuelle
-258178	3	Gamberra (Directo Sala Changó Madrid)	Belo Y Los Susodichos, Juan Manuel Cifuentes
-259813	3	Leaving Eggersriet	Manuel Stahlberger
-260019	2	Lord Leicester aus Manchester	Manuela
-260338	3	Mensajes de Amor de Curso Legal	Joan Manuel Serrat
-265342	4	Curriculum	Joan Manuel Serrat
-267517	4	Jingga Senja Dan Lalu Lalang Manusia	Korekayu
-268298	1	Manual Labor	Billy Joe Shaver
-268302	3	Maravilla	Joan Manuel Serrat
-272017	2	A Cavall del Vent	Manu Guix
-272289	2	Amor a todo gas	Manuel Malou, Nilo MC, Peret
-273298	6	Cuando Me Vaya	Joan Manuel Serrat
-275515	3	La Mala Racha	Joan Manuel Serrat
-275530	5	La Puerta Abierta	Manu Tenorio
-276001	6	Manu	Renaud
-276002	6	Manu vippaa muutama markka	Irwin Goodman
-276859	5	Pam Pum Pam	Manuel Agnelli
-276882	1	Parque Berlin	Víctor Manuel
-279059	4	Voy	Manuel Carrasco
-281418	1	En la Vida Todo Es Ir	Joan Manuel Serrat
-283793	2	Miami	Alexandra Stan, Manuel Riva
-287302	2	2 Manusia	Dendy Mikes
-288573	1	Dale Que Dale	Joan Manuel Serrat, Miguel Poveda
-290753	3	La Mala Hora	Manuel Malou
-290883	4	Les bières aujourd'hui s'ouvrent manuellement	Miossec
-291030	1	Llueve Sin Descanso	Manuel Carrasco
-291261	4	Manusia Sempurna	Awi Rafael, Ayai
-292279	5	Puedes Ser Libre	Manuel Carrasco
-297697	2	In cosa credi (le nostre piccole armi)	Manuel Agnelli, Pacifico
-298612	3	Manuela	India Martinez
-298746	3	Milonga de Manuel Flores	Eduardo Darnauchans
-300287	6	Sonidos de la Navidad Ii: Villancicos de Gloria / Ay, Ay, Ay/ Al Rey de los Oles/ Niño Manué/ Con Mi Borriquillo	Raya Real
-300299	1	Sota un Cirerer Florit	Joan Manuel Serrat
-302869	3	Cerca del Agua	Joan Manuel Serrat
-303536	2	El Drapaire	Joan Manuel Serrat
-305637	2	Manuscript	Al Stewart
-305638	2	Manush Manusher Janya	Bhupen Hazarika
-306342	4	Otro Ocupa Mi Lugar	Manuel Lombo, Pastora Soler
-306537	5	Por El Amor De Una Mujer	Manny Manuel
-307762	4	The Lucky one	Manuel Fervenza
-308150	3	Tus Cartas Son un Vino	Joan Manuel Serrat
-308954	5	A Ti, Manuela...	Camilo Sesto
-310164	3	Dumme sterben niemals aus	Manuela
-310248	1	Els Titelles	Joan Manuel Serrat
-311521	2	Junto A Ti	Manuel Bonilla
-311655	3	La Carmeta	Joan Manuel Serrat
-312007	4	Love And Kisses	Manuela
-312752	4	Operating Manual for Spaceship Earth	Donovan
-314943	3	Ya No Tengas Miedo	Manuel Carrasco
-315100	4	20 de Marc	Joan Manuel Serrat
-316469	3	El Testament D'Amelia	Joan Manuel Serrat
-317036	5	Haz Llover Vida	Carlos Manuelle
-318233	3	Mare Lola	Joan Manuel Serrat
-322027	4	Como Pretendes	Manu Tenorio
-322927	4	Fuego	Manny Manuel
-324804	6	Mien Natuur	Andre Manuel
-324916	4	Mujer de Calama	Víctor Manuel
-326064	2	Si Me Matan, Bueno	Joan Manuel Serrat
-326707	2	The Ghost of Richard Manuel	Steppin' In It
-331001	6	Insolado	Manuel Moretti, Superlasciva
-331886	3	Manuel	Mieke
-331887	4	Manusia Tak Sempurna	Febinda Tito
-333301	6	Schneemann	Manuela
-335686	2	All I Can See	Eva + Manu
-336822	2	Dame La Mano	Víctor Manuel
-337259	3	El Teu Angel de la Guarda	Joan Manuel Serrat
-338124	4	Herzklopfen	Manuela
-338174	4	Historia de Manuelito	Guillermo Anderson
-340168	3	No Pegas Conmigo	Luifer Cuello, Manuel Julian Martinez
-342060	7	The Manual	Eddy Kim
-342534	4	Una Guitarra	Joan Manuel Serrat
-342907	2	Where Are You (Tonight I Wonder)	Andy M. Stewart and Manus Lunny
-343884	5	Balada Per un Trobador	Joan Manuel Serrat
-345177	2	El Milagrito	Luifer Cuello, Manuel Julian Martinez
-347063	4	La Dama D'Arago	Joan Manuel Serrat
-347083	2	La Mort de L'Avi	Joan Manuel Serrat
-347625	3	Mareado	Manussian
-347699	4	Menuda	Joan Manuel Serrat
-347957	2	My Love	Richard Manuel, Rick Danko
-349051	4	Salam Rashid	Joan Manuel Serrat
-351526	2	Aixo S'Esta Ensorrant	Joan Manuel Serrat
-352815	3	Die goldene Zeit	Manuela Und Drafi
-353576	4	Gestohlene Orangen	Manuela
-355150	1	Lili Marleen	Manuela
-355417	4	Manual Do Gelo	Despe E Siga
-355448	4	Masa Depan Manusia	Iksan Skuter
-356928	4	She Knows	Rick Danko and Richard Manuel
-358118	3	Todo Es Diferente	Luifer Cuello, Manuel Julian Martinez
-359935	3	Boing, Boing die Liebe	Manuela
-362461	5	In meinem Kalender	Manuela
-362637	2	Je n'veux pas rester sage	Manu
-363190	6	Lollipop	Manuela
-363548	3	Mi Pastor Querido	Manuel Bonilla
-364213	2	Oye, Manuela	Teresa Parodi
-364405	5	Por Eso Estoy Aqui	Víctor Manuel
-367368	2	Al Presidente de Chile, Salvador Allende	Víctor Manuel
-367473	4	Alto Vuelo	Manuel Monestel
-369390	5	Farewell	Manuela
-370084	7	Hey Boy, lass doch den Whisky	Manuela
-370554	4	Ich fall' aus allen Wolken	Manuela
-374197	2	The Ghost of Richard Manuel	Mike + Ruthy
-375331	2	Wirf deine Liebe niemals fort	Manuela
-375356	1	Wo man liebt	Manuela
-375592	5	Zwei Schatten an deinem Fenster	Manuela
+1807	3	La Distancia	Manuel Medrano
+1882	3	Quiéreme Mientras Se Pueda	Manuel Turizo
+1954	2	Una y Otra Vez	Manuel Medrano
+2017	4	Bajo El Agua	Manuel Medrano
+2031	1	Bongo Bong	Manu Chao
+2698	3	Una Lady Como Tú	Manuel Turizo
+2774	2	Bella Ciao	Manu Pilas
+3231	1	Afuera Del Planeta	Manuel Medrano
+3567	2	Los Cachos	Manuel Turizo, Piso 21
+3807	2	The Manuscript	Taylor Swift
+3868	1	We Know The Way	Disney, Lin-Manuel Miranda, Opetaia Foa'i
+4006	5	Culpables	Manuel Turizo
+4031	6	Donde Nadie Pueda Ir	Manuel Medrano
+4501	4	A Winter's Ball	Leslie Odom Jr., Lin-Manuel Miranda, Original Broadway Cast of Hamilton
+4780	3	La Nota	Manuel Turizo, Myke Towers, Rauw Alejandro
+4820	4	Manusia Biasa (CLB)	Yovie & Nuno
+4821	4	Manusia Kuat	Tulus
+5004	5	Tengo Ganas	Víctor Manuelle
+5465	6	Manusia Bodoh	Ada Band
+6536	8	Take a Break	Anthony Ramos, Lin-Manuel Miranda, Phillipa Soo
+7107	5	La mujer que bota fuego	Manuel Medrano, Natalia Jiménez
+7267	3	Pero Te Vas A Arrepentir	José Manuel Zamacona, K-Paz De La Sierra
+7455	6	The World Was Wide Enough	Leslie Odom Jr., Lin-Manuel Miranda, Original Broadway Cast of Hamilton
+7592	5	Aleluya	Manuel Turizo, Reik
+7754	1	Desaparecido	Manu Chao
+8439	3	Uno X Uno	Manuel Carrasco
+8593	4	Apiádate de Mi	Víctor Manuelle
+9969	3	GAS GAS GAS	Manuel
+10024	2	He Tratado	Víctor Manuelle
+10446	3	Que Nadie	Malú, Manuel Carrasco
+10583	3	Stay Alive - Reprise	Anthony Ramos, Lin-Manuel Miranda, Original Broadway Cast of Hamilton
+10794	4	We Know The Way - Finale	Disney, Lin-Manuel Miranda, Opetaia Foa'i
+12112	1	Ya No	Manuel Carrasco
+12881	2	Mala Costumbre	Manuel Turizo, Wisin & Yandel
+12906	4	Mentira	Manu Chao
+14359	6	Mala y Peligrosa	Bad Bunny, Víctor Manuelle
+14465	2	Nenita	Manuel Medrano
+15103	5	You're Welcome	Disney, Jordan Fisher, Lin-Manuel Miranda
+15180	3	All Alone	Gorillaz, Martina Topley-Bird, Roots Manuva
+15564	2	Esclavo de Tus Besos	Manuel Turizo, Ozuna
+15952	2	La Vida Tombola	Manu Chao
+16080	3	Maldita Foto	Manuel Turizo, TINI
+16727	2	Todo Estaba Bien	Carlos Sadness, Manuel Medrano
+17028	2	Amor en Coma	Maluma, Manuel Turizo
+17268	2	Complicidad	Manuel Medrano, Vanesa Martín
+17990	3	Mi Otra Mitad	Manuel Medrano
+18001	3	Minha galera	Manu Chao
+19903	1	La Primavera	Manu Chao
+20042	4	Manuel santillan el Leon	Los Fabulosos Cadillacs
+20476	3	Senegal Fast Food	Amadou & Mariam, Manu Chao
+21213	5	Bukan Cinta Manusia Biasa	Dewa 19
+21320	5	¿Cómo Hacer Para Olvidarte?	Manuel Medrano
+21447	4	Dos Oruguitas - Instrumental	Lin-Manuel Miranda
+22326	5	Nada Ha Cambiado	Manuel Turizo
+24295	2	In the Heights	'In The Heights' Original Broadway Company, Lin-Manuel Miranda
+24420	3	La Marea	Manu Chao
+27023	4	Lágrimas de oro	Manu Chao
+27213	2	Me Quedo Contigo (Si Me Das A Elegir)	Manu Chao
+27271	1	Moonlight Avenue	Klelia Renesi, Manu Chao, Ti.po.ta
+28809	6	Buena	Manuel Medrano
+28925	4	Cómo Haces	Manuel Medrano, Santiago Cruz
+29191	7	El Swing De La Propuesta	Manuel Medrano
+30197	2	No Encuentro Palabras	Abraham Mateo, Manuel Turizo
+30685	5	Soy Afortunado	Manuel Carrasco
+31381	5	ALGO DEL VACÍO	MANU OLIVA, WOS
+32980	4	Mama Call	Manu Chao
+33113	2	multiverse	Maya Manuela, PEMBROKE
+36178	3	Manuela - Portuguese	Julio Iglesias
+36520	8	Penelope	Joan Manuel Serrat
+36569	1	Por el suelo	Manu Chao
+37718	5	Al Final De Este Viaje En La Vida	Los Bunkers, Manuel García
+38138	2	Cielito De Abril	Manuel García, Mon Laferte
+38228	1	Cuando Te Pensaba	Manuel Medrano
+38502	3	Esos Locos Bajitos	Joan Manuel Serrat
+39273	5	La vie à 2	Manu Chao
+39462	3	Luna y sol	Manu Chao
+39502	4	Manusia	David Bayu
+39569	1	Mi Vida	Manu Chao
+40278	4	Siendo Uno Mismo	Manuel Carrasco
+41066	2	Yo Sólo Nado Contigo	Manuel Medrano
+41151	1	A Cosa	Manu Chao
+41189	2	Acuérdate de mí	Joaquín Sabina, Joan Manuel Serrat
+42901	3	La despedida	Manu Chao
+43165	3	Manual para héroes o canallas	Joaquín Sabina
+45133	5	Aquellas pequeñas cosas	El Canto del Loco, Joan Manuel Serrat
+45312	2	Bienvenida a Tijuana	Manu Chao
+45918	4	Dos Amores	Manuel Ascanio
+46943	3	La Saeta	Joan Manuel Serrat
+47289	4	Merry Blues	Manu Chao
+47652	3	One Of A Kind	Juan de Marcos González, Lin-Manuel Miranda
+48144	5	Señora	Joan Manuel Serrat
+49163	2	Words of Truth	Manu Chao
+49398	1	Algundiavacaer	Chalart58, Manu Chao
+50158	1	Denia	Manu Chao
+50350	4	El viento	Manu Chao
+51194	4	Keep the Beat	Lin-Manuel Miranda, Ynairaly Simo
+51575	2	Manusia Biasa	Radja
+52442	1	Schuld war nur der Bossa Nova	Manuela
+55623	5	La Cabrita	Manuel Bonilla
+55655	3	La vecina del patio	Chalart58, Manu Chao, Matah
+55922	6	Manuel	Ed Motta
+58155	5	Algo Personal	Calle 13, Joan Manuel Serrat
+58498	4	Bishakto Manush	Fossils
+58832	5	Como una Estrella	Víctor Manuelle
+59033	3	Dispara Lentamente	Manuel Carrasco
+60624	2	Manu dans l'cul	Saez
+60950	5	No Hago Otra Cosa Que Pensar en Ti	Joan Manuel Serrat, Joaquín Sabina
+61121	4	One More Song	Lin-Manuel Miranda
+62330	4	Tiempo	Manuel Turizo
+62527	2	Vagabundear	Joan Manuel Serrat
+62842	5	Yo Te Vi Pasar	Manuel Carrasco
+63088	5	All Things To All Men	Roots Manuva, The Cinematic Orchestra
+63434	4	Bixo	Manu Chao
+63842	3	Cuando Brille el Sol	Manuel España, Melocos
+63903	6	De Vez en Cuando la Vida	Joan Manuel Serrat
+63959	2	Despedida y cierre	Manuel Carrasco, Vanesa Martín
+64159	3	El Cobarde	Víctor Manuel
+65676	3	Manuel Raquel	Tam Tam Go!
+65677	2	Manuela canta saetas	Marea
+65678	2	Manusia Biasa	Dewa 19
+66379	5	Promiscuity	Manu Chao
+67177	5	The Family Madrigal - Instrumental	Lin-Manuel Miranda
+68243	1	Aprieta	Manuel Carrasco
+71205	2	Manuela	Jacques Herb
+72142	3	Pueblo Blanco	Joan Manuel Serrat
+75276	3	... De Carton Piedra	Joan Manuel Serrat
+75624	3	Es Caprichoso el Azar	Joan Manuel Serrat, Noa
+75785	3	Fighting For?	Roots Manuva
+77688	3	Nanas de la Cebolla	Joan Manuel Serrat
+78164	1	Phone In Heaven	Mike Manuel
+78499	3	Rumba de Barcelona	Manu Chao
+80337	4	A Usted	Joan Manuel Serrat
+80730	4	Bailar El Viento	Manuel Carrasco
+81041	3	Cabinet Battle 3	Lin-Manuel Miranda
+81467	4	Cuma Manusia	Kerispatih
+84724	3	Papito	Manu Chao
+84885	8	Poema de Amor	Joan Manuel Serrat
+85044	2	Quiero Estar A Tu Lado	Manuel Carrasco
+86488	3	(Underneath the) Lovely London Sky	Lin-Manuel Miranda
+87889	8	Cheering For Me Now	John Kander, Lin-Manuel Miranda
+90241	2	Manduda Bayon	Henry Manullang
+90247	3	Manuela Run	TOTO
+90248	3	Manusia Sejuta Perkara	Bondan Prakoso, Fade2Black
+90370	3	Mint egy filmben	Manuel
+91015	4	Porque la Queria	Joan Manuel Serrat
+91043	7	Princesa	Joan Manuel Serrat, Joaquín Sabina
+91518	2	Siempre Fuertes	Manuel Carrasco
+92341	1	Tristeza Maleza	Manu Chao
+94515	4	Echao Pa Lante	Luifer Cuello, Manuel Julian Martinez
+95267	4	He Andado Muchos Caminos	Joan Manuel Serrat
+96190	2	La Vacaloca	Manu Chao
+96632	3	Mala Vida	Manu Chao
+97543	5	Poco Antes de Que Den las Diez	Joan Manuel Serrat
+97564	2	Por Donde Saldra El Sol?	Manu Chao
+99724	3	Y el Amor	Joan Manuel Serrat, Luis Eduardo Aute
+101005	3	Corazon De Bachata	Juan Manuel
+102854	4	Kayak	Farruko, Manuel Turizo
+104581	3	Rosa y Manuel	Andrés Suárez
+105912	4	Una de Piratas	Joan Manuel Serrat
+109830	3	J'ai besoin de la lune	Manu Chao
+110139	5	La Rosa	Cia. Petit Príncep, Manu Guix
+110817	4	Menos Tu Vientre	Joan Manuel Serrat
+111489	2	Otro Mundo	Manu Chao
+112875	4	Take Her In Your Arms	Andy M. Stewart and Manus Lunny
+114349	3	A Santiago Voy	Esteban & Manuel, Novedades Carminha
+117034	3	Hoy Por Ti, Mañana Por Mi	Joan Manuel Serrat, Joaquín Sabina
+117303	3	If I Could Give All My Love -Or- Richard Manuel Is Dead	Counting Crows
+118261	4	Manual para Conquistar a Claudia	Armando Palomas
+119138	1	Pinocchio (Viaggio in Groppa al Tonno)	Manu Chao
+119193	4	Por Ella	José Manuel Soto
+119449	2	Riptide	Manu Rios
+121604	1	13 Días	Manu Chao
+126271	1	Odeio	Manu Gavassi
+127560	2	Sozinha	Manu Gavassi
+127892	2	Te Veo Entre La Gente	Manuel Carrasco
+130924	3	Dia Adalah Pusaka Sejuta Umat Manusia Yang Ada Di Seluruh Dunia	Naif
+131283	2	En la Noche	Amparanoia, Manu Chao
+131920	3	Gora Herria	Joseba Tapia, Manu Chao, Negu Gorriak
+133687	1	Mama and Jesus	Mike Manuel
+135032	7	Retrato	Joan Manuel Serrat
+135446	5	Si La Muerte Pisa Mi Huerto	Joan Manuel Serrat
+135466	4	Sian Mulana Pe	Jen manurung
+136641	1	Todo Lo Sabe El Señor	Manuel Bonilla
+138754	1	Cicatriz	Manu Gavassi
+139511	4	El Kitapena	Manu Chao
+144033	6	Sólo Le Pido a Dios	Víctor Manuel
+145281	4	Vallenato Reggae	Luifer Cuello, Manuel Julián
+146375	2	Ara Que Tinc Vint Anys	Joan Manuel Serrat
+149853	2	La Romeria	Víctor Manuel
+151656	2	Quien Puso Mas	Víctor Manuel
+153508	2	Una Mujer Desnuda y en Lo Oscuro	Joan Manuel Serrat
+154358	2	A Don Juan Manuel	Jorge Cafrune
+154927	8	Balada de Otoño	Joan Manuel Serrat
+155721	7	Comiat	Cia. Petit Príncep, Manu Guix
+155931	2	Danko / Manuel	Jason Isbell and the 400 Unit
+158516	5	La Boca	Joan Manuel Serrat
+158617	4	Las Moscas	Joan Manuel Serrat
+159150	4	Mala Fama	Manu Chao
+162596	6	Vull Ser el Teu Amic	Cia. Petit Príncep, Manu Guix
+166007	5	Guitarra del Meson	Joan Manuel Serrat
+167235	1	La Planta 14	Víctor Manuel
+167824	3	Mama Cuchara	Manu Chao
+167842	3	Manuela	Ketekalles, Maruja Limón
+167843	2	Manuela la Tucumana	Mercedes Sosa
+167851	2	María Coraje	Víctor Manuel
+168870	4	Piel de Manzana	Joan Manuel Serrat
+170311	3	Terra Endins	Manu Chao, Txarango
+170375	1	The Bleedin Clown	Manu Chao
+170813	2	Tonada de Manuel Rodriguez	Mercedes Sosa
+172809	1	Canco de Matinada	Joan Manuel Serrat
+172878	6	Cero	Georgina, Manuel Carrasco
+173648	2	El Mendigo	Víctor Manuel
+173658	3	El Titiritero	Joan Manuel Serrat
+173693	2	En Coulliure	Joan Manuel Serrat
+173726	2	Entiendo	Manuel Carrasco
+174376	3	Hagamos un Trato	Joan Manuel Serrat
+175961	2	Los Cazahuates	Joan Sebastian, José Manuel Figueroa
+176172	2	Manu Chao	Les Wampas
+176391	5	Monsieur Dupont	Manuela
+176732	4	Noches De Bohemia	Manu Tenorio, Nuria Fergó
+177344	2	Que Bonito es Badalona	Joan Manuel Serrat
+177895	3	Si Miras A Tu Alrededor	Manuel Carrasco
+179262	3	Ua E Manumalo	Peace Chapel
+180159	1	A Ese Pajaro Dorado	Joan Manuel Serrat
+180215	4	A un Olmo Seco	Joan Manuel Serrat
+180296	1	Aixo se Esta Ensorrant	Joan Manuel Serrat
+180457	2	Amor Herido	Joan Manuel Serrat
+180640	2	Atpogā manu kreklu	Ainars Mielavs
+180718	5	Bailarina	Víctor Manuel
+180748	4	Barquito de Papel	Joan Manuel Serrat
+181030	5	Boulevard Of Broken Dreams	Manuellsen, Vega
+181109	1	Buenos Tiempos	Joan Manuel Serrat
+181153	4	Cada Loco con su Tema	Joan Manuel Serrat
+181191	2	Caminito de la Obra	Joan Manuel Serrat
+181223	2	Cantares	Joan Manuel Serrat
+181275	4	Cenicienta de Porcelana	Joan Manuel Serrat
+181678	2	De cuando Estuve Loco	Joan Manuel Serrat
+181681	2	De Mica en Mica	Joan Manuel Serrat
+181746	4	Desamor	Joan Manuel Serrat
+181805	4	Different League	Manu Crooks
+181942	2	Donde Quiera que Estes	Joan Manuel Serrat
+182082	2	Edurne	Joan Manuel Serrat
+182109	2	El Carrousel del furo	Joan Manuel Serrat
+182126	3	El manual	Conchita
+182131	3	El Nino Yuntero	Joan Manuel Serrat
+182157	2	Els sabates	Joan Manuel Serrat
+182158	2	Els vels amants	Joan Manuel Serrat
+182179	2	En Tres Minuts	Manu Guix
+182212	2	Es Cuan dormo que Hi veig clar	Joan Manuel Serrat
+182227	3	Espera Un Momento	Josemi Carmona, Manuel Carrasco, Miguel Poveda
+182436	3	Fiesta	Joan Manuel Serrat
+182470	3	Firman Jadi Manusia	Grezia Epiphania
+183130	5	Helena	Joan Manuel Serrat
+183380	3	Hoy por Ti	Joan Manuel Serrat
+183829	2	Irene	Joan Manuel Serrat
+184216	3	La Hora del Timbre	Joan Manuel Serrat
+184218	2	La la la	Joan Manuel Serrat
+184219	3	La la la en Catalán	Joan Manuel Serrat
+184224	2	La Madre	Víctor Manuel
+184238	3	La Mujer que Yo Quiero	Joan Manuel Serrat
+184259	4	La tietä	Joan Manuel Serrat
+184285	4	Las Malas Compañias	Joan Manuel Serrat, Les Luthiers
+184534	4	Llanto y Coplas	Joan Manuel Serrat
+184605	6	Los Fantasmas del Roxy	Joan Manuel Serrat
+184715	3	Lu jornu ca cantavanu li manu	Olivia Sellerio
+184830	3	Manuel	Joan Manuel Serrat
+184915	2	Mediterraneo	Joan Manuel Serrat
+184996	2	Milano Con La Peste	Manuel Agnelli
+185048	4	Mo	Joan Manuel Serrat
+185377	2	No Esperes	Joan Manuel Serrat
+185767	3	Palabras de Amor	Joan Manuel Serrat
+185794	4	Para la Libertad	Joan Manuel Serrat
+185810	2	Paraules damor	Joan Manuel Serrat
+185857	5	Penlope	Joan Manuel Serrat
+186088	2	Quand Arriba el Fred	Joan Manuel Serrat
+186325	3	Romance de Curro el Palmo	Joan Manuel Serrat
+186664	3	Si no Fos Per tu	Joan Manuel Serrat
+186713	5	Sin Piedad	Joan Manuel Serrat
+186719	8	Sinceramente Tuyo	Joan Manuel Serrat
+186977	8	Soy lo Prohibido	Joan Manuel Serrat
+187896	4	Tio Alberto	Joan Manuel Serrat
+188078	3	Tus Cartas	Joan Manuel Serrat
+188120	3	Umbrio por la Pena	Joan Manuel Serrat
+188217	3	Usted	Joan Manuel Serrat
+190785	5	Digo Amor y Digo Libertad	Víctor Manuel
+193760	2	Luna	Miguel Ríos, Víctor Manuel
+195018	3	Plany al Mar	Joan Manuel Serrat, Sílvia Pérez Cruz
+195205	3	Querida	Joan Manuel Serrat
+195660	9	Se Tu Non Ci Fossi (Finale) - Da "Pocahontas"/Colonna Sonora Originale	Manù, Massimo Di Cataldo
+196537	3	Tengo Experiencia	Manuel Lombo
+199830	3	Cuenta Conmigo - En El Luna Park - Argentina	Joan Manuel Serrat, Joaquín Sabina
+202702	6	Les milles paillettes	Manu Chao
+202865	3	Llego con Tres Heridas	Joan Manuel Serrat
+203701	1	No solo en China hay futuro	Manu Chao
+204418	1	Quemando Mentiras	Manuel Capella
+204648	3	Romancillo de Mayo	Joan Manuel Serrat
+205671	1	Te tromper	Manu Chao
+207796	2	Angel Just For Me	Mike Manuel
+208981	3	Cruzar Los Brazos	Víctor Manuel
+210526	2	Hijo de la Luz y de la Sombra	Joan Manuel Serrat
+212199	4	Manuscrito en Invierno	Carlos Sadness, David Otero
+213815	2	Say It	Johnny Manuel
+217081	2	Besar Allahku	Henry Manuputty
+217124	6	Bienaventurados	Joan Manuel Serrat
+217454	3	Canço de Bressol	Joan Manuel Serrat
+217956	6	Dale Dale Barcelona	Juan Manuel Oleagoitia
+218009	2	Das Lied von Manuel	Manuel & Pony
+220025	3	In manus tuas pater - Accompaniment	Taizé
+220455	3	Kun aika on	Eva + Manu
+220466	3	L'amore merita	Greta Manuzi, Roberta Pompa, Simonetta Spiri
+220851	3	Lo Sposo Sulla Torta	Manuel Agnelli
+221237	2	Meio Sorriso	Manu Gavassi
+222056	2	Operators Manual	Buzzcocks
+222221	2	Pena Mora	Joan Manuel Serrat, Juanito Valderrama
+222666	5	Ridin'	Manu Crooks
+223364	4	Soneto a Mama	Joan Manuel Serrat
+226984	7	De Parto	Joan Manuel Serrat
+227417	1	El Reo	Gambit, Karamelo Santo, Manu Chao
+227418	2	El retrato de Manuela	Chava Flores
+229896	3	Los Macarras de la Moral	Joan Manuel Serrat
+231282	3	Quasi una Dona	Joan Manuel Serrat
+233137	3	Todas Son Como Tu	Víctor Manuel
+235754	5	Decir Amigo	Joan Manuel Serrat
+236162	4	El Meu Carrer	Joan Manuel Serrat, Miguel Poveda
+236266	4	Eternamente Manuela	Alejandro Martínez
+238483	4	Llegar a Viejo	Joan Manuel Serrat
+238527	2	Lontano da te	Manuel Randi
+239693	3	Pare	Joan Manuel Serrat
+239694	2	Parece Mentira	Manny Manuel
+240586	5	Signorina Mani Avanti	Manuel Agnelli
+241097	3	Susanna	Joan Manuel Serrat
+241737	5	Tiempo de Lluvia	Joan Manuel Serrat
+242019	4	Under Pressure	Manu Crooks
+243978	4	Campesina	Joan Manuel Serrat
+244331	5	Conillet de Vellut	Joan Manuel Serrat
+244344	2	Conto de Fadas	Manu Gavassi
+244984	3	El Horizonte	Joan Manuel Serrat
+245013	6	El Tren de Madera	Víctor Manuel
+245048	3	Empty	Eva + Manu
+245922	4	Hera	Alejandro Filio, Victor Manuel
+245993	2	Historia De Un Amor	Manuel Olivera Almada
+247720	4	Menos Mal	Manuel Carrasco
+247808	5	Mis Gaviotas	Joan Manuel Serrat
+250726	4	To Metua Vahine	Nora Manu, O Tahiti E, Teiva LC
+250785	3	Tra Mille Anni Mille Anni Fa	Manuel Agnelli
+252512	2	Bidekhot Apun Manuh	Saju
+253104	5	Con Que Pagaremos	Manuel Bonilla
+253750	3	En Cualquier Lugar	Joan Manuel Serrat
+254676	7	Historia de Vampiros	Joan Manuel Serrat
+255987	4	Lo Bello De Mirarte	Manuel Carrasco
+256056	3	Los Debutantes	Joan Manuel Serrat
+259258	2	Trance Manual	John Vanderslice
+260919	4	Benito	Joan Manuel Serrat
+261543	2	Conversando con la Noche y con el Viento	Joan Manuel Serrat
+262650	2	Garoto Errado	Manu Gavassi
+262878	2	Guantanamera	Manuela
+263084	2	Herido de Amor	Joan Manuel Serrat
+263147	3	Historia Conocida	Joan Manuel Serrat
+264718	5	Manusia	MALIQ & D'Essentials
+264786	2	Me gustan las mujeres locas	El Jose, Manuel de La Corrala
+265235	4	No Me Hagas Sufrir	La Factoria, Manny Manuel
+265629	4	Para Olvidar un Amor	José Manuel Soto
+266431	2	Shohoj Manush	Nonta Biskut
+267471	4	There Is Nobody Like You	Eva + Manu
+268991	1	Ang Manugang At Biyenan	D' Big 3 Sullivans
+269645	2	Caminito de la Obra (... Historia por Rumba)	Joan Manuel Serrat
+270242	2	Detras, Esta la Gente	Joan Manuel Serrat
+270519	2	El Cuerpo Me Pide	Elvis Crespo, Víctor Manuelle
+270955	3	Gamberra (Directo Sala Changó Madrid)	Belo Y Los Susodichos, Juan Manuel Cifuentes
+272592	3	Leaving Eggersriet	Manuel Stahlberger
+272798	2	Lord Leicester aus Manchester	Manuela
+273117	3	Mensajes de Amor de Curso Legal	Joan Manuel Serrat
+278124	4	Curriculum	Joan Manuel Serrat
+280299	4	Jingga Senja Dan Lalu Lalang Manusia	Korekayu
+281080	1	Manual Labor	Billy Joe Shaver
+281084	3	Maravilla	Joan Manuel Serrat
+284799	2	A Cavall del Vent	Manu Guix
+285071	2	Amor a todo gas	Manuel Malou, Nilo MC, Peret
+286080	6	Cuando Me Vaya	Joan Manuel Serrat
+288297	3	La Mala Racha	Joan Manuel Serrat
+288312	5	La Puerta Abierta	Manu Tenorio
+288783	6	Manu	Renaud
+288784	6	Manu vippaa muutama markka	Irwin Goodman
+289641	5	Pam Pum Pam	Manuel Agnelli
+289664	1	Parque Berlin	Víctor Manuel
+291841	4	Voy	Manuel Carrasco
+294200	1	En la Vida Todo Es Ir	Joan Manuel Serrat
+296575	2	Miami	Alexandra Stan, Manuel Riva
+300084	2	2 Manusia	Dendy Mikes
+301385	1	Dale Que Dale	Joan Manuel Serrat, Miguel Poveda
+303578	3	La canción del cotilla	Tontxu, Víctor Manuel
+303605	3	La Mala Hora	Manuel Malou
+303748	4	Les bières aujourd'hui s'ouvrent manuellement	Miossec
+303895	1	Llueve Sin Descanso	Manuel Carrasco
+304133	4	Manusia Sempurna	Awi Rafael, Ayai
+305176	5	Puedes Ser Libre	Manuel Carrasco
+310628	2	In cosa credi (le nostre piccole armi)	Manuel Agnelli, Pacifico
+311543	3	Manuela	India Martinez
+311677	3	Milonga de Manuel Flores	Eduardo Darnauchans
+313218	6	Sonidos de la Navidad Ii: Villancicos de Gloria / Ay, Ay, Ay/ Al Rey de los Oles/ Niño Manué/ Con Mi Borriquillo	Raya Real
+313230	1	Sota un Cirerer Florit	Joan Manuel Serrat
+315800	3	Cerca del Agua	Joan Manuel Serrat
+316467	2	El Drapaire	Joan Manuel Serrat
+318568	2	Manuscript	Al Stewart
+318569	2	Manush Manusher Janya	Bhupen Hazarika
+319273	4	Otro Ocupa Mi Lugar	Manuel Lombo, Pastora Soler
+319468	5	Por El Amor De Una Mujer	Manny Manuel
+320693	4	The Lucky one	Manuel Fervenza
+321081	3	Tus Cartas Son un Vino	Joan Manuel Serrat
+321885	5	A Ti, Manuela...	Camilo Sesto
+323095	3	Dumme sterben niemals aus	Manuela
+323179	1	Els Titelles	Joan Manuel Serrat
+324452	2	Junto A Ti	Manuel Bonilla
+324586	3	La Carmeta	Joan Manuel Serrat
+324938	4	Love And Kisses	Manuela
+325683	4	Operating Manual for Spaceship Earth	Donovan
+327874	3	Ya No Tengas Miedo	Manuel Carrasco
+328031	4	20 de Marc	Joan Manuel Serrat
+329400	3	El Testament D'Amelia	Joan Manuel Serrat
+329967	5	Haz Llover Vida	Carlos Manuelle
+331164	3	Mare Lola	Joan Manuel Serrat
+334958	4	Como Pretendes	Manu Tenorio
+335858	4	Fuego	Manny Manuel
+337735	6	Mien Natuur	Andre Manuel
+337847	4	Mujer de Calama	Víctor Manuel
+338995	2	Si Me Matan, Bueno	Joan Manuel Serrat
+339638	2	The Ghost of Richard Manuel	Steppin' In It
+343932	6	Insolado	Manuel Moretti, Superlasciva
+344817	3	Manuel	Mieke
+344818	4	Manusia Tak Sempurna	Febinda Tito
+346232	6	Schneemann	Manuela
+348617	2	All I Can See	Eva + Manu
+349753	2	Dame La Mano	Víctor Manuel
+350190	3	El Teu Angel de la Guarda	Joan Manuel Serrat
+351055	4	Herzklopfen	Manuela
+351105	4	Historia de Manuelito	Guillermo Anderson
+353099	3	No Pegas Conmigo	Luifer Cuello, Manuel Julian Martinez
+354991	7	The Manual	Eddy Kim
+355465	4	Una Guitarra	Joan Manuel Serrat
+355838	2	Where Are You (Tonight I Wonder)	Andy M. Stewart and Manus Lunny
+356815	5	Balada Per un Trobador	Joan Manuel Serrat
+358108	2	El Milagrito	Luifer Cuello, Manuel Julian Martinez
+359994	4	La Dama D'Arago	Joan Manuel Serrat
+360014	2	La Mort de L'Avi	Joan Manuel Serrat
+360556	3	Mareado	Manussian
+360630	4	Menuda	Joan Manuel Serrat
+360888	2	My Love	Richard Manuel, Rick Danko
+361982	4	Salam Rashid	Joan Manuel Serrat
+364457	2	Aixo S'Esta Ensorrant	Joan Manuel Serrat
+365746	3	Die goldene Zeit	Manuela Und Drafi
+366507	4	Gestohlene Orangen	Manuela
+368081	1	Lili Marleen	Manuela
+368348	4	Manual Do Gelo	Despe E Siga
+368379	4	Masa Depan Manusia	Iksan Skuter
+369859	4	She Knows	Rick Danko and Richard Manuel
+371049	3	Todo Es Diferente	Luifer Cuello, Manuel Julian Martinez
+372866	3	Boing, Boing die Liebe	Manuela
+375392	5	In meinem Kalender	Manuela
+375568	2	Je n'veux pas rester sage	Manu
+376121	6	Lollipop	Manuela
+376479	3	Mi Pastor Querido	Manuel Bonilla
+377144	2	Oye, Manuela	Teresa Parodi
+377336	5	Por Eso Estoy Aqui	Víctor Manuel
+380299	2	Al Presidente de Chile, Salvador Allende	Víctor Manuel
+380404	4	Alto Vuelo	Manuel Monestel
+382321	5	Farewell	Manuela
+383015	7	Hey Boy, lass doch den Whisky	Manuela
+383485	4	Ich fall' aus allen Wolken	Manuela
+387128	2	The Ghost of Richard Manuel	Mike + Ruthy
+388262	2	Wirf deine Liebe niemals fort	Manuela
+388287	1	Wo man liebt	Manuela
+388523	5	Zwei Schatten an deinem Fenster	Manuela

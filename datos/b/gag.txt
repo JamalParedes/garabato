@@ -1,90 +1,166 @@
 558	1	Applause	Lady Gaga
 1181	3	Alejandro	Lady Gaga
 1464	2	Hold My Hand	Lady Gaga
-1853	2	Rain On Me	Ariana Grande, Lady Gaga
-3129	3	Bloody Mary	Lady Gaga
-4016	2	Stupid Love	Lady Gaga
-4136	6	911	Lady Gaga
-4961	4	Government Hooker	Lady Gaga
-5394	2	Venus	Lady Gaga
-6092	3	The Edge Of Glory	Lady Gaga
-6390	2	Do What U Want	Christina Aguilera, Lady Gaga
-6503	5	Heavy Metal Lover	Lady Gaga
-6894	3	The Cure	Lady Gaga
-7041	3	Alice	Lady Gaga
-7770	3	Sour Candy	BLACKPINK, Lady Gaga
-8044	3	ARTPOP	Lady Gaga
-8634	5	Perfect Illusion	Lady Gaga
-9779	5	Replay	Lady Gaga
-11352	2	Yoü And I	Lady Gaga
-11456	3	Aura	Lady Gaga
-11679	3	Diya	Tamila Gagan
-11959	2	John Wayne	Lady Gaga
-12153	3	Million Reasons	Lady Gaga
-12397	3	ScheiBe	Lady Gaga
-13916	4	Sexxx Dreams	Lady Gaga
-15016	3	Joanne	Lady Gaga
-15194	3	Marry The Night	Lady Gaga
-17426	4	Swine	Lady Gaga
-18236	4	Eh, Eh (Nothing Else I Can Say)	Lady Gaga
-18270	2	Enigma	Lady Gaga
-18321	4	Fashion!	Lady Gaga
-18868	2	MANiCURE	Lady Gaga
-19752	1	A-YO	Lady Gaga
-19888	3	Beautiful, Dirty, Rich	Lady Gaga
-20354	4	Fun Tonight	Lady Gaga
-20764	8	La Vie En Rose	Lady Gaga
-20896	2	Mary Jane Holland	Lady Gaga
-20954	5	Money Honey	Lady Gaga
-22156	3	Boys Boys Boys	Lady Gaga
-22302	3	Dancin' In Circles	Lady Gaga
-24148	3	1000 Doves	Lady Gaga
-27104	5	Cheek To Cheek	Lady Gaga, Tony Bennett
-27270	3	Diamond Heart	Lady Gaga
-27567	3	Gagging Order	Radiohead
-28052	1	La ballata dell'uomo in piu	Peppino Gagliardi
-29418	5	Your Song	Lady Gaga
-31276	5	Paper Gangsta	Lady Gaga
-31598	2	Sinner’s Prayer	Lady Gaga
-32470	3	Angel Down	Lady Gaga
-32963	1	Disco Heaven	Lady Gaga
-33240	2	Gaganave Baagi	Shreya Ghoshal
-34391	3	Plastic Doll	Ashnikko, Lady Gaga, Oscar Scheller
-36535	2	Grigio Girls	Lady Gaga
-36554	2	Hair	Lady Gaga
-38835	3	3-Way (The Golden Rule)	Justin Timberlake, Lady Gaga, The Lonely Island
-39349	9	Come le viole	Peppino Gagliardi
-39356	3	Come To Mama	Lady Gaga
-44050	4	Just Another Day	Lady Gaga
-47267	3	Electric Chapel	Lady Gaga
-64636	2	Black Jesus + Amen Fashion	Lady Gaga
-64898	5	Che vuole questa musica stasera	Peppino Gagliardi
-65530	4	Fashion Of His Love	Lady Gaga
-65748	4	Go Ahead and Fly	Delroy Gage
-70963	1	Gagner sa vie	Salebarbes
-71289	3	Highway Unicorn (Road To Love)	Lady Gaga
-79708	2	The Queen	Lady Gaga
-79977	3	Un amore grande	Peppino Gagliardi
-81197	10	But Beautiful	Lady Gaga, Tony Bennett
-87544	5	Do I Love You	Lady Gaga
-90367	4	Perform This Way (Parody of "Born This Way" by Lady Gaga)	"Weird Al" Yankovic
-91969	4	Twisted	Dylan Saunders, Jaime Lyn Beatty, Nick Gage
-132771	1	Neele Gagan Ke Tale	Mahendra Kapoor
-149359	1	No Gag Reflex	Scuzz Twittly
-166207	6	Pourquoi certains gagnent	Erza Muqoli
-175328	4	Sepiak Nuan Ukai Aku	Gagung Kirai
-225800	4	Kailan Ba Ako Gagaling?	AP, Mayonnaise, Rangel Fernandez
-239928	4	Big Girl Now	Lady Gaga, New Kids On The Block
-266104	4	Flight of Yuri Gagarin	Ozma
-272398	4	As Time Goes By	André Gagnon, Herman Hupfeld
-281778	4	Gagawin Ko Lang Baclaran	Siakol
-285282	2	Si Gagarin Levantara el Casco	Los gandules
-296872	2	Get Set	Gage
-303923	6	Gagarine	Alain Schneider
-310573	3	Gag Reflex	Handguns
-311465	1	Je perds ou bien je gagne	Graeme Allwright
-317713	4	Just One Candle	Denise Gagne
-322074	4	Coyote	Sean Gagen
-322401	3	Donatella	Lady Gaga
-361374	3	Free Woman	Lady Gaga
-367746	3	Babylon	Bree Runway, JIMMY EDGAR, Lady Gaga
+1884	2	Rain On Me	Ariana Grande, Lady Gaga
+3286	3	Bloody Mary	Lady Gaga
+4376	2	Stupid Love	Lady Gaga
+4496	6	911	Lady Gaga
+5321	4	Government Hooker	Lady Gaga
+5754	2	Venus	Lady Gaga
+6565	3	The Edge Of Glory	Lady Gaga
+6883	2	Do What U Want	Christina Aguilera, Lady Gaga
+7013	5	Heavy Metal Lover	Lady Gaga
+7436	3	The Cure	Lady Gaga
+7594	3	Alice	Lady Gaga
+8323	3	Sour Candy	BLACKPINK, Lady Gaga
+8598	3	ARTPOP	Lady Gaga
+9202	5	Perfect Illusion	Lady Gaga
+10467	5	Replay	Lady Gaga
+12118	2	Yoü And I	Lady Gaga
+12222	3	Aura	Lady Gaga
+12445	3	Diya	Tamila Gagan
+12725	2	John Wayne	Lady Gaga
+12919	3	Million Reasons	Lady Gaga
+13163	3	ScheiBe	Lady Gaga
+14731	4	Sexxx Dreams	Lady Gaga
+15894	3	Joanne	Lady Gaga
+16090	3	Marry The Night	Lady Gaga
+16980	3	Again Again	Lady Gaga
+17017	3	Always Remember Us This Way	Lady Gaga
+17024	2	Americano	Lady Gaga
+17036	1	Animal	Lady Gaga
+17044	6	Anything Goes	Lady Gaga
+17075	4	Baby Its Cold Outside	Lady Gaga
+17088	3	Bad Kids	Lady Gaga
+17089	3	Bad Romance	Lady Gaga
+17110	2	Before I Cry	Lady Gaga
+17141	1	Blueberry Kisses	Lady Gaga
+17150	3	Born This Way	Lady Gaga
+17170	2	Brooklyn Nights	Lady Gaga
+17171	5	Brown Eyes	Lady Gaga
+17204	4	Captivated	Lady Gaga
+17304	4	Dance In The Dark	Lady Gaga
+17357	2	Dirty Ice Cream	Lady Gaga
+17360	4	Disease	Lady Gaga
+17362	2	Do What You Want	Lady Gaga
+17383	5	Dope	Lady Gaga
+17407	2	Earthquake Then youd Love me	Lady Gaga
+17429	2	Electric Kiss	Lady Gaga
+17467	2	Fashion artpop	Lady Gaga
+17481	4	Fever	Lady Gaga
+17510	5	Fooled me Again	Lady Gaga
+17511	5	Fooled me Again Honest Eyes	Lady Gaga
+17521	3	Frankensteined	Lady Gaga
+17536	1	Future Love	Lady Gaga
+17585	3	Guy	Lady Gaga
+17586	2	Gypsy	Lady Gaga
+17597	3	Happy Mistake	Lady Gaga
+17609	2	Heal me	Lady Gaga
+17634	3	Highway Unicorn	Lady Gaga
+17649	2	Honest Eyes	Lady Gaga
+17690	1	I Like It Rough	Lady Gaga
+17714	2	I Wanna Be With You	Lady Gaga
+17761	6	Is That Alright	Lady Gaga
+17791	5	Judas	Lady Gaga
+17793	4	Just Dance	Lady Gaga
+17867	2	Let Love Down	Lady Gaga
+17874	3	Lets Dance	Lady Gaga
+17896	4	Living On The Radio	Lady Gaga
+17912	4	Look What I Found	Lady Gaga
+17924	4	Love Game	Lady Gaga
+17929	2	Love me Right	Lady Gaga
+18033	3	Music To My Eyes	Lady Gaga
+18087	1	No Floods	Lady Gaga
+18106	2	No Way	Lady Gaga
+18117	2	Nothing On But The Radio	Lady Gaga
+18129	6	Oh Well	Lady Gaga
+18158	2	Out of Control	Lady Gaga
+18172	2	Paparazzi	Lady Gaga
+18219	4	Poker Face	Lady Gaga
+18230	2	Posh Life	Lady Gaga
+18237	4	Princess Die	Lady Gaga
+18271	5	Red and Blue	Lady Gaga
+18274	4	Reloaded	Lady Gaga
+18283	3	Retro Dance Freak	Lady Gaga
+18305	2	Rock Show	Lady Gaga
+18366	3	Second Time Around	Lady Gaga
+18426	3	Sine From Above	Lady Gaga
+18428	2	Sinners Prayer	Lady Gaga
+18435	4	Smile	Lady Gaga
+18467	5	Speechless	Lady Gaga
+18493	2	Stuck On Fin You	Lady Gaga
+18501	4	Summerboy	Lady Gaga
+18516	4	Swine	Lady Gaga
+18545	3	Teeth	Lady Gaga
+18547	1	Telephone	Lady Gaga
+18548	2	Telephone Tremendo vacilao	Lady Gaga
+18588	3	The Greatest Thing	Lady Gaga
+18643	2	Til It Happens To You	Lady Gaga
+18646	2	Till It Happens To You	Lady Gaga
+18711	5	Vanity	Lady Gaga
+18754	3	We Could Be	Lady Gaga
+18791	2	Wish You Were Here	Lady Gaga
+18801	4	Wonderful	Lady Gaga
+18803	5	Words	Lady Gaga
+19363	4	Eh, Eh (Nothing Else I Can Say)	Lady Gaga
+19406	2	Enigma	Lady Gaga
+19462	4	Fashion!	Lady Gaga
+20040	2	MANiCURE	Lady Gaga
+20985	1	A-YO	Lady Gaga
+21129	3	Beautiful, Dirty, Rich	Lady Gaga
+21632	4	Fun Tonight	Lady Gaga
+22066	8	La Vie En Rose	Lady Gaga
+22213	2	Mary Jane Holland	Lady Gaga
+22274	5	Money Honey	Lady Gaga
+23574	3	Boys Boys Boys	Lady Gaga
+23737	3	Dancin' In Circles	Lady Gaga
+25760	3	1000 Doves	Lady Gaga
+28873	5	Cheek To Cheek	Lady Gaga, Tony Bennett
+29047	3	Diamond Heart	Lady Gaga
+29357	3	Gagging Order	Radiohead
+29842	1	La ballata dell'uomo in piu	Peppino Gagliardi
+31266	5	Your Song	Lady Gaga
+33339	5	Paper Gangsta	Lady Gaga
+33688	2	Sinner’s Prayer	Lady Gaga
+34629	3	Angel Down	Lady Gaga
+35123	1	Disco Heaven	Lady Gaga
+35401	2	Gaganave Baagi	Shreya Ghoshal
+36553	3	Plastic Doll	Ashnikko, Lady Gaga, Oscar Scheller
+38760	2	Grigio Girls	Lady Gaga
+38780	2	Hair	Lady Gaga
+41135	3	3-Way (The Golden Rule)	Justin Timberlake, Lady Gaga, The Lonely Island
+41693	9	Come le viole	Peppino Gagliardi
+41700	3	Come To Mama	Lady Gaga
+46830	4	Just Another Day	Lady Gaga
+50357	3	Electric Chapel	Lady Gaga
+68477	2	Black Jesus + Amen Fashion	Lady Gaga
+68787	5	Che vuole questa musica stasera	Peppino Gagliardi
+69634	4	Fashion Of His Love	Lady Gaga
+69871	4	Go Ahead and Fly	Delroy Gage
+75930	1	Gagner sa vie	Salebarbes
+76271	3	Highway Unicorn (Road To Love)	Lady Gaga
+86142	2	The Queen	Lady Gaga
+86442	3	Un amore grande	Peppino Gagliardi
+87756	10	But Beautiful	Lady Gaga, Tony Bennett
+94369	5	Do I Love You	Lady Gaga
+97470	4	Perform This Way (Parody of "Born This Way" by Lady Gaga)	"Weird Al" Yankovic
+99221	4	Twisted	Dylan Saunders, Jaime Lyn Beatty, Nick Gage
+142456	1	Neele Gagan Ke Tale	Mahendra Kapoor
+159708	1	No Gag Reflex	Scuzz Twittly
+177244	6	Pourquoi certains gagnent	Erza Muqoli
+186550	4	Sepiak Nuan Ukai Aku	Gagung Kirai
+238004	4	Kailan Ba Ako Gagaling?	AP, Mayonnaise, Rangel Fernandez
+252520	4	Big Girl Now	Lady Gaga, New Kids On The Block
+278886	4	Flight of Yuri Gagarin	Ozma
+285180	4	As Time Goes By	André Gagnon, Herman Hupfeld
+294560	4	Gagawin Ko Lang Baclaran	Siakol
+298064	2	Si Gagarin Levantara el Casco	Los gandules
+309803	2	Get Set	Gage
+316854	6	Gagarine	Alain Schneider
+323504	3	Gag Reflex	Handguns
+324396	1	Je perds ou bien je gagne	Graeme Allwright
+330644	4	Just One Candle	Denise Gagne
+335005	4	Coyote	Sean Gagen
+335332	3	Donatella	Lady Gaga
+374305	3	Free Woman	Lady Gaga
+380677	3	Babylon	Bree Runway, JIMMY EDGAR, Lady Gaga

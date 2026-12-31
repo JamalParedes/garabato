@@ -1,81 +1,103 @@
-2579	2	Tan Lejos	Juan Casanova, No Te Va Gustar
-3389	3	Pupilas Lejanas	Los Pericos
-3570	3	Amores Lejanos	Los Enanitos Verdes
-3835	3	Lejos de Tí	Rels B
-4747	5	A Lo Lejos Me Veran	El de La Guitarra
-8469	2	Lejos Estamos Mejor	Motel
-9306	1	Entre Más Lejos Me Vaya	Los Caminantes
-14340	2	Ahora Que Estuviste Lejos	Jenni Rivera
-18139	2	De Lejos	Dread Mar I
-22951	3	Lejos de Ti	Amaya Hnos
-28209	3	Lys I Din Lejlighed	Rasmus Seebach
-42490	2	Amor de Lejos Remix	Baby Rasta y Gringo, Jowell & Randy, Yomo
-48225	4	Lejla	Hari Mata Hari
-48226	2	Lejos	Toby Love
-48227	4	Lejos de la ciudad	Muerdo
-50007	5	Un Camino Lejano	Binomio de Oro de América
-50491	3	Ahora Que Estuviste Lejos	Karina
-52496	3	Lejos de Ti	El Dipy, Los Turros
-56971	6	Lejos De La Ciudad	Kudai
-61755	2	Leja	Die Heuwels Fantasties
-64825	3	Canciones Lejanas	Eros Ramazzotti
-66663	2	lejos	Bratty
-71998	4	Lejos del sol	Airbag
-77593	3	Lejos	6 Voltios
-77594	3	Lejos de Vos	Miranda!
-77595	4	Lejos del Cielo	Callejeros
-89299	5	LEJTŐ	Krúbi
-116653	5	Lejos de Casa	Skay Beilinson
-119128	2	Tan Lejos	Kadeho
-124063	1	La Muchacha De Las Tierras Lejanas	Juan Cirerol
-152964	3	Amárrate a una Escoba y Vuela Lejos	Jaguares
-156596	5	Lejana Tierra Mía	Carlos Gardel
-156597	5	Lejos De Mi Pueblo	Los Rayos De Oaxaca
-162372	4	Desde Lejos	Luciano Pereyra
-164696	4	Lejos	San Pascualito Rey
-169379	3	Amores De Lejos	Viento Y Sol
-179404	4	Desde Lejos	El Polaco
-190941	3	Lejoninna	Kultiration
-199718	3	La Le Lej	Pagan Fury, Paradox Interactive
-208640	3	Lejos de Mi	Sordromo
-208921	4	Los Dos Lejanos	Nicola Di Bari
-217497	4	Lejos Es No Estar	Cabezones
-226111	1	Lejos del Mar	Chorizo Salvaje
-226612	3	Me Marcho Lejos	Grupo Bandy2
-230751	3	Admirable Desde Lejos	Dulce y Agraz
-232296	2	Desde Muy Lejos	Max Castro
-234720	2	Lejos de Casa	Rata Blanca
-248097	2	Aunque Te Encuentres Lejos	Nenito Vargas y los Plumas Negras
-251577	2	Lejos de Ti	Jorge Rojas
-257279	2	Cuando yo estoy lejos	Yoly Saa
-267894	4	Lejos……	La Zimbabwe
-267895	2	Lejos No Esta Mejor	Pambo
-268469	3	Milonga de Andar Lejos	Daniel Viglietti
-275630	4	Lejos De Vos	Alejandro Lerner
-275631	2	Lejos del Suelo	Viernes Verde
-276481	3	No Lejos	Ella Es Tan Cargosa
-283280	2	Lejano oeste	Barrios Bajos
-283281	4	Lejos	Valdivia
-290873	2	Lejos de Ti	Grupo Extra
-290874	3	Lejos de volar	Los del bohio
-298202	4	Lejos	Diazepunk
-298872	2	Muy Lejos De Ti (Elmer)	Latidos
-303258	4	Demasiado lejos	Siniestro Total
-307507	5	Tan Lejos	La Mocosa
-313872	3	Tan Lejos	Mancha De Rolando
-329298	4	Desde lejos	Grupo Play
-336252	2	Bosque lejano	Carlos Chaouen (F)
-336500	5	Cerca Lejos	Clase 76
-337329	4	Enganchados (Lejos al volar - Música de sirena - Amigo de ley)	Sergio y la Avalancha
-339272	3	Lejos	Millo Torres Y El Tercer Planeta
-345312	2	Estando Lejos De Salta	Los Chalchaleros
-347207	5	Lejos de mi	Quebraditos
-347892	4	Muy Lejos Te Vas	Ruben Rada
-353212	5	Estando Lejos	Astarot
-355536	3	Mi Dicha Lejana	Jorge Cafrune
-361013	3	En décembre	Pascal Lejeune
-363022	1	Lejos de Todo	Javier Calamaro
-363023	4	Lejos Del Sur	Mentes Saturadas
-371291	2	Lejano sur	Malpaso
-371292	2	Lejos	Las Trampas De Lily
-371452	4	Llegaste Desde Lejos	Eduardo Peralta
+2663	2	Tan Lejos	Juan Casanova, No Te Va Gustar
+3672	3	Pupilas Lejanas	Los Pericos
+3930	3	Amores Lejanos	Los Enanitos Verdes
+4195	3	Lejos de Tí	Rels B
+5107	5	A Lo Lejos Me Veran	El de La Guitarra
+9033	2	Lejos Estamos Mejor	Motel
+9916	1	Entre Más Lejos Me Vaya	Los Caminantes
+15164	2	Ahora Que Estuviste Lejos	Jenni Rivera
+19262	2	De Lejos	Dread Mar I
+24453	3	Lejos de Ti	Amaya Hnos
+29863	3	La Prima Lejana	Los Auténticos Decadentes
+29864	3	La Prima Lejana Solo	Los Auténticos Decadentes
+29904	3	Lejos de Ti	Los Auténticos Decadentes
+30014	3	Lys I Din Lejlighed	Rasmus Seebach
+30391	3	Prima Lejana	Los Auténticos Decadentes
+30393	2	Primos Lejanos	Los Auténticos Decadentes
+45079	2	Amor de Lejos Remix	Baby Rasta y Gringo, Jowell & Randy, Yomo
+46996	3	Lejos de mi Alcance	Miranda!
+51336	4	Lejla	Hari Mata Hari
+51337	2	Lejos	Toby Love
+51338	4	Lejos de la ciudad	Muerdo
+53191	5	Un Camino Lejano	Binomio de Oro de América
+53685	3	Ahora Que Estuviste Lejos	Karina
+55716	3	Lejos de Ti	El Dipy, Los Turros
+60376	6	Lejos De La Ciudad	Kudai
+65411	2	Leja	Die Heuwels Fantasties
+68698	3	Canciones Lejanas	Eros Ramazzotti
+69133	5	Desde lejos	El Kanka
+70237	2	Hoy no Quiero Estar Lejos de la Casa y el Árbol	Silvio Rodríguez
+70893	2	lejos	Bratty
+77033	4	Lejos del sol	Airbag
+81091	4	Canción Llévame Lejos	Babasonicos
+83621	3	Lejos	6 Voltios
+83622	2	Lejos	Andrés Calamaro
+83623	2	Lejos de veras	Lagarto Amarillo
+83624	3	Lejos de Vos	Miranda!
+83625	4	Lejos del Cielo	Callejeros
+88232	2	Desde Lejos	Dread Mar I
+96299	5	LEJTŐ	Krúbi
+125277	5	Lejos de Casa	Skay Beilinson
+125414	2	Llévame muy lejos	Amaral
+127862	2	Tan Lejos	Kadeho
+131061	2	Donde más lejos	Ella Baila Sola
+133164	1	La Muchacha De Las Tierras Lejanas	Juan Cirerol
+141577	5	Lejana Tierra Mia	Sandro
+163527	3	Alla Lejos y Hace Tiempo	Mercedes Sosa
+163566	3	Amárrate a una Escoba y Vuela Lejos	Jaguares
+167380	5	Lejana Tierra Mía	Carlos Gardel
+167381	3	Lejisimo	Luis Alberto Spinetta
+167382	5	Lejos De Mi Pueblo	Los Rayos De Oaxaca
+173333	4	Desde Lejos	Luciano Pereyra
+175714	4	Lejos	San Pascualito Rey
+180463	3	Amores De Lejos	Viento Y Sol
+190732	4	Desde Lejos	El Polaco
+202689	3	Lejoninna	Kultiration
+202690	2	Lejos	Los Chalchaleros
+211595	3	La Le Lej	Pagan Fury, Paradox Interactive
+220651	3	Lejos de Mi	Sordromo
+220936	4	Los Dos Lejanos	Nicola Di Bari
+222454	3	Pupilas Lejanas	Fabiana Cantilo
+222455	3	Pupilas Lejanas	Los Tekis
+229641	4	Lejos Es No Estar	Cabezones
+237284	3	Hoy Estás Quizás Más Lejos	Pablo Milanés
+238320	1	Lejos del Mar	Chorizo Salvaje
+238823	3	Me Marcho Lejos	Grupo Bandy2
+242994	3	Admirable Desde Lejos	Dulce y Agraz
+244624	2	Desde Muy Lejos	Max Castro
+247147	2	Lejos de Casa	Rata Blanca
+247751	3	Mi Dicha Lejana	Trio Los Panchos
+260726	2	Aunque Te Encuentres Lejos	Nenito Vargas y los Plumas Negras
+264288	2	Lejos de Ti	Jorge Rojas
+270056	2	Cuando yo estoy lejos	Yoly Saa
+280676	4	Lejos……	La Zimbabwe
+280677	2	Lejos No Esta Mejor	Pambo
+281251	3	Milonga de Andar Lejos	Daniel Viglietti
+288412	4	Lejos De Vos	Alejandro Lerner
+288413	2	Lejos del Suelo	Viernes Verde
+289263	3	No Lejos	Ella Es Tan Cargosa
+296062	2	Lejano oeste	Barrios Bajos
+296063	4	Lejos	Valdivia
+303738	2	Lejos de Ti	Grupo Extra
+303739	3	Lejos de volar	Los del bohio
+311133	4	Lejos	Diazepunk
+311803	2	Muy Lejos De Ti (Elmer)	Latidos
+316189	4	Demasiado lejos	Siniestro Total
+320438	5	Tan Lejos	La Mocosa
+326803	3	Tan Lejos	Mancha De Rolando
+342229	4	Desde lejos	Grupo Play
+349183	2	Bosque lejano	Carlos Chaouen (F)
+349431	5	Cerca Lejos	Clase 76
+350260	4	Enganchados (Lejos al volar - Música de sirena - Amigo de ley)	Sergio y la Avalancha
+352203	3	Lejos	Millo Torres Y El Tercer Planeta
+358243	2	Estando Lejos De Salta	Los Chalchaleros
+360138	5	Lejos de mi	Quebraditos
+360823	4	Muy Lejos Te Vas	Ruben Rada
+366143	5	Estando Lejos	Astarot
+368467	3	Mi Dicha Lejana	Jorge Cafrune
+373944	3	En décembre	Pascal Lejeune
+375953	1	Lejos de Todo	Javier Calamaro
+375954	4	Lejos Del Sur	Mentes Saturadas
+384222	2	Lejano sur	Malpaso
+384223	2	Lejos	Las Trampas De Lily
+384383	4	Llegaste Desde Lejos	Eduardo Peralta

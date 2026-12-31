@@ -1,43 +1,43 @@
-46081	3	Wiegelied	3JS
-56137	2	Geloven In Het Leven	3JS
-92184	3	Wat Is Dromen	3JS, Ellen Ten Damme
-102216	3	Kom	3JS
-105541	2	Watermensen	3JS
-108598	5	Hou Van Mij	3JS
-114846	3	Één Met De Bomen	3JS
-121881	4	De Zomer Voorbij	3JS
-132472	3	Mensen	3JS
-135352	2	Twee Zielen	3JS
-136835	5	Bevlogen Als Vogels	3JS
-143790	4	Vreemde Leegte	3JS
-145960	3	De Toekomst	3JS
-146254	3	Drinklied	3JS
-156244	4	Jij Lacht (En De Schaduw Verdwijnt)	3JS
-165565	5	Net Alsof	3JS
-182404	3	Man In De Spiegel	3JS, Bart Herman
-186956	3	Alles Overnieuw	3JS
-205221	2	Bij Hoog En Laag	3JS
-215561	4	Feest Vandaag	3JS
-215900	3	Godvergeten	3JS
-216246	6	Het Kind In Mij	3JS
-223492	4	Dansen Met De Geesten	3JS
-223493	2	Dansen Tot Het Over Is	3JS
-223534	3	De betere jaren	3JS
-224888	4	Het Goeie Leven	3JS
-224891	3	Het Licht In Je Ogen	3JS
-240729	3	De Weg	3JS
-265506	2	Dichter Bij De Horizon	3JS
-276367	3	Naar Huis	3JS
-287321	3	3Jane	Brazzaville
-289809	3	Het Kan Niet Langer	3JS
-295071	4	Als Ik Ooit Een Vrouw Kon Zijn	3JS
-296089	3	De Dagen (Waar Gaan We Heen?)	3JS
-304421	6	Hou Van Jezelf	3JS
-309079	3	Alles Kan Anders	3JS
-316953	3	Grenzeloos	3JS
-321520	3	Bella	3JS
-323347	5	Hier Voor Jou	3JS
-327343	2	Waarom Zou Je Gaan	3JS
-330080	4	Gewoon Gelukkig	3JS
-344820	3	Deck the Halls / Raise a Glass	3JS
-364181	3	Ouderdom	3JS
+49124	3	Wiegelied	3JS
+59496	2	Geloven In Het Leven	3JS
+99459	3	Wat Is Dromen	3JS, Ellen Ten Damme
+110051	3	Kom	3JS
+113835	2	Watermensen	3JS
+116996	5	Hou Van Mij	3JS
+123387	3	Één Met De Bomen	3JS
+130819	4	De Zomer Voorbij	3JS
+142134	3	Mensen	3JS
+145148	2	Twee Zielen	3JS
+146676	5	Bevlogen Als Vogels	3JS
+153686	4	Vreemde Leegte	3JS
+155977	3	De Toekomst	3JS
+156300	3	Drinklied	3JS
+166984	4	Jij Lacht (En De Schaduw Verdwijnt)	3JS
+176592	5	Net Alsof	3JS
+193833	3	Man In De Spiegel	3JS, Bart Herman
+198545	3	Alles Overnieuw	3JS
+217145	2	Bij Hoog En Laag	3JS
+227698	4	Feest Vandaag	3JS
+228038	3	Godvergeten	3JS
+228384	6	Het Kind In Mij	3JS
+235676	4	Dansen Met De Geesten	3JS
+235677	2	Dansen Tot Het Over Is	3JS
+235718	3	De betere jaren	3JS
+237089	4	Het Goeie Leven	3JS
+237092	3	Het Licht In Je Ogen	3JS
+253328	3	De Weg	3JS
+278288	2	Dichter Bij De Horizon	3JS
+289149	3	Naar Huis	3JS
+300103	3	3Jane	Brazzaville
+302647	3	Het Kan Niet Langer	3JS
+308002	4	Als Ik Ooit Een Vrouw Kon Zijn	3JS
+309020	3	De Dagen (Waar Gaan We Heen?)	3JS
+317352	6	Hou Van Jezelf	3JS
+322010	3	Alles Kan Anders	3JS
+329884	3	Grenzeloos	3JS
+334451	3	Bella	3JS
+336278	5	Hier Voor Jou	3JS
+340274	2	Waarom Zou Je Gaan	3JS
+343011	4	Gewoon Gelukkig	3JS
+357751	3	Deck the Halls / Raise a Glass	3JS
+377112	3	Ouderdom	3JS

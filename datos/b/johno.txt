@@ -1,63 +1,63 @@
-6558	6	Ikaw At Ako	Johnoy Danao
-35295	2	What's The Point	Johnossi
-37253	3	Man Must Dance	Johnossi
-43082	4	Dead End	Johnossi
-46457	4	Anxious Angel	Johnossi
-62842	4	Right Time	Clara Benin, Johnoy Danao
-64386	4	Ang Panata	Johnoy Danao
-65205	2	Dina ord	Johnossi
-76636	2	Gone Forever	Johnossi
-81187	8	Buntong-Hininga	Johnoy Danao
-91338	1	Summerbreeze	Johnossi
-94287	4	Execution Song	Johnossi
-97838	4	Sundo	Johnoy Danao
-99668	5	Beer	Johnoy Danao
-99869	6	Bright Like the Sun	Johnoy Danao
-103376	3	On A Roll	Johnossi
-103923	4	Roscoe	Johnossi
-107266	5	Dapithapon	Johnoy Danao
-115211	2	For A Little While	Johnossi
-120984	3	Bakuran	Johnoy Danao
-123702	4	Into The Wild	Johnossi
-130808	3	Heavens (Then We Begin)	Johnossi
-138261	2	Family Values	Johnossi
-143253	3	There's A Lot Of Things To Do Before You Die	Johnossi
-144591	5	Aking Mahal	Johnoy Danao
-150502	2	Seventeen	Anna Ternheim, Johnossi
-151926	5	Ulan	Johnoy Danao
-152198	3	Weak Spots	Johnossi
-153895	2	Come Along (There's A Gene)	Johnossi
-154985	2	Freeman	Johnossi
-178016	2	Alone In The Summer	Johnossi
-179768	3	Eld // Ljus	Johnossi
-181779	4	Koala Before the Storm	Johnossi
-181801	6	Kung 'di Man	Johnoy Danao
-182190	3	Longer the Wait, Harder the Fall	Johnossi
-182972	2	No Last Call	Johnossi
-184092	4	Santa Monica Bay	Johnossi
-185622	3	Torch // Flame	Johnossi
-190641	2	Kahapon	Johnoy Danao
-197832	1	Everywhere	Johnossi
-198630	4	Hey Kiddo	Johnossi
-198751	5	Hot Chocolate	Gabba, Johnoy Danao
-207599	4	Hot Thoughts	Johnossi
-222813	4	Blood	Johnossi
-230390	2	Worried Ground	Johnossi
-237939	3	The Show Tonight	Johnossi
-245439	2	Sleepin' In	Johnossi
-246956	1	War / Rain	Johnossi
-253905	3	Something = Nothing	Johnossi
-256140	1	Alone Now	Johnossi
-256800	2	Bull / Bear	Johnossi
-261644	5	Salamat Sinta	Johnoy Danao
-261931	1	Sickness	Johnossi
-262466	5	Tall Dark Man	Johnossi
-264667	4	Bilog Ang Bola	Johnoy Danao
-272992	5	CCCcowboys	Johnossi
-280471	2	Break Into School (Late At Night)	Johnossi
-285054	3	Salubong	Johnoy Danao
-290371	2	In Your Eye	Johnossi
-292699	3	Send More Money	Johnossi
-293441	3	The Beat	Johnossi
-312084	6	Mad Gone Wild	Johnossi
-340881	1	Rest Easy	Johno Leeroy
+7071	6	Ikaw At Ako	Johnoy Danao
+37459	2	What's The Point	Johnossi
+39496	3	Man Must Dance	Johnossi
+45749	4	Dead End	Johnossi
+49517	4	Anxious Angel	Johnossi
+66542	4	Right Time	Clara Benin, Johnoy Danao
+68195	4	Ang Panata	Johnoy Danao
+69190	2	Dina ord	Johnossi
+82499	2	Gone Forever	Johnossi
+87746	8	Buntong-Hininga	Johnoy Danao
+98535	1	Summerbreeze	Johnossi
+101627	4	Execution Song	Johnossi
+105222	4	Sundo	Johnoy Danao
+107173	5	Beer	Johnoy Danao
+107393	6	Bright Like the Sun	Johnoy Danao
+111406	3	On A Roll	Johnossi
+112034	4	Roscoe	Johnossi
+115634	5	Dapithapon	Johnoy Danao
+123776	2	For A Little While	Johnossi
+129841	3	Bakuran	Johnoy Danao
+132780	4	Into The Wild	Johnossi
+140387	3	Heavens (Then We Begin)	Johnossi
+148119	2	Family Values	Johnossi
+153143	3	There's A Lot Of Things To Do Before You Die	Johnossi
+154506	5	Aking Mahal	Johnoy Danao
+160915	2	Seventeen	Anna Ternheim, Johnossi
+162431	5	Ulan	Johnoy Danao
+162712	3	Weak Spots	Johnossi
+164542	2	Come Along (There's A Gene)	Johnossi
+165706	2	Freeman	Johnossi
+189281	2	Alone In The Summer	Johnossi
+191115	3	Eld // Ljus	Johnossi
+193183	4	Koala Before the Storm	Johnossi
+193205	6	Kung 'di Man	Johnoy Danao
+193613	3	Longer the Wait, Harder the Fall	Johnossi
+194421	2	No Last Call	Johnossi
+195583	4	Santa Monica Bay	Johnossi
+197162	3	Torch // Flame	Johnossi
+202351	2	Kahapon	Johnoy Danao
+209703	1	Everywhere	Johnossi
+210503	4	Hey Kiddo	Johnossi
+210624	5	Hot Chocolate	Gabba, Johnoy Danao
+219593	4	Hot Thoughts	Johnossi
+234982	4	Blood	Johnossi
+242619	2	Worried Ground	Johnossi
+250492	3	The Show Tonight	Johnossi
+258060	2	Sleepin' In	Johnossi
+259577	1	War / Rain	Johnossi
+266659	3	Something = Nothing	Johnossi
+268917	1	Alone Now	Johnossi
+269577	2	Bull / Bear	Johnossi
+274424	5	Salamat Sinta	Johnoy Danao
+274711	1	Sickness	Johnossi
+275246	5	Tall Dark Man	Johnossi
+277449	4	Bilog Ang Bola	Johnoy Danao
+285774	5	CCCcowboys	Johnossi
+293253	2	Break Into School (Late At Night)	Johnossi
+297836	3	Salubong	Johnoy Danao
+303213	2	In Your Eye	Johnossi
+305607	3	Send More Money	Johnossi
+306360	3	The Beat	Johnossi
+325015	6	Mad Gone Wild	Johnossi
+353812	1	Rest Easy	Johno Leeroy

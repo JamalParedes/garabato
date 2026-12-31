@@ -11,2925 +11,1190 @@
 1422	2	Cómo Te Extraño Mi Amor	Leo Dan
 1442	3	En Donde Esta Tu Amor	Virlan Garcia
 1582	3	Te Juro Que Te Amo	Los Terricolas
-1645	2	¡Ay Amor!	Ana Gabriel
-1700	3	Duele El Amor	Aleks Syntek, Ana Torroja
-1827	4	Nada Valgo Sin Tu Amor	Juanes
-1847	6	Prisión De Amor	Los Tigres Del Norte
-1863	2	Secuestro De Amor	Los Tucanes De Tijuana
-2007	3	Consejo de Amor	Morat, TINI
-2030	7	Fallen	Lola Amour
-2051	5	Hacer El Amor Con Otro	Alejandra Guzman
-2135	5	Mi Enemigo El Amor	Pancho Barraza
-2187	2	Repeat Until Death	Novo Amor
-2220	3	Te Amo	Paulo Londra, Piso 21
-2275	1	Amor Limosnero	Joan Sebastian
-2311	2	Carry You	Novo Amor
-2357	5	Entrega De Amor	Los Ángeles Azules
-2540	3	Secreto De Amor	Joan Sebastian
-2599	5	Tu Amor Me Hace Bien	Marc Anthony
-2665	3	Amor Viejo	Kevin Kaarl
-2726	2	Ecos De Amor	Jesse & Joy
-3062	2	Yo Te Amo	Chayanne
-3102	2	Amor Regresa	Los Askis
-3104	3	Anti Amor	Gustavo Mioto, Jorge & Mateus
-3114	2	Bandido De Amores	Antonio Aguilar, Joan Sebastian
-3373	2	Ontario	Lowswimmer, Novo Amor
-3395	6	Qué Voy a Hacer Con Mi Amor	Alejandro Fernández
-3566	4	AMOR DE MI VIDA	Feid
-3567	4	Amor de Siempre	Cuco
-3568	5	Amor Del Bueno	Calibre 50
-3569	4	Amor Mortal	Los Inquietos Del Norte
-3570	3	Amores Lejanos	Los Enanitos Verdes
-3577	3	Apenas Mais uma de Amor	Lulu Santos
-3677	5	El Amor Acaba	José José
-3678	1	El Amor Que Perdimos	Prince Royce
-3692	5	Euphor	Lowswimmer, Novo Amor
-3881	3	Millonario De Amor	Sergio Vega "El Shaka"
-3922	2	Par amour	Dadju, GIMS
-4159	2	Amor Con Hielo	Morat
-4160	3	Amor Eterno	Rocío Dúrcal
-4354	5	Historia De Un Amor	Luis Miguel
-4591	4	Seguir Viviendo Sin Tu Amor	Luis Alberto Spinetta
-4604	2	Si Tu Amor No Vuelve	Carin Leon
-4681	4	Um Amor Puro	Djavan
-4943	2	From Gold	Novo Amor
-4966	3	Guasto D'Amore	Bresh, SHUNE
-5027	4	Inventor dos Amores	Gusttavo Lima, Jorge & Mateus
-5051	2	Keep Me	Novo Amor
-5247	3	Rosas Rojas	Industria del Amor
-5270	2	Sera Porque Te Amo	Ricchi E Poveri
-5486	3	Atado a Tu Amor	Chayanne
-5647	6	Eu Amo Você	Tim Maia
-5808	3	L'amore eternit	Fedez, Noemi
-5963	3	Por Este Amor	Banda MS de Sergio Lizárraga
-6064	2	Sweet Pea	Amos Lee
-6242	3	Amor I Love You / Citação: Trecho da Obra Intitulada "Primo Basilio" De Eça de Queiroz Declamado por Arnaldo Antunes	Marisa Monte
-6243	3	Amor Se Escribe Con Llanto	Guardianes Del Amor
-6339	5	Colourway	Novo Amor
-6498	7	Haven	Novo Amor
-6609	5	Llueve El Amor	Tito "El Bambino"
-6664	3	Mi Amor	Dread Mar I
-6875	4	Te amo	Alexander Acha
-7004	3	Yo Te Amo	Los Temerarios
-7052	3	Amor, Amor de Mis Amores	Devendra Banhart, Natalia Lafourcade
-7053	2	Amorcito Mío	Joan Sebastian
-7073	2	Ay Amor	Los Ángeles Azules
-7143	5	Ciego De Amor - Featuring Anthony Santos	Anthony Santos, Aventura
-7176	2	Cristo Yo Te Amo	Vino Nuevo
-7248	3	El Amor de Mi Vida	Camilo Sesto
-7437	3	Jugando Al Amor	Conjunto Primavera
-7458	2	La Isla del Amor	Demarco Flamenco, Maki
-7540	5	Medicina De Amor	Raulin Rodriguez
-7595	2	No Me Arrepiento de Este Amor	Gilda
-7883	3	Un Viejo Amor	Los Cadetes De Linares
-8024	2	Alps	Lowswimmer, Novo Amor
-8027	1	Amor	Los Auténticos Decadentes, Mon Laferte
-8028	5	Amour censure	Hoshi
-8146	6	Como yo te amo	Raphael
-8163	3	Cuando El Amor Se Escapa	Morat
-8166	4	Dame Tu Amor	Alacranes Musical
-8224	2	El Amor No Acaba	Duelo
-8524	1	Manantial De Amor	Binomio de Oro de América
-8653	3	Por Tu Amor - Duranguense	Alacranes Musical
-8762	3	Son de Amores	Andy & Lucas
-8968	4	Y Te Amo	Los Yonic's
-8970	3	Ya No Te Amo	Los Invasores De Nuevo León
-9038	3	Amor A Primera Vista	Belinda, Horacio Palencia, Lalo Ebratt
-9039	3	Amor De Tres	Aroma
-9040	5	Amor Maldito	Intocable
-9216	6	Cuide Bem Do Seu Amor	Os Paralamas Do Sucesso
-9232	2	Decimal	Novo Amor
-9285	3	É o Amor	Zezé Di Camargo & Luciano
-9299	3	Embody Me	Novo Amor
-9618	3	Mi Amor Y Mi Agonía	Pancho Barraza
-9741	2	Por Siempre Mi Amor	Banda MS de Sergio Lizárraga
-9921	2	Te Amo (Para Siempre)	Intocable
-9994	4	Toda Forma de Amor	Lulu Santos
-10034	4	Un Amor Violento	Los Tres
-10082	4	Weather	Novo Amor
-10202	4	Amor de Madre	Aventura
-10203	2	Amor de Verdade	MC Kekel, MC Rita
-10204	5	Amor Ordinario	Danna Paola
-10205	4	Amor Pra Recomeçar	Jorge & Mateus
-10206	2	Amor Tóxico	Christian Nodal
-10207	2	Amores como el nuestro	Los Charros
-10459	3	Es Por Amor	GIT
-10735	2	Lembranças de Amor	Victor & Leo
-10875	3	Nada de tu amor	Los Solitarios
-10935	3	Opaline	Novo Amor
-11228	4	Todo Mi Amor	Paulina Rubio
-11261	4	Un Poco de Amor	Shakira
-11262	4	Un Poco De Tu Amor	Alfonso Herrera, Anahí, Christian Chávez
-11433	5	Amor Amarillo	Gustavo Cerati
-11434	3	Amor Clasificado	Rodrigo
-11435	5	Amores extraños	Laura Pausini
-11588	3	Cold	Novo Amor
-11601	4	Cómo Me Duele Amor	La Mafia
-11718	2	El Amor de Mi Vida	Los Temerarios
-11733	2	Enamorado De Tus Ojos	Industria del Amor
-11845	4	Halloween	Novo Amor
-11863	4	Herida De Amor	Yndio
-11874	2	Historia de un Amor	Eydie Gormé, Los Panchos
-12061	2	Lo mejor del amor	Rodrigo
-12156	2	Mis Canciones De Amor	Pancho Barraza
-12309	3	Por Tu Maldito Amor	Vicente Fernández
-12345	2	Recuerdos De Un Amor	Los Diablitos
-12515	3	Te Amo, Te Extraño	Grupo Bryndis
-12627	6	Tus Cuerdas De Amor (Ministración)	Julio Melgar
-12713	4	Windows Are Rolled Down	Amos Lee
-12738	4	Yo Te Pido Amor	Yuri
-12767	2	A Gente Fez Amor	Gusttavo Lima
-12812	2	Amor En Silencio	Los Rehenes
-12813	2	Amor Imposible	Grupo Samuray
-12814	2	Amor Pirata	Los Villacorta Orquesta
-12815	4	Amor Vem Cá	Armandinho
-12816	4	Amor Verdadero	Afro-Cuban All Stars
-12817	2	Amore e Capoeira	Giusy Ferreri, Sean Kingston, Takagi & Ketra
-12818	5	Amores Callejeros	Silvestre y La Naranja
-12835	9	Asleep Among Endives	Ichiko Aoba
-13017	2	Cuatro Palabras	Guardianes Del Amor
-13045	2	Descansa Mi Amor	El Komander
-13103	4	El Perro, el Gato y Yo	Guardianes Del Amor
-13455	6	L'amore va	Juli, Olly
-13584	3	Me Muero de Amor	Damas Gratis, El Viejo Marquez
-13589	2	ME STAJE APPENNENN' AMÒ	LIBERATO
-13800	3	Porque te amo	La Cumbia
-13823	4	Questa nostra stupida canzone d'amore	Thegiornalisti
-13831	4	Raise Your Horns	Amon Amarth
-14042	1	Te Amo	Calema
-14054	2	Tengo Un Amor	Ken-Y, Rakim, Toby Love
-14352	2	Albur De Amor	Antonio Aguilar
-14379	2	Amor De Luto	Shamanes Crew
-14380	2	Amor de Mis Amores	Grupo 5
-14381	4	Amor En Silencio	Marco Antonio Solís
-14679	3	El amor de mi vida	Los Acosta
-14683	1	El Hombre Que Más Te Amó	Vicente Fernández
-14725	3	Extraños (Cómo Poder Saber Si Te Amo)	Karina, Leo Dan
-14728	2	Falta Amor	Ricky Martin, Sebastian Yatra
-14842	4	Guardians Of Asgaard	Amon Amarth
-14974	3	Imposible Amor	Guaynaa, Matisse
-15017	2	Jogo do Amor	MC Bruninho
-15167	6	Lucky for You	Gia Margaret, Novo Amor
-15188	3	Mambo Salentino	Alessandra Amoroso, Boomdabash
-15292	5	Niente Canzoni D'Amore	Elodie
-15310	3	No Me Arrepiento de Este Amor	Attaque 77
-15344	5	O Nosso Amor A Gente Inventa (Estória Romântica)	Cazuza
-15349	1	Oh, Round Lake	Novo Amor
-15423	1	Por El Amor A Mi Madre	Los Ángeles Azules
-15685	2	Te Amo Mamá	Los Bukis, Marco Antonio Solís
-15692	2	Te Regalo Amores	R.K.M & Ken-Y
-15795	4	Tu Amor Hace Eco En Todo Mi Universo	Rojo
-15846	6	Você Não Sabe o Que é Amor	Luan Santana
-16042	7	Amor de Loca Juventud	Buena Vista Social Club
-16043	5	Amor De Primavera	Conjunto Chaney
-16044	2	Amor en Coma	Maluma, Manuel Turizo
-16045	2	Amos Moses	Jerry Reed
-16132	2	Bienvenido Al Amor	Duelo
-16240	2	Cien Abriles	Guardianes Del Amor
-16266	2	Comunque andare	Alessandra Amoroso
-16395	4	Ebrio De Amor	Valentín Elizalde
-16410	3	El Poder De Tu Amor	Ricardo Montaner
-16614	2	Holland	Novo Amor
-16716	2	Inolvidable Amor	Los Yonic's
-16853	5	Lo Siento Mi Amor	Lupita D'Alessio
-17369	2	Son de Amores	Ponzoña Musical
-17446	2	Te Amo y Punto	Chayanne
-17451	3	Te Vas Amor	El Coyote Y Su Banda Tierra Santa
-17782	3	A far l'amore comincia tu	Raffaella Carrà
-17852	2	Amor Sincero	Rigo Tovar
-17853	7	Amore amaro	Gigi Finizio
-18101	3	Cosas del Amor	Grupo Pegasso
-18138	5	De Amor Ya No Se Muere	Gianni Bella
-18240	2	El Amor De Mi Vida	Alta Consigna
-18252	6	El Fantasma del Amor	Grupo Ternura Dinastia Toxqui
-18279	5	Es el Amor Quien Llega	Ana Gabriel
-19003	2	No Sé Si Es Amor	Timbiriche
-19164	7	Quelques mots d'amour	Michel Berger
-19195	2	Rey De Oros	Industria del Amor
-19302	3	Si el Amor Se Cae	Los Cafres
-19573	1	Un Minuto de Amor, Pt. 1	Interpuesto
-19805	5	Amoeba	Adolescents
-19806	1	Amor Bonito (Novela 2)	Aventura
-19807	3	Amor de red social	Micro TDH
-19808	4	Amor Depredador	The Mills
-19809	4	Amor Maior	Jota Quest
-19810	3	Amoureuse	Véronique Sanson
-20099	2	Cuando un Amor Se Va	Leo Dan, Natalia Jiménez
-20231	2	El Polvito Del Amor	Amar Azul
-20256	4	Es el Amor	Estelares
-20443	3	Hay Amores Que Matan	Pimpinela
-20503	2	Hola Mi Amor	Los Titanes De Durango
-20633	3	Inhalando Amor	Hazel
-20752	3	La Llama del Amor - Riega Este Querer - Rumba/Alborea	Farruquito, Jairo deRemache, Omar Montes
-20758	5	La Puerta Es el Amor	Hugo Serrano, Romina Marroquín Payró
-21189	3	Porque Yo Te Amo	Sandro
-21197	3	Premier amour	Nour
-21326	3	Seneca	Novo Amor
-21686	2	Un Viejo Amor	Ana Gabriel
-21688	4	Una Magica Storia D'Amore	Gigi D'Alessio
-21711	4	Valor De Amor	Grupo Bryndis
-21948	3	Al Filo de Tu Amor	Carlos Vives
-21982	5	Amor de Mujer	Camilo Sesto
-21983	4	Amor De Primavera	Galy Galiano
-21984	4	Amor de Que	Pabllo Vittar
-21985	5	Amor Perfeito	Chiclete Com Banana
-21986	3	Amor, Te Necesito	Grupo Bryndis
-21987	2	Amore che vieni, amore che vai	Fabrizio De André
-21988	4	Amores: Esclavo y Amo / Entrega Total	Charlie Zaa
-22040	2	¡Ay Amor!	Flans
-22262	2	Con Tu Amor	Juan Gabriel
-22393	2	Donde Estan Esos Amores	Los Diablitos
-22426	3	El Amor Más Fiel	Grupo Mojado
-22433	2	El Poder De Tu Amor	Ingrid Rosario
-22441	2	Embrujo de Amor	Orquesta Canela
-22491	1	Falso Amor	Los Bukis
-22522	2	Flasheaste Amor	Agapornis, Hernan y La Champion's Liga, Lauro
-22612	1	Gracias Por Tanto Amor	Joan Sebastian
-23199	5	Não Existe Amor em SP	Criolo
-23374	3	Pintando El Amor	Danna Paola, Mateo
-23387	2	Por Amor	José Luis Perales
-23420	4	Que Es el Amor	Los del Fuego
-23514	3	Salut les amoureux - City of New Orleans	Joe Dassin
-23594	3	Si Lo Hubiera Sabido	Industria del Amor
-23710	3	Sul ciglio senza far rumore	Alessandra Amoroso
-23760	2	Te Doy Mi Amor	Bacanos
-23771	3	Tema de Amor - De: " Romeo y Julieta "	Henry Salomon y su Orquesta
-23935	3	Un anno d'amore	Mina
-23939	4	Un Nuevo Amor	Matisse
-24205	2	Adiós Amor Te Vas	Montez de Durango
-24218	2	Al Final De Nuestro Amor	Alex Rivera
-24257	5	Amateur Blood	Lowswimmer, Novo Amor
-24262	2	Amor Ajeno	Sam Sam
-24263	4	Amor De Unas Horas	Internacional Carro Show
-24264	7	Amorcito corazón	Luis Miguel
-24265	6	Amore senza fine	Pino Daniele
-24266	3	Amour toujours	Clara Luciani
-24398	2	Birdcage	Novo Amor
-24516	6	Chacun fait (c'qui lui plait)	Chagrin D'amour
-24597	4	Cosas Del Amor	Yerba Brava
-24616	3	Cuanto te amo	Costumbre
-24620	3	D'amour ou d'amitié	Céline Dion
-24655	2	Desde Que Te Amo	Los Tucanes De Tijuana
-24677	2	Ding Dong, Ding Dong, Estas Cosas del Amor	Leonardo Favio
-24712	2	Dos Enamorados	Industria del Amor
-24745	2	El Amor Estuvo Aquí	Leo Dan
-24777	2	Es Tuyo Mi Amor	Banda MS de Sergio Lizárraga
-24779	5	Esclavo Y Amo	Pepe Aguilar
-24790	3	Eu amo mais você	Catedral
-24954	3	Gracias por tu amor	Pesado
-25027	5	Historia de Amor	Los Gatos Negros De Tiberio
-25028	4	Historia de un Amor	Guadalupe Pineda
-25274	5	Keep It Loose, Keep It Tight	Amos Lee
-25355	2	Las Razones Del Amor	Los Diablitos
-25674	2	No Fun	Gia Margaret, Novo Amor
-25710	2	O Nosso Amor	Calema, Soraia Ramos
-25776	3	Para Ti Mi Amor	Los Invasores De Nuevo León
-25798	7	Per amore	Andrea Bocelli
-25834	3	Por Un Poco De Tu Amor	Julio Iglesias
-25870	3	Qué Fue Del Amor	Alfonso Herrera, Anahí, Christian Chávez
-26009	3	Se Fue Mi Amor	Los Tucanes De Tijuana
-26085	2	Sin Tu Amor	Camila
-26101	3	Sleepless	Novo Amor
-26262	5	Terraform	Lowswimmer, Novo Amor
-26815	4	Amo Soltanto Te	Andrea Bocelli, Ed Sheeran
-26816	4	Amor Eterno	Juan Gabriel
-26817	1	Amours	Louise Attaque
-26963	4	Birthplace	Novo Amor
-27071	5	Callow	Novo Amor
-27154	5	Como é Grande o Meu Amor por Você	Roberto Carlos
-27231	4	De Que el Amor Apesta, Apesta	Vago
-27245	5	Dejando Libre el Amor	Chancho En Piedra
-27369	1	Duele El Amor	Joan Sebastian
-27392	3	El Amor	La Mafia
-27455	3	Eu Te Amo Você	Marina Lima
-27588	5	Gigi l'amoroso	Dalida
-27668	2	Hay Amores Que Matan	Jaguares
-27821	2	I Make Sparks	Novo Amor
-27907	5	Infiel Por Amor	Los Tigres Del Norte
-28048	2	L'amour à la machine	Alain Souchon
-28151	2	Locos de Amor	Yordano
-28311	2	Mon amour, mon ami	Marie Laforêt
-28398	4	No Se Llama Amor	Turf
-28602	3	Que O Amor Te Salve Nesta Noite Escura	Pedro Abrunhosa, Sara Correia
-28703	3	Sauver l'amour	Daniel Balavoine
-28963	3	Te Amo	Cuisillos De Arturo Macias
-29069	3	The Way of Vikings	Amon Amarth
-29136	2	Toi mon amour	Marc Lavoine
-29168	4	Tu Amor Fue una Mentira	Agua Marina
-29198	4	Un Amor Verdadero	Rolando Ochoa, Silvestre Dangond
-29204	2	Un Juego De Amor	Grupo Bryndis
-29249	2	Viva El Amor	Los Bukis
-29559	2	Amo la Vida	El Vega Life
-29560	3	Amor	Ana Gabriel
-29561	2	Amor De Amores	Los Ángeles Azules
-29562	3	Amor Eterno	Vicente Fernández
-29563	2	Amor Papaya	Caloncho, Carlos Sadness
-29564	3	Amor Perfeito	Roberto Carlos
-29565	8	Amore bello	Claudio Baglioni
-29566	5	Amoureuse	Clio
-29871	1	Chanson d'amour	Nekfeu
-29940	3	Cómo Te Va Mi Amor	Arena Hash
-30147	5	El Amor De Mi Vida	Pablo Milanés
-30160	3	El Virus Del Amor	Los Tucanes De Tijuana
-30392	3	Hablemos de amor	Pablo Alborán
-30478	3	¡Hola, Mi Amor!	Junco
-30787	5	L’Amour Est un Cadeau	Emmylou Homs, Guillaume Beaujolais
-30955	5	Mágico Amor	Timbiriche
-31055	5	Mon amour	Camila Cabello, Stromae
-31154	2	No Me Dejes Sin Tu Amor	Grupo Red
-31177	2	Non Esiste Amore A Napoli	Calcutta , TROPICO
-31303	10	Perdido de Amor [Lost in Love]	Luiz Bonfá
-31384	6	Quiero decirte que te amo	Laura Pausini
-31471	2	Sabor de amor	Danza Invisible
-31518	3	Se Nos Muere el Amor	Ricardo Arjona
-31616	3	Smells Like Teen Spirit	Tori Amos
-31783	3	Tant qu'on aura de l'amour	Les Cowboys Fringants
-31790	1	Te amo	Sergio Dalma
-32037	3	Una Canzone D'Amore Buttata Via	Vasco Rossi
-32455	3	Amor... Amar	Camilo Sesto
-32456	3	Amor de Hombre (De "La Leyenda del Beso")	Mocedades
-32457	4	Amor de Mis Amores	La Sonora Dinamita, Margarita
-32458	5	Amor Y Roma	Chano
-32459	3	AMOUR	The Warning
-32529	2	Ay Amor	José Luis Perales, Mocedades
-32753	4	Chaparra De Mi Amor	Ramon Ayala Y Sus Bravos Del Norte
-32861	2	Cuando Yo Amo	Rudy La Scala
-32875	6	Dame Tu Amor	Luis Miguel
-33041	4	Eclipse Total Del Amor	Lissette
-33047	2	El Amor De Nosotros	Los Invasores De Nuevo León
-33070	4	Emborrachame De Amor	Héctor Lavoe
-33095	3	Esclavo y Amo	Los Pasteles Verdes
-33375	3	He Perdido Un Amor	Grupo Mojado
-33428	1	Histoire d'amour	Gaël Faye
-33505	3	I Feel Better	Novo Amor
-33772	2	L'amore esiste	Francesca Michielin
-33785	3	La Familia, la Propiedad Privada y el Amor	Silvio Rodríguez
-33844	4	Les mots d'amour	Mayra Andrade
-34030	2	Me amo	El Cuarteto De Nos
-34111	3	Monster Among Men	5 Seconds of Summer
-34336	3	Para Qué	Industria del Amor
-34434	5	Primeiro Amor	Aline Barros
-34441	4	Promesa de Amor	Antologia
-34463	5	Quand on n'a que l'amour - Arrangements différents	Jacques Brel
-34464	7	Quando finisce un amore	Riccardo Cocciante
-34468	3	Qué Me Van A Hablar De Amor	Cristian Castro
-34471	9	Que reste-t-il de nos amours ?	John Parricelli, Stacey Kent
-34477	5	Questo nostro grande amore	I Cani
-34723	3	Simplemente Amor	Amanda Miguel, Diego Verdaguer
-34923	1	Te Amo y Odio	Marama
-35071	3	Ti Amo	Laura Branigan
-35200	2	Vai Amor	Gilli
-35233	2	Wait Up For Me	Amos Lee
-35469	4	24 Horas de Amor	Agnaldo Timóteo, Matogrosso & Mathias
-35525	6	Adiós Amor	Caramelos De Cianuro
-35606	3	Amor Amar	Orquesta Kaliente de Iquitos
-35607	4	Amor de Cabaret	La Sonora Santanera, Río Roma
-35608	1	Amor Fati	Washed Out
-35609	4	Amor Infiel	La Barra
-35610	4	Amore Che Torni	Negramaro
-35881	2	Canción De Amor	Don Omar
-36227	3	El amor es un arte	Melendi
-36516	5	Gotitas	Garras de Amor
-36652	3	Historia de un amor	Pedro Infante y la Rondalla del Amor de Saltillo
-36841	5	Imaginer l’Amour	Juliette Armanet
-36871	2	Ingrato Amor	Pesado
-37015	3	La Canzone Dell'Amore Perduto	Fabrizio De André
-37019	4	La Escuela Del Amor	Junior Klan
-37063	3	Le grand amour	Albin de la Simone
-37278	2	Me Llenaste De Amor	El Poder Del Norte
-37317	5	Mi Amor	Vanessa Paradis
-37318	2	Mi Amor Sin Ella	Pancho Barraza
-37322	5	Mi Tonto Amor	Los Hermanos Rosario
-37377	3	Morir De Amor	Grupo 5
-37523	2	Obligado Por Amor	Los Yonic's
-37718	1	Por un Amor	Vicente Fernández
-37941	2	Sembrador De Amor	Joan Sebastian
-37993	2	Si Te Quedaras	Industria del Amor
-38002	2	Siempre En Mi Mente	Industria del Amor
-38011	5	Silvery	Lowswimmer, Novo Amor
-38483	2	Tudo por Amor	Calema, Kataleya
-38500	5	Un Amor Eterno	Marc Anthony
-38771	2	Yo Te Amo	Abbie Gamboa, Lucas Conslie, Toma Tu Lugar
-38965	2	Among the Leaves	Sun Kil Moon
-38966	2	Amongst The Waves	Pearl Jam
-38967	2	Amor de Alquiler	Rodrigo
-38968	3	Amor De Mis Amores	Pedro Infante
-38969	2	Amor de Tu Vida	Dani Ribba, Luck Ra
-38970	6	Amor Enfermo	Banda MS de Sergio Lizárraga
-38971	4	Amor Imposible	Rigo Tovar
-38972	2	Amor No Me Ignores	Camilo Sesto
-38973	3	Amor para un Rato	Olvidate!
-38974	4	Amore Mio	Thalia
-39325	2	Claro Que Te Amo	Grupo Kvrass
-39623	4	El Amor	Ketekalles
-39653	5	Emigrate	Novo Amor
-39674	2	Es Amor	La Otra Fe
-39742	5	Faux	Lowswimmer, Novo Amor
-39934	4	Grão de Amor	Arnaldo Antunes
-40462	4	La Cumbia del Amor	Mauricio Mesones
-40596	4	Loco de Amor	Amaru
-40680	3	Madali	Al James, Lola Amour
-40928	6	No Me Hables De Amor	Daniela Spalla
-41176	2	Primer Amor	Los Temerarios
-41391	2	Seen It All Before	Amos Lee
-41435	1	She Doesn't Sleep	Anthony Amorim
-41628	10	Strani amori	Laura Pausini
-41636	2	Stupendo fino a qui	Alessandra Amoroso
-41722	3	Temporal de amor	Continental, Leandro & Leonardo
-42248	2	Y me llega el amor	Darwin Grajales
-42259	3	Yo Sin Tu Amor	Mazizo Musical
-42373	5	À nos amours	Saez
-42488	3	Amor De Adolescentes	Walter Olmos
-42489	3	Amor De Estudiante	Super Lamas
-42490	2	Amor de Lejos Remix	Baby Rasta y Gringo, Jowell & Randy, Yomo
-42491	1	Amor Salvaje	Chaqueño Palavecino
-42492	2	Amor Sin Cuenta	Vicente Fernández
-42493	4	Amour de jeunesse	313, Naïla
-42514	4	Angels Among Us	Alabama
-42968	2	Como Duele (Barrera de Amor)	Noelia
-42972	3	Como Yo Te Amo	Yuridia
-42973	2	Con Amor	Los Bukis
-43020	2	Cry Of The Black Birds	Amon Amarth
-43032	4	Cuatro Veces Amor	Lucero, Mijares
-43101	3	Demasiado Amor	Noelia
-43230	4	Dos Amores	Manuel Ascanio
-43257	1	Dulce Amor	Gondwana
-43337	4	Es Tu Amor	Lilly Goodman
-43338	5	Es Tu Amor	Hany Kauam
-43345	3	EU TE AMO	Lagum
-43724	4	Historias de Amor	Banda Pelillos
-43914	2	If We're Being Honest	Novo Amor
-44115	7	L'amore si muove	Il Volo
-44394	2	Me Muero de Amor	Natalia Oreiro
-44408	4	Mejor No Hablemos De Amor	Los Enanitos Verdes
-44432	5	Meu Primeiro Amor	DUDA BEAT, Lucas Santtana
-44454	3	Milagro de Amor	Jaire SJM
-44487	3	Morir de Amor	La Rondalla De Saltillo
-44680	3	O ritmo do amor (kuduro)	Emanuel
-44786	2	Par Amour	Diam's
-44844	3	Pezzo Di Cuore	Alessandra Amoroso, Emma
-44884	2	Por Amor	Thalia
-44942	4	Quanto amore sei	Eros Ramazzotti
-44945	3	Qué Bonito Amor	Vicente Fernández
-45365	5	Sons de Amor	Mariana Nolasco, Rael
-45550	4	Tattered Banners And Bloody Flags	Amon Amarth
-45850	2	Un Amor Como El Nuestro	Salserin
-45851	2	Un Amor Tan Grande	El Arrebato, India Martinez
-45861	4	Una Herida De Amor	Los Tigres Del Norte
-45862	3	Una lunga storia d'amore	Gino Paoli
-45926	2	Violin	Amos Lee
-46146	1	Yo Te Amo	Cuisillos De Arturo Macias
-46244	5	24 Horas de Amor	Bruno & Marrone
-46268	2	À la vie à l'amour	Soprano
-46312	2	Agua del Amor	Ayla Schafer
-46415	3	Amor	Eydie Gormé, Los Panchos
-46416	4	Amor Carnal	Chon Arauza Y Su Furia Colombiana
-46417	4	Amor en el Aire	Jorge Blanco
-46418	3	Amor Ferrari	Luca Bocci
-46419	5	Amor Sobre 4 Ruedas	La Noche
-46420	3	Amor Traicionero	Los Baby's, Los Yonic's
-46421	6	Amoreena	Elton John
-46464	4	Apostar al Amor	Ale Sergi, Los Tipitos
-46921	3	Como Deseo Ser Tu Amor	Los Galos
-46930	3	Como Yo Te Amo	Rocío Jurado
-46974	6	Creo en el Amor	Rey Ruiz
-47306	1	Eso Es Amor	Hazel
-47351	2	Falta Tanto Amor	Enrique Iglesias
-47719	4	Histoire d'un amour	Dalida
-48144	2	La boxeuse amoureuse	Arthur H
-48314	3	Lo Siento Mi Amor	Yuridia
-48539	3	Mi Amor Imposible	Los Pasteles Verdes
-48635	5	Muero De Amor	Jesse & Joy
-48687	2	Necesito Un Amor	Los Profetas
-48750	2	No Plans	Novo Amor
-48820	5	Oh l'amour	Erasure
-48900	4	Overdose (D'Amore)	Zucchero
-49019	4	Por Tu Amor	Isis
-49043	2	Primer Amor	Junco
-49096	3	Race Among the Ruins	Gordon Lightfoot
-49502	4	Southern Girl	Amos Lee
-49643	2	Tal Vez Es Amor (Talvez Seja Amor)	Chayanne
-49652	4	Te Juro Que Te Amo	Alacranes Musical
-49678	2	Temporal de Amor	BXS
-49875	1	Ti Amo	Howard Carpendale, Stereoact
-49986	4	Tutto L'Amore Che Ho	Jovanotti
-50017	3	Una noche de amor desesperada	Triana
-50087	2	Vivere a colori	Alessandra Amoroso
-50102	3	Vuelvo A Creer En El Amor	Intocable
-50324	4	Yo Tengo un Nuevo Amor	Coros Parroquia San Miguel
-50432	6	¿A dónde vas amor?	Dyango
-50493	2	Aimer d'amour	Boule Noire
-50517	3	Alice (Não me escreva aquela carta de amor)	Kid Abelha
-50572	2	Amor del Alma	José Alfredo Jimenez
-50573	2	Amor Imposible	Los Acosta
-50574	6	Amore Di Plastica	Carmen Consoli
-50950	6	Canzone inutile	Alessandra Amoroso
-50965	4	Casi Amor (Quasi amore)	Eros Ramazzotti
-51106	5	Cosas del Amor	Karina, Oscar Belondi
-51177	1	Dame un Beso y Dime Adiós	Guardianes Del Amor
-51181	7	Dance D'Amour	The 69 Eyes
-51382	6	È l'amore che conta	Giorgia
-51410	2	El Amor Que Me Das	Annette Moreno
-51413	1	El Camino Del Amor	Joan Sebastian
-51436	5	Ele Me Amou Primeiro	MORADA
-51446	5	Elle préfère l'amour en mer	Philippe Lavil
-51572	4	Fatti avanti amore	Nek
-51931	2	Historia de Amor	La Rondalla De Saltillo
-52403	6	L'amore sublime	Renato Zero
-52439	5	Laberinto de Amor	Kinder Malo, Pimp Flaco, WBMS
-52761	5	Mi Historia De Amor	Daniel Calveti
-52965	3	No Se Te Hizo	Guardianes Del Amor
-53008	1	Nunca Tuve Suerte en el Amor	Tupay
-53107	4	Out Among the Stars	Johnny Cash
-53253	2	Por El Amor A Mi Madre	Antonio Aguilar
-53270	6	Precious Things	Tori Amos
-53482	4	Sale, amore e vento	Tiromancino
-53579	2	Será porque te amo	Los Tigrillos
-53640	3	Siervo por Amor	Ministerio Verbum Dei
-53939	6	Tanto amor	Massacre
-53948	5	Te Amo	Banda MS de Sergio Lizárraga
-53956	2	Te Sigo Esperando	Industria del Amor
-54336	4	Un Gran Amor Y Nada Mas	Nicola Di Bari
-54392	3	Utican	Novo Amor
-54409	5	Vencer al Amor	India Martinez
-54414	3	Verranno a chiederti del nostro amore	Fabrizio De André
-54452	3	Vuelve Mi Amor	Los Leales
-54517	3	Welcome to the Jungle	Novo Amor
-54650	3	Y Si Es Por Amor	Régulo Caro
-54968	5	Amor, Amor	Wanessa Camargo
-54969	2	Amor, Amor, Amor	Annette Moreno
-54970	4	Amor de Colegio	Roman El Original
-54971	2	Amor De Hecho	Luis Miguel
-54972	5	Amor Infinitus	Imperio
-54973	5	Amor Querido	Los Silver
-54979	5	Ando Buscando un Amor	La Barra
-55063	4	Ay Amor	El Tambor De La Tribu
-55362	3	Camera 209	Alessandra Amoroso, DB Boulevard
-55410	3	Cautivo de Este Amor	Marc Anthony
-55474	3	Clávame Tu Amor	Noelia
-55700	3	Dile Que la Amo	Kairo
-55845	6	El Amor	Julio Iglesias
-55846	4	El Amor De Mi Vida	Grupo Romance
-55847	2	El Amor En Carro	Julio Chaidez
-55864	1	El Reggae de Paz y Amor	Sumo
-55887	2	Empate de Amor	Los Muecas
-55915	4	Era amor	Mariana Nolasco
-55926	3	Esclavo y amo	Banda Machos
-55989	4	Falso amor	Ferrugem, Luan Otten, UM44K
-56265	4	Haciendo el Amor	Amerika'n Sound
-56363	3	Heridas de Amor	Son del Cusco
-56851	2	L'amour avec toi	Michel Polnareff
-57223	2	Me cago en el amor	Tonino Carotone
-57264	5	Mi Primer Amor	Marcos Witt
-57300	4	Misplaced Among The Angels	Avantasia, Floor Jansen
-57315	2	Momentos de Amor	Binomio de Oro, Rafael Orozco
-57425	3	Necesito droga y amor	Extremoduro
-57589	3	Nunca Fue Amor	Gabriel "Chiche" Maestre, Miguel Morales
-57784	2	Peligro De Amor	Chayanne
-57838	9	Please Don’t Leave	Lola Amour
-57862	3	Por Un Amor (For a Love)	Linda Ronstadt
-57908	3	Pteryla	Lowswimmer, Novo Amor
-57927	2	Que Paso Con Nuestro Amor	La Tropa Chicana
-57929	5	Que Se Sepa Nuestro Amor	Alejandro Fernández, Mon Laferte
-58166	2	Secreto De Amor	Viento Y Sol
-58190	1	Sentimiento de Amor	Zacarias Ferreira
-58248	1	Si Yo Fuera Tu Amor	Alacranes Musical
-58314	2	Soldado Del Amor	Mijares
-58548	7	Te Amo Jesus	Davi Sacer
-58824	3	To Die Among Strangers	ROME
-58832	6	Todo Mi Amor Eres Tu (I Just Can't Stop Loving You)	Michael Jackson
-58905	2	Tú y Yo Volvemos al Amor	Ha*Ash
-58939	3	Una Noche de Amor	José José
-59030	5	Vuoi Vedere Che Ti Amo	Gianluca Grignani, L'Aura
-59561	5	Amo Tanto La Vida	Ismael Serrano
-59640	4	Así es Tu Amor Bonus Track	David Scarpeta
-59746	3	Batida do Amor	BRAZA, Francisca La Braza, Francisco, el Hombre
-59905	5	Boca yo te amo	Mc Caco
-59964	5	Buongiorno	Alessandra Amoroso
-60041	6	Caught a Lite Sneeze	Tori Amos
-60180	3	Con Todo Su Amor	Iglesia de Cristo Ebenezer Honduras
-60260	4	Dalla tua parte	Alessandra Amoroso
-60299	2	De Donde Amor	Jean Carlos Centeno
-60381	2	Dio, Come Ti Amo	Gigliola Cinquetti
-60459	5	Dos Amores	Jhonny Rivera
-60543	4	El Amor Más Grande del Planeta	La Repandilla
-60575	3	Ella Se Marcho	Industria del Amor
-60616	4	Es Por Amor	Alexandre Pires
-60617	2	Es Que Te Amo	Los Leales
-60619	4	Esclavo y Amo	Leo Dan
-60624	7	Estranei a partire da ieri	Alessandra Amoroso
-61663	3	La Amo	Sabroso
-61664	2	La Barca del Amor	Nativo Show
-62089	5	Meu Amor	O Grilo
-62091	3	Mi Amor Divino	Rudy La Scala
-62092	3	Mi Amor por Ella	Juancho De La Espriella, Silvestre Dangond
-62099	8	Mi Verdadero Amor	Alvaro Torres
-62113	2	Milagro de Amor / Una Sola Voz	Jorge Rojas
-62173	1	Morenada del Amor	Jach'a Mallku
-62299	5	No Existe Amor Igual	Ulises Quintero
-62380	5	Nunca Nos Preparamos Para Tanto Amor	Sebastian Yatra
-62664	5	Preciso dizer que te amo	Leo Jaime
-62699	3	Puerta De Amor	Nino Bravo
-62725	5	Que l'amour est violent	Garou
-62727	3	Qué Me Van a Hablar de Amor	Dalila
-62880	2	Runes To My Memory	Amon Amarth
-63131	1	Sólo Y Sin Su Amor	Los Temerarios
-63364	4	Te Amo Jesús	Daniel Calveti
-63387	3	Terapia De Amor Intensiva	Soda Stereo
-63794	4	Ven a hacer el amor conmigo	Continental, Leandro & Leonardo
-64215	4	A máquina (acordou)	Amor Electro
-64222	10	A quoi ça sert l'amour ? (avec Théo Sarapo)	Theo Sarapo, Édith Piaf
-64227	2	A tre passi da te	Alessandra Amoroso, Boomdabash
-64371	2	Among the Wildflowers	The Hotelier
-64372	2	Amor Clandestino	Grupo Laberinto
-64373	4	Amor De Un Día	Gipsy Kings
-64374	2	Amor del Bueno	Conjunto Agua Azul
-64375	5	Amor Libre	Esteman
-64376	3	Amor Libre	Camilo Sesto
-64377	2	Amor Sensible	Carlos Vives
-64378	2	Amor Sin Maquillaje	Joan Sebastian
-64426	8	Aranjuez mon amour	Richard Anthony
-64451	3	Así el Amor Se Muere	Matisse
-64452	5	Asi Fue Nuestro Amor "Annie's Song"	Mocedades
-64824	2	Canción Para Una Decepción De Amor	Rigo Tovar
-64863	3	Cavalry	Lowswimmer, Novo Amor
-64945	4	Closer to You	Amo Amo
-65010	2	Corsario del Amor	Voltaje
-65167	5	Despierta	Pedro Infante y la Rondalla del Amor de Saltillo
-65347	6	El Amor	Ricardo Arjona
-65348	5	El Amor No Se Vende	El Tigrillo Palma
-65425	3	Entre El Amor Y Yo	Los Tigres Del Norte
-65441	3	Espera de Amor	Mac Salvador
-65806	2	Gotitas De Amor	Jesse & Joy
-66029	4	Ho Capito Che Ti Amo	Luigi Tenco
-66987	2	Me Persigue Tu Amor	Vástago Epicentro
-67122	4	Muriendo de Amor	Juan Gabriel
-67245	2	Niente Canzoni D'Amore - Inedito	Federica Abbate, Marracash
-67349	2	Nuestro Amor	Los Acosta
-67448	3	Otra Noche de Amor	Grupo Sombras
-67722	5	Quelques mots d'amour	Véronique Sanson
-67725	8	Quiero Que Me Hagas El Amor	Ednita Nazario
-67894	2	Sabes Amor	Los Garcia Bros.
-68089	6	Silent All These Years	Tori Amos
-68195	5	Solamente un Amor	Marisol y La Magia Del Norte
-68457	5	Te Amo	Noelia
-68458	5	Te Amo Necesariamente	Yndio
-68459	4	Te Amo, Te Amo	Los Diablitos
-68797	2	Toma Mi Amor	La Tropa F
-68853	5	Tu Amor No Vale Nada	Max Castro
-68894	5	Un amour au super u	Lewis OfMan
-68903	4	Un Poquito de Amor	Simplemente Naguel
-68959	3	Ven Mi Amor	Los Buitres De Culiacan Sinaloa
-68992	2	Voy A Tirarme A Los Vicios	Industria del Amor
-69449	2	A Sorta Fairytale	Tori Amos
-69593	5	Amor A La Ligera	Los Invasores De Nuevo León
-69594	8	Amor, a Nossa Vida	Capitão Fausto
-69595	2	Amor de los Dos	Banda El Recodo
-69596	2	Amor de Tele	Ricardo Arjona
-69597	3	Amor de Tres	Malacates Trebol Shop
-69598	4	Amor Fresa	Banda MS de Sergio Lizárraga
-69599	5	Amor Imposible	Camela
-69600	4	Amor Indio	El Caballero Gaucho
-69601	4	Amor marinero	Pablo Abraira
-69602	3	Amor-Perfeito	Terno Rei
-69603	3	Amor Que Malo Eres	Los Tres Diamantes
-69604	5	Amor Sin Final	Emmanuel
-69605	4	Amor y Deudas	Catalina García, Puerto Candelaria
-69606	4	Amoureuse	Kiki Dee
-69711	3	ay, amor	Valeria Castro
-70436	2	Despacito	Pedro Infante y la Rondalla del Amor de Saltillo
-70637	2	El Final Del Amor Eterno	La Casa Azul
-70696	3	Este Amor (Is This Love)	Gerardo Ortiz
-70824	2	Fidati ancora di me	Alessandra Amoroso
-71610	4	Il nostro tempo	Alessandra Amoroso
-71646	3	Ingrato Amor	Los Alegres De Teran
-71876	4	L'amore è un'altra cosa	Arisa
-71877	4	L'amour est dans tes yeux	Martine St Clair
-72003	3	Les amoureux qui s'aiment	Les Trois Accords
-72115	4	Llena De Amor	Luis Fonsi
-72120	3	Loco por vos	Garras de Amor
-72299	3	Man Walks Among Us	Marty Robbins
-72397	4	Mi Buen Amor	Camilo Sesto
-72400	6	Mi Eterno Amor Secreto	Luis Fonsi
-72406	2	Mi Último Amor	Joan Sebastian
-72585	5	Neanche un minuto di "non amore"	Lucio Battisti
-72745	3	O Nosso Amor	Catedral
-72809	3	One Scotch, One Bourbon, One Beer	Amos Milburn
-73017	3	Poeta Del Amor	Pancho Barraza
-73027	3	Por El Amor De Una Mujer	Los Tigres Del Norte
-73034	4	Porque Te Quiero Amor	Grupo Alfa 7
-73053	3	Pra Você Guardei O Amor	Ana Cañas, Nando Reis
-73119	3	Quand on est en amour	Patrick Norman
-73121	5	Quando l'amore diventa poesia	Il Volo
-73378	3	Se Nos Fue El Amor	La Barra
-73419	4	Serenata de Amor	Jaime R. Echavarría
-73873	3	Tanto Tanto Amor	Basilio
-74168	3	Ti Amo	Umberto Tozzi
-74212	3	Todo Es en Vano, Si No Hay Amor	Almafuerte
-74213	6	Todo Mi Amor	JAF
-74401	3	Vantablack	Lowswimmer, Novo Amor
-74407	2	Verdadero Amor	Miguel Balboa
-74719	2	Y Te Amo Solo	Banda XXI
-74971	4	Agua Con Amor	Los Iracundos
-75077	2	Amor de Papel / Enamorado de Ti / En Libertad	Cachumba
-75078	4	Amor De Primavera	Moises Angulo
-75079	2	Amor Del Bueno	Eddy Lover, Joey Montana
-75080	2	Amor Difícil	Daniela Spalla
-75081	6	Amor Eterno	Silvana Estrada
-75082	2	Amor Finito	Kevin Johansen
-75083	3	Amor Primero	Reik
-75084	4	Amor Profundo	Jaime Roos
-75085	4	Amor Prohibido	Moderatto
-75086	3	Amor Prohibido II	Los Blenders
-75087	4	Amor Que Mata	Pancho Barraza
-75088	2	Amor Traicionero	Guayacán Orquesta
-75089	2	Amour Impur	Eva
-75090	2	Amoureux solitaires	Lio
-75327	2	Besoin d'amour	France Gall
-75501	2	Brun - La couleur de l'amour	Bernard Adamus
-75512	2	Burlaste Mi Amor	Mandingo
-75564	3	Canción de Amor	Simon Grossmann, Viniloversus
-75599	4	Celebración De Amor	Alejandro Fernández
-75743	5	Con tanto amor	Zona Ganjah
-75744	3	Con Tu Amor Es Suficiente	Melendi
-75745	5	Con tutto l'amore che posso	Claudio Baglioni
-75769	2	Cosas del Amor	Sergio Vega "El Shaka"
-75812	2	Crónica de un Viejo Amor	Braulio
-75814	5	Cruel	Tori Amos
-76182	2	El Aire De Mi Amor	Diego Verdaguer
-76184	3	El Amor de Mi Vida	La Nueva Luna
-76185	5	El Amor de Mi Vida	Eddie Sierra
-76187	2	El Camino	Amos Lee
-76248	2	Entrega de Amor	Sam Sam
-76700	3	Guestbook	Novo Amor
-77029	4	I Dubbi Dell'Amore	Fiorella Mannoia
-77483	4	L'Amore Non Mi Basta	Emma
-77505	3	La Magia De Tu Amor	Duelo
-77562	7	Le mendiant de l'amour	Enrico Macias
-77883	4	Manque d'Amour	Juliette Armanet
-77955	5	Mensagem de Amor	Leo Jaime
-77956	6	Mensagem de Amor - 20° Aniversário	Lucas Santtana
-77976	2	MI Amiga,MI Amor	Los Tiranos Del Norte
-77977	2	Mi Amor	Los Aptos
-78017	4	Mis Amores	Roberto Carlos
-78254	2	Non amo	Ultimo
-78283	2	NOTTI BLU	Alessandra Amoroso
-78616	8	Poema de Amor	Joan Manuel Serrat
-78668	5	Primer amor	Los Lamas
-78996	2	Se Escapa Tu Amor	TINI
-79418	3	Su amor siempre es su amor	Los Voceros de Cristo, Ruth E. Gomez
-79536	2	Te Amo	Chicos Aventura
-79537	5	Te Amo Mi Amor	Sarah Engels
-79538	4	Te Amo Y Te Amo - Duranguense	Paizaz De Guanacevi
-79548	6	Tear in Your Hand	Tori Amos
-79563	3	Tengo Tu Amor	Gusi & Beto
-79977	3	Un amore grande	Peppino Gagliardi
-79984	3	Un Nuevo Amor	Ivan Villazon, Saul Lallemand
-80060	2	Ven Mi Amor	Chacalón y la Nueva Crema
-80727	4	Amor	Cristian Castro
-80728	4	Amor a Primera Vista	Alkilados
-80729	5	Amor de Caporal	Chila Jatun
-80730	2	Amor de Colegio	Josenid
-80731	4	Amor De Juventud	Rayito Colombiano
-80732	4	Amor Mío	Vicente Fernández
-80733	1	Amores Fingidos (La Chaparrita)	Los Player's de Tuzantla
-80734	2	Amores Malditos	Joan Sebastian
-80832	5	Au revoir mon amour	Dominique A
-81017	3	Bienvenido Amor	Palito Ortega
-81528	2	Cuando Llega El Amor	Los Askis
-81607	4	De Amor Ya No Se Muere	Sergio Dalma
-81640	3	Demasiado Amor	La Firma
-81859	2	El Amor De Mi Vida	Grupo Bryndis
-81860	5	El amor de tu vida	Los Capi
-81902	6	Emergencia de amor	Laura Pausini
-81914	4	En Aranjuez Con Tu Amor	Il Divo
-81976	4	Eu me amo	Ultraje a Rigor
-82280	2	God	Tori Amos
-82454	6	Hay Amor... Y Amores	Sergio Fachelli
-83067	2	Johnson Blvd	Amos Lee
-83202	4	L'Amour Looks Something Like You	Kate Bush
-83343	6	LET'S GO OUT	AMOYAMO
-83429	2	Lo que necesitas es amor	Little Jesus
-83806	3	Mourir auprès de mon amour	Demis Roussos
-83825	3	Murmullo De Amor	Sonido Mazter
-84099	3	Odio Por Amor	Juanes
-84114	8	Oh Que Amor	Marcos Vidal
-84298	5	Pequeño amor	Pesado
-84302	2	Perdona Si Te Llamo Amor	Maldita Nerea
-84369	3	Por tu placer	Team Impacto, Yoan Amor
-84612	7	Rosa sangue	Amor Electro
-84841	2	Si el Amor Existe	Miguel Mateos - Zas
-84878	2	Simplemente Te Amo	Los Gigantes Del Vallenato
-84911	3	Skipping Stone	Amos Lee
-85146	2	STUPIDE CANZONI D'AMORE	Achille Lauro
-85150	4	Suficiente Amor	Emilio Navaira
-85155	2	Sumar Tiempo No Es Sumar Amor	Los Enanitos Verdes
-85271	1	Te Malpasan De Amor	Los Tigres Del Norte
-85289	3	Tema de Historia de Amor	La Rondalla De Saltillo
-85616	5	Todo Es Amor	Oscar Agudelo
-85868	2	Vuelve Mi Amor	Intocable
-86172	2	Yo Tengo un Nuevo Amor	Roberto Orellana
-86390	3	Adiós Amor	Mar de Copas
-86531	6	Amo Noite E Dia	Jorge & Mateus
-86532	3	Among His Tribe	Ween
-86533	10	Among My Souvenirs	Connie Francis
-86534	4	Amor	Mijares
-86535	3	Amor Ardiente	Maya Andina
-86536	10	Amor Em Paz (Once I Loved)	Antônio Carlos Jobim
-86537	3	Amor Es Amor	Juan Gabriel
-86538	3	Amor No Me Ignores	Grupo Pegasso
-86539	3	Amor Prohibido	Luis Fonsi
-86540	2	Amor Solo Para Mí	Grupo Sagrado
-86541	10	Amore amorissimo	Elio e le Storie Tese
-86542	1	Amores Que Van Y Vienen	Los Tigres Del Norte
-86631	5	Auf amoi	Edmund
-86828	2	Bienvenido Amor	Sergio Inostroza
-87187	1	Ciao amore	Kastelruther Spatzen
-87361	2	Dame Amor	Banda La Pirinola
-87698	3	El Amor	Binomio de Oro de América
-87699	3	El Amor No Tiene Fronteras	Mijares
-87738	1	Elisir D'Amor	Mannarino
-87783	2	Entre la Guerra y el Amor	Delux
-87891	2	Falso Amor	Los Tigres Del Norte
-88121	7	Girl	Tori Amos
-88139	2	Gli amori	Toto Cutugno
-88450	2	Historia de un Amor	Ana Gabriel
-88548	3	Huellas de Amor	Grupo Hechizo
-88876	2	Incomparable Amor	David Scarpeta
-89028	3	Juegos de Amor	Neon
-89199	5	La stessa	Alessandra Amoroso
-89313	4	Les mots d'amour	Debout Sur Le Zinc
-89439	3	Loco por Tu Amor	Chabelos
-89802	4	Mon Amour, Meu Bem, Ma Femme	Reginaldo Rossi
-90049	3	No Sé Si Es Amor	Reik
-90056	3	No Te Vayas Entonces	Chucho Rincón, La Rondalla del Amor de Saltillo
-90301	2	Palabras Tristes	Guardianes Del Amor
-90364	2	Perdóname Mi Amor Por Ser Tan Guapo	Rigo Tovar
-90452	2	Por Amor	Aline Barros
-90545	5	Quando L'Amore Se Ne Va	Mannarino
-90551	4	Qué Me Van a Hablar de Amor	Los Del Maranaho
-90793	3	Salut les amoureux	Miossec
-91009	4	Siente Mi Amor	Chingon
-91029	2	Sin Amor	Rojo
-91073	5	Sleeps With Butterflies	Tori Amos
-91564	5	The Cask Of Amontillado	The Alan Parsons Project
-91924	2	Tu Amor	Job González
-91937	4	Tú Toque/ Cristo Yo Te Amo Feat. Joseph Espinoza	Gadiel Espinoza
-92002	2	Un Viejo Amor	Los Diablitos
-92445	3	Y el Amor	Joan Manuel Serrat, Luis Eduardo Aute
-92471	5	Yo te Amo/Yo te Adoro (Reprise)	Juan Carlos Alvarado
-92673	7	A Nightingale Sang In Berkeley Square	Tori Amos
-92892	2	Among The Living	The Thorns
-92893	4	Amor Argentina	Coldplay
-92894	5	Amor Ausente	Abel Pintos, Eruca Sativa
-92895	3	Amor Barato	El Tambor De La Tribu
-92896	2	Amor con Amor se Paga	Jorge Negrete, Pedro Vargas
-92897	2	Amor Eterno	Valentín Elizalde
-92898	5	Amor Perdido	Javier Solís
-92899	2	Amor Verde Menta	Humbertiko y Urbanos
-92900	4	Amoroso	BJ Putnam
-92973	2	Aquel Amor	Agustín Lara, Pedro Vargas
-93726	3	Crece Más Mi Amor Por Ti	Jesús Adrián Romero
-93946	2	Dime Mi Amor	Los Lonely Boys
-93993	2	Domingo Especialmente Triste	Biznaga, Triángulo de Amor Bizarro
-94037	4	Donde Va el Amor	Los Elegidos de Walter
-94043	4	Dos Amores	Pepe Aguilar
-94063	3	Dreamin'	Amos Lee
-94137	5	El Amor	Julissa
-94138	5	El Amor Viene De Dios	Juanpa Y Lenny
-94167	2	El Rostro Del Amor	Amanda Miguel
-94245	4	Este Amor Que Paseo Conmigo	Piero
-94297	3	Facendo L'Amore	Mario Puglia, Simon Grossmann
-94421	5	Fools	Lola Amour
-94660	1	Gracias Amor	Industria del Amor
-94893	2	Historia de un amor	Pedro Infante
-94925	3	Home	Precious Jewel Amor, kroh
-94992	2	Huella de Amor	Caneza Band
-95534	3	Killer Shangri-Lah	Pati Amor, Pshycotic Beats
-95716	3	Lenguaje de Amor	Alex Campos
-96029	9	Ma L'Amore No	Lina Termini
-96202	2	Mi Amor	Nova Miller
-96559	7	Novo amor	Maria Rita
-96928	2	Por un Amor	Jayac
-96951	4	Prenditi cura di me	Alessandra Amoroso
-96995	4	Pudo Ser Un Gran Amor	Alberto Plaza
-97104	2	Regresa Amor	Raulin Rodriguez
-97119	4	Rends l’amour !	Benjamin Biolay
-97130	3	Respiro Amor	Intocable
-97464	2	Siento que te amo	Bani Muñoz, Los Voceros de Cristo
-97483	4	Sin tu amor	Airbag
-97930	2	Te amo	tuyo
-98369	2	Ton amour a changé ma vie	Les Classels
-98483	3	Tutte le cose che io so	Alessandra Amoroso
-98501	4	Ultimo amore	Vinicio Capossela
-98622	2	Vivante	France D'Amour
-98782	2	What's Been Going On	Amos Lee
-99426	3	Among Other Foolish Things	Brian Fallon
-99427	3	Amor Chiquito	Tecupae
-99428	2	Amor Entre Mujeres	Dalila
-99429	6	Amor Eterno	Dani J
-99430	2	Amor Gitano	Alci Acosta
-99431	4	Amor por Tí	Buddy Richard
-99432	2	Amor Que Mata	Alvaro Torres
-99433	3	Amor Sublime	Leonardo Kike Vega
-99434	5	Amore di mezzo	JUNIOR CALLY
-99435	3	Amore per te	Mango
-99442	5	Anatome	Lowswimmer, Novo Amor
-99684	2	Bells for Her	Tori Amos
-99765	5	Black Winter Day	Amorphis
-99953	3	Cadáver del Amor	Victimas Del Doctor Cerebro
-99992	1	Canzone Triste (Canzone D'Amore)	Zucchero
-100020	3	Cartas de amor (Cuando no hay amor)	Mikel Erentxun
-100062	2	Chao Amor	Omar Geles
-100148	4	Cogli la mia rosa d'amore	Rino Gaetano
-100294	6	Cuánto Te Amo	Marcos Vidal
-100296	4	Cuidado Amor	Julio Iglesias
-100742	3	En el Amor No Se Manda	Carlos Rivera, Yuridia
-100775	3	Esclavo y Amo	Guardianes Del Amor
-100784	5	Este Amor	Pablo Herrera
-100834	3	Exagerado Amor	Tercer Cielo
-100837	5	Excuse-moi mon amour	Gauvain Sers
-101301	3	Guardami amore	Francesco Renga
-101393	3	He Sabido Que Te Amaba (Ho Capito Che Ti Amo)	Javier Solís
-101477	4	Hey Jupiter	Tori Amos
-101928	6	Inmenso Amor	Aline Barros
-101960	2	Io che amo solo te	Sergio Endrigo
-102247	5	L'amour est bleu	Vicky Leandros
-102302	4	La Suplente	Garras de Amor
-102369	4	Le feu sauvage de l'amour	Rock et Belles Oreilles
-102384	2	Learned A Lot	Amos Lee
-102386	7	Leather	Tori Amos
-102907	3	Mi Primer Amor	Maria Jose Quintanilla
-102983	3	Mon Amour (My Love)	Idan Raichel, Vieux Farka Touré
-103128	3	Nathalie - Mon amour des JMJ	Oldelaf et Monsieur D.
-103230	4	No Creo En El Amor	Raulin Rodriguez
-103731	4	Quasi amore	Eros Ramazzotti
-103732	2	Que Difícil Es Hacer El Amor En Un Simca 1000	Los Inhumanos
-103736	8	Qué me van a hablar de amor	Julio Sosa
-104727	3	Tanto Amor	Juan Fernando Velasco
-104737	2	Te Amo	El Tecla
-104738	4	Te Amo	Uriel Henao
-104782	2	Tema el Amor	Los Doltons
-105021	4	The Spy (Among Us)	Gamingly
-105251	3	Trova un modo	Alessandra Amoroso
-105289	2	Turista del Amor	Jotdog
-105339	6	Un amour de vacances	Christophe Rippert
-105439	6	Vieil Amour	Milmine
-105807	2	Ya Te Vas Amor	Binomio de Oro de América
-105827	5	Yo Te Amo, Yo Te Amo, Yo Te Amo (Eu Te Amo, Te Amo, Te Amo)	Roberto Carlos
-106224	2	Amor Cinza	Fabiana Aleluia, Mateus Aleluia
-106225	3	Amor de Luna	Alejandro Fernández
-106226	4	Amor De Texto	Kaniche, Marcos Castelló Kaniche
-106227	3	Amor Para Llevar	Alvaro Soler
-106228	5	Amore	Bebe Rexha, Rick Ross
-106229	2	Amore Disperato	Nada
-106391	2	Ay Amor	Nicho Hinojosa
-106666	1	Bleu Blanc Blond	Marcel Amont
-106676	5	Blood Roses	Tori Amos
-107020	4	Closer Than Before	Clara Benin, Lola Amour
-107116	3	Condena de Amor	Radio Futura
-107243	3	Dame el Fuego de Tu Amor	Sandro
-107520	5	Donde Esta Tu Amor	Son By Four
-107628	3	El amo del camino	Rata Blanca
-107629	3	El amor no se explica	Vanesa Martín
-107641	5	El Final del Amor	Los Diablitos
-107755	3	Eu Quero Ser O Seu Amor	Wanessa Camargo
-107834	10	Falando De Amor	Antônio Carlos Jobim
-107871	7	Father Lucifer	Tori Amos
-108035	3	Fuck you mon amour	Bernard Adamus
-108038	4	Fue Amor	T con T
-108520	3	Historia De Amor	Intocable
-108762	2	I Love You (Te Amo)	Los Pikadientes De Caborca
-108935	5	Iieee	Tori Amos
-109108	3	Jackie's Strength	Tori Amos
-109335	7	L'amore vuole amore	Michele Zarrillo
-109353	2	La forza dell'amore	Eugenio Finardi
-109355	1	La Fuerza del Amor	DKDA
-109369	2	La Mujer Que Amo	Los Rancheros
-109582	4	Little Earthquakes	Tori Amos
-109932	5	Metti in circolo il tuo amore	Ligabue
-109984	3	Mini Amor	Luis Miguel
-110029	2	Mon pays, c'est l'amour	Johnny Hallyday
-110060	3	Morir de Amor </3	Melted Ice Cream
-110300	3	No Quiero Pensar en Ese Amor	Medina Azahara
-110306	3	No Te Amo	Dread Mar I
-110327	7	Non è l'amore che va via	Vinicio Capossela
-110333	3	Northern Lad	Tori Amos
-110453	2	On ne meurt pas d'amour	Clara Luciani
-110617	4	Parler d'amour	Art Mengo, Ute Lemper
-110636	5	Past the Mission	Tori Amos
-110758	6	Por Amor	Marcos Llunas
-110760	5	Por lo Mucho Que Te Amo	Alvaro Torres
-110771	4	Pour l'amour qu'il nous reste	Francine Raymond
-110847	4	Puro Amor	Vivanativa
-111156	4	Sanity	Lola Amour
-111347	2	Si Volviera A Nacer	Industria del Amor
-111370	4	Sin Tu Amor	Alejandro Lerner, Sandra Mihanovich
-111541	3	Soul Suckers	Amos Lee
-111832	2	Te Amo	La K'onga
-111835	4	Te Deseo Amor	La Rondalla De Saltillo
-112401	5	Tu Amor Es Mi Piel	LA INDIA
-112402	2	Tu Amor Perdí	Alejandro Fernández
-112408	2	Tu Me Diste Amor, Tu Me Diste Fe	Los Iracundos
-112458	5	Un amor	Nonpalidece
-112459	5	Un Amor Tan Lindo	Los Diablitos
-112509	3	Up Among the Heather	The Irish Rovers
-112592	2	Violento Amor	Pereza
-112594	3	Viva El Amor!	Paola & Chiara
-112615	3	Voy a perder la cabeza por tu amor	Bunbury
-112985	2	Ya No Te Amo	Allison
-112994	3	Yo Sin Tu Amor	Monserrat Bustamante
-113412	2	Amor de Primavera	Lucas Arnau
-113413	1	Amor Herido	William Luna
-113414	4	Amore contro	Eros Ramazzotti
-113415	2	Amore povero	Dutch Nazari
-113416	2	Amores como vos	Rescate
-113417	2	Amorfina	Marlon
-113999	7	Burnt Espresso	Barnes Blvd., Sidney Amos
-114179	2	China	Tori Amos
-114299	3	Como Te Amo	Toma Tu Lugar
-114600	3	Devuélveme Mi Amor	Voz Veis
-114661	3	Do Amor	Tulipa Ruiz
-114860	2	El amor valiente	Deluxe
-114872	3	El Mal De Amor	Zacarias Ferreira
-115139	5	Filme De Amor	Wanessa Camargo
-115290	2	Fuego De Amor	Jaci Velasquez
-115505	3	Hagamos el Amor	Miguel Mateos - Zas
-115569	2	Hay Amor	Banda El Recodo
-115721	3	Hola Mi Amor	Los Rebujitos
-116211	3	Io Son Per Te L'Amore	Emma
-116343	2	Juegos De Amor	Belanova
-116499	2	L'amore mi perseguita	Federico Zampaglione, Giusy Ferreri
-116550	3	La stagione del tuo amore	Fabrizio De André
-117001	2	Maledetto amore	Francesco Gabbani
-117031	4	Mariposita Del Amor	Onda Vaga
-117114	1	Mi Dulce Amor	Grupo Bryndis
-117268	3	Mundo de amor	Pesado
-117409	2	New York City	Among Savages
-117472	1	No Se Puede Vivir Sin Amor	Sindrome
-117497	4	Nomadi d'amore	Eros Ramazzotti
-117555	2	Nuestro Amor Es Grande	Los Tiranos Del Norte
-117863	3	Pequeno Gran Amor	Claudio Baglioni
-117968	1	Porque Te Amo	Liran' Roll
-118144	3	Reconciliarme Con el Amor	Mr. Kilombo
-118145	5	Recordando Un Amor	Los Vallenatos De La Cumbia
-118302	5	Rueditas De Amor	Los Hermanos Barron
-118328	1	Sabes: Tonta Canción De Amor No. 14	El Gran Silencio
-118582	2	Shout Out Loud	Amos Lee
-118617	2	Sigue Doliendo Tu Amor	Interpuesto
-118736	4	Solamente Tu Amor	Chayanne
-118785	5	Sometimes	Anthony Amorim
-119146	1	Taxi Ride	Tori Amos
-119149	3	Te Amo	Los Playeros
-119190	3	tenho uma camiseta escrita eu te amo	wander wildner
-119235	6	The Bee	Amorphis
-119638	2	Todo Mi Amor	Belanova
-119806	3	Un Mondo D'Amore	Gianni Morandi
-119814	3	Una Noche De Amor Desesperada	El Arrebato, Medina Azahara
-120056	2	Wednesday	Tori Amos
-120564	6	A Un Paso De Mi Amor	Jaci Velasquez
-120778	1	Among the Wicklow Hills	Larry Cunningham
-120779	2	Amor a la Ligera	La Leyenda De Servando Montalva
-120780	4	Amor Afoito	Ana Moura
-120781	2	Amor De Escuela	Luis Miguel
-120782	5	Amor De Mis Amores	Cabas
-120783	4	Amor de Unas Horas	Super Auto
-120784	3	Amor en Contra	Eros Ramazzotti
-120785	3	Amor En El Aire	Rocío Dúrcal
-120786	4	Amor Eterno	Allison
-120787	2	Amor Fati	Bertrand Cantat
-120788	1	Amor Malo	Omar Apollo
-120789	5	Amor Mío	José José
-120790	3	Amor Secreto	Lucero
-120791	3	Amor Sin Fin	Adanowsky
-120792	2	Amore Felice	Die Toten Hosen
-120793	3	Amores	Victimas Del Doctor Cerebro
-120794	4	Amores Como el Nuestro	Pedro Capó
-120927	3	Ay, Amor ♥︎	Dulce y Agraz
-120928	2	Ay Amor	18 Kilates
-120929	4	Ay Amor	Nena Daconte
-120980	6	Bairro Do Amor	Jorge Palma
-121079	4	Bendito Amor	Jaci Velasquez
-121151	3	Black River	Amos Lee
-121174	3	Bliss	Tori Amos
-121332	2	Buscando el Séptimo Amor	Aida Cuevas
-121422	4	Cantiga d' Amor (Mesmo Assim)	Rádio Macau
-121468	3	Celebrad Al Dios De Amor	Aline Barros, Don Moen, Paul Wilbur
-121663	4	Con Tu Amor	Cristian Castro
-121755	3	Cuando El Amor Se Acaba	José Feliciano
-121761	3	Cuando veo tu amor	Marco Barrientos
-121763	3	Cuánto Te Amo	Marisol y La Magia Del Norte
-121808	4	Dame Tu Amor	David Bisbal
-121914	3	Del Amor y el Desamor	Balerom
-122114	4	Dos Amores	José José
-122240	3	El Amor de una Madre	Warcry
-122241	2	El Amor Triunfara	Generacion De Jesus
-122260	1	El mil amores	Pedro Infante
-122332	7	Entonces Es Como Dar Amor	Spinetta Jade
-122348	3	Es Por Amor	Alfonso Herrera, Anahí, Christian Chávez
-122956	3	Haciendo el Amor	Boza
-123038	3	Hay Amor	Jambao
-123175	2	Historia De Amor	Osmel Meriño, Silvio Brito
-123792	2	Je n'irai pas ailleurs	France D'Amour
-124018	5	L'amore non ha religione	Checco Zalone
-124019	4	L'Amour Existe Encore	Céline Dion
-124058	3	La Llamada del Amor	Los Del Maranaho
-124068	2	La petronila	Amor Bandido
-124618	2	Me Ha Llegado el Amor	Los Tiranos Del Norte
-124681	6	Mi Primer Amor	Emilio Navaira
-124687	6	Mi Vida Sin Tu Amor	Laurel Aitken
-124716	3	Mira lo que dicen sobre nuestro amor	Los Bunkers
-124761	2	Mon Amour	The Plan
-124811	7	Mother	Tori Amos
-125139	2	Nuestra Historia De Amor	Claudia De Colombia
-125221	4	On ne meurt plus d'amour	Robi
-125452	2	Perdido en Dos Amores	18 Kilates
-125464	3	Pero Te Amo	Banda Maguey
-125496	2	Pienso En Su Amor	Julissa
-125556	4	Por Su Amor	Sting
-125557	3	Por Un Amor	Grupo Bryndis
-126164	3	Si l'amour existe (Extrait de "Robin des Bois")	M. Pokora
-126224	3	Silver Threads Among the Gold	Foster & Allen
-126238	2	Sin Tu Amor	Ana Gabriel
-126239	3	Sin Tu Amor	Black Guayaba
-126448	5	Speaking With Trees	Tori Amos
-126560	1	Storia D'Amore	Adriano Celentano
-126742	2	Te Amo	Marcos Llunas
-126743	3	Te Amo y No Soy Correspondido	Los Pasteles Verdes
-126752	3	Te Necesito Tanto Amor	Elio Roca
-127367	3	Tu Nuevo Amor	Chacalón y la Nueva Crema
-127390	2	Tutte le volte	Alessandra Amoroso
-127567	1	Violento Tu Amor	Kabah
-127576	4	Vivre en amour	Luc Cousineau
-127981	1	X-Amount Of Words	Blue October
-128294	2	Adeus Amor Adeus	Carolina Deslandes
-128447	2	Amoi	Dreiviertelblut
-128448	2	Amor Complicado	Segundo Rosero
-128449	2	Amor de adolescente	El Polaco
-128450	3	Amor, Donde Hubo Fuego	Luciano Pereyra
-128451	4	Amor Pirata	Grupo Pesadilla
-128452	2	Amor Primero	Mocedades, Patxi Andion
-128453	2	Amor veloz	Carlos Arellano
-128454	3	Amoxicilina	La Maravillosa Orquesta del Alcohol
-128621	3	¡Ay Amor!	Alejandro Fernández
-128726	3	Beauty Queen / Horses	Tori Amos
-129035	5	Buongiorno amore	Gigi Finizio
-129105	2	Cambiar Por Amor	Chiquino y Su Maravilla
-129299	1	Claudio Villa a mezza voce (Stornelli amorosi - Parte I)	Claudio Villa
-129395	4	Con Tu Amor	Jaci Velasquez
-129640	2	Demasiado amor	Basilio
-129965	1	El Amor de Tu Vida	Chayito Valdez
-129966	4	El Amor Se Va (Et L'Amour S'En Va)	Joe Dassin
-130093	5	Esto Es Amor	Conjunto Primavera
-130094	3	Esto No Es Amor	Pimpinela
-130367	4	Forza e coraggio	Alessandra Amoroso
-130516	3	Give It Up	Amos Lee
-130553	2	God Mode	Sons of Amon
-130913	2	Historia universal (El amor no es lo que piensas)	Deluxe
-131095	1	I'd Need a Savior	Among The Thirsty
-131203	3	I'm Bored, You're Amorous	Dear and the Headlights
-131565	5	Je ne veux de l'amour	Zoufris Maracas
-131803	3	La Cárcel del Amor	Ana Gabriel, José Luis Perales
-131850	7	La vie c't'une peine d'amour	Gab Bouchard
-131882	3	Las Palabras De Amor (The Words Of Love)	Queen
-131921	2	Le Tour d'Amour	Boulevard Pacific
-131951	4	Les amoureux	Aldebert, Claire Keim
-132081	4	Liquid Diamonds	Tori Amos
-132300	2	Lugar De Amor	Paulino Monroy
-132364	3	Manchados de Amor	Bacilos
-132490	3	Messaggio D'Amore	Matia Bazar
-132501	3	Mi Chatita	Industria del Amor
-132509	5	Mi Tercer Amor	Victor Yturbe "El Piruli"
-132883	4	No Neguemos el Amor	Sin Bandera
-132998	3	Nuestro Amor	Alacranes Musical
-132999	1	Nuestro Amor Se Acaba	R.K.M & Ken-Y
-133006	2	Nunca Me Faltes Amor	Leo Mattioli
-133334	2	Peligro de Amor	Tamara Castro
-133395	2	Playboy Mommy	Tori Amos
-133434	5	Por amor	Andrea Bocelli
-133443	3	Por tener tu amor	Los Huayra
-133546	2	Que Bonita Pareja	Joan Sebastian, La Rondalla del Amor de Saltillo
-133547	2	Qué Bonito Es El Amor	Pesado
-133555	4	Que sont devenues mes amours?	Joe Dassin
-133578	4	Quiero gritar que te amo	Pesado
-133971	2	Selección de Huayños: Recuerdos, Cuando Me Vaya, Amor Joven	Grupo Femenino Bolivia
-134070	3	She's Your Cocaine	Tori Amos
-134441	2	Stay With Me	Amos Lee
-134499	2	Street Corner Preacher	Amos Lee
-134628	4	T'es Mon Amour, T'es Ma Maîtresse	Jean-Pierre Ferland
-135281	3	Triángulo De Amor	Sonido Mazter
-135307	3	Tu Amor	Luis Fonsi
-135308	4	Tu Amor y mi Amor	Alex Campos
-135393	4	Un Himno Al Amor	Demis Roussos
-135542	4	Voglio fare l'amore	Gianna Nannini
-135553	2	Vuela, Vuela	Industria del Amor
-135962	1	Yolanda ( Te Amo )	Guadalupe Pineda
-136440	2	Amor Combate	Linda Martini
-136441	4	Amor De Papel	Los Nocheros
-136442	3	Amor de Primavera	Indios
-136443	6	Amor De Verdad	Grupo Bryndis
-136444	1	Amor Del Bueno	Angelica Maria, Joan Sebastian
-136445	1	Amor Eterno	Los Humildes
-136446	2	Amor Latino	Carlos Vives
-136447	3	Amor particular	Lluis Llach
-136448	2	Amor por Ti	Los Galos
-136449	1	Amor Vaquero	Ramon Ayala Y Sus Bravos Del Norte
-136450	7	Amore mio di provincia	Lucio Battisti
-136451	3	Amores Del Sur	David Bisbal
-136452	2	Amores Piratas	Raúl Ornelas
-136453	3	amour parano 2	Djena Della
-136454	1	Amour perdu	Salvatore Adamo
-136467	2	Ando Buscando un Amor	Los Socios Del Ritmo
-136628	2	Ay Amor	Huichol Musical
-136692	2	Baker Baker	Tori Amos
-136806	3	Bello Amor	Mosaic MSC
-136997	3	Bottom Of The Barrel	Amos Lee
-137124	3	Buttare l'amore	Mina
-137173	4	Cambias Mi Amor	Juan Ingaramo
-137276	2	Chanson d'amour en sol standard	Tire Le Coyote
-137350	4	Clase De Amor	Juanes
-137496	4	Cosas del amor	Los Tecolines
-137598	5	Dame el Fuego de Tu Amor	Attaque 77
-137603	3	Dance Dance D'Amour	David Hasselhoff
-137618	4	Daquilo Que Eu Chamo de Amor	Catch Side
-137650	2	De amor y de casualidad	Jorge Drexler
-137676	6	Death Hole	Precious Jewel Amor
-137703	2	Delirio de Amor	Pacheco Blues
-137781	2	Dime si esto es amor	Anna Carina
-138036	5	El amor de Cristo	Adoración La IBI, Gracia Soberana Música
-138037	3	El amor desolado	Alberto Cortez
-138038	3	El Amor Mejora	Cola Jet Set
-138071	6	El Solitario Amor	Adan Jodorowsky, The French Kiss
-138153	2	Esclavo y Amo	Sur 16
-138156	3	Esperando el Amor	Rock'n Rolas
-139024	3	Historia De Un Amor (Love Story)	Diego El Cigala
-139129	2	How Come It Never Rains	The Dogs D'Amour
-139185	6	Hymne à l'amour	Josh Groban
-139940	1	L'Amore Nero	Mannarino
-139941	5	L'amour Est Bleu	Paul Mauriat
-139968	1	La Fuerza del Amor	La Banda De Lechuga
-140110	7	Les amours perdues	Serge Gainsbourg
-140171	3	Lies Of A Lonely Friend	Amos Lee
-140272	5	Llegó el amor	Pesado
-140334	2	Los Juegos Del Amor	Pablo Ruiz
-140469	4	Luz De Amor	Los Huayra
-140534	3	Mal De Amores	Los Enanitos Verdes
-140574	4	Mar salgado	Amor Electro
-140681	2	Mi Amor	Henk Bernard
-140682	8	Mi Angel De Amor	Alvaro Torres
-140859	2	Muhammad My Friend	Tori Amos
-141194	5	Nuestro Gran Amor	Cuco Sánchez
-141606	1	Plein d'amour	Damien Robitaille
-141633	4	Por el Amor de una Mujer	Los Panchos
-141635	1	Por Un Beso	Vayven Del Amor
-141696	6	Procura por mim	Amor Electro
-141760	2	Qué Triste Es Perder un Amor	Josue
-141963	3	Rio de Amor	Albert Hammond
-142474	3	Sombra Inerte del Amor	Rata Blanca
-142588	4	Spirit	Amos Lee
-142850	4	Tanto Amor	Manolo Galvan
-142851	3	Tanto Amor	Grupo Bandy2
-142874	6	Te Hago el Amor / Si Te Vas / El Amor Se Fue	Kekelandia, Roman El Original
-143338	2	Ti amo anche se sei di Milano	Fabrizio Moro
-143592	4	Un amor diferente	Once Tiros
-143611	2	Una Madre Que Amó Hasta el Final	Jaire Juventud Misionera, Salve
-143694	6	Valzer per un amore	Fabrizio De André
-143718	3	Venha De Novo O Amor	Alfonso Herrera, Anahí, Christian Chávez
-144543	1	Adios, Adios Amor	Hermanos Carrion
-144736	2	Amon Chena	Ashes Bangladesh
-144737	3	Among the Dead	Tim Armstrong
-144738	3	Among the Ghosts	Lucero
-144739	5	Amor, Amor	Grupo Bandy2
-144740	5	Amor Amor	Clara Cava
-144741	4	Amor de madre	Gabinete Caligari
-144742	2	Amor de Medianoche	Cecilia
-144743	2	Amor de Verano	Colectivo Da Silva
-144744	3	amor sin amor	Princesa Alba
-144745	2	Amor Torcido	elClubo
-144746	6	Amor Verdadeiro	Sivuca
-144747	4	Amor y Fe	La Ley
-144748	5	Amora	Renato Teixeira
-144749	5	Amore Mio	Mecna
-144750	5	Amore Si	Tanita Tikaram
-144751	3	Amore Wi-Fi	Benji & Fede
-144896	2	Aún Te Amo (Carta No. 1)	Ricardo Arjona
-144914	4	Ay Amor	Salvador Sobral
-145366	3	Burbujas De Amor	Melendi
-145460	4	Canzone D'Amore	Le Orme
-145468	3	Carbon	Tori Amos
-145514	6	Cerca del Amor	Pedro Guerra
-145649	8	Cloud on My Tongue	Tori Amos
-145857	4	Cuando Muere Un Amor	Duelo
-145894	3	Dame Tu Amor	Mägo de Oz
-146279	2	Dulce Amor	Chinoy
-146333	2	El Amor Se Fue	Baby Ranks
-146418	3	En el Nombre del Amor	Juan Gabriel
-146456	4	Es Amor	Jaci Velasquez
-146458	4	Es por Tu Amor	Marcos Witt
-146566	2	Fala-Me de Amor	Santos & Pecadores
-146917	4	Gli Occhi Verdi Dell'Amore	I Profeti
-147312	2	Hijo de Amor	Alejandro Alonso
-147443	2	Hoy Mientras	Mensajeros del Amor
-147592	2	I'll Wait For You In The Dark	Precious Jewel Amor
-148237	1	L'Amour A Tous Les Droits	Ismaël Lô
-148238	1	L'amour De Dieu	Sebastian Demrey & Jimmy Lahaie
-148239	4	L'amour est sans pitié	Jean Leloup
-148268	3	La Fuerza De Amar (A Forca Do Amor)	Chayanne
-148275	2	La Locura Del Amor	Trigo Limpio
-148304	3	La Sombra De Este Amor	Ana Victoria
-148837	5	Maladie d'amour	Jimmy Hunt
-148892	2	Más Que Amor	Juan Gabriel
-148973	2	Mentira Es Tu Amor	Marciano Gonzalez
-148989	4	Metro Busco Amor	Los Lagartos
-148998	2	Mi Amor	Kendji Girac
-148999	4	Mi Amor	La Liga
-149000	3	Mi Angel de Amor	Los Corazones Solitarios
-149074	3	Miúda do café	Amor Electro
-149112	2	Monstre d'amour	Clara Luciani
-149364	2	No Juegues Con Mi Amor	Los Chichos
-149368	4	No me dejes no mi amor	Sandro
-149398	2	No Voy a Morir por Tu Amor	Tatuaje Vivo
-149492	4	O Verdadeiro Amor	Ludmila Ferber
-149733	3	Palabras de Amor	Sagitario Musical
-149764	5	Parlez-moi d'amour	Juliette Gréco
-149913	3	Por Tu Amor	Evan Craft
-149929	3	Pour que l'amour me quitte	Camille
-150036	1	Qué Divino Es el Amor	Los Dandys
-150055	4	Qui peut le juger ?	Dracula, L'Amour Plus Fort Que La Mort
-150343	2	Samaritanas del Amor	José Luis Perales
-150494	4	Servo per amore	Gen Rosso
-150512	2	Shady Grove	Among The Oak & Ash
-150575	3	Si Buscas El Amor	Generacion De Jesus
-150625	5	Sin Tu Amor	La Beriso
-150754	5	Sogno l'amore	Andrea Laszlo De Simone
-150841	3	Sono qui per l'amore	Ligabue
-151111	4	Sweet the Sting	Tori Amos
-151192	2	Tan Simple Como El Amor	Maskatesta
-151210	3	Te Amo Tanto	Tierra Cali
-151215	2	Te Extraño, Te Olvido, Te Amo	Agapornis
-151586	5	The Way	Amorphis
-151702	2	Ti amo inutilmente	Antonello Venditti
-151843	3	Trop d'amour	Marjo
-151869	3	Tu Amor	Guardian
-151870	2	Tu amor	El Arrebato
-151937	3	Un Amor Que Se Va	Raulin Rodriguez
-151944	1	Un Nuevo Amor	Los Sonorritmicos
-152210	7	Welcome to the 60's	Amos Oliver III, Harvey Fierstein, Helene
-152977	4	Amodiozko Kanta	Negu Gorriak
-152978	4	Amor	Pablo Milanés
-152979	4	Amor Azul	Man Ray
-152980	2	Amor de los dos	Pedro Infante
-152981	3	Amor Enfermo	Régulo Caro
-152982	2	Amor Ideal	Chacalón y la Nueva Crema
-152983	3	Amor Igual	Lola Club
-152984	2	Amor Mío ¿Qué Me Has Hecho?	Camilo Sesto
-152985	2	Amor Que Muere	Chayito Valdez
-152986	3	Amor Secreto	La Mafia
-152987	7	Amor sublime	Torre Fuerte
-152988	3	Amor y Dolor	Diego Dibos
-153323	2	Behind Me Now	Amos Lee
-153442	3	Blagoslov	Amorose
-153724	3	Careless	Amos Lee
-153737	4	Cascadita De Te Quieros	Joan Sebastian, La Rondalla del Amor de Saltillo
-153931	3	Como Te Amo Yo	Voz De Mando
-153969	4	Corre Amor	Comisario Pantera
-154067	1	Cup Of Sorrow	Amos Lee
-154106	5	Dame un besito	Garras de Amor
-154160	2	De l'amour	Johnny Hallyday
-154286	4	Dieu que l'amour est triste	Daniel Balavoine
-154567	3	El Amor	Bryan Duncan
-154568	3	El Amor	Juan Carlos Alvarado
-154626	3	Ella Tiene un Amor	ISA TK+, Isa TKM
-155231	2	Gracias por Tanto Amor	Xoyita Musical
-155795	3	I'll Never Let Go	Jeffrey Amor
-155997	5	Il mistero dell'amore	Andrea Bocelli, Celso Valli, Laurex
-155999	3	Il nostro amore quotidiano	Laura Pausini
-156230	3	Jesucristo Es El Amor	Los Hijos Del Rey
-156415	5	L'amore è negativo	Baustelle
-156416	4	L'amour est cerise	Jean Ferrat
-156417	3	L'amour existe encore	Éric Lapointe
-156511	3	Las Cosas Del Amor	Melendi
-156609	3	Les accidents d'amour	France Gall
-156725	5	Little Amsterdam	Tori Amos
-157017	4	Mal de Amor	Juan Luis Guerra 4.40
-157173	3	Mi Sei Venuto A Cercare Tu	Alessandra Amoroso
-157226	5	Missiva d'amore	Arisa
-157320	2	Mr. Melancholy	Anthony Amorim
-157554	4	No quiero pensar en ese amor	Modulos
-157555	3	No Quiero Vivir Sin Tu Amor	Rojo
-157670	6	Ocean Blue	CG5, Precious Jewel Amor
-157990	4	Perché ti amo	I Camaleonti
-158096	6	Por Amor al Arte	Santi Celli
-158097	2	Por Culpa De Tu Amor	Los Cuatro Soles
-158098	7	Por ese amor que me das	Semilla de Mostaza
-158119	3	Pour une amourette	Leny Escudero
-158303	4	Recuerdo de Amor	Los Iracundos
-158326	5	Reflejos de Su Amor	Edith Aravena
-158346	5	Remedio De Amor	Emilio Navaira
-158572	2	Sans amour on n'est rien	New Gypsies
-158809	4	Si Me Das Tu Amor	David Lebón, Pedro Aznar
-158845	6	Silver Bride	Amorphis
-159111	2	Spring (Among The Living)	My Morning Jacket
-159342	4	Take to the Sky	Tori Amos
-159368	2	Te Amo	Los Sabrosos Del Merengue
-159373	1	Te Quiero Amor, Te Quiero	Palito Ortega
-160053	2	Un Amor Tan Grande	Grupo Family
-160163	3	Verano del Amor	Sidonie
-160981	4	Addition of Light Divided	Tori Amos
-161178	5	Amor de loca juventud	Compay Segundo
-161179	4	Amor De Verdade	Paulo Ricardo
-161180	3	Amor Eterno	Cristian Castro
-161181	4	Amor Mío	Javier Solís
-161182	3	Amor Perfeito	Dois A Um
-161183	4	Amores Dormidos	La Oreja de Van Gogh
-161184	5	Amour défendu	Mireille Mathieu
-161282	3	Aquel Amor	Nino Bravo
-161316	5	Así es mi amor	Pesado
-161327	2	Atado a Tu Amor	Sabroso
-161970	3	Chiamami Ancora Amore	Roberto Vecchioni
-162005	5	Cicatrices de Amor	Alejandro Alonso
-162011	2	Cirano del Amor	Daniel Cardozo, Puchy Cardozo
-162073	3	Come Se Provassi Amore	The Zen Circus
-162097	3	Cómo No Decirte Que Te Amo	Arturo Giraldo Jr.
-162098	3	Como nuestro amor no hay dos	Cabas
-162106	2	Completely	Among The Thirsty
-162133	2	Cosa ci ha fatto l'amore	Nek
-162167	4	Crazy	Tori Amos
-162169	3	Crazy Amor	Silvestre
-162203	3	Cuándo Era Tu Amor	Joan Sebastian
-162530	6	Doughnut Song	Tori Amos
-162657	4	El Amor No Tiene Edad	Lynda
-162769	3	Es el Amor	Alex Campos
-162773	3	Es por Tu Amor	Modestia Aparte
-162785	2	Este Tu Amor	Keko Yunge
-162788	2	Esto No Es Amor	Duelo
-162897	6	Falso Amor	Mar de Copas
-163105	2	Freedom	Amos Lee
-163354	3	Graffiti de Amor	Carlos Varela
-163394	2	Hablemos Del Amor	Raphael
-163471	4	Hay Amores y Amores	Rocío Dúrcal
-163728	4	Hotel	Tori Amos
-164548	5	L'amour naissant	Mylène Farmer
-165151	4	Mar de Amor	Los Cafres
-165202	4	Me Muero de Amor	Agapornis
-165221	3	Meet him among them	Lee Sun Hee
-165261	4	Met-Amor-Phosis	The Mission
-165268	3	Mi Amor Se Fue	FLORIAN, Zoe Gotusso
-165271	4	Mi Eterno Amor Secreto	Marco Antonio Solís
-165358	4	Mon amour	BZN
-165359	5	Mon amoureux	Renaud
-165718	5	Nosso Amor	Alfonso Herrera, Anahí, Christian Chávez
-165767	4	Notre grand amour est mort	Carla Bruni
-165769	5	Nous les amoureux	Jean-Claude Pascal
-165804	2	Ocaso de un Amor	Los del Fuego
-165993	2	Pai de Amor	Vencedores por Cristo
-165999	2	Palabras de amor	Soledad Bravo
-166005	3	Pancake	Tori Amos
-166008	4	Pandora's Aquarium	Tori Amos
-166078	2	Pelo Amor do Amor	Vanguart
-166140	4	Piuma	Alessandra Amoroso
-166302	5	Quando l'amore diventa poesia	Massimo Ranieri
-166309	1	Que Chevere el Amor	Annette Moreno
-167248	3	Strange Little Girl	Tori Amos
-167335	3	Supponiamo un amore	Rino Gaetano
-167412	3	Talula	Tori Amos
-167431	3	Te Amo	Daniel Agostini
-167432	1	Te Amo Con Locura	Maya Andina
-168136	2	Tu Eres Mi Amor	Los Temerarios
-168169	4	Tutte le poesie sono d’amore	Michele Bravi
-168327	5	Vete con tu amor	El Polaco
-168474	3	Way Down	Tori Amos
-168852	3	Yo Te Pido Amor	Los Cadiz
-169031	3	21 modi per dirti ti amo	Antonello Venditti
-169368	1	Amo Esta Isla	Pablo Milanés
-169369	4	Amo Gid Na Ya	Don Flores, XT on Sax
-169370	3	Amor De Escuela	La Barra
-169371	4	Amor Deportivo	BANDIDO, Rei
-169372	2	Amor Eterno	Eunel Nueva Era
-169373	4	Amor Herido	Los Lamas
-169374	1	Amor Limosnero	Los Humildes, Rudy Flores
-169375	3	Amor Mío, Cómo Estás?	Miguel Bosé
-169376	2	Amor Prohibido	Pablo Herrera
-169377	2	Amor Superficial	Grupo Bandy2
-169378	5	Amore Zen	Jake La Furia, Le Vibrazioni
-169379	3	Amores De Lejos	Viento Y Sol
-170145	2	Carta a un Amigo	Mensajeros del Amor
-170371	4	Concertina	Tori Amos
-170476	2	Cuentos De Amor	Luciano Pereyra
-170498	4	Dame Amor	Magneto
-170751	2	Dolor De Amor	Grupo Bryndis
-170925	4	È solo amore	Fabrizio Moro
-170972	6	El Amor y La Moda (O Amor e a Moda)	Roberto Carlos
-170997	4	El Mil Amores	Volumen X
-171077	1	Es Tu Amor	Los Titanes De Durango
-171083	2	Eso Es Amor	Ciudad en Lo Alto
-171485	2	Fue Solo Amor	Poligamia
-172068	3	Hiroshima Mon Amour	Alcatrazz
-172073	3	Historia de un Amor	Los Tres Ases
-172277	4	I Can't See New York	Tori Amos
-173031	7	La Belle histoire d'amour	Édith Piaf
-173040	4	La couleur de l'amour	NACH
-173088	2	La tierra del amor	Duncan Dhu
-173561	3	Lust	Tori Amos
-173655	3	Mar De Amor	Luciano Pereyra
-173662	2	Mariguano de Amor	Cabrito Vudú
-173734	3	Medley: Vendaval / Descomunal / De Amor / Deixa Eu Consertar / Especial - Do Quintal	Rael
-173769	3	Meu Amor, Minha Flor, Minha Menina	Zeca Baleiro
-173907	2	Morir de Amor	Noelia
-173908	4	Morir De Amor	Antonio Aguilar
-174308	2	Nuestro Amor Prohibido	Anita Lucía Proaño
-174323	2	O Meu Amor Existe	Jorge Palma
-174565	1	Pajarito Del Amor	Carla Morrison
-174591	3	Para Esta Navidad	Industria del Amor
-174655	5	Pensando En Tu Amor	Grupo Bryndis
-174745	5	Por Amor	Tommy Torres
-174847	4	Puedo Vivir Sin Tu Amor	Pacha
-174877	3	Quando O Amor Acaba	Alfonso Herrera, Anahí, Christian Chávez
-174878	6	Quanto ti amo	Renato Zero
-174883	3	Qué Bonito Amor	Javier Solís
-174940	3	Rattlesnakes	Tori Amos
-175449	3	Si Ves a Mi Chica, Dile Que La Amo	Luis Miguel
-175751	5	Space Dog	Tori Amos
-175977	2	Supply and Demand	Amos Lee
-176103	4	Te Juro Que Te Amo	Disturbio
-176496	4	The Waitress	Tori Amos
-176525	5	The Wrong Band	Tori Amos
-176548	1	They're Holding Up the Ladder	Amos & Margaret Raber
-176618	2	Ti amo o ti ammazzo	J-AX
-176800	3	Tu Amor Es Todo	Los Nocheros
-176878	2	Un amor cuando se va	Jorge Veliz
-176879	2	Un amor entre dos	Los Palmeras
-176882	2	Un Minuto de Amor	Vicente Fernández
-176888	2	Un Viejo Amor	David Zaizar
-176960	10	Upside Down	Tori Amos
-176992	3	Vaporize	Amos Lee
-177069	2	Volver a aquel amor	Los del bohio
-177901	2	Al Son de Mi Acordeón / Me Dices Que Te Vas / Pienso en Tí / Dame Tu Amor	Chanchi
-178075	5	Amor de los dos	David Zaizar
-178076	4	Amor de Septimo Grado	Rodrigo
-178077	4	Amor en el Éter	Arturo Meza
-178078	2	Amor Metal	Pastilla
-178079	1	Amor-on	Coiffeur
-178080	2	Amor Postal	El Puchero Del Hortelano
-178081	2	Amor tambien	France Gall
-178082	2	Amour Fou	Emma Bale
-178918	2	Cercavo Amore	Emma
-179031	4	Clerks	Love Among Freaks
-179148	3	Coqueteo Sin Amor	FrioLento
-179233	2	Cuán Grande Es Tu Amor	Jeff Johnson, Passion
-179234	3	cuando dije amor	Alejandro Santiago
-179456	5	Digo Amor y Digo Libertad	Víctor Manuel
-179496	5	Divinity	Amorphis
-179559	3	don't make me come to Vegas	Tori Amos
-179728	4	El Amor Es Un Cuento	Pignoise
-179813	3	En La Intimidad (Cristo Yo Te Amo) Medley	Ingrid Rosario, Josue Avila
-179861	3	Eso Que Llaman Amor	Luis Fonsi
-179866	6	Este Amor Ya No Se Toca	Yuri
-179927	5	Everytime I Close My Eyes	Vanessa Amorosi
-180067	4	Fin de amor	Duncan Dhu
-180726	3	Hello Again	Amos Lee
-180806	3	Historia De Un Amor	Julio Iglesias
-181260	6	Icicle	Tori Amos
-181264	3	Identity	Precious Jewel Amor, kroh
-181328	6	Il nostro amor segreto	Fred Bongusto
-181415	2	Inmenso Amor	Marco Barrientos
-181565	1	Jesus	Amos Lee
-181610	3	Josephine	Tori Amos
-181854	4	La Palabra Amor	Intocable
-181861	4	La recette de l'amour fou	Serge Gainsbourg
-181865	2	La terra trema, amore mio	Ligabue
-181891	4	Las palabras de amor	Presuntos Implicados
-182153	4	Llora Mi Voz	Chucho Rincón, La Rondalla del Amor de Saltillo
-182469	3	Me da Miedo el Amor	Indios
-182516	2	Mendigo De Amor	Sergio Vega "El Shaka"
-182554	4	Mi Segundo Amor	Victor Yturbe "El Piruli"
-183078	5	Not the Red Baron	Tori Amos
-183122	4	Nuestro amor	Los Panchos
-183386	2	Par amour	Jean-Baptiste Guegan
-183608	4	Por Tu Amor	Charlie Zaa
-183609	4	Por un Poco de Tu Amor	Albert Hammond
-183681	2	Puede Ser Amor	Gloria Trevi
-183703	4	Quando nasce un amore	Anna Oxa
-183723	4	Querido Amor	Camilo Sesto
-183729	2	Quiero Darte Mi Amor	JAF
-183831	2	Regresa Amor	Disturbio
-184163	6	Se Fue el Amor	Emanuel Ortega
-184586	4	Sorridi amore e vai	Nicola Piovani, Roberto Benigni
-184651	5	Spring Haze	Tori Amos
-184786	6	Suede	Tori Amos
-184978	5	Te Amo	Israel & New Breed, T-Bone
-185437	2	Theseus	Precious Jewel Amor
-185583	4	Todo El Amor	Yordano
-185720	5	Tutto L'Universo Obbedisce All'Amore	Carmen Consoli, Franco Battiato
-185761	3	Un Gourmand d'Amour	Clo & Tim
-185909	3	Vino, Dinero Y Amor	Elvis Presley
-186573	5	Your Cloud	Tori Amos
-186806	1	Adios Amor	Corry Konings
-187019	4	Amor, Amor	Gipsy Kings
-187020	4	Amor De Amantes	Miguel Gallardo
-187021	3	Amor de la calle	Los Panchos
-187022	3	Amor del bueno	Joseph Cabanilla
-187023	2	Amor En Desamor	Yuridia
-187024	4	Amor eterno	Marcos Witt
-187025	1	Amor Imposible	Maihuen de los Angeles
-187026	2	Amor Retorna A Casa	Nicola Di Bari
-187027	2	Amor Secreto	Cornelio Vega y Su Grupo
-187028	4	Amor Secreto	Luis Fonsi
-187029	5	Amor Venme a Buscar	Il Divo
-187030	5	Amore, amore, amore, amore	Franco Califano
-187031	2	Amoremidai	Levante, Paola & Chiara
-187604	3	Bouncing off Clouds	Tori Amos
-187919	3	Chill	Anthony Amorim, Julia Gomez
-187998	5	Coger No Es Amor	Bersuit Vergarabat
-188111	3	Cosas Del Amor	Grupo Toppaz De Reynaldo Flores
-188221	1	Dame Amor	La Banda De Lechuga
-188428	4	Dios al mundo amó	Marcos Witt
-188622	4	Duele Tu Amor	Interpuesto
-188701	3	El Amor Como el Viento	Tony Ronald
-188777	2	En Lugar Del Amor	Nacho Vegas
-188780	6	Encore un peu d'amour	The Pirouettes
-188837	6	Esse Amor em Mim	Restart
-189392	6	Gold Dust	Tori Amos
-189606	2	Hazme el Amor	Toma II
-189768	2	Hiroshima Mon Amour	Ultravox
-190762	2	L'amore Qui Non Passa	Negramaro
-190798	2	La fuerza del amor	El Tri
-190949	4	Les Amoureux De L’an Deux Mille	Lara Fabian
-191241	3	Love Lioubov Amour	Les Poppys
-191438	3	Mecto Amore	Steam Powered Giraffe
-191496	6	Metal Water Wood	Tori Amos
-191602	4	Mon Amour	Ben L'Oncle Soul
-191608	4	Mondo Dolore	Grande Amore, ORTIGA
-191640	3	Morir de Amor	José Luis Perales
-191784	4	Necesitas Amor	Cristian Castro
-191907	4	No Llores Por Su Amor	Los Enanitos Verdes
-191969	3	non chiamarmi amore	Mazzariello
-192008	3	Notre amour n'est plus qu'une habitude	Michel Stax
-192030	2	Nuestro amor	Pedro Infante
-192031	3	Nuestro Amor Es el Más Bello del Mundo (I Believe There's Nothing Stronger Than Our Love) - Sinfónico	José José
-192036	2	Nunca Antes Dije Te Amo	Interpuesto
-192063	5	Ocean to Ocean	Tori Amos
-192297	3	Paper Houses	Barnes Blvd., Sidney Amos
-192529	3	Pretending	Anthony Amorim
-192618	1	Que Loco Amor	Cumbia Juan
-192625	3	Que Tonto Es El Amor	Roberto Salamanca
-192810	5	Riot Poof	Tori Amos
-193264	3	Sin Tu Amor	Alacranes Musical
-193302	7	Sky Is Mine	Amorphis
-193856	5	Te Amo, Tanto	Luis Santiago
-193857	2	Te Amo, Te Quiero	Sonnus
-194591	4	Tu Dios es amor	Jorge Lozano
-194604	4	Tú sabes que te amo	Hermana Glenda
-194655	2	Un Amor Me Esta Matando	William Luna
-194669	4	Un Viejo Amor	Trio Guayacan
-195331	6	Y'a vraiment qu'l'amour qui vaille la peine	Michel Berger
-195350	5	Yes, Anastasia	Tori Amos
-195702	2	Adios Mi Amor	Intocable
-195731	10	Agent Orange	Tori Amos
-195806	4	All My Favorite Bands Use Long Song Titles So I Will Too	Anthony Amorim
-195901	2	Amor Ciego	Pedrito Otiniano
-195902	3	Amor Colegial	Los Grey's
-195903	4	Amor Correspondido	Diego Torres, Santana
-195904	2	Amor De Dos	Los Acosta
-195905	3	Amor de Primavera	Tanguito
-195906	4	Amor en vena - Directo Castillo Argüeso	Rulo y la contrabanda
-195907	2	Amorcito Corazón	Javier Solís
-195908	2	Amore Randajo	Rumatera
-195909	2	Amores Eternos	Wilmer Sotomayor
-195910	3	Amores por correo	Hermanos Zaizar
-195911	4	Amorin siivet	Erika Vikman
-195912	2	Amortiguador	Andrea Echeverri
-195980	4	Another Girl's Paradise	Tori Amos
-197142	4	Cuando Te Hago El Amor	Alejandro Lerner
-197145	2	Cuento Que Te Amo	Voz Veis
-197257	3	De tu amor	Laura Pausini
-197333	4	Devil's Bane	Tori Amos
-197407	7	Do Lado do Amor (Isto É Paixão)	Toy
-197671	1	El teu amor	Dusminguet
-198007	3	Flowers Burn to Gold	Tori Amos
-198119	5	Fuego	Garras de Amor
-198198	5	Gilda Remix (No me arrepiento de este amor, Bolipop, Corazon herido, Noches vacias)	Gilda
-198796	2	Huelga de Amores	Divididos
-199269	6	Incomparable Amor	Julio Melgar
-199506	6	Juntos somos mais fortes	Amor Electro
-199680	2	L’amour Fait Ce Qu’il Veut	MIKA
-199871	6	Les Amours finissent un jour	Georges Moustaki
-200368	5	Me Asombra Tu Amor	Marcos Witt
-200457	2	Mi amor prohibido	Los Totora
-200464	3	Mi porti via da me	Alessandra Amoroso
-200465	4	Mi Querido Amor	Cristian Castro
-200466	2	Mi Secreto Amor	José Feliciano
-200580	2	Morir por Amor	Malakate
-201025	5	Oh La La L'Amour	Jannes
-201162	6	Orden de Amor	Frank Delgado
-201307	4	Penas y Alegrías del Amor	Franco Barrionuevo, Los Changos, Luis Paredes
-201325	2	Per Fare l'Amore	Le Vibrazioni
-201441	3	Por Amor	Rondalla Bautista Libertad
-201442	4	Por Amor	Lorell Quiles
-201449	2	Por Tu Amor	Sandro
-201463	3	Pour oublier l’amour	Louane
-201531	5	Puppet on a String	Precious Jewel Amor
-201548	5	Que Bello Amor	Kari Jobe
-201550	2	Que Nunca Muera el Amor	Garras de Amor
-201554	6	¿Que Si Te Amo?	Marco Barrientos
-202108	3	Si Esto No Es Amor	18 Kilates
-202109	5	Si Hay Amor Que Nos Venga a Salvar	Pez
-202397	6	Spies	Tori Amos
-202560	3	Sugar	Tori Amos
-202723	2	Te Amo	Yawar
-202724	4	Te Amo	Grupo Libra
-202725	3	Te Amo Así	David Bolzoni
-202726	7	Te Amo Irremediablemente	Tranzas
-202732	2	Te Quiero Amor	Juanello
-203244	9	Thoughts	Tori Amos
-203338	3	Todo Por Amor	Solido
-203355	4	Tonada de un Viejo Amor	Jairo, Juan Carlos Baglietto
-203476	4	Tu Amor	Palo Pandolfo, Santiago Motorizado
-203477	3	Tu Amor Por Mí	Marcos Witt
-203553	3	Un Amor en el Olvido	Marisela
-203554	5	Un amore così grande	Il Volo
-203704	5	Virginia	Tori Amos
-204237	3	Yo Se Que Te Amo	Armando Manzanero Y Su Piano
-204239	3	Yo Te Amo, Te Amo	Yuri
-204556	5	Adio Amore Adio	Jannes
-204767	8	Amor Amor Amor	Nilton Cesar
-204768	3	Amor De Juventud	Viento Y Sol
-204769	3	Amor de Locos	Carmen Durán, Luis Miguel Del Amargue
-204770	6	Amor de Primavera (Que Anda Dando Vueltas)	Luis Alberto Spinetta
-204771	2	Amor de Sal	Braulio
-204772	4	Amor de tango	Dyango
-204773	3	Amor Primero	Belinda, Christopher von Uckermann
-204774	2	Amor Prisionero	El Coyote Y Su Banda Tierra Santa
-204775	4	Amor Suicida	6 Voltios
-204776	3	Amores Imperfectos	Gian Marco
-204777	1	Amos Moses	Hank Williams, Jr.
-204778	5	Amour de quartier	La Zarra
-205531	2	Canto de tu amor	Coalo Zamorano
-205931	4	Creo en el Amor	Balerom
-205970	2	Cuando Te Amo	Costumbre
-205972	3	Cuando Te Hago El Amor	Mijares
-205973	7	Cuando Termina Un Amor	Riccardo Cocciante
-206092	4	De Que Lado Del Amor	Los Cafres
-206480	2	El Amor No Se Mide	Los Tigres Del Norte
-206493	3	El Delirio de Perderte / Tres Amores / Falso Amor	Los Lamas
-206534	4	Em Dius Que El Nostre Amor	Toti Soler
-206595	3	Es Que Te Amo, Pt. 1	Charlie Monttana
-206695	2	Fais-Moi L'amour, Pas La Guerre	Francis Lalanne
-207438	5	Here, in My Head	Tori Amos
-207565	4	Honey	Tori Amos
-208196	3	Jamaica Inn	Tori Amos
-208282	5	Juguemos Al Amor	Banda Carnaval, Calibre 50
-208284	3	Juicio de amor	Chaqueño Palavecino
-208390	4	Kielletyt leikit - Romance de Amor	Carola
-208465	3	L'amore merita	Greta Manuzi, Roberta Pompa, Simonetta Spiri
-208525	3	La Stagione Dell'Amore	Franco Battiato
-208647	2	Les amours mortes	Saez
-209190	4	Me Juego Entero por Tu Amor	Sandro
-209235	5	Mendigo de Amor	Camilo Sesto
-209269	2	Mi Gran Amor	Raulin Rodriguez
-209274	1	Mi votu e mi rivotu (Canto d'amore)	Rosa Balistreri
-209436	5	Moved	The Reverend Shawn Amos
-209437	3	Movimiento Del Amor	Los Nocheros
-209590	6	Necesito un Amor	Manal
-209966	1	One Lonely Light	Amos Lee
-210303	2	Por un Amor	Lucha Reyes
-210364	3	Prometto	Eva Mon Amour
-210371	4	Prueba Llamarme Amor	Nicola Di Bari
-210422	3	Que l'amour est bizarre	Michel Berger
-210860	2	Se Te Amo	Quinta Do Bill
-210891	5	Seguir Viviendo Sin Tu Amor	Catupecu Machu
-211487	3	Stuck With You	Anthony Amorim
-211583	4	Sweet Dreams	Tori Amos
-211713	6	Tema de Amor (Romance Anónimo del Siglo XIX Español)	Emanuel Ortega
-211951	4	The No. 1 Cause of Death Amongst Youth Today	Gotye, The Basics
-212014	5	The Smoke	Amorphis
-212191	8	Ti amo ancora	Claudio Baglioni
-212343	6	Tree Among Shrubs	Men I Trust
-212389	4	Tu Amor	Guaco
-212423	4	Tuonela	Amorphis
-212450	2	Twinkle	Tori Amos
-213649	4	Amor	Héctor Sotelo
-213650	2	Amor de Ayer	Los Tiranos Del Norte
-213651	4	Amor de Chat	El Tecla
-213652	5	Amor Y Paz	Raphy Leavitt y Su Orquesta La Selecta, Sammy Marrero
-213653	4	Amore diverso	Eugenio Finardi
-213654	3	Amors pilar	Stefan Sundström & Apache
-213810	2	Auf Amol	STEVY Wilhelm, Stefan Wilhelm
-213836	3	Ay! Amor	El Trono de Mexico
-213837	2	Ay amor	Torrente
-214418	1	Cars and Guitars	Tori Amos
-214526	4	Ciegos Del Amor	Kyosko
-214645	3	Con y por amor	Martín Valverde
-214761	4	D'Amour En Amour	Louise Attaque
-214848	3	De l'amour le mieux	Natasha St-Pier
-214891	2	Del Amor y Otros Demonios	Ricardo Andrade y Los Últimos Adictos
-214964	5	Dicen Que No Hay Amor	Puerto Seguro
-214999	3	Dios Te Bendiga Mi Amor	Juan Gabriel
-215040	4	Doar o noapte de adio (Amore mio)	Vank
-215196	2	Drunk Like Me	The Dogs D'Amour
-215261	4	El Amor Es Fuerte	Grupo Promesa
-215459	4	Exiles Among You	The Weakerthans
-215479	2	Facil No Será	Mensajeros del Amor
-215643	6	Flying Dutchman	Tori Amos
-216877	5	Immobile 10+1	Alessandra Amoroso
-216956	5	Io che amo solo te	Franco Simone
-217313	4	L'amore mi fa male	Le Vibrazioni
-217340	3	La Fuerza del Amor	Triana
-217502	4	Les amours d'antan	Georges Brassens
-217708	3	Long Line Of Pain	Amos Lee
-217753	2	Los Maestros Del Amor (El Pelo Quinto)	La Trifullka
-218080	3	Mi Amor La Luna	Tiger Army
-218173	2	Mon amour, mon amie	Lynda Lemay, Paul Daraîche
-218216	7	Mother Revolution	Tori Amos
-218229	2	Mountains Of Sorrow	Amos Lee
-218246	4	mrs. jesus	Tori Amos
-218368	2	Necesito Tu Amor	One Voice, Parousia
-218418	3	New Love	Amos Lee
-218624	2	O Que Houve Com O Amor	Alfonso Herrera, Anahí, Christian Chávez
-218641	2	Ode à l'amour courtois	Francis Cabrel
-218815	2	Out Among the Stars	Waylon Jennings
-218894	3	Pasillo de Amor	Congreso
-218940	2	Perdóname Mi Amor	Grupo Bryndis
-219448	5	Sacrifice	Amorphis
-219915	1	Solo Triste y Sin Tu Amor	La Peluca de Mirta
-219996	2	Sorte no Jogo Azar no Amor	Os Cascavelletes
-220279	4	Swim to New York State	Tori Amos
-220358	4	Te Amo	Camilo Sesto
-220359	2	Te Amo	Mauricio Fuentes
-220472	7	The Beekeeper	Tori Amos
-220636	2	The Man Who Wants You	Amos Lee
-221184	3	Un Loco De Amor	Amar Azul
-221339	3	Vuelve Amor	Anthony Santos
-222233	5	Aldebert raconte : Mon amoureuse, Pt. 6	Aldebert
-222374	2	Amoi seg' ma uns wieder	Andreas Gabalier
-222375	4	Amongst the Boys and the Dead Flowers	MOLYBARON
-222376	2	Amor Cautivo	Carmen Rios, Julio Preciado
-222377	6	Amor Con Amor featuring David Lee Garza	David Lee Garza, Jimmy Gonzalez Y Grupo Mazz
-222378	5	Amor Sin Final	Sebna
-222379	1	Amorcito de mi vida	Pedro Infante
-222380	3	Amores Ciegos	Los Pericos
-222477	5	Aquel Amor	Aditus
-222731	3	Better Days	Amos Lee
-222758	3	Big Wheel	Tori Amos
-222819	5	Blow It Up, Burn It Down	Precious Jewel Amor
-223071	4	Canta Una Canción De Amor	Cristian Castro
-223252	5	Cloud Riders	Tori Amos
-223331	2	Como Te Quiero Mi Amor	Juan Gabriel
-223338	1	Con Amor	Oscar Andrade
-223342	4	Con un Poco de Amor	Silvio Rodríguez
-223367	6	Cosas del Amor	Banda Registrada
-223662	3	Dios, Como Te Amo	Gigliola Cinquetti
-223934	4	Eine Rose, die nie welkt (Por un poco de tu amor)	Julio Iglesias
-224022	4	Encerrado Sin Amor	Los Enanitos Verdes
-224633	3	Gracias Mi Amor	El Poder Del Norte
-225255	3	I love you ( Te amo)	Juan Cirerol
-225387	8	I Wish You Love (Que reste-il de nos amours?)	Patricia Kaas
-225530	3	Incomprensible Amor	Alejandro Del Bosque
-226379	3	Love Is Blue (L'amour Est Bleu)	Al Martino
-226628	5	Medley: A Esa/Ahora Decide/Valiente/Me Hace Falta una Flor/El Amor No Se Puede Olvidar/Hermanos, En Lo Bueno y en Lo Malo	Pimpinela
-226665	1	Mi Amor	Kaskivano
-226666	2	Mi Dulce Amor	La Rama
-226798	3	Morir por Tu Amor	Javier Solís
-226802	5	Morning Star	Amorphis
-227123	2	No Tomorrow (Revisited)	Lola Amour
-227256	3	Oh Amor De Dios	Vertical
-227549	2	Perfecto amor	Contagious
-227754	5	Qué bonito es el amor	La Pegatina
-227767	2	Que Voy a Hacer Con Este Amor	Aldo Monges
-228245	3	Será Porque Te Amo	Los Iracundos
-228250	4	Serenata del Amor Callado	Daniel Altamirano
-228322	2	Shotgun Angel	Daniel Amos
-228401	6	Sin Tu Amor	Los Freddy's
-228485	2	Smile Like Yours	Anthony Amorim
-228836	6	Summer's End	Amorphis
-228954	4	Tan Grande Es Tu Amor	Raul Porchetto
-228976	3	Te Amo	Servando & Florentino, Valentina Primera
-228977	2	Te Amo	Xriz
-228980	4	Te Juro Que Te Amo	18 Kilates
-229503	2	Ti amo	Dalida
-229852	4	Urlo e non mi senti	Alessandra Amoroso
-230107	5	Welcome To England	Tori Amos
-230420	2	Ya No Quiero Ser Tu Amor	Tupay
-230628	5	29 Years	Tori Amos
-230951	4	Amor De Sueños	Angeles de fuego
-230952	3	Amor de Verano	Mar de Copas
-230953	2	Amor Famoso	El Komander
-230954	4	Amor Prohibido	Charlie 3
-230955	2	Amor Prohibido (Lastima)	Tupay Bolivia
-230956	8	Amor Sin Medida	Ilan Chester
-230957	2	Amor Sincero	Los Tigres
-230958	2	Amore Adesso (No Time For Love Like Now)	Zucchero
-230959	4	Amores difíciles	Cabas
-231385	2	Billy Two Rivers	The Dogs D'Amour
-231662	1	Cada gota de amor	CAE
-232031	3	Contestazione amorevole	Nobraino
-232113	4	Cuando Amo, Yo Amo	La Pandilla
-232254	2	Declinami l'amore	Alessandra Amoroso
-232274	4	Delirio de perderte (primer amor)	El Polaco
-232459	2	Donde Esta el Amor	Grupo Bandy2
-232611	2	El Amor Existe	Vico C
-232868	4	Famous Among Fools	Jon Wolfe
-233608	2	Historia De Un Amor	Manuel Olivera Almada
-234078	2	Il primo amore non si scorda mai	Enrico Ruggeri
-234080	6	Il vero amore	Greta Zuccoli, Max Gazzè
-234157	2	Ingrato Amor	Julian Garza El Viejo Paulino Y Su Gente
-234457	3	Käymään vain - Le stagioni dell' amore	Kai Hyttinen
-234560	1	L'amore ai tempi dei licenziamenti dei metalmeccanici	Le Luci Della Centrale Elettrica
-234561	7	L'amour devant la mer	Patricia Kaas
-234562	3	L'Amour parfait	Cali
-234582	6	La Fuerza De Tu Amor	Marcos Witt
-234651	1	Last Bandit	The Dogs D'Amour
-235143	3	Malinconia Mon Amour	Galeffi
-235295	2	Mi amor	David Summers
-235476	5	Muero de Amor	Veinte Veinte
-235688	3	Nightfall	Amorphis
-235709	2	No Infinito Deste Amor	David Quinlan
-236401	3	Quiero A Esa Mujer	Industria del Amor
-236956	4	Siete Notas de Amor	Johnny Albino y Su Trío San Juan
-237114	3	Sólo Quiero Darte Amor	Luis Fonsi
-237174	4	soneto del amor oscuro	9ckles
-237555	5	Te Amo	Stryper
-237556	2	Te Amo Camila Vallejo	Desaparecidos
-238215	4	Torn	Anthony Amorim
-238278	5	Tu Amor Vino A Mi	Kari Jobe
-238279	4	Tu ch'hai le penne, amore	Cecilia Bartoli, Giulio Caccini, György Fischer
-238280	3	Tú Eres el Amor	Arkangel
-238334	6	Un amor como los de antes	Abraham Mateo
-238394	4	Up The Creek	Tori Amos
-238485	2	Vive Henri IV, Vive L'Amour !: Vive Henri IV	Les Quatre Barbus, René Cloërec
-239279	2	Abstinent	AMO, Para
-239495	5	Amor Asombroso	Nathanael Paredes, Sheila Romero
-239496	3	Amor Con Amor Se Paga	Gusi
-239497	3	Amor De Dos Caras	Iman
-239498	2	Amor de verano	David Rees
-239499	4	Amor en Medio del Dolor	Samuel Hernández
-239500	2	Amor Es Todo	Balaguero
-239501	3	Amor Sublime	Ruben Sotelo
-239502	3	Amor y fiesta	Los Chalchaleros
-239503	4	Amorcito	Chaqueño Palavecino
-239504	3	Amore E Psiche	PEEJAY
-239940	5	Birthday Baby	Tori Amos
-240637	2	Cuando un Amor Se Va	Los Cadiz
-240638	3	Cuánto Te Amo	One Voice, Parousia
-240653	4	D'un amour l'autre	Florent Pagny
-241032	8	E me lo chiami amore	Claudio Baglioni
-241085	1	El amor no se hace	Gabo Ferro
-241093	2	El Dolor del Amor	Mar de Copas
-241103	3	El Lugar Donde Viene a Morir el Amor	Zahara
-241213	4	Eterno Amor De Dios	Junior Kelly Marchena
-241657	4	Give	Tori Amos
-241801	2	Graveyard	Tori Amos
-242196	4	How Glass is Made	Tori Amos
-242364	4	I'll Take Care Of You	Precious Jewel Amor, keebee
-242704	4	Io amo lei	Diaframma
-242998	2	King Among Men	David Ryan Cook, SEU Worship
-243078	5	La mia storia con te	Alessandra Amoroso
-243219	5	Les amoureux des bancs publics	Georges Brassens
-243262	4	Letter to a Dead Friend	Precious Jewel Amor
-243372	4	Llegó tu amor	Pesado
-243377	3	Lo más grande que existe es el amor	We All Together
-243577	7	Ma plus belle histoire d'amour	Barbara
-243623	3	Mala Mujer (Sólo Dios Sabe)	Industria del Amor
-243673	3	Martha's Foolish Ginger	Tori Amos
-243680	5	Marys of the Sea	Tori Amos
-243720	1	Me Llenaste De Amor	Marco Barrientos
-243772	5	Mentir Por Amor	Conjunto Primavera
-243826	6	Milagro de Amor	Grupo Betsaida
-244045	3	Nada Es Fácil Sin Tu Amor	Rata Blanca
-244047	3	Nada Sin Tu Amor	Chayanne
-244078	2	Necesito Tu Amor	Aodhán King, Hillsong Young & Free, Hillsong en Español
-244171	2	No Compitas Por Su Amor	Guardian
-244239	6	Non ti amo più	Marco Masini
-244706	3	Por Amor a Que	Chaqueño Palavecino
-244716	3	Por un Milagro de Amor	Leo Dan
-244811	2	Que No Te Quede Ni Un Recuerdo Amor	Organizacion Apache 16
-244826	3	Quiero Hacerte El Amor	Wisin & Yandel
-244899	6	Regalame Tu Amor	Guaco, Nelson Arrieta
-244900	3	Regalo de Amor	Mar de Copas
-245243	2	Selva de Amor	Tres Vallejo
-245357	3	Si No Es por Tu Amor	3x1
-245373	4	Siete Notas de Amor	Los Panchos
-245414	5	Sister Janet	Tori Amos
-245521	2	Solitario Amor	Leonchalon
-245796	4	Sufro por Tu Amor	La Repandilla
-245948	3	Te amo	Los Saicos
-246038	3	The Alphabet Serial Song	Amoree Lovell
-246501	3	Tierna Y Dulce Historia De Amor	Ismael Serrano
-246558	2	Toast	Tori Amos
-246692	2	Tu Amor por Mi	Comando Gaf, José Arismendi
-246750	4	Un Amor Que No Se Olvida / Si Quieres Mi Amor / Amor Verdadero / Donde Quieras	Los del Fuego
-246756	2	Un Toque de Tu Amor	Veinte Veinte
-247348	2	With You	Amos Lee
-247735	7	Abnormally Attracted To Sin	Tori Amos
-247766	2	Adios Verano Adios Amor	Manolo Galvan
-247820	5	Alamo	Tori Amos
-247941	4	Amargo Amor	María Escarmiento
-247964	4	Among The Trees	Michael Chapman
-247965	3	Amor Criminal	Bocho, David Roma, JEDET
-247966	3	Amor de Otro Amor	Daniel Magal
-247967	3	Amor Profundo	Juan Gabriel
-247968	3	Amor universal	M-Clan
-247969	5	Amor y culpa	Muerdo, Sofía Viola
-247970	4	Amor y Paz	La Mississippi
-247971	7	Amour toujours, tendresse caresse	Jacques Dutronc
-247972	1	Amoxapina por joder	Zambayonny
-248052	2	Aquel Inmenso Amor	Los Charros
-248191	7	Bari grande amore (Inno Ufficiale Bari Calcio)	I Ragazzi della Curva Nord Bari Calcio, Sabino Bartoli
-248600	2	Calavera de Amor	Los de Jujuy
-249072	3	De Amor y de Guerra	Abel Pintos
-249225	6	Dis-moi que l'amour	Bambou, Marc Lavoine
-249461	3	El Amor No Tiene Edad	Los Diferentes De La Sierra
-249462	4	El Amor Perdido	Cora Yako
-249475	4	El Fuego del Amor	JAF
-249573	2	Errol Flynn	The Dogs D'Amour
-249922	1	Frog on My Toe	Tori Amos
-249970	2	Gatito Del Dulce Amor	Cuti y Roberto Carabajal
-250199	4	Guerrero Del Amor	Guardabarranco
-250359	2	Hechizo De Amor (By Grachi Series)	Adammo
-250398	2	Herido de Amor	Joan Manuel Serrat
-251002	3	In My Dreams	Precious Jewel Amor
-251137	5	J'Aime Pas L'Amour	Olivia Ruiz
-251737	3	Loncomeo del Amor Mapuche	Los Hermanos Berbel
-251940	2	Madurar el Amor	Pedro Guerra
-252122	2	Mi Amor por Ti	Eros Ramazzotti
-252397	1	Necrohistoria de Amor	Chivi, José Córdoba
-252502	3	No Me Quites Tu Amor	El Potro De Sinaloa
-252886	2	Par amour	Lautner
-252888	4	Para Olvidar un Amor	José Manuel Soto
-252942	2	Peleando por Tu Amor - Vivo	Miguel Mateos
-252956	2	Per Amore E Basta	Motta
-253257	2	Recordando Tu Amor	Tres Vallejo
-253258	5	Recuerdos de un amor - Concierto Madrid	Rosana
-253513	1	Satellite Kid	The Dogs D'Amour
-253672	4	Shining	Amorphis
-253743	2	Sin Tu Amor	Grupo Bandy2
-254262	5	Tant d'amour perdu	Michel Berger
-254270	4	Te Amo	Doble Fuerza
-254271	4	Te Amo	Marco Barrientos
-254272	3	Te Amo Tanto	Grupo Kvrass
-254679	6	The Wanderer	Amorphis
-254799	5	Ti Amo - Originalversion	Brunner & Brunner
-254971	5	Tu Amor	Benny
-255048	3	Un Poquito de Amor	Arturo Meza
-255152	3	Vete Por Favor Amor	Mijares
-256180	3	Among the Americans	10,000 Maniacs
-256181	2	Amor De Dios	Moises Angulo
-256182	4	Amor de Enero	Los Tipitos
-256183	3	Amor De Mi Sabana	Kaleth Morales
-256184	2	Amor De Poesia	Binomio de Oro de América
-256185	4	Amor De Ver-Ano	Los Tres Tristes Tigres
-256186	5	Amor Em Tempo De Muros	Lila Downs, Pedro Abrunhosa
-256187	5	Amor En Otras Palabras	Juan Carlos Baglietto
-256188	2	Amor En Tus Ojos	Soraya
-256189	6	Amor Sin Medida	3x1
-256190	3	Amore a strisce	Cecco e Cipo
-256191	3	Amores Idos	Grupo Bandy2
-256362	5	Ay Amor	Cuco Valoy
-256363	3	Ay Amor (Luz María)	Gian Marco, Mónica Cevallos
-256447	6	Bang	Tori Amos
-256795	3	Buenos Amores	Abel Pintos
-256956	4	Cercasi Amore	Galeffi
-256973	5	Chanson D'amour	Art & Dotty Todd
-256976	3	Chao Chao Amor	Tres Vallejo
-256978	1	Charles St	Amos Lee
-257184	1	Control L´amour	La Polla Records
-257201	2	Correo de Amor	2 minutos
-257555	3	Dolce amore del Bahia	Francesco De Gregori
-257734	5	El Amor De Mi Vida	Los Nocheros
-257735	5	El Amor de Tu Vida	Franco Argüelles, Ivan Villazon
-257736	5	El amor no soportó	Greys Robles
-257737	4	El Amor Que Me Pedistes	Raulin Rodriguez
-257820	3	En la Disneylandia del amor	Danny Hyde, Fangoria
-257826	2	Enamorado del Amor	La Cantada
-257860	5	Eres Mi Primer Amor	Grupo Hechizo
-258039	1	Fire-Eater's Wife / Beauty Queen	Tori Amos
-258318	5	Goddess (Of the Sad Man)	Amorphis
-258870	3	I Dare You (Appelle Ton Amour)	Kelly Clarkson, Zaz
-259212	3	Imperfecto Amor	Benny
-259269	3	Indonesia	Amos Lee
-259407	2	Je te rends ton amour	Mylène Farmer
-259643	4	L'Amour aux temps du cancer	Philippe Brach
-259748	3	Las Cosas Que Hacemos por Amor	Miguel Mateos
-259982	2	Locura de Amor	Diego Olmos
-260194	4	Mal de amores	Carlos Baute
-260338	3	Mensajes de Amor de Curso Legal	Joan Manuel Serrat
-260344	3	Mermaid	Amorphis
-260372	1	Mienten Mi Amor	Betagarri
-260623	3	Negro Amor	Engenheiros Do Hawaii
-260841	10	O Meu Amor	Chico Buarque
-261066	1	Padre Te Amo	Dread Mar I
-261161	4	Perfecto Amor	Richard Coleman
-261255	3	Por un Amor	Teodoro Reyes
-261346	4	Que Lindo Es el Amor	Leo Mattioli
-261369	2	Quien Lo Dijo	Vayven Del Amor
-261632	1	Sag noch einmal ti amo	Daniela Alfinito
-262483	5	Te Amo	Conjunto Oro
-262780	2	The Parting Glass	Precious Jewel Amor
-263256	4	Un Poquito de Tu Amor	Gustavo Santaolalla
-263261	3	Un Soplo de Amor	Abel Pintos
-263350	2	Ven Espiritu De Amor	Misioneros Servidores de la Palabra
-263397	4	Vivir Así Es Morir de Amor	Los Trece Baladas
-263791	5	Withered	Amorphis
-263797	3	Won't Let Me Go	Amos Lee
-263894	3	You I Need	Amorphis
-264320	2	Amor Eterno	La Rondalla De Saltillo
-264321	7	Amor Verdadero	Vox Dei GT
-264322	2	Amore Sul Mare	Roy Bianco & Die Abbrunzati Boys
-264874	2	Burden	Amos Lee
-265196	3	Come L'Amore	Bobby Womack
-265238	5	Condena de Amor	Nenito Vargas y los Plumas Negras
-265298	2	Creer en el Amor	Sur 16
-265359	4	Daisy Dead Petals	Tori Amos
-265456	4	Deja de Llorar Chiquilla	Guardianes Del Amor
-265640	6	Dormi Amore	Adriano Celentano
-265713	4	É Amor pra Valer	Michel Teló
-265775	4	El Juego Del Amor	Miguel Bosé
-265784	3	El Poder De Tu Amor	Iglesia Rey De Reyes & Claudio Freidzon
-265810	7	Em Amor por Mim	Vencedores por Cristo
-265948	3	Extremo Es Tu Amor	Grupo Emmanuel
-266201	2	Friend I Used to Know	Precious Jewel Amor
-266737	3	Historia del Primer Amor	Menudo
-267858	2	Le temps de l'amour	Jacques Dutronc, Lea Desandre, Thomas Dunford
-268041	2	Lo Mucho Que Te Quiero	Industria del Amor
-268048	2	Locura de Amor	Los del bohio
-268583	3	Muero de Amor	El Stylo
-268775	2	No Conoce el Amor	Los Elegidos de Walter
-269085	2	Out Among The Stars	Merle Haggard
-269339	2	Por amor	Loquillo
-269343	3	Por Tu Amor	ISA TK+, Isa TKM
-269398	3	Promise	Tori Amos
-269447	2	Que es de tu amor	CAE
-269642	2	Romperé / La Cita (La Carta) / Casi la Mato / Te Felicito / Se Que Vas a Llorar / Amor Infiel / No Te Pareces a Nadie / Ni Tu, Ni Yo / Soy Yo / A Que Vuelve / Quererte a Ti / Mi Mundo Tú	La Barra
-269689	5	Rusty Moon	Amorphis
-270127	2	Solo Es Verdadero (El Amor de Jah)	Gondwana
-270128	4	Sólo Llamé para Decirte Que Te Amo	Lorenzo Antonio
-270173	3	Somewhere Over the Rainbow	Tori Amos
-270781	5	The Other Side of History	Precious Jewel Amor
-271060	4	tombigbee	Tori Amos
-271065	2	Tonada del Viejo Amor	Abel Pintos
-271132	7	Trouble's Lament	Tori Amos
-271162	2	Tu Amor	Interpuesto
-271165	2	Tú Eres Mi Amor (Bombón)	Bajo Fianza
-271167	3	Tu Falso Amor	La Mermelada
-271224	4	Un Amor En Silencio	La Taberna De Moe
-271324	2	Vida por Amor	Tatuaje Vivo
-271397	2	Walls	Amos Lee
-271915	2	Your Holy Hill (Psalm 15)	My Soul Among Lions, Feat. Corrie Van Dyke
-272002	8	500 Miles	Tori Amos
-272140	6	After All That, It's Come to This (Featuring Amy Millan)	Amos The Transparent
-272288	3	Amor a Primera Vista	Grupo Abracadabra
-272289	2	Amor a todo gas	Manuel Malou, Nilo MC, Peret
-272290	3	Amor Adolescente	José Luis Perales
-272291	3	Amor de Pelo Largo	Lazcano Malo
-272292	2	Amor en las Trincheras	Cuti y Roberto Carabajal, Los Carabajal, Roberto Carabajal
-272293	3	Amor en Ruta	Quique González
-272294	2	Amor Incondicional	Rescate
-272295	1	Amor jíbaro	Tonino Carotone
-272296	2	Amor Y Penas	Joan Sebastian
-272297	5	Amore che prendi amore che dai	Nomadi
-272298	4	Amore Puro/Difendimi per sempre	Alessandra Amoroso
-272299	3	Amores	Jorge Rojas
-272300	3	Amores (El Trenecillo)	Che Sudaka
-272346	5	Anne Cherchait L'Amour	Jacno
-272366	4	Apollo's Frock	Tori Amos
-272510	2	Balada de Amor	Martin Ricca
-273051	4	Chocolate Song	Tori Amos
-273195	2	Con Este Amor	Thalia
-273301	5	Cuando Se Acaba El Amor	Los Yetzons
-273302	9	Cuando te asomes al amor	Alberto Cortez
-273388	1	De Amor Nadie Se Muere	Espantosas X
-273395	5	De un amor prohibido	Vale Cuatro
-273755	2	El Amor Que Te Di	Los Temerarios
-273756	5	El Amor Tiene	Tropicalísimo Apache
-273788	4	El Primer Amor	Luis Enrique, Pablo Milanés
-273997	5	Falso Amor	La Nueva Luna
-274085	4	Flavor	Tori Amos
-274399	2	Gracias Amor	Big Circo
-274528	4	He is Among Us (The Least of These)	The Porter's Gate, Zach Bolen
-275033	2	Ideal d'Amor	Madredeus
-275136	3	In the Springtime of His Voodoo - Rookery Ending	Marcel van Limbeek, Tori Amos, Vinny Vero
-275303	2	Job's Coffin	Natashya Hawley, Tori Amos
-275484	3	L'amour de la haine	No One Is Innocent
-275485	2	L'amour solaire	Pierre Lapointe
-275507	4	La Fuerza del Amor	Julia Zenko
-275558	4	Lament of the Right Hand Man	Precious Jewel Amor
-275605	3	Le grand amour	Les Frangines
-275754	2	Listen	Amos Lee
-275791	3	Loco de amor	Hombres G
-275792	1	Loco de amor	Johny el Polakito
-276086	2	Medicine Man	The Dogs D'Amour
-276190	3	Mis Amores	La Rondalla De Saltillo
-276499	5	No Puedo Vivir Sin Tu Amor	Jorge “Toro” Quevedo
-276501	4	No Quiero Tu Amor	La Nueva Luna
-277021	4	Posse In The Sky	Daniel Amos
-277115	5	Quanto Amore	Claudio Lolli
-277131	5	Querido Amor	Verano del 98
-277503	4	Se Sei L'Amore	Negrita
-277522	3	Secreto Amor	Grupo Bryndis
-277554	2	Serenata Huasteca	Industria del Amor
-277800	1	Sólo El Amor	León Gieco
-278205	3	Te amo	El Polaco
-278225	4	Teenage Hustling	Tori Amos
-278846	6	Tu Amor	La Tifa
-278847	2	Tu Amor	Priscila Romero
-278911	1	Un Amor Sofisticado	Fernando Ruiz Diaz, Jorge Serrano, Zumbadores
-278920	3	Una Lagrima por Tu Amor	Blue Ventures Feat. Louise Sanchez
-279842	3	Ain't Gonna Fight It	Daniel Amos
-279974	3	Amarnos Que Locura / Voy Buscando Tu Amor / Te Quise y Fue un Castigo / Mi Vida No Era Nada	Los Lamas
-279990	3	Amor Clandestino	Daniel Agostini
-279991	2	Amor de Domingo	Cuca Roseta
-279992	1	Amor Gitano	Buddy Richard
-279993	2	Amore a lieto fine	Giulia Molino
-279994	3	Amores, Amor Es	Interpuesto
-279995	2	Amores Que Van Y Vienen	Los Hermanos Zuleta
-280115	2	Atado a Tu Amor (Caminare)	Valor Interior
-280646	6	Carry	Tori Amos
-280925	2	Cuan Grande Amor	Jaz Jacob
-281158	3	Djogja	Amorisa
-281226	2	Dos Días / Antes / un Velero Llamado Libertad / Fórmula de Amor	Ezequiel Y La Clave
-281322	2	Ease Back	Amos Lee
-281432	3	Enemy Among Us	Paper Route
-282268	4	Historia de Amor	Los Temerarios
-282483	2	I Found Her Among the Aliens	Molly Kirby
-282777	4	In the Mood for L'Amour	Claire Denamur
-282990	2	Jugando Al Amor	La Autoridad De La Sierra
-283072	2	Kid	Amos Lee
-283137	2	L'Amore Comunque	Francesco De Gregori
-283138	4	L'amour à la papa	Serge Gainsbourg
-283139	4	L'amour Est Un Chien De L'enfer	Guerilla Poubelle
-283713	6	Maybe California	Tori Amos
-283756	3	Meine Liebe, Die Findet Zu Dir (Mi Amor Es Mas Joven Que Yo)	Julio Iglesias
-284209	5	Nothing to Lose	Precious Jewel Amor
-284225	4	Nuestro Amor	Emmanuel
-284431	2	Otro Amor Como Yo	Daniel Cardozo
-284650	2	Por Eso Te Amo	Jiram
-284697	1	Pretty, Pretty Once	The Dogs D'Amour
-284701	3	Primer sueño de amor	Illapu
-284702	2	Princess Valium	The Dogs D'Amour
-284723	3	Prueba Su Amor	Christafari
-284738	2	Puella Quam Amo Est Pulchra	Bright Eyes
-284769	6	Que Sabes De Amor	Pandora
-284784	2	Quiero Tu Amor	Animesika
-284785	3	Quiero Un Amor Contigo	Juan Carlos Echeverri
-285176	2	Sensaciones de Amor	Doble Fuerza
-285820	3	Tanto Amor	Aterciopelados
-285825	3	Te Amo	Wilkins
-285826	2	Te Amo	Brian Mendoza
-286221	3	Theme of the Abandoned	Precious Jewel Amor
-286319	4	Tiempo de Amor	Sangre Nueva
-286390	4	Todo por Amor	Arturo Meza
-286486	3	Tu Admirador Secreto	Industria del Amor
-286555	3	Ubriaco canta amore	Bandabardò
-287137	2	Yo Escribí Te Amo en la Arena	Los Iracundos
-287142	2	Yo Te Amo	Kabed
-287399	7	A Punto De Estallar De Amor	Memphis La Blusera
-287464	4	Adoro	Chucho Rincón, La Rondalla del Amor de Saltillo
-287517	3	Alive II	Precious Jewel Amor
-287523	2	All for the Clothes of the Emperor	Precious Jewel Amor
-287578	5	Almost Rosey	Tori Amos
-287619	6	Among the Shooting Stars	Sonata Arctica
-287620	3	Amor Dolor	Paulina Tamayo
-287621	2	Amor Incendiariu	Dixebra
-287622	3	Amor Inusual	Tercer Cielo
-287623	3	Amor Miedo y Soledad	Chaqueño Palavecino
-287624	2	Amore ai tempi dell'Ikea	Lo Stato Sociale
-287625	4	Amores Cobardes	Andy & Lucas
-287626	4	Amores Dormidos	Edurne
-287790	3	Ay, Amor	Yawar
-288273	3	Castigo de Amor	La Rondalla De Saltillo
-288311	7	Chansons d'amour	Jean-Claude Vannier, Mike Patton
-288357	3	Ciao Amore Ciao	Luigi Tenco
-288457	5	Con Amor o Sin Amor	Luis Aguile
-288631	2	De Amor Nadie Se Muere	NeiNei
-288673	3	Delirios De Amor	Legado de una Tragedia
-288958	2	El Amor del Arriero	Pedro Messone
-288987	3	El Ritmo de tu Amor	Contagious
-288988	2	El rostro del amor	Tush
-289071	2	Estoy Muriendo de Amor	Karina
-289512	2	Goddess from the Gutter	The Dogs D'Amour
-289586	3	Great Among The Nations	J. Brian Craig
-289609	2	- GUERRA + AMOR	Marlon
-289628	4	Haciendo el Amor	Karina
-289827	2	Hey September	Anthony Amorim
-289857	5	Hiroshima Mon Amour	Bryan Ferry
-289859	2	Historia de Amor	Julio Jaramillo
-289904	2	Home	Anthony Amorim
-289957	2	Hoy Se Casa Mi Amor	Jorge Luis Cabrera
-290677	1	Kiss My Heart Goodbye	The Dogs D'Amour
-291031	2	Llueve Tu Amor	Katamaran
-291036	4	Lo Hiciste Por Amor	Gadiel Espinoza
-291074	4	Lonja de Amor	No Tiene La Vaca
-291305	2	May I Remind You	Amos Lee
-291348	3	Méfiez-vous du grand amour	Michel Rivard
-291380	5	Mi Amor	Antho Mattei
-291385	3	Mi Primera Canción de Amor	Anxolotes
-291481	5	Morena Russa	Do Amor
-291550	3	My Girlhood Among The Outlaws	Maria McKee
-291642	3	Never Meant To Be	Precious Jewel Amor
-291685	2	No Es Amor	Elis Paprika
-291686	3	No Es Amor	Eros Ramazzotti
-291694	3	No Hay Otro Amor	Masizzo
-291781	5	Notre amour boit la tasse	Louane
-292000	4	Our Final Night	Precious Jewel Amor
-292038	2	Padre, Te Amo	Elim Los Angeles, Leonardo Fuentes
-292117	2	Peligroso Amor	Leslie Grace
-292206	5	Ponle Precio a Tu Amor	Camilo Sesto
-292218	4	Por Tu Amor	Tecupae
-292303	4	Quand les hommes vivront d'amour	Luce Dufault
-292501	2	Roosterspur Bridge	Tori Amos
-292739	5	Shaman	Amorphis
-292818	2	Si un Amor Se Va	Los Cadiz
-293038	1	Sorbito De Amor	Belen Dreik
-293152	1	Still Wide Awake	Anthony Amorim
-293340	2	Tant d'amour qui se perd	Maurane, Salvatore Adamo
-293341	1	Tanto Amor	Marcela Morelo
-294058	4	Un Amor Travieso	Asspera
-294392	3	What Love Looks Like	Among The Thirsty
-294616	4	Y Decirte Que Te Amo	Hany Kauam
-294846	3	A Face Among the Crowd	Jackie Greene
-294940	4	Adios Adios Amor	Emilio Navaira
-295104	3	Amigo Locutor	Industria del Amor
-295106	2	Amo Amarte	Generasion
-295107	3	Amor Bonito	Los Nocheros
-295108	2	Amor de Barrio	Interpuesto
-295109	4	Amor De Mis Amores (De La Película "Ansiedad")	Pedro Infante
-295110	3	Amor Eres El Camino	Raulin Rodriguez
-295111	3	Amor Peligroso (Bolero Dragonero)	Los Dragones
-295112	2	Amor Verdadero	Amaru
-295113	3	Amore	The Hooters
-295114	3	Amore Pendolare	Nuvolari
-295115	7	Amore, Scusami (My Love, Forgive Me)	Jerry Vale
-295116	3	Amores Binarios	Rafa Pons
-295117	7	Amores Que Matan	Diego Torres
-295118	2	Amour Fou	Vetiver
-295195	2	Ardiente Amor	Los Rebeldes
-295252	3	Ay Amor	Mexicanto
-295689	5	Canta Una Canción De Amor	Alejandro Lerner
-295744	5	Ceux que l'amour a blessés	Johnny Hallyday
-296000	6	Cuan Gran Amor	Ingrid Rosario
-296002	4	Cuando florezca nuestro amor	Los Tecolines
-296005	5	Cuanto Te Amo	El Aspirante
-296036	3	Dame tu amor	Los Limones
-296088	3	De Amor Y De Guerra	Los Traidores
-296380	4	Dulce amor	WDK
-296436	2	El Amor Y La Felicidad	Leo Dan
-296457	2	El Juego del Amor	Daniela Aleuy
-296486	3	Ella Es Un Amor	Los Cocineros
-296528	5	Es Por Tu Amor	Miguel Mateos
-296533	2	Eso No Es Amor	Pablo Milanés
-296649	7	Fatal	Paco Amoroso
-296909	3	Give Me a Home Among the Gumtrees	Bob Brown
-297208	3	Herida de Amor	Grupo Bandy2
-297929	1	Just the Right Amount	TK & The Holy Know-Nothings
-298050	4	L'Amore Non Lo Sa	Luca Carboni
-298051	2	L'amour destructeur	Elsa Esnoult
-298052	1	L'amour me donne des ailes	TAL
-298104	2	Lads Among The Heather	TheCorries
-298747	4	Milonga de Mis Amores	Pedro Laurenz
-298796	4	Mon improbable amour	Alain Barrière
-299224	1	On vit sur l'amour	Brian Mallery
-299503	6	Por Amor A Vos	Cacho Castaña, Valeria Lynch
-299525	3	Praise Song	Daniel Amos
-299587	4	Puta, Mi Amor	Seguimos Perdiendo
-299593	2	Que des mots	France D'Amour
-299598	3	Que Sea por Amor	Luis Enrique Ascoy
-299612	6	Questo Piccolo Grande Amore	Nino de Angelo
-299617	4	Quiero Ser De Nuevo El Que Te Amó	Caco Senante, Pablo Milanés
-299762	2	Rio do Amor	Fernando Iglesias
-299885	5	Sampo	Amorphis
-300259	4	Sometimes	The Dogs D'Amour
-300398	2	Stranamore (Pure Questo È Amore)	Roberto Vecchioni
-300571	1	Te Amo	Erick Elera
-300691	4	The Darkness	Amos Lee
-301252	3	Un Click de Amor	Alexis Venegas
-301260	8	Un vestido y un amor	Caetano Veloso
-301263	7	Una Canzone D'Amore	Nino Buonocore
-301996	1	A La Fuerza Nada	Industria del Amor
-302218	1	Amargo Amor	Los Turros
-302233	2	Amorcito Consentido	Los Alegres de la Sierra
-302258	2	Angel Gabriel	Among The Oak & Ash
-302267	2	Angie	Tori Amos
-302409	2	Bachelorette	Tori Amos
-302797	3	Camino al Amor	Peteco Carabajal
-302831	4	Cárcel de Amor	Llajtaymanta
-303201	6	Dark Side of the Sun	Tori Amos
-303289	2	Devils and Gods	Tori Amos
-303378	4	Don't Get to	Anthony Amorim, Maggie Holloway
-303418	9	Dragon	Tori Amos
-303529	3	El Amor No Es para Siempre	La 45
-303539	2	El hotel del amor	Los Secretos
-303542	2	El Mismo Amor	Danilo Montero
-303569	4	Empty	Precious Jewel Amor
-303577	3	En la Calle del Amor	El Barrio
-303599	6	Entre Amos et Amsterdam	Les Innocents
-303622	2	ESCLAVO Y AMO	La Rondalla Internacional de Saltillo
-303815	1	Foi no Teu Amor	Foge Foge Bandido
-304043	3	God Walks Among Us Now	The Flaming Lips
-304150	6	Hacer El Amor	Marilina Ross
-304312	2	Herida de Amor	Los Panchos
-304363	3	Historia de un Amor	Janet Seidel Trio & Friends
-304645	4	I passi dell'amore	Irene Grandi
-304815	3	In the Final Night	Precious Jewel Amor
-305055	8	Juve storia di un grande amore - Inno Juventus	Iris
-305179	3	L’amour iceberg	Marc Lavoine
-305484	6	Los Atacantes del Amor	Miguel Mateos - Zas
-305489	2	Losers And Winners	Daniel Amos
-305669	5	Matiz de Amor	Sylvia Rexach, Tuti Umpierre
-305976	4	Nelson Mandela, Sus Dos Amores	Pablo Milanés
-306082	3	No Puedo Vivir Sin Tu Amor	Gustavo Lima
-306105	5	Nocturno de Amor	Los Tres Ases
-306491	4	Pisa grande amore	Alberto Nelli
-306537	5	Por El Amor De Una Mujer	Manny Manuel
-306652	4	Quisiera	Industria del Amor
-306655	3	Quitter Happier	Killers Walk Among Us
-306968	2	Senza niente addosso (Eva)	Eva Mon Amour
-307314	5	Star Of Wonder	Tori Amos
-307322	2	Start a Fire	Among Thorns
-307386	5	Su amor	Alan Villatoro
-307512	5	Tanto Amor	Yolandita Monge
-307527	2	Te Amo	Michael Rodriguez
-307528	3	Te Amo Cuando No Te Tengo	Eufemia
-307529	4	Te Amo Desde Mi Planeta	Alberto Plaza
-308286	1	Victims of Success	The Dogs D'Amour
-308313	4	Voy a Conseguir Tu Amor	Alvaro Torres
-308897	3	A Donde Va el Amor	Jorge Rojas
-309111	3	Amor	La Sonrisa De Julia
-309112	3	Amor Como Fuego (Love Like Fire)	Hillsong en Español
-309113	2	Amor Sin Esperanza	Julio Jaramillo
-309425	2	Bigmouth Strikes Again	Among The Oak & Ash
-309498	2	borracho de amor	La trenza De La Abuela
-309725	3	City Of New Orleans - Salut Les Amoureux	Roch Voisine
-309774	2	Come Holy Spirit	Among Thorns
-309869	2	Cuán manso y amoroso	Hermana Glenda
-309892	3	Dame Amor	Isabel Pantoja
-310104	3	Donde Se Gesta el Amor	Raly Barrionuevo
-310309	2	Esto Debe Ser Amor	Modestia Aparte, Portu
-310312	2	Estrofas de Amor	Los Cantores De Quilla Huasi
-310347	2	Everything I Want	The Dogs D'Amour
-310445	5	Fiore amore disertore	I Luf, Massimo Priviero
-310954	2	Historia De Un Amor	Chico & The Gypsies
-311469	3	Je Veux De L'Amour	Raymond Van Het Groenewoud
-311643	7	L'amore a cui non credi	Sal Da Vinci
-311644	5	L'amour est ponctuel	David Jalbert
-311645	5	L'amour existe encore	Michel Berger
-311700	3	La Verdad del Amor	Los Mismos
-311936	2	Locos de amor	Iván Guevara
-312224	3	Mi primer amor	Alberto Cortez
-312247	5	Milagro de Amor	Chiquititas
-312388	1	My Home Among The Hills	The Carter Family
-312560	6	Noche de amor	Modulos
-312807	5	Pacto de Amor	Los Hidalgo
-312834	2	Para Saber de Amor	José Luis Perales
-312975	5	Por Una Hora A Tu Lado (Per Un'Ora D'Amore)	Matia Bazar
-313005	2	Primer Amor	Damaris
-313054	2	Que Cosas Tiene el Amor	Peret
-313069	3	Quiero Perder La Memoria	Guardianes Del Amor
-313109	6	Recipe for a Love Cake (Recette pour un cake d'amour)	Anne Germain, Jean Reveaux, Michel Legrand
-313255	2	Sail Me Away	Daniel Amos
-313280	2	Sanctuary	Daniel Amos
-313307	5	Sävel Rakkauden (Melodie D'Amour)	Rauli Badding Somerjoki
-313355	2	Senior Year	Anthony Amorim
-313774	2	Sueños / Por Tu Ausencia / No Te Imaginabas / Odiame / La Ausencia de Tu Amor	Los Lamas
-313909	9	Tema De Amor De Gabriela	Antônio Carlos Jobim, Nova Banda
-314329	2	Todo por Amor	Misioneros Servidores de la Palabra
-314468	6	Un Volo D'Amore	Stadio
-314581	4	Vivo por Tu Amor	Caibo, Mv Caldera
-314601	3	Vuelve Amor	Linderos Del Norte
-315091	4	16 Shades Of Blue	Tori Amos
-315362	10	Among My Souvenirs	Frank Sinatra
-315363	3	Amor a Escondidas	Aaron Prieto, Elio Elegante, Los Chamacos
-315364	2	Amor Como El Nuestro	Banda Cruz de Oro
-315365	3	Amor de Estudiante	Sebastian Mendoza
-315366	4	Amor De Los Amores	Martín Valverde
-315367	3	Amor de Mi Amor	Jorge Negrete
-315368	3	Amor, Discos y a Patadas	Lendakaris Muertos
-315369	3	Amor En Sombras	Pablo Montero
-315370	4	Amor No Fumes en la Cama (Bolero)	Los Tres Reyes
-315371	4	Amor para Siempre	Arturo Meza
-315372	3	Amores Bailando	Georgina Hassan
-315373	3	Amores de Antes	Los Jaivas
-315374	4	Amores de Farmacia	Luis Quintana
-315940	7	Ciao, amor mio	Alessandra Amoroso
-315947	3	Cinquante ans d'amour	Tino Rossi
-316111	1	Cuando llega mi amor	Los Romeos
-316186	3	De un viejo amor	Julio Jaramillo
-316295	4	Dixie	Tori Amos
-316444	3	El Amor Se Va	Rikarena
-316486	1	Empty World	The Dogs D'Amour
-316672	4	Finale	Anthony Amorim
-317404	5	I Think I Wrote a Country Song	Anthony Amorim
-317822	8	L'amour Interdit	Franck Fernandel
-318064	3	Lo mejor del amor	Sponsors
-318323	1	Mi Formula de Amor	Los Del Maranaho
-318409	5	Morir de Amor	Toma II
-318431	1	Mucho d'amore	Corry Konings, Corry en de Rekels
-318513	5	Navidad Es Amor	Ismael Miranda, José Nogueras, Lourdes Robles
-318619	1	No Soy Nada Sin Tu Amor	Omar Shané
-318708	2	Obrero Del Amor	La Mississippi
-319102	1	Put It in Her Arm	The Dogs D'Amour
-319255	2	Ronda el Amor	Emmanuel
-319425	5	Sentimientos de amor	Triana
-319485	5	Si Me Vas A Dar Tu Amor	Natalia Oreiro
-319498	2	Sigue Bailando Mi Amor	El Roockie
-319609	3	Soltanto amore	La Crus
-319868	2	Tarantella, Vino und Amore	Olaf der Flipper
-319875	2	Te Amo	Gustavo Lara
-320126	2	The State I'm In	The Dogs D'Amour
-320225	3	Ti amo piano bar	Amalfitano
-320397	3	Un Nuevo Amor	La Rondalla De Saltillo
-320399	4	Un petit peu d’amour	Eddy Mitchell
-320655	1	What's Happening Here	The Dogs D'Amour
-320860	2	You Can't Burn the Devil	The Dogs D'Amour
-321055	3	A Silent Night With You	Tori Amos
-321100	3	Adios amor	Frédéric François
-321256	2	Among My Souvenirs	Hank Snow
-321257	4	Amor	Mexicanto
-321258	3	Amor Amor Amor	Trini Lopez
-321259	3	Amor De Cristal	Laureano Brizuela
-321260	4	Amor Del Alma	Los Alegres De Teran
-321261	4	Amor, ya no me quieras tanto	Los Panchos
-321262	6	Amore, Amore, Amore	Lill Babs
-321263	6	Amore Caro, Amore Bello	Bruno Lauzi
-321264	2	Amore sordo	Colapesce
-321265	3	Amorino	Ally Kerr
-321365	4	At the Cross	Among The Thirsty
-321384	3	Avec L'amour	Paul Piché
-321449	3	Ballad of Jack	The Dogs D'Amour
-321582	3	Black Gold Fever	Daniel Amos
-321731	2	Buona Fortuna Amore	Nesli
-321826	4	Cardboard Town	The Dogs D'Amour
-322111	4	Cuando Se Habla De Amor (Balada)	Raulin Rodriguez
-322178	2	De amor voy a morirme	Los Del Maranaho
-322227	2	Del Amor Ausente	Horacio Guarany
-322369	2	Don't Light Your Own Fire	Daniel Amos
-322574	4	Embrace This Place	Among Thorns
-322621	2	Eres Amor	Bonanza
-323454	3	How Do You Fall in Love Again	The Dogs D'Amour
-323907	2	Into The Clearing	Amos Lee
-324011	2	Jesus Is Jehovah to Me	Daniel Amos
-324038	2	Johnny Silvers	The Dogs D'Amour
-324059	2	Jugando Al Amor	Plata de Ley
-324220	4	La arena del amor	Eduardo Bergallo, Fabiana Cantilo
-324230	1	La Cruzada del Amor	Pantocrator
-324331	5	Le storie d'amore	Luca Carboni
-324554	2	Los Putos Amos	Siniestro Total
-324569	2	Lottie Lies Among the Flowers	The Willis Clan
-324694	3	Maravilloso Amor	Gracia Soberana Música
-324745	2	Me Duele El Amor	El Juego
-324772	2	Mensaje De Amor	Juana La Loca
-325019	2	Necesito Hablar de Amor	Los Cadiz
-325141	2	Noche de Paz	Coros De Amor
-325213	1	O meu amor vai embora	Madredeus
-325358	2	Otro Llega Del Pasado	Industria del Amor
-325406	2	Pan y vino de amor	Brotes de Olivo
-325544	1	Por Este Amor Sin Tiempo	Los Tucu Tucu
-325934	2	Se fai l'amore come cammini	Marcello Pieri
-326553	3	Te Amo	Luis Enrique Ascoy
-326554	2	Te Amo Necesariamente	Los Hermanos Carrion
-326810	3	The Prettiest Girl in the World	The Dogs D'Amour
-327091	3	Trail of Tears	The Dogs D'Amour
-327198	3	Um Pouco De Amor (Un Poco De Amor) - Portugues	Shakira
-327202	3	Un amor en cada puerto	Dyango
-327208	4	Un minuto de amor	Los Panchos
-327209	4	Un Minuto de Amor	Los Tres Ases
-327213	2	Un Sitio para el Amor	Alejandro Filio
-327377	2	Walls of Doubt	Daniel Amos
-327673	3	Wolf Among Wolves	Piers Faccini
-327720	2	Y la Amo	Alex Lora, Rod Levario
-327842	3	Your Hands Are Like Home	lilly among clouds
-327995	2	A Sigh for You	Daniel Amos
-328192	4	Amo la Noche	Los Siete Delfines
-328193	3	Amor de Tres	Los Simples
-328194	1	Amor Falso	Alma Callejera
-328195	4	Amor Que No Es	Saiko
-328196	3	Amor Sincero	Priscila Romero
-328197	5	Amour Vintage	Billy Cobb
-328354	2	Ay Amor	Los Tekis
-328504	2	Better Angels	Tori Amos
-328631	2	Bonjour tristesse	Killers Walk Among Us
-328720	5	Busy Thinking 'Bout Today	Amos Lee, Phil Roy
-328754	3	Callado amor	La Rondalla Femenil de Saltillo
-328805	2	Cargando Tu Cruz	Industria del Amor
-328932	5	Circle of Seasons	Tori Amos
-329039	6	Con Su Amor	Gamaliel Ruiz
-329137	2	Cuidado Con Tu Amor	Miguel Mateos
-329165	4	Dame tu Amor	El Tambor De La Tribu
-329592	2	El Amor del Principio	Misioneros Servidores de la Palabra
-329602	1	El Delito Del Amor	Le Punk
-330425	3	Herida de Amor	Romanes
-331013	8	Invisible Boy	Tori Amos
-331330	6	L'amore vero	Deborah Iurato
-331331	4	L'amour a pris son temps	Nathalie Simard
-331332	4	L'amour est passé près de vous	Georges Brassens
-331333	2	L'Amour fou	Cali
-331334	7	L'Amour Suicide	Circus
-331366	2	La Luna Lunera (El Amor Mata)	Doctor Deseo
-331401	4	La voce dell'amore	Nomadi
-331428	4	Las Cenizas De Tu Amor	Viento Y Sol
-331610	4	Limosnero De Amor	Javier Solís
-331657	2	Lo Que a Vos el Amor	Michael Mike
-331826	9	Ma l'amore no	The Blue Dolls
-331991	4	Mi Gran Amor	Alberto Cortez
-332473	4	Odia el Amor	Transfer
-332535	4	On veut plus que de l'amour	Natasha St-Pier
-332729	3	Peggy-O	Among The Oak & Ash
-332784	2	Planetary Pied Piper	The Dogs D'Amour
-332822	3	Polvo de Estrellas	Azafatas del Amor
-332831	5	Por Este Amor	La Madre Del Topo
-332868	5	Presentación / El Amor de Mi Vida	Leo Mattioli
-332925	3	Que Grande Amor	Hermanos Medina
-332946	3	Quiero Hacerte el Amor	Daniel Guerrero
-333031	5	Regreso del Viejo Amor	La Yunta
-333485	2	Si Tu Eres El Amor	Lidia Avila
-333532	2	Sin Amor	Uriel Lozano
-333536	4	Sin Tu Amor	Wilkins
-333537	5	Sin tu amor	Johny el Polakito
-333700	2	Soon	Daniel Amos
-333909	2	Sure as the Weather	Amos The Transparent
-334000	3	Te Amo	Arturo Leyva
-334001	2	Te Amo Como Si Fuera Ayer	Emilio Navaira
-334007	2	Te Vengo a Despedir	Chucho Rincón, La Rondalla del Amor de Saltillo
-334858	2	Vinito y Amor	Arbolito
-334895	5	Vuelvo Por Tu Amor	Blest
-335305	1	Yesterday Is Away	Amorphe
-335429	3	Zamba De Amor Y Mar	Los Tucu Tucu
-335632	3	Ahora Que Tu Amor Se Vá	Franco Barrionuevo, Los Changos, Luis Paredes
-335652	4	Al Ex Amor	Los Outsaiders
-335797	5	Amo	Silvia Penide
-335798	6	Amodio	Ignacio Copani
-335799	3	Amor do Cão	Cueio Limão
-335800	2	Amor incondicional	Pesado
-335801	5	Amor Jurastes	Cuarteto Santa Ana, Oscar Espíndola
-335802	5	Amorejo	J Rabbit
-335803	1	Amores De Un Gaucho	Sergio El Lobizón Del Oeste, Tropimatch
-335804	2	Amorosa Palomita	Grupo Andino De Oruro
-336027	2	Banquet At the World's End	Daniel Amos
-336682	5	Con Amor Jovial/With Rejoicing Hearts	Jaime Cortez
-336683	5	Con Este Amor	Jorge Lazaroff
-336742	5	Cracher Mes Nerfs - (L'Amour Est Un Combat)	MAUSS
-337055	3	Domani Con Gli Occhi Di Ieri	Alessandra Amoroso
-337364	4	Esclavos del Amor	La Rondalla De Saltillo
-337712	4	Get By	The Dogs D'Amour
-337939	4	Hablemos de Este Dolor	Mensajeros del Amor
-338077	3	Hechizo de amor	F.A.N.T.A.
-338671	3	Il parco dell'amore	Tony Tammaro
-338747	3	Inmenso Amor	Michael Bunster P.
-338771	5	Intro Jam & Marys Of The Sea	Tori Amos
-339108	5	L'amore si ricorda di te	Marco Masini
-339109	2	L'Amore Trasparente	Ivano Fossati
-339128	3	La Grande Amour	Marc Lavoine
-339431	4	Loco Enamorado	Industria del Amor
-339436	3	Lola & Bruno (L'amour n'a jamais tort)	Salvatore Adamo
-339474	2	Look at the Earth	lilly among clouds
-339785	3	Mi Primer Amor	Nicole
-339786	2	Mi Primer Amor	Los Cuates de Sinaloa
-339904	3	Morir de Amor	Alejandra Guzman
-339934	3	Mr Addiction	The Dogs D'Amour
-340056	2	Necesito de Tu Amor	Eduardo Meana
-340154	2	No Merezco Tu Amor	Karatula
-340198	2	Noches Vacias	Industria del Amor
-340329	4	Olvido por Amor	Los Puesteros
-340449	2	Over and Over	Among The Thirsty
-340545	3	Pecado de Amor	Saywa
-340765	5	Que Vas A Hacer De Este Amor	Los Nocheros
-341172	2	Será Que No Hay Amor	Alberto Plaza
-341714	2	Supongamos - Canción de amor y anarquía	Luis Eduardo Aute
-342358	3	Todo es Amor	Bandera Latina
-343234	3	Zamba de Amor y Mar	Tito Segura
-343643	3	Among The Believers	Darlene Love
-343644	4	Among The Pines	Those Poor Bastards
-343645	3	Amor	Gonzalo Aloras
-343646	6	Amor	Helmut Lotti
-343647	5	Amor	Mauricio Díaz "Hueso"
-343648	3	Amor a Três	Twister
-343649	2	Amor Callado	Banda La Quemadora
-343650	5	Amor de Cinema	Poi mp3
-343651	3	Amor maior	Tiago Bettencourt
-343652	4	Amor Perdido	Cuco Sánchez
-343653	3	Amor Prohibido	Selena
-343654	4	Amors Pilar	Eva Eastwood, The Major Keys
-343655	5	Amoureux / Amoureux	Ben Ricour
-343656	3	Amoureux fou	Frank Michael
-343688	3	Angelina	The Dogs D'Amour
-343951	1	Bebo por amor	La Mississippi
-344402	2	Ceci n'est pas une chanson d'amour	Marco Ema
-344573	3	Come se non fosse stato mai amore	Laura Pausini
-344704	5	Cuando Digo Que Te Amo	Les Surfs
-344708	6	Cuando un Amor Termina	Julia Zenko
-345097	3	E Ti Amo Più Di Me	Mango
-345173	4	El Jardín del Amor	Miguel Mateos
-345197	3	El Segundo Amor	Los Brincos
-345316	2	Estoy en Amor	Sandra Mihanovich
-345320	3	Etienne	Tori Amos
-345809	4	Grace Is the Smell of Rain	Daniel Amos
-345903	1	Happily Married Man	Daniel Amos
-346048	4	Herida De Amor	Trio Los Condes
-346108	1	Hiram Hubbard	Among The Oak & Ash
-346112	3	Historia de Amor	Eliud Dominguez Rodriguez, Ultima Generación de Jesús
-346589	1	If You Want To	Daniel Amos
-347054	2	La Balada del Amor	Simplemente Naguel
-347131	1	Las leyes del amor	Luis Vargas
-347209	4	Les amourettes	Sally Folk
-347728	2	Mi rubi l'amore	BTwins
-347731	3	Mi Vida Es Amor	Javier Solís
-347833	2	Morir de Amor	Amerika'n Sound
-348175	2	Nocturnal Notions	Anthony Amorim
-348279	2	Odio y Amor	Cretinos Punk Rock
-348426	2	Oooh! Baby Glass	The Dogs D'Amour
-348525	3	Parlami d'amore Mariu'	Tino Rossi
-348691	3	Pour le mal, pour l'amour, pour le mieux	Les Hay Babies
-348790	2	Questo mio amore	Fausto Amodei
-348906	3	Reviens Mon Amour	Marc Lavoine
-349391	4	Sleep Silent Child	Daniel Amos
-349478	4	Solo Tu Amor	Blest
-349834	2	Tanto Amor	Los Tekis
-349849	3	Te Juro Que Te Amo	Hamylton Fernández
-349879	5	Tengo Amor (Infinito)	Joe Vasconcellos
-350186	3	The Water Is Wide	Among The Oak & Ash
-350468	5	Tu Gran Amor	Hillsong en Español
-350469	4	Tú Me Diste Tan Amor	Ministerios Elim
-350824	3	Weeds and Life Among Them	Frontier Ruckus
-350942	3	When Worlds Collide	Daniel Amos
-351174	4	Yo Amo la Navidad	Tercer Cielo
-351199	2	You Are My Worship	Among The Thirsty
-351606	2	All The Pretty Little Horses	Among The Oak & Ash
-351676	3	Amo Al Bosque Como a Dios	Salvador Cardenal Barquero
-351677	4	Amor a Fons Perdut	Sau
-351678	2	Amor convulsionado	Rodrigo
-351679	3	Amor de Imigrante	BABY
-351680	2	Amor De Pobre	Industria del Amor
-351681	3	Amor De Todo A 100	Jarabe De Palo
-351682	4	Amor del Alma	Pedro Vargas
-351683	4	Amor Mío	Los Panchos
-351684	5	Amor Sincero	Gusi & Beto
-351685	6	Amore zingaro	Pachira
-352252	4	Cada Noche un Amor	Los Santaneros De Pepe Bustos
-352331	2	Cartas de Amor	Vainica Doble
-352364	3	Chacarera para Mi Amor	Grupo Los Amigos
-352388	2	Cher Amour	Salvatore Adamo
-352426	2	Chutazo de Amor	Mataplantas
-352634	1	D'amore e nel vento	Latte e i suoi derivati
-352648	3	Dame De Tu Amor	La Roca
-352674	2	Darte Mi Amor	Mirella Cesa
-352831	2	Dime de Nuestro Amor	Los Lamas
-352951	1	Down Among the Deadmen	Findlay Brown
-353109	4	El Toque del Amor	Dragon & Caballero
-353158	2	En Tu Amor	Danilo Montero
-353215	3	Este Amor	Chamalcan
-353216	2	Este Amor	Mataplantas
-353222	10	Eu Te Amo	Antônio Carlos Jobim, Chico Buarque, Roberto Taufic
-353350	2	Fiebre de Amor	Mal Momento
-353450	4	Forever	Among Thorns
-353459	3	Forgive Me Lord	Among Savages
-353515	4	Fuerza De Amor	Alberto Plaza
-353546	4	Gave Up Easy	Amoral
-354003	3	Himno al Amor Fraterno	Arturo Meza
-354474	4	Il canto dell'amore	Fra Federico Russo
-354562	2	Inventamos El Amor	Emilio Navaira
-354695	2	Jesus Stand Among Us / Here is Bread	Graham Kendrick
-354895	5	L'amour Perdu	Neil Innes
-354919	3	La Llama del Amor	Arturo Meza
-354920	2	La Llama del Amor	Sagitario Musical
-355164	2	Listen to Your Mama	lilly among clouds
-355454	4	Mátame de Amor	Daniel Del Rincon
-355622	2	Mon amour	Laurent Paquin
-355623	4	Mon Amour à Moi	Will Tura
-355944	1	Noches de Amor	Quebraditos
-356319	2	Perdido en tu amor	Anclado
-356409	3	Porque Te Amo	Johny el Polakito
-356453	3	Profundo Amor	Don Moen
-356508	2	Quand vous mourrez de nos amours (Arr. by Yvan Sabourin)	Ensemble Ganymède, Gilles Vigneault, Yvan Sabourin
-356591	4	Recuerdos De Amor	Emilio Navaira
-356839	3	Se Nubla Nuestro Amor	Los del bohio
-357040	3	Sin Tu Amor	Siempre Mayas
-357262	3	Soy el Amor	Caneza
-357459	4	Supliendo El Amor	Armando Rosas, La Camerata Rupestre
-357463	3	Surprise	lilly among clouds
-357574	3	Te He Querido Olvidar	Guardianes Del Amor
-357577	1	Te Sigo Amando	Guardianes Del Amor
-357614	2	Tengo un Amor	Cocolate
-357672	2	The Beaten Path	Fox Amoore, Gonn
-357785	2	The Housewife's Lament	Among The Oak & Ash
-358216	3	Trust	Among The Thirsty
-358222	1	Tu Amor Me Lleno	Eddie Woolsey
-358282	1	Un altro amore	Domenico Bini
-358419	2	Viento	Industria del Amor
-358452	4	Voy A Cantar	Industria del Amor
-358885	3	World's Different Now (Ode to Drug Hill)	The Dogs D'Amour
-358934	2	Yo Necesito Amor	Adicta
-359465	3	Amor Carretiao	Los Ex-Animales Domésticos, Mauricio Redoles
-359466	5	Amor Contaminado	Virulo
-359467	3	Amor en Vida	Victor Escalona
-359468	2	Amor Ganhado	Pedro Caciano
-359469	5	Amor Verdadero	Chris Syler
-359470	4	Amore e odio	Sula Ventrebianco
-359471	2	Amour cachets	Michel Polnareff
-359472	4	Amoureux D’une Flic	Renan Luce
-359894	2	Bless the Lord	Among Thorns
-360051	2	Burbujas de Amor	Juana La Loca
-360129	3	Canciones que no hablan de amor	Diego Vasallo
-360136	3	Canto al amor	Diego Vasallo
-360254	2	Ciego De Amor	Los Nocheros
-360262	4	Cintas amarillas	Rafael Amor (F)
-360340	2	Come Serpenti In Amore	Omar Pedrini
-360395	2	Corre Mi Amor	No Me Acuerdo
-360490	2	Dame un Poquito de Tu Amor - Dame Amor	Internacional Carro Show
-360933	2	El Amor No Se Puede Olvidar	Pimpinela
-360934	5	El amor que nunca muere	Cacho Castaña
-360935	1	El Amor Que Siento	La Cantada
-361086	2	Et tant d'amour	Salvatore Adamo
-361149	3	Exit	Amoral
-361151	2	Exorcismos de Amor	José Ricardo Williams, REVO DJ
-361175	3	Falling at Your Feet	Among Thorns
-362641	3	Je veux chanter ton amour, Seigneur	Chorale de la communauté de l'Emmanuel, Frankie Jazz Band, The City of Prague Philharmonic Orchestra
-363130	3	Limiti (Affari D'Amore)	Ivan Graziani
-363229	1	Look Down That Lonesome Road	Among The Oak & Ash
-363399	2	Mal Amor / Un Golpe Más	Bronco
-363423	4	Manolo de mis amores	Estrellita De Palma
-363545	6	Mi Dulce Amor	Los inquietos del vallenato
-363645	2	Morir De Amores	Sergio Dalma
-363748	3	My Melody d'Amour	Eddy Wally
-364227	2	Pajarillo	Industria del Amor
-364412	5	Por un Amor Así	Cacho Castaña
-364548	4	Radio Signals	Among Authors
-365044	4	Si Supieras Amor	Alberto Plaza
-365093	3	Sin tu amor	Michael Herrera
-365094	4	Sin tu amor	Retumba Guacho
-365277	2	Son Cosas Del Amor	Juanones
-365351	3	St Francis Amongst The Mortals	McCarthy
-365953	4	The Ruthless Hum of Dread	Daniel Amos
-366047	2	The Worse Is Over	Killers Walk Among Us
-366321	3	Tu amor	Karl Becerra
-366382	4	UN AMOR COMO EL TUYO	Antonio Cartagena, Wilmer Cartagena
-366732	3	(What's Come) Over Me	Daniel Amos
-366813	2	Where the Wild River Rolls	Bob Amos
-366842	2	Who's Who Here?	Daniel Amos
-366984	6	…Y de la Gasolina Renació el Amor	PXNDX
-367000	1	Yo Amo la Tv	Parapipou
-367119	1	Zamba del Tiempo Amor	Los Tekis
-367493	2	Amongst The Stars	For I Am
-367494	2	Amor Adolescente	Edward Pinedo Silva, Kotosh
-367495	2	Amor Ciego	Cuco Sánchez
-367496	6	Amor de Índio	Maria del Mar Bonet
-367497	5	Amor de Mis Amores	Trio Los Condes
-367498	2	Amor Equivocado	Jayac
-367499	2	Amor Puro	Calibu
-367500	4	Amore immortale	Diana Sorbello
-367501	3	Amore Per Sempre	Nevio Passaro
-367636	3	Arrebato De Amor	Ricardo Montaner
-367682	2	Atrapado en Tu Amor	Alexis Fuentes
-367697	2	Aunque Tenga Otros Amores	Los Diamantes De Sinaloa
-367802	2	Ballata dell'amore vero	Claudio Chieffo
-368441	5	Closeness	lilly among clouds
-368477	1	Come All You Young & Tender Ladies	Among The Oak & Ash
-368546	3	Cosas del Amor	Nuevo Calibre
-368613	4	Cualquier Forma de Amor	Los Claxons
-368615	3	Cuando Callas Por Amor	Argentino Luna
-368621	3	Cuando Nacen Amores	Ricardo Montaner
-369141	4	El Amor	Gustavo Lastra
-369271	3	Es Tu Amor	Emanuel Ortega
-369274	5	Esclavo Por Amor	De Hombre A Hombre
-369297	3	Ever Do Right	The Dogs D'Amour
-369423	2	Femme aux yeux d'amour	Salvatore Adamo
-369499	2	Fool	The Dogs D'Amour
-369689	3	Gigi El Amoroso	Dalida
-369881	3	Haciendo Gala de Su Amor	Algiva
-370115	3	High, Low & Wide	Among The Oak & Ash
-370162	2	Holy Anointed One	Among Thorns
-370250	2	Hoy que te amo	Pablo Guerrero
-370676	5	In cerca di te (perduto amore)	Natalino Otto
-370761	3	Invitation	Among Thorns
-370763	5	Io che amo solo te	Chiara Civello, Chico Buarque
-371102	1	L'amor carnale	The Bastard Sons Of Dioniso
-371103	5	L'amour de moy	Nana Mouskouri
-371124	2	La colina del amor - Maqueta	Duncan Dhu
-371171	2	La rueda de tu amor	Caballo Dorado
-371357	2	Lie in This Land	The Dogs D'Amour
-371828	6	Mi Amor	Francine Jordi
-371829	2	Mi Amor	Sin Ley
-371834	2	Mi Loco Amor	Sahiro
-371912	2	Mon amour	Seiler und Speer
-372083	3	Nadie Se Resiste al Amor	Carlos Cros
-372204	2	No La Puedo Olvidar	Industria del Amor
-372308	2	Nuestra Historia de Amor	Los Del Maranaho
-372309	2	Nuestro Amor	Eduardo Cruz
-372339	3	Ob uns amoi der Teifel holt	Neuwirth Schrammeln, Roland Neuwirth
-372602	9	Parlami D'Amore Mariù	Cesare Andrea Bixio, Ennio Neri, Maestro Peppe Vessicchio
-372769	3	Por Qué Es Tan Cruel el Amor	Edgar Ricardo
-372770	2	Por Que Te Amo y Te Amo	Grupo Rasado
-372776	6	Por Tu Amor	Paul Wilbur
-372832	2	Prisioneros de este amor	Los Lamas
-372842	4	Promesa de Amor	Ernesto D'Alessio
-372861	4	Puertos para Mi Amor	María Rosa Yorio
-373156	2	Sabes Que Te Amo	La Rama
-373470	3	Sin Tu Amor	Sacrilegio
-373486	1	Singin'	The Dogs D'Amour
-373607	4	Solo Contigo	Industria del Amor
-374009	5	Tengo Ganas De Vivir, Me Siento Tan Sola, Hacer El Amor Con Otro	Las Chicas Del Can
-374428	3	There Is No One	Among Thorns
-374726	5	Tu Amor	Common Hymnal, Gabriella Velez, JonCarlos Velez
-374727	2	Tu Amor	Flavio César
-374808	1	Un Poco de Amor	Pablo Guerra
-374813	6	Un Vestido y un Amor	Edgar Oceransky
-375082	4	We Run to You	Among Thorns
-375396	4	Y es que el amor	Duncan Dhu
+1648	2	¡Ay Amor!	Ana Gabriel
+1712	3	Duele El Amor	Aleks Syntek, Ana Torroja
+1854	4	Nada Valgo Sin Tu Amor	Juanes
+1878	6	Prisión De Amor	Los Tigres Del Norte
+1894	2	Secuestro De Amor	Los Tucanes De Tijuana
+2005	2	Amorfoda	Bad Bunny
+2057	3	Consejo de Amor	Morat, TINI
+2085	7	Fallen	Lola Amour
+2106	5	Hacer El Amor Con Otro	Alejandra Guzman
+2192	5	Mi Enemigo El Amor	Pancho Barraza
+2248	2	Repeat Until Death	Novo Amor
+2284	3	Te Amo	Paulo Londra, Piso 21
+2347	1	Amor Limosnero	Joan Sebastian
+2385	2	Carry You	Novo Amor
+2432	5	Entrega De Amor	Los Ángeles Azules
+2623	3	Secreto De Amor	Joan Sebastian
+2684	5	Tu Amor Me Hace Bien	Marc Anthony
+2756	3	Amor Viejo	Kevin Kaarl
+2824	2	Ecos De Amor	Jesse & Joy
+3201	2	Yo Te Amo	Chayanne
+3249	2	Amor Regresa	Los Askis
+3252	3	Anti Amor	Gustavo Mioto, Jorge & Mateus
+3264	2	Bandido De Amores	Antonio Aguilar, Joan Sebastian
+3647	2	Ontario	Lowswimmer, Novo Amor
+3678	6	Qué Voy a Hacer Con Mi Amor	Alejandro Fernández
+3926	4	AMOR DE MI VIDA	Feid
+3927	4	Amor de Siempre	Cuco
+3928	5	Amor Del Bueno	Calibre 50
+3929	4	Amor Mortal	Los Inquietos Del Norte
+3930	3	Amores Lejanos	Los Enanitos Verdes
+3937	3	Apenas Mais uma de Amor	Lulu Santos
+4037	5	El Amor Acaba	José José
+4038	1	El Amor Que Perdimos	Prince Royce
+4052	5	Euphor	Lowswimmer, Novo Amor
+4241	3	Millonario De Amor	Sergio Vega "El Shaka"
+4282	2	Par amour	Dadju, GIMS
+4519	2	Amor Con Hielo	Morat
+4520	3	Amor Eterno	Rocío Dúrcal
+4714	5	Historia De Un Amor	Luis Miguel
+4951	4	Seguir Viviendo Sin Tu Amor	Luis Alberto Spinetta
+4964	2	Si Tu Amor No Vuelve	Carin Leon
+5041	4	Um Amor Puro	Djavan
+5303	2	From Gold	Novo Amor
+5326	3	Guasto D'Amore	Bresh, SHUNE
+5387	4	Inventor dos Amores	Gusttavo Lima, Jorge & Mateus
+5411	2	Keep Me	Novo Amor
+5607	3	Rosas Rojas	Industria del Amor
+5630	2	Sera Porque Te Amo	Ricchi E Poveri
+5819	2	Adicto a tu Amor	Maná
+5843	2	Amor Clandestino	Maná
+5853	3	Atado a Tu Amor	Chayanne
+6018	3	Duele el Amor	Maná
+6040	6	El Verdadero Amor Perdona	Maná
+6059	6	Eu Amo Você	Tim Maia
+6070	3	Falta Amor	Maná
+6228	3	L'amore eternit	Fedez, Noemi
+6276	3	Mariposa de Amor	Maná
+6415	3	Por Este Amor	Banda MS de Sergio Lizárraga
+6418	1	Porto Do Amor	Maná
+6486	2	Siembra el Amor	Maná
+6532	2	Sweet Pea	Amos Lee
+6606	2	Un Lobo por tu Amor	Maná
+6724	3	Amor I Love You / Citação: Trecho da Obra Intitulada "Primo Basilio" De Eça de Queiroz Declamado por Arnaldo Antunes	Marisa Monte
+6725	3	Amor Se Escribe Con Llanto	Guardianes Del Amor
+6827	5	Colourway	Novo Amor
+7006	7	Haven	Novo Amor
+7007	4	Hay Amores	Shakira
+7128	5	Llueve El Amor	Tito "El Bambino"
+7189	3	Mi Amor	Dread Mar I
+7193	2	Mon amour	Shakira
+7417	4	Te amo	Alexander Acha
+7556	3	Yo Te Amo	Los Temerarios
+7605	3	Amor, Amor de Mis Amores	Devendra Banhart, Natalia Lafourcade
+7606	2	Amorcito Mío	Joan Sebastian
+7626	2	Ay Amor	Los Ángeles Azules
+7696	5	Ciego De Amor - Featuring Anthony Santos	Anthony Santos, Aventura
+7729	2	Cristo Yo Te Amo	Vino Nuevo
+7801	3	El Amor de Mi Vida	Camilo Sesto
+7990	3	Jugando Al Amor	Conjunto Primavera
+8011	2	La Isla del Amor	Demarco Flamenco, Maki
+8093	5	Medicina De Amor	Raulin Rodriguez
+8148	2	No Me Arrepiento de Este Amor	Gilda
+8436	3	Un Viejo Amor	Los Cadetes De Linares
+8578	2	Alps	Lowswimmer, Novo Amor
+8581	1	Amor	Los Auténticos Decadentes, Mon Laferte
+8582	5	Amour censure	Hoshi
+8701	6	Como yo te amo	Raphael
+8718	3	Cuando El Amor Se Escapa	Morat
+8721	4	Dame Tu Amor	Alacranes Musical
+8781	2	El Amor No Acaba	Duelo
+9088	1	Manantial De Amor	Binomio de Oro de América
+9221	3	Por Tu Amor - Duranguense	Alacranes Musical
+9331	3	Son de Amores	Andy & Lucas
+9540	4	Y Te Amo	Los Yonic's
+9542	3	Ya No Te Amo	Los Invasores De Nuevo León
+9617	3	Amor A Primera Vista	Belinda, Horacio Palencia, Lalo Ebratt
+9618	3	Amor De Tres	Aroma
+9619	3	Amor Gitano	Beyoncé
+9620	5	Amor Maldito	Intocable
+9813	6	Cuide Bem Do Seu Amor	Os Paralamas Do Sucesso
+9832	2	Decimal	Novo Amor
+9892	3	É o Amor	Zezé Di Camargo & Luciano
+9907	3	Embody Me	Novo Amor
+10276	3	Mi Amor Y Mi Agonía	Pancho Barraza
+10422	2	Por Siempre Mi Amor	Banda MS de Sergio Lizárraga
+10629	2	Te Amo (Para Siempre)	Intocable
+10705	4	Toda Forma de Amor	Lulu Santos
+10746	4	Un Amor Violento	Los Tres
+10797	4	Weather	Novo Amor
+10928	4	Amor de Madre	Aventura
+10929	2	Amor de Verdade	MC Kekel, MC Rita
+10930	5	Amor Ordinario	Danna Paola
+10931	4	Amor Pra Recomeçar	Jorge & Mateus
+10932	2	Amor Tóxico	Christian Nodal
+10933	2	Amores como el nuestro	Los Charros
+11197	3	Es Por Amor	GIT
+11482	2	Lembranças de Amor	Victor & Leo
+11629	3	Nada de tu amor	Los Solitarios
+11661	2	No se Puede Vivir del Amor	Los Rodríguez
+11691	3	Opaline	Novo Amor
+11990	3	Todavía una Canción de Amor	Los Rodríguez
+11991	4	Todo Mi Amor	Paulina Rubio
+12026	4	Un Poco de Amor	Shakira
+12027	4	Un Poco De Tu Amor	Alfonso Herrera, Anahí, Christian Chávez
+12199	5	Amor Amarillo	Gustavo Cerati
+12200	3	Amor Clasificado	Rodrigo
+12201	5	Amores extraños	Laura Pausini
+12354	3	Cold	Novo Amor
+12367	4	Cómo Me Duele Amor	La Mafia
+12484	2	El Amor de Mi Vida	Los Temerarios
+12499	2	Enamorado De Tus Ojos	Industria del Amor
+12611	4	Halloween	Novo Amor
+12629	4	Herida De Amor	Yndio
+12640	2	Historia de un Amor	Eydie Gormé, Los Panchos
+12827	2	Lo mejor del amor	Rodrigo
+12922	2	Mis Canciones De Amor	Pancho Barraza
+13075	3	Por Tu Maldito Amor	Vicente Fernández
+13111	2	Recuerdos De Un Amor	Los Diablitos
+13281	3	Te Amo, Te Extraño	Grupo Bryndis
+13393	6	Tus Cuerdas De Amor (Ministración)	Julio Melgar
+13479	4	Windows Are Rolled Down	Amos Lee
+13504	4	Yo Te Pido Amor	Yuri
+13534	2	A Gente Fez Amor	Gusttavo Lima
+13580	2	Amor En Silencio	Los Rehenes
+13581	2	Amor Imposible	Grupo Samuray
+13582	2	Amor Pirata	Los Villacorta Orquesta
+13583	4	Amor Vem Cá	Armandinho
+13584	4	Amor Verdadero	Afro-Cuban All Stars
+13585	2	Amore e Capoeira	Giusy Ferreri, Sean Kingston, Takagi & Ketra
+13586	5	Amores Callejeros	Silvestre y La Naranja
+13604	9	Asleep Among Endives	Ichiko Aoba
+13793	2	Cuatro Palabras	Guardianes Del Amor
+13824	2	Descansa Mi Amor	El Komander
+13883	4	El Perro, el Gato y Yo	Guardianes Del Amor
+14246	6	L'amore va	Juli, Olly
+14381	3	Me Muero de Amor	Damas Gratis, El Viejo Marquez
+14386	2	ME STAJE APPENNENN' AMÒ	LIBERATO
+14610	3	Porque te amo	La Cumbia
+14633	4	Questa nostra stupida canzone d'amore	Thegiornalisti
+14642	4	Raise Your Horns	Amon Amarth
+14747	2	Si me Das tu Amor	Serú Girán
+14858	1	Te Amo	Calema
+14871	2	Tengo Un Amor	Ken-Y, Rakim, Toby Love
+15139	3	A Mis Años Ya te Amo	Luis Miguel
+15178	2	Albur De Amor	Antonio Aguilar
+15204	7	Amante del Amor	Luis Miguel
+15211	2	Amor De Luto	Shamanes Crew
+15212	2	Amor de Mis Amores	Grupo 5
+15213	4	Amor En Silencio	Marco Antonio Solís
+15315	2	Bravo Amor Bravo	Luis Miguel
+15476	3	Devuélveme el Amor	Luis Miguel
+15535	3	El amor de mi vida	Los Acosta
+15539	1	El Hombre Que Más Te Amó	Vicente Fernández
+15588	3	Extraños (Cómo Poder Saber Si Te Amo)	Karina, Leo Dan
+15592	2	Falta Amor	Ricky Martin, Sebastian Yatra
+15605	2	Fiebre de Amor	Luis Miguel
+15712	4	Guardians Of Asgaard	Amon Amarth
+15770	3	Historia de um Amor	Luis Miguel
+15851	3	Imposible Amor	Guaynaa, Matisse
+15895	2	Jogo do Amor	MC Bruninho
+16061	6	Lucky for You	Gia Margaret, Novo Amor
+16083	3	Mambo Salentino	Alessandra Amoroso, Boomdabash
+16139	3	Mistérios del Amor	Luis Miguel
+16202	5	Niente Canzoni D'Amore	Elodie
+16221	3	No Me Arrepiento de Este Amor	Attaque 77
+16262	5	O Nosso Amor A Gente Inventa (Estória Romântica)	Cazuza
+16267	1	Oh, Round Lake	Novo Amor
+16347	1	Por El Amor A Mi Madre	Los Ángeles Azules
+16631	2	Te Amo Mamá	Los Bukis, Marco Antonio Solís
+16638	2	Te Regalo Amores	R.K.M & Ken-Y
+16747	4	Tu Amor Hace Eco En Todo Mi Universo	Rojo
+16773	4	Un te Amo	Luis Miguel
+16812	6	Você Não Sabe o Que é Amor	Luan Santana
+17026	7	Amor de Loca Juventud	Buena Vista Social Club
+17027	5	Amor De Primavera	Conjunto Chaney
+17028	2	Amor en Coma	Maluma, Manuel Turizo
+17029	2	Amos Moses	Jerry Reed
+17125	2	Bienvenido Al Amor	Duelo
+17244	2	Cien Abriles	Guardianes Del Amor
+17270	2	Comunque andare	Alessandra Amoroso
+17409	4	Ebrio De Amor	Valentín Elizalde
+17426	3	El Poder De Tu Amor	Ricardo Montaner
+17646	2	Holland	Novo Amor
+17754	2	Inolvidable Amor	Los Yonic's
+17902	5	Lo Siento Mi Amor	Lupita D'Alessio
+17989	2	Mi Buen Amor	Mon Laferte
+18456	2	Son de Amores	Ponzoña Musical
+18536	2	Te Amo y Punto	Chayanne
+18542	3	Te Vas Amor	El Coyote Y Su Banda Tierra Santa
+18887	3	A far l'amore comincia tu	Raffaella Carrà
+18961	2	Amor Sincero	Rigo Tovar
+18962	7	Amore amaro	Gigi Finizio
+19182	2	Ciego de Amor	Los Fabulosos Cadillacs
+19224	3	Cosas del Amor	Grupo Pegasso
+19261	5	De Amor Ya No Se Muere	Gianni Bella
+19368	2	El Amor De Mi Vida	Alta Consigna
+19378	3	El Crucero del Amor	Los Fabulosos Cadillacs
+19381	6	El Fantasma del Amor	Grupo Ternura Dinastia Toxqui
+19382	2	El Fin del Amor	Los Fabulosos Cadillacs
+19415	5	Es el Amor Quien Llega	Ana Gabriel
+20185	2	No Sé Si Es Amor	Timbiriche
+20330	4	Porque Yo te Amo	Los Fabulosos Cadillacs
+20358	7	Quelques mots d'amour	Michel Berger
+20392	2	Rey De Oros	Industria del Amor
+20504	3	Si el Amor Se Cae	Los Cafres
+20793	1	Un Minuto de Amor, Pt. 1	Interpuesto
+20927	3	Yo te Amo	Los Fabulosos Cadillacs
+21043	5	Amoeba	Adolescents
+21044	1	Amor Bonito (Novela 2)	Aventura
+21045	3	Amor de red social	Micro TDH
+21046	4	Amor Depredador	The Mills
+21047	4	Amor Maior	Jota Quest
+21048	3	Amoureuse	Véronique Sanson
+21354	2	Cuando un Amor Se Va	Leo Dan, Natalia Jiménez
+21498	2	El Polvito Del Amor	Amar Azul
+21529	4	Es el Amor	Estelares
+21725	3	Hay Amores Que Matan	Pimpinela
+21787	2	Hola Mi Amor	Los Titanes De Durango
+21932	3	Inhalando Amor	Hazel
+22053	3	La Llama del Amor - Riega Este Querer - Rumba/Alborea	Farruquito, Jairo deRemache, Omar Montes
+22060	5	La Puerta Es el Amor	Hugo Serrano, Romina Marroquín Payró
+22401	3	Nuestro Amor Sera Leyenda	Alejandro Sanz
+22523	3	Porque Yo Te Amo	Sandro
+22531	3	Premier amour	Nour
+22676	3	Seneca	Novo Amor
+23016	6	Todo mi Amor Eres tu	Michael Jackson
+23062	2	Un Viejo Amor	Ana Gabriel
+23064	4	Una Magica Storia D'Amore	Gigi D'Alessio
+23087	4	Valor De Amor	Grupo Bryndis
+23348	3	Al Filo de Tu Amor	Carlos Vives
+23385	5	Amor de Mujer	Camilo Sesto
+23386	4	Amor De Primavera	Galy Galiano
+23387	4	Amor de Que	Pabllo Vittar
+23388	5	Amor Perfeito	Chiclete Com Banana
+23389	4	Amor Salvaje	NATHY PELUSO
+23390	3	Amor, Te Necesito	Grupo Bryndis
+23391	2	Amore che vieni, amore che vai	Fabrizio De André
+23392	4	Amores: Esclavo y Amo / Entrega Total	Charlie Zaa
+23449	2	¡Ay Amor!	Flans
+23693	2	Con Tu Amor	Juan Gabriel
+23834	2	Donde Estan Esos Amores	Los Diablitos
+23874	3	El Amor Más Fiel	Grupo Mojado
+23881	2	El Poder De Tu Amor	Ingrid Rosario
+23889	2	Embrujo de Amor	Orquesta Canela
+23945	1	Falso Amor	Los Bukis
+23980	2	Flasheaste Amor	Agapornis, Hernan y La Champion's Liga, Lauro
+24078	1	Gracias Por Tanto Amor	Joan Sebastian
+24723	5	Não Existe Amor em SP	Criolo
+24916	3	Pintando El Amor	Danna Paola, Mateo
+24929	2	Por Amor	José Luis Perales
+24965	4	Que Es el Amor	Los del Fuego
+25067	3	Salut les amoureux - City of New Orleans	Joe Dassin
+25154	3	Si Lo Hubiera Sabido	Industria del Amor
+25280	3	Sul ciglio senza far rumore	Alessandra Amoroso
+25331	2	Te Doy Mi Amor	Bacanos
+25342	3	Tema de Amor - De: " Romeo y Julieta "	Henry Salomon y su Orquesta
+25525	3	Un anno d'amore	Mina
+25529	4	Un Nuevo Amor	Matisse
+25818	2	Adiós Amor Te Vas	Montez de Durango
+25831	2	Al Final De Nuestro Amor	Alex Rivera
+25872	5	Amateur Blood	Lowswimmer, Novo Amor
+25877	2	Amor Ajeno	Sam Sam
+25878	4	Amor De Unas Horas	Internacional Carro Show
+25879	7	Amorcito corazón	Luis Miguel
+25880	6	Amore senza fine	Pino Daniele
+25881	3	Amour toujours	Clara Luciani
+26021	2	Birdcage	Novo Amor
+26152	6	Chacun fait (c'qui lui plait)	Chagrin D'amour
+26239	4	Cosas Del Amor	Yerba Brava
+26258	3	Cuanto te amo	Costumbre
+26262	3	D'amour ou d'amitié	Céline Dion
+26298	2	Desde Que Te Amo	Los Tucanes De Tijuana
+26321	2	Ding Dong, Ding Dong, Estas Cosas del Amor	Leonardo Favio
+26356	2	Dos Enamorados	Industria del Amor
+26391	2	El Amor Estuvo Aquí	Leo Dan
+26423	2	Es Tuyo Mi Amor	Banda MS de Sergio Lizárraga
+26425	5	Esclavo Y Amo	Pepe Aguilar
+26436	3	Eu amo mais você	Catedral
+26609	3	Gracias por tu amor	Pesado
+26686	5	Historia de Amor	Los Gatos Negros De Tiberio
+26687	4	Historia de un Amor	Guadalupe Pineda
+26950	5	Keep It Loose, Keep It Tight	Amos Lee
+27032	2	Las Razones Del Amor	Los Diablitos
+27360	2	No Fun	Gia Margaret, Novo Amor
+27397	2	O Nosso Amor	Calema, Soraia Ramos
+27466	3	Para Ti Mi Amor	Los Invasores De Nuevo León
+27489	7	Per amore	Andrea Bocelli
+27527	3	Por Un Poco De Tu Amor	Julio Iglesias
+27565	3	Qué Fue Del Amor	Alfonso Herrera, Anahí, Christian Chávez
+27717	3	Se Fue Mi Amor	Los Tucanes De Tijuana
+27799	2	Sin Tu Amor	Camila
+27817	3	Sleepless	Novo Amor
+27985	5	Terraform	Lowswimmer, Novo Amor
+28573	4	Amo Soltanto Te	Andrea Bocelli, Ed Sheeran
+28574	4	Amor Eterno	Juan Gabriel
+28575	4	Amor sin Rodeo	Gustavo Cerati
+28576	3	Amor sin Rodeos	Gustavo Cerati
+28577	1	Amours	Louise Attaque
+28729	4	Birthplace	Novo Amor
+28840	5	Callow	Novo Amor
+28923	5	Como é Grande o Meu Amor por Você	Roberto Carlos
+28973	2	Cuando Nació Este Amor Prohibido	Los Auténticos Decadentes
+29006	4	De Que el Amor Apesta, Apesta	Vago
+29020	5	Dejando Libre el Amor	Chancho En Piedra
+29148	1	Duele El Amor	Joan Sebastian
+29171	3	El Amor	La Mafia
+29244	3	Eu Te Amo Você	Marina Lima
+29378	5	Gigi l'amoroso	Dalida
+29458	2	Hay Amores Que Matan	Jaguares
+29611	2	I Make Sparks	Novo Amor
+29697	5	Infiel Por Amor	Los Tigres Del Norte
+29838	2	L'amour à la machine	Alain Souchon
+29955	2	Locos de Amor	Yordano
+30120	2	Mon amour, mon ami	Marie Laforêt
+30210	4	No Se Llama Amor	Turf
+30424	3	Que O Amor Te Salve Nesta Noite Escura	Pedro Abrunhosa, Sara Correia
+30529	3	Sauver l'amour	Daniel Balavoine
+30671	2	Son Amores	Los Auténticos Decadentes
+30794	3	Te Amo	Cuisillos De Arturo Macias
+30901	3	The Way of Vikings	Amon Amarth
+30968	2	Toi mon amour	Marc Lavoine
+31004	4	Tu Amor Fue una Mentira	Agua Marina
+31036	4	Un Amor Verdadero	Rolando Ochoa, Silvestre Dangond
+31043	2	Un Juego De Amor	Grupo Bryndis
+31094	2	Viva El Amor	Los Bukis
+31423	2	Amo la Vida	El Vega Life
+31424	3	Amor	Ana Gabriel
+31425	2	Amor De Amores	Los Ángeles Azules
+31426	3	Amor Eterno	Vicente Fernández
+31427	2	Amor Papaya	Caloncho, Carlos Sadness
+31428	3	Amor Perfeito	Roberto Carlos
+31429	8	Amore bello	Claudio Baglioni
+31430	5	Amoureuse	Clio
+31776	1	Chanson d'amour	Nekfeu
+31854	3	Cómo Te Va Mi Amor	Arena Hash
+32091	5	El Amor De Mi Vida	Pablo Milanés
+32104	3	El Virus Del Amor	Los Tucanes De Tijuana
+32193	2	Fe cega faca amolada	Milton Nascimento
+32360	3	Hablemos de amor	Pablo Alborán
+32452	3	¡Hola, Mi Amor!	Junco
+32797	5	L’Amour Est un Cadeau	Emmylou Homs, Guillaume Beaujolais
+32973	5	Mágico Amor	Timbiriche
+32998	8	Mar Do Nosso Amor	Milton Nascimento
+33087	5	Mon amour	Camila Cabello, Stromae
+33191	2	No Me Dejes Sin Tu Amor	Grupo Red
+33216	2	Non Esiste Amore A Napoli	Calcutta , TROPICO
+33361	6	Pelo Amor de Deus	Milton Nascimento
+33369	10	Perdido de Amor [Lost in Love]	Luiz Bonfá
+33454	8	Quem Sabe Isso Quer Dizer Amor	Milton Nascimento
+33461	6	Quiero decirte que te amo	Laura Pausini
+33554	2	Sabor de amor	Danza Invisible
+33602	3	Se Nos Muere el Amor	Ricardo Arjona
+33706	3	Smells Like Teen Spirit	Tori Amos
+33883	3	Tant qu'on aura de l'amour	Les Cowboys Fringants
+33893	1	Te amo	Sergio Dalma
+34165	3	Una Canzone D'Amore Buttata Via	Vasco Rossi
+34220	9	Viver de Amor	Milton Nascimento
+34614	3	Amor... Amar	Camilo Sesto
+34615	3	Amor de Hombre (De "La Leyenda del Beso")	Mocedades
+34616	4	Amor de Mis Amores	La Sonora Dinamita, Margarita
+34617	5	Amor Y Roma	Chano
+34618	3	AMOUR	The Warning
+34688	2	Ay Amor	José Luis Perales, Mocedades
+34913	4	Chaparra De Mi Amor	Ramon Ayala Y Sus Bravos Del Norte
+35021	2	Cuando Yo Amo	Rudy La Scala
+35035	6	Dame Tu Amor	Luis Miguel
+35202	4	Eclipse Total Del Amor	Lissette
+35208	2	El Amor De Nosotros	Los Invasores De Nuevo León
+35231	4	Emborrachame De Amor	Héctor Lavoe
+35256	3	Esclavo y Amo	Los Pasteles Verdes
+35536	3	He Perdido Un Amor	Grupo Mojado
+35589	1	Histoire d'amour	Gaël Faye
+35666	3	I Feel Better	Novo Amor
+35933	2	L'amore esiste	Francesca Michielin
+35946	3	La Familia, la Propiedad Privada y el Amor	Silvio Rodríguez
+36006	4	Les mots d'amour	Mayra Andrade
+36192	2	Me amo	El Cuarteto De Nos
+36273	3	Monster Among Men	5 Seconds of Summer
+36498	3	Para Qué	Industria del Amor
+36596	5	Primeiro Amor	Aline Barros
+36603	4	Promesa de Amor	Antologia
+36625	5	Quand on n'a que l'amour - Arrangements différents	Jacques Brel
+36626	7	Quando finisce un amore	Riccardo Cocciante
+36630	3	Qué Me Van A Hablar De Amor	Cristian Castro
+36633	9	Que reste-t-il de nos amours ?	John Parricelli, Stacey Kent
+36640	5	Questo nostro grande amore	I Cani
+36886	3	Simplemente Amor	Amanda Miguel, Diego Verdaguer
+37087	1	Te Amo y Odio	Marama
+37235	3	Ti Amo	Laura Branigan
+37364	2	Vai Amor	Gilli
+37397	2	Wait Up For Me	Amos Lee
+37634	4	24 Horas de Amor	Agnaldo Timóteo, Matogrosso & Mathias
+37694	6	Adiós Amor	Caramelos De Cianuro
+37777	5	Amok amok	Indio Solari
+37778	3	Amor Amar	Orquesta Kaliente de Iquitos
+37779	4	Amor de Cabaret	La Sonora Santanera, Río Roma
+37780	1	Amor Fati	Washed Out
+37781	4	Amor Infiel	La Barra
+37782	4	Amore Che Torni	Negramaro
+38065	2	Canción De Amor	Don Omar
+38428	3	El amor es un arte	Melendi
+38450	2	El ruisenor el Amor y la Muerte	Indio Solari
+38741	5	Gotitas	Garras de Amor
+38879	3	Historia de un amor	Pedro Infante y la Rondalla del Amor de Saltillo
+39072	5	Imaginer l’Amour	Juliette Armanet
+39103	2	Ingrato Amor	Pesado
+39251	3	La Canzone Dell'Amore Perduto	Fabrizio De André
+39257	4	La Escuela Del Amor	Junior Klan
+39302	3	Le grand amour	Albin de la Simone
+39523	2	Me Llenaste De Amor	El Poder Del Norte
+39562	5	Mi Amor	Vanessa Paradis
+39563	2	Mi Amor Sin Ella	Pancho Barraza
+39567	5	Mi Tonto Amor	Los Hermanos Rosario
+39622	3	Morir De Amor	Grupo 5
+39715	2	No me Arrepiento de été Amor	Gilda
+39777	2	Obligado Por Amor	Los Yonic's
+39980	1	Por un Amor	Vicente Fernández
+40213	2	Sembrador De Amor	Joan Sebastian
+40268	2	Si Te Quedaras	Industria del Amor
+40277	2	Siempre En Mi Mente	Industria del Amor
+40286	5	Silvery	Lowswimmer, Novo Amor
+40771	2	Tudo por Amor	Calema, Kataleya
+40788	5	Un Amor Eterno	Marc Anthony
+40789	3	Un Amor Verdadero	Gilda
+41068	2	Yo Te Amo	Abbie Gamboa, Lucas Conslie, Toma Tu Lugar
+41276	2	Among the Leaves	Sun Kil Moon
+41277	2	Amongst The Waves	Pearl Jam
+41278	2	Amor de Alquiler	Rodrigo
+41279	3	Amor De Mis Amores	Pedro Infante
+41280	2	Amor de Tu Vida	Dani Ribba, Luck Ra
+41281	6	Amor Enfermo	Banda MS de Sergio Lizárraga
+41282	4	Amor Imposible	Rigo Tovar
+41283	2	Amor No Me Ignores	Camilo Sesto
+41284	3	Amor para un Rato	Olvidate!
+41285	3	Amor se Llama el Juego	Joaquín Sabina
+41286	4	Amor se Llama Juego	Joaquín Sabina
+41287	4	Amore Mio	Thalia
+41288	2	Amores Eternos	Joaquín Sabina
+41669	2	Claro Que Te Amo	Grupo Kvrass
+42009	4	El Amor	Ketekalles
+42010	4	El Amor se Llama Juego	Joaquín Sabina
+42050	5	Emigrate	Novo Amor
+42074	2	Es Amor	La Otra Fe
+42147	5	Faux	Lowswimmer, Novo Amor
+42344	4	Grão de Amor	Arnaldo Antunes
+42897	4	La Cumbia del Amor	Mauricio Mesones
+43040	4	Loco de Amor	Amaru
+43131	3	Madali	Al James, Lola Amour
+43397	6	No Me Hables De Amor	Daniela Spalla
+43679	2	Primer Amor	Los Temerarios
+43907	2	Seen It All Before	Amos Lee
+43954	1	She Doesn't Sleep	Anthony Amorim
+44156	10	Strani amori	Laura Pausini
+44164	2	Stupendo fino a qui	Alessandra Amoroso
+44252	3	Temporal de amor	Continental, Leandro & Leonardo
+44459	4	Todavía una canción de amor	Joaquín Sabina, Los Rodríguez
+44802	2	Y me llega el amor	Darwin Grajales
+44816	3	Yo Sin Tu Amor	Mazizo Musical
+44938	5	A Medio Paso de tu Amor	Fito Paez
+44945	5	À nos amours	Saez
+45076	10	Amor Ate o Fim	Gilberto Gil
+45077	3	Amor De Adolescentes	Walter Olmos
+45078	3	Amor De Estudiante	Super Lamas
+45079	2	Amor de Lejos Remix	Baby Rasta y Gringo, Jowell & Randy, Yomo
+45080	1	Amor Salvaje	Chaqueño Palavecino
+45081	2	Amor Sin Cuenta	Vicente Fernández
+45082	4	Amour de jeunesse	313, Naïla
+45104	4	Angels Among Us	Alabama
+45149	9	As pegadas Do Amor	Gilberto Gil
+45481	3	Canción de Amor Mientras Tanto	Fito Paez
+45619	2	Como Duele (Barrera de Amor)	Noelia
+45624	3	Como Yo Te Amo	Yuridia
+45625	2	Con Amor	Los Bukis
+45684	2	Cry Of The Black Birds	Amon Amarth
+45696	4	Cuatro Veces Amor	Lucero, Mijares
+45775	3	Demasiado Amor	Noelia
+45918	4	Dos Amores	Manuel Ascanio
+45947	1	Dulce Amor	Gondwana
+45969	1	El Amor Después del Amor	Fito Paez
+46026	2	Enciende el Amor	Fito Paez
+46059	4	Es Tu Amor	Lilly Goodman
+46060	5	Es Tu Amor	Hany Kauam
+46075	3	EU TE AMO	Lagum
+46485	4	Historias de Amor	Banda Pelillos
+46683	2	If We're Being Honest	Novo Amor
+46895	7	L'amore si muove	Il Volo
+47000	9	Lente Do Amor	Gilberto Gil
+47100	2	Los Restos de Nuestro Amor	Fito Paez
+47249	2	Me Muero de Amor	Natalia Oreiro
+47265	4	Mejor No Hablemos De Amor	Los Enanitos Verdes
+47293	5	Meu Primeiro Amor	DUDA BEAT, Lucas Santtana
+47317	3	Milagro de Amor	Jaire SJM
+47357	3	Morir de Amor	La Rondalla De Saltillo
+47416	6	Nadie detiene al Amor en un Lugar	Fito Paez
+47567	3	Nunca Podras sacarme mi Amor	Fito Paez
+47570	5	O Amor Daqui de Casa	Gilberto Gil
+47578	3	O ritmo do amor (kuduro)	Emanuel
+47580	4	O Seu Amor	Gilberto Gil
+47703	2	Par Amour	Diam's
+47772	3	Pezzo Di Cuore	Alessandra Amoroso, Emma
+47815	2	Por Amor	Thalia
+47876	4	Quanto amore sei	Eros Ramazzotti
+47882	3	Qué Bonito Amor	Vicente Fernández
+47991	9	Rio Eu te Amo	Gilberto Gil
+48294	7	So chamei Porque te Amo	Gilberto Gil
+48348	5	Sons de Amor	Mariana Nolasco, Rael
+48543	4	Tattered Banners And Bloody Flags	Amon Amarth
+48866	2	Un Amor Como El Nuestro	Salserin
+48867	2	Un Amor Tan Grande	El Arrebato, India Martinez
+48880	4	Una Herida De Amor	Los Tigres Del Norte
+48881	3	Una lunga storia d'amore	Gino Paoli
+48958	2	Violin	Amos Lee
+49194	1	Yo Te Amo	Cuisillos De Arturo Macias
+49195	3	Yo te Amo	Fito Paez
+49298	5	24 Horas de Amor	Bruno & Marrone
+49323	2	À la vie à l'amour	Soprano
+49369	2	Agua del Amor	Ayla Schafer
+49474	3	Amor	Eydie Gormé, Los Panchos
+49475	4	Amor Carnal	Chon Arauza Y Su Furia Colombiana
+49476	7	Amor Em Vão	Os Paralamas Do Sucesso
+49477	4	Amor en el Aire	Jorge Blanco
+49478	3	Amor Ferrari	Luca Bocci
+49479	5	Amor Sobre 4 Ruedas	La Noche
+49480	3	Amor Traicionero	Los Baby's, Los Yonic's
+49481	6	Amoreena	Elton John
+49527	4	Apostar al Amor	Ale Sergi, Los Tipitos
+49998	3	Como Deseo Ser Tu Amor	Los Galos
+50008	3	Como Yo Te Amo	Rocío Jurado
+50052	6	Creo en el Amor	Rey Ruiz
+50163	2	Derroche de Amor	Rodrigo
+50399	1	Eso Es Amor	Hazel
+50403	1	Esqueca o que te disseram sobre o Amor	Os Paralamas Do Sucesso
+50448	2	Falta Tanto Amor	Enrique Iglesias
+50822	4	Histoire d'un amour	Dalida
+51251	2	La boxeuse amoureuse	Arthur H
+51427	3	Lo Siento Mi Amor	Yuridia
+51661	3	Mi Amor Imposible	Los Pasteles Verdes
+51758	5	Muero De Amor	Jesse & Joy
+51812	7	Nebulosa Do Amor	Os Paralamas Do Sucesso
+51815	2	Necesito Un Amor	Los Profetas
+51878	2	No Plans	Novo Amor
+51930	6	O Amor dorme	Os Paralamas Do Sucesso
+51931	5	O Amor Não Sabe Esperar	Os Paralamas Do Sucesso
+51963	5	Oh l'amour	Erasure
+52044	4	Overdose (D'Amore)	Zucchero
+52168	4	Por Tu Amor	Isis
+52194	2	Primer Amor	Junco
+52251	3	Race Among the Ruins	Gordon Lightfoot
+52674	4	Southern Girl	Amos Lee
+52815	2	Tal Vez Es Amor (Talvez Seja Amor)	Chayanne
+52825	4	Te Juro Que Te Amo	Alacranes Musical
+52853	2	Temporal de Amor	BXS
+53052	1	Ti Amo	Howard Carpendale, Stereoact
+53164	4	Tutto L'Amore Che Ho	Jovanotti
+53183	5	Um Amor um Lugar	Os Paralamas Do Sucesso
+53201	3	Una noche de amor desesperada	Triana
+53276	2	Vivere a colori	Alessandra Amoroso
+53292	3	Vuelvo A Creer En El Amor	Intocable
+53515	4	Yo Tengo un Nuevo Amor	Coros Parroquia San Miguel
+53625	6	¿A dónde vas amor?	Dyango
+53674	3	Adiós Amor	Vilma Palma e Vampiros
+53687	2	Aimer d'amour	Boule Noire
+53711	3	Alice (Não me escreva aquela carta de amor)	Kid Abelha
+53766	2	Amor del Alma	José Alfredo Jimenez
+53767	2	Amor Imposible	Los Acosta
+53768	6	Amore Di Plastica	Carmen Consoli
+54150	6	Canzone inutile	Alessandra Amoroso
+54165	4	Casi Amor (Quasi amore)	Eros Ramazzotti
+54310	5	Cosas del Amor	Karina, Oscar Belondi
+54381	1	Dame un Beso y Dime Adiós	Guardianes Del Amor
+54385	7	Dance D'Amour	The 69 Eyes
+54590	6	È l'amore che conta	Giorgia
+54618	2	El Amor Que Me Das	Annette Moreno
+54621	1	El Camino Del Amor	Joan Sebastian
+54644	5	Ele Me Amou Primeiro	MORADA
+54653	5	Ella se Fue por un Amor	Vilma Palma e Vampiros
+54655	5	Elle préfère l'amour en mer	Philippe Lavil
+54782	4	Fatti avanti amore	Nek
+55145	2	Historia de Amor	La Rondalla De Saltillo
+55619	6	L'amore sublime	Renato Zero
+55659	5	Laberinto de Amor	Kinder Malo, Pimp Flaco, WBMS
+55986	5	Mi Historia De Amor	Daniel Calveti
+56193	3	No Se Te Hizo	Guardianes Del Amor
+56238	1	Nunca Tuve Suerte en el Amor	Tupay
+56335	4	Otra Canción de Amor	Vilma Palma e Vampiros
+56339	4	Out Among the Stars	Johnny Cash
+56486	2	Por El Amor A Mi Madre	Antonio Aguilar
+56503	6	Precious Things	Tori Amos
+56558	2	Que no me Deje sin su Amor	Vilma Palma e Vampiros
+56717	4	Sale, amore e vento	Tiromancino
+56816	2	Será porque te amo	Los Tigrillos
+56878	3	Siervo por Amor	Ministerio Verbum Dei
+56891	3	Sindrome de Amor	Vilma Palma e Vampiros
+57182	6	Tanto amor	Massacre
+57191	5	Te Amo	Banda MS de Sergio Lizárraga
+57199	2	Te Sigo Esperando	Industria del Amor
+57583	4	Un Gran Amor Y Nada Mas	Nicola Di Bari
+57641	3	Utican	Novo Amor
+57658	5	Vencer al Amor	India Martinez
+57664	3	Verranno a chiederti del nostro amore	Fabrizio De André
+57703	3	Vuelve Mi Amor	Los Leales
+57768	3	Welcome to the Jungle	Novo Amor
+57903	3	Y Si Es Por Amor	Régulo Caro
+58238	5	Amor, Amor	Wanessa Camargo
+58239	2	Amor, Amor, Amor	Annette Moreno
+58240	4	Amor de Colegio	Roman El Original
+58241	2	Amor De Hecho	Luis Miguel
+58242	5	Amor Infinitus	Imperio
+58243	5	Amor Querido	Los Silver
+58249	5	Ando Buscando un Amor	La Barra
+58340	4	Ay Amor	El Tambor De La Tribu
+58655	3	Camera 209	Alessandra Amoroso, DB Boulevard
+58674	2	Canción de Amor para Francisca	Bersuit Vergarabat
+58710	3	Cautivo de Este Amor	Marc Anthony
+58780	3	Clávame Tu Amor	Noelia
+59024	3	Dile Que la Amo	Kairo
+59175	6	El Amor	Julio Iglesias
+59176	4	El Amor De Mi Vida	Grupo Romance
+59177	2	El Amor En Carro	Julio Chaidez
+59201	1	El Reggae de Paz y Amor	Sumo
+59230	2	Empate de Amor	Los Muecas
+59261	4	Era amor	Mariana Nolasco
+59276	3	Esclavo y amo	Banda Machos
+59343	4	Falso amor	Ferrugem, Luan Otten, UM44K
+59630	4	Haciendo el Amor	Amerika'n Sound
+59731	3	Heridas de Amor	Son del Cusco
+60239	2	L'amour avec toi	Michel Polnareff
+60655	2	Me cago en el amor	Tonino Carotone
+60702	5	Mi Primer Amor	Marcos Witt
+60743	4	Misplaced Among The Angels	Avantasia, Floor Jansen
+60759	2	Momentos de Amor	Binomio de Oro, Rafael Orozco
+60877	3	Necesito droga y amor	Extremoduro
+61049	3	Nunca Fue Amor	Gabriel "Chiche" Maestre, Miguel Morales
+61259	2	Peligro De Amor	Chayanne
+61284	2	Perro Amor explota	Bersuit Vergarabat
+61318	9	Please Don’t Leave	Lola Amour
+61345	3	Por Un Amor (For a Love)	Linda Ronstadt
+61396	3	Pteryla	Lowswimmer, Novo Amor
+61417	2	Que Paso Con Nuestro Amor	La Tropa Chicana
+61419	5	Que Se Sepa Nuestro Amor	Alejandro Fernández, Mon Laferte
+61665	2	Secreto De Amor	Viento Y Sol
+61692	1	Sentimiento de Amor	Zacarias Ferreira
+61743	4	Si al Amor apostaste	Bersuit Vergarabat
+61754	1	Si Yo Fuera Tu Amor	Alacranes Musical
+61823	2	Soldado Del Amor	Mijares
+62070	7	Te Amo Jesus	Davi Sacer
+62359	3	To Die Among Strangers	ROME
+62367	6	Todo Mi Amor Eres Tu (I Just Can't Stop Loving You)	Michael Jackson
+62446	2	Tú y Yo Volvemos al Amor	Ha*Ash
+62484	3	Una Noche de Amor	José José
+62588	5	Vuoi Vedere Che Ti Amo	Gianluca Grignani, L'Aura
+63137	5	Amo Tanto La Vida	Ismael Serrano
+63138	2	Amor temporero	Marea
+63220	4	Así es Tu Amor Bonus Track	David Scarpeta
+63327	3	Batida do Amor	BRAZA, Francisca La Braza, Francisco, el Hombre
+63490	5	Boca yo te amo	Mc Caco
+63550	5	Buongiorno	Alessandra Amoroso
+63629	6	Caught a Lite Sneeze	Tori Amos
+63777	3	Con Todo Su Amor	Iglesia de Cristo Ebenezer Honduras
+63861	4	Dalla tua parte	Alessandra Amoroso
+63900	2	De Donde Amor	Jean Carlos Centeno
+63985	2	Dio, Come Ti Amo	Gigliola Cinquetti
+64068	5	Dos Amores	Jhonny Rivera
+64152	4	El Amor Más Grande del Planeta	La Repandilla
+64193	3	Ella Se Marcho	Industria del Amor
+64235	4	Es Por Amor	Alexandre Pires
+64236	2	Es Que Te Amo	Los Leales
+64238	4	Esclavo y Amo	Leo Dan
+64244	7	Estranei a partire da ieri	Alessandra Amoroso
+65314	3	La Amo	Sabroso
+65315	2	La Barca del Amor	Nativo Show
+65759	5	Meu Amor	O Grilo
+65761	3	Mi Amor Divino	Rudy La Scala
+65762	3	Mi Amor por Ella	Juancho De La Espriella, Silvestre Dangond
+65770	8	Mi Verdadero Amor	Alvaro Torres
+65785	2	Milagro de Amor / Una Sola Voz	Jorge Rojas
+65846	1	Morenada del Amor	Jach'a Mallku
+65976	5	No Existe Amor Igual	Ulises Quintero
+66064	5	Nunca Nos Preparamos Para Tanto Amor	Sebastian Yatra
+66360	5	Preciso dizer que te amo	Leo Jaime
+66396	3	Puerta De Amor	Nino Bravo
+66422	5	Que l'amour est violent	Garou
+66424	3	Qué Me Van a Hablar de Amor	Dalila
+66580	2	Runes To My Memory	Amon Amarth
+66842	1	Sólo Y Sin Su Amor	Los Temerarios
+67080	4	Te Amo Jesús	Daniel Calveti
+67106	3	Terapia De Amor Intensiva	Soda Stereo
+67525	4	Ven a hacer el amor conmigo	Continental, Leandro & Leonardo
+67951	3	A Cor Do Amor	Roberto Carlos
+67974	4	A máquina (acordou)	Amor Electro
+67988	10	A quoi ça sert l'amour ? (avec Théo Sarapo)	Theo Sarapo, Édith Piaf
+67993	2	A tre passi da te	Alessandra Amoroso, Boomdabash
+68009	8	Abre las Ventanas al Amor	Roberto Carlos
+68173	2	Among the Wildflowers	The Hotelier
+68174	2	Amor Clandestino	Grupo Laberinto
+68175	4	Amor de Estudiante	Roberto Carlos
+68176	4	Amor De Un Día	Gipsy Kings
+68177	3	Amor de Verano	Airbag
+68178	2	Amor del Bueno	Conjunto Agua Azul
+68179	5	Amor Libre	Esteman
+68180	3	Amor Libre	Camilo Sesto
+68181	1	Amor Sem límites	Roberto Carlos
+68182	2	Amor Sensible	Carlos Vives
+68183	3	Amor sin limite	Roberto Carlos
+68184	2	Amor Sin Maquillaje	Joan Sebastian
+68246	8	Aranjuez mon amour	Richard Anthony
+68278	3	Así el Amor Se Muere	Matisse
+68279	5	Asi Fue Nuestro Amor "Annie's Song"	Mocedades
+68696	2	Canción Para Una Decepción De Amor	Rigo Tovar
+68738	8	Cartas de Amor	Roberto Carlos
+68749	3	Cavalry	Lowswimmer, Novo Amor
+68840	4	Closer to You	Amo Amo
+68864	3	Com Muito Amor E carinho	Roberto Carlos
+68888	3	Como es Grande mi Amor por Ti	Roberto Carlos
+68940	2	Corsario del Amor	Voltaje
+69072	7	De Mañana mi Amor	Roberto Carlos
+69077	3	De repente el Amor	Roberto Carlos
+69078	4	De Tanto Amor	Roberto Carlos
+69141	5	Despierta	Pedro Infante y la Rondalla del Amor de Saltillo
+69351	6	El Amor	Ricardo Arjona
+69352	3	El Amor es Más Fuerte	Airbag
+69353	5	El Amor No Se Vende	El Tigrillo Palma
+69354	6	El Amor y la Moda	Roberto Carlos
+69483	3	Entre El Amor Y Yo	Los Tigres Del Norte
+69501	3	Escreva Uma Carta Meu Amor	Roberto Carlos
+69507	3	Espera de Amor	Mac Salvador
+69534	5	Eu Amo Demais	Roberto Carlos
+69542	8	Eu Preciso Desse Amor	Roberto Carlos
+69548	3	Eu te Adoro Meu Amor	Roberto Carlos
+69549	6	Eu te Amo	Roberto Carlos
+69550	5	Eu te Amo te Amo te Amo	Roberto Carlos
+69932	2	Gotitas De Amor	Jesse & Joy
+70177	4	Ho Capito Che Ti Amo	Luigi Tenco
+70767	4	La Familia la Propiedad y el Amor	Silvio Rodríguez
+70775	5	La Historia de mi Amor	Silvio Rodríguez
+70797	7	La Mujer que Amo	Roberto Carlos
+71170	5	Maior que o Meu Amor	Roberto Carlos
+71263	2	Me Persigue Tu Amor	Vástago Epicentro
+71353	2	Minha Historia de Amor	Roberto Carlos
+71440	4	Muriendo de Amor	Juan Gabriel
+71522	5	Necesito de tu Amor	Roberto Carlos
+71586	2	Niente Canzoni D'Amore - Inedito	Federica Abbate, Marracash
+71675	6	Nosso Amor	Roberto Carlos
+71708	2	Nuestro Amor	Los Acosta
+71724	6	O Amor E Mais	Roberto Carlos
+71725	3	O Amor E Moda	Roberto Carlos
+71758	3	Oh Meu imenso Amor	Roberto Carlos
+71793	5	Onde Anda o Meu Grande Amor	Roberto Carlos
+71842	3	Otra Noche de Amor	Grupo Sombras
+72061	3	Por Amor	Roberto Carlos
+72072	5	Por Quien merece Amor	Silvio Rodríguez
+72118	3	Professor de Amor	Roberto Carlos
+72178	4	Que se Puede Hacer con el Amor	Silvio Rodríguez
+72189	5	Quelques mots d'amour	Véronique Sanson
+72202	8	Quiero Que Me Hagas El Amor	Ednita Nazario
+72401	2	Sabes Amor	Los Garcia Bros.
+72601	2	Si el Amor se Va	Roberto Carlos
+72638	6	Silent All These Years	Tori Amos
+72740	4	So por Amor	Roberto Carlos
+72754	5	Solamente un Amor	Marisol y La Magia Del Norte
+72760	2	Solo el Amor	Silvio Rodríguez
+73048	5	Te Amo	Noelia
+73049	5	Te Amo Necesariamente	Yndio
+73050	4	Te Amo, Te Amo	Los Diablitos
+73056	3	Te molesta mi Amor	Silvio Rodríguez
+73424	2	Toma Mi Amor	La Tropa F
+73488	5	Tu Amor No Vale Nada	Max Castro
+73547	5	Un amour au super u	Lewis OfMan
+73566	4	Un Poquito de Amor	Simplemente Naguel
+73569	7	Una Canción de Amor	Silvio Rodríguez
+73570	1	Una Canción de Amor Esta Noche	Silvio Rodríguez
+73635	3	Ven Mi Amor	Los Buitres De Culiacan Sinaloa
+73696	2	Voy A Tirarme A Los Vicios	Industria del Amor
+73971	2	Ya no Recuerdo lo que es el Amor	Airbag
+73991	5	Yo te Amo	Roberto Carlos
+73992	2	Yo te Amo Yo te Amo Yo te Amo	Roberto Carlos
+74197	2	A Sorta Fairytale	Tori Amos
+74228	9	Acorda Amor	Chico Buarque
+74371	2	Amor	Los Palmeras
+74372	5	Amor A La Ligera	Los Invasores De Nuevo León
+74373	8	Amor, a Nossa Vida	Capitão Fausto
+74374	3	Amor al Arte	Leo García
+74375	5	Amor Amor Amor	Camilo Sesto
+74376	10	Amor Barato	Chico Buarque
+74377	2	Amor de los Dos	Banda El Recodo
+74378	2	Amor de Tele	Ricardo Arjona
+74379	3	Amor de Tres	Malacates Trebol Shop
+74380	4	Amor Fresa	Banda MS de Sergio Lizárraga
+74381	5	Amor Imposible	Camela
+74382	4	Amor Indio	El Caballero Gaucho
+74383	4	Amor marinero	Pablo Abraira
+74384	6	Amor mio	Camilo Sesto
+74385	3	Amor-Perfeito	Terno Rei
+74386	3	Amor Que Malo Eres	Los Tres Diamantes
+74387	2	Amor que me Has Hecho	Camilo Sesto
+74388	5	Amor Sin Final	Emmanuel
+74389	2	Amor Vagabundo	Leo García
+74390	4	Amor y Deudas	Catalina García, Puerto Candelaria
+74391	4	Amoureuse	Kiki Dee
+74519	3	ay, amor	Valeria Castro
+75334	2	Despacito	Pedro Infante y la Rondalla del Amor de Saltillo
+75512	5	Duda de Amor	Camilo Sesto
+75543	3	El Amor es Ciego	Leo García
+75544	1	El Amor Espera	Charly García
+75556	2	El Final Del Amor Eterno	La Casa Azul
+75637	3	Este Amor (Is This Love)	Gerardo Ortiz
+75781	2	Fidati ancora di me	Alessandra Amoroso
+76608	4	Il nostro tempo	Alessandra Amoroso
+76649	3	Ingrato Amor	Los Alegres De Teran
+76897	4	L'amore è un'altra cosa	Arisa
+76898	4	L'amour est dans tes yeux	Martine St Clair
+77040	3	Les amoureux qui s'aiment	Les Trois Accords
+77162	4	Llena De Amor	Luis Fonsi
+77173	3	Loco por vos	Garras de Amor
+77367	3	Man Walks Among Us	Marty Robbins
+77433	2	Medicina del Amor	Charly García
+77482	4	Mi Buen Amor	Camilo Sesto
+77486	6	Mi Eterno Amor Secreto	Luis Fonsi
+77493	2	Mi Último Amor	Joan Sebastian
+77630	10	Mulher Vou Dizer Quanto Eu te Amo	Chico Buarque
+77706	5	Neanche un minuto di "non amore"	Lucio Battisti
+77707	3	Necesito tu Amor	Charly García
+77870	10	Novo Amor	Chico Buarque
+77902	3	O Nosso Amor	Catedral
+77973	3	One Scotch, One Bourbon, One Beer	Amos Milburn
+78206	3	Poeta Del Amor	Pancho Barraza
+78217	3	Por El Amor De Una Mujer	Los Tigres Del Norte
+78226	4	Porque Te Quiero Amor	Grupo Alfa 7
+78247	3	Pra Você Guardei O Amor	Ana Cañas, Nando Reis
+78316	3	Quand on est en amour	Patrick Norman
+78318	5	Quando l'amore diventa poesia	Il Volo
+78412	7	Resplandor de Amor	Camilo Sesto
+78554	10	Samba Do Grande Amor	Chico Buarque
+78555	10	Samba E amore	Chico Buarque
+78617	3	Se Nos Fue El Amor	La Barra
+78666	4	Serenata de Amor	Jaime R. Echavarría
+79164	3	Tanto Tanto Amor	Basilio
+79470	3	Ti Amo	Umberto Tozzi
+79519	3	Todo Es en Vano, Si No Hay Amor	Almafuerte
+79520	6	Todo Mi Amor	JAF
+79602	6	Tu Amor	Charly García
+79636	6	Tuve tu Amor	Charly García
+79659	4	Un Amor no Muere Así como Así	Camilo Sesto
+79742	3	Vantablack	Lowswimmer, Novo Amor
+79750	2	Verdadero Amor	Miguel Balboa
+79786	10	Viver Do Amor	Chico Buarque
+79788	3	Vivir Así es Morir de Amor	Camilo Sesto
+80093	2	Y Te Amo Solo	Banda XXI
+80400	4	Agua Con Amor	Los Iracundos
+80527	2	Amor a Tercera Vista	Ivan Noble
+80528	2	Amor de anticuario	Sofía Ellar
+80529	2	Amor de Papel / Enamorado de Ti / En Libertad	Cachumba
+80530	4	Amor De Primavera	Moises Angulo
+80531	2	Amor Del Bueno	Eddy Lover, Joey Montana
+80532	2	Amor Difícil	Daniela Spalla
+80533	6	Amor Eterno	Silvana Estrada
+80534	2	Amor Finito	Kevin Johansen
+80535	3	Amor Primero	Reik
+80536	4	Amor Profundo	Jaime Roos
+80537	4	Amor Prohibido	Moderatto
+80538	3	Amor Prohibido II	Los Blenders
+80539	4	Amor Que Mata	Pancho Barraza
+80540	2	Amor Traicionero	Guayacán Orquesta
+80541	5	Amorcito Corazón	Popular
+80542	2	Amour Impur	Eva
+80543	2	Amoureux solitaires	Lio
+80821	2	Besoin d'amour	France Gall
+81004	2	Brun - La couleur de l'amour	Bernard Adamus
+81019	2	Burlaste Mi Amor	Mandingo
+81086	3	Canción de Amor	Simon Grossmann, Viniloversus
+81151	4	Celebración De Amor	Alejandro Fernández
+81340	5	Con tanto amor	Zona Ganjah
+81341	3	Con Tu Amor Es Suficiente	Melendi
+81342	5	Con tutto l'amore che posso	Claudio Baglioni
+81375	2	Cosas del Amor	Sergio Vega "El Shaka"
+81425	2	Crónica de un Viejo Amor	Braulio
+81427	5	Cruel	Tori Amos
+81531	4	De Amor y Casualidad	Jorge Drexler
+81890	2	El Aire De Mi Amor	Diego Verdaguer
+81895	3	El Amor de Mi Vida	La Nueva Luna
+81896	5	El Amor de Mi Vida	Eddie Sierra
+81897	5	El Amor es un Camino que de repente aparece	Victor Jara
+81907	2	El Camino	Amos Lee
+82056	2	Entrega de Amor	Sam Sam
+82494	2	Golondrina de Amor	Popular
+82568	3	Guestbook	Novo Amor
+82851	2	Huaral de Mis Amores	Popular
+82925	4	I Dubbi Dell'Amore	Fiorella Mannoia
+83406	4	L'Amore Non Mi Basta	Emma
+83472	3	La Magia De Tu Amor	Duelo
+83480	3	La Mitad del Amor	Andrés Calamaro
+83590	7	Le mendiant de l'amour	Enrico Macias
+83770	4	Los Amores se Van	La Mosca
+83771	3	Los burocratas del Amor	Babasonicos
+83971	4	Manque d'Amour	Juliette Armanet
+84072	5	Mensagem de Amor	Leo Jaime
+84073	6	Mensagem de Amor - 20° Aniversário	Lucas Santtana
+84096	2	MI Amiga,MI Amor	Los Tiranos Del Norte
+84097	2	Mi Amor	Los Aptos
+84102	3	Mi Genio Amor	Los Redonditos De Ricota
+84163	4	Mis Amores	Roberto Carlos
+84164	3	Mis Amores	Popular
+84405	2	No mi Amor	La Mosca
+84423	3	No se Puede Vivir del Amor	Andrés Calamaro
+84433	5	No te Despiertes mi Amor	La Mosca
+84455	2	Non amo	Ultimo
+84488	2	NOTTI BLU	Alessandra Amoroso
+84662	3	Otro Amor en avellaneda	Andrés Calamaro
+84885	8	Poema de Amor	Joan Manuel Serrat
+84923	2	Por un Poco de Amor	José Larralde
+84957	5	Primer amor	Los Lamas
+85355	2	Se Escapa Tu Amor	TINI
+85837	3	Su amor siempre es su amor	Los Voceros de Cristo, Ruth E. Gomez
+85963	2	Te Amo	Chicos Aventura
+85964	5	Te Amo Mi Amor	Sarah Engels
+85965	4	Te Amo Y Te Amo - Duranguense	Paizaz De Guanacevi
+85979	6	Tear in Your Hand	Tori Amos
+85996	3	Tengo Tu Amor	Gusi & Beto
+86278	3	Todavía una Canción de Amor	Andrés Calamaro
+86292	5	Todos Tenemos un Amor	La Mosca
+86442	3	Un amore grande	Peppino Gagliardi
+86456	3	Un Nuevo Amor	Ivan Villazon, Saul Lallemand
+86559	2	Ven Mi Amor	Chacalón y la Nueva Crema
+86616	5	Voy a Perder la Cabeza por tu Amor	Andrés Calamaro
+87276	4	Amor	Cristian Castro
+87277	4	Amor a Primera Vista	Alkilados
+87278	5	Amor de Caporal	Chila Jatun
+87279	2	Amor de Colegio	Josenid
+87280	4	Amor De Juventud	Rayito Colombiano
+87281	4	Amor Eterno	Dread Mar I
+87282	4	Amor Mío	Vicente Fernández
+87283	1	Amores Fingidos (La Chaparrita)	Los Player's de Tuzantla
+87284	2	Amores Malditos	Joan Sebastian
+87389	5	Au revoir mon amour	Dominique A
+87575	3	Bienvenido Amor	Palito Ortega
+88102	2	Cuando Llega El Amor	Los Askis
+88181	4	De Amor Ya No Se Muere	Sergio Dalma
+88218	3	Demasiado Amor	La Firma
+88446	2	El Amor De Mi Vida	Grupo Bryndis
+88447	5	El amor de tu vida	Los Capi
+88490	6	Emergencia de amor	Laura Pausini
+88502	4	En Aranjuez Con Tu Amor	Il Divo
+88505	2	En el Seno del Amor	Dread Mar I
+88569	4	Eu me amo	Ultraje a Rigor
+88879	2	God	Tori Amos
+89057	6	Hay Amor... Y Amores	Sergio Fachelli
+89683	2	Johnson Blvd	Amos Lee
+89818	4	L'Amour Looks Something Like You	Kate Bush
+89963	6	LET'S GO OUT	AMOYAMO
+90051	2	Lo que necesitas es amor	Little Jesus
+90437	3	Mourir auprès de mon amour	Demis Roussos
+90457	3	Murmullo De Amor	Sonido Mazter
+90738	3	Odio Por Amor	Juanes
+90753	8	Oh Que Amor	Marcos Vidal
+90940	5	Pequeño amor	Pesado
+90944	2	Perdona Si Te Llamo Amor	Maldita Nerea
+91013	3	Por tu placer	Team Impacto, Yoan Amor
+91261	7	Rosa sangue	Amor Electro
+91496	2	Si el Amor Existe	Miguel Mateos - Zas
+91533	2	Simplemente Te Amo	Los Gigantes Del Vallenato
+91566	3	Skipping Stone	Amos Lee
+91811	2	STUPIDE CANZONI D'AMORE	Achille Lauro
+91815	4	Suficiente Amor	Emilio Navaira
+91820	2	Sumar Tiempo No Es Sumar Amor	Los Enanitos Verdes
+91938	1	Te Malpasan De Amor	Los Tigres Del Norte
+91956	3	Tema de Historia de Amor	La Rondalla De Saltillo
+92290	5	Todo Es Amor	Oscar Agudelo
+92551	2	Vuelve Mi Amor	Intocable
+92862	2	Yo Tengo un Nuevo Amor	Roberto Orellana
+93092	3	Adiós Amor	Mar de Copas
+93245	6	Amo Noite E Dia	Jorge & Mateus
+93246	3	Among His Tribe	Ween
+93247	10	Among My Souvenirs	Connie Francis
+93248	4	Amor	Mijares
+93249	3	Amor Ardiente	Maya Andina
+93250	10	Amor Em Paz (Once I Loved)	Antônio Carlos Jobim
+93251	3	Amor Es Amor	Juan Gabriel
+93252	3	Amor No Me Ignores	Grupo Pegasso
+93253	3	Amor Prohibido	Luis Fonsi
+93254	2	Amor Solo Para Mí	Grupo Sagrado
+93255	10	Amore amorissimo	Elio e le Storie Tese
+93256	1	Amores Que Van Y Vienen	Los Tigres Del Norte
+93357	5	Auf amoi	Edmund
+93383	3	Ay, amor	Revólver
+93570	2	Bienvenido Amor	Sergio Inostroza
+93958	1	Ciao amore	Kastelruther Spatzen
+94163	2	Dame Amor	Banda La Pirinola
+94533	3	El Amor	Binomio de Oro de América
+94534	3	El Amor No Tiene Fronteras	Mijares
+94535	4	El Amor que te Doy	Damas Gratis
+94616	1	Elisir D'Amor	Mannarino
+94667	2	Entre la Guerra y el Amor	Delux
+94695	3	Esclavo de tu amor	Revólver
+94801	2	Falso Amor	Los Tigres Del Norte
+95041	7	Girl	Tori Amos
+95059	2	Gli amori	Toto Cutugno
+95388	2	Historia de un Amor	Ana Gabriel
+95487	3	Huellas de Amor	Grupo Hechizo
+95824	2	Incomparable Amor	David Scarpeta
+95984	3	Juegos de Amor	Neon
+96174	3	La Resaca de tu Amor	Mala Fama
+96183	5	La stessa	Alessandra Amoroso
+96186	3	La Tonta que te Amo	Damas Gratis
+96313	4	Les mots d'amour	Debout Sur Le Zinc
+96445	3	Loco por Tu Amor	Chabelos
+96847	4	Mon Amour, Meu Bem, Ma Femme	Reginaldo Rossi
+96935	5	My Cherie Amor	Stevie Wonder
+96936	10	My Cherie amour	Stevie Wonder
+97120	3	No Sé Si Es Amor	Reik
+97132	3	No Te Vayas Entonces	Chucho Rincón, La Rondalla del Amor de Saltillo
+97196	3	Nuestro Amor Eterno	Luis Fonsi
+97393	2	Palabras Tristes	Guardianes Del Amor
+97467	2	Perdóname Mi Amor Por Ser Tan Guapo	Rigo Tovar
+97563	2	Por Amor	Aline Barros
+97571	2	Por que es tu Amor	Luis Fonsi
+97665	5	Quando L'Amore Se Ne Va	Mannarino
+97669	2	Que Bonito Amor	José Alfredo Jiménez
+97677	4	Qué Me Van a Hablar de Amor	Los Del Maranaho
+97949	3	Salut les amoureux	Miossec
+98158	5	Si es tan sólo amor	Revólver
+98185	4	Siente Mi Amor	Chingon
+98186	4	Siglos del Amor	Los Enanitos Verdes
+98209	2	Sin Amor	Rojo
+98256	5	Sleeps With Butterflies	Tori Amos
+98366	2	Son Amores	José Alfredo Jiménez
+98782	5	The Cask Of Amontillado	The Alan Parsons Project
+99162	2	Tu Amor	Job González
+99186	4	Tú Toque/ Cristo Yo Te Amo Feat. Joseph Espinoza	Gadiel Espinoza
+99215	5	Tus Ojos Lloran por Amor	Damas Gratis
+99258	2	Un Viejo Amor	Los Diablitos
+99259	3	Una Absurda Canción de Amor	Los Enanitos Verdes
+99389	3	Vivir sin tu Amor	Los Enanitos Verdes
+99724	3	Y el Amor	Joan Manuel Serrat, Luis Eduardo Aute
+99760	5	Yo te Amo/Yo te Adoro (Reprise)	Juan Carlos Alvarado
+99972	7	A Nightingale Sang In Berkeley Square	Tori Amos
+100198	2	Among The Living	The Thorns
+100199	4	Amor Argentina	Coldplay
+100200	5	Amor Ausente	Abel Pintos, Eruca Sativa
+100201	3	Amor Barato	El Tambor De La Tribu
+100202	2	Amor con Amor se Paga	Jorge Negrete, Pedro Vargas
+100203	2	Amor Eterno	Valentín Elizalde
+100204	5	Amor Perdido	Javier Solís
+100205	2	Amor Verde Menta	Humbertiko y Urbanos
+100206	4	Amoroso	BJ Putnam
+100281	2	Aquel Amor	Agustín Lara, Pedro Vargas
+101047	3	Crece Más Mi Amor Por Ti	Jesús Adrián Romero
+101278	2	Dime Mi Amor	Los Lonely Boys
+101325	2	Domingo Especialmente Triste	Biznaga, Triángulo de Amor Bizarro
+101369	4	Donde Va el Amor	Los Elegidos de Walter
+101375	4	Dos Amores	Pepe Aguilar
+101395	3	Dreamin'	Amos Lee
+101470	5	El Amor	Julissa
+101471	5	El Amor Viene De Dios	Juanpa Y Lenny
+101504	2	El Rostro Del Amor	Amanda Miguel
+101574	6	Esclavo de tu Amor	Vicentico
+101583	4	Este Amor Que Paseo Conmigo	Piero
+101638	3	Facendo L'Amore	Mario Puglia, Simon Grossmann
+101765	5	Fools	Lola Amour
+102005	1	Gracias Amor	Industria del Amor
+102240	2	Historia de un amor	Pedro Infante
+102272	3	Home	Precious Jewel Amor, kroh
+102339	2	Huella de Amor	Caneza Band
+102886	3	Killer Shangri-Lah	Pati Amor, Pshycotic Beats
+103073	3	Lenguaje de Amor	Alex Campos
+103391	9	Ma L'Amore No	Lina Termini
+103565	2	Mi Amor	Nova Miller
+103927	7	Novo amor	Maria Rita
+104301	2	Por un Amor	Jayac
+104324	4	Prenditi cura di me	Alessandra Amoroso
+104368	4	Pudo Ser Un Gran Amor	Alberto Plaza
+104478	2	Regresa Amor	Raulin Rodriguez
+104493	4	Rends l’amour !	Benjamin Biolay
+104504	3	Respiro Amor	Intocable
+104844	2	Siento que te amo	Bani Muñoz, Los Voceros de Cristo
+104864	4	Sin tu amor	Airbag
+105316	2	Te amo	tuyo
+105763	2	Ton amour a changé ma vie	Les Classels
+105860	6	Tu me Das Amor	Vicentico
+105878	3	Tutte le cose che io so	Alessandra Amoroso
+105897	4	Ultimo amore	Vinicio Capossela
+106022	2	Vivante	France D'Amour
+106188	2	What's Been Going On	Amos Lee
+106379	1	Y sigas sin saber lo que es amor	Andrés Suárez
+106601	3	A donde Va el Amor	Ricardo Arjona
+106664	3	Abarrotera de Amor	Ricardo Arjona
+106665	2	Abarroteria de Amor	Ricardo Arjona
+106886	3	Amo lo Extraño	Sui Generis
+106887	3	Among Other Foolish Things	Brian Fallon
+106888	3	Amor	Frank Sinatra
+106889	3	Amor Chiquito	Tecupae
+106890	2	Amor Entre Mujeres	Dalila
+106891	6	Amor Eterno	Dani J
+106892	2	Amor Gitano	Alci Acosta
+106893	9	Amor Mais que discreto	Caetano Veloso
+106894	4	Amor por Tí	Buddy Richard
+106895	2	Amor Que Mata	Alvaro Torres
+106896	3	Amor Sublime	Leonardo Kike Vega
+106897	5	Amore di mezzo	JUNIOR CALLY
+106898	3	Amore per te	Mango
+106906	5	Anatome	Lowswimmer, Novo Amor
+106981	3	Aquí sin tu Amor	Sui Generis
+107040	6	Aún te Amo	Ricardo Arjona
+107058	10	Ay Amor	Caetano Veloso
+107189	2	Bells for Her	Tori Amos
+107279	5	Black Winter Day	Amorphis
+107485	3	Cadáver del Amor	Victimas Del Doctor Cerebro
+107527	10	Canção de Amor	Caetano Veloso
+107541	1	Canzone Triste (Canzone D'Amore)	Zucchero
+107574	3	Cartas de amor (Cuando no hay amor)	Mikel Erentxun
+107622	2	Chao Amor	Omar Geles
+107728	4	Cogli la mia rosa d'amore	Rino Gaetano
+107872	2	Creo que se Trata de Amor	Ricardo Arjona
+107898	6	Cuánto Te Amo	Marcos Vidal
+107901	4	Cuidado Amor	Julio Iglesias
+108016	2	Déjame Decir que te Amo	Ricardo Arjona
+108059	4	Deusa Do Amor	Caetano Veloso
+108337	5	El Amor que me tenía	Ricardo Arjona
+108416	3	En el Amor No Se Manda	Carlos Rivera, Yuridia
+108454	3	Esclavo y Amo	Guardianes Del Amor
+108469	5	Este Amor	Pablo Herrera
+108470	7	Este Amor	Caetano Veloso
+108484	10	Eu te Amo	Caetano Veloso
+108528	3	Exagerado Amor	Tercer Cielo
+108531	5	Excuse-moi mon amour	Gauvain Sers
+109030	3	Guardami amore	Francesco Renga
+109122	6	Hay Amor	Ricardo Arjona
+109123	3	Hay Amores	Ricardo Arjona
+109133	3	He Sabido Que Te Amaba (Ho Capito Che Ti Amo)	Javier Solís
+109223	4	Hey Jupiter	Tori Amos
+109723	6	Inmenso Amor	Aline Barros
+109758	2	Io che amo solo te	Sergio Endrigo
+110082	5	L'amour est bleu	Vicky Leandros
+110143	4	La Suplente	Garras de Amor
+110221	4	Le feu sauvage de l'amour	Rock et Belles Oreilles
+110237	2	Learned A Lot	Amos Lee
+110241	7	Leather	Tori Amos
+110818	8	Mensagem de Amor	Caetano Veloso
+110846	3	Mi Primer Amor	Maria Jose Quintanilla
+110931	3	Mon Amour (My Love)	Idan Raichel, Vieux Farka Touré
+111106	3	Nathalie - Mon amour des JMJ	Oldelaf et Monsieur D.
+111221	4	No Creo En El Amor	Raulin Rodriguez
+111255	3	No se Acaba el Amor	Ricardo Arjona
+111283	6	Nosso Estranho Amor	Caetano Veloso
+111355	4	O Seu Amor	Caetano Veloso
+111715	3	Por que es Tan Cruel el Amor	Ricardo Arjona
+111721	3	Porque es Tan Cruel el Amor	Ricardo Arjona
+111816	4	Quasi amore	Eros Ramazzotti
+111817	2	Que Difícil Es Hacer El Amor En Un Simca 1000	Los Inhumanos
+111823	8	Qué me van a hablar de amor	Julio Sosa
+112174	2	Se ha Ido el Amor	Ricardo Arjona
+112919	3	Tanto Amor	Juan Fernando Velasco
+112934	2	Te Amo	El Tecla
+112935	4	Te Amo	Uriel Henao
+112988	2	Tema el Amor	Los Doltons
+113243	4	The Spy (Among Us)	Gamingly
+113483	6	Trilha Do Amor	Caetano Veloso
+113499	3	Trova un modo	Alessandra Amoroso
+113524	3	Tu mi Amor	Ricardo Arjona
+113544	2	Turista del Amor	Jotdog
+113603	6	Un amour de vacances	Christophe Rippert
+113716	6	Vieil Amour	Milmine
+114115	2	Ya Te Vas Amor	Binomio de Oro de América
+114139	5	Yo Te Amo, Yo Te Amo, Yo Te Amo (Eu Te Amo, Te Amo, Te Amo)	Roberto Carlos
+114564	2	Amor Cinza	Fabiana Aleluia, Mateus Aleluia
+114565	3	Amor de Luna	Alejandro Fernández
+114566	4	Amor De Texto	Kaniche, Marcos Castelló Kaniche
+114567	3	Amor Para Llevar	Alvaro Soler

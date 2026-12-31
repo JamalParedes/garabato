@@ -1,37 +1,37 @@
-3330	5	Main Agar Kahoon	Shreya Ghoshal, Sonu Nigam, Vishal-Shekhar
-3502	5	Tumse Milke Dil Ka	Sabri Brothers, Sonu Nigam
-4407	4	Kal Ho Naa Ho	Shankar-Ehsaan-Loy, Sonu Nigam
-4843	3	Chori Kiya Re Jiya	Shreya Ghoshal, Sonu Nigam
-6778	2	Saathiya	A.R. Rahman, Gulzar, Sonu Nigam
-6839	2	Soniyo	Raju Singh, Shreya Ghoshal, Sonu Nigam
-8977	2	You Are My Soniya	Alka Yagnik, Sandesh Shandilya, Sonu Nigam
-9587	3	Main Hoon Na	Shreya Ghoshal, Sonu Nigam
-10115	2	Yeh Dil Deewana	Hema Sardesai, Shankar Mahadevan, Sonu Nigam
-11443	3	Apnaa Mujhe Tu Lagaa	Sonu Nigam
-12621	3	Tumhi Dekho Naa	Alka Yagnik, Shankar-Ehsaan-Loy, Sonu Nigam
-13773	5	Paravashanadenu	Sonu Nigam
-13885	3	Sau Dard	Sonu Nigam, Suzanne
-17867	3	Anisuthide	Sonu Nigam
-22101	3	Bhagwaan Hai Kahan Re Tu	Shantanu Moitra, Sonu Nigam, Swanand Kirkire
-23524	4	Sandese Aate Hai	Roop Kumar Rathod, Sonu Nigam
-24195	5	Ab Mujhe Raat Din	Sonu Nigam
-25988	5	Sapna Jahan	Ajay-Atul, Neeti Mohan, Sonu Nigam
-29628	4	Baanali Badalago	Sonu Nigam
-31781	2	Tanhayee	Sonu Nigam
-33241	7	Gamanisu	Sonu Nigam
-34698	2	Shirt Da Button	Kumaar, Meet Bros Anjjan, Sonu Nigam
-40318	1	Is Kadar Pyar Hai Tumse	Sonu Nigam
-45090	2	Sajna	Ishpreet Singh, Rohit Nigam
-49686	3	Tere Bin	Pritam, Sonu Nigam
-77839	4	Main Ki Karaan?	Pritam, Romy, Sonu Nigam
-114858	2	Ek Baar Tujhko Dekha	Sonu Nigam
-128004	3	Yeh Bekhudi, Deewangi	Sonu Nigam
-152500	6	Yaad	Mukund Suryawanshi, Saaveri Verma, Sonu Nigam
-165649	5	Ninnidale	Sonu Nigam
-188422	3	Diljaniya	Rohan Rohan, Sonu Nigam
-200264	5	Main Pyar Hoon Tera Jaane Na Tu	Sonu Nigam
-230729	4	Abhi Abhi	Kunal Ganjawala, Sonu Nigam, Sunidhi Chauhan
-275477	4	Kuchh Hua	Sonu Nigam
-305063	5	Kahin Pe Nigahen Kahin Pe Nishana	Shamshad Begum
-332143	3	Mujhe Raat Din Bas	Sonu Nigam
-337037	1	Do Ka Chaar	Sonu Nigam
+3582	5	Main Agar Kahoon	Shreya Ghoshal, Sonu Nigam, Vishal-Shekhar
+3842	5	Tumse Milke Dil Ka	Sabri Brothers, Sonu Nigam
+4767	4	Kal Ho Naa Ho	Shankar-Ehsaan-Loy, Sonu Nigam
+5203	3	Chori Kiya Re Jiya	Shreya Ghoshal, Sonu Nigam
+7316	2	Saathiya	A.R. Rahman, Gulzar, Sonu Nigam
+7380	2	Soniyo	Raju Singh, Shreya Ghoshal, Sonu Nigam
+9549	2	You Are My Soniya	Alka Yagnik, Sandesh Shandilya, Sonu Nigam
+10244	3	Main Hoon Na	Shreya Ghoshal, Sonu Nigam
+10833	2	Yeh Dil Deewana	Hema Sardesai, Shankar Mahadevan, Sonu Nigam
+12209	3	Apnaa Mujhe Tu Lagaa	Sonu Nigam
+13387	3	Tumhi Dekho Naa	Alka Yagnik, Shankar-Ehsaan-Loy, Sonu Nigam
+14581	5	Paravashanadenu	Sonu Nigam
+14698	3	Sau Dard	Sonu Nigam, Suzanne
+18976	3	Anisuthide	Sonu Nigam
+23512	3	Bhagwaan Hai Kahan Re Tu	Shantanu Moitra, Sonu Nigam, Swanand Kirkire
+25078	4	Sandese Aate Hai	Roop Kumar Rathod, Sonu Nigam
+25807	5	Ab Mujhe Raat Din	Sonu Nigam
+27695	5	Sapna Jahan	Ajay-Atul, Neeti Mohan, Sonu Nigam
+31500	4	Baanali Badalago	Sonu Nigam
+33881	2	Tanhayee	Sonu Nigam
+35402	7	Gamanisu	Sonu Nigam
+36861	2	Shirt Da Button	Kumaar, Meet Bros Anjjan, Sonu Nigam
+42742	1	Is Kadar Pyar Hai Tumse	Sonu Nigam
+48045	2	Sajna	Ishpreet Singh, Rohit Nigam
+52861	3	Tere Bin	Pritam, Sonu Nigam
+83913	4	Main Ki Karaan?	Pritam, Romy, Sonu Nigam
+123399	2	Ek Baar Tujhko Dekha	Sonu Nigam
+137414	3	Yeh Bekhudi, Deewangi	Sonu Nigam
+163045	6	Yaad	Mukund Suryawanshi, Saaveri Verma, Sonu Nigam
+176678	5	Ninnidale	Sonu Nigam
+200074	3	Diljaniya	Rohan Rohan, Sonu Nigam
+212146	5	Main Pyar Hoon Tera Jaane Na Tu	Sonu Nigam
+242969	4	Abhi Abhi	Kunal Ganjawala, Sonu Nigam, Sunidhi Chauhan
+288259	4	Kuchh Hua	Sonu Nigam
+317994	5	Kahin Pe Nigahen Kahin Pe Nishana	Shamshad Begum
+345074	3	Mujhe Raat Din Bas	Sonu Nigam
+349968	1	Do Ka Chaar	Sonu Nigam

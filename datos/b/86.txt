@@ -1,24 +1,25 @@
-2653	2	865	Morgan Wallen
-38843	3	86	Green Day
-60665	3	Expo '86	Death Cab for Cutie
-80783	4	Apakah Itu Cinta	Kalia Siska, SKA 86
-87856	2	Evil (A Chorus Of Resistance)	Project 86
-137878	4	Don't Stand So Close To Me '86	The Police
-154164	3	De naam van Jezus (867)	Stichting Opwekking
-181359	3	In Care of 8675309	Lambchop
-203378	4	Toon mij uw glorie (860)	Stichting Opwekking
-250434	5	Hier zijn (865)	Stichting Opwekking
-258378	3	Götterdämmerung, WWV 86D, Act I: Day Breaking 'Round Siegfried's and Brünnhilde's Passion	Berliner Philharmoniker, Lorin Maazel, Richard Wagner
-261629	4	Safe Haven	Project 86
-272010	5	86 TV's	I Am Kloot
-278752	3	To Sand We Return	Project 86
-287336	2	'86: How I Failed Ethics	The Magnetic Fields
-289097	2	Every Famous Last Word	Miracle Of 86
-291457	3	Molotov	Project 86
-292563	4	Salem's Suburbs	Project 86
-312688	2	On the Run Again	BLIXX 86, HOLOFLASH
-317692	3	Jukebox 86	Useless ID
-338543	4	I Think You Meant to Say No	Miracle Of 86
-352268	2	Call off the Cops	Miracle Of 86
-357443	5	Sunday School	Miracle Of 86
-359133	4	86'd in '03	Bent Shapes
+2741	2	865	Morgan Wallen
+38368	3	Dont Stand So Close To me 86	The Police
+41145	3	86	Green Day
+64288	3	Expo '86	Death Cab for Cutie
+87335	4	Apakah Itu Cinta	Kalia Siska, SKA 86
+94763	2	Evil (A Chorus Of Resistance)	Project 86
+147728	4	Don't Stand So Close To Me '86	The Police
+164841	3	De naam van Jezus (867)	Stichting Opwekking
+192752	3	In Care of 8675309	Lambchop
+215277	4	Toon mij uw glorie (860)	Stichting Opwekking
+263120	5	Hier zijn (865)	Stichting Opwekking
+271155	3	Götterdämmerung, WWV 86D, Act I: Day Breaking 'Round Siegfried's and Brünnhilde's Passion	Berliner Philharmoniker, Lorin Maazel, Richard Wagner
+274409	4	Safe Haven	Project 86
+284792	5	86 TV's	I Am Kloot
+291534	3	To Sand We Return	Project 86
+300118	2	'86: How I Failed Ethics	The Magnetic Fields
+301932	2	Every Famous Last Word	Miracle Of 86
+304334	3	Molotov	Project 86
+305469	4	Salem's Suburbs	Project 86
+325619	2	On the Run Again	BLIXX 86, HOLOFLASH
+330623	3	Jukebox 86	Useless ID
+351474	4	I Think You Meant to Say No	Miracle Of 86
+365199	2	Call off the Cops	Miracle Of 86
+370374	5	Sunday School	Miracle Of 86
+372064	4	86'd in '03	Bent Shapes

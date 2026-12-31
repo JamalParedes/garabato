@@ -1,29 +1,29 @@
-16209	5	Catatan Kecil	Adera
-18701	3	Kecewa	Bunga Citra Lestari
-21993	3	Anak Kecil	Last Child
-25968	2	Sahabat Kecil	Ipang
-36969	1	Kecewa	Dhyo Haw
-40406	3	Kecundang	Masdo
-58068	4	Ruang Kecil	Bilal Indrajaya
-71816	5	Kecuali Kamu	Kotak
-84253	2	Pangeran Kecil	Banda Neira
-90777	3	Sahabat Kecil	Betrand Putra Onsu
-96190	4	Met Hart En Ziel	Tröckener Kecks
-103576	2	Peri Kecil	Superglad
-123920	3	Kecewa	Vagetoz
-123921	6	Kecewa Lagi	Kerispatih
-130752	2	Hati Yang Kecewa	Nafa Urbach
-165174	6	Masa Kecil	Endank Soekamti, Tom Kill Jerry
-180611	3	Harapan Kecewa	Datuk Ahmad Jais
-183119	2	Nu Of Nooit	Tröckener Kecks
-206464	4	Een Dag, Zo Mooi	Tröckener Kecks
-256547	2	Besar dan Kecil	Iwan Fals
-275938	5	Luka Yang Kecil	Gloria Jessica
-277413	4	Sahabat Kecilku	Gita Gutawa
-285179	5	Sentuhan Kecundang	Ekamatra
-290626	3	Kecewa	Korekayu
-302061	4	Ada Yang Kecewa	Gio Lelaki
-304320	2	Het Komt Nooit Meer Goed	Tröckener Kecks
-313216	2	Rumah Kecil Di Pinggir Sungai	Franky Sahilatua, Jane
-351887	6	Balada Seorang Gadis Kecil	Zubir Ali
-373053	2	Rindu Terbalas Kecewa	Andra Respati
+17211	5	Catatan Kecil	Adera
+19860	3	Kecewa	Bunga Citra Lestari
+23397	3	Anak Kecil	Last Child
+27675	2	Sahabat Kecil	Ipang
+39205	1	Kecewa	Dhyo Haw
+42837	3	Kecundang	Masdo
+61564	4	Ruang Kecil	Bilal Indrajaya
+76834	5	Kecuali Kamu	Kotak
+90894	2	Pangeran Kecil	Banda Neira
+97932	3	Sahabat Kecil	Betrand Putra Onsu
+103553	4	Met Hart En Ziel	Tröckener Kecks
+111640	2	Peri Kecil	Superglad
+133014	3	Kecewa	Vagetoz
+133015	6	Kecewa Lagi	Kerispatih
+140330	2	Hati Yang Kecewa	Nafa Urbach
+176197	6	Masa Kecil	Endank Soekamti, Tom Kill Jerry
+191981	3	Harapan Kecewa	Datuk Ahmad Jais
+194573	2	Nu Of Nooit	Tröckener Kecks
+218423	4	Een Dag, Zo Mooi	Tröckener Kecks
+269324	2	Besar dan Kecil	Iwan Fals
+288720	5	Luka Yang Kecil	Gloria Jessica
+290195	4	Sahabat Kecilku	Gita Gutawa
+297961	5	Sentuhan Kecundang	Ekamatra
+303470	3	Kecewa	Korekayu
+314992	4	Ada Yang Kecewa	Gio Lelaki
+317251	2	Het Komt Nooit Meer Goed	Tröckener Kecks
+326147	2	Rumah Kecil Di Pinggir Sungai	Franky Sahilatua, Jane
+364818	6	Balada Seorang Gadis Kecil	Zubir Ali
+385984	2	Rindu Terbalas Kecewa	Andra Respati

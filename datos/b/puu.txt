@@ -1,31 +1,31 @@
-53469	2	Säännöt rakkaudelle	Anna Puu
-57922	3	Puuttuva palanen	Brädi, Robin Packalen
-70020	2	C'est la vie	Anna Puu
-72388	2	Mestaripiirros	Anna Puu
-92604	3	2020	Anna Puu, Olavi Uusivirta
-96344	3	Mutta minulta puuttuisi rakkaus	Mokoma
-123331	3	Hyvää puuta	Vesa-Matti Loiri
-140225	4	Linnuton puu	Anna Puu
-160815	3	Zo Puur Kan Liefde Zijn	Paul de Leeuw
-172980	5	Kolme pientä sanaa	Anna Puu
-200985	4	Nuori Loiri	Anna Puu
-201397	3	Planeetat, enkelit ja kuu	Anna Puu, Juha Tapio
-202166	4	Sinä olet minä	Anna Puu
-218045	2	Melankolian riemut	Anna Puu
-227293	4	Olet lehdetön puu	Hector
-252546	3	Nopeimmat junat	Anna Puu
-261521	3	Riko minut	Anna Puu
-267717	4	Kuka sut muka huolisi?	Anna Puu
-272356	4	Antaudun	Anna Puu
-275458	5	Kolme vuodenaikaa	Anna Puu
-276851	3	Palava tuuli	Anna Puu
-290718	3	Kuuraiset puut	Maija Vilkkumaa
-291967	6	Onnen viipaleet	Anna Puu
-300484	4	Suukko	Anna Puu
-311584	5	Kesä '99	Anna Puu, Elastinen
-317884	4	Laivat puuta, miehet rautaa	Tapio Rautavaara
-319104	3	Puuvertaus	CMX
-342584	3	Uskomaton juttu	Anna Puu
-348566	5	Penkki, puu ja puistotie	Hanna Pakarinen
-362846	4	Kun Suomi putos puusta	Ismo Alanko, Jaakko Kuusisto, Oulu Sinfonia
-372597	4	Paratiisin puutarha	Folk-Liisa, Tuomari Nurmio
+56704	2	Säännöt rakkaudelle	Anna Puu
+61410	3	Puuttuva palanen	Brädi, Robin Packalen
+74858	2	C'est la vie	Anna Puu
+77469	2	Mestaripiirros	Anna Puu
+99900	3	2020	Anna Puu, Olavi Uusivirta
+103707	3	Mutta minulta puuttuisi rakkaus	Mokoma
+132376	3	Hyvää puuta	Vesa-Matti Loiri
+150088	4	Linnuton puu	Anna Puu
+171752	3	Zo Puur Kan Liefde Zijn	Paul de Leeuw
+184146	5	Kolme pientä sanaa	Anna Puu
+212873	4	Nuori Loiri	Anna Puu
+213286	3	Planeetat, enkelit ja kuu	Anna Puu, Juha Tapio
+214065	4	Sinä olet minä	Anna Puu
+230190	2	Melankolian riemut	Anna Puu
+239505	4	Olet lehdetön puu	Hector
+265283	3	Nopeimmat junat	Anna Puu
+274301	3	Riko minut	Anna Puu
+280499	4	Kuka sut muka huolisi?	Anna Puu
+285138	4	Antaudun	Anna Puu
+288240	5	Kolme vuodenaikaa	Anna Puu
+289633	3	Palava tuuli	Anna Puu
+303562	3	Kuuraiset puut	Maija Vilkkumaa
+304856	6	Onnen viipaleet	Anna Puu
+313415	4	Suukko	Anna Puu
+324515	5	Kesä '99	Anna Puu, Elastinen
+330815	4	Laivat puuta, miehet rautaa	Tapio Rautavaara
+332035	3	Puuvertaus	CMX
+355515	3	Uskomaton juttu	Anna Puu
+361497	5	Penkki, puu ja puistotie	Hanna Pakarinen
+375777	4	Kun Suomi putos puusta	Ismo Alanko, Jaakko Kuusisto, Oulu Sinfonia
+385528	4	Paratiisin puutarha	Folk-Liisa, Tuomari Nurmio

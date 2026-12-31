@@ -1,59 +1,69 @@
-2103	4	La Pregunta	J Alvarez
-9847	5	Si Te Preguntan...	Jay Wheeler, Nicky Jam, Prince Royce
-19000	3	No Preguntes Con Quién	Lupita D'Alessio
-28782	3	Si Te Preguntan	Rey Ruiz
-34039	3	Me Pregunto	Los Askis
-36031	4	Cuando Me Pregunten	Lilly Goodman
-37727	2	Pregnant	Phlake
-48502	2	Me Pregunto	Belanova
-49075	4	Qué Pregunta Muchacho	Alejandro Fernández, Vicente Fernández
-49660	2	Te Quiero Tanto, No Me Preguntes Más	Sergio Denis
-53272	4	Preghiera in Gennaio	Fabrizio De André
-77515	2	La Pregunta	Grupo Bryndis
-90037	2	No me preguntes	El Arrebato
-90779	3	Sai Preguiça	Palavra Cantada
-92449	2	Ya No Me Preguntes	Sergio Vega "El Shaka"
-103674	3	Prego	Cueio Limão
-106878	2	Can't Get You More Pregnant	blink-182
-118597	2	Si Preguntan	Fran Busso, Sonar Morando
-125045	3	No preguntes por qué	Nek
-148942	2	Me preguntan Como Ando	Argentino Luna
-156073	4	internet drama part 6 (can u get pregante...?)	Lubalin
-158926	8	Smisurata preghiera	Fabrizio De André
-174203	5	no me preguntes_si estoy bien*	Covi Quintana
-177525	5	Yo Le Pregunto	Edgar Lira
-181946	3	Le Pregunto A Dios	3 de Copas
-183639	2	Pregnant Women Are Smug	Garfunkel and Oates
-183640	2	Preguntas (?)	Nicole Zignago
-190817	6	La Pregonera	Orquesta San Vicente De Tito Flores
-191705	5	My Girlfriend Is Pregnant	Superman Is Dead
-196214	3	Barefoot And Pregnant	Joan Armatrading
-222747	2	Bico de um Prego	Diabo Na Cruz
-227666	3	PreGame	Bombs and Bottles
-248072	2	Artha Utama	Lolot Band Pregina Formation
-258391	4	Grazie Prego Scusi	Adriano Celentano
-261269	2	Preguntas	Mr. Kilombo
-261916	3	Si Alguno Pregunta Por Ti	Los Vikings
-268112	2	Losing My Best Pigeon	The Everly Pregnant Brothers
-269373	3	Preguntitas Sobre Dios	Atahualpa Yupanqui
-284674	3	Pregones del Atiplano	Los de Jujuy
-287139	2	Yo Pregunto	Los Guaraguao
-298933	3	Nadie Te Preguntó	Sol Pereyra
-305686	3	Me Da Miedo Preguntarte	A Dos Velas
-311320	3	Imagine	The Everly Pregnant Brothers
-316129	1	Dagang Kopi Jegeg Versi 2	Lolot Band Pregina Formation
-317979	3	Let's Make You Pregnant	PAPA
-319056	5	Preghiera In Gola	Carmen Consoli
-320323	2	Tresna Mebukti	Lolot Band Pregina Formation
-323976	2	Jacamo	The Everly Pregnant Brothers
-330287	2	Hammers	The Everly Pregnant Brothers
-331940	5	Me Preguntas Y Preguntas	Sandro
-332861	2	Preghiera	Tre Allegri Ragazzi Morti
-332862	2	Preghiera Semplice	Giuseppe Cionfoli
-332863	3	Preguntando desde un octavo piso	Carlos Arellano
-339806	1	Mil Preguntas	Parapipou
-348142	5	No preguntes	La Mississippi
-348703	2	Preguntas En Los Ceniceros	Doctor Deseo
-348704	3	Pregunto	Alejandro Filio
-372807	5	Preghiera maledetta	Francesco Gabbani, Matteo Zarcone, Nicolo Zarconi
-372808	2	Preguntadme	El Pali
+2159	4	La Pregunta	J Alvarez
+10541	5	Si Te Preguntan...	Jay Wheeler, Nicky Jam, Prince Royce
+20182	3	No Preguntes Con Quién	Lupita D'Alessio
+30608	3	Si Te Preguntan	Rey Ruiz
+36201	3	Me Pregunto	Los Askis
+38225	4	Cuando Me Pregunten	Lilly Goodman
+39989	2	Pregnant	Phlake
+46956	8	Ladeira Da Preguiça	Gilberto Gil
+51620	2	Me Pregunto	Belanova
+52228	4	Qué Pregunta Muchacho	Alejandro Fernández, Vicente Fernández
+52834	2	Te Quiero Tanto, No Me Preguntes Más	Sergio Denis
+56505	4	Preghiera in Gennaio	Fabrizio De André
+83507	2	La Pregunta	Grupo Bryndis
+83508	5	La Pregunta	Babasonicos
+84942	2	Preguntas equivocadas	Ivan Noble
+84943	4	Preguntas por Puerto Montt	Victor Jara
+97107	2	No me preguntes	El Arrebato
+97934	3	Sai Preguiça	Palavra Cantada
+99732	2	Ya No Me Preguntes	Sergio Vega "El Shaka"
+103388	3	Luz de pregonda	Andrés Suárez
+111250	2	No preguntes como Estoy	Ricardo Arjona
+111752	3	Prego	Cueio Limão
+115231	2	Can't Get You More Pregnant	blink-182
+127309	2	Si Preguntan	Fran Busso, Sonar Morando
+134233	3	No preguntes por qué	Nek
+159267	2	Me preguntan Como Ando	Argentino Luna
+166811	4	internet drama part 6 (can u get pregante...?)	Lubalin
+169809	8	Smisurata preghiera	Fabrizio De André
+185397	5	no me preguntes_si estoy bien*	Covi Quintana
+188779	5	Yo Le Pregunto	Edgar Lira
+193360	3	Le Pregunto A Dios	3 de Copas
+195109	2	Pregnant Women Are Smug	Garfunkel and Oates
+195110	2	Preguntas (?)	Nicole Zignago
+202556	6	La Pregonera	Orquesta San Vicente De Tito Flores
+203465	5	My Girlfriend Is Pregnant	Superman Is Dead
+204295	4	Preguntas	Ismael Serrano
+208059	3	Barefoot And Pregnant	Joan Armatrading
+234916	2	Bico de um Prego	Diabo Na Cruz
+236167	4	El pregon de las Flores	Pablo Milanés
+239879	3	PreGame	Bombs and Bottles
+260701	2	Artha Utama	Lolot Band Pregina Formation
+271168	4	Grazie Prego Scusi	Adriano Celentano
+274049	2	Preguntas	Mr. Kilombo
+274696	3	Si Alguno Pregunta Por Ti	Los Vikings
+275839	6	Todo el Dia me Pregunto	Manal
+280894	2	Losing My Best Pigeon	The Everly Pregnant Brothers
+282155	3	Preguntitas Sobre Dios	Atahualpa Yupanqui
+297456	3	Pregones del Atiplano	Los de Jujuy
+299921	2	Yo Pregunto	Los Guaraguao
+305140	4	Preguntan de donde Soy	Atahualpa Yupanqui
+311864	3	Nadie Te Preguntó	Sol Pereyra
+318617	3	Me Da Miedo Preguntarte	A Dos Velas
+324251	3	Imagine	The Everly Pregnant Brothers
+329060	1	Dagang Kopi Jegeg Versi 2	Lolot Band Pregina Formation
+330910	3	Let's Make You Pregnant	PAPA
+331987	5	Preghiera In Gola	Carmen Consoli
+333254	2	Tresna Mebukti	Lolot Band Pregina Formation
+336907	2	Jacamo	The Everly Pregnant Brothers
+343218	2	Hammers	The Everly Pregnant Brothers
+344871	5	Me Preguntas Y Preguntas	Sandro
+345792	2	Preghiera	Tre Allegri Ragazzi Morti
+345793	2	Preghiera Semplice	Giuseppe Cionfoli
+345794	3	Preguntando desde un octavo piso	Carlos Arellano
+352737	1	Mil Preguntas	Parapipou
+361073	5	No preguntes	La Mississippi
+361634	2	Preguntas En Los Ceniceros	Doctor Deseo
+361635	3	Pregunto	Alejandro Filio
+385738	5	Preghiera maledetta	Francesco Gabbani, Matteo Zarcone, Nicolo Zarconi
+385739	2	Preguntadme	El Pali

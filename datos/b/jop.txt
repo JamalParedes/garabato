@@ -1,53 +1,53 @@
-2881	6	Me and Bobby McGee	Janis Joplin
-4536	4	Piece of My Heart	Big Brother & The Holding Company, Janis Joplin
-9208	3	Cry Baby	Janis Joplin
-10677	2	Jopping	SuperM
-10813	5	Maybe	Janis Joplin
-14020	6	Summertime	Big Brother & The Holding Company, Janis Joplin
-16749	6	Jopay	Mayonnaise
-18719	4	Kozmic Blues	Janis Joplin
-20973	5	Move Over	Janis Joplin
-24482	3	Call On Me	Big Brother & The Holding Company, Janis Joplin
-30878	5	Little Girl Blue	Janis Joplin
-31838	3	The Entertainer	Morten Gunnar Larsen, Scott Joplin
-31999	3	Try (Just a Little Bit Harder)	Janis Joplin
-32555	5	Ball and Chain	Big Brother & The Holding Company, Janis Joplin
-40209	3	I Need a Man to Love	Big Brother & The Holding Company, Janis Joplin
-43514	5	Get It While You Can	Janis Joplin
-49911	2	To Love Somebody	Janis Joplin
-50464	6	A Woman Left Lonely	Janis Joplin
-51341	3	Down On Me	Big Brother & The Holding Company, Janis Joplin
-51469	3	Enkeleitä toisillemme	Jope Ruonansuu
-53041	3	OK	Alan Walker, JOP
-57200	3	Maple Leaf Rag	Alexander Peskanov, Scott Joplin
-62449	2	One Good Man	Janis Joplin
-79912	7	Trust Me	Janis Joplin
-82393	3	Half Moon	Janis Joplin
-88951	3	Jaa jaa keskikaljaa	Jope Ruonansuu
-88997	2	Jij bent de zon	JOP
-89014	3	Joppa Road	Ween
-92421	4	Work Me, Lord	Janis Joplin
-103602	3	Pieni Hiace	Jope Ruonansuu
-106112	4	Ale Jestem	Anna Maria Jopek, Dariusz Kozakiewicz, Robert Amirian
-126688	5	Taivaanrannan maalari	Jope Ruonansuu
-133665	2	Rekkamiesten kahavit	Jope Ruonansuu
-142793	4	Szepty i Lzy	Anna Maria Jopek
-145980	3	Dear Landlord	Janis Joplin
-164318	6	Ja Wysiadam	Anna Maria Jopek
-172873	2	Kaljalaulu	Jope Ruonansuu
-234553	4	Kuka keksi karppauksen?	Jope Ruonansuu
-259485	2	Juodaan vodkaa	Jope Ruonansuu
-261241	4	Ponutehtaan jenkka	Jope Ruonansuu
-281799	7	Gdy Mowia Mi	Anna Maria Jopek
-291288	1	Mary Jane	Janis Joplin
-301327	4	Vanha palvikinkku	Jope Ruonansuu
-314726	4	What Good Can Drinkin' Do	Janis Joplin
-319154	4	Rakastan turkulaisia	Jope Ruonansuu
-319506	2	Silver Threads and Golden Needles	Janis Joplin
-324043	2	Joplin Blues (For Aaron R Schorzman)	Richard Inman
-324231	6	La Da Da	Jophus
-339034	4	Kerran jos toisenkin	Jope Ruonansuu
-348344	2	Omenan kokoinen Diapam	Jope Ruonansuu
-351730	3	Anna hanurin laulaa vaan	Jope Ruonansuu
-354803	3	Kauko	Elvis-osasto, Jope Ruonansuu
-356569	5	Rdzawe Liście	Anna Maria Jopek
+2995	6	Me and Bobby McGee	Janis Joplin
+4896	4	Piece of My Heart	Big Brother & The Holding Company, Janis Joplin
+9805	3	Cry Baby	Janis Joplin
+11420	2	Jopping	SuperM
+11562	5	Maybe	Janis Joplin
+14836	6	Summertime	Big Brother & The Holding Company, Janis Joplin
+17789	6	Jopay	Mayonnaise
+19881	4	Kozmic Blues	Janis Joplin
+22295	5	Move Over	Janis Joplin
+26114	3	Call On Me	Big Brother & The Holding Company, Janis Joplin
+32889	5	Little Girl Blue	Janis Joplin
+33948	3	The Entertainer	Morten Gunnar Larsen, Scott Joplin
+34120	3	Try (Just a Little Bit Harder)	Janis Joplin
+34714	5	Ball and Chain	Big Brother & The Holding Company, Janis Joplin
+42628	3	I Need a Man to Love	Big Brother & The Holding Company, Janis Joplin
+46260	5	Get It While You Can	Janis Joplin
+53088	2	To Love Somebody	Janis Joplin
+53657	6	A Woman Left Lonely	Janis Joplin
+54549	3	Down On Me	Big Brother & The Holding Company, Janis Joplin
+54678	3	Enkeleitä toisillemme	Jope Ruonansuu
+56271	3	OK	Alan Walker, JOP
+60625	3	Maple Leaf Rag	Alexander Peskanov, Scott Joplin
+66137	2	One Good Man	Janis Joplin
+86371	7	Trust Me	Janis Joplin
+88994	3	Half Moon	Janis Joplin
+95904	3	Jaa jaa keskikaljaa	Jope Ruonansuu
+95951	2	Jij bent de zon	JOP
+95969	3	Joppa Road	Ween
+99698	4	Work Me, Lord	Janis Joplin
+111669	3	Pieni Hiace	Jope Ruonansuu
+114446	4	Ale Jestem	Anna Maria Jopek, Dariusz Kozakiewicz, Robert Amirian
+136000	5	Taivaanrannan maalari	Jope Ruonansuu
+143395	2	Rekkamiesten kahavit	Jope Ruonansuu
+152681	4	Szepty i Lzy	Anna Maria Jopek
+155998	3	Dear Landlord	Janis Joplin
+175331	6	Ja Wysiadam	Anna Maria Jopek
+184038	2	Kaljalaulu	Jope Ruonansuu
+246948	4	Kuka keksi karppauksen?	Jope Ruonansuu
+272264	2	Juodaan vodkaa	Jope Ruonansuu
+274021	4	Ponutehtaan jenkka	Jope Ruonansuu
+294581	7	Gdy Mowia Mi	Anna Maria Jopek
+304161	1	Mary Jane	Janis Joplin
+314258	4	Vanha palvikinkku	Jope Ruonansuu
+327657	4	What Good Can Drinkin' Do	Janis Joplin
+332085	4	Rakastan turkulaisia	Jope Ruonansuu
+332437	2	Silver Threads and Golden Needles	Janis Joplin
+336974	2	Joplin Blues (For Aaron R Schorzman)	Richard Inman
+337162	6	La Da Da	Jophus
+351965	4	Kerran jos toisenkin	Jope Ruonansuu
+361275	2	Omenan kokoinen Diapam	Jope Ruonansuu
+364661	3	Anna hanurin laulaa vaan	Jope Ruonansuu
+367734	3	Kauko	Elvis-osasto, Jope Ruonansuu
+369500	5	Rdzawe Liście	Anna Maria Jopek

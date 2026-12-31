@@ -1,77 +1,78 @@
-16850	2	Llevame	Bardero$
-19937	5	Bonnie And Clyde	Brigitte Bardot, Serge Gainsbourg
-20753	4	La madrague	Brigitte Bardot
-24981	2	Hard to Be the Bard	'Something Rotten' Ensemble, Christian Borle, Karey Kirkpatrick
-31334	3	Pool Mashup: Just The Way You Are/Just A Dream	The Barden Bellas
-41678	4	Take A Look At Us Now	Javier Bardem, Shawn Mendes
-44710	2	Oiseau	Bertrand Belin, Laurent Bardainne, Tigre d'Eau Douce
-45876	3	Une histoire de plage	Brigitte Bardot
-53915	6	Tak bardzo wierzę w nas	Zbigniew Wodecki
-59083	2	Wciąż bardziej obcy	Lady Pank
-65895	3	Harley Davidson	Brigitte Bardot
-89589	5	Magister Barbero	BardoMagno
-98021	3	The Bard's Tale	Christoffer Moe Ditlevsen
-106459	4	Bardic Inspiration	Deerstalker Pictures, Jake Nielsen, Ned McPhie
-106949	4	Cerveza y Latifondo	BardoMagno
-110742	3	Poison	Bardot
-110859	2	Quartier des vivants	Bardan
-116690	6	Li Bardi Son Tornati In Locanda (Deus Lo Vult)	BardoMagno
-119669	3	Torch Song	Shady Bard
-123446	2	I'm Five Years Ahead of My Time	The Third Bardo
-132772	3	Nel Mio Feudo	BardoMagno
-134809	3	The Cauldron Born	Damh The Bard
-137335	3	Ciel de lit	Brigitte Bardot
-140191	4	Light	Ancient Bards
-152707	2	94	Henri Bardot
-152812	2	Across the Seven Realms	Ged Grimes, Gregor Philp, The Bard's Tale Band
-153058	3	Antlered Crown and Standing Stone	Damh The Bard
-154282	2	Die Waden eines Barden	Hasenscheisse
-155217	2	Goreto Ani	Sunil Bardewa
-161352	3	Avignone	BardoMagno
-164579	1	La Peste Nera	BardoMagno
-165915	6	One Step Further	Bardo
-171774	2	Green And Grey	Damh The Bard
-178362	2	Battersea Bardot	Cock Sparrer
-184642	1	Spirit Of Albion	Damh The Bard
-189660	3	heavens to murgatroyd! (exit stage left, even!)	The Official Bard of Baldwin County
-190818	3	La Prima Cotta	BardoMagno, NanowaR of Steel
-197526	2	Drakkar Special	BardoMagno
-204662	3	All That Is True	Ancient Bards
-206594	4	Es lama in der Pampa	Linard Bardill
-215739	2	Friend Like Me	Lydia the Bard
-217197	2	Kali Yuga Blues	Bardo Pond
-231242	3	Be a Fish	Bardo Pond
-245943	1	Taste	Bardo Pond
-246178	5	The Gypsy Bard	RiffMusicPony
-249250	1	Do Virgins Taste Better	Brobdingnagian Bards
-251646	3	Li Missi Dominici	BardoMagno
-252690	3	On Midwinter's Day	Damh The Bard
-252865	2	Pagan Ways	Damh The Bard
-253985	4	Speak	Jake Bardin
-260774	2	Noon Of The Solstice	Damh The Bard
-263277	2	Under the Trees	Damh The Bard
-264820	4	Brigitte Bardot	Mike Campbell & The Dirty Knobs
-267453	4	Ius Primae Noctis	BardoMagno
-273760	1	El Bardo Bastardo (In The Forest)	El Reno Renardo
-274708	3	hopin' n' wishin' (a love song for your enemies)	The Official Bard of Baldwin County
-294425	1	When I Become The Moon	Damh The Bard
-295042	2	All Your Friends	Jake Bardin
-295858	3	Clodoveo	BardoMagno
-298131	1	Last of the Bards	Karliene
-299219	1	On the Drift (Instrumental)	Bedlam Bards
-299986	2	Sentado en una Barda	Arturo Meza
-302456	3	Barde zu sein	Das Niveau
-315497	2	Back on Your Feet	Uncle Bard and The Dirty Bastards
-326675	2	The Cutty Wren	Damh The Bard
-329307	1	Despite the Roar	Bardo Pond
-330999	2	Inside	Bardo Pond
-332621	1	Otra vez bardie	Nihilismo
-335511	2	A Fairy Story	Brobdingnagian Bards
-340900	2	Ride into the Sun	Bardo Pond
-343189	2	You Seem Pleased	Jake Bardin
-343906	5	Bardzo cicha noc	Ryszard Rynkowski
-350116	1	The Owlbear Song	Dan the Bard
-353881	4	Hear the Voice of the Bard	Martha Redbone Roots Project
-354786	1	Kahan Ma Kateu Ni	Ganga Bardan
-365756	2	The Dragon's Retort	Brobdingnagian Bards
-374221	2	The Holy Ground	Brobdingnagian Bards
+17899	2	Llevame	Bardero$
+21183	5	Bonnie And Clyde	Brigitte Bardot, Serge Gainsbourg
+22054	4	La madrague	Brigitte Bardot
+26638	2	Hard to Be the Bard	'Something Rotten' Ensemble, Christian Borle, Karey Kirkpatrick
+33405	3	Pool Mashup: Just The Way You Are/Just A Dream	The Barden Bellas
+44207	4	Take A Look At Us Now	Javier Bardem, Shawn Mendes
+47615	2	Oiseau	Bertrand Belin, Laurent Bardainne, Tigre d'Eau Douce
+48897	3	Une histoire de plage	Brigitte Bardot
+57157	6	Tak bardzo wierzę w nas	Zbigniew Wodecki
+62641	2	Wciąż bardziej obcy	Lady Pank
+70034	3	Harley Davidson	Brigitte Bardot
+86466	1	Un Tal bridgitte Bardot	Los Redonditos De Ricota
+96607	5	Magister Barbero	BardoMagno
+105412	3	The Bard's Tale	Christoffer Moe Ditlevsen
+114807	4	Bardic Inspiration	Deerstalker Pictures, Jake Nielsen, Ned McPhie
+115303	4	Cerveza y Latifondo	BardoMagno
+119176	3	Poison	Bardot
+119294	2	Quartier des vivants	Bardan
+125317	6	Li Bardi Son Tornati In Locanda (Deus Lo Vult)	BardoMagno
+128429	3	Torch Song	Shady Bard
+132501	2	I'm Five Years Ahead of My Time	The Third Bardo
+142457	3	Nel Mio Feudo	BardoMagno
+144582	3	The Cauldron Born	Damh The Bard
+147182	3	Ciel de lit	Brigitte Bardot
+150054	4	Light	Ancient Bards
+163283	2	94	Henri Bardot
+163400	2	Across the Seven Realms	Ged Grimes, Gregor Philp, The Bard's Tale Band
+163665	3	Antlered Crown and Standing Stone	Damh The Bard
+164974	2	Die Waden eines Barden	Hasenscheisse
+165941	2	Goreto Ani	Sunil Bardewa
+172303	3	Avignone	BardoMagno
+175596	1	La Peste Nera	BardoMagno
+176950	6	One Step Further	Bardo
+182925	2	Green And Grey	Damh The Bard
+189642	2	Battersea Bardot	Cock Sparrer
+196149	1	Spirit Of Albion	Damh The Bard
+201364	3	heavens to murgatroyd! (exit stage left, even!)	The Official Bard of Baldwin County
+202557	3	La Prima Cotta	BardoMagno, NanowaR of Steel
+209389	2	Drakkar Special	BardoMagno
+216575	3	All That Is True	Ancient Bards
+218570	4	Es lama in der Pampa	Linard Bardill
+227876	2	Friend Like Me	Lydia the Bard
+229337	2	Kali Yuga Blues	Bardo Pond
+243510	3	Be a Fish	Bardo Pond
+258564	1	Taste	Bardo Pond
+258799	5	The Gypsy Bard	RiffMusicPony
+261901	1	Do Virgins Taste Better	Brobdingnagian Bards
+264357	3	Li Missi Dominici	BardoMagno
+265428	3	On Midwinter's Day	Damh The Bard
+265605	2	Pagan Ways	Damh The Bard
+266740	4	Speak	Jake Bardin
+273554	2	Noon Of The Solstice	Damh The Bard
+276059	2	Under the Trees	Damh The Bard
+277602	4	Brigitte Bardot	Mike Campbell & The Dirty Knobs
+280235	4	Ius Primae Noctis	BardoMagno
+286542	1	El Bardo Bastardo (In The Forest)	El Reno Renardo
+287490	3	hopin' n' wishin' (a love song for your enemies)	The Official Bard of Baldwin County
+307355	1	When I Become The Moon	Damh The Bard
+307973	2	All Your Friends	Jake Bardin
+308789	3	Clodoveo	BardoMagno
+311062	1	Last of the Bards	Karliene
+312150	1	On the Drift (Instrumental)	Bedlam Bards
+312917	2	Sentado en una Barda	Arturo Meza
+315387	3	Barde zu sein	Das Niveau
+328428	2	Back on Your Feet	Uncle Bard and The Dirty Bastards
+339606	2	The Cutty Wren	Damh The Bard
+342238	1	Despite the Roar	Bardo Pond
+343930	2	Inside	Bardo Pond
+345552	1	Otra vez bardie	Nihilismo
+348442	2	A Fairy Story	Brobdingnagian Bards
+353831	2	Ride into the Sun	Bardo Pond
+356120	2	You Seem Pleased	Jake Bardin
+356837	5	Bardzo cicha noc	Ryszard Rynkowski
+363047	1	The Owlbear Song	Dan the Bard
+366812	4	Hear the Voice of the Bard	Martha Redbone Roots Project
+367717	1	Kahan Ma Kateu Ni	Ganga Bardan
+378687	2	The Dragon's Retort	Brobdingnagian Bards
+387152	2	The Holy Ground	Brobdingnagian Bards

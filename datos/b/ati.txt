@@ -1,74 +1,77 @@
 1258	1	Jeene Laga Hoon	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
 1588	2	Tere Sang Yaara	Atif Aslam, Manoj Muntashir
-1691	2	Dil Diyan Gallan	Atif Aslam
-2065	3	Hona Tha Pyar	Atif Aslam, Hadiqa Kiani
-2172	2	Piya O Re Piya	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
-2874	2	Main Rang Sharbaton Ka	Atif Aslam, Chinmayi, Pritam
-3026	2	Tu Jaane Na	Atif Aslam, Pritam
-3169	2	Dekhte Dekhte	Atif Aslam, Manoj Muntashir, Nusrat Fateh Ali Khan
-3475	1	Tera Hone Laga Hoon	Alisha Chinai, Atif Aslam, Pritam
-4252	3	Dil Meri Na Sune	Atif Aslam
-6760	1	Rang Jo Lagyo	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
-7822	2	Tera Hua	Atif Aslam, Tanishk Bagchi
-8812	2	Tere Liye	Atif Aslam, Shreya Ghoshal
-10244	3	Bairiyaa	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
-10668	5	Jab Koi Baat - Recreated	Atif Aslam, Dj Chetas, Shirley Setia
-11990	3	Kuch Is Tarah	Atif Aslam
-12505	4	Tajdar-E-Haram Coke Studio Season 8	Atif Aslam
-13830	2	Rafta Rafta	Atif Aslam
-13937	2	Si Udin Bertanya (Robbana Atina)	Wali
-15779	2	Tombo Ati	Opick
-18533	2	Hoor	Atif Aslam, Sachin-Jigar
-20890	4	Mar Jaayen	Atif Aslam
-21835	4	Wohi Khuda	Atif Aslam
-29659	1	Bakhuda Tumhi Ho	Alka Yagnik, Atif Aslam, Pritam
-30103	2	Doorie	Atif Aslam
-33335	4	Habang Atin Ang Gabi	South Border
-34915	3	Tangise Atiku	NDX A.K.A.
-47779	1	Hum Kis Galli Jaa Rahe Hai	Atif Aslam
-49974	5	Tu Mohabbat Hai	Atif Aslam, Monali Thakur, Priya Saraiya
-59594	3	Ano'ng Nangyari Sa Ating Dalawa	Aiza Seguerra
-59648	2	Ati Dudu Wesi	Didi Kempot, Happy Asmara
-59675	1	Baarishein	Arko, Atif Aslam
-61501	3	Janam Janam	Atif Aslam, Pritam
-61600	2	Kekanda Adinda	Atilia, MonoloQue
-66400	2	Jal Pari	Atif Aslam, Rohail Hyatt
-66500	9	Kay Ganda Ng Ating Musika	Hajji Alejandro
-69256	1	Yakeen	Atif Aslam
-72256	3	Maafkan	Atiek CB
-81853	1	Ehsaas	Atif Aslam
-87144	2	Channa	Atif Aslam, Rohail Hyatt
-93015	3	Atic	Astrid S
-96587	4	O Re Piya	Atif Aslam
-103873	4	Risau	Atiek CB
-123305	1	Humrahi	Atif Aslam
-137268	1	Chalte Chalte	Atif Aslam, Tanishk Bagchi
-141520	3	Pengeran Ati	The Crew
-142367	2	Sino Sa Atin	Eraserheads
-148128	1	Kaun Tha - Kapkapi	Atif Aslam
-156179	3	Ito Ang Ating Sandali	Rico Blanco
-156334	2	Kaun Hoon Main	Abhimanyu-Pragya, Atif Aslam
-157068	1	Maula	Atif Aslam
-161329	3	Atikapatum	ATIKA PATUM
-184061	2	Salam Tresno	Loro Ati Official
-187176	7	Ativan	Sufjan Stevens
-199483	4	Joug	Atif Aslam
-209592	2	Neend Ati Nahi	Junoon
-213059	4	Woh Mere Bin	Atif Aslam
-219599	4	Selalu Cinta	Atiek CB
-222227	4	Alam Ng Ating Mga Puso	Rachelle Ann Go
-270494	4	Te Necesito Hoy Más Que Ayer	Alabanza Palabra Miel Santiago Atitlán
-280136	3	Awiting Sariling Atin	Florante
-284674	3	Pregones del Atiplano	Los de Jujuy
-287762	4	Ativan	Atlas Sound
-291822	2	O Saathi	Atif Aslam
-293365	2	Tehzeeb	Atif Aslam
-302371	2	Atirei O Pau No Gato - Versão Rock	Os Taualegres
-302372	3	Ativan Eyes	Ted Leo and the Pharmacists
-312809	4	Pahlawan Ning Ati	Ndarboy Genk
-315459	2	Ating Bawiin	Rannie Raymundo
-343677	5	Ang Ating Alaala	Pusakalye
-351316	1	Zemer Atik	The Jewish Starlight Orchestra
-362973	3	Lawang Ati	Deviana Safara
-367680	1	Atilio	Vetamadre
-367790	2	Bai [sa langit ang ating tagpuan]	After Image
+1703	2	Dil Diyan Gallan	Atif Aslam
+2120	3	Hona Tha Pyar	Atif Aslam, Hadiqa Kiani
+2233	2	Piya O Re Piya	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
+2987	2	Main Rang Sharbaton Ka	Atif Aslam, Chinmayi, Pritam
+3160	2	Tu Jaane Na	Atif Aslam, Pritam
+3353	2	Dekhte Dekhte	Atif Aslam, Manoj Muntashir, Nusrat Fateh Ali Khan
+3786	1	Tera Hone Laga Hoon	Alisha Chinai, Atif Aslam, Pritam
+4612	3	Dil Meri Na Sune	Atif Aslam
+7296	1	Rang Jo Lagyo	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
+8375	2	Tera Hua	Atif Aslam, Tanishk Bagchi
+9381	2	Tere Liye	Atif Aslam, Shreya Ghoshal
+10971	3	Bairiyaa	Atif Aslam, Sachin-Jigar, Shreya Ghoshal
+11411	5	Jab Koi Baat - Recreated	Atif Aslam, Dj Chetas, Shirley Setia
+12756	3	Kuch Is Tarah	Atif Aslam
+13271	4	Tajdar-E-Haram Coke Studio Season 8	Atif Aslam
+14641	2	Rafta Rafta	Atif Aslam
+14753	2	Si Udin Bertanya (Robbana Atina)	Wali
+16730	2	Tombo Ati	Opick
+19680	2	Hoor	Atif Aslam, Sachin-Jigar
+22206	4	Mar Jaayen	Atif Aslam
+23222	4	Wohi Khuda	Atif Aslam
+31536	1	Bakhuda Tumhi Ho	Alka Yagnik, Atif Aslam, Pritam
+32042	2	Doorie	Atif Aslam
+35496	4	Habang Atin Ang Gabi	South Border
+37079	3	Tangise Atiku	NDX A.K.A.
+50884	1	Hum Kis Galli Jaa Rahe Hai	Atif Aslam
+53152	5	Tu Mohabbat Hai	Atif Aslam, Monali Thakur, Priya Saraiya
+63171	3	Ano'ng Nangyari Sa Ating Dalawa	Aiza Seguerra
+63228	2	Ati Dudu Wesi	Didi Kempot, Happy Asmara
+63255	1	Baarishein	Arko, Atif Aslam
+65149	3	Janam Janam	Atif Aslam, Pritam
+65251	2	Kekanda Adinda	Atilia, MonoloQue
+68286	4	Atitudes	Roberto Carlos
+70575	2	Jal Pari	Atif Aslam, Rohail Hyatt
+70687	9	Kay Ganda Ng Ating Musika	Hajji Alejandro
+73975	1	Yakeen	Atif Aslam
+77319	3	Maafkan	Atiek CB
+82017	4	Empleada de oficina que atiende al Público	Leo Masliah
+85183	1	Rock para el Negro atila	Los Redonditos De Ricota
+88440	1	Ehsaas	Atif Aslam
+93913	2	Channa	Atif Aslam, Rohail Hyatt
+100324	3	Atic	Astrid S
+103956	4	O Re Piya	Atif Aslam
+111983	4	Risau	Atiek CB
+132349	1	Humrahi	Atif Aslam
+147115	1	Chalte Chalte	Atif Aslam, Tanishk Bagchi
+151394	3	Pengeran Ati	The Crew
+152251	2	Sino Sa Atin	Eraserheads
+158386	1	Kaun Tha - Kapkapi	Atif Aslam
+166917	3	Ito Ang Ating Sandali	Rico Blanco
+167078	2	Kaun Hoon Main	Abhimanyu-Pragya, Atif Aslam
+167873	1	Maula	Atif Aslam
+172280	3	Atikapatum	ATIKA PATUM
+195550	2	Salam Tresno	Loro Ati Official
+198776	7	Ativan	Sufjan Stevens
+211357	4	Joug	Atif Aslam
+221629	2	Neend Ati Nahi	Junoon
+225175	4	Woh Mere Bin	Atif Aslam
+231750	4	Selalu Cinta	Atiek CB
+234392	4	Alam Ng Ating Mga Puso	Rachelle Ann Go
+283276	4	Te Necesito Hoy Más Que Ayer	Alabanza Palabra Miel Santiago Atitlán
+292918	3	Awiting Sariling Atin	Florante
+297456	3	Pregones del Atiplano	Los de Jujuy
+300552	4	Ativan	Atlas Sound
+304710	2	O Saathi	Atif Aslam
+306282	2	Tehzeeb	Atif Aslam
+315302	2	Atirei O Pau No Gato - Versão Rock	Os Taualegres
+315303	3	Ativan Eyes	Ted Leo and the Pharmacists
+325740	4	Pahlawan Ning Ati	Ndarboy Genk
+328390	2	Ating Bawiin	Rannie Raymundo
+356608	5	Ang Ating Alaala	Pusakalye
+364247	1	Zemer Atik	The Jewish Starlight Orchestra
+375904	3	Lawang Ati	Deviana Safara
+380611	1	Atilio	Vetamadre
+380721	2	Bai [sa langit ang ating tagpuan]	After Image

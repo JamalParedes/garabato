@@ -1,16 +1,16 @@
-80041	3	Valkoiset tiikerit	Dingo
-143763	6	Virtaset	Tiisu
-185534	5	Tiikerin raidat	Jonne Aaron
-196073	4	As it myn tiid is	Gurbe Douwstra
-220917	1	Tiigrikutsu	Joel Steinfeldt
-227360	5	Onks Tiina kotona	Daralee
-237420	5	Suomalaisen suurin riesa on sisu	Tiisu
-259637	4	Kuollaan me kaikki	Tiisu
-278719	2	Tiikerililja	Kuningasidea
-294127	6	Uusi aika	Tiisu
-297082	6	Hammastikkukaunotar	Tiisu
-301060	3	Tiikerihai	Olavi Virta
-319100	2	Pusuttelemaan	Tiisu
-347695	2	Menkat	Tiisu
-366169	4	Tiimalasin Santaa	Eppu Normaali
-373232	3	Satulinna	Mikko Alatalo, Tiina Ruuska
+86534	3	Valkoiset tiikerit	Dingo
+153659	6	Virtaset	Tiisu
+197068	5	Tiikerin raidat	Jonne Aaron
+207918	4	As it myn tiid is	Gurbe Douwstra
+233072	1	Tiigrikutsu	Joel Steinfeldt
+239572	5	Onks Tiina kotona	Daralee
+249969	5	Suomalaisen suurin riesa on sisu	Tiisu
+272416	4	Kuollaan me kaikki	Tiisu
+291501	2	Tiikerililja	Kuningasidea
+307053	6	Uusi aika	Tiisu
+310013	6	Hammastikkukaunotar	Tiisu
+313991	3	Tiikerihai	Olavi Virta
+332031	2	Pusuttelemaan	Tiisu
+360626	2	Menkat	Tiisu
+379100	4	Tiimalasin Santaa	Eppu Normaali
+386163	3	Satulinna	Mikko Alatalo, Tiina Ruuska

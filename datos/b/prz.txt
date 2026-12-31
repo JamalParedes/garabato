@@ -1,44 +1,44 @@
-17607	3	V	Marcin Przybyłowicz
-21210	2	Przez Twe Oczy Zielone	Akcent
-29724	4	Biegnij Przed Siebie	Anna Wyszkoni
-33809	4	Lady Of The Lake	Marcin Przybyłowicz
-35944	2	Chodz, przytul, przebacz	Andrzej Piaseczny
-37749	3	przepraszam	margiela
-53294	2	Przezroczysty świat	Kwiat Jabłoni
-66541	3	Kochana	Renata Przemyk
-67124	2	Mury	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-67685	6	Prześliczna wiolonczelistka	Skaldowie
-73091	4	Przypływy	Natalia Szroeder, Ralph Kaminski
-78680	3	Przeżyj To Sam	Lombard
-81831	4	Dzieci malarzy	Natalia Przybysz
-82035	5	Family Matters	Marcin Przybyłowicz
-96992	3	Przykro mi	The Dumplings
-109227	4	Kantyczka z lotu ptaka	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-117185	1	Modlitwa o wschodzie słońca	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-125943	6	Samba Przed Rozstaniem	Hanna Banaszak
-127938	3	Wojna postu z karnawałem	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-133030	3	Odjazd	Renata Przemyk
-136546	4	Arka Noego (Arrasy wawelskie)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-141582	1	Piosenka szalonego jakiegoś przybłędy	Stare Dobre Małżeństwo
-151126	2	Syn marnotrawny	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-158167	2	Przyjaciel Wie	Krzysztof Antkowiak
-164537	3	Kuglarze	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-165153	3	Marcin Luter	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-167243	6	Strącanie aniołów	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-174573	8	Pamietasz Była Jesień	Sława Przybylska
-175696	5	Somosierra (Michałowski)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-192575	2	Przejazdem	Kayah, Pectus
-192576	6	Przytul mnie	Kombi
-210372	3	Przedszkole	Jacek Kaczmarski
-213895	5	Bal u Pana Boga	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-229023	4	Ten taniec	Renata Przemyk
-231129	4	Autoportret Witkacego (Witkacy)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-244772	2	Psalm 146	Projekt Przebudzenie
-253041	2	Pokolenie	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-269404	3	Przez sen	Natalia Przybysz
-269405	3	Przyjaciel	Andrzej Sikorowski
-271389	3	Walka Jakuba z aniołem	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
-292273	2	Przy kominku	Irena Santor
-340106	5	Niezatapialny	Projekt Przebudzenie
-348090	3	Nie Przerywajcie Zabawy	Anawa, Andrzej Zaucha
-374785	3	Tyłem Do Przodu	CF98
+18706	3	V	Marcin Przybyłowicz
+22545	2	Przez Twe Oczy Zielone	Akcent
+31607	4	Biegnij Przed Siebie	Anna Wyszkoni
+35971	4	Lady Of The Lake	Marcin Przybyłowicz
+38132	2	Chodz, przytul, przebacz	Andrzej Piaseczny
+40012	3	przepraszam	margiela
+56527	2	Przezroczysty świat	Kwiat Jabłoni
+70728	3	Kochana	Renata Przemyk
+71442	2	Mury	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+72134	6	Prześliczna wiolonczelistka	Skaldowie
+78287	4	Przypływy	Natalia Szroeder, Ralph Kaminski
+84971	3	Przeżyj To Sam	Lombard
+88418	4	Dzieci malarzy	Natalia Przybysz
+88628	5	Family Matters	Marcin Przybyłowicz
+104365	3	Przykro mi	The Dumplings
+117632	4	Kantyczka z lotu ptaka	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+125845	1	Modlitwa o wschodzie słońca	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+135205	6	Samba Przed Rozstaniem	Hanna Banaszak
+137339	3	Wojna postu z karnawałem	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+142722	3	Odjazd	Renata Przemyk
+146385	4	Arka Noego (Arrasy wawelskie)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+151456	1	Piosenka szalonego jakiegoś przybłędy	Stare Dobre Małżeństwo
+161569	2	Syn marnotrawny	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+169020	2	Przyjaciel Wie	Krzysztof Antkowiak
+175554	3	Kuglarze	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+176176	3	Marcin Luter	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+178294	6	Strącanie aniołów	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+185774	8	Pamietasz Była Jesień	Sława Przybylska
+186924	5	Somosierra (Michałowski)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+204357	2	Przejazdem	Kayah, Pectus
+204358	6	Przytul mnie	Kombi
+222427	3	Przedszkole	Jacek Kaczmarski
+226020	5	Bal u Pana Boga	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+241249	4	Ten taniec	Renata Przemyk
+243392	4	Autoportret Witkacego (Witkacy)	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+257393	2	Psalm 146	Projekt Przebudzenie
+265785	2	Pokolenie	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+282186	3	Przez sen	Natalia Przybysz
+282187	3	Przyjaciel	Andrzej Sikorowski
+284171	3	Walka Jakuba z aniołem	Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński
+305170	2	Przy kominku	Irena Santor
+353037	5	Niezatapialny	Projekt Przebudzenie
+361021	3	Nie Przerywajcie Zabawy	Anawa, Andrzej Zaucha
+387716	3	Tyłem Do Przodu	CF98

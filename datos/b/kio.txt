@@ -1,6 +1,7 @@
-56825	2	Kiosko	Porter
-131739	1	Kiosk	Rumpelstilz
-164506	1	Kiosk	Polo Hofer, Rumpelstilz
-210006	3	Oono Nadidi	Kiosk
-275606	3	Le kiosque	Gauvain Sers
-307387	4	Sua kioskilla odotan	Badding Rockers
+60213	2	Kiosko	Porter
+125881	3	Moral Kiosk	R.E.M.
+141360	1	Kiosk	Rumpelstilz
+175523	1	Kiosk	Polo Hofer, Rumpelstilz
+222049	3	Oono Nadidi	Kiosk
+288388	3	Le kiosque	Gauvain Sers
+320318	4	Sua kioskilla odotan	Badding Rockers

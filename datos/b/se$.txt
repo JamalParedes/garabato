@@ -3,793 +3,921 @@
 672	3	Tum Se Hi	Irshad Kamil, Mohit Chauhan, Pritam
 1298	2	NO SE VA	Grupo Frontera
 1519	7	No Sé Tú	Luis Miguel
-1851	3	Quiéreme Mientras Se Pueda	Manuel Turizo
-2165	3	Pa’ Dónde Se Fue	Mon Laferte
-2199	3	Se Amerita	Junior H
-2656	3	Abhi Kuch Dino Se	Mohit Chauhan, Pritam
-3087	1	Aankhon Se Batana	Dikshant
-3192	6	El Tierno Se Fue	Calibre 50
-3393	2	Que Lo Nuestro Se Quede Nuestro	Carlos Rivera
-3532	3	Y sólo se me ocurre amarte	Alejandro Sanz
-3975	5	Se...	Djavan
-4500	2	No Me Sé Rajar	Vicente Fernández
-4514	3	On se connaît	Noémie, Youssoupha
-4560	2	Quién Se Anima	Gerardo Ortiz
-5223	3	Quando o sol se for	Detonautas
-5427	2	Ya Lo Sé	Jenni Rivera
-6180	4	Ya No Sé Que Hacer Conmigo	El Cuarteto De Nos
-6243	3	Amor Se Escribe Con Llanto	Guardianes Del Amor
-6710	4	Outra Noite Que Se Vai	Armandinho
-7116	2	Bossa No Sé	Cuco, Jean Carter
-7214	3	Dil Ne Yeh Kaha Hain Dil Se	Alka Yagnik, Udit Narayan
-7461	2	La Que Se Fue	Elefante
-7599	2	No Se Lo Digas A Ella	Cuisillos De Arturo Macias
-7895	3	Usted Se Me Llevo la Vida	Alexandre Pires
-8163	3	Cuando El Amor Se Escapa	Morat
-8794	4	Taal Se Taal	Sukhwinder Singh
-9672	2	No Se Me Quita	Maluma, Ricky Martin
-9817	2	Se Me Olvidó Otra Vez	Juan Gabriel
-10002	3	Total Ya Se Fue	Los Invasores De Nuevo León
-10526	4	Ghar Se Nikalte	Udit Narayan
-10905	4	No se habla de Bruno	Carolina Gaitán - La Gaita, Daniela Sierra, Encanto - Elenco
-11099	3	Sólo Sé Que Fue en Marzo	Juan Gabriel
-11486	9	Bem Que Se Quis	Marisa Monte
-11602	1	Como Se Siente	C.R.O
-12325	3	Que No Se enteren	Juancho De La Espriella, Silvestre Dangond
-12399	5	se essa vida fosse um filme	GIULIA BE
-12736	6	Yo No Sé Qué Me Pasó	Juan Gabriel
-13059	2	Dil Se Re	A.R. Rahman, Anuradha, Chandralekha Annupamaa
-13820	2	Que se joda el viento	Marea
-13896	1	Se Acabó	Santa Fe Klan
-13897	4	Se Piovesse Il Tuo Nome	Elisa
-13898	8	Se Portaba Mal	Kany García, Mon Laferte
-14272	7	Yo Se Que Volverás	Luis Miguel
-14384	1	Anda, se feliz	Ayzak Ewan
-15318	2	No Se Perdona	NATHY PELUSO, Rels B
-15419	6	Pode Se Soltar	Jerry Smith
-15532	3	Se Acabó	Los Invasores De Nuevo León
-16237	5	Chupke Se	A.R. Rahman, Gulzar, Murtuza
-16409	2	El Pájaro Vio el Cielo y Se Voló	Los Auténticos Decadentes
-17162	4	Pra Quando Você Se Lembrar de Mim	Jota Quest
-17279	2	Se Te Ve la Tanga	Damas Gratis
-17280	6	Se telefonando	Mina
-17281	4	Se Vuelve Loca	CNCO
-18138	5	De Amor Ya No Se Muere	Gianni Bella
-19003	2	No Sé Si Es Amor	Timbiriche
-19159	5	Que No Se Apague La Lumbre	Los Invasores De Nuevo León
-19302	3	Si el Amor Se Cae	Los Cafres
-20099	2	Cuando un Amor Se Va	Leo Dan, Natalia Jiménez
-21138	4	Para Que Nadie Se Entere	Morat
-21311	3	Se Fue	El Trono de Mexico
-21312	3	Se Me Sigue Olvidando	Marc Anthony
-22351	3	Dil Se Dil	Mandar Cholkar, Shashwat Singh, Vishal Chandrashekhar
-22377	2	Dolores se llamaba Lola	Los Suaves
-23920	3	Tum Se Hi	Ankit Tiwari, Leena Bose
-25295	3	Kisi Se Pyar Ho Jaye	Anand Bakshi, Gourov-Roshin, Jubin Nautiyal
-25684	3	No Se Toca	Karina
-26009	3	Se Fue Mi Amor	Los Tucanes De Tijuana
-26010	5	Se Las Voy a Dar a Otro	Jenni Rivera
-26011	6	Se Me Va A Quemar El Corazón	Mon Laferte
-26012	2	Se Viene	Bersuit Vergarabat
-26125	5	Sólo Se Vive una Vez	Azucar Moreno
-27243	5	Dejad que las niñas se acerquen a mí	Hombres G
-27265	5	Dheere Dheere Se Meri Zindagi Mein Aana	Anuradha Paudwal, Kumar Sanu
-27998	4	Kandhon Se Milte Hain Kandhe	Hariharan, Kunal Ganjawala, Roop Kumar Rathod
-28398	4	No Se Llama Amor	Turf
-28719	5	Se Dejaba Llevar Por Ti	Antonio Vega, Ketama
-28720	2	Se Marchó	Grupo Bryndis
-28721	4	Se Me Hizo Tarde	Conociendo Rusia
-29984	4	Cuatro Meses (Que Se Te Quite Ese Orgullo)	Antonio Aguilar
-30324	3	Galti Se Mistake	Amit Mishra, Arijit Singh
-31155	2	No Me Se Rajar	Banda El Recodo
-31230	3	On se retrouvera	Francis Lalanne
-31515	5	Se Acerca Un Milagro	Chanel Novas
-31516	3	Se Ci Sarai	Lùnapop
-31517	6	Se Io, Se Lei	Biagio Antonacci
-31518	3	Se Nos Muere el Amor	Ricardo Arjona
-31519	4	Se Que Ya No Volverás	Diego Torres
-31520	5	Se Tambalea	Grupo Pegasso
-32012	2	Tumhare Aane Se	Ashu Shukla
-32223	1	Ya Se Fue	Alfredo Olivas, Pancho Barraza
-32368	2	Adónde Se Fue ?	Xtreme
-32575	3	Bedardi Se Pyaar Ka	Jubin Nautiyal, Manoj Muntashir, Meet Bros.
-33818	5	LAS HISTORIAS SE ACABAN	Eslabon Armado, Estevie
-34376	2	Phir Se Shuru	Ashu Shukla
-34636	3	Se bruciasse la città	Massimo Ranieri
-34637	5	Se Eu	Fernando Daniel, Melim
-34638	1	SE MIG	Veronica Maggio
-34639	4	Se på mig nu	Medina
-35380	2	Y Yo Ni Se Diga	Los Diablitos
-35532	2	Afou Se Vrika De S' Afino - (Part 2 - Fos)	Konstantinos Argiros
-35662	2	Aún Se Acuerda de Mí	Vicente Fernández
-36043	3	Da Se Nađemo Na Pola Puta	Neda Ukraden
-36209	8	E se domani	Mina
-37025	3	La Mafia Se Sienta En La Mesa	El Komander
-37458	4	No Dejemos Que Se Apague	50 Cent, T-Pain, Wisin & Yandel
-37929	7	Se Eu Quiser Falar Com Deus	Gilberto Gil
-37930	3	Se le apagó la luz	Alejandro Sanz
-37931	2	Se Vende Un Caballo	Vicente Fernández
-37989	4	Si Acaso Se Me Olvida	Jacobo Ramos
-38265	2	Tere Jaane Se	Anurag Vashisht
-38752	2	Ya no se Baila Como Antes	Rupatrupa
-38768	4	Yo Sé Quien Soy	Emir Sensini
-39078	4	Bamboleo / Cantinero de Cuba / Djobí, Djobá / Se Pasaban los Días / Me Va, Me Va / Mi Guitarra / Color Moreno / Ay Peregrina!	Raya Real
-40942	4	No Se Olvida	Franco De Vita, Soledad
-41923	4	Todo Se Acaba	Binomio de Oro de América
-41924	2	Todo Se Va	Grupo Marca Registrada
-42308	3	Zapata Se Queda	Celso Piña, Lila Downs, Totó La Momposina
-43025	2	Cualquiera en su sano juicio (se habría vuelto loco por ti)	Bunbury
-43270	2	Ek Ajnabee Haseena Se	Kishore Kumar
-44626	3	No Se Ha Dado Cuenta	Juan Gabriel
-44886	4	Por Que No Se Van	Los Prisioneros
-44950	2	Que Se Mueran de Envidia	Carla Morrison, Dani Martín
-45149	4	Se Eu Fosse Um Dia O Teu Olhar	Os Bandemónio, Pedro Abrunhosa
-45150	2	Se Fue Mi Paloma	Los Mismos
-45151	6	Se io fossi un angelo	Lucio Dalla
-45152	2	Se lo dejo a Dios	Banda Machos
-45153	5	Se Supone	Luis Fonsi
-45154	2	Se te nota	Los Tipitos
-45155	4	Se Tornerai	Neffa, Rocco Hunt
-45702	3	Thelo Na Se Xanado	Notis Sfakianakis
-46988	3	Cuando un amigo se va	Alberto Cortez
-47219	2	E Se...	Jeferson Pillar
-47304	5	Ese No Sé Qué	Caztro
-48754	5	No Sé Qué Me Das	Fangoria
-48941	3	Para Qué Se Quiere	Julio Jaramillo
-49286	3	Se E' Vero Che Ci Sei	Biagio Antonacci
-49287	6	Se Ha Ido	El Trono de Mexico
-49288	5	Se telefonando	Nek
-49289	3	Se Va a Terminar	Yuridia
-49313	5	Sen pituinen se	KIKI, Roope Salminen & Koirat
-49315	4	Señora Devuélvame la Pelota o Si no no Sé Qué Haré	31 Minutos, Pepe Lota
-50311	3	Ya Lo Sé Que Tú Te Vas	Vicente Fernández
-51030	9	Cinema Paradiso (Se)	Josh Groban
-51528	4	Evocaciones: Para Que Se Quiere / Desde Que Te Marchaste	Charlie Zaa
-51720	3	Gia Na Se Sinantiso	Manolis Lidakis
-52449	2	Lag Ja Gale Se Phir	Lata Mangeshkar
-52965	3	No Se Te Hizo	Guardianes Del Amor
-53001	7	Notte che se ne va	Pino Daniele
-53326	3	Que Se Mueran de Envidia	Javier Solís
-53327	3	Que Se Siente	Erreway
-53537	5	Se Está Pasando El Tiempo	Diomedes Diaz, Ivan Zuleta
-53538	4	Se non fosse per te	Max Pezzali
-53539	2	Se Supone	Alberto Y Roberto
-53627	2	Si Se Calla El Cantor	Horacio Guarany
-55277	2	Borracho Se Me Olvida	Vicente Fernández
-56886	4	La Mentira "Se Te Olvida"	Alvaro Carrillo
-56951	3	Le temps se fuit	Black Sea Dahu
-57467	3	Ni Se Nota	Jimena Amarillo
-57519	3	No Se Lo Deseo A Nadie	Viento Y Sol
-57928	2	Que Se Abran Los Cielos	Nancy Amancio
-57929	5	Que Se Sepa Nuestro Amor	Alejandro Fernández, Mon Laferte
-57930	2	Qué Se Siente	Los Del Maranaho
-58156	4	Se La	Lionel Richie
-58157	3	Se Mi Perdo Altrove	CoCo, Ernia, Mecna
-58158	6	Se Te Olvida (La Mentira)	Los Panchos
-58159	2	Se ti tagliassero a pezzetti	Fabrizio De André
-58741	2	Thelo Na Se Do	Despina Vandi, Foivos
-59225	3	Woh Chaand Kahan Se Laogi	Vishal Mishra
-59572	3	Anche Se Non Trovi Le Parole	Elisa
-60170	3	Como Se Te Fosse Perder	Anselmo Ralph, Diogo Piçarra
-60365	4	Dheere Se	The Yellow Diary
-60461	5	Dos Seres Que Se Aman	La Apuesta
-60513	4	E Se Poi	Malika Ayane
-60575	3	Ella Se Marcho	Industria del Amor
-62321	2	No Se Vive Feliz Comiendo Perdiz	Churupaca
-62588	5	Phir Mujhe Dil Se Pukar Tu	Mohit Gaur
-62729	5	Que Se Llene Tu Casa	Ingrid Rosario
-62950	3	Se Hacen Realidad	Ancud
-62951	5	Se men inte röra	Benjamin Ingrosso
-62952	2	Se Mueven las Aguas	Luis Santiago
-64451	3	Así el Amor Se Muere	Matisse
-64984	2	Como Se Curan las Heridas	Las Pelotas
-65238	4	Dokud se zpívá	Jaromir Nohavica
-65348	5	El Amor No Se Vende	El Tigrillo Palma
-65408	1	En la que el Bernat se't troba	Manel
-66293	4	Il Tempo Se Ne Va	Adriano Celentano
-66810	3	Los Domingos No Se Toman Decisiones	Pablo Alborán, Pole.
-67119	1	Mujhe Tum Nazar Se	Ali Zafar
-67441	1	Oro Sé Do Bheatha' Bhaile	The Dubliners
-67961	3	Se avessi saputo	Frah Quintale
-67962	1	Se Cansó de Esperar	Grupo Trinidad
-67963	2	Se Essa Rua Fosse Minha	Anne Liz
-68793	3	Todo se va	Xavibo
-69249	4	Y Se Llama Perú	Arturo "Zambo" Cavero, Oscar Avilés
-70240	2	Como Se Bailan Los Tangos	Melendi
-72311	5	Maribel Se Durmió	Spinetta Jade
-72769	4	Ola Odigoun Se Sena	Despina Vandi, Foivos
-73376	8	Se Amaban	Luis Miguel
-73377	3	Se Eu Corro	A Banda Mais Bonita da Cidade
-73378	3	Se Nos Fue El Amor	La Barra
-73379	5	Se Solo Potessi	Cranio Randagio
-73380	5	Se Te Olvida	Ramona
-73924	2	Tes yeux se moquent	Louise Attaque
-74717	2	Y se fue	La Pegatina
-76069	4	Donde El Viento Se Acuesta	Sinkope
-76070	2	Donde las Aguilas Se Atreven	Attaque 77
-77695	2	Llorando Se Fue	Tropicalísimo Apache
-78232	2	No Se Porqué	Los Chichos
-78432	1	Óró sé do bheatha 'bhaile	Celtic Woman
-78718	4	Que Se Llama Soledad	Joaquín Sabina
-78996	2	Se Escapa Tu Amor	TINI
-78997	4	Se poi domani	LDA
-79112	2	Si la mer se dechaine	Dena Mwana
-81607	4	De Amor Ya No Se Muere	Sergio Dalma
-81608	4	De Eso Se Trata	SAAVEDRA
-83232	2	La que se fue	Pedro Infante
-83647	2	Matar Se Me Olvida	Sinkope
-84006	2	No Se Que Tienes Tu	Diomedes Diaz, El Cocha Molina
-84372	2	Porque Se Fue	Los Acosta
-84444	1	Que se me va de las manos	Ella Baila Sola
-84445	2	Que Tal Se Siente	Remmy Valenzuela
-84729	5	Se casser	Styleto
-84730	3	Se Dio Mono Matia	Anastasios Rammos
-84731	1	Se Necesita	Memphis La Blusera
-86171	2	Yo No Sé	Mati Gómez, Nicky Jam, Reik
-86367	3	Aap Se Mausiiquii	Himesh Reshammiya, Manoj Muntashir
-86412	4	Ah, Ya Sé (Si la Miro Mañana)	Juan Gabriel
-86849	3	Bimba se sapessi	Sergio Caputo
-87339	3	Cuando Todas las Historias Se Acaban	Leire Martinez, Maldita Nerea
-87742	3	Ella Se Muere	Victimas Del Doctor Cerebro
-89598	2	Maine Dil Se Kaha	KK, Neelesh Misra
-89939	4	Nasloni se	Matija Cvek, Matija Dedić
-90047	2	No Se Amar	Joan Sebastian
-90048	2	No Se Ha Dado Cuenta	Banda MS de Sergio Lizárraga
-90049	3	No Sé Si Es Amor	Reik
-90388	5	Phoolon Ke Rang Se	Kishore Kumar
-90545	5	Quando L'Amore Se Ne Va	Mannarino
-90563	2	Quién No Se Ha Besado en Mardel?	Estelares
-90840	1	Se Hubiera Ido Sola	Los Yonic's
-90841	3	Se ilden lyse	Sissel
-90842	6	Se Me Van Las Ganas	Alejandro Fernández
-90843	1	Se Te Olvidó	Ana Mena, Deorro
-90844	5	Se tu non torni	Miguel Bosé
-92001	3	Un río que se va	Colectivo Panamera
-92896	2	Amor con Amor se Paga	Jorge Negrete, Pedro Vargas
-92904	5	An Tha Se Chaso	Notis Sfakianakis
-93349	2	Brigante se more	Eugenio Bennato
-94149	3	El Fuego No Se Apagará	Iglesia Rey De Reyes & Claudio Freidzon
-95635	5	La Vida Se Gasta	La Maravillosa Orquesta del Alcohol, Rober del Pyro, Victor Rutty
-96174	3	Mer enn du kan se	Ida Celine
-96207	6	Mi Espíritu Se Fue	Pescado Rabioso
-96743	4	Ouviu-Se Falar - Extra - Turne Internacional	Charlie Brown Jr.
-97329	4	Sé de un lugar	Triana
-97330	3	Se Le Va	La Vela Puerca
-97331	3	Se lo senti lo sai	Jovanotti
-97332	4	Se Trata De Ti	Forgiven
-97498	1	Sjećaš li se one noći	Haris Dzinovic
-97590	3	Solta-se o beijo	Ala Dos Namorados
-98582	2	Vem får nu se alla tårar?	Wilmer X
-99100	4	Zatímco se koupeš	Jaromir Nohavica
-99194	3	A los Que Se Han Apagado	Eterna Inocencia
-99231	2	Aane Se Uske Aaye Bahar, Pt. 2	Mohammed Rafi
-100742	3	En el Amor No Se Manda	Carlos Rivera, Yuridia
-101092	3	Fuir le bonheur de peur qu'il ne se sauve	Jane Birkin
-101618	2	Hvis Bare Jeg Kunne Se	Micky Skeel
-101779	3	I'se the B'y	Great Big Sea
-102877	4	Melodia Que No Se Va	Ely Guerra, Lost Acapulco
-103341	4	Od Višine Se Zvrti	Siddharta, Vlado Kreslin
-103737	2	Que Se Jodan	Asto Pituak
-103778	2	Raja KO Rani Se	Alka Yagnik, Udit Narayan
-104048	3	Se Essas Paredes Falassem	Dance of Days
-104049	3	Se Está Muriendo Un Corazón	Los Invasores De Nuevo León
-104050	2	Se Fue al Cielo	Intoxicados
-104051	5	Se Lo Dejo Al Tiempo	Los Daniels
-104052	2	Se Pira Sovara (Diva) (Sidi Mansour)	Irini Merkouri, Sarbel
-104053	2	Se Te Nota	Sandro
-104054	3	Se Te Olvida	Supernova
-106089	3	Ah, Se Eu Vou	Roberta Sá
-106394	3	Až to se mnu sekne	Jaromir Nohavica
-106895	2	Canta y Sé Feliz	Peret
-107302	3	De Hacerse Se Va a Hacer	Los Tres
-107431	3	Dios Se Mueve	Juanpa Y Lenny
-107629	3	El amor no se explica	Vanesa Martín
-107661	6	El Verbo Se Hizo Carne	Marcos Vidal
-107801	2	Evo zaklecu se	Bijelo Dugme
-110261	4	Nika se perimeno	Gjon Delhusa
-110863	3	Que Los Cielos Se Abran Hoy	Marco Barrientos
-111219	3	Se acorta mi existir	Ulpiano Vergara
-111220	5	Se fendre les joues	Da Silva
-111221	4	Se Me Acaba	Morbo
-111222	4	Se Nos Escapa	Nil Moliner
-111223	3	Se parlassero di noi	Riki
-111224	2	Se perdo anche te	Gianni Morandi
-111225	5	Se Vuoi	Phil Collins
-111432	3	Smijem Se	Jinx
-112301	3	Todo Cambia (Y Todo Se Termina)	Diego Torres
-114084	3	Capturado	La Dama Se Esconde
-115717	2	Hle, Jak Se Perou	Karel Kryl
-116784	4	Lo Que No Se Olvida	NADIE
-116833	6	Los Amigos no se Besan en la Boca	Ana Guerra, Lasso
-117192	2	Mon âme se repose	Taizé
-117472	1	No Se Puede Vivir Sin Amor	Sindrome
-117715	1	Oom Faan se Plaas	Refentse
-117718	2	Op Blouberg Se Strand	Laurika Rauch
-117880	2	Pero Se Fue	Pesado
-118096	3	Rada se miluje	Karel Plíhal
-118429	5	Se Acaba	David Bisbal
-118430	3	Se Me Esta Escapando	ABBA
-118431	1	Se Me Fue Mi Vida	Rikarena
-118432	5	Se Perdo Te	Patty Pravo
-118600	3	Si Se Callase el Ruido	Ismael Serrano, Rozalén
-118749	2	Sólo se vive una vez	Gabinete Caligari
-119738	3	Tu Is Tarah Se Mere Zindagi Main	Mohammed Rafi
-119756	1	Tum Hi Se	Lucky Ali
-121755	3	Cuando El Amor Se Acaba	José Feliciano
-123615	2	Il faut qu’on se donne	Zaz
-124021	5	L'hiver se meurt	Gab Bouchard
-125224	5	On se sait par cœur	Calogero, Clara Luciani
-126006	1	Se Min Kjole	Alberte Winding
-126172	2	Si Se Puede	Dagoberto "El Negrito" Osorio
-127988	3	Y Sin Embargo...Se Apaga el Sol	Iskander
-128531	5	Apo Asteri Se Asteri	Panos Kiamos
-129262	4	Chissà se in cielo passano gli Who	Ligabue
-129384	4	Cómo Sé	Julieta Venegas
-129505	4	Cuando se ama - Sei que me amavas	Laura Pausini
-129966	4	El Amor Se Va (Et L'Amour S'En Va)	Joe Dassin
-130005	5	El valor que no se vé	Laura Pausini
-130016	5	Ella Se Llamaba Marta	Leonardo Paniagua
-131477	6	Is Mod Se Jate Hain - Duet	Kishore Kumar, Lata Mangeshkar
-131878	4	Las cosas se me olvidan	Arnau Griso, Despistaos
-132465	5	Meni se ne svira	Svemirko
-132999	1	Nuestro Amor Se Acaba	R.K.M & Ken-Y
-133925	1	Se Eu Pudesse Voltar	Os Quatro e Meia
-133926	3	Se Tudo Fosse Fácil	Michel Teló, Paula Fernandes
-135153	2	Ti se ljubis, na tako dobar nacin	Bajaga & Instruktori
-135217	5	Todo Se Muere	Pignoise
-135255	9	Tout le monde se presse	Sanseverino
-135351	6	Tvoje lice se promijenilo	Yammat
-135467	2	Us Mod Se Shuroo Karen	Chitra Singh, Jagjit Singh
-135936	3	Ya Lo Se	NATTI NATASHA
-136461	3	Anche se	Bull Brigade
-137150	4	C'qui vient d'se passer	eXterio
-137999	3	E o Mundo Não Se Acabou	Adriana Calcanhotto
-138088	1	Ella No Se Me Olvida (Señor Cantinero)	Viento Y Sol
-139811	3	Kad Se Neko Nečem Dobrom Nada	Obojeni Program
-139980	6	La neve se ne frega	Ligabue
-140279	3	Lo Que el Viento Se Dejo	Mägo de Oz
-140957	2	Napile Se Ulice	Bijelo Dugme
-141280	4	On se plaît	Patrick Bruel
-141758	1	Que Se Joda!	La Banda Algarete
-141761	3	Qué Triste Se Te Ve	José Luis Perales
-142040	3	Run Run Se Fue Pa'l Norte	Los Jaivas
-142159	2	Se Acaba Todo	Vale
-142160	4	Se Despierta	La Vela Puerca
-142161	2	Se Siente Bien	Dragon & Caballero
-142308	4	Si el Mundo Se Acabara Hoy	Caztro
-142314	5	Si Se Calla El Cantor	Mercedes Sosa
-142874	6	Te Hago el Amor / Si Te Vas / El Amor Se Fue	Kekelandia, Roman El Original
-143338	2	Ti amo anche se sei di Milano	Fabrizio Moro
-143530	4	Tu Tren Se Va	Draco Rosa
-145327	2	Breyten Se Brief	Jan Blohm
-146333	2	El Amor Se Fue	Baby Ranks
-148212	2	Kom og se	Storsalen menighet
-148434	2	Les Blessures qui ne se voient pas	Florent Mothe
-148811	6	Maggio se ne va	Pino Daniele
-149345	2	Nilanjana I Se Pratham Prem	Nachiketa Chakraborty
-149388	1	No Se Detiene	Memphis La Blusera
-149389	3	No se Puede Morir por Dentro	Wilkins
-149875	1	Planeti se vrtijo	KOKOSY
-150429	4	Se Alltid Lyst På Livet	Lillebjørn Nilsen
-150430	2	Se Busca (Procura-Se)	Roberto Carlos
-150431	2	Se Chove	Treixadura
-150432	3	Se Eu Soubesse	C4 Pedro
-150433	3	Se on salaisuus	Rainer Friman
-150434	3	Se Oyen Ángeles	Iglesia de Cristo Ebenezer Honduras
-150435	2	Se repite la historia	Costumbre
-150581	3	Si Se Calla el Cantor	Camilo Sesto
-150623	2	Sin que se note	Alejandro Sanz
-150771	4	Solo se trata de vivir - Vivo en el Teatro Opera	Juan Carlos Baglietto, Silvina Garre
-151263	5	Tere Bina Zindagi Se	Kishore Kumar, Lata Mangeshkar
-151935	5	Un'Altra Notte Se Ne Va	Zero Assoluto
-151937	3	Un Amor Que Se Va	Raulin Rodriguez
-152871	2	Aldri se oss tilbake	Oslo Ess
-153972	2	Cosas que no se pagan con dinero	Marlon
-154055	1	Cuando Se Muere Un Niño	Los Tigres Del Norte
-154083	3	Da Smo Se Voljeli Manje	Jinx
-154323	5	Diwano Se Mat Poochho	Mukesh
-154608	7	El Tren Se Va	Nino Bravo
-156185	3	Jab Tere Sheher Se	Ali Zafar
-157511	2	Niko Se Ne Smije Kao Ti	Klapa Kampanel
-157558	5	No Se Encuentra	Duelo
-158197	1	Pyar Hua Chupke Se	Kavita Krishnamurthy
-158213	4	Que Se Abran los Cielos	Marcos Yaroide
-158643	3	Se Acabó	La Secta AllStar
-158644	5	Se non te	Laura Pausini
-158645	2	Se Quiere Venir	Los Planetas
-158646	5	Se Thelo San Trelos	Sakis Rouvas
-158647	4	Se Tiran Conmigo	Omar Mollo
-158810	4	Si No Pudo, Pues No Se Pudo	Aterciopelados
-158969	3	Sola Se Va	Vico C
-160212	3	Vrime Da Se Pomirim Sa Svitom	Gibonni
-160951	5	Aaj Se Pehle Aaj Se Jyada	K. J. Yesudas
-162073	3	Come Se Provassi Amore	The Zen Circus
-162109	3	Con dos que se quieran	Amaury Pérez
-162153	2	Čovek za koga se udala Buba Erdeljan	Djordje Balasevic
-162614	1	E Le'o A'u Se Fufulu'ulo	Mr Cowboy
-162703	2	Ella Se Fue	Yordano
-162746	4	Enganchados (Traicionero Corazón / Se Llamaba Marta / Salir Solita)	Grupo Trinidad
-165268	3	Mi Amor Se Fue	FLORIAN, Zoe Gotusso
-165519	2	Nada Se Me Olvida	Joan Sebastian
-165684	2	No Se Parece	Dulce María
-165938	4	Oo se kun oot	Paperi T, SANNI
-166705	2	Se Abren Los Cielos	Dahaira, Egleyda Belliard
-166706	4	Se mi ami davvero	MINACELENTANO
-166707	2	Se non ami	Nek
-166708	3	Se Que Hay Algo Más	Diego Torres
-166709	3	Se Que Volverás	Damas Gratis
-166710	2	Se ti tagliassero a pezzetti	The Leading Guy
-166711	2	Se Tudo Mudar	Diana Lima
-166712	3	Se Venden Guerras	Envidia Kotxina
-167438	1	Te noci smo se potukli zbog nje	Kiki Lesendric
-167449	3	Tee se itse	Maustetytöt
-168840	2	Yeshu Ke Naam Se	Yeshua Ministries
-168850	3	Yo No Se Que Me Han Hecho Tus Ojos	Luciano Pereyra
-169325	5	Alors on se raccroche	Natasha St-Pier
-170021	4	Buon Natale (Se Vuoi)	Eros Ramazzotti
-170817	5	Donde No Se Lee	Spinetta Y Los Socios Del Desierto
-173020	1	Kya Se Kya Ho Gaya Bewafa	Mohammed Rafi
-173050	5	La Juventud Se Va	Sandro
-173326	1	Lisa Se Klavier	Koos Kombuis
-174168	2	Niin paljon se sattuu	Kirka
-174412	3	On se retrouvera	Les Frangines
-174620	3	Pas se voir	Louise Attaque
-174734	1	Polta se pois	TIPPA
-174884	3	Que el Letrista No Se Olvide	Canario Luna, Jaime Roos
-174885	2	Que No Se Duerma El Fueyista	Luciano Pereyra
-174887	3	Que se te escapa el negro	Ella Baila Sola
-175287	4	Se Te Olvida	Los Panchos
-175288	2	Se Va	Embajada Boliviana
-175986	4	Sus Ojos Se Cerraron	Carlos Gardel
-176619	1	Ti chiamerò Sam (Se suoni bene)	Ligabue
-176844	6	Tvoje Lice Se Promijenilo	Detour
-176878	2	Un amor cuando se va	Jorge Veliz
-178131	3	Ankhiyon Ke Jharokhon Se, Pt. 2	Hemlata
-178221	2	Asmaa Se Bhi	Amit Kamble
-178732	1	Bueno Es Alabarte/En El Cielo Se Oye/Asi Se Alaba a Dios	Ricardo Rodriguez
-179866	6	Este Amor Ya No Se Toca	Yuri
-180828	2	Holka Se Psem	Dukla
-183219	3	On se comprend sans parler (Let's Go Home Together)	Alliel, Ella Henderson
-184163	6	Se Fue el Amor	Emanuel Ortega
-184164	4	Se Fueron los Amigos	Los del Fuego
-184165	6	Se piangi, se ridi	Bobby Solo
-184166	9	Se Tu Non Ci Fossi (Finale) - Da "Pocahontas"/Colonna Sonora Originale	Manù, Massimo Di Cataldo
-184943	3	Taky Jsem Se Narodil Bos	Olympic
-185945	1	Vrijeme Je Da Se Krene	Majke
-188641	5	E se domani ti portassi al mare	Negramaro
-188712	4	El Enano Se Va del Circo	Los Caligaris
-188737	4	El Tiempo Que Se Va	Los Bunkers
-190261	3	Ii (Siellä on se joki)	Frederik
-191933	2	No Se Pué Aguantar	Peret
-191934	2	No Sé Quién Soy	Miriam Rodríguez
-192482	3	¿Por Qué Se Nos Murió?	Moderatto
-193040	5	Se Eu Voltar	Os Bandemónio, Pedro Abrunhosa
-193041	3	Se ikuista on	Ilkka Salo, Mona Carita
-193042	7	Se mi aggiungerai	Checco Zalone
-193043	6	Se Tudo Pode Acontecer	Arnaldo Antunes
-193208	1	Si Se Oui	Kassav', Patrick Saint-Eloi
-195761	5	Al Abuelo Que Se Va	Mario Bofill
-196821	3	Chalo Ek Baar Phir Se	Mahendra Kapoor
-197139	2	Cuando las Estrellas Se Apaguen (Gloria Y Honra)	Julissa
-200051	3	Lo Que Nace Se Apaga	Dani Martín
-200601	3	Možná, že se mýlím	Jaromir Nohavica
-200867	1	No Se Les Da	No Te Va Gustar
-201743	2	Rola se ...	Big Foot Mama
-201940	3	Se Alza El Trueno	Los Suaves
-201941	4	Se Dejaba Llevar por Ti	Diego Torres
-201942	4	Se m'accogli	Pier Angelo Sequeri
-201943	2	Se mi sposo	J-AX
-201944	3	Se Oculta El Sol Muere Una Flor	Elia y Elizabeth
-201945	3	Se Perde	Dibob
-201946	3	Se Tienen Rencor	Nepentes
-203572	5	Unas Veces Se Gana y Otras Se Pierde	Amaral
-204237	3	Yo Se Que Te Amo	Armando Manzanero Y Su Piano
-204686	1	Allende Vive (Y Yo Se Donde)	Jorge González
-205663	6	Chiedimi se sono felice	Samuele Bersani
-205974	3	Cuatro direcciones	La Dama Se Esconde
-206480	2	El Amor No Se Mide	Los Tigres Del Norte
-206527	2	Ella Se Fue	Sur 16
-208222	2	Jeevan Se Bhari Teri Ankhen	Kishore Kumar
-208485	2	La Foto Se Me Borró - Bachata	Elvis Crespo, Ryan Milo
-209107	2	Malata Bambareku Se	Clarence Wijewardena
-209725	3	No Te Apartes de Mi (Não Se Afaste de Mim)	Roberto Carlos
-209857	4	Od visine se zvrti	Martin Krpan
-210439	2	¿Quién se acuerda de ti?	Mikel Erentxun
-210791	1	Sanja se ti ne	Big Foot Mama
-210856	5	Se l'aura spira tutta vezzosa, F7.15	Clematis, Girolamo Frescobaldi, Leonardo García-Alarcón
-210857	2	Se Me Hizo Piedra El Alma	Julio Preciado Y Su Banda Perla Del Pacifico
-210858	2	se mi aiuti	sangiovanni
-210859	3	Se non avessi te (È la verità)	Umberto Tozzi
-210860	2	Se Te Amo	Quinta Do Bill
-210861	2	Se Ti Potessi Dire	Vasco Rossi
-213482	2	Ahora Sé Cuanto Te Quiero	Heleno
-213668	2	Anche Se Oggi Piove	Zibba & Almalibre
-213841	6	Ayer se fue	Rodrigo Rojas
-217965	7	Maribel Se Durmió	Luis Alberto Spinetta
-219141	2	Que Se Mueran Los Feos	Cachureos
-219408	4	Run Run Se Fué Pa'l Norte	Javiera & Los Imposibles
-219508	1	Sarakti Jaye Hai Rukh Se Naqab Aahista Aahista	Jagjit Singh
-219564	3	Se Exalta Nuestro Dios	Marcos Witt
-219565	4	Se jokin alkaa	Kari Tapio
-219566	3	Se ti sfigurassero con l'acido	Management
-219567	3	Se viimeinen	Samuli Edelmann
-220261	4	Svi Moji Punti Kad Se Zbroje	Gibonni
-220986	2	Todo se olvida	Carlos Baute
-221282	3	Venner kom og se	Bamses Venner
-222478	4	Aquells Que Se'n Van	Xanguito
-223944	3	El barco que se hunde	Tommy Torres
-225959	3	La noche se muere	Los Suaves
-226628	5	Medley: A Esa/Ahora Decide/Valiente/Me Hace Falta una Flor/El Amor No Se Puede Olvidar/Hermanos, En Lo Bueno y en Lo Malo	Pimpinela
-226700	2	Mil Jaan Se Kabhi	Lucky Ali
-227118	3	No Se Ingles	Pappo's Blues
-227766	3	Que Se Vayan Ellos	Piero
-228189	2	Se Fue	Banda XXI
-228190	3	Se Fue El Dolor	Chetes
-228191	3	SE KUKA OIKEESTI OOT	eetu
-228192	3	Sé Mi Nena (Be My Baby)	Sui Generis
-228193	2	Se osa joka rikkoo	Sara
-228194	10	Se Voce Me Ama	Melody Gardot
-228195	4	Se Vuoi Uccidimi	Zero Assoluto
-229031	4	Tere Mar Khane Se	Ernest Mall
-229965	3	Vse Se Da	Vlado Kreslin
-230675	1	A la luna se le ve el ombligo - Fito & Fitipaldis- 2 son multitud	Andrés Calamaro, Fito y Fitipaldis
-230972	3	Anche se fuori è inverno	Deborah Iurato
-230973	3	Anche se non voglio	Dente
-233680	6	Hosanna - Sé Exaltado	Coalo Zamorano
-236161	7	Pero Yo Sé	Adriana Varela
-236784	3	Se deg ikke tilbake	Razika
-236785	3	Se on koronaa	Klamydia
-236786	3	Se ti immigra dentro al cuore	Checco Zalone
-236787	3	Se Va	Kapanga
-236984	3	Sin Quererlo Mi Alma Se Desangra	Eterna Inocencia
-238188	6	Todo se devuelve	El Cruce
-239280	3	Acaso No Se Da Cuenta Nadie	Turf
-239496	3	Amor Con Amor Se Paga	Gusi
-239672	3	Aunque Se Resistan	Los Violadores
-240202	2	Calma - Cuando Se Levante el Mar	Israel Garabito
-240634	5	Cuando me miras (Ya no sé que hacer)	Alexander Acha
-240637	2	Cuando un Amor Se Va	Los Cadiz
-240687	2	Danes Se Mi Nea Da	Alo!stari
-241085	1	El amor no se hace	Gabo Ferro
-241859	2	Halley se Komeet	Robbie Wessels
-244213	2	No Sé Qué Hacer Con Mi Vida	Amaral
-244976	4	Río y no sé por que	Los Suaves
-245197	5	Scusa Se Non Piango	Negramaro
-245198	4	Se	Le Vibrazioni
-245199	2	Se Abren los Cielos	Jose Luis Reyes
-245200	2	Se Apagaron los Faroles	Los Palmeros de Rancagua
-245201	3	Se Busca	Alux Nahual
-245202	6	Se En Stjerne	Caroline Henderson
-245203	2	Se Io Fossi Il Giudice	Afterhours
-245204	7	Se um Dia Eu Tiver Você (Supersolo)	Twister
-246750	4	Un Amor Que No Se Olvida / Si Quieres Mi Amor / Amor Verdadero / Donde Quieras	Los del Fuego
-247377	3	Woo Sé Mama	Paul Weller
-248025	3	Antes Que Se Acabe el Día	Luis Enrique Ascoy
-248741	3	Chissà Se Nevica	Mango
-248975	3	Cuando Mi Vida Se Acabe	Los Puesteros
-249129	2	Des je t'aime qui se perdent	Jenifer
-249737	1	Faut Se Le Dire	Louise Attaque
-251140	5	Jab Pyar Kisi Se Hota Hai - Male Vocals	Mohammed Rafi
-251544	6	Le kaj se skriva...	Neisha
-251927	1	Ma Se "Song"	Dozi
-252371	3	Nada Se Repete	Teago Oliveira
-252680	2	Olha a Noiva Se Vai Linda	Tais Quais
-252768	3	Oo se kun oot - Vain elämää kausi 7	Juha Tapio
-252789	1	Oro Se Do Bheatha Bhaile	The Clancy Brothers, Tommy Makem
-252854	2	Pa´l Que Se Va	Alfredo Zitarrosa
-253140	1	Pubi, usidma se	Iztok Mlakar
-253414	2	Run Run se fue pa'l norte	Inti-Illimani
-253438	3	S tobom bih se opet napio	Haris Dzinovic
-253561	4	Se apagan las luces	Alerta Pachuca
-253562	5	Se jokin sinulla on	Badding Rockers
-253563	2	Se la mia pelle vuoi	Lucio Battisti
-253564	1	Se Quema el Rancho	Cuarteto Leo
-253565	3	Se Rompe el Pasto	Estelares
-254212	5	Tadbeer Se Bigdi Huyi Taqdeer	Geeta Dutt
-254995	3	Tuo se mulle	Johanna Kurkela
-256326	3	Así se hacen los chismes	El Tri
-256366	4	Ay No Se	Vale Acevedo
-257603	3	Donde Se Esconden	Las Pelotas
-259655	3	La Canzone Che Se Ne Va	Zucchero
-259704	3	La Rumba No Se Aprende A Tocar En 7 Dias	Descemer Bueno, Xavi Turull
-260744	4	No Sé Si Es Cierto	José Luis Perales
-261348	5	Que No Se Acabe	Marcos Yaroide
-261738	3	Se Ena Fili Sou	Nikiforos Vithoulkas
-261739	2	Sé Fiel	Brotes de Olivo
-261740	3	Se finisse qui	Mia Martini
-261741	3	Se mig idag	Nordman
-261742	5	Se no Céu Não Tem Cerveja	Cueio Limão
-261743	5	Se Que No Volveras	Los Iracundos
-261744	2	Se Te Nota	Carlos Right
-261745	2	Se va a poner muy lindo	Zambayonny
-261920	4	Si Se Calla El Cantor	Los Huayra
-263063	3	Todo se vale	El Tri
-265530	3	Dios Se Ha Vuelto Loco	Martín Valverde
-267715	5	Kuka on se oikea	Ressu Redford
-267764	5	La Pagaras / La Nueva Luna Se Va	La Nueva Luna
-269453	3	Que Se Enteren	La Pandilla
-269642	2	Romperé / La Cita (La Carta) / Casi la Mato / Te Felicito / Se Que Vas a Llorar / Amor Infiel / No Te Pareces a Nadie / Ni Tu, Ni Yo / Soy Yo / A Que Vuelve / Quererte a Ti / Mi Mundo Tú	La Barra
-269800	1	Se Chanto	Lou Dalfin
-269801	4	Se Dest	The House of Love
-269802	2	Se Eu Não For	Michel Teló
-269803	5	Se fosse per me	Blue Virus, Jack Sapienza
-269804	5	Se stasera sono qui	Wilma Goich
-269805	3	Se Va la Voz	Skapaltata
-269806	4	Se Van	Juan Fernando Velasco
-270991	3	Ti se meriton	Endri & Stefi
-271716	2	Woh Dil Kahan Se Laoon	Lata Mangeshkar
-273049	2	Chissà Se Stai Dormendo	Jovanotti
-273301	5	Cuando Se Acaba El Amor	Los Yetzons
-273388	1	De Amor Nadie Se Muere	Espantosas X
-275082	5	Il se fait tard	Françoise Hardy
-276371	5	Nada Se Compara	Gamaliel Ruiz
-277084	2	Puerto Montt / Iracundo / Todo Terminó / Calla / Retén La Noche / Va Cayendo Una Lágrima / El Desengaño / Es La Lluvia Que Cae / Tu ya No Estarás / Yo Se Que No Volverás / Felicidad Felicidad / La Bambola / El Domingo / El Juguete / ...	Los Iracundos
-277501	2	Se oikea	Jenni Vartiainen
-277502	3	Se Que el Tiempo	Peligrosos Gorriones
-277503	4	Se Sei L'Amore	Negrita
-277504	2	Se ti sposassero	Dutch Nazari
-277505	5	Se Va	Ricky Espinosa
-279654	5	Zara Nazron Se Kah Do Ji	Hemant Kumar
-280449	1	Borracho No Se Puede Conducir por la Ciudad (Peligrosos Sociales)	Kaka de Luxe
-281062	6	Delam se, delam se	Jan Plestenjak
-281798	1	(Gde) Možemo Se Sresti	Boye
-282219	3	Heridas Que Se Curan	Horacio Palencia
-282810	4	Intanto er sole se nasconne	Il Muro Del Canto
-283363	2	Life Per Se	Nick Cave & The Bad Seeds
-283787	1	Mi Morena Se Fue	Joan Sebastian
-283813	4	Mikä laulaen tulee, se viheltäen menee	Irwin Goodman
-284647	3	Popurri Mustang Mix: Ma Vie / No Tiene Edad / Capri Se Acabo / Yo Que No Vivo Sin Ti / Los Dos Tan Felices / Los Jovenes	Los Mustang
-284770	2	Que Se Mueran Las Feas	Grupo Mojado
-284826	2	Ran Dunuke Mala Se	Clarence Wijewardena
-285133	3	Scusate se non piango	Daniele Silvestri
-285134	6	Se adesso te ne vai	Massimo Di Cataldo
-285135	6	Se Ha Enredado En Tu Cabello	Ismael Serrano
-285136	5	Se Me Aproximar	Cláudia Pascoal, Mariana Norton, Tiago Bettencourt
-285137	3	Se Me Escapa De Las Manos	Grupo Abracadabra
-285138	4	Se Puede	Marilina Ross
-285139	2	Se Você Estiver Aqui	Cueio Limão
-286562	6	Un cœur qui se bat	Pierre Rapsat
-287511	3	Alguien Que Se Cruce en Mi Camino	Los Iracundos
-288424	4	Come se	Daniele Silvestri
-288631	2	De Amor Nadie Se Muere	NeiNei
-289957	2	Hoy Se Casa Mi Amor	Jorge Luis Cabrera
-290719	6	Kuutamolla (Se ei mene pois)	Pauli Hanhiniemi
-291722	3	No Sé Lo Que Me Da	Los Iracundos
-292310	4	Que Se Pare la Comparsa	Comparsa La Azotea
-292659	3	Se Buscan Brujas	RELIQUIAS
-292660	2	Se calienta	M-Clan
-292661	5	Se Jesus Comigo Estiver	Grupo Logos
-292662	2	Se non scopiamo con questa…	Cornoltis
-292663	3	Se Quien Soy Yo	Danilo Montero
-292664	2	Se suelta en el aire	Alerta Pachuca
-292727	5	Shaam Se Pehle Aana	Alamgir
-292812	4	Si Mi Corazón Se Pierde	Bandana
-292818	2	Si un Amor Se Va	Los Cadiz
-292830	6	Siempre Se Vuelve a Buenos Aires	Sandra Mihanovich
-292844	3	Silloin se soi	Klamydia
-293340	2	Tant d'amour qui se perd	Maurane, Salvatore Adamo
-296132	4	Demain l'on se marie (La chanson des fiancés)	Jacques Brel
-296208	3	Die Weduwee Se Kruik	Lucas Maree
-296310	8	Donde Se Esconden Los Angeles (Dove Si Nascondono Gli Angeli)	Eros Ramazzotti
-296471	5	El Refran Se Te Olvido	Celina Y Reutilio
-296537	3	Esta Noche No Se Duerme	Los Suaves
-298364	2	Llorando Se Fue	Grupo Chiripa
-299059	2	No sé estar enamorado	Jarabe De Palo
-299941	4	Se	Ismo Alanko
-299942	5	Se 101	Ace Troubleshooter
-299943	3	Se Fue	Alberto Y Roberto
-299944	2	Se ne va	Fadi
-299945	2	Se Van	Tranzas
-300078	7	Si Se Apaga Mi Voz	Ricardo Montaner
-300081	5	Si Tus Besos Se Van	Los Saylors
-302440	5	Bambai Se Aaya Mera Dost	Bappi Lahiri
-303046	5	Como Se Achica la Vida	Chaqueño Palavecino
-303148	2	Cuando Se Me Escape El Alma	Los Chalchaleros
-304217	3	Hasta que se acostumbre a la oscuridad	M-Clan
-306439	4	Pensando no se llega a ná	Josele Santiago
-306940	4	Se Casaron Las Chicas	Pedro Guerra
-306941	3	Se laisser embarquer	La Rue Kétanou
-308182	2	Un Gran Querer No Se Olvida	Grupo Trinidad
-308316	1	Vriendskap Se Water	Jak de Priester
-309022	3	Ako Se Napijem Do Smrti	Urban & 4
-309148	2	Añoranzas / La Sixto Violín / Si de Cantar Se Trata / Piel de Rancho / Aspa Sumaj / Chacarera del Finado	Los Chalchaleros
-309798	3	Como Se Pasa La Vida	Alberto Plaza
-310104	3	Donde Se Gesta el Amor	Raly Barrionuevo
-311674	5	La Historia Se Repite	Ventilader
-312540	1	No Se Puede	Alfredo Zitarrosa
-313055	2	Que Lo Gris Se Convierta en Azul	Jesus Cifuentes, La Guardia
-313325	2	Sé Cómo Fui Creado	Muertos una vez
-313326	3	Sé de Mi Ser	Generacion De Jesus
-313327	2	Se mig	Ida Redig
-313328	3	Se tu sei il cielo	Angelo Branduardi
-316444	3	El Amor Se Va	Rikarena
-316451	3	El Cielo Se Rompe	Luis Albert Segura
-316470	2	El Tonto Que Se Fue Ayer	Los Rehenes
-316931	4	Govori Se da Me Varas	Zvonko Bogdan
-318067	4	Lo Se, No Lo Se	Expulsados
-318617	3	No Sé Vivir	Verano del 98
-319117	3	Que Se Callen	Antonio Orozco
-319389	3	Se alumbra la vida	Illapu
-319390	4	Se non ti posso avere	Elisa Botta, The Vad Vuc
-319391	2	Se Ríe De Mi	Alejandro Lerner
-320305	3	Tout le Monde se Fout des Fleurs	Stereo Total
-320354	3	Tu tiempo se acaba	Pier
-320359	1	Tumi Aar Nei Se Tumi	S. D. Burman
-320513	3	Vivi ogni attimo come se fosse l'ultimo	Sonohra
-321895	2	Che vuoi che sia se t'ho aspettato tanto	Mia Martini
-322028	3	Como Si los Pianos Se Afinaran Solos	Egon Soda
-322045	4	Contigo Se Me Fue La Vida	Pablo Tamagnini
-322111	4	Cuando Se Habla De Amor (Balada)	Raulin Rodriguez
-325122	2	No Se Que Tiene la Chaya	Peteco Carabajal
-325635	3	Qu'il est difficile de se dire je t'aime	Pierre Rapsat
-325832	3	Rossini: Il barbiere di Siviglia, Act 1: "Se il mio nome saper voi bramate" (Conte, Rosina, Figaro)	Alceo Galliera, Gioachino Rossini, Luigi Alva
-325934	2	Se fai l'amore come cammini	Marcello Pieri
-325935	3	Se Fue	Juanones
-325936	4	Se Que Es Tarde	Track
-325937	2	Se Respira Diferente	Disidencia
-326114	6	Sjetim Te Se	Tibor
-329033	2	Cómo Se Adora el Sol	Los Visconti
-329573	2	Ei Se Haittaa	Anniina Timonen, Et Muista Kuitenkaan, Heikki Mäkäräinen
-332356	4	No sé quedarme	Perro Ciego
-332525	2	On se cache des choses	Alain Souchon
-332912	5	Quand le jour se lève	Axelle Red
-332940	2	Qui se soucie de moi	Cali
-333311	5	Se on tosi jees	Egotrippi
-333312	5	Se Rinasci	Emma
-333313	2	Se Sapessi Come Fai	Luigi Tenco
-333314	5	Se Stasera Sono Qui	Luigi Tenco
-335632	3	Ahora Que Tu Amor Se Vá	Franco Barrionuevo, Los Changos, Luis Paredes
-336547	2	Chiedo scusa se parlo di Maria	Giorgio Gaber
-336787	2	Cuando los Astros Se Paran	Lorca
-336805	3	D. Quixote foi-se embora	Jorge Palma
-337280	2	Els amics que se'n van	Anegats
-338010	2	Hasta Que El Sol Se Apague	Jumbo
-339170	4	La Vida Se Va...	Doble Fuerza
-339784	3	Mi Nombre Se Escribe Solo	Remolke
-340429	3	Otras Se Pierden	Morat
-341115	2	Se Ha Perdido Una Mujer	Buitres
-341116	3	Se jokin sinulla on - You've Got What I Like	Ronny & The Loafers
-341117	2	Se Te Parte el Alma	Los Alegres de la Sierra
-341118	4	Se Te Ve Venir	RIZHA
-341431	5	Sólo Se Trata de Vivir	Andrés Calamaro, Los Gatos Salvajes
-344573	3	Come se non fosse stato mai amore	Laura Pausini
-344706	3	Cuando las Luces Se Van	Jonatan Villa
-347132	5	Las Luces Se Apagan	Hereford
-347769	1	Mis Labios Se Complacen	Michael Rodriguez
-348000	2	Nadie Se Salva De La Rumba	Trio Matamoros
-349122	2	Se alkaa taas	Martti Saarinen
-349123	4	Se Me Olvida	Max Pizzolante
-349124	3	Se vuoi andare	Bobo Rondelli
-349294	4	Si esto se acaba	Tontxu
-351087	2	Woh Jharoke Se Jo Jhake	Kishore Kumar
-351555	2	Algo Se Esconde	Juanse
-352355	2	Ce qu'on se doit	Blankass
-352772	4	Desde Que Se Fue	Yndio
-354683	2	Jeevan Se Na Haar	Kishore Kumar
-356514	4	Que No Se Diga	El Hombre Gancho
-356838	2	Se Lo Comen Los Piojos	Sánchez No Te Enganches
-356839	3	Se Nubla Nuestro Amor	Los del bohio
-356840	3	Se Vino Abajo	Los Perros
-358120	2	Todo se interfiere	Rosendo
-358935	2	Yo Se Que Te Han Contado	La Yunta
-360933	2	El Amor No Se Puede Olvidar	Pimpinela
-363823	3	Nešto Lijepo Treba Da Se Desi	Dino Merlin
-363953	2	Non Se Ne Parla Nemmeno	Adriano Celentano
-364216	3	Pa' Que Se Acuerde de Vos	Dosis Punk
-364514	3	Quand la nuit se pose	Jean Naty-Boyer
-364889	6	Se Oye En Las Naciones	Marcos Witt
-364890	2	Se ti prendo	Gli Scontati
-366213	3	Todo Se Mueve	Los Siete Delfines
-368618	4	Cuando la Luz Se Va	The Losers
-369422	3	Felo de Se	Bedhead
-369876	2	Haas Das Se Nuuskas	Groep Twee
-371075	2	Ko se zjutraj zbudiš	Tomaz Domicelj
-372083	3	Nadie Se Resiste al Amor	Carlos Cros
-372231	3	No Sé Si Salgo Hoy	Claudio Taddei
-372589	4	Para un Alma Que Se Eleva	Peteco Carabajal
-373180	2	Saj se nikamor ne mudi	Adi Smolar
-373272	2	se me fue	Ateos Gracias a Dios
-373273	1	Se Oye una Voz	Aldo Blanco
-373274	2	Se Solo - The Voice Of Italy	CAROLA CAMPAGNA
-373275	2	Se Vendió	Seguimos Perdiendo
-374794	2	Un amigo se fue	Pablo Guerrero
+1882	3	Quiéreme Mientras Se Pueda	Manuel Turizo
+2225	3	Pa’ Dónde Se Fue	Mon Laferte
+2260	3	Se Amerita	Junior H
+2744	3	Abhi Kuch Dino Se	Mohit Chauhan, Pritam
+3229	1	Aankhon Se Batana	Dikshant
+3383	6	El Tierno Se Fue	Calibre 50
+3676	2	Que Lo Nuestro Se Quede Nuestro	Carlos Rivera
+3885	3	Y sólo se me ocurre amarte	Alejandro Sanz
+4335	5	Se...	Djavan
+4860	2	No Me Sé Rajar	Vicente Fernández
+4874	3	On se connaît	Noémie, Youssoupha
+4920	2	Quién Se Anima	Gerardo Ortiz
+5583	3	Quando o sol se for	Detonautas
+5787	2	Ya Lo Sé	Jenni Rivera
+6467	2	Se me Olvido Otra Vez	Maná
+6659	4	Ya No Sé Que Hacer Conmigo	El Cuarteto De Nos
+6725	3	Amor Se Escribe Con Llanto	Guardianes Del Amor
+7244	4	Outra Noite Que Se Vai	Armandinho
+7328	2	Se Quiere se Mata	Shakira
+7669	2	Bossa No Sé	Cuco, Jean Carter
+7767	3	Dil Ne Yeh Kaha Hain Dil Se	Alka Yagnik, Udit Narayan
+8014	2	La Que Se Fue	Elefante
+8152	2	No Se Lo Digas A Ella	Cuisillos De Arturo Macias
+8448	3	Usted Se Me Llevo la Vida	Alexandre Pires
+8718	3	Cuando El Amor Se Escapa	Morat
+9363	4	Taal Se Taal	Sukhwinder Singh
+10344	2	No Se Me Quita	Maluma, Ricky Martin
+10510	2	Se Me Olvidó Otra Vez	Juan Gabriel
+10714	3	Total Ya Se Fue	Los Invasores De Nuevo León
+11266	4	Ghar Se Nikalte	Udit Narayan
+11660	4	No se habla de Bruno	Carolina Gaitán - La Gaita, Daniela Sierra, Encanto - Elenco
+11661	2	No se Puede Vivir del Amor	Los Rodríguez
+11860	3	Sólo Sé Que Fue en Marzo	Juan Gabriel
+12252	9	Bem Que Se Quis	Marisa Monte
+12368	1	Como Se Siente	C.R.O
+13091	3	Que No Se enteren	Juancho De La Espriella, Silvestre Dangond
+13165	5	se essa vida fosse um filme	GIULIA BE
+13502	6	Yo No Sé Qué Me Pasó	Juan Gabriel
+13838	2	Dil Se Re	A.R. Rahman, Anuradha, Chandralekha Annupamaa
+14630	2	Que se joda el viento	Marea
+14709	1	Se Acabó	Santa Fe Klan
+14710	4	Se Piovesse Il Tuo Nome	Elisa
+14711	8	Se Portaba Mal	Kany García, Mon Laferte
+15093	7	Yo Se Que Volverás	Luis Miguel
+15216	1	Anda, se feliz	Ayzak Ewan
+16232	4	No se Habla de Bruno	Disney
+16233	2	No Se Perdona	NATHY PELUSO, Rels B
+16342	6	Pode Se Soltar	Jerry Smith
+16466	3	Se Acabó	Los Invasores De Nuevo León
+17241	5	Chupke Se	A.R. Rahman, Gulzar, Murtuza
+17425	2	El Pájaro Vio el Cielo y Se Voló	Los Auténticos Decadentes
+17444	2	Esta Morra no se Vende	Mon Laferte
+18233	4	Pra Quando Você Se Lembrar de Mim	Jota Quest
+18360	2	Se Te Ve la Tanga	Damas Gratis
+18361	6	Se telefonando	Mina
+18362	4	Se Vuelve Loca	CNCO
+19261	5	De Amor Ya No Se Muere	Gianni Bella
+20070	2	Mi Novia se Cayo en un Pozo Ciego	Los Fabulosos Cadillacs
+20185	2	No Sé Si Es Amor	Timbiriche
+20353	5	Que No Se Apague La Lumbre	Los Invasores De Nuevo León
+20504	3	Si el Amor Se Cae	Los Cafres
+21354	2	Cuando un Amor Se Va	Leo Dan, Natalia Jiménez
+22055	4	La Música no se Toca	Alejandro Sanz
+22468	4	Para Que Nadie Se Entere	Morat
+22655	3	Se Fue	El Trono de Mexico
+22656	3	Se Le apag la Luz	Alejandro Sanz
+22657	3	Se lo Dices tu	Alejandro Sanz
+22658	3	Se me esqueci	Alejandro Sanz
+22659	6	Se me Ocurre Amarte	Alejandro Sanz
+22660	7	Se me Olvido Todo al Verte	Alejandro Sanz
+22661	3	Se Me Sigue Olvidando	Marc Anthony
+22662	5	Se Vende	Alejandro Sanz
+23238	5	Y Solo se Ocurre Amarte	Alejandro Sanz
+23790	3	Dil Se Dil	Mandar Cholkar, Shashwat Singh, Vishal Chandrashekhar
+23817	2	Dolores se llamaba Lola	Los Suaves
+25509	3	Tum Se Hi	Ankit Tiwari, Leena Bose
+26972	3	Kisi Se Pyar Ho Jaye	Anand Bakshi, Gourov-Roshin, Jubin Nautiyal
+27370	3	No Se Toca	Karina
+27717	3	Se Fue Mi Amor	Los Tucanes De Tijuana
+27718	5	Se Las Voy a Dar a Otro	Jenni Rivera
+27719	6	Se Me Va A Quemar El Corazón	Mon Laferte
+27720	2	Se Viene	Bersuit Vergarabat
+27844	5	Sólo Se Vive una Vez	Azucar Moreno
+29018	5	Dejad que las niñas se acerquen a mí	Hombres G
+29041	5	Dheere Dheere Se Meri Zindagi Mein Aana	Anuradha Paudwal, Kumar Sanu
+29184	3	El Pajaro que Vió el Cielo y se Volo	Los Auténticos Decadentes
+29788	4	Kandhon Se Milte Hain Kandhe	Hariharan, Kunal Ganjawala, Roop Kumar Rathod
+30210	4	No Se Llama Amor	Turf
+30545	5	Se Dejaba Llevar Por Ti	Antonio Vega, Ketama
+30546	2	Se Marchó	Grupo Bryndis
+30547	4	Se Me Hizo Tarde	Conociendo Rusia
+31229	2	Yo no se lo que me Pasa cuando Estoy con Vos	Los Auténticos Decadentes
+31909	4	Cuatro Meses (Que Se Te Quite Ese Orgullo)	Antonio Aguilar
+32280	3	Galti Se Mistake	Amit Mishra, Arijit Singh
+33192	2	No Me Se Rajar	Banda El Recodo
+33284	3	On se retrouvera	Francis Lalanne
+33599	5	Se Acerca Un Milagro	Chanel Novas
+33600	3	Se Ci Sarai	Lùnapop
+33601	6	Se Io, Se Lei	Biagio Antonacci
+33602	3	Se Nos Muere el Amor	Ricardo Arjona
+33603	4	Se Que Ya No Volverás	Diego Torres
+33604	5	Se Tambalea	Grupo Pegasso
+34134	2	Tumhare Aane Se	Ashu Shukla
+34371	1	Ya Se Fue	Alfredo Olivas, Pancho Barraza
+34527	2	Adónde Se Fue ?	Xtreme
+34734	3	Bedardi Se Pyaar Ka	Jubin Nautiyal, Manoj Muntashir, Meet Bros.
+35980	5	LAS HISTORIAS SE ACABAN	Eslabon Armado, Estevie
+36538	2	Phir Se Shuru	Ashu Shukla
+36799	3	Se bruciasse la città	Massimo Ranieri
+36800	5	Se Eu	Fernando Daniel, Melim
+36801	1	SE MIG	Veronica Maggio
+36802	4	Se på mig nu	Medina
+37544	2	Y Yo Ni Se Diga	Los Diablitos
+37701	2	Afou Se Vrika De S' Afino - (Part 2 - Fos)	Konstantinos Argiros
+37837	2	Aún Se Acuerda de Mí	Vicente Fernández
+38238	3	Da Se Nađemo Na Pola Puta	Neda Ukraden
+38410	8	E se domani	Mina
+39263	3	La Mafia Se Sienta En La Mesa	El Komander
+39706	4	No Dejemos Que Se Apague	50 Cent, T-Pain, Wisin & Yandel
+40200	7	Se Eu Quiser Falar Com Deus	Gilberto Gil
+40201	3	Se le apagó la luz	Alejandro Sanz
+40202	4	Se me ha Perdido un Corazón	Gilda
+40203	2	Se Vende Un Caballo	Vicente Fernández
+40264	4	Si Acaso Se Me Olvida	Jacobo Ramos
+40547	2	Tere Jaane Se	Anurag Vashisht
+41043	4	Y Mientras Tanto el Sol se Muere	Indio Solari
+41049	2	Ya no se Baila Como Antes	Rupatrupa
+41065	4	Yo Sé Quien Soy	Emir Sensini
+41285	3	Amor se Llama el Juego	Joaquín Sabina
+41286	4	Amor se Llama Juego	Joaquín Sabina
+41399	4	Bamboleo / Cantinero de Cuba / Djobí, Djobá / Se Pasaban los Días / Me Va, Me Va / Mi Guitarra / Color Moreno / Ay Peregrina!	Raya Real
+42010	4	El Amor se Llama Juego	Joaquín Sabina
+43414	4	No Se Olvida	Franco De Vita, Soledad
+44461	4	Todo Se Acaba	Binomio de Oro de América
+44462	2	Todo Se Va	Grupo Marca Registrada
+44804	3	Y se Llama Soledad	Joaquín Sabina
+44818	7	Yo también sé jugarme la boca	Joaquín Sabina
+44867	3	Zapata Se Queda	Celso Piña, Lila Downs, Totó La Momposina
+45689	2	Cualquiera en su sano juicio (se habría vuelto loco por ti)	Bunbury
+45965	2	Ek Ajnabee Haseena Se	Kishore Kumar
+45991	5	El Otro Cambio los que se Fueron	Fito Paez
+47072	4	Lo que el Viento Nunca se Llevo	Fito Paez
+47514	3	No Se Ha Dado Cuenta	Juan Gabriel
+47817	4	Por Que No Se Van	Los Prisioneros
+47887	2	Que Se Mueran de Envidia	Carla Morrison, Dani Martín
+48111	4	Se Eu Fosse Um Dia O Teu Olhar	Os Bandemónio, Pedro Abrunhosa
+48112	3	Se Fue	Fito Paez
+48113	2	Se Fue Mi Paloma	Los Mismos
+48114	6	Se io fossi un angelo	Lucio Dalla
+48115	2	Se lo dejo a Dios	Banda Machos
+48116	3	Se Mia	Miranda!
+48117	5	Se Supone	Luis Fonsi
+48118	2	Se te nota	Los Tipitos
+48119	4	Se Tornerai	Neffa, Rocco Hunt
+48707	3	Thelo Na Se Xanado	Notis Sfakianakis
+50066	3	Cuando un amigo se va	Alberto Cortez
+50306	2	E Se...	Jeferson Pillar
+50397	5	Ese No Sé Qué	Caztro
+51882	5	No Sé Qué Me Das	Fangoria
+52085	3	Para Qué Se Quiere	Julio Jaramillo
+52446	3	Se E' Vero Che Ci Sei	Biagio Antonacci
+52447	6	Se Ha Ido	El Trono de Mexico
+52448	5	Se telefonando	Nek
+52449	3	Se Va a Terminar	Yuridia
+52478	5	Sen pituinen se	KIKI, Roope Salminen & Koirat
+52480	4	Señora Devuélvame la Pelota o Si no no Sé Qué Haré	31 Minutos, Pepe Lota
+53501	3	Ya Lo Sé Que Tú Te Vas	Vicente Fernández
+54233	9	Cinema Paradiso (Se)	Josh Groban
+54653	5	Ella se Fue por un Amor	Vilma Palma e Vampiros
+54738	4	Evocaciones: Para Que Se Quiere / Desde Que Te Marchaste	Charlie Zaa
+54932	3	Gia Na Se Sinantiso	Manolis Lidakis
+55669	2	Lag Ja Gale Se Phir	Lata Mangeshkar
+56192	2	No se	Vilma Palma e Vampiros
+56193	3	No Se Te Hizo	Guardianes Del Amor
+56231	7	Notte che se ne va	Pino Daniele
+56560	3	Que Se Mueran de Envidia	Javier Solís
+56561	3	Que Se Siente	Erreway
+56772	5	Se Está Pasando El Tiempo	Diomedes Diaz, Ivan Zuleta
+56773	4	Se non fosse per te	Max Pezzali
+56774	4	Se Puede Salir	Vilma Palma e Vampiros
+56775	2	Se Supone	Alberto Y Roberto
+56865	2	Si Se Calla El Cantor	Horacio Guarany
+58341	2	Ayer se Corto la Luz	Bersuit Vergarabat
+58564	2	Borracho Se Me Olvida	Vicente Fernández
+60281	4	La Mentira "Se Te Olvida"	Alvaro Carrillo
+60356	3	Le temps se fuit	Black Sea Dahu
+60920	3	Ni Se Nota	Jimena Amarillo
+60974	3	No Se Lo Deseo A Nadie	Viento Y Sol
+61418	2	Que Se Abran Los Cielos	Nancy Amancio
+61419	5	Que Se Sepa Nuestro Amor	Alejandro Fernández, Mon Laferte
+61420	2	Qué Se Siente	Los Del Maranaho
+61655	4	Se La	Lionel Richie
+61656	3	Se Mi Perdo Altrove	CoCo, Ernia, Mecna
+61657	6	Se Te Olvida (La Mentira)	Los Panchos
+61658	2	Se ti tagliassero a pezzetti	Fabrizio De André
+62271	2	Thelo Na Se Do	Despina Vandi, Foivos
+62787	3	Woh Chaand Kahan Se Laogi	Vishal Mishra
+63149	3	Anche Se Non Trovi Le Parole	Elisa
+63765	3	Como Se Te Fosse Perder	Anselmo Ralph, Diogo Piçarra
+63969	4	Dheere Se	The Yellow Diary
+64070	5	Dos Seres Que Se Aman	La Apuesta
+64122	4	E Se Poi	Malika Ayane
+64193	3	Ella Se Marcho	Industria del Amor
+65372	1	Las Cosas que no se tocan	Intoxicados
+65999	2	No Se Vive Feliz Comiendo Perdiz	Churupaca
+66280	5	Phir Mujhe Dil Se Pukar Tu	Mohit Gaur
+66426	5	Que Se Llene Tu Casa	Ingrid Rosario
+66653	3	Se Hacen Realidad	Ancud
+66654	5	Se men inte röra	Benjamin Ingrosso
+66655	2	Se Mueven las Aguas	Luis Santiago
+68050	2	Ahora Yo se	Roberto Carlos
+68278	3	Así el Amor Se Muere	Matisse
+68855	7	Coisas que Não se esquece	Roberto Carlos
+68893	2	Como Se Curan las Heridas	Las Pelotas
+69071	4	De los errores se aprende	El Kanka
+69230	4	Dokud se zpívá	Jaromir Nohavica
+69353	5	El Amor No Se Vende	El Tigrillo Palma
+69463	1	En la que el Bernat se't troba	Manel
+69490	3	Erase que se Era	Silvio Rodríguez
+69988	3	Hace no se que Tiempo Ya	Silvio Rodríguez
+70456	4	Il Tempo Se Ne Va	Adriano Celentano
+71067	3	Los Domingos No Se Toman Decisiones	Pablo Alborán, Pole.
+71436	1	Mujhe Tum Nazar Se	Ali Zafar
+71628	2	No se dice suerte	El Kanka
+71832	1	Oro Sé Do Bheatha' Bhaile	The Dubliners
+72178	4	Que se Puede Hacer con el Amor	Silvio Rodríguez
+72179	6	Que se Yo	Silvio Rodríguez
+72477	3	Se avessi saputo	Frah Quintale
+72478	3	Se Busca	Roberto Carlos
+72479	1	Se Cansó de Esperar	Grupo Trinidad
+72480	5	Se Cuenta de Ti	Silvio Rodríguez
+72481	2	Se divierte y Ya no Piensa en mi	Roberto Carlos
+72482	2	Se Essa Rua Fosse Minha	Anne Liz
+72483	5	Se Eu Partir	Roberto Carlos
+72484	4	Se Eu Pudesse Voltar no Tempo	Roberto Carlos
+72485	2	Se ha despertado Mojada	Silvio Rodríguez
+72486	4	Se Você gostou	Roberto Carlos
+72487	4	Se Você Pensa	Roberto Carlos
+72488	6	Se Você pretende	Roberto Carlos
+72489	1	Se Você Quer	Roberto Carlos
+72601	2	Si el Amor se Va	Roberto Carlos
+73416	3	Todo se va	Xavibo
+73560	3	Un Hombre se Levantá	Silvio Rodríguez
+73627	5	Ve se Volta	Roberto Carlos
+73962	4	Y Se Llama Perú	Arturo "Zambo" Cavero, Oscar Avilés
+74256	9	Ai se Eles me pegam Agora	Chico Buarque
+75108	2	Como Se Bailan Los Tangos	Melendi
+75528	5	E se	Chico Buarque
+77382	5	Maribel Se Durmió	Spinetta Jade
+77931	4	Ola Odigoun Se Sena	Despina Vandi, Foivos
+78614	8	Se Amaban	Luis Miguel
+78615	3	Se Eu Corro	A Banda Mais Bonita da Cidade
+78616	10	Se Eu Soubesse	Chico Buarque
+78617	3	Se Nos Fue El Amor	La Barra
+78618	5	Se Solo Potessi	Cranio Randagio
+78619	5	Se Te Olvida	Ramona
+79221	2	Tes yeux se moquent	Louise Attaque
+79563	7	Traduzir se	Chico Buarque
+80091	2	Y se fue	La Pegatina
+80122	3	Yo Ya se	Charly García
+80790	1	Beber si se	Ivan Noble
+81323	2	Como un Loco que Corre y se Escapa	La Mosca
+81762	4	Donde El Viento Se Acuesta	Sinkope
+81763	2	Donde las Aguilas Se Atreven	Attaque 77
+83731	2	Llorando Se Fue	Tropicalísimo Apache
+83734	4	Lo que Nunca se Olvida	Andrés Calamaro
+83770	4	Los Amores se Van	La Mosca
+84421	3	No se Olvidar	Andrés Calamaro
+84422	2	No Se Porqué	Los Chichos
+84423	3	No se Puede Vivir del Amor	Andrés Calamaro
+84655	1	Óró sé do bheatha 'bhaile	Celtic Woman
+84927	2	Porque se Llama Ausencia	José Larralde
+85021	4	Que Se Llama Soledad	Joaquín Sabina
+85022	4	Que se Vayan Todos	La Mosca
+85355	2	Se Escapa Tu Amor	TINI
+85356	1	Se me ha escapado un Suspiro	Victor Jara
+85357	4	Se poi domani	LDA
+85488	2	Si la mer se dechaine	Dena Mwana
+85889	5	Sus Ojos se Cerraron	Andrés Calamaro
+86287	5	Todo se transforma	Jorge Drexler
+86290	2	Todos se Van	Andrés Calamaro
+88181	4	De Amor Ya No Se Muere	Sergio Dalma
+88182	4	De Eso Se Trata	SAAVEDRA
+88556	3	Eso lo se Muy Bien	Dread Mar I
+89851	2	La que se fue	Pedro Infante
+90273	2	Matar Se Me Olvida	Sinkope
+90641	2	No Se Que Tienes Tu	Diomedes Diaz, El Cocha Molina
+91016	2	Porque Se Fue	Los Acosta
+91089	1	Que se me va de las manos	Ella Baila Sola
+91090	2	Que Tal Se Siente	Remmy Valenzuela
+91382	5	Se casser	Styleto
+91383	3	Se Dio Mono Matia	Anastasios Rammos
+91384	1	Se Necesita	Memphis La Blusera
+92861	2	Yo No Sé	Mati Gómez, Nicky Jam, Reik
+93068	3	Aap Se Mausiiquii	Himesh Reshammiya, Manoj Muntashir
+93115	4	Ah, Ya Sé (Si la Miro Mañana)	Juan Gabriel
+93592	3	Bimba se sapessi	Sergio Caputo
+94133	3	Cuando Todas las Historias Se Acaban	Leire Martinez, Maldita Nerea
+94622	3	Ella Se Muere	Victimas Del Doctor Cerebro
+96149	4	La luna se esconde	Revólver, Pablo Perea
+96169	2	La que se Fue	José Alfredo Jiménez
+96617	2	Maine Dil Se Kaha	KK, Neelesh Misra
+96997	4	Nasloni se	Matija Cvek, Matija Dedić
+97117	2	No Se Amar	Joan Sebastian
+97118	2	No Se Ha Dado Cuenta	Banda MS de Sergio Lizárraga
+97119	1	No se metan Más	Los Enanitos Verdes
+97120	3	No Sé Si Es Amor	Reik
+97493	5	Phoolon Ke Rang Se	Kishore Kumar
+97665	5	Quando L'Amore Se Ne Va	Mannarino
+97684	3	Que se Acabe el Agua	José Alfredo Jiménez
+97685	2	Que se me Acabe la Vida	José Alfredo Jiménez
+97686	3	Que se Mueran los Feos	Mala Fama
+97700	2	Quién No Se Ha Besado en Mardel?	Estelares
+97701	2	Quien se ha tomado Todo el Vino	Damas Gratis
+98001	3	Se acabaron las Palabras	José Alfredo Jiménez
+98002	1	Se Hubiera Ido Sola	Los Yonic's
+98003	3	Se ilden lyse	Sissel
+98004	6	Se Me Van Las Ganas	Alejandro Fernández
+98005	2	Se que Volverá	Damas Gratis
+98006	1	Se Te Olvidó	Ana Mena, Deorro
+98007	5	Se tu non torni	Miguel Bosé
+98008	3	Se Va Diciembre	José Alfredo Jiménez
+99073	6	Todo lo que no se llora no se limpia	Revólver
+99257	3	Un río que se va	Colectivo Panamera
+99734	5	Ya no se Amar	Luis Fonsi
+100202	2	Amor con Amor se Paga	Jorge Negrete, Pedro Vargas
+100210	5	An Tha Se Chaso	Notis Sfakianakis
+100665	2	Brigante se more	Eugenio Bennato
+101485	3	El Fuego No Se Apagará	Iglesia Rey De Reyes & Claudio Freidzon
+102990	5	La Vida Se Gasta	La Maravillosa Orquesta del Alcohol, Rober del Pyro, Victor Rutty
+103537	3	Mer enn du kan se	Ida Celine
+103570	6	Mi Espíritu Se Fue	Pescado Rabioso
+104112	4	Ouviu-Se Falar - Extra - Turne Internacional	Charlie Brown Jr.
+104705	4	Sé de un lugar	Triana
+104706	3	Se Le Va	La Vela Puerca
+104707	3	Se lo senti lo sai	Jovanotti
+104708	4	Se Trata De Ti	Forgiven
+104879	1	Sjećaš li se one noći	Haris Dzinovic
+104973	3	Solta-se o beijo	Ala Dos Namorados
+105980	2	Vem får nu se alla tårar?	Wilmer X
+106507	4	Zatímco se koupeš	Jaromir Nohavica
+106613	3	A los Que Se Han Apagado	Eterna Inocencia
+106660	2	Aane Se Uske Aaye Bahar, Pt. 2	Mohammed Rafi
+107872	2	Creo que se Trata de Amor	Ricardo Arjona
+108416	3	En el Amor No Se Manda	Carlos Rivera, Yuridia
+108808	3	Fuir le bonheur de peur qu'il ne se sauve	Jane Birkin
+109355	2	Hoy que se me Dio por Recordar	Palito Ortega
+109374	2	Hvis Bare Jeg Kunne Se	Micky Skeel
+109550	3	I'se the B'y	Great Big Sea
+110803	4	Melodia Que No Se Va	Ely Guerra, Lost Acapulco
+110844	4	Mi Novia se me Esta poniendo Vieja	Ricardo Arjona
+111255	3	No se Acaba el Amor	Ricardo Arjona
+111365	4	Od Višine Se Zvrti	Siddharta, Vlado Kreslin
+111824	2	Que Se Jodan	Asto Pituak
+111881	2	Raja KO Rani Se	Alka Yagnik, Udit Narayan
+112170	3	Se Essas Paredes Falassem	Dance of Days
+112171	3	Se Está Muriendo Un Corazón	Los Invasores De Nuevo León
+112172	3	Se Fue	Ricardo Arjona
+112173	2	Se Fue al Cielo	Intoxicados
+112174	2	Se ha Ido el Amor	Ricardo Arjona
+112175	5	Se Lo Dejo Al Tiempo	Los Daniels
+112176	2	Se Pira Sovara (Diva) (Sidi Mansour)	Irini Merkouri, Sarbel
+112177	2	Se Te Nota	Sandro
+112178	3	Se Te Olvida	Supernova
+113535	9	Tudo se transformou	Caetano Veloso
+114423	3	Ah, Se Eu Vou	Roberta Sá
+114740	3	Až to se mnu sekne	Jaromir Nohavica
+115248	2	Canta y Sé Feliz	Peret
+115670	3	De Hacerse Se Va a Hacer	Los Tres
+115808	3	Dios Se Mueve	Juanpa Y Lenny
+116011	3	El amor no se explica	Vanesa Martín
+116046	6	El Verbo Se Hizo Carne	Marcos Vidal
+116192	2	Evo zaklecu se	Bijelo Dugme
+118687	4	Nika se perimeno	Gjon Delhusa
+119299	3	Que Los Cielos Se Abran Hoy	Marco Barrientos
+119661	3	Se acorta mi existir	Ulpiano Vergara
+119662	5	Se fendre les joues	Da Silva
+119663	4	Se Me Acaba	Morbo
+119664	4	Se Nos Escapa	Nil Moliner
+119665	3	Se parlassero di noi	Riki
+119666	2	Se perdo anche te	Gianni Morandi
+119667	4	Se que lo atrapare	Viejas Locas
+119668	2	Se Vos	Almafuerte
+119669	5	Se Vuoi	Phil Collins
+119879	3	Smijem Se	Jinx
+120759	3	Todo Cambia (Y Todo Se Termina)	Diego Torres
+122602	3	Capturado	La Dama Se Esconde
+124299	2	Hle, Jak Se Perou	Karel Kryl
+125418	4	Lo Que No Se Olvida	NADIE
+125420	2	Lo sé	Funambulista
+125469	6	Los Amigos no se Besan en la Boca	Ana Guerra, Lasso
+125852	2	Mon âme se repose	Taizé
+126146	1	No Se Puede Vivir Sin Amor	Sindrome
+126395	1	Oom Faan se Plaas	Refentse
+126398	2	Op Blouberg Se Strand	Laurika Rauch
+126563	2	Pero Se Fue	Pesado
+126788	3	Rada se miluje	Karel Plíhal
+127137	5	Se Acaba	David Bisbal
+127138	3	Se Me Esta Escapando	ABBA
+127139	1	Se Me Fue Mi Vida	Rikarena
+127140	5	Se Perdo Te	Patty Pravo
+127312	3	Si Se Callase el Ruido	Ismael Serrano, Rozalén
+127466	2	Sólo se vive una vez	Gabinete Caligari
+128499	3	Tu Is Tarah Se Mere Zindagi Main	Mohammed Rafi
+128517	1	Tum Hi Se	Lucky Ali
+130685	3	Cuando El Amor Se Acaba	José Feliciano
+132677	2	Il faut qu’on se donne	Zaz
+133118	5	L'hiver se meurt	Gab Bouchard
+134425	5	On se sait par cœur	Calogero, Clara Luciani
+135274	1	Se Min Kjole	Alberte Winding
+135453	2	Si Se Puede	Dagoberto "El Negrito" Osorio
+137398	3	Y Sin Embargo...Se Apaga el Sol	Iskander
+137974	5	Apo Asteri Se Asteri	Panos Kiamos
+138740	4	Chissà se in cielo passano gli Who	Ligabue
+138869	4	Cómo Sé	Julieta Venegas
+139004	4	Cuando se ama - Sei que me amavas	Laura Pausini
+139492	4	El Amor Se Va (Et L'Amour S'En Va)	Joe Dassin
+139535	3	El Sol se Quedo Dormido	Sandro
+139544	5	El valor que no se vé	Laura Pausini
+139557	5	Ella Se Llamaba Marta	Leonardo Paniagua
+141087	6	Is Mod Se Jate Hain - Duet	Kishore Kumar, Lata Mangeshkar
+141510	4	Las cosas se me olvidan	Arnau Griso, Despistaos
+142127	5	Meni se ne svira	Svemirko
+142691	1	Nuestro Amor Se Acaba	R.K.M & Ken-Y
+143664	1	Se Eu Pudesse Voltar	Os Quatro e Meia
+143665	3	Se Nos Va la Vida	Sandro
+143666	3	Se Tudo Fosse Fácil	Michel Teló, Paula Fernandes
+144354	6	Sus Ojos se Cerraron	Sandro
+144938	2	Ti se ljubis, na tako dobar nacin	Bajaga & Instruktori
+145008	5	Todo Se Muere	Pignoise
+145049	9	Tout le monde se presse	Sanseverino
+145147	6	Tvoje lice se promijenilo	Yammat
+145267	2	Us Mod Se Shuroo Karen	Chitra Singh, Jagjit Singh
+145756	3	Ya Lo Se	NATTI NATASHA
+146298	3	Anche se	Bull Brigade
+146992	4	C'qui vient d'se passer	eXterio
+147850	3	E o Mundo Não Se Acabou	Adriana Calcanhotto
+147945	1	Ella No Se Me Olvida (Señor Cantinero)	Viento Y Sol
+149672	3	Kad Se Neko Nečem Dobrom Nada	Obojeni Program
+149842	6	La neve se ne frega	Ligabue
+150142	3	Lo Que el Viento Se Dejo	Mägo de Oz
+150825	2	Napile Se Ulice	Bijelo Dugme
+151149	4	On se plaît	Patrick Bruel
+151638	1	Que Se Joda!	La Banda Algarete
+151641	3	Qué Triste Se Te Ve	José Luis Perales
+151923	3	Run Run Se Fue Pa'l Norte	Los Jaivas
+152042	2	Se Acaba Todo	Vale
+152043	4	Se Despierta	La Vela Puerca
+152044	2	Se Siente Bien	Dragon & Caballero
+152191	4	Si el Mundo Se Acabara Hoy	Caztro
+152197	5	Si Se Calla El Cantor	Mercedes Sosa
+152764	6	Te Hago el Amor / Si Te Vas / El Amor Se Fue	Kekelandia, Roman El Original
+153228	2	Ti amo anche se sei di Milano	Fabrizio Moro
+153425	4	Tu Tren Se Va	Draco Rosa
+155297	2	Breyten Se Brief	Jan Blohm
+156380	2	El Amor Se Fue	Baby Ranks
+158476	2	Kom og se	Storsalen menighet
+158567	3	La Patria no se Hizo Sola	Jorge Cafrune
+158716	2	Les Blessures qui ne se voient pas	Florent Mothe
+159125	6	Maggio se ne va	Pino Daniele
+159365	4	Milonga del que se ausenta	Jorge Cafrune
+159694	2	Nilanjana I Se Pratham Prem	Nachiketa Chakraborty
+159741	1	No Se Detiene	Memphis La Blusera
+159742	3	No se Puede Morir por Dentro	Wilkins
+160256	1	Planeti se vrtijo	KOKOSY
+160840	4	Se Alltid Lyst På Livet	Lillebjørn Nilsen
+160841	2	Se Busca (Procura-Se)	Roberto Carlos
+160842	2	Se Chove	Treixadura
+160843	3	Se Eu Soubesse	C4 Pedro
+160844	3	Se on salaisuus	Rainer Friman
+160845	3	Se Oyen Ángeles	Iglesia de Cristo Ebenezer Honduras
+160846	2	Se repite la historia	Costumbre
+160998	3	Si Se Calla el Cantor	Camilo Sesto
+161040	2	Sin que se note	Alejandro Sanz
+161193	4	Solo se trata de vivir - Vivo en el Teatro Opera	Juan Carlos Baglietto, Silvina Garre
+161715	5	Tere Bina Zindagi Se	Kishore Kumar, Lata Mangeshkar
+162440	5	Un'Altra Notte Se Ne Va	Zero Assoluto
+162442	3	Un Amor Que Se Va	Raulin Rodriguez
+163439	3	Ahora Ya se	Diego Torres
+163468	2	Aldri se oss tilbake	Oslo Ess
+164635	2	Cosas que no se pagan con dinero	Marlon
+164724	4	Cuando se enferma el Amor	Los Nocheros
+164725	1	Cuando Se Muere Un Niño	Los Tigres Del Norte
+164754	3	Da Smo Se Voljeli Manje	Jinx
+165017	5	Diwano Se Mat Poochho	Mukesh
+165313	7	El Tren Se Va	Nino Bravo
+166923	3	Jab Tere Sheher Se	Ali Zafar
+167016	5	Juanito Laguna se Salva de la inundacion	Mercedes Sosa
+167556	5	Lo que el Viento se Llevo	Diego Torres
+167972	3	Mi Corazón se Fue	Diego Torres
+168327	2	Niko Se Ne Smije Kao Ti	Klapa Kampanel
+168379	5	No Se Encuentra	Duelo
+169052	1	Pyar Hua Chupke Se	Kavita Krishnamurthy
+169069	4	Que Se Abran los Cielos	Marcos Yaroide
+169516	4	Se	Diego Torres
+169517	3	Se Acabó	La Secta AllStar
+169518	5	Se non te	Laura Pausini
+169519	3	Se que no Volverás	Diego Torres
+169520	2	Se Quiere Venir	Los Planetas
+169521	5	Se Thelo San Trelos	Sakis Rouvas
+169522	4	Se Tiran Conmigo	Omar Mollo
+169688	4	Si No Pudo, Pues No Se Pudo	Aterciopelados
+169854	3	Sola Se Va	Vico C
+171137	3	Vrime Da Se Pomirim Sa Svitom	Gibonni
+171891	5	Aaj Se Pehle Aaj Se Jyada	K. J. Yesudas
+173032	3	Come Se Provassi Amore	The Zen Circus
+173068	3	Con dos que se quieran	Amaury Pérez
+173113	2	Čovek za koga se udala Buba Erdeljan	Djordje Balasevic
+173581	1	E Le'o A'u Se Fufulu'ulo	Mr Cowboy
+173672	2	Ella Se Fue	Yordano
+173717	4	Enganchados (Traicionero Corazón / Se Llamaba Marta / Salir Solita)	Grupo Trinidad
+176292	3	Mi Amor Se Fue	FLORIAN, Zoe Gotusso
+176546	2	Nada Se Me Olvida	Joan Sebastian
+176713	2	No Se Parece	Dulce María
+176973	4	Oo se kun oot	Paperi T, SANNI
+177746	2	Se Abren Los Cielos	Dahaira, Egleyda Belliard
+177747	4	Se mi ami davvero	MINACELENTANO
+177748	2	Se non ami	Nek
+177749	3	Se Que Hay Algo Más	Diego Torres
+177750	3	Se Que Volverás	Damas Gratis
+177751	2	Se ti tagliassero a pezzetti	The Leading Guy
+177752	2	Se Tudo Mudar	Diana Lima
+177753	3	Se Venden Guerras	Envidia Kotxina
+178490	1	Te noci smo se potukli zbog nje	Kiki Lesendric
+178501	3	Tee se itse	Maustetytöt
+179911	2	Yeshu Ke Naam Se	Yeshua Ministries
+179922	3	Yo No Se Que Me Han Hecho Tus Ojos	Luciano Pereyra
+180296	1	Aixo se Esta Ensorrant	Joan Manuel Serrat
+180408	5	Alors on se raccroche	Natasha St-Pier
+181117	4	Buon Natale (Se Vuoi)	Eros Ramazzotti
+181582	1	Cuando se trata de elegir	Conchita, Sergio Dalma
+181941	5	Donde No Se Lee	Spinetta Y Los Socios Del Desierto
+184186	1	Kya Se Kya Ho Gaya Bewafa	Mohammed Rafi
+184217	5	La Juventud Se Va	Sandro
+184499	1	Lisa Se Klavier	Koos Kombuis
+185360	2	Niin paljon se sattuu	Kirka
+185609	3	On se retrouvera	Les Frangines
+185824	3	Pas se voir	Louise Attaque
+185942	1	Polta se pois	TIPPA
+186097	3	Que el Letrista No Se Olvide	Canario Luna, Jaime Roos
+186099	2	Que No Se Duerma El Fueyista	Luciano Pereyra
+186102	3	Que se te escapa el negro	Ella Baila Sola
+186508	2	Se que Vos me Amas	Attaque 77
+186509	4	Se Te Olvida	Los Panchos
+186510	2	Se Va	Embajada Boliviana
+187219	4	Sus Ojos Se Cerraron	Carlos Gardel
+187852	1	Ti chiamerò Sam (Se suoni bene)	Ligabue
+188087	6	Tvoje Lice Se Promijenilo	Detour
+188121	2	Un amor cuando se va	Jorge Veliz
+188752	3	Ya se	Attaque 77
+189396	3	Ankhiyon Ke Jharokhon Se, Pt. 2	Hemlata
+189493	2	Asmaa Se Bhi	Amit Kamble
+190028	1	Bueno Es Alabarte/En El Cielo Se Oye/Asi Se Alaba a Dios	Ricardo Rodriguez
+191217	6	Este Amor Ya No Se Toca	Yuri
+192203	2	Holka Se Psem	Dukla
+194677	3	On se comprend sans parler (Let's Go Home Together)	Alliel, Ella Henderson
+195502	3	Run Run se Fue Pal Norte	Violeta Parra
+195657	6	Se Fue el Amor	Emanuel Ortega
+195658	4	Se Fueron los Amigos	Los del Fuego
+195659	6	Se piangi, se ridi	Bobby Solo
+195660	9	Se Tu Non Ci Fossi (Finale) - Da "Pocahontas"/Colonna Sonora Originale	Manù, Massimo Di Cataldo
+196454	3	Taky Jsem Se Narodil Bos	Olympic
+197497	1	Vrijeme Je Da Se Krene	Majke
+198718	5	Apenas sé nada de la vida	Ismael Serrano
+200297	5	E se domani ti portassi al mare	Negramaro
+200374	4	El Enano Se Va del Circo	Los Caligaris
+200408	4	El Tiempo Que Se Va	Los Bunkers
+201966	3	Ii (Siellä on se joki)	Frederik
+203696	2	No Se Pué Aguantar	Peret
+203697	2	No Sé Quién Soy	Miriam Rodríguez
+204261	3	¿Por Qué Se Nos Murió?	Moderatto
+204831	5	Se Eu Voltar	Os Bandemónio, Pedro Abrunhosa
+204832	3	Se ikuista on	Ilkka Salo, Mona Carita
+204833	7	Se mi aggiungerai	Checco Zalone
+204834	6	Se Tudo Pode Acontecer	Arnaldo Antunes
+204995	1	Si de Cantar se Trata	Los Chalchaleros
+205004	1	Si Se Oui	Kassav', Patrick Saint-Eloi
+207603	5	Al Abuelo Que Se Va	Mario Bofill
+208672	3	Chalo Ek Baar Phir Se	Mahendra Kapoor
+208995	2	Cuando las Estrellas Se Apaguen (Gloria Y Honra)	Julissa
+211932	3	Lo Que Nace Se Apaga	Dani Martín
+212486	3	Možná, že se mýlím	Jaromir Nohavica
+212755	1	No Se Les Da	No Te Va Gustar
+213640	2	Rola se ...	Big Foot Mama
+213838	3	Se Alza El Trueno	Los Suaves
+213839	4	Se Dejaba Llevar por Ti	Diego Torres
+213840	4	Se m'accogli	Pier Angelo Sequeri
+213841	2	Se mi sposo	J-AX
+213842	3	Se Oculta El Sol Muere Una Flor	Elia y Elizabeth
+213843	3	Se Perde	Dibob
+213844	3	Se Tienen Rencor	Nepentes
+215471	5	Unas Veces Se Gana y Otras Se Pierde	Amaral
+216136	3	Yo Se Que Te Amo	Armando Manzanero Y Su Piano
+216599	1	Allende Vive (Y Yo Se Donde)	Jorge González
+217597	6	Chiedimi se sono felice	Samuele Bersani
+217917	3	Cuatro direcciones	La Dama Se Esconde
+218040	2	De que se rien	Fabiana Cantilo
+218441	2	El Amor No Se Mide	Los Tigres Del Norte
+218499	3	Ella me Toca y se Va	Fabiana Cantilo
+218500	2	Ella Se Fue	Sur 16
+220222	2	Jeevan Se Bhari Teri Ankhen	Kishore Kumar
+220489	2	La Foto Se Me Borró - Bachata	Elvis Crespo, Ryan Milo
+221126	2	Malata Bambareku Se	Clarence Wijewardena
+221766	3	No Te Apartes de Mi (Não Se Afaste de Mim)	Roberto Carlos
+221900	4	Od visine se zvrti	Martin Krpan
+222502	2	¿Quién se acuerda de ti?	Mikel Erentxun
+222863	1	Sanja se ti ne	Big Foot Mama
+222928	5	Se l'aura spira tutta vezzosa, F7.15	Clematis, Girolamo Frescobaldi, Leonardo García-Alarcón
+222929	2	Se Me Hizo Piedra El Alma	Julio Preciado Y Su Banda Perla Del Pacifico
+222930	2	se mi aiuti	sangiovanni
+222931	3	Se non avessi te (È la verità)	Umberto Tozzi
+222932	4	Se Pego en mi Piel	Natalia Oreiro
+222933	2	Se Te Amo	Quinta Do Bill
+222934	2	Se Ti Potessi Dire	Vasco Rossi
+225606	2	Ahora Sé Cuanto Te Quiero	Heleno
+225793	2	Anche Se Oggi Piove	Zibba & Almalibre
+225966	6	Ayer se fue	Rodrigo Rojas
+230110	7	Maribel Se Durmió	Luis Alberto Spinetta
+231289	2	Que Se Mueran Los Feos	Cachureos
+231557	4	Run Run Se Fué Pa'l Norte	Javiera & Los Imposibles
+231659	1	Sarakti Jaye Hai Rukh Se Naqab Aahista Aahista	Jagjit Singh
+231715	3	Se Exalta Nuestro Dios	Marcos Witt
+231716	4	Se jokin alkaa	Kari Tapio
+231717	3	Se ti sfigurassero con l'acido	Management
+231718	3	Se viimeinen	Samuli Edelmann
+232415	4	Svi Moji Punti Kad Se Zbroje	Gibonni
+233142	2	Todo se olvida	Carlos Baute
+233439	3	Venner kom og se	Bamses Venner
+234545	2	Amor se Llama Amor	Eduardo Falú
+234646	4	Aquells Que Se'n Van	Xanguito
+236133	3	El barco que se hunde	Tommy Torres
+238165	3	La noche se muere	Los Suaves
+238839	5	Medley: A Esa/Ahora Decide/Valiente/Me Hace Falta una Flor/El Amor No Se Puede Olvidar/Hermanos, En Lo Bueno y en Lo Malo	Pimpinela
+238911	2	Mil Jaan Se Kabhi	Lucky Ali
+239329	3	No Se Ingles	Pappo's Blues
+239980	3	Que Se Vayan Ellos	Piero
+240406	2	Se Fue	Banda XXI
+240407	3	Se Fue El Dolor	Chetes
+240408	3	SE KUKA OIKEESTI OOT	eetu
+240409	3	Sé Mi Nena (Be My Baby)	Sui Generis
+240410	2	Se osa joka rikkoo	Sara
+240411	10	Se Voce Me Ama	Melody Gardot
+240412	4	Se Vuoi Uccidimi	Zero Assoluto
+241257	4	Tere Mar Khane Se	Ernest Mall
+242194	3	Vse Se Da	Vlado Kreslin
+242652	5	Ya se Va Aquella Edad	Pablo Milanés
+242679	3	Yo no se	Pablo Milanés
+242912	1	A la luna se le ve el ombligo - Fito & Fitipaldis- 2 son multitud	Andrés Calamaro, Fito y Fitipaldis
+243232	3	Anche se fuori è inverno	Deborah Iurato
+243233	3	Anche se non voglio	Dente
+246068	6	Hosanna - Sé Exaltado	Coalo Zamorano
+248535	2	Pa el que se Va	Alfredo Zitarrosa
+248553	2	Pal que se Va	Alfredo Zitarrosa
+248669	7	Pero Yo Sé	Adriana Varela
+249315	3	Se deg ikke tilbake	Razika
+249316	3	Se on koronaa	Klamydia
+249317	4	Se te Olvida	Trio Los Panchos
+249318	3	Se ti immigra dentro al cuore	Checco Zalone
+249319	3	Se Va	Kapanga
+249525	3	Sin Quererlo Mi Alma Se Desangra	Eterna Inocencia
+250742	6	Todo se devuelve	El Cruce
+251551	1	Yo se Quien Soy	Alfredo Zitarrosa
+251868	3	Acaso No Se Da Cuenta Nadie	Turf
+252085	3	Amor Con Amor Se Paga	Gusi
+252263	3	Aunque Se Resistan	Los Violadores
+252795	2	Calma - Cuando Se Levante el Mar	Israel Garabito
+253232	5	Cuando me miras (Ya no sé que hacer)	Alexander Acha
+253235	2	Cuando un Amor Se Va	Los Cadiz
+253286	2	Danes Se Mi Nea Da	Alo!stari
+253688	1	El amor no se hace	Gabo Ferro
+254466	2	Halley se Komeet	Robbie Wessels
+256832	2	No Sé Qué Hacer Con Mi Vida	Amaral
+257597	4	Río y no sé por que	Los Suaves
+257818	5	Scusa Se Non Piango	Negramaro
+257819	4	Se	Le Vibrazioni
+257820	2	Se Abren los Cielos	Jose Luis Reyes
+257821	2	Se Apagaron los Faroles	Los Palmeros de Rancagua
+257822	3	Se Busca	Alux Nahual
+257823	6	Se En Stjerne	Caroline Henderson
+257824	2	Se Io Fossi Il Giudice	Afterhours
+257825	7	Se um Dia Eu Tiver Você (Supersolo)	Twister
+259371	4	Un Amor Que No Se Olvida / Si Quieres Mi Amor / Amor Verdadero / Donde Quieras	Los del Fuego
+259998	3	Woo Sé Mama	Paul Weller
+260653	3	Antes Que Se Acabe el Día	Luis Enrique Ascoy
+261378	3	Chissà Se Nevica	Mango
+261620	3	Cuando Mi Vida Se Acabe	Los Puesteros
+261779	2	Des je t'aime qui se perdent	Jenifer
+262257	1	Eso es Todo lo que se	Zambayonny
+262413	1	Faut Se Le Dire	Louise Attaque
+263827	5	Jab Pyar Kisi Se Hota Hai - Male Vocals	Mohammed Rafi
+264255	6	Le kaj se skriva...	Neisha
+264647	1	Ma Se "Song"	Dozi
+265105	3	Nada Se Repete	Teago Oliveira
+265418	2	Olha a Noiva Se Vai Linda	Tais Quais
+265506	3	Oo se kun oot - Vain elämää kausi 7	Juha Tapio
+265527	1	Oro Se Do Bheatha Bhaile	The Clancy Brothers, Tommy Makem
+265594	2	Pa´l Que Se Va	Alfredo Zitarrosa
+265887	1	Pubi, usidma se	Iztok Mlakar
+266164	2	Run Run se fue pa'l norte	Inti-Illimani
+266188	3	S tobom bih se opet napio	Haris Dzinovic
+266312	4	Se apagan las luces	Alerta Pachuca
+266313	5	Se jokin sinulla on	Badding Rockers
+266314	2	Se la mia pelle vuoi	Lucio Battisti
+266315	1	Se Quema el Rancho	Cuarteto Leo
+266316	3	Se Rompe el Pasto	Estelares
+266968	5	Tadbeer Se Bigdi Huyi Taqdeer	Geeta Dutt
+267626	3	Todas Mis Hijas se llamaran Julia	Zambayonny
+267759	3	Tuo se mulle	Johanna Kurkela
+268453	3	Ya se que estuvimos Mal	Zambayonny
+269103	3	Así se hacen los chismes	El Tri
+269143	4	Ay No Se	Vale Acevedo
+270380	3	Donde Se Esconden	Las Pelotas
+272434	3	La Canzone Che Se Ne Va	Zucchero
+272483	3	La Rumba No Se Aprende A Tocar En 7 Dias	Descemer Bueno, Xavi Turull
+273524	4	No Sé Si Es Cierto	José Luis Perales
+274128	5	Que No Se Acabe	Marcos Yaroide
+274518	3	Se Ena Fili Sou	Nikiforos Vithoulkas
+274519	2	Sé Fiel	Brotes de Olivo
+274520	3	Se finisse qui	Mia Martini
+274521	3	Se mig idag	Nordman
+274522	5	Se no Céu Não Tem Cerveja	Cueio Limão
+274523	5	Se Que No Volveras	Los Iracundos
+274524	2	Se Te Nota	Carlos Right
+274525	2	Se va a poner muy lindo	Zambayonny
+274700	4	Si Se Calla El Cantor	Los Huayra
+275844	3	Todo se vale	El Tri
+278312	3	Dios Se Ha Vuelto Loco	Martín Valverde
+280497	5	Kuka on se oikea	Ressu Redford
+280546	5	La Pagaras / La Nueva Luna Se Va	La Nueva Luna
+282235	3	Que Se Enteren	La Pandilla
+282424	2	Romperé / La Cita (La Carta) / Casi la Mato / Te Felicito / Se Que Vas a Llorar / Amor Infiel / No Te Pareces a Nadie / Ni Tu, Ni Yo / Soy Yo / A Que Vuelve / Quererte a Ti / Mi Mundo Tú	La Barra
+282582	1	Se Chanto	Lou Dalfin
+282583	4	Se Dest	The House of Love
+282584	2	Se Eu Não For	Michel Teló
+282585	5	Se fosse per me	Blue Virus, Jack Sapienza
+282586	5	Se stasera sono qui	Wilma Goich
+282587	3	Se Va la Voz	Skapaltata
+282588	4	Se Van	Juan Fernando Velasco
+283773	3	Ti se meriton	Endri & Stefi
+284498	2	Woh Dil Kahan Se Laoon	Lata Mangeshkar
+285831	2	Chissà Se Stai Dormendo	Jovanotti
+286083	5	Cuando Se Acaba El Amor	Los Yetzons
+286170	1	De Amor Nadie Se Muere	Espantosas X
+287864	5	Il se fait tard	Françoise Hardy
+289153	5	Nada Se Compara	Gamaliel Ruiz
+289866	2	Puerto Montt / Iracundo / Todo Terminó / Calla / Retén La Noche / Va Cayendo Una Lágrima / El Desengaño / Es La Lluvia Que Cae / Tu ya No Estarás / Yo Se Que No Volverás / Felicidad Felicidad / La Bambola / El Domingo / El Juguete / ...	Los Iracundos
+290283	2	Se oikea	Jenni Vartiainen
+290284	3	Se Que el Tiempo	Peligrosos Gorriones
+290285	4	Se Sei L'Amore	Negrita
+290286	2	Se ti sposassero	Dutch Nazari
+290287	5	Se Va	Ricky Espinosa
+292436	5	Zara Nazron Se Kah Do Ji	Hemant Kumar
+293231	1	Borracho No Se Puede Conducir por la Ciudad (Peligrosos Sociales)	Kaka de Luxe
+293844	6	Delam se, delam se	Jan Plestenjak
+294580	1	(Gde) Možemo Se Sresti	Boye
+295001	3	Heridas Que Se Curan	Horacio Palencia
+295592	4	Intanto er sole se nasconne	Il Muro Del Canto
+296145	2	Life Per Se	Nick Cave & The Bad Seeds
+296569	1	Mi Morena Se Fue	Joan Sebastian
+296595	4	Mikä laulaen tulee, se viheltäen menee	Irwin Goodman
+297429	3	Popurri Mustang Mix: Ma Vie / No Tiene Edad / Capri Se Acabo / Yo Que No Vivo Sin Ti / Los Dos Tan Felices / Los Jovenes	Los Mustang
+297552	2	Que Se Mueran Las Feas	Grupo Mojado
+297608	2	Ran Dunuke Mala Se	Clarence Wijewardena
+297915	3	Scusate se non piango	Daniele Silvestri
+297916	6	Se adesso te ne vai	Massimo Di Cataldo
+297917	6	Se Ha Enredado En Tu Cabello	Ismael Serrano
+297918	5	Se Me Aproximar	Cláudia Pascoal, Mariana Norton, Tiago Bettencourt
+297919	3	Se Me Escapa De Las Manos	Grupo Abracadabra
+297920	4	Se Puede	Marilina Ross
+297921	2	Se Você Estiver Aqui	Cueio Limão
+299344	6	Un cœur qui se bat	Pierre Rapsat
+300297	3	Alguien Que Se Cruce en Mi Camino	Los Iracundos
+301231	4	Come se	Daniele Silvestri
+301355	3	Cuando se nos mueran los maestros	Rafa Pons
+301443	2	De Amor Nadie Se Muere	NeiNei
+302795	2	Hoy Se Casa Mi Amor	Jorge Luis Cabrera
+303563	6	Kuutamolla (Se ei mene pois)	Pauli Hanhiniemi
+304605	3	No Sé Lo Que Me Da	Los Iracundos
+304606	3	No se me da bien	Rafa Pons
+305209	4	Que Se Pare la Comparsa	Comparsa La Azotea
+305565	3	Se Buscan Brujas	RELIQUIAS
+305566	2	Se calienta	M-Clan
+305567	5	Se Jesus Comigo Estiver	Grupo Logos
+305568	2	Se non scopiamo con questa…	Cornoltis
+305569	3	Se Quien Soy Yo	Danilo Montero
+305570	2	Se suelta en el aire	Alerta Pachuca
+305571	2	Se vende	Tontxu
+305638	5	Shaam Se Pehle Aana	Alamgir
+305723	4	Si Mi Corazón Se Pierde	Bandana
+305730	2	Si un Amor Se Va	Los Cadiz
+305742	6	Siempre Se Vuelve a Buenos Aires	Sandra Mihanovich
+305757	3	Silloin se soi	Klamydia
+306255	2	Tant d'amour qui se perd	Maurane, Salvatore Adamo
+309063	4	Demain l'on se marie (La chanson des fiancés)	Jacques Brel
+309139	3	Die Weduwee Se Kruik	Lucas Maree
+309241	8	Donde Se Esconden Los Angeles (Dove Si Nascondono Gli Angeli)	Eros Ramazzotti
+309402	5	El Refran Se Te Olvido	Celina Y Reutilio
+309468	3	Esta Noche No Se Duerme	Los Suaves
+311295	2	Llorando Se Fue	Grupo Chiripa
+311990	2	No sé estar enamorado	Jarabe De Palo
+312872	4	Se	Ismo Alanko
+312873	5	Se 101	Ace Troubleshooter
+312874	3	Se Fue	Alberto Y Roberto
+312875	2	Se ne va	Fadi
+312876	2	Se Van	Tranzas
+313009	7	Si Se Apaga Mi Voz	Ricardo Montaner
+313012	5	Si Tus Besos Se Van	Los Saylors
+315371	5	Bambai Se Aaya Mera Dost	Bappi Lahiri
+315977	5	Como Se Achica la Vida	Chaqueño Palavecino
+316079	2	Cuando Se Me Escape El Alma	Los Chalchaleros
+317148	3	Hasta que se acostumbre a la oscuridad	M-Clan
+319370	4	Pensando no se llega a ná	Josele Santiago
+319871	4	Se Casaron Las Chicas	Pedro Guerra
+319872	3	Se laisser embarquer	La Rue Kétanou
+321113	2	Un Gran Querer No Se Olvida	Grupo Trinidad
+321247	1	Vriendskap Se Water	Jak de Priester
+321953	3	Ako Se Napijem Do Smrti	Urban & 4
+322079	2	Añoranzas / La Sixto Violín / Si de Cantar Se Trata / Piel de Rancho / Aspa Sumaj / Chacarera del Finado	Los Chalchaleros
+322729	3	Como Se Pasa La Vida	Alberto Plaza
+323035	3	Donde Se Gesta el Amor	Raly Barrionuevo
+324605	5	La Historia Se Repite	Ventilader
+325471	1	No Se Puede	Alfredo Zitarrosa
+325986	2	Que Lo Gris Se Convierta en Azul	Jesus Cifuentes, La Guardia
+326256	2	Sé Cómo Fui Creado	Muertos una vez
+326257	3	Sé de Mi Ser	Generacion De Jesus
+326258	2	Se mig	Ida Redig
+326259	3	Se tu sei il cielo	Angelo Branduardi
+329375	3	El Amor Se Va	Rikarena
+329382	3	El Cielo Se Rompe	Luis Albert Segura
+329401	2	El Tonto Que Se Fue Ayer	Los Rehenes
+329862	4	Govori Se da Me Varas	Zvonko Bogdan
+330998	4	Lo Se, No Lo Se	Expulsados
+331548	3	No Sé Vivir	Verano del 98
+332048	3	Que Se Callen	Antonio Orozco
+332320	3	Se alumbra la vida	Illapu
+332321	4	Se non ti posso avere	Elisa Botta, The Vad Vuc
+332322	2	Se Ríe De Mi	Alejandro Lerner
+333236	3	Tout le Monde se Fout des Fleurs	Stereo Total
+333285	3	Tu tiempo se acaba	Pier
+333290	1	Tumi Aar Nei Se Tumi	S. D. Burman
+333444	3	Vivi ogni attimo come se fosse l'ultimo	Sonohra
+334826	2	Che vuoi che sia se t'ho aspettato tanto	Mia Martini
+334959	3	Como Si los Pianos Se Afinaran Solos	Egon Soda
+334976	4	Contigo Se Me Fue La Vida	Pablo Tamagnini
+335042	4	Cuando Se Habla De Amor (Balada)	Raulin Rodriguez
+338053	2	No Se Que Tiene la Chaya	Peteco Carabajal
+338566	3	Qu'il est difficile de se dire je t'aime	Pierre Rapsat
+338763	3	Rossini: Il barbiere di Siviglia, Act 1: "Se il mio nome saper voi bramate" (Conte, Rosina, Figaro)	Alceo Galliera, Gioachino Rossini, Luigi Alva
+338865	2	Se fai l'amore come cammini	Marcello Pieri
+338866	3	Se Fue	Juanones
+338867	4	Se Que Es Tarde	Track
+338868	2	Se Respira Diferente	Disidencia
+339045	6	Sjetim Te Se	Tibor
+341964	2	Cómo Se Adora el Sol	Los Visconti
+342504	2	Ei Se Haittaa	Anniina Timonen, Et Muista Kuitenkaan, Heikki Mäkäräinen
+345287	4	No sé quedarme	Perro Ciego
+345456	2	On se cache des choses	Alain Souchon
+345843	5	Quand le jour se lève	Axelle Red
+345871	2	Qui se soucie de moi	Cali
+346242	5	Se on tosi jees	Egotrippi
+346243	5	Se Rinasci	Emma
+346244	2	Se Sapessi Come Fai	Luigi Tenco
+346245	5	Se Stasera Sono Qui	Luigi Tenco
+348563	3	Ahora Que Tu Amor Se Vá	Franco Barrionuevo, Los Changos, Luis Paredes
+349478	2	Chiedo scusa se parlo di Maria	Giorgio Gaber
+349718	2	Cuando los Astros Se Paran	Lorca
+349736	3	D. Quixote foi-se embora	Jorge Palma
+350211	2	Els amics que se'n van	Anegats
+350941	2	Hasta Que El Sol Se Apague	Jumbo
+352101	4	La Vida Se Va...	Doble Fuerza
+352715	3	Mi Nombre Se Escribe Solo	Remolke
+353360	3	Otras Se Pierden	Morat
+354046	2	Se Ha Perdido Una Mujer	Buitres
+354047	3	Se jokin sinulla on - You've Got What I Like	Ronny & The Loafers
+354048	2	Se Te Parte el Alma	Los Alegres de la Sierra
+354049	4	Se Te Ve Venir	RIZHA
+354362	5	Sólo Se Trata de Vivir	Andrés Calamaro, Los Gatos Salvajes
+357504	3	Come se non fosse stato mai amore	Laura Pausini
+357637	3	Cuando las Luces Se Van	Jonatan Villa
+360063	5	Las Luces Se Apagan	Hereford
+360700	1	Mis Labios Se Complacen	Michael Rodriguez
+360931	2	Nadie Se Salva De La Rumba	Trio Matamoros
+362053	2	Se alkaa taas	Martti Saarinen
+362054	4	Se Me Olvida	Max Pizzolante
+362055	3	Se vuoi andare	Bobo Rondelli
+362225	4	Si esto se acaba	Tontxu
+364018	2	Woh Jharoke Se Jo Jhake	Kishore Kumar
+364486	2	Algo Se Esconde	Juanse
+365286	2	Ce qu'on se doit	Blankass
+365703	4	Desde Que Se Fue	Yndio
+367614	2	Jeevan Se Na Haar	Kishore Kumar
+369445	4	Que No Se Diga	El Hombre Gancho
+369769	2	Se Lo Comen Los Piojos	Sánchez No Te Enganches
+369770	3	Se Nubla Nuestro Amor	Los del bohio
+369771	3	Se Vino Abajo	Los Perros
+371051	2	Todo se interfiere	Rosendo
+371866	2	Yo Se Que Te Han Contado	La Yunta
+373864	2	El Amor No Se Puede Olvidar	Pimpinela
+376754	3	Nešto Lijepo Treba Da Se Desi	Dino Merlin
+376884	2	Non Se Ne Parla Nemmeno	Adriano Celentano
+377147	3	Pa' Que Se Acuerde de Vos	Dosis Punk
+377445	3	Quand la nuit se pose	Jean Naty-Boyer
+377820	6	Se Oye En Las Naciones	Marcos Witt
+377821	2	Se ti prendo	Gli Scontati
+379144	3	Todo Se Mueve	Los Siete Delfines
+381549	4	Cuando la Luz Se Va	The Losers
+382353	3	Felo de Se	Bedhead
+382807	2	Haas Das Se Nuuskas	Groep Twee
+384006	2	Ko se zjutraj zbudiš	Tomaz Domicelj
+385014	3	Nadie Se Resiste al Amor	Carlos Cros
+385162	3	No Sé Si Salgo Hoy	Claudio Taddei
+385520	4	Para un Alma Que Se Eleva	Peteco Carabajal
+386111	2	Saj se nikamor ne mudi	Adi Smolar
+386203	2	se me fue	Ateos Gracias a Dios
+386204	1	Se Oye una Voz	Aldo Blanco
+386205	2	Se Solo - The Voice Of Italy	CAROLA CAMPAGNA
+386206	2	Se Vendió	Seguimos Perdiendo
+387725	2	Un amigo se fue	Pablo Guerrero

@@ -1,55 +1,62 @@
-11732	2	En Tu Sonrisa	Joan Sebastian
-13465	5	La sonrisa intacta	Shinova
-19995	5	Can I Get A Witness	SonReal
-41400	3	Senden Sonra	Rafet El Roman
-44143	3	La Sonrisa	Nonpalidece
-59381	5	A la luz de una sonrisa	Gritando en Silencio
-68864	5	Tu sonrisa inolvidable	Fito Paez
-69364	3	1000 Highways	SonReal
-73032	3	Por una Sonrisa	José José
-75517	5	Buscando una Sonrisa	José José
-78121	3	My Friend	SonReal
-85695	1	Tu Sonrisa	Liquits
-88348	2	Healing	Jessie Reyez, SonReal
-90322	2	Parachute	SonReal
-92125	2	Volver a Sonreír	Jerau
-97650	2	Sonrotse	Die Heuwels Fantasties, Francois van Coke
-110086	3	Muere Con la Sonrisa	La Trampa
-111525	2	Sonrisa	Ana Torroja
-112415	2	Tu sonrisa	Duncan Dhu
-118813	2	Sonrisa Muerta	Anabantha
-139985	4	La Paz de Tu Sonrisa (Na Paz do Teu Sorriso)	Roberto Carlos
-141695	4	Problems	SonReal
-143529	3	Tu Sonrisa	Charijayac
-146423	5	En Tu Sonrisa	El Poder Del Norte
-151881	4	Tu Sonrisa	Smitten
-160161	2	Veo Tu Sonrisa	Annette Moreno
-165678	3	No More	SonReal
-168978	3	Yıllar Sonra	Kargo
-173362	4	Llevo Tu Voz	La Sonrisa De Julia
-181829	2	La Cultura Es La Sonrisa	León Gieco
-183682	3	Puedo	La Sonrisa De Julia
-185773	2	Una Triste Sonrisa	6 Voltios
-201989	2	Senden Sonra	Redd
-213105	5	Ya Sonra	Ajda Pekkan
-219294	3	right before my eyes	SonReal
-226284	4	Loco	La Sonrisa De Julia
-226830	2	Muere Con la Sonrisa	Pareceres
-234798	5	Libres	La Sonrisa De Julia
-253034	3	Poder Sonreir	Rossana Taddei
-263194	3	Tu sonrisa	El Tri
-277875	2	Sonrisas De Papel	La Sonrisa De Julia
-285507	2	Sonrisa de Papel	2 minutos
-286500	3	Tu Sonrisa	Daniela Herrero
-308130	3	Tu Sonrisa	Zona 7
-309111	3	Amor	La Sonrisa De Julia
-317176	4	Hombre sonriente	De Saloon
-324257	1	La sonrisa de Risi	Loquillo Y Los Trogloditas
-331389	3	La Sombra De Tu Sonrisa	La Rondalla De Saltillo
-331996	3	Mi Ventana Al Mar	La Sonrisa De Julia
-334834	3	Verte Sonreir	Alejandro Lerner
-340784	3	Quiero Verte Sonreir	Arturo Meza
-350472	4	Tu Sonrisa	La Triple Nelson
-361022	2	En Tu Sonrisa	Edgar Oceransky
-366400	1	Una Mirada una Sonrisa	Tuzos
-371731	2	Marescultura	La Sonrisa De Julia
+12498	2	En Tu Sonrisa	Joan Sebastian
+14258	5	La sonrisa intacta	Shinova
+21245	5	Can I Get A Witness	SonReal
+43919	3	Senden Sonra	Rafet El Roman
+46946	3	La Sonrisa	Nonpalidece
+47097	5	Los Dias de Sonrisas vinos y Flores	Fito Paez
+62956	5	A la luz de una sonrisa	Gritando en Silencio
+72799	5	Sonrie	Roberto Carlos
+72800	2	Sonrisas de Papel	Silvio Rodríguez
+73509	3	Tu Sonrisa ha Cambiado	Silvio Rodríguez
+73510	5	Tu sonrisa inolvidable	Fito Paez
+74096	3	1000 Highways	SonReal
+78223	3	Por una Sonrisa	José José
+81025	5	Buscando una Sonrisa	José José
+84283	3	My Friend	SonReal
+92375	1	Tu Sonrisa	Liquits
+95280	2	Healing	Jessie Reyez, SonReal
+96181	2	La sonrisa de tu boca	Revólver
+97418	2	Parachute	SonReal
+99398	2	Volver a Sonreír	Jerau
+105033	2	Sonrotse	Die Heuwels Fantasties, Francois van Coke
+118510	3	Muere Con la Sonrisa	La Trampa
+119973	2	Sonrisa	Ana Torroja
+120879	2	Tu sonrisa	Duncan Dhu
+127533	2	Sonrisa Muerta	Anabantha
+149847	4	La Paz de Tu Sonrisa (Na Paz do Teu Sorriso)	Roberto Carlos
+151575	4	Problems	SonReal
+153424	3	Tu Sonrisa	Charijayac
+156480	5	En Tu Sonrisa	El Poder Del Norte
+162383	4	Tu Sonrisa	Smitten
+171083	2	Veo Tu Sonrisa	Annette Moreno
+176707	3	No More	SonReal
+180055	3	Yıllar Sonra	Kargo
+184537	4	Llevo Tu Voz	La Sonrisa De Julia
+193233	2	La Cultura Es La Sonrisa	León Gieco
+194039	3	Miren como sonrien	Violeta Parra
+195156	3	Puedo	La Sonrisa De Julia
+197314	2	Una Triste Sonrisa	6 Voltios
+213887	2	Senden Sonra	Redd
+225225	5	Ya Sonra	Ajda Pekkan
+231442	3	right before my eyes	SonReal
+238493	4	Loco	La Sonrisa De Julia
+239041	2	Muere Con la Sonrisa	Pareceres
+247225	5	Libres	La Sonrisa De Julia
+265778	3	Poder Sonreir	Rossana Taddei
+275975	3	Tu sonrisa	El Tri
+290657	2	Sonrisas De Papel	La Sonrisa De Julia
+298289	2	Sonrisa de Papel	2 minutos
+299282	3	Tu Sonrisa	Daniela Herrero
+301804	2	El Nino Duerme sonriendo	Atahualpa Yupanqui
+321061	3	Tu Sonrisa	Zona 7
+322042	3	Amor	La Sonrisa De Julia
+330107	4	Hombre sonriente	De Saloon
+337188	1	La sonrisa de Risi	Loquillo Y Los Trogloditas
+344320	3	La Sombra De Tu Sonrisa	La Rondalla De Saltillo
+344927	3	Mi Ventana Al Mar	La Sonrisa De Julia
+347765	3	Verte Sonreir	Alejandro Lerner
+353715	3	Quiero Verte Sonreir	Arturo Meza
+363403	4	Tu Sonrisa	La Triple Nelson
+373953	2	En Tu Sonrisa	Edgar Oceransky
+379331	1	Una Mirada una Sonrisa	Tuzos
+384662	2	Marescultura	La Sonrisa De Julia

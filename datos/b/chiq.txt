@@ -1,37 +1,43 @@
-9568	3	Los Chiquinarcos	El Tigrillo Palma
-11574	5	Chiquilla	Seguridad Social
-11575	2	Chiquitita	ABBA
-18058	3	Chiquita bonita	Banda Machos
-47506	2	Gigante, Chiquito	Sergio Denis
-55453	2	chiquita suelta	GIULIA BE
-64916	3	Chiquilla	Los João
-70145	1	Chiquilina Bonita	Malagata
-73128	3	Que Viva la Vida (Chiquitan)	Belle Perez
-82262	5	Gitano Soy	Chiquetete
-83465	3	Los Chiquinarcos	Los Tucanes De Tijuana
-99427	3	Amor Chiquito	Tecupae
-107349	2	Demasiado tarde	Chiquino y Su Maravilla
-114185	1	Chiquita Linda	Rocko y Blasty
-121523	1	Chiquita	Grupo Karicia
-129105	2	Cambiar Por Amor	Chiquino y Su Maravilla
-129726	5	Dime Linda Chiquilina	Los Náufragos
-145717	6	Cometa Blanca	Chiquetete
-178978	3	Chiquillada	Leonardo Favio
-178979	2	Chiquita Chaser	Millencolin
-178980	4	Chiquita Linda	Die Flippers
-184184	5	Secretos	Chiquetete
-187924	5	Chiquilín de Bachín	Amelita Baltar, Fito Paez
-187925	1	Chiquilla Encantadora	Régulo Caro
-257816	5	En el Comienzo	Chiquititas
-265076	3	Chiquilla Linda - Norteno	Los Intocables Del Norte
-265077	2	Chiquillo Enamorado	Viento Y Sol
-265456	4	Deja de Llorar Chiquilla	Guardianes Del Amor
-287295	2	15 Chiquilines Mal Educados	SUPERUVA
-308295	4	Virgen Mujer / Curiosidad de un Soñador / Chiquillada	Los Lamas
-309699	2	Chiquitan 2000	La Bomba
-312247	5	Milagro de Amor	Chiquititas
-315919	4	Chiquitita	Genitallica, McKlopedia
-324784	2	Mi chiquita	Inti-Illimani
-332371	4	¿No Ves Que Ya No Somos Chiquitos?	Luis Alberto Spinetta
-350531	2	Un Lugar Chiquito	Daniel Poli
-360223	2	Chiquita Bonita	Los De Sonora
+10217	3	Los Chiquinarcos	El Tigrillo Palma
+12340	5	Chiquilla	Seguridad Social
+12341	2	Chiquitita	ABBA
+19177	3	Chiquita bonita	Banda Machos
+45546	4	Chiquinho Azevedo	Gilberto Gil
+50607	2	Gigante, Chiquito	Sergio Denis
+58756	6	Chiquilín de Bachín	Astor Piazzolla
+58757	2	chiquita suelta	GIULIA BE
+68805	3	Chiquilla	Los João
+75007	1	Chiquilina Bonita	Malagata
+78330	3	Que Viva la Vida (Chiquitan)	Belle Perez
+85181	2	Rock n rolles de chiquillos	Sofía Ellar
+88860	5	Gitano Soy	Chiquetete
+90089	3	Los Chiquinarcos	Los Tucanes De Tijuana
+106605	5	A filha Da Chiquita bacana	Caetano Veloso
+106889	3	Amor Chiquito	Tecupae
+115722	2	Demasiado tarde	Chiquino y Su Maravilla
+122706	1	Chiquita Linda	Rocko y Blasty
+130432	1	Chiquita	Grupo Karicia
+138576	2	Cambiar Por Amor	Chiquino y Su Maravilla
+139240	5	Dime Linda Chiquilina	Los Náufragos
+155583	2	Chiquillada	Jorge Cafrune
+155719	6	Cometa Blanca	Chiquetete
+190284	3	Chiquillada	Leonardo Favio
+190285	2	Chiquita Chaser	Millencolin
+190286	4	Chiquita Linda	Die Flippers
+195678	5	Secretos	Chiquetete
+199548	2	Chiquilín	Los Chalchaleros
+199549	5	Chiquilín de Bachín	Amelita Baltar, Fito Paez
+199550	1	Chiquilla Encantadora	Régulo Caro
+270593	5	En el Comienzo	Chiquititas
+277858	3	Chiquilla Linda - Norteno	Los Intocables Del Norte
+277859	2	Chiquillo Enamorado	Viento Y Sol
+278238	4	Deja de Llorar Chiquilla	Guardianes Del Amor
+300077	2	15 Chiquilines Mal Educados	SUPERUVA
+321226	4	Virgen Mujer / Curiosidad de un Soñador / Chiquillada	Los Lamas
+322630	2	Chiquitan 2000	La Bomba
+325178	5	Milagro de Amor	Chiquititas
+328850	4	Chiquitita	Genitallica, McKlopedia
+337715	2	Mi chiquita	Inti-Illimani
+345302	4	¿No Ves Que Ya No Somos Chiquitos?	Luis Alberto Spinetta
+363462	2	Un Lugar Chiquito	Daniel Poli
+373154	2	Chiquita Bonita	Los De Sonora

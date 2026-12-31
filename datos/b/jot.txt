@@ -1,46 +1,47 @@
-10406	2	Dias Melhores	Jota Quest
-10478	3	Fácil	Jota Quest
-13710	1	O Sol	Jota Quest
-17162	4	Pra Quando Você Se Lembrar de Mim	Jota Quest
-19809	4	Amor Maior	Jota Quest
-23276	5	O Que Eu Também Não Entendo	Jota Quest
-32068	5	Usure	Jothi Pushpa, Siddhu Kumar, Sudharshan Ashok
-33360	5	Hasta Contar a Mil	Jotdog
-34138	2	Muéstrame Tu Gloria	Jotta A
-34666	2	Sempre Assim	Jota Quest
-40860	5	Na Moral	Jota Quest, Seu Jorge
-42051	3	Vem Andar Comigo	Jota Quest
-51461	5	Encontrar Alguém	Jota Quest
-56752	2	JOTHEYALI	S. Janaki, S. P. Balasubrahmanyam
-66440	3	Jotain niin oikeaa	Juha Tapio
-86611	3	As Dores do Mundo	Jota Quest
-92470	3	Yo Navegaré / Medley	Jotta A
-99282	2	Agnus Dei	Jotta A
-105289	2	Turista del Amor	Jotdog
-121968	2	Dhandar Theke Jotil Tumi	Gorer Math
-123842	2	Jota de la Derrota	Gatillazo
-148218	2	Kothanaka Hitiyath Oba Melowe	H.R. Jothipala
-150645	3	Sinussa on jotain	Annika Eklund
-152050	2	Viimeinen valo jota puhutaan	Viitasen Piia
-154289	5	Dili Dili Dilisewi	H.R. Jothipala
-164814	2	Linnut jotka löytää aina kotiinsa	Antti Autio
-172814	2	Jott un de Welt	Mo-Torres
-181608	5	Jos jotain yrittää (Harva meistä on rautaa)	Frederik
-181612	1	Jota de la Perra Parda	Chivi, José Córdoba
-211091	3	Sinä jota vielä tiedä en	Samuli Putro
-216962	4	Ira Sanda Wendalaa	Anjaleen Gunathilake, H.R. Jothipala
-224690	5	Hada Wiman Dorin	Anjaleen Gunathilake, H.R. Jothipala
-234542	4	Kortit jotka sain	Finlanders
-239626	2	As Deka Wage Hitiya	H.R. Jothipala
-259609	4	Kodi Gaha Yata	H.R. Jothipala
-260850	2	Oba Nidanna	H.R. Jothipala
-280684	3	Chandana Allen Naala	H.R. Jothipala
-291206	2	Mage Mathaka Obe Ruwa	H.R. Jothipala, Sujatha Attanayake
-298785	1	Model 1960 - Es.Ef.Er.Jot	Bajaga & Instruktori
-310057	2	Do Seu Lado	Jota Quest
-312365	4	Muut jotka itkee	Plutonium 74
-322331	5	Diya Podak Wemin	H.R. Jothipala
-328270	2	Api Denna Pokunai Piyumai	H.R. Jothipala
-346875	2	Joku jota oisin voinut rakastaa	Vilma Alina
-370931	5	Jotilla de Aroche	Jarcha
-371676	5	Mahada Namathi Wana Bambara	H.R. Jothipala
+11137	2	Dias Melhores	Jota Quest
+11218	3	Fácil	Jota Quest
+14515	1	O Sol	Jota Quest
+18233	4	Pra Quando Você Se Lembrar de Mim	Jota Quest
+21047	4	Amor Maior	Jota Quest
+24805	5	O Que Eu Também Não Entendo	Jota Quest
+34197	5	Usure	Jothi Pushpa, Siddhu Kumar, Sudharshan Ashok
+35521	5	Hasta Contar a Mil	Jotdog
+36300	2	Muéstrame Tu Gloria	Jotta A
+36829	2	Sempre Assim	Jota Quest
+43326	5	Na Moral	Jota Quest, Seu Jorge
+44597	3	Vem Andar Comigo	Jota Quest
+54670	5	Encontrar Alguém	Jota Quest
+60138	2	JOTHEYALI	S. Janaki, S. P. Balasubrahmanyam
+70622	3	Jotain niin oikeaa	Juha Tapio
+83461	2	La Jota de mi Balcón	Popular
+93334	3	As Dores do Mundo	Jota Quest
+99757	3	Yo Navegaré / Medley	Jotta A
+106720	2	Agnus Dei	Jotta A
+113544	2	Turista del Amor	Jotdog
+130919	2	Dhandar Theke Jotil Tumi	Gorer Math
+132932	2	Jota de la Derrota	Gatillazo
+158482	2	Kothanaka Hitiyath Oba Melowe	H.R. Jothipala
+161063	3	Sinussa on jotain	Annika Eklund
+162558	2	Viimeinen valo jota puhutaan	Viitasen Piia
+164981	5	Dili Dili Dilisewi	H.R. Jothipala
+175833	2	Linnut jotka löytää aina kotiinsa	Antti Autio
+183976	2	Jott un de Welt	Mo-Torres
+193010	5	Jos jotain yrittää (Harva meistä on rautaa)	Frederik
+193014	1	Jota de la Perra Parda	Chivi, José Córdoba
+223170	3	Sinä jota vielä tiedä en	Samuli Putro
+229100	4	Ira Sanda Wendalaa	Anjaleen Gunathilake, H.R. Jothipala
+236891	5	Hada Wiman Dorin	Anjaleen Gunathilake, H.R. Jothipala
+246937	4	Kortit jotka sain	Finlanders
+252216	2	As Deka Wage Hitiya	H.R. Jothipala
+272388	4	Kodi Gaha Yata	H.R. Jothipala
+273630	2	Oba Nidanna	H.R. Jothipala
+293466	3	Chandana Allen Naala	H.R. Jothipala
+304076	2	Mage Mathaka Obe Ruwa	H.R. Jothipala, Sujatha Attanayake
+311716	1	Model 1960 - Es.Ef.Er.Jot	Bajaga & Instruktori
+322988	2	Do Seu Lado	Jota Quest
+325296	4	Muut jotka itkee	Plutonium 74
+335262	5	Diya Podak Wemin	H.R. Jothipala
+341201	2	Api Denna Pokunai Piyumai	H.R. Jothipala
+359806	2	Joku jota oisin voinut rakastaa	Vilma Alina
+383862	5	Jotilla de Aroche	Jarcha
+384607	5	Mahada Namathi Wana Bambara	H.R. Jothipala

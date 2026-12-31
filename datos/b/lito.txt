@@ -1,17 +1,18 @@
-12414	3	She Belongs to the Game	Troy Ave, Young Lito
-42006	9	Unang Alay	Lito Magnaye
-72082	3	Litoranea	Elisa, Matilda De Angelis
-78934	4	Salmo 23 - Ang Panginoon Ang Aking Pastol	Lito Magnaye
-120926	4	Awit Ng Papuri	Lito Magnaye
-168993	2	Zuhause ist wir	Lito, MoTrip
-210695	5	Rumbeando Pal Litoral	Carlos Talavera con el Cuarteto Santa Ana, Ernesto Montiel
-233731	2	Huling Hapunan	Lito Magnaye
-283399	4	Lito umire	Neno Belan
-296130	3	Del Sur al Litoral	Los Hermanos Berbel
-313040	3	Pusong Lito	Kim Chiu
-322588	5	En este barrio	Juan Carlos Baglietto, Lito Vitale
-335280	4	Wowowee	Lito Camo
-340466	3	Pagos del litoral	Santiago Bocha Sheridan
-347727	5	Mi Rostro De Vos	Juan Carlos Baglietto, Lito Vitale
-351553	5	Alfabeto Para Locos	Juan Carlos Baglietto, Lito Vitale
-354918	2	La Litoraleña	Horacio Guarany
+13180	3	She Belongs to the Game	Troy Ave, Young Lito
+44551	9	Unang Alay	Lito Magnaye
+77125	3	Litoranea	Elisa, Matilda De Angelis
+81587	3	Del Sur al Litoral	José Larralde
+85289	4	Salmo 23 - Ang Panginoon Ang Aking Pastol	Lito Magnaye
+129773	4	Awit Ng Papuri	Lito Magnaye
+180070	2	Zuhause ist wir	Lito, MoTrip
+222764	5	Rumbeando Pal Litoral	Carlos Talavera con el Cuarteto Santa Ana, Ernesto Montiel
+246120	2	Huling Hapunan	Lito Magnaye
+296181	4	Lito umire	Neno Belan
+309061	3	Del Sur al Litoral	Los Hermanos Berbel
+325971	3	Pusong Lito	Kim Chiu
+335519	5	En este barrio	Juan Carlos Baglietto, Lito Vitale
+348211	4	Wowowee	Lito Camo
+353397	3	Pagos del litoral	Santiago Bocha Sheridan
+360658	5	Mi Rostro De Vos	Juan Carlos Baglietto, Lito Vitale
+364484	5	Alfabeto Para Locos	Juan Carlos Baglietto, Lito Vitale
+367849	2	La Litoraleña	Horacio Guarany

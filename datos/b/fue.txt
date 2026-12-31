@@ -1,504 +1,559 @@
 1044	2	Fuentes de Ortiz	Ed Maverick
-2040	4	Fuerte No Soy	Intocable
-2165	3	Pa’ Dónde Se Fue	Mon Laferte
-2289	4	Bebe Dame	Fuerza Regida, Grupo Frontera
-2422	5	Jet Fuel	Mac Miller
-3030	5	Una Vaina Loca	Fuego
-3192	6	El Tierno Se Fue	Calibre 50
-3300	4	Ladeando	Fuerza Regida, Herencia de Patrones
-3578	2	Asi Fue	Isabel Pantoja
-3734	4	Gotas de Fuego	José José
-3947	2	Qué bonito fue	El David
-4304	3	fue mejor	Kali Uchis, SZA
-4305	3	Fuel	Metallica
-4417	5	La Fuerza del Destino	Mecano
-5231	4	Radicamos En South Central	Fuerza Regida
-5738	3	Hemorrhage (In My Hands)	Fuel
-5809	7	La fuerza del corazón	Alejandro Sanz
-6376	2	Descansando	Fuerza Regida
-6587	3	La danza del fuego	Mägo de Oz
-6590	5	La mujer que bota fuego	Manuel Medrano, Natalia Jiménez
-7311	2	Fuego	Andrés Calamaro, Intoxicados
-7461	2	La Que Se Fue	Elefante
-9002	3	A fuego lento	Rosana
-9344	3	Fuel to Fire	Agnes Obel
-9651	2	Nada Fue Un Error	Coti, Julieta Venegas, Paulina Rubio
-10002	3	Total Ya Se Fue	Los Invasores De Nuevo León
-10039	3	Una Tarde Fue	Los Temerarios
-10150	3	A Love Like War	All Time Low, Vic Fuentes
-10518	3	Fue Un Juego	Los Temerarios
-10977	4	Pisando fuerte	Alejandro Sanz
-11042	3	Sabes	Los del Fuego
-11099	3	Sólo Sé Que Fue en Marzo	Juan Gabriel
-12314	3	Prendido Fuego	No Te Va Gustar
-12525	3	Tengo Muchas Alas	Los del Fuego
-13052	1	Días De Fuego	Odisseo
-13156	2	Feo Fuerte y Formal	Loquillo Y Los Trogloditas
-13196	2	Fue Mentira	Los Huracanes del Norte
-13934	3	Si por mi fuera	Beret
-14791	6	Fuego y Pasion	Rodrigo
-14792	5	Fuente de vida	Esperanza de Vida
-14793	3	Fuerza Natural	Gustavo Cerati
-15596	2	Sobreviviendo	Los del Fuego
-16214	3	Cenizas Y Fuego	Viento Y Sol
-16507	2	Fuego	Billy Bunster
-17783	5	A fuego	Extremoduro
-18370	3	Fuego	Eleni Foureira
-19158	5	Que Fue Lo Que Paso	Marca MP
-19304	2	Sí Yo Fuera Él	Grupo Mojado
-20352	6	Fuego de Noche, Nieve de Día	Christian Nodal, Ricky Martin
-21311	3	Se Fue	El Trono de Mexico
-22559	5	Fuego en el Fuego	Eros Ramazzotti
-22560	4	Fuera	Karina
-23243	2	No Te Necesito - Nunca Fue Necesidad	Santiago Cruz
-23420	4	Que Es el Amor	Los del Fuego
-23559	3	Segundo movimiento: lo de fuera	Extremoduro
-24178	4	a kind thing to do	Cavetown, Pierce The Veil, Vic Fuentes
-24753	2	El Fuego En El Cielo (MASTER 1)	Ed Maverick
-24826	2	Fascinados, Noni (Lori Meyers), Santi Balmes, Xoel López, Anni B Sweet, Jeanette, Carlos Sadness, Nina (Morgan), Juan Alberto (Niños Mutantes), Miri Ros, Javiera Mena, Jorge Martí (La Habitación Roja), Rafa Val (Viva Suecia), Marc (Dorian), Alondra Bentley, Abraham Boba, Carlangas (Novedades Carminha), La Bien Querida, Martí Perarnau IV (Mucho), Nita (Fuel Fandango) & Shuarma (Elefantes))	Abraham Boba, Albert Pla, Alondra Bentley
-24891	2	Fuego	Estopa
-24892	2	Fuente de Energia	Estopa
-24893	4	Fuera	Alfonso Herrera, Anahí, Christian Chávez
-25870	3	Qué Fue Del Amor	Alfonso Herrera, Anahí, Christian Chávez
-26009	3	Se Fue Mi Amor	Los Tucanes De Tijuana
-26069	4	Si No Fuera Por...	Soda Stereo
-26074	3	Si yo fuera él	La Rosa
-27064	1	Caliente	Baghdad, Hawk, Mente Fuerte
-27627	4	Grande Y Fuerte	Miel San Marcos
-28148	1	Lo Mejor Fue Perderte	Julio Preciado
-28447	3	Ojalá Fuera Cierto	Christian Nodal
-28600	1	Que Locura Fue Enamorarme de Ti	Kevo DJ, La Banda De Lechuga
-28778	4	Si Fuera Fácil	Matisse
-29168	4	Tu Amor Fue una Mentira	Agua Marina
-30797	4	La Falla Fue Tuya	Diomedes Diaz, Juancho Rois
-31952	3	Todo lo que fue	Vilma Palma e Vampiros
-32223	1	Ya Se Fue	Alfredo Olivas, Pancho Barraza
-32368	2	Adónde Se Fue ?	Xtreme
-33077	2	En Busca Del Fuego	Ciudad Jara
-33229	3	Fuego	Vetusta Morla
-33230	3	Fuego Contra Fuego	Revolver Cannabis
-33231	2	Fuego De Dios	Rojo
-33232	2	Fuera De Este Mundo	Franco De Vita
-33780	4	La culpa fue del cha-cha-chá	Gabinete Caligari
-33788	4	La Fuerza del Engaño	Marcela Morelo
-33914	4	Lo Que No Fue No Será	José José
-34410	3	¿Por Qué Fue Que Te Amé?	Rocío Dúrcal
-34868	3	Sunburn	Fuel
-34916	5	Tango Del Fuego	Georgia Gibbs, Parov Stelar
-36261	2	En Vano Fue	Antologia
-36440	2	Fue Tan Poco Tu Cariño	Rocío Dúrcal
-36441	2	Fueron Tus Palabras	Los Temerarios
-37474	3	No Soy Tan Fuerte	Yelsid
-37776	5	Quema Como el Fuego	Dread Mar I
-38134	2	Starving for Friends	SLAVES, Vic Fuentes
-39023	2	Así Fue	Yuridia
-39842	3	Fuego Cruzado	Gerardo Ortiz
-39843	5	Fuego Lento	Drake Bell
-39844	3	Fuerte No Soy	Reik
-41202	1	Quererte Fue un Error	El Charrito Negro
-42396	2	Abuelito Fuego	Shimshai & Susana
-43278	3	El Círculo De Fuego	Rata Blanca
-43653	3	Hay un Fuego	La Maravillosa Orquesta del Alcohol
-44127	3	La Fuente Eres Tu	Lilly Goodman
-45092	3	Sal Fuéra	Nancy Amancio
-45150	2	Se Fue Mi Paloma	Los Mismos
-45766	6	Todo Fue Un Show	Danna Paola
-48917	3	Pájaros de fuego	Los Tres
-49072	2	Que Fue Lo Que Paso?	Genitallica
-49367	2	Si Tu No Te Fueras	Marc Anthony
-50796	4	Bittersweet	Fuel
-51681	4	Fue Por Mi	Jesús Adrián Romero
-53320	1	Que Digan Misa (No Fue Mi Culpa)	Alejandro Fernández
-53623	4	Si Hoy Fuera Ayer	Alci Acosta
-53632	2	Si Yo Fuera Mujer	Patxi Andion
-54802	2	A Dónde Fue	Yawar
-56008	2	Feo, Fuerte y Formal	El Canto Del Loco
-56111	3	Fuego	Alvaro Soler, Nico Santos
-56112	2	Fuego y Miedo	Ska-P
-56228	1	Good Vibes	Fuego, Nicky Jam
-56310	3	Hay Que Ser Fuerte	Los Chiches Vallenatos
-57589	3	Nunca Fue Amor	Gabriel "Chiche" Maestre, Miguel Morales
-58003	3	Renault Fuego	Las Ligas Menores
-58248	1	Si Yo Fuera Tu Amor	Alacranes Musical
-58351	3	Somos Lo Que Fue	Jesse & Joy
-60821	3	Fue En Diciembre	Arturo Jaimes Y Los Cantantes
-61680	3	La Historia Fue	Divino Kabaret
-64452	5	Asi Fue Nuestro Amor "Annie's Song"	Mocedades
-65663	2	Fuel To The Fire	Rationale
-69953	3	Brazos de Sol - Si Fuera Mía	Carlos Rivera
-70658	5	Ella Te Fue Infiel	La Noche
-70952	3	Fuego Contra Fuego	Nicho Hinojosa
-71895	5	La Fortuna	Diana Fuentes, Tommy Torres
-73378	3	Se Nos Fue El Amor	La Barra
-74717	2	Y se fue	La Pegatina
-75939	5	Derrama de tu fuego	Marcos Witt
-76512	4	Fuego Bajo Tu Piel	Eydie Gormé, Los Panchos
-76774	2	Hay Que Ser Fuertes	Los Continuados
-77695	2	Llorando Se Fue	Tropicalísimo Apache
-77921	2	Me has dado libertad	Torre Fuerte
-79841	3	Todo Fue Mentira	Los Temerarios
-82198	2	Fuegos Artificiales	Ire
-83232	2	La que se fue	Pedro Infante
-83795	2	Morena, el Fuego en Tus Venas	Sebastian
-83975	4	No fue bueno, pero fue lo mejor	Bunbury
-84372	2	Porque Se Fue	Los Acosta
-84846	4	Si por Mi Fuera	Juan Pablo Vega, Los Rumberos
-84863	2	Siempre Fuertes	Manuel Carrasco
-87381	3	Daniel - Elton John Cover	Fuel
-87763	3	Enciende Un Fuego	Conquistando Fronteras
-90375	3	Persiana Americana	Los del Fuego
-90562	2	Queremos Fuego	Henry Crespo, Jesus Worship Center
-90712	3	Rosa de Fuego	José José
-92408	4	Won't Back Down	Fuel
-92924	2	Angel	Los del Fuego
-94149	3	El Fuego No Se Apagará	Iglesia Rey De Reyes & Claudio Freidzon
-94175	2	Ella Fue	Caibo
-94490	3	Fuel to the Flame	Skeeter Davis
-95704	2	Leave the Memories Alone	Fuel
-96207	6	Mi Espíritu Se Fue	Pescado Rabioso
-96228	5	Million Miles	Fuel
-98348	3	Toda la vida	Fuel Fandango
-98396	1	Torre fuerte	Miguel Cassina
-101091	1	Fuera de Sektor	Los Violadores
-102279	2	La Guadalupana	Fuego Nuevo
-102350	3	Last Time	Fuel
-104050	2	Se Fue al Cielo	Intoxicados
-107243	3	Dame el Fuego de Tu Amor	Sandro
-107626	6	El Amante de Fuego	Mecano
-108038	4	Fue Amor	T con T
-108039	4	Fuego en mi oficina	091
-108040	1	Fuerte	Lola Indigo
-108041	3	Fuerte No Soy	Pepe Aguilar
-109355	1	La Fuerza del Amor	DKDA
-109834	3	Manda El Fuego	Marco Barrientos
-109948	2	Mi Viejo	Los del Fuego
-110273	2	No Le Des Fuerza A Babilonia	Alika, Nueva Alianza
-111454	2	Socios A La Fuerza	La Polla Records
-113239	4	Abran Fuego	The Mills
-114428	3	Cumbia de Fuego	Alex Rodriguez
-115290	2	Fuego De Amor	Jaci Velasquez
-116317	2	Jesus or a Gun	Fuel
-117732	5	Oro Viejo	Lily Fuentes
-117880	2	Pero Se Fue	Pesado
-118431	1	Se Me Fue Mi Vida	Rikarena
-118607	2	Si Yo Fuera Ella	Priscila y Sus Balas De Plata
-119151	2	Te Necesito	Los del Fuego
-121657	4	Con Brazo Fuerte	Jesús Adrián Romero
-122210	3	Echo Fuego	Attaque 77
-122697	3	Fuerza Especial	Ases Falsos
-122698	4	Fuerza para aguantar - Strength to Endure	A.N.I.M.A.L., Chuck Jhonson and Juan Jose Burgos, Richard Kaplan
-124554	4	Manda Tu Fuego	Iglesia de Cristo Ebenezer Honduras, Nuestro Legado
-124621	3	Me Pega Fuerte	Onda Vaga
-126181	4	Si Yo No Fuera Fiel...	Mocedades
-128450	3	Amor, Donde Hubo Fuego	Luciano Pereyra
-128906	5	Bluot Fuër Bluot	Falkenbach
-129127	4	Cancion Bonita	Diana Fuentes, El Micha
-130071	1	Eres Fuego	Liran' Roll
-130411	2	Fuego!	Murder By Death
-130729	2	Hard	Fuel
-132510	3	Mi Torre Fuerte	Cayado
-135244	2	Torre Fuerte	Marcos Witt
-137598	5	Dame el Fuego de Tu Amor	Attaque 77
-138493	2	Fuego cruzado	Sidecars
-138494	2	Fuel On The Fire	Bear's Den
-138495	3	Fuente de la Vida Eterna	Cánticos de Alabanza
-139968	1	La Fuerza del Amor	La Banda De Lechuga
-140106	4	Leñita al Fuego	Chaqueño Palavecino
-142040	3	Run Run Se Fue Pa'l Norte	Los Jaivas
-142874	6	Te Hago el Amor / Si Te Vas / El Amor Se Fue	Kekelandia, Roman El Original
-144455	2	A Donde Fue	Grupo Canela
-146333	2	El Amor Se Fue	Baby Ranks
-146808	3	Fuego	Vicentico
-146809	5	Fuego De Dios (Fire Fall Down)	Hillsong UNITED
-146810	2	Fuera De Control	Strike 3
-146811	2	Fuera Del Mundo	Vicentico
-148268	3	La Fuerza De Amar (A Forca Do Amor)	Chayanne
-148855	1	Manda Fuego	Soulfire Revolution
-148893	4	Más que vencedor	Torre Fuerte
-149530	2	Ojos de Cielo	Los del Fuego
-152733	2	A Fuego Lento	Palomo
-152987	7	Amor sublime	Torre Fuerte
-154653	3	Encontrarte	Doble Fuerza
-154698	2	Escupe Fuego	Angel Stanich
-155015	5	Fuel	Avril Lavigne
-155016	2	Fuel for Fire	M. Ward
-155017	3	Fuerteventura	Russian Red
-157301	3	Most Of All	Fuel
-157932	4	Parece Que Fue Ayer	La Rondalla De Saltillo
-161525	5	Besos De Fuego	Ricky Martin
-161526	4	Besos de Fuego	Sexteto Imperial
-162703	2	Ella Se Fue	Yordano
-163134	5	Fuente de Misericordia	Gadiel Espinoza, Joseph Espinoza
-164612	2	Landslide	Fuel
-165142	5	Manda Tu Fuego	Marco Barrientos
-165268	3	Mi Amor Se Fue	FLORIAN, Zoe Gotusso
-165804	2	Ocaso de un Amor	Los del Fuego
-166311	3	Que Fue del Siglo XX	091
-166588	5	Running Away	Fuel
-167019	5	Sólo Fuego	Miguel Mateos - Zas
-167433	4	Te conozco bien	Torre Fuerte
-168309	3	Venimos a la Fuente	Daniel Calveti
-171099	1	Estrella Azul	Los del Fuego
-171485	2	Fue Solo Amor	Poligamia
-171486	4	Fue Tormenta De Verano	Los Palmeras
-171487	3	Fueron	No Te Va Gustar
-174885	2	Que No Se Duerma El Fueyista	Luciano Pereyra
-175267	4	Scar	Fuel
-177252	4	What We Can Never Have	Fuel
-178032	3	Alto el fuego	Jorge Drexler
-179568	4	Don't Say I	Fuel
-180253	4	Fue por Ella	Los Continuados, Matías Sotelo
-180254	3	Fuego bendito	Gondwana
-180422	3	Going To California - Led Zeppelin Cover	Fuel
-180773	5	Hideaway	Fuel
-181167	2	I Should Have Told You	Fuel
-182547	2	Mi Destino Fue Quererte	Los Muecas
-183182	2	Ojalá lloviese	Los del Fuego
-184163	6	Se Fue el Amor	Emanuel Ortega
-184164	4	Se Fueron los Amigos	Los del Fuego
-184452	3	Slow	Fuel
-184576	5	Song For You	Fuel
-185825	3	Untitled	Fuel
-185901	3	Vienes a Llenar	Fuego
-189216	4	Fuego	INNA
-189217	5	Fuego En Tu Piel - Duranguense	Los Primos De Durango
-189218	3	Fuel To The Flame	Millencolin
-189219	5	Fuera de Acá	Bersuit Vergarabat
-190798	2	La fuerza del amor	El Tri
-191124	2	Lo Nuestro Fue un Sueño	Juan Gabriel
-193202	3	Si Fuera Como Ayer	Tormenta
-193213	2	Si Yo Fuera Gay (Si Yo Fuera Él)	Los Tres Tristes Tigres
-197011	3	Como Si Fuera la Primera Vez	Gloria Trevi
-197509	5	Down Inside Of You	Fuel
-198118	4	Fue en un Cafe	Los Apson
-198119	5	Fuego	Garras de Amor
-198120	2	Fuel Kids	Sion Hill
-198121	5	Fuel Up	Stornoway
-198122	3	Fuerte	Buika, Nelly Furtado
-198443	5	Halos of the Son	Fuel
-199707	4	La Fuerza Transformadora	Asto Pituak
-203568	3	Un Viento Fuerte Está Soplando	Guasones
-203787	3	Wander	Fuel
-204952	2	Aviation	Misdelphia, Vic Fuentes
-205156	4	Bésame Otra Vez (Eso Fue Ayer)	Juan Gabriel
-205852	3	Con Todas Mis Fuerzas	Comando Gaf, José Arismendi
-206057	2	¡darle Fuego a Bilbao!	Doctor Deseo
-206223	5	Die Like This	Fuel
-206527	2	Ella Se Fue	Sur 16
-206956	2	Fuego	Marco Barrientos
-206957	2	Fuego	Fabiana Cantilo
-206958	2	Fuego	Glowen
-206959	4	Fuente de Vida	Marco Barrientos
-207066	4	Give	Fuel
-208238	5	Jet Fuel Can't Melt Steel Beams	Camp Cope
-209131	2	Manda El Fuego	Vino Nuevo
-209676	6	No Fue Mi Intención	Diazepunk
-209681	2	No Hace Falta	Los del Fuego
-210083	3	Ozone	Fuel
-211215	2	Solace	Fuel
-212112	3	These Things	Fuel
-213841	6	Ayer se fue	Rodrigo Rojas
-215261	4	El Amor Es Fuerte	Grupo Promesa
-215372	3	Esas fueron sus palabras	Pesado
-215759	3	Fue Mi Culpa	Viento Y Sol
-215760	5	Fuel to the Fire	The Maine
-215761	2	Fuerte!	Surfin' Bichos
-217340	3	La Fuerza del Amor	Triana
-217982	5	Mary Pretends	Fuel
-218493	5	No Me Fue Suficiente	Tres Vallejo
-218669	2	Ójala Fuera un Cuento	Charlie Monttana
-219408	4	Run Run Se Fué Pa'l Norte	Javiera & Los Imposibles
-219545	5	Scars in the Making	Fuel
-219725	4	Si Fuera	Juan Solo
-219726	3	Si Fuera Necesario	Jaguares
-219968	2	Somos Fuego	Bely Basarte
-220017	3	Soy tuyo	Torre Fuerte
-220359	2	Te Amo	Mauricio Fuentes
-221121	5	Tu Presencia Contemplar	Torre Fuerte, Hector Hermosillo & Heriberto Hermosillo
-222335	5	Alto Al Fuego	Maxi Vargas
-223326	6	Como Fue	Guadalupe Pineda
-224040	3	Entre el Cielo y el Fuego	Edgar Lira
-224404	1	Fuerzas	Jeites
-225131	3	I Can See the Sun	Fuel
-226279	5	Lo Hermoso Que Fue	Nilda Fernandez, Pedro Aznar
-227089	5	No les Ladréis a los Perros Que Luego Cogen Acento de Fuera	Asto Pituak
-227755	5	Que Bonito Fuera	Emilio Navaira
-227779	2	Quien Fuera	3 Vallejo
-228189	2	Se Fue	Banda XXI
-228190	3	Se Fue El Dolor	Chetes
-228350	2	Si Yo Fuera Ese	Leonardo Paniagua
-229683	5	Tu Fuego En Mí	Avalanch
-230951	4	Amor De Sueños	Angeles de fuego
-231100	2	Así Fue	Adrián y Los Dados Negros
-232627	3	El Diablo Fue Bueno Conmigo	Nudozurdo
-232699	3	En la Cuerda Fuerte	Second
-233089	2	Fue Un Placer Amarte	Conjunto Primavera
-233147	4	Getting Thru?	Fuel
-234151	2	Incomparable	Angeles de fuego
-234465	3	Keep It Away	Fuel
-234582	6	La Fuerza De Tu Amor	Marcos Witt
-234594	3	La Luz Te Fue	Spinetta Y Los Socios Del Desierto
-236938	3	Si Yo Fuera Dios	Los Suaves
-236939	3	Si yo fuera tu amante	Rosana
-239195	4	A fuego	DrefQuila
-240273	2	Carguen, Apunten, Fuego	Joaquín Sabina
-240720	4	De los Dos Fue el Mundo	Los Iracundos
-241561	2	Fue una Novela	Nenito Vargas y los Plumas Negras
-241562	5	Fuente de vida	Marcos Witt
-241563	3	Fuera de Lugar	Rosendo
-242999	5	King For A Day	Fuel
-243373	2	Lluvia de Fuego / Locura de Quererte / Esa Mujer / Oh Marivi	Los Lamas
-243559	6	Luck	Fuel
-243792	6	Mi Buen Pastor	Torre Fuerte
-244698	1	Polvo Blanco	El Cejas y Su Banda Fuego
-246750	4	Un Amor Que No Se Olvida / Si Quieres Mi Amor / Amor Verdadero / Donde Quieras	Los del Fuego
-248624	2	Cambiame Cambiame	Angeles de fuego
-248628	4	Camisa de fuerza	Los Saicos
-249119	3	Dentro Del Fuego	Laureano Brizuela
-249475	4	El Fuego del Amor	JAF
-249940	3	Fuego	Chorizo Salvaje
-249941	4	Fuego	Gosen
-249942	5	Fuego De Tu Altar	Erick Porta
-249943	5	Fuel For The Fire	Ari Koivunen
-250934	1	If the Diesel Don't Get You Then the Jet Fuel Will	Popa Chubby
-251450	2	La Fuerza	Kokoshca
-252001	5	Marcado a fuego	Pier
-252879	3	Pan de Vida	Fuego Nuevo
-253194	3	Quiero subir a tu monte	Torre Fuerte
-253414	2	Run Run se fue pa'l norte	Inti-Illimani
-254270	4	Te Amo	Doble Fuerza
-256265	4	Anti Fuerza Pública	Los KK
-257212	6	Counter	Fuel
-258986	4	I'm Gone	Fuel
-261351	3	Que Va A Pasar	Angeles de fuego
-264528	3	Baila en el fuego	Heroicos sobrevivientes
-265943	2	Existe una Mujer	Los del Fuego
-266222	2	Fue Tu Luz	Misioneros Servidores de la Palabra
-266223	6	Fuel	Pulley
-266224	6	Fuera De Tu Hogar	Expulsados
-271797	3	Yo Soy la Vida	Angeles de fuego
-273776	5	El gozo	Torre Fuerte
-273806	3	Elvis Fué Un Vampiro	Los Prisioneros
-273855	2	Eres el Fuego	David Alfano
-274202	5	Fuerte	Comisario Pantera
-275507	4	La Fuerza del Amor	Julia Zenko
-277444	3	Sangre de Fuego	Antidoping
-278079	4	Sunday Girl	Fuel
-278309	9	The Beginning	Ray-An Fuentes, Tillie Moreno
-279974	3	Amarnos Que Locura / Voy Buscando Tu Amor / Te Quise y Fue un Castigo / Mi Vida No Era Nada	Los Lamas
-281753	6	Fuerza de Vida	Danilo Montero
-283445	2	Lo Que Fue de los Dos	José Luis Perales
-283787	1	Mi Morena Se Fue	Joan Sebastian
-284778	2	Quien Fuera Mujer	Gerardo Reyes
-285176	2	Sensaciones de Amor	Doble Fuerza
-288114	3	Brillara Fuerte Una Luz	Régulo Caro
-289377	3	Fuerza de la Gravedad	Jumbo
-292038	2	Padre, Te Amo	Elim Los Angeles, Leonardo Fuentes
-296520	3	Eres el Fuego	Diego Rossberg
-296827	2	Fuente de la Vida Eterna	Natasha Perez
-298066	4	La Culpa Fue del Chachachaos	Lendakaris Muertos
-298364	2	Llorando Se Fue	Grupo Chiripa
-299919	9	Sayang	Claire Dela Fuente
-299943	3	Se Fue	Alberto Y Roberto
-300082	5	Si Yo Fuera	Buena Fe
-300089	5	Siempre Fue Mucho Más Fácil	Antonio Orozco
-300946	4	The Winter Fuel Allowance Ineligiblity Blues	Martha
-301996	1	A La Fuerza Nada	Industria del Amor
-302527	3	Besos de fuego	Los Tecolines
-302946	1	Cielito	Los del Fuego
-303041	8	Como Fue	Ernesto Duarte Brito, Los Tri-O, Raul Di Blasio
-303253	3	Del Fuego	Adicta
-303687	2	F2MF (Fuel to My Fire)	Tristan Prettyman
-303910	3	Fue Diferente	Martín Valverde
-306341	2	Otra Vuelta de Cerveza	Doble Fuerza
-307060	3	Si no fuera por ti	Dyango
-309112	3	Amor Como Fuego (Love Like Fire)	Hillsong en Español
-309799	5	Como Si Fuera la Primera Vez	Franny Glass
-310558	1	Fuego En El Alma	Sergio Dalma
-310559	1	Fuera De Control	Luis Fonsi
-312839	4	Parece Que Fue Ayer	Los Panchos
-315331	3	Alrededor del Fuego	Agarrate Catalina, El Zurdo Bessio, Ricardo Villalba
-315873	5	Ceniza Y Fuego	Nicho Hinojosa
-316273	4	Dime Quién Fue	Grupo Bryndis
-316470	2	El Tonto Que Se Fue Ayer	Los Rehenes
-317400	3	I Still Want You	The Del Fuegos
-317613	1	Iván Fue un Comunista	Pilsen
-318598	3	No Me Fue Muy Bien en el Extranjero	Riff
-319031	5	Por Piedad	La Guardia Del Fuego
-320389	2	Un Cigarrillo y Te Vas / Velocidad Ayúdame / Si Yo Fuera él / Te Quiero Tanto / Como Vos No Hay Dos / Elizabeth	Sabroso
-321147	5	Aleluya	Torre Fuerte
-322045	4	Contigo Se Me Fue La Vida	Pablo Tamagnini
-322926	4	Fuego	Mor Karbasi
-322927	4	Fuego	Manny Manuel
-322928	2	Fuego en el Supermercado	Expulsados
-322929	6	Fuel	Cassidy Civet
-324244	5	La Mano en el Fuego	La Guardia
-325643	2	Que Fue Lo Malo	Pasabordo
-325935	3	Se Fue	Juanones
-326063	2	Si la Vieras Con Mis Ojos	Los del Fuego
-326560	4	Te Voy a Olvidar	Luis Miguel Fuentes
-330025	3	Fuel	Sonicflood
-332221	2	Nadie Como TU	Angeles de fuego
-332320	2	No Debes Caer	Doble Fuerza
-332439	3	Nunca Fue	Casanova
-333491	1	Si Yo Fuera Un Carpintero (If I Were A Carpenter)	Sandro
-334001	2	Te Amo Como Si Fuera Ayer	Emilio Navaira
-334725	1	Una Mentira Fue	18 Kilates
-335921	4	Ato Al Hombre Fuerte	Ericson Alexander Molano
-336104	4	Besos de Fuego	El Empuje, Oscar (Ex Sexteto)
-336383	1	Cabeza Fuera del Agua	Miguel Mateos
-336786	4	Cuando Bajas a la Fuente	Susana Harp
-336821	3	Dame el Fuego	Javier Calamaro
-337276	4	Ella	Doble Fuerza
-337314	3	Enciende El Fuego de Mi Vida	Elim Los Angeles
-337667	2	Fuel	Damien Jurado
-337680	2	Ganar o Perder	Doble Fuerza
-339170	4	La Vida Se Va...	Doble Fuerza
-339608	2	Macas fuente	Ayawaska
-340501	2	Parece que aun fue ayer	Los Suaves
-343687	2	Angeles	Doble Fuerza
-343821	4	Aviva Tu Fuego	Elim Los Angeles
-343876	2	Baila conmigo este Ska	Socios a la Fuerza
-345014	4	Dormir en el Fuego	Diazepunk
-345598	1	Fue Aquella Noche	Doble Fuerza
-345599	3	Fuego	Alex Sampedro
-345600	3	Fuera De Mi Vida	Chico Trujillo
-347376	4	Lo que fue	Los Blue Caps
-347438	3	Los Que Fueron y Vinieron	Viniloversus
-348754	2	Punk Rock en la Celda	Haciendo Fuerza
-349880	4	Tengo Fuego	Peso Neto
-352248	2	Caballito de Fuego	Loquero
-352772	4	Desde Que Se Fue	Yndio
-352921	5	Don't Run Wild	The Del Fuegos
-353514	2	Fuente Viva	Brotes de Olivo
-353515	4	Fuerza De Amor	Alberto Plaza
-355542	4	Mi novia fue actriz porno	F.A.N.T.A.
-356511	2	Que Bueno	Doble Fuerza
-356769	2	Sale de Vos	Doble Fuerza, Ricardo Espinosa
-356999	2	Siempre	Doble Fuerza
-358325	3	Unos Labios de Mujer	Oscar Fuentes
-358912	2	Ya No Importa	Doble Fuerza
-359297	5	Agua en la Fuente	Chris Syler
-360958	2	El Fuego	Juanse
-361017	1	En el Bar (Vos Patrullando)	Doble Fuerza
-361281	6	Flor De Fuego	Caramelos De Cianuro
-361411	4	Fuego En La Piel	Pablo Milanés
-361412	3	Fuego Enemigo	Rezaka
-361413	3	Fueguitos	boom boom kid
-361414	2	Fuera De Este Mundo	Juan Carlos Bidault
-363078	4	Libres!!!	Doble Fuerza
-363503	1	Mejor Fuera	El Hombre Burbuja
-363623	2	Monte y Fuego	Gustavo Chazarreta
-363797	5	Nakaw Na Pag-Ibig	Claire Dela Fuente
-366212	3	Todo Fue Un Error	Alkaer
-367682	2	Atrapado en Tu Amor	Alexis Fuentes
-368782	4	Deja A Tu Fuego Descender	Paul Wilbur
-369613	2	Fue un Error	El Adri Music, El Aspirante
-369614	4	Fuego Santo	Integrity's Hosanna! Music, Paul Wilbur
-369615	3	Fuego Suave	Marcela Gael
-369616	3	Fuera las manos chinas del Vietnam socialista	Siniestro Total
-369617	3	Fuertes y Juntos	Los del Pueblo
-370065	2	Hermosas Fuentes	Jorge Negrete
-373272	2	se me fue	Ateos Gracias a Dios
-373405	2	Si No Fuera	Ignacio Copani
-374794	2	Un amigo se fue	Pablo Guerrero
+2095	4	Fuerte No Soy	Intocable
+2225	3	Pa’ Dónde Se Fue	Mon Laferte
+2362	4	Bebe Dame	Fuerza Regida, Grupo Frontera
+2498	5	Jet Fuel	Mac Miller
+3164	5	Una Vaina Loca	Fuego
+3383	6	El Tierno Se Fue	Calibre 50
+3539	4	Ladeando	Fuerza Regida, Herencia de Patrones
+3938	2	Asi Fue	Isabel Pantoja
+4094	4	Gotas de Fuego	José José
+4307	2	Qué bonito fue	El David
+4664	3	fue mejor	Kali Uchis, SZA
+4665	3	Fuel	Metallica
+4777	5	La Fuerza del Destino	Mecano
+5591	4	Radicamos En South Central	Fuerza Regida
+6155	3	Hemorrhage (In My Hands)	Fuel
+6231	7	La fuerza del corazón	Alejandro Sanz
+6866	2	Descansando	Fuerza Regida
+7104	3	La danza del fuego	Mägo de Oz
+7107	5	La mujer que bota fuego	Manuel Medrano, Natalia Jiménez
+7864	2	Fuego	Andrés Calamaro, Intoxicados
+8014	2	La Que Se Fue	Elefante
+9579	3	A fuego lento	Rosana
+9963	3	Fuel to Fire	Agnes Obel
+10317	2	Nada Fue Un Error	Coti, Julieta Venegas, Paulina Rubio
+10542	2	Si Yo Fuera un Chico	Beyoncé
+10714	3	Total Ya Se Fue	Los Invasores De Nuevo León
+10751	3	Una Tarde Fue	Los Temerarios
+10872	3	A Love Like War	All Time Low, Vic Fuentes
+11258	3	Fue Un Juego	Los Temerarios
+11734	4	Pisando fuerte	Alejandro Sanz
+11800	3	Sabes	Los del Fuego
+11860	3	Sólo Sé Que Fue en Marzo	Juan Gabriel
+13080	3	Prendido Fuego	No Te Va Gustar
+13291	3	Tengo Muchas Alas	Los del Fuego
+13831	1	Días De Fuego	Odisseo
+13941	2	Feo Fuerte y Formal	Loquillo Y Los Trogloditas
+13982	2	Fue Mentira	Los Huracanes del Norte
+14750	3	Si por mi fuera	Beret
+15659	6	Fuego y Pasion	Rodrigo
+15660	5	Fuente de vida	Esperanza de Vida
+15661	3	Fuerza Natural	Gustavo Cerati
+16538	2	Sobreviviendo	Los del Fuego
+17216	3	Cenizas Y Fuego	Viento Y Sol
+17532	2	Fuego	Billy Bunster
+18888	5	A fuego	Extremoduro
+19514	3	Fuego	Eleni Foureira
+20352	5	Que Fue Lo Que Paso	Marca MP
+20506	2	Sí Yo Fuera Él	Grupo Mojado
+21630	6	Fuego de Noche, Nieve de Día	Christian Nodal, Ricky Martin
+22655	3	Se Fue	El Trono de Mexico
+23237	8	Y si Fuera Ella	Alejandro Sanz
+24020	5	Fuego en el Fuego	Eros Ramazzotti
+24021	4	Fuera	Karina
+24768	2	No Te Necesito - Nunca Fue Necesidad	Santiago Cruz
+24965	4	Que Es el Amor	Los del Fuego
+25114	3	Segundo movimiento: lo de fuera	Extremoduro
+25790	4	a kind thing to do	Cavetown, Pierce The Veil, Vic Fuentes
+26399	2	El Fuego En El Cielo (MASTER 1)	Ed Maverick
+26472	2	Fascinados, Noni (Lori Meyers), Santi Balmes, Xoel López, Anni B Sweet, Jeanette, Carlos Sadness, Nina (Morgan), Juan Alberto (Niños Mutantes), Miri Ros, Javiera Mena, Jorge Martí (La Habitación Roja), Rafa Val (Viva Suecia), Marc (Dorian), Alondra Bentley, Abraham Boba, Carlangas (Novedades Carminha), La Bien Querida, Martí Perarnau IV (Mucho), Nita (Fuel Fandango) & Shuarma (Elefantes))	Abraham Boba, Albert Pla, Alondra Bentley
+26538	2	Fuego	Estopa
+26539	2	Fuente de Energia	Estopa
+26540	4	Fuera	Alfonso Herrera, Anahí, Christian Chávez
+27565	3	Qué Fue Del Amor	Alfonso Herrera, Anahí, Christian Chávez
+27717	3	Se Fue Mi Amor	Los Tucanes De Tijuana
+27783	4	Si No Fuera Por...	Soda Stereo
+27788	3	Si yo fuera él	La Rosa
+28833	1	Caliente	Baghdad, Hawk, Mente Fuerte
+29347	4	Fue	Gustavo Cerati
+29417	4	Grande Y Fuerte	Miel San Marcos
+29952	1	Lo Mejor Fue Perderte	Julio Preciado
+30260	3	Ojalá Fuera Cierto	Christian Nodal
+30422	1	Que Locura Fue Enamorarme de Ti	Kevo DJ, La Banda De Lechuga
+30604	4	Si Fuera Fácil	Matisse
+31004	4	Tu Amor Fue una Mentira	Agua Marina
+32807	4	La Falla Fue Tuya	Diomedes Diaz, Juancho Rois
+34071	3	Todo lo que fue	Vilma Palma e Vampiros
+34371	1	Ya Se Fue	Alfredo Olivas, Pancho Barraza
+34527	2	Adónde Se Fue ?	Xtreme
+35238	2	En Busca Del Fuego	Ciudad Jara
+35390	3	Fuego	Vetusta Morla
+35391	3	Fuego Contra Fuego	Revolver Cannabis
+35392	2	Fuego De Dios	Rojo
+35393	2	Fuera De Este Mundo	Franco De Vita
+35941	4	La culpa fue del cha-cha-chá	Gabinete Caligari
+35949	4	La Fuerza del Engaño	Marcela Morelo
+36076	4	Lo Que No Fue No Será	José José
+36572	3	¿Por Qué Fue Que Te Amé?	Rocío Dúrcal
+37032	3	Sunburn	Fuel
+37080	5	Tango Del Fuego	Georgia Gibbs, Parov Stelar
+38473	2	En Vano Fue	Antologia
+38661	5	Fue	Soda Stereo
+38662	2	Fue Tan Poco Tu Cariño	Rocío Dúrcal
+38663	2	Fueron Tus Palabras	Los Temerarios
+39726	3	No Soy Tan Fuerte	Yelsid
+40042	5	Quema Como el Fuego	Dread Mar I
+40412	2	Starving for Friends	SLAVES, Vic Fuentes
+41339	2	Así Fue	Yuridia
+42250	3	Fuego Cruzado	Gerardo Ortiz
+42251	5	Fuego Lento	Drake Bell
+42252	3	Fuerte No Soy	Reik
+43707	1	Quererte Fue un Error	El Charrito Negro
+44973	2	Abuelito Fuego	Shimshai & Susana
+45977	3	El Círculo De Fuego	Rata Blanca
+45991	5	El Otro Cambio los que se Fueron	Fito Paez
+46218	1	Fuera de Control	Fito Paez
+46219	3	Fuerte Apache	Fito Paez
+46410	3	Hay un Fuego	La Maravillosa Orquesta del Alcohol
+46917	3	La Fuente Eres Tu	Lilly Goodman
+48047	3	Sal Fuéra	Nancy Amancio
+48112	3	Se Fue	Fito Paez
+48113	2	Se Fue Mi Paloma	Los Mismos
+48305	3	Sofi Fue una Nena de Papa	Fito Paez
+48772	6	Todo Fue Un Show	Danna Paola
+52061	3	Pájaros de fuego	Los Tres
+52225	2	Que Fue Lo Que Paso?	Genitallica
+52533	2	Si Tu No Te Fueras	Marc Anthony
+53993	4	Bittersweet	Fuel
+54653	5	Ella se Fue por un Amor	Vilma Palma e Vampiros
+54893	4	Fue Por Mi	Jesús Adrián Romero
+56553	1	Que Digan Misa (No Fue Mi Culpa)	Alejandro Fernández
+56861	4	Si Hoy Fuera Ayer	Alci Acosta
+56870	2	Si Yo Fuera Mujer	Patxi Andion
+58063	2	A Dónde Fue	Yawar
+59362	2	Feo, Fuerte y Formal	El Canto Del Loco
+59470	3	Fuego	Alvaro Soler, Nico Santos
+59471	2	Fuego y Miedo	Ska-P
+59591	1	Good Vibes	Fuego, Nicky Jam
+59677	3	Hay Que Ser Fuerte	Los Chiches Vallenatos
+61049	3	Nunca Fue Amor	Gabriel "Chiche" Maestre, Miguel Morales
+61498	3	Renault Fuego	Las Ligas Menores
+61754	1	Si Yo Fuera Tu Amor	Alacranes Musical
+61865	3	Somos Lo Que Fue	Jesse & Joy
+62442	3	Tu Pastilla Fue	Bersuit Vergarabat
+63766	2	Como si fueras a morir mañana	Leiva
+64448	3	Fue En Diciembre	Arturo Jaimes Y Los Cantantes
+64704	2	Heavy Fuel	Dire Straits
+65333	3	La Historia Fue	Divino Kabaret
+68217	3	Anoche Fue la Orquesta	Silvio Rodríguez
+68279	5	Asi Fue Nuestro Amor "Annie's Song"	Mocedades
+68894	2	Como si tu Fueras el Comunismo	Silvio Rodríguez
+69352	3	El Amor es Más Fuerte	Airbag
+69780	2	Fuel To The Fire	Rationale
+72197	4	Quien Fuera	Silvio Rodríguez
+74785	3	Brazos de Sol - Si Fuera Mía	Carlos Rivera
+75588	5	Ella Te Fue Infiel	La Noche
+75918	3	Fuego Contra Fuego	Nicho Hinojosa
+76918	5	La Fortuna	Diana Fuentes, Tommy Torres
+78617	3	Se Nos Fue El Amor	La Barra
+80091	2	Y se fue	La Pegatina
+81319	2	Como si Fuera un Lazaro	José Larralde
+81605	5	Derrama de tu fuego	Marcos Witt
+81932	4	El Fuego que Hemos Construido	El Mató a un Policía Motorizado
+81933	4	El Fuego y el combustible	Jorge Drexler
+82361	3	Fuego	El Mató a un Policía Motorizado
+82362	4	Fuego Bajo Tu Piel	Eydie Gormé, Los Panchos
+82651	2	Hay Que Ser Fuertes	Los Continuados
+83275	4	Jugar con Fuego	Andrés Calamaro
+83426	2	La Celebración del Fuego	El Mató a un Policía Motorizado
+83631	3	Lenguas de Fuego en el Cielo	El Mató a un Policía Motorizado
+83731	2	Llorando Se Fue	Tropicalísimo Apache
+84031	2	Me has dado libertad	Torre Fuerte
+84107	2	Mi Madre Fue una Mulata	Popular
+84254	2	Mujeres Bellas y Fuertes	El Mató a un Policía Motorizado
+85027	3	Que Triste Fue tu Llanto	José Larralde
+86285	3	Todo Fue Mentira	Los Temerarios
+87376	2	Así Fue	Dread Mar I
+88795	2	Fuegos Artificiales	Ire
+89851	2	La que se fue	Pedro Infante
+90426	2	Morena, el Fuego en Tus Venas	Sebastian
+90610	4	No fue bueno, pero fue lo mejor	Bunbury
+91016	2	Porque Se Fue	Los Acosta
+91501	4	Si por Mi Fuera	Juan Pablo Vega, Los Rumberos
+91518	2	Siempre Fuertes	Manuel Carrasco
+94186	3	Daniel - Elton John Cover	Fuel
+94647	3	Enciende Un Fuego	Conquistando Fronteras
+94975	4	Fuera de lugar	Revólver
+96142	5	La Fuerza de mi Corazón	Luis Fonsi
+96169	2	La que se Fue	José Alfredo Jiménez
+97479	3	Persiana Americana	Los del Fuego
+97697	2	Queremos Fuego	Henry Crespo, Jesus Worship Center
+97865	3	Rosa de Fuego	José José
+99685	4	Won't Back Down	Fuel
+100049	5	Ahora ya fue	Andrés Suárez
+100230	2	Angel	Los del Fuego
+100308	4	Así fue	Andrés Suárez
+101485	3	El Fuego No Se Apagará	Iglesia Rey De Reyes & Claudio Freidzon
+101512	2	Ella Fue	Caibo
+101834	3	Fuel to the Flame	Skeeter Davis
+103061	2	Leave the Memories Alone	Fuel
+103570	6	Mi Espíritu Se Fue	Pescado Rabioso
+103591	5	Million Miles	Fuel
+103847	3	No fue mentira	Andrés Suárez, Sofía Ellar
+105741	3	Toda la vida	Fuel Fandango
+105790	1	Torre fuerte	Miguel Cassina
+108805	2	Fuego de Juventud	Ricardo Arjona
+108806	1	Fuera de Sektor	Los Violadores
+108807	4	Fuerza Extraña	Caetano Veloso
+110118	2	La Guadalupana	Fuego Nuevo
+110199	3	Last Time	Fuel
+112172	3	Se Fue	Ricardo Arjona
+112173	2	Se Fue al Cielo	Intoxicados
+112324	3	Si el Norte Fuera el Sur	Ricardo Arjona
+112334	2	Si Yo Fuera	Ricardo Arjona
+115609	3	Dame el Fuego de Tu Amor	Sandro
+116008	6	El Amante de Fuego	Mecano
+116431	4	Fue Amor	T con T
+116432	4	Fuego en mi oficina	091
+116433	1	Fuerte	Lola Indigo
+116434	3	Fuerte No Soy	Pepe Aguilar
+117761	1	La Fuerza del Amor	DKDA
+118250	3	Manda El Fuego	Marco Barrientos
+118370	2	Mi Viejo	Los del Fuego
+118700	2	No Le Des Fuerza A Babilonia	Alika, Nueva Alianza
+119901	2	Socios A La Fuerza	La Polla Records
+121722	4	Abran Fuego	The Mills
+122955	3	Cumbia de Fuego	Alex Rodriguez
+123856	2	Fuego De Amor	Jaci Velasquez
+124928	2	Jesus or a Gun	Fuel
+126412	5	Oro Viejo	Lily Fuentes
+126563	2	Pero Se Fue	Pesado
+127139	1	Se Me Fue Mi Vida	Rikarena
+127319	2	Si Yo Fuera Ella	Priscila y Sus Balas De Plata
+127887	2	Te Necesito	Los del Fuego
+130577	4	Con Brazo Fuerte	Jesús Adrián Romero
+131176	3	Echo Fuego	Attaque 77
+131698	3	Fuerza Especial	Ases Falsos
+131699	4	Fuerza para aguantar - Strength to Endure	A.N.I.M.A.L., Chuck Jhonson and Juan Jose Burgos, Richard Kaplan
+133701	4	Manda Tu Fuego	Iglesia de Cristo Ebenezer Honduras, Nuestro Legado
+133775	3	Me Pega Fuerte	Onda Vaga
+135462	4	Si Yo No Fuera Fiel...	Mocedades
+137654	6	A Fuego y Piel	Sandro
+137890	3	Amor, Donde Hubo Fuego	Luciano Pereyra
+138368	5	Bluot Fuër Bluot	Falkenbach
+138598	4	Cancion Bonita	Diana Fuentes, El Micha
+139618	1	Eres Fuego	Liran' Roll
+139974	2	Fuego!	Murder By Death
+140305	2	Hard	Fuel
+142174	3	Mi Torre Fuerte	Cayado
+143869	1	Si Yo Fuera un Carpintero	Sandro
+145038	2	Torre Fuerte	Marcos Witt
+145200	1	Un Tiempo Fuera de Casa	La Renga
+147448	5	Dame el Fuego de Tu Amor	Attaque 77
+148353	2	Fuego cruzado	Sidecars
+148354	2	Fuel On The Fire	Bear's Den
+148355	3	Fuente de la Vida Eterna	Cánticos de Alabanza
+149829	1	La Fuerza del Amor	La Banda De Lechuga
+149969	4	Leñita al Fuego	Chaqueño Palavecino
+151923	3	Run Run Se Fue Pa'l Norte	Los Jaivas
+152764	6	Te Hago el Amor / Si Te Vas / El Amor Se Fue	Kekelandia, Roman El Original
+154359	2	A Donde Fue	Grupo Canela
+156380	2	El Amor Se Fue	Baby Ranks
+156881	3	Fuego	Vicentico
+156882	5	Fuego De Dios (Fire Fall Down)	Hillsong UNITED
+156883	2	Fuera De Control	Strike 3
+156884	2	Fuera Del Mundo	Vicentico
+158536	3	La Fuerza De Amar (A Forca Do Amor)	Chayanne
+159174	1	Manda Fuego	Soulfire Revolution
+159217	4	Más que vencedor	Torre Fuerte
+159888	2	Ojos de Cielo	Los del Fuego
+163313	2	A Fuego Lento	Palomo
+163590	7	Amor sublime	Torre Fuerte
+164576	2	Como jardin de Fuego	Los Nocheros
+165362	3	Encontrarte	Doble Fuerza
+165413	2	Escupe Fuego	Angel Stanich
+165737	5	Fue	Los Nocheros
+165738	5	Fuel	Avril Lavigne
+165739	2	Fuel for Fire	M. Ward
+165740	3	Fuerteventura	Russian Red
+167972	3	Mi Corazón se Fue	Diego Torres
+168114	3	Most Of All	Fuel
+168768	4	Parece Que Fue Ayer	La Rondalla De Saltillo
+172477	5	Besos De Fuego	Ricky Martin
+172478	4	Besos de Fuego	Sexteto Imperial
+173672	2	Ella Se Fue	Yordano
+174111	5	Fuente de Misericordia	Gadiel Espinoza, Joseph Espinoza
+175629	2	Landslide	Fuel
+176165	5	Manda Tu Fuego	Marco Barrientos
+176292	3	Mi Amor Se Fue	FLORIAN, Zoe Gotusso
+176836	2	Ocaso de un Amor	Los del Fuego
+177348	3	Que Fue del Siglo XX	091
+177627	5	Running Away	Fuel
+178065	5	Sólo Fuego	Miguel Mateos - Zas
+178485	4	Te conozco bien	Torre Fuerte
+179369	3	Venimos a la Fuente	Daniel Calveti
+182243	1	Estrella Azul	Los del Fuego
+182634	2	Fue Solo Amor	Poligamia
+182635	4	Fue Tormenta De Verano	Los Palmeras
+182636	2	Fuengirola	Conchita
+182637	3	Fueron	No Te Va Gustar
+186099	2	Que No Se Duerma El Fueyista	Luciano Pereyra
+186488	4	Scar	Fuel
+188502	4	What We Can Never Have	Fuel
+189297	3	Alto el fuego	Jorge Drexler
+190898	4	Don't Say I	Fuel
+191610	4	Fue por Ella	Los Continuados, Matías Sotelo
+191611	3	Fuego bendito	Gondwana
+191786	3	Going To California - Led Zeppelin Cover	Fuel
+192148	5	Hideaway	Fuel
+192555	2	I Should Have Told You	Fuel
+193980	2	Mi Destino Fue Quererte	Los Muecas
+194639	2	Ojalá lloviese	Los del Fuego
+195501	2	Run Run de Fue Pal Norte	Violeta Parra
+195502	3	Run Run se Fue Pal Norte	Violeta Parra
+195657	6	Se Fue el Amor	Emanuel Ortega
+195658	4	Se Fueron los Amigos	Los del Fuego
+195952	3	Slow	Fuel
+196082	5	Song For You	Fuel
+197367	3	Untitled	Fuel
+197447	3	Vienes a Llenar	Fuego
+200913	5	Fue terrible aquel año	Ismael Serrano
+200914	4	Fuego	INNA
+200915	5	Fuego En Tu Piel - Duranguense	Los Primos De Durango
+200916	3	Fuel To The Flame	Millencolin
+200917	5	Fuera de Acá	Bersuit Vergarabat
+202527	2	La fuerza del amor	El Tri
+202874	2	Lo Nuestro Fue un Sueño	Juan Gabriel
+204997	3	Si Fuera Como Ayer	Tormenta
+205010	2	Si Yo Fuera Gay (Si Yo Fuera Él)	Los Tres Tristes Tigres
+208863	3	Como Si Fuera la Primera Vez	Gloria Trevi
+209372	5	Down Inside Of You	Fuel
+209989	4	Fue en un Cafe	Los Apson
+209990	5	Fuego	Garras de Amor
+209991	2	Fuel Kids	Sion Hill
+209992	5	Fuel Up	Stornoway
+209993	3	Fuerte	Buika, Nelly Furtado
+210316	5	Halos of the Son	Fuel
+211583	4	La Fuerza Transformadora	Asto Pituak
+215467	3	Un Viento Fuerte Está Soplando	Guasones
+215686	3	Wander	Fuel
+216873	2	Aviation	Misdelphia, Vic Fuentes
+217080	4	Bésame Otra Vez (Eso Fue Ayer)	Juan Gabriel
+217791	3	Con Todas Mis Fuerzas	Comando Gaf, José Arismendi
+218001	2	¡darle Fuego a Bilbao!	Doctor Deseo
+218177	5	Die Like This	Fuel
+218500	2	Ella Se Fue	Sur 16
+218936	3	Fue Amor	Fabiana Cantilo
+218937	2	Fuego	Marco Barrientos
+218938	2	Fuego	Fabiana Cantilo
+218939	2	Fuego	Glowen
+218940	4	Fuente de Vida	Marco Barrientos
+219050	4	Give	Fuel
+220238	5	Jet Fuel Can't Melt Steel Beams	Camp Cope
+221151	2	Manda El Fuego	Vino Nuevo
+221716	6	No Fue Mi Intención	Diazepunk
+221721	2	No Hace Falta	Los del Fuego
+222126	3	Ozone	Fuel
+223295	2	Solace	Fuel
+224204	3	These Things	Fuel
+225218	3	Ya Fue	Fabiana Cantilo
+225966	6	Ayer se fue	Rodrigo Rojas
+227396	4	El Amor Es Fuerte	Grupo Promesa
+227508	3	Esas fueron sus palabras	Pesado
+227896	3	Fue Mi Culpa	Viento Y Sol
+227897	5	Fuel to the Fire	The Maine
+227898	2	Fuerte!	Surfin' Bichos
+229481	3	La Fuerza del Amor	Triana
+230127	5	Mary Pretends	Fuel
+230640	5	No Me Fue Suficiente	Tres Vallejo
+230817	2	Ójala Fuera un Cuento	Charlie Monttana
+231557	4	Run Run Se Fué Pa'l Norte	Javiera & Los Imposibles
+231696	5	Scars in the Making	Fuel
+231876	4	Si Fuera	Juan Solo
+231877	3	Si Fuera Necesario	Jaguares
+232120	2	Somos Fuego	Bely Basarte
+232169	3	Soy tuyo	Torre Fuerte
+232513	2	Te Amo	Mauricio Fuentes
+233278	5	Tu Presencia Contemplar	Torre Fuerte, Hector Hermosillo & Heriberto Hermosillo
+234500	5	Alto Al Fuego	Maxi Vargas
+235506	6	Como Fue	Guadalupe Pineda
+236238	3	Entre el Cielo y el Fuego	Edgar Lira
+236605	1	Fuerzas	Jeites
+237334	3	I Can See the Sun	Fuel
+238488	5	Lo Hermoso Que Fue	Nilda Fernandez, Pedro Aznar
+239300	5	No les Ladréis a los Perros Que Luego Cogen Acento de Fuera	Asto Pituak
+239969	5	Que Bonito Fuera	Emilio Navaira
+239993	2	Quien Fuera	3 Vallejo
+240406	2	Se Fue	Banda XXI
+240407	3	Se Fue El Dolor	Chetes
+240570	2	Si Yo Fuera Ese	Leonardo Paniagua
+241910	5	Tu Fuego En Mí	Avalanch
+243208	4	Amor De Sueños	Angeles de fuego
+243363	2	Así Fue	Adrián y Los Dados Negros
+244974	3	El Diablo Fue Bueno Conmigo	Nudozurdo
+245058	3	En la Cuerda Fuerte	Second
+245466	2	Fue Un Placer Amarte	Conjunto Primavera
+245525	4	Getting Thru?	Fuel
+246541	2	Incomparable	Angeles de fuego
+246860	3	Keep It Away	Fuel
+246988	6	La Fuerza De Tu Amor	Marcos Witt
+247004	3	La Luz Te Fue	Spinetta Y Los Socios Del Desierto
+248582	4	Parece que Fue Ayer	Trio Los Panchos
+249474	1	Si Yo Fuera Carpintero	León Gieco
+249475	3	Si Yo Fuera Dios	Los Suaves
+249476	3	Si yo fuera tu amante	Rosana
+251783	4	A fuego	DrefQuila
+252868	2	Carguen, Apunten, Fuego	Joaquín Sabina
+253319	4	De los Dos Fue el Mundo	Los Iracundos
+254167	2	Fue una Novela	Nenito Vargas y los Plumas Negras
+254168	5	Fuente de vida	Marcos Witt
+254169	3	Fuera de Lugar	Rosendo
+255608	5	King For A Day	Fuel
+255985	2	Lluvia de Fuego / Locura de Quererte / Esa Mujer / Oh Marivi	Los Lamas
+256172	6	Luck	Fuel
+256408	6	Mi Buen Pastor	Torre Fuerte
+257319	1	Polvo Blanco	El Cejas y Su Banda Fuego
+259371	4	Un Amor Que No Se Olvida / Si Quieres Mi Amor / Amor Verdadero / Donde Quieras	Los del Fuego
+261259	2	Cambiame Cambiame	Angeles de fuego
+261263	4	Camisa de fuerza	Los Saicos
+261769	3	Dentro Del Fuego	Laureano Brizuela
+262136	4	El Fuego del Amor	JAF
+262620	3	Fuego	Chorizo Salvaje
+262621	4	Fuego	Gosen
+262622	5	Fuego De Tu Altar	Erick Porta
+262623	5	Fuel For The Fire	Ari Koivunen
+263620	1	If the Diesel Don't Get You Then the Jet Fuel Will	Popa Chubby
+264144	2	La Fuerza	Kokoshca
+264723	5	Marcado a fuego	Pier
+265619	3	Pan de Vida	Fuego Nuevo
+265943	3	Quiero subir a tu monte	Torre Fuerte
+266164	2	Run Run se fue pa'l norte	Inti-Illimani
+267027	4	Te Amo	Doble Fuerza
+269042	4	Anti Fuerza Pública	Los KK
+269989	6	Counter	Fuel
+271763	4	I'm Gone	Fuel
+274131	3	Que Va A Pasar	Angeles de fuego
+277310	3	Baila en el fuego	Heroicos sobrevivientes
+278725	2	Existe una Mujer	Los del Fuego
+279004	2	Fue Tu Luz	Misioneros Servidores de la Palabra
+279005	6	Fuel	Pulley
+279006	6	Fuera De Tu Hogar	Expulsados
+284579	3	Yo Soy la Vida	Angeles de fuego
+286558	5	El gozo	Torre Fuerte
+286588	3	Elvis Fué Un Vampiro	Los Prisioneros
+286637	2	Eres el Fuego	David Alfano
+286984	5	Fuerte	Comisario Pantera
+288289	4	La Fuerza del Amor	Julia Zenko
+290226	3	Sangre de Fuego	Antidoping
+290861	4	Sunday Girl	Fuel
+291091	9	The Beginning	Ray-An Fuentes, Tillie Moreno
+292756	3	Amarnos Que Locura / Voy Buscando Tu Amor / Te Quise y Fue un Castigo / Mi Vida No Era Nada	Los Lamas
+294535	6	Fuerza de Vida	Danilo Montero
+296227	2	Lo Que Fue de los Dos	José Luis Perales
+296569	1	Mi Morena Se Fue	Joan Sebastian
+297560	2	Quien Fuera Mujer	Gerardo Reyes
+297958	2	Sensaciones de Amor	Doble Fuerza
+300906	3	Brillara Fuerte Una Luz	Régulo Caro
+302212	6	Fue solamente un beso	Tontxu
+302213	3	Fuerza de la Gravedad	Jumbo
+304928	2	Padre, Te Amo	Elim Los Angeles, Leonardo Fuentes
+305203	3	Qué fue aquello	Tontxu
+309451	3	Eres el Fuego	Diego Rossberg
+309758	2	Fuente de la Vida Eterna	Natasha Perez
+310997	4	La Culpa Fue del Chachachaos	Lendakaris Muertos
+311295	2	Llorando Se Fue	Grupo Chiripa
+312850	9	Sayang	Claire Dela Fuente
+312874	3	Se Fue	Alberto Y Roberto
+313013	5	Si Yo Fuera	Buena Fe
+313020	5	Siempre Fue Mucho Más Fácil	Antonio Orozco
+313877	4	The Winter Fuel Allowance Ineligiblity Blues	Martha
+314927	1	A La Fuerza Nada	Industria del Amor
+315458	3	Besos de fuego	Los Tecolines
+315877	1	Cielito	Los del Fuego
+315972	8	Como Fue	Ernesto Duarte Brito, Los Tri-O, Raul Di Blasio
+316184	3	Del Fuego	Adicta
+316618	2	F2MF (Fuel to My Fire)	Tristan Prettyman
+316841	3	Fue Diferente	Martín Valverde
+319272	2	Otra Vuelta de Cerveza	Doble Fuerza
+319991	3	Si no fuera por ti	Dyango
+322043	3	Amor Como Fuego (Love Like Fire)	Hillsong en Español
+322730	5	Como Si Fuera la Primera Vez	Franny Glass
+323489	1	Fuego En El Alma	Sergio Dalma
+323490	1	Fuera De Control	Luis Fonsi
+325770	4	Parece Que Fue Ayer	Los Panchos
+328262	3	Alrededor del Fuego	Agarrate Catalina, El Zurdo Bessio, Ricardo Villalba
+328804	5	Ceniza Y Fuego	Nicho Hinojosa
+329204	4	Dime Quién Fue	Grupo Bryndis
+329401	2	El Tonto Que Se Fue Ayer	Los Rehenes
+330331	3	I Still Want You	The Del Fuegos
+330544	1	Iván Fue un Comunista	Pilsen
+331529	3	No Me Fue Muy Bien en el Extranjero	Riff
+331962	5	Por Piedad	La Guardia Del Fuego
+333320	2	Un Cigarrillo y Te Vas / Velocidad Ayúdame / Si Yo Fuera él / Te Quiero Tanto / Como Vos No Hay Dos / Elizabeth	Sabroso
+334078	5	Aleluya	Torre Fuerte
+334976	4	Contigo Se Me Fue La Vida	Pablo Tamagnini
+335857	4	Fuego	Mor Karbasi
+335858	4	Fuego	Manny Manuel
+335859	2	Fuego en el Supermercado	Expulsados
+335860	6	Fuel	Cassidy Civet
+337175	5	La Mano en el Fuego	La Guardia
+338574	2	Que Fue Lo Malo	Pasabordo
+338866	3	Se Fue	Juanones
+338994	2	Si la Vieras Con Mis Ojos	Los del Fuego
+339491	4	Te Voy a Olvidar	Luis Miguel Fuentes
+342956	3	Fuel	Sonicflood
+345152	2	Nadie Como TU	Angeles de fuego
+345251	2	No Debes Caer	Doble Fuerza
+345370	3	Nunca Fue	Casanova
+346422	1	Si Yo Fuera Un Carpintero (If I Were A Carpenter)	Sandro
+346932	2	Te Amo Como Si Fuera Ayer	Emilio Navaira
+347656	1	Una Mentira Fue	18 Kilates
+348852	4	Ato Al Hombre Fuerte	Ericson Alexander Molano
+349035	4	Besos de Fuego	El Empuje, Oscar (Ex Sexteto)
+349314	1	Cabeza Fuera del Agua	Miguel Mateos
+349717	4	Cuando Bajas a la Fuente	Susana Harp
+349752	3	Dame el Fuego	Javier Calamaro
+350207	4	Ella	Doble Fuerza
+350245	3	Enciende El Fuego de Mi Vida	Elim Los Angeles
+350598	2	Fuel	Damien Jurado
+350611	2	Ganar o Perder	Doble Fuerza
+352101	4	La Vida Se Va...	Doble Fuerza
+352539	2	Macas fuente	Ayawaska
+353432	2	Parece que aun fue ayer	Los Suaves
+356618	2	Angeles	Doble Fuerza
+356752	4	Aviva Tu Fuego	Elim Los Angeles
+356807	2	Baila conmigo este Ska	Socios a la Fuerza
+357945	4	Dormir en el Fuego	Diazepunk
+358529	1	Fue Aquella Noche	Doble Fuerza
+358530	3	Fuego	Alex Sampedro
+358531	3	Fuera De Mi Vida	Chico Trujillo
+360307	4	Lo que fue	Los Blue Caps
+360369	3	Los Que Fueron y Vinieron	Viniloversus
+361685	2	Punk Rock en la Celda	Haciendo Fuerza
+362811	4	Tengo Fuego	Peso Neto
+365179	2	Caballito de Fuego	Loquero
+365703	4	Desde Que Se Fue	Yndio
+365852	5	Don't Run Wild	The Del Fuegos
+366445	2	Fuente Viva	Brotes de Olivo
+366446	4	Fuerza De Amor	Alberto Plaza
+368473	4	Mi novia fue actriz porno	F.A.N.T.A.
+369442	2	Que Bueno	Doble Fuerza
+369700	2	Sale de Vos	Doble Fuerza, Ricardo Espinosa
+369930	2	Siempre	Doble Fuerza
+371256	3	Unos Labios de Mujer	Oscar Fuentes
+371843	2	Ya No Importa	Doble Fuerza
+372228	5	Agua en la Fuente	Chris Syler
+373889	2	El Fuego	Juanse
+373948	1	En el Bar (Vos Patrullando)	Doble Fuerza
+374212	6	Flor De Fuego	Caramelos De Cianuro
+374342	4	Fuego En La Piel	Pablo Milanés
+374343	3	Fuego Enemigo	Rezaka
+374344	3	Fueguitos	boom boom kid
+374345	2	Fuera De Este Mundo	Juan Carlos Bidault
+376009	4	Libres!!!	Doble Fuerza
+376434	1	Mejor Fuera	El Hombre Burbuja
+376554	2	Monte y Fuego	Gustavo Chazarreta
+376728	5	Nakaw Na Pag-Ibig	Claire Dela Fuente
+379143	3	Todo Fue Un Error	Alkaer
+380613	2	Atrapado en Tu Amor	Alexis Fuentes
+381713	4	Deja A Tu Fuego Descender	Paul Wilbur
+382544	2	Fue un Error	El Adri Music, El Aspirante
+382545	4	Fuego Santo	Integrity's Hosanna! Music, Paul Wilbur
+382546	3	Fuego Suave	Marcela Gael
+382547	3	Fuera las manos chinas del Vietnam socialista	Siniestro Total
+382548	3	Fuertes y Juntos	Los del Pueblo
+382996	2	Hermosas Fuentes	Jorge Negrete
+386203	2	se me fue	Ateos Gracias a Dios
+386336	2	Si No Fuera	Ignacio Copani
+387725	2	Un amigo se fue	Pablo Guerrero

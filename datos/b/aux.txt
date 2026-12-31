@@ -1,43 +1,43 @@
-20356	3	Gaffe aux autres	Ben Mazué, Jérémy Frerot
-22290	2	Cuerda Auxiliar	Besmaya
-32947	5	Dimanche Aux Goudes	Massilia Sound System
-34433	2	Prière aux rêves	Barbara Pravi
-35667	1	Aux arbres citoyens	Yannick Noah
-37020	2	La Fille aux Cheveux de Lin, L. 33	Claude Debussy, Martin Jones
-42015	7	Une fille aux yeux clairs	Michel Sardou
-56875	5	La fleur aux dents	Joe Dassin
-59658	3	Aux armes et caetera	Serge Gainsbourg
-99558	1	Aux portes du matin	Richard Séguin
-124057	3	La jeune fille aux cheveux blancs	Camille
-125607	3	Prière aux oiseaux	Barbara Pravi
-139947	6	La cage aux oiseaux	Pierre Perret
-139966	7	La fille aux bas nylon	Julien Clerc
-142564	4	Soy Lo Que Soy (Tema de la Comedia Musical "La Cage Aux Folles")	Sandra Mihanovich
-143637	3	Une larme aux nuages	Salvatore Adamo
-144901	3	Aux sombres héros de l'amer	Noir Désir
-165864	5	On dira aux autres	Sally Folk
-204946	5	Aux âmes citoyens	Aldebert
-208609	5	Le marché aux puces	Joe Dassin
-208612	7	Le Rouge aux Joues	Juliette Armanet
-220703	5	The Reason Is You	Angela Aux
-234074	5	Il Faut Croire Aux Anges	Alain Morisod, Sweet People
-239681	3	Aux enfants de la chance	Serge Gainsbourg
-240010	4	Bohémienne aux grands yeux noirs	Tino Rossi
-259643	4	L'Amour aux temps du cancer	Philippe Brach
-260196	1	Malade aux Iles	Laurie LeBlanc
-283183	5	La plage aux romantiques	Pascal Danel
-284763	6	Quand elle rit aux éclats	Vaya Con Dios
-286565	4	Un sourire aux anges	Kyo
-288183	4	Bœuf aux choux	Les Denis Drolet
-290726	1	L'appel aux armes	Les Clébards
-290741	1	La fille aux cheveux clairs	Johnny Hallyday
-290742	4	La fille aux deux papas	Dave
-298075	2	La main aux fesses	Michel Sardou
-315475	3	Aux Illinois	Garolou
-324252	4	La route aux quatre chansons	Georges Brassens
-328337	7	Aux armes citoyennes	Zazie
-329725	1	Etudiant poil aux dents (Phénix Tour)	Renaud
-339908	1	Mort Aux Vaches Live Vpro March 5 2004	Tim Hecker
-354904	5	La chasse aux papillons	Georges Brassens
-354907	5	La dame aux Camel Lights	Aldebert
-369423	2	Femme aux yeux d'amour	Salvatore Adamo
+21634	3	Gaffe aux autres	Ben Mazué, Jérémy Frerot
+23724	2	Cuerda Auxiliar	Besmaya
+35107	5	Dimanche Aux Goudes	Massilia Sound System
+36595	2	Prière aux rêves	Barbara Pravi
+37842	1	Aux arbres citoyens	Yannick Noah
+39258	2	La Fille aux Cheveux de Lin, L. 33	Claude Debussy, Martin Jones
+44560	7	Une fille aux yeux clairs	Michel Sardou
+60266	5	La fleur aux dents	Joe Dassin
+63238	3	Aux armes et caetera	Serge Gainsbourg
+107049	1	Aux portes du matin	Richard Séguin
+133158	3	La jeune fille aux cheveux blancs	Camille
+134836	3	Prière aux oiseaux	Barbara Pravi
+149808	6	La cage aux oiseaux	Pierre Perret
+149827	7	La fille aux bas nylon	Julien Clerc
+152451	4	Soy Lo Que Soy (Tema de la Comedia Musical "La Cage Aux Folles")	Sandra Mihanovich
+153533	3	Une larme aux nuages	Salvatore Adamo
+154844	3	Aux sombres héros de l'amer	Noir Désir
+176898	5	On dira aux autres	Sally Folk
+216867	5	Aux âmes citoyens	Aldebert
+220620	5	Le marché aux puces	Joe Dassin
+220623	7	Le Rouge aux Joues	Juliette Armanet
+232858	5	The Reason Is You	Angela Aux
+246464	5	Il Faut Croire Aux Anges	Alain Morisod, Sweet People
+252272	3	Aux enfants de la chance	Serge Gainsbourg
+252602	4	Bohémienne aux grands yeux noirs	Tino Rossi
+272422	4	L'Amour aux temps du cancer	Philippe Brach
+272975	1	Malade aux Iles	Laurie LeBlanc
+295965	5	La plage aux romantiques	Pascal Danel
+297545	6	Quand elle rit aux éclats	Vaya Con Dios
+299347	4	Un sourire aux anges	Kyo
+300978	4	Bœuf aux choux	Les Denis Drolet
+303570	1	L'appel aux armes	Les Clébards
+303590	1	La fille aux cheveux clairs	Johnny Hallyday
+303591	4	La fille aux deux papas	Dave
+311006	2	La main aux fesses	Michel Sardou
+328406	3	Aux Illinois	Garolou
+337183	4	La route aux quatre chansons	Georges Brassens
+341268	7	Aux armes citoyennes	Zazie
+342656	1	Etudiant poil aux dents (Phénix Tour)	Renaud
+352839	1	Mort Aux Vaches Live Vpro March 5 2004	Tim Hecker
+367835	5	La chasse aux papillons	Georges Brassens
+367838	5	La dame aux Camel Lights	Aldebert
+382354	2	Femme aux yeux d'amour	Salvatore Adamo

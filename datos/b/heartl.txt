@@ -1,71 +1,73 @@
 737	4	Heartless	Diplo, Morgan Wallen
-4343	3	Heartless	Mustard, Polo G
-8336	5	Heartless Madness	Dynazty
-16583	2	Heartland	George Strait
-25004	1	Heartland	Stick Figure
-27682	2	Heartless	Aastha Gill, Badshah
-27683	4	Heartless	Bigga Rankin, Rick Ross, YFN Lucci
-33389	4	Heartless	Dermot Kennedy
-33390	5	HeartLess	Madison Beer
-47670	2	Heartless	The Fray
-47671	5	Heartline	Craig David
-51879	6	Heartlight	Kenny Loggins
-56326	3	Heartless	Jacob Tillberg, Johnning
-65944	4	Heartland	U2
-68611	2	The Mountain	Heartless Bastards
-71231	5	Heaven So Heartless	Bad Wolves
-76808	3	Heartland	Celtic Thunder
-76809	2	Heartland	Tom Walker
-82484	3	Heartlight	Neil Diamond
-88366	3	Heartless	Seafret
-90220	4	Only for You	Heartless Bastards
-94976	2	How Low	Heartless Bastards
-115605	5	Heartland	The The
-119059	2	Sway	Heartless Bastards
-125793	2	Revolution	Heartless Bastards
-129781	2	Doesn't Matter Now	Heartless Bastards
-130795	3	Heartless World	Unleash The Archers
-134881	2	The Heartless	HIM
-147343	4	Hold Your Head High	Heartless Bastards
-151163	3	Take The Heartland	Glen Hansard
-155560	3	Home and the Heartland: From Riverdance	Lisa Kelly
-160735	2	You Never Know	Heartless Bastards
-180688	1	Heartless	Milky Chance
-180689	3	heartLESS	You Me At Six
-188939	3	Faith in the Heartland	Journey
-189642	2	Heartland	Bob Dylan, Willie Nelson
-189643	4	Heartless Empire	Broken Bells
-193046	3	Searching for the Ghost	Heartless Bastards
-196689	3	Came a Long Way	Heartless Bastards
-197059	2	Could Be so Happy	Heartless Bastards
-205405	3	Broken Heartland (Acoustic)	A Thousand Horses
-210043	4	Out at Sea	Heartless Bastards
-224825	3	Heartless At Best	New Found Glory
-224826	5	Heartless Bastard Motherfucker	Frank Turner
-228768	2	Storm In The Heartland	Billy Ray Cyrus
-233499	2	Heartless	YVR
-233500	2	Heartless Man	Mick Flannery
-233501	3	Heartless - The Voice Performance	Dia Frampton
-250338	4	Heartless	Halford, Rob Halford
-251639	2	Letting Go	Erika Wennerstrom, Heartless Bastards
-269263	2	Piano Song	Heartless Bastards
-274575	2	Hell In The Heartland	Margo Price
-279455	1	Witchy Poo	Heartless Bastards
-299183	3	Oh Heartland, Up Yours!	Owen Pallett
-303683	4	Extraordinary Love	Erika Wennerstrom, Heartless Bastards
-304262	3	Heartless	Brooke Eden
-309476	2	Blue Christmas	Heartless Bastards
-310870	2	Heart of the Heartland	Matt Jordan
-310875	2	Heartless Mind	Margo Price
-314451	3	Twisted Highway	Erika Wennerstrom, Heartless Bastards
-330372	3	Heartless	Joe Lynn Turner
-330373	2	Heartless	Chris Mann
-341192	1	Shadows Of The Heartland	Bobby Pinson
-346001	3	Heartless	Vanilla Ninja
-353703	4	Good To Be Alone	Erika Wennerstrom, Heartless Bastards
-353978	1	Hi-Line	Heartless Bastards
-354557	3	Into the Light	Heartless Bastards
-364063	3	Okay, Leave Me Heartless (Acoustic)	The Better Fight
-367838	4	Be Good To Yourself	Erika Wennerstrom, Heartless Bastards
-370017	3	Heartless Land	Bob Spring
-375506	5	You're Heartless (and I'm Full of Affection)	Helena Ruth
+4703	3	Heartless	Mustard, Polo G
+7011	2	Heartless	Kanye West
+8899	5	Heartless Madness	Dynazty
+17614	2	Heartland	George Strait
+26662	1	Heartland	Stick Figure
+29472	2	Heartless	Aastha Gill, Badshah
+29473	4	Heartless	Bigga Rankin, Rick Ross, YFN Lucci
+35550	4	Heartless	Dermot Kennedy
+35551	5	HeartLess	Madison Beer
+50772	2	Heartless	The Fray
+50773	5	Heartline	Craig David
+55092	6	Heartlight	Kenny Loggins
+59694	3	Heartless	Jacob Tillberg, Johnning
+70088	4	Heartland	U2
+73221	2	The Mountain	Heartless Bastards
+76213	5	Heaven So Heartless	Bad Wolves
+82685	3	Heartland	Celtic Thunder
+82686	2	Heartland	Tom Walker
+89087	3	Heartlight	Neil Diamond
+95298	3	Heartless	Seafret
+97306	4	Only for You	Heartless Bastards
+102323	2	How Low	Heartless Bastards
+124182	5	Heartland	The The
+124183	2	Heartland	Queen
+127791	2	Sway	Heartless Bastards
+135040	2	Revolution	Heartless Bastards
+139299	2	Doesn't Matter Now	Heartless Bastards
+140374	3	Heartless World	Unleash The Archers
+144656	2	The Heartless	HIM
+157455	4	Hold Your Head High	Heartless Bastards
+161610	3	Take The Heartland	Glen Hansard
+166296	3	Home and the Heartland: From Riverdance	Lisa Kelly
+171667	2	You Never Know	Heartless Bastards
+192059	1	Heartless	Milky Chance
+192060	3	heartLESS	You Me At Six
+200634	3	Faith in the Heartland	Journey
+201346	2	Heartland	Bob Dylan, Willie Nelson
+201347	4	Heartless Empire	Broken Bells
+204837	3	Searching for the Ghost	Heartless Bastards
+208535	3	Came a Long Way	Heartless Bastards
+208914	2	Could Be so Happy	Heartless Bastards
+217329	3	Broken Heartland (Acoustic)	A Thousand Horses
+222086	4	Out at Sea	Heartless Bastards
+237026	3	Heartless At Best	New Found Glory
+237027	5	Heartless Bastard Motherfucker	Frank Turner
+240990	2	Storm In The Heartland	Billy Ray Cyrus
+245883	2	Heartless	YVR
+245884	2	Heartless Man	Mick Flannery
+245885	3	Heartless - The Voice Performance	Dia Frampton
+263023	4	Heartless	Halford, Rob Halford
+264350	2	Letting Go	Erika Wennerstrom, Heartless Bastards
+282045	2	Piano Song	Heartless Bastards
+287357	2	Hell In The Heartland	Margo Price
+292237	1	Witchy Poo	Heartless Bastards
+312114	3	Oh Heartland, Up Yours!	Owen Pallett
+316614	4	Extraordinary Love	Erika Wennerstrom, Heartless Bastards
+317193	3	Heartless	Brooke Eden
+322407	2	Blue Christmas	Heartless Bastards
+323801	2	Heart of the Heartland	Matt Jordan
+323806	2	Heartless Mind	Margo Price
+327382	3	Twisted Highway	Erika Wennerstrom, Heartless Bastards
+343303	3	Heartless	Joe Lynn Turner
+343304	2	Heartless	Chris Mann
+354123	1	Shadows Of The Heartland	Bobby Pinson
+358932	3	Heartless	Vanilla Ninja
+366634	4	Good To Be Alone	Erika Wennerstrom, Heartless Bastards
+366909	1	Hi-Line	Heartless Bastards
+367488	3	Into the Light	Heartless Bastards
+376994	3	Okay, Leave Me Heartless (Acoustic)	The Better Fight
+380769	4	Be Good To Yourself	Erika Wennerstrom, Heartless Bastards
+382948	3	Heartless Land	Bob Spring
+388437	5	You're Heartless (and I'm Full of Affection)	Helena Ruth

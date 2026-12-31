@@ -1,256 +1,256 @@
-The Ashes	Take It Easy	2021	244	89		6		i:Csus2 Em9|v:(Csus2 Em9)2|b:Csus2 Em9|c:(Csus2 Em9)2|i:Csus2 Em9|b:(Csus2 Em9)3|c:(Csus2 Em9)2|c:(Csus2 Em9)2|o:Csus2
-The Astronaut	Something For Kate	2001	191	96		4		i:E Asus2 F#m Asus2|v:(E Asus2 F#m Asus2)4|c:(Abm A)4|v:(E Asus2 F#m Asus2)4|c:(Abm A)4|b:C G Am D A E Asus2 F#m Asus2|c:(Abm A)4 E
-The Bad Years	Jesse Ruben, Kait Kerrigan & Brian Lowdermilk	2013	256	134		2		i:(D A)2 G Dm D G D A G A D|v:G D G Dm G D (Bm A)2 D|v:(G Dm)2 G D Gm D G D Bm A|s:Bm A G A D Am G A Dm|o:G A Dm G D A G A Dm A D Gm D A D
-The Bain of Constance	Half Man Half Biscuit	2014	205	164		2		x:(A D)6 A (G D C G D)2 (A D)4 A (G D C G D)2 A (D G)3 D A (D C G)12
-The Ballad Of Frank Dupree	The Deep Dark Woods	2011	449	140		3		i:Bm D (G D Bm F#)2 G D Bm D (G D F# Bm)3 G D F# D Bm (F# Bm G D)2 F#m D (Bm Em)2 F# D F# G (Bm G D F#)2 Bm G D Bm (F# Bm G D)2 F# D (Bm Em)2 F# D Am F# Bm G D|n:F# Bm G D Am (D F# Bm G)3 D F# D Bm D G D Bm Am G D
-The Ballad of The Buckless Yooper	Jeff Daniels	2006	336	115		1		c:(G C G Em D)3 G|c:(Em D G)3 C (D G C G Em)2 D G|n:C G Em D G
-The Ballad Of Waterhole #3 (Code Of The West)	Roger Miller	1995	141	118		5		v:C7 Am C F Bb G C7 F F7 G F C7 G C F C7 C F Bb7 Eb Ab F Bb Eb Bb G|v:C7 Am C F Bb G C7 F F7 G F C7 G C F C7 C F Bb7 Eb Ab F Bb Eb Bb G
-The Ballad of William Sycamore	Tom Russell	1997	263	173	3	1		i:G|v:D G C G Em G C G|v:C G Em (C G)2 Em G C G|v:D G C G Em G C G|v:C G Em (C G)2 Em G C G|v:D G C G Em G C G|v:C G Em (C G)2 Em G C G|v:C G Em (C G)2 Em G C G|v:D G C G Em G C G|v:C G Em (C G)2 Em G C G|v:C G Em (C G C G Em G)2 C G
-The Band with No Name	Ten Years After	1970	98	97		2		i:(E A)2|v:(E A)4|c:(B A E)2|n:A E A|v:(E A)4|c:(B A E)2|v:A (E A B)2 E|c:(B A E)4|o:A E A
-The Bandits of Beverly Hills	Kris Kristofferson	1982	145	120	2	2		i:C|v:G C|v:F C G C|c:(F C)3 G C|s:D G|v:D A D|v:G A D|c:(G D)3 A D
-The Battle of New Orleans	Deep Purple	2021	172	162		3		i:(C F C G)3 C F C|v:(G C F)2 G C|c:(G C)2|n:F C G C F C G|v:C F G C|v:F G C|c:(G C)2|n:F C G C F C G|v:(C F G)2 C|c:(G C)2|n:F C G C F C G|v:(C F G)2 C|b:(F G C)2|v:G C F C A C|o:(F C G C)6
-The Beating Of Your Heart	Melissa Etheridge	2012	218	83		4		x:(E Am)7 (F C G Am)2 D C G Am F C (E Am)4 (F C G Am)2 D C G Am F C G Am D C Am G (Am E Am D)4 (Am E)4 (B C#m A E B C#m F# E A C#m A E)2 (Am E)2
-The Best Songs Come from Broken Hearts	Bonnie Bishop	2012	299	118		3		i:G|v:G/F# Em7 Cadd9 G G/F# Em7 Cadd9|v:(G G/F# Em7 Cadd9)2 (C/G D)2|c:(G G/F# Em7 Cadd9 G G/F# Em7)2 D C/G G A D G|v:G/F# Em7 Cadd9 G G/F# Em7 Cadd9|v:(G G/F# Em7 Cadd9)2 (C/G D)2|c:(G G/F# Em7 Cadd9 G G/F# Em7)2 D C/G G A D Em|b:D Cadd9 C Em G G/F# D|c:G G/F# Em7 Cadd9 G G/F# Em7 D A (C/G G)3 A D G F# (Em7 Cadd9 G G/F#)2 Em7 Cadd9
-The Bitch	Slaughter & The Dogs	2003	145	169		4		x:(C# F# E)4 A B C# F# C# A B (C# F# E)5 (A B C# F# C#)2 A B
-The Blue Hills of Brefini	Mick Flavin	2011	178	171		1		v:(Em G D Am)2 D Am G Em Am G D Am|v:(Em G D Am)2 D Am G Em Am G D Am|v:(Em G D Am)2 D Am G Em Am G D Am|v:(Em G D Am)2 D Am G Em Am G D Am
-The Blue Train	Maura O'Connell	1992	292	121		2		i:G Am C D Em D C G|v:Am C D G Am C D Em (D C)2|c:(G D C D)3 G D C G|v:Am C D G Am C D Em (D C)2|c:(G D C D)3 G D C G|b:D/A G/B C G C Em Am D|n:G Am C D Em D C|c:(G D C D)3 G D C|c:(G D C D)3 G D C|o:G Am C D Em D C
-The Bonney Anne	Firewater	2012	295	142		4		v:(C# Fm)2 Ab C Ab Eb C|c:Bbm Dm|v:(C# Fm C# Fm Ab C Ab Eb C)2|c:(Bbm Dm)2|v:(C# Fm C# Fm Ab C Ab Eb C)2|c:(Bbm Dm)3|v:(C# Fm C# Fm Ab C Ab Eb C)2|c:(Bbm Dm)3
-The Boogie Man	Clint Black	2004	232	123		3		i:C F C|v:(F C)2 F G C|c:F C G7 C F C D7 G7 F G C|v:(F C)2 F G7 C|c:F C G7 C F C D7 G7 F G C|s:F C G C F C D7 G F G C|v:(F C)2 F G7 C|c:F C G7 C F C D7 G7|o:F C D7 G7 (F G)2 C|s:F C
-The Boy Gets Around	Sylvia	2002	211	148	3	2		i:D|v:(Bm G D)2|c:(Bm A G)2 A G A Bm G A D|v:(Bm G D)2|c:(Bm A G)2 A G A Bm G A D|b:C G D C G A|s:(Bm A G)2|c:A G A Bm G A D|o:(Bm A G)5
-The Breadline	Matt Pless	2014	183	119		2		v:(E A7 E B7)3 (E A7)3 (E B7 E A7)11 (E A7)2 E B7 E A7 E B7 E
-The Bridge	The Stray Birds	2018	230	79	7	2		n:(G Bm Am F)2|v:(G C)8 G|c:Bm (C G)3 C Bm C G C|n:(G Bm Am F)2|v:(G C)8 G|c:Bm (C G)3 C Bm C G C|n:(G C)6|c:Bm (C G)3 C Bm C G C|n:(G Bm Am F)2|o:(G C)2 G
-The Bridge	Chris de Burgh	2014	260	117		4		x:A E F#m E A E F#m B E A B E F#m B A E B (C#m A B E)2 (C#m Abm A B)2 E A B E F#m B A E B (C#m A B E)2 (C#m Abm A B C#m Abm A B E)2 A B E F#m B A E B (C#m A B E)2 (C#m Abm A B C#m Abm A B E)2 A E F#m E A E F#m B E
-The Bridge That Wouldn't Burn	Kinky Friedman	2019	191	130		1		i:D G D|v:G D Em A D G D A D|v:G D Em A D G D A D|c:G D Em A D G A D|b:Em D A G|v:D G D Em A D G D A D|c:G D Em A D G A D|o:G D G A (G D)2 A D
-The Bruichladdich Dram	Robin Laing	2011	253	105	2	2		v:(D A Bm G A)2 Bm D A D|v:A Bm G A D A Bm G A Bm D A D|c:(G D A D Bm A)2 D|v:A Bm G A D A Bm G A Bm D A D|c:(G D A D Bm A)2 D|v:A Bm G A D A Bm G A Bm D A D|c:(G D A D Bm A)2 D Bm A D
-The Bubbles Bullets Song	Lee Newton, Rhett and Link	2015	79	128		3		x:(D Gsus2/F# G A7)2 D G D A7 (D Gsus2/F# G)5 A7 D G D A7 (D Gsus2/F# G)4 A7 (G A7 D)3
-The Bumps	David Byrne	2004	208	178	5	7		v:(B7sus4 Cm6 Bb6 Am6 B7sus4 Cm6 Bbm6)2|c:D C F A7sus4 D C A7sus4 D7 D C F A7sus4 C D7 C D (Dsus2 D7sus4 A7)3 Dsus2 D7sus4 Bbm6|v:(Dsus2 D7sus4 A7 Bbm6 Dsus2 D7sus4 Bbm6)2 D C F A7sus4 D C A7sus4 D7 D C F A7sus4 C D7 C|c:D C F A7sus4 D C A7sus4 D7 D C F A7sus4 C D7 C D|v:(C D)6 C A7sus4|c:D C F A7sus4 D C A7sus4 D7 D C F A7sus4 C D7 C D (Dsus2 D7sus4 A7)3 Dsus2 D7sus4 D C F A7sus4 D C A7sus4 D7 D C F A7sus4 (C D7)4
-The Chain	Hayley Mary	2021	214	124		3		v:(D E A E)2 D E A D E|b:Bm C#m D E|c:A D E A Bm E D E A E D|v:E A E D E A D E|b:(Bm C#m D E)2|c:(A D E A Bm E)2|n:D E A E D|b:(F#m E D)4|c:(A D E A Bm E)2|o:(A Bm D E)2 (F#m E D)3 A
-The Chameleon	Grace & Tony	2013	217	158		3		i:F A F Am C G Am F C G Am|v:F Am F C|c:G Am F C G F C|v:F Am F C|c:G Am F C (G F)2|b:(G F)2 Em F G C|v:F Am F C|c:G Am E F C G C Am E F C G Am F C G (F C)2
-The Chilling Alpine Adventure	Falling Up	2009	220	165		3		i:(Gm Am)2|v:Bb C Dm F Bb C Dm C Bb C Am Gm Am|c:(Dm C Am Bb C)2 F C (Am Bb)2 Am|v:(Dm C Bb C)2 Bb C Am Gm Am|c:(Dm C Am Bb C)2 F C (Am Bb)2 Am|b:(Gm Am Bb)2 Am|c:(Dm C Am Bb C)2 F C (Am Bb)2 Am
-The Chorus	Donora	2009	232	129		3		x:(D Em7)3 G A F# (E D)3 (Em7 D)2 Em7 G (D Em7)3 G Em (D Em7 D Em7 D Em7 G)2 (Em D Gmaj7)2 Em D
-The Church of No Commandments	Ben Marwood	2017	142	113		4		c:A E F#m D Dm A E D A E|v:A G C D A E F#m Bm D E|c:A E F#m D E A E D A E|v:B5 D5 A Bm C5 G D A B7 Dm A E F C Dsus4 D A|c:E F#m D Dm A E D A E A Bm C#m E A E D A F#m A D Dm A
-The Coming of the Roads	Judy Collins	1970	217	128	1	2		i:G|v:D Em C D G D Em A7 C D G|v:D Em C D G D Em A7 C D G|c:A D Bm C D G D C A C D C G|v:D Em C D G D Em A7 C D G|v:D Em C D G D Em A7 C D G|c:A D Bm C D G D C A C D C G
-The Company I Can Get	The New Year	2008	166	169		4		v:(B F# Abm E F#)2 Abm F# E F#|b:B F# Abm E F# (E B)4|v:F# Abm E F# B (F# Abm F# E)2 F#
-the cool kids	Ben Lawrence, JSteph	2021	209	82		5		v:(Bb F Cm Eb Bb F Eb)2 (Bb F Eb)2|c:(Bb F Eb)4 Bb F (Bb Eb)2 Bb|v:(F Eb Bb)5 F Eb|c:(Bb F Eb)4 Bb F (Bb Eb)2 (Bb F Eb)2|c:(Bb F Eb)4 Bb (F Bb Eb Bb Eb)2
-The Creature from the Black Lagoon	Dave Edmunds	1970	223	120		2		i:(Am G)2|v:(Am G)4 D (C G)2 D C G C D|c:(C G C D G)2|v:(Am G)4 D (C G)2 D C G C D|c:C G C D G|n:(Am G)4 D (C G)2 D C G C D|c:(C G C D G)2|c:(C G C D G)2
-The Crooked Mountain	Capercaillie	1995	299	98	2	3		i:C Dm7 C (F C Am)2 F C G Am Em|v:Am G F C Dm7 Em F C|v:Am G F C Dm7 Em F C Dm7|c:Am Dm7 C Dm7 Am G (C Em Am F)3 (C Am F)2 Dm7 C Am Em|v:Am G F C Dm7 Em F C|v:Am G F C Dm7 Em F C Bb|c:Am Bb C Bb Am G (C Em Am F)3 (C Am F)2 Am|b:(Em Am G Am C)2|n:G Am Em|v:Am G F C Dm7 Em Am F Dm7 Em C Dm7|c:Am Dm7 C Dm7 Am G (C Em Am F)3 C Am F C|o:G Am Em
-The Crowning	A Camp	2009	225	142		5		v:F Bb C Gm|v:F Bb C Gm Bb Gm F E Bm Gm F C|c:F Am Dm (Gm F)2|v:Bb C Gm|v:F Bb C Gm Bb Gm F E Bb Gm F C|c:F Am Dm (Gm F)2 Bb C Fm|n:Bbm Fm Gm C|v:F Am Dm Gm|o:F Bb F Gm F Bb Dm C F
-The Dark	Butch Walker	2015	155	138		2		x:(C Em)9 F# G (C Em)9 (F# G C Em)2 (C Em)2 F# G (C Em)7 (F# G C Em)2 (C Em)2 F# G
-The Day	Sonata Arctica	2012	255	150		4		i:(Cm Bb/D Eb)2 Gm (Cm Eb F Gm Bb)4|v:(G C)4 G D/F# Em|c:(G D/F# Bm D Em)4|b:(D Em)2|b:(C G)8 C
-The Day That Love Was Born	Dara Maclean	2012	283	140		3		v:Bm D (Em Bm)2 G A|c:D F#m G A Em Bm G A Bm D|v:Bm D (Em Bm)2 G A|c:D F#m G A Em Bm G A D Bm D|o:A Bm A
-The Days Of Our Age	Chris de Burgh	2010	114	131		4		x:F C Dm C Bb C F Am Dm A Bb C Am Bb C D F C Dm Bb C Bb F Am Dm E Am C F G C G Dm G Eb Bb Cm D G
-The Debt Collectors	The Jane Austen Argument	2011	313	90	5	2		i:D|v:(C G D Em A D)2 C G D Em A|v:(D C G D Em A)2|c:(D C G)2|v:(D C G D Em A)2|v:(D C G D Em A)2|c:(D C G)2|o:D
-The Deepest Part of Me	Allies	1992	203	148		4		i:(Bm B)2|v:Bm Em Em/F# Em/G Bm A A/B A/C# D Bm G A D|c:(Bm G D)2 Em Em/F# Em/G A A/B A/C# D D/E D/F# G D A Bm|b:B Bm B|v:Bm Em Em/F# Em/G Bm A A/B A/C# D Bm G A D|c:(Bm G D)2 Em Em/F# Em/G A A/B A/C# D D/E D/F# G D A Bm|o:B Bm B
-The Desert	People & Songs, Sean Carter	2018	197	136		3		v:(Bm A F#m G)2|c:(Bm A G)4|v:(Bm A F#m G)2|c:(Bm A G)4|b:(F#m G)3 Bm A F#m A|c:(Bm A G)6
-The Devil in Me	Garrison Starr	2021	237	81	2	2		i:Bm|v:(A G Bm)3 A G|v:(Bm A G)4 A G D A Bm G|c:D A Bm (G D A)2 Bm G D A|v:(Bm A G)4 A G D A Bm G|c:D A Bm (G D A)2 Bm G D A|b:(Bm A G)2 A G|o:(D A Bm G)6 D
-The Devil Looks After His Own	Embrace	2014	289	81		3		i:G Em A Bm A|v:(G Em A Bm A)5|c:C Em G D/F# C Em (Dsus4 D)2 G Em A Bm A|v:(G Em A Bm A)2|c:C Em G D/F# (C Em Dsus4 D Dsus4 D)2 C Em G|b:(Em Bm A G)3 Em Bm|c:(C Em Dsus4 D Dsus4 D)3 C Em G|o:Em A Bm A G
-The District	Obadiah Parker	2011	262	132		5		i:Bb F Gm Eb|v:(Bb F Gm Eb)2 (Bb D Eb F)2|c:(Bb F Cm7)3 C7 Eb F Cm7 Eb F Bb|v:(F Gm Eb Bb)2 D Eb F Bb D Eb F|c:(Bb F Cm7)3 C7 Eb F Cm7 Eb F Gm7|n:Dm Bb F|o:(Gm F Bb)3 C7 Eb F Cm7 Eb F Bb|o:F Cm7 Bb F Cm7
-The Divorce Sale	Tammy Wynette	1970	177	97	7	2		x:A E A C#m D A D B7 E A B7 E D E A C#m D A D B7 E A
-The Dog	Slow Club	2011	163	174	7	4		x:D Dadd9 Em Gadd9 G Bm A Gadd9 Aadd9 (D Dadd9 Em G)3 D Bm A Bm G A Bm A G (Gadd9 Aadd9)2 (D Bm A G A G A)2 (D Dadd9 Em G)3 D Bm A Bm G A Bm A G (D Bm A G A G A)3 D Dadd9 Em G D
-The Donkey Serenade	Mario Lanza	2018	184	130		5		i:C|v:(Dm7 G7)2 (C6 C)2 (Dm7 G7)2 C|v:(Dm7 G7)2 (C6 C)2 (Dm7 G7)2 C|c:(F/C C)7 E7|b:(Am E7)2 Am D Gsus4 G (Dm7 G7)2 (C6 C)2 (Dm7 G7)2 (C F/C)2 C|v:(Dm7 G7)2 (C6 C)2 (Dm7 G7)2 C|v:(Dm7 G7)2 (C6 C)2 (Dm7 G7)2 C|c:(F/C C)7 E7|b:(Am E7)2 Am D Gsus4 G (Dm7 G7)2 (C6 C)2 (Dm7 G7)2 (C F/C)2 C G7 C
-The Doubt	Skye Wallace	2022	204	163		3		i:A C# D E|v:(A E D E)4|b:(F#m E A C# D)2 E|c:(A E D E)4 (A C# D)2|v:(A E D E)4|b:(F#m E A C# D)2 E|c:(A E D E)4 (F#m E A C# D)2 (E A E D)4 E (A C# D)2 A
-The Dream Song	Joan Baez	2013	200	99		5		x:(Gm Eb D)2 Eb F Bb Eb Cm F Bb (D Gm Eb)2 D Eb F Bb Eb Cm F Bb D Gm (Cm Ab Abm)3 Cm (D Gm Eb)3 D Eb F Bb Eb Cm F Bb (D Gm Eb)2 D Eb F Bb Eb Cm F Bb D Gm (Cm Ab Abm)3 Cm (D Gm Eb)3 D Eb F Bb Eb Cm F Bb D Gm Eb Gm
-The Elf Glade	Meg Davis	2000	191	117	1	2		v:(Am Em Am C F C G Em)2 (Am F C G Am Em)2 Am G Am Em Am (G Em Am Em Am C F C)4 (G Em Am F C)2 G Am Em Am F C (G Am Em Am)2 G Em Am
-The End of Everything Known	Jeff Hanson	2007	360	144	6	3		x:C E/B (Am F G C E Am Asus2)4 (Am F G C E)2 Am F G C Cmaj7 C E Am Asus2 (Am F G C E)5 Am F G C (Em Am)3 Em (C E Am F G)3
-The End of the Century	Fifteen	2018	236	100		3		i:E C# D A E C# Ab A B C# D C# A E D A E|v:C# Ab A B C# D C# A E D A E|c:C# D A E C# Ab A B C# D C# A E D A E|v:C# Ab A B C# D C# A E D A E|c:C# D A E C# Ab A B C# D C# A E D A E|v:C# Ab A B C# D C# (A E D)3 A|o:(E D A)10 E
-The English and Western Stallion	Aaron Freeman	2014	199	112		3		v:(D A F#m Bm A G D C G D A)2 D|c:Bm Bb D E G D E D|n:A F#m Bm A G D C G D A D|v:(A F#m Bm A G D C G D A D)2|c:Bm Bb D E G D E D
-The Envelope	Naked Raygun	1985	146	82	5	4		i:(A7 Em)3 A7 (Bb G)2 (Em A7)2|v:(Em A7)4 (Bb G)2 (Em A7)2|c:(E Bb)4 E C B C (E Bb)2|v:(Em A7)4 (Bb G)2 (Em A7)2|c:(E Bb)4 E C B C (E Bb)2 E C D E
-The Escape Artist	Richard Walters	2012	186	94		3		x:Em7 Dsus4 Cadd9 G D/G (Em7 Dsus4 G Cadd9 Dsus4)2 Em7 Dsus4 G C Em7 D C (G D/G Em7 Cadd9)2 (Em7 Dsus4)2 (G Cadd9 Dsus4 Em7 Dsus4)2 G Cadd9 Em7 Dsus4 C (G D/G Em7 Cadd9)2 Em7 Dsus4 (Em7 Cadd9)2 (Dsus4 Cadd9)3 Dsus4 (G D/G Em7 Cadd9)2 Em7 Dsus4 (Em7 Cadd9)2
-The Evan Poop Song	The Odd Man Who Sings About Poop, Puke and Pee	2019	96	121		1		x:(G D Em C G D C)2
-The Executioner's Song	Cass McCombs	2009	261	125		4		x:(C F Em Em/D Em C/G F G G/F G/E G/D)2 C C/B Am Am/G (F Em)2 F
-The Eyes Of Roberto Duran	Tom Russell	1997	154	141		2		x:(D G A)4 Em G A Em (A D G)3 A Em G A Em A D G A D Bm A G A Bm G D C (A D G)2 A Em G A Em (A D G)4 A D
-The Faint And Precious Sound	The Honorary Title	2003	317	99		3		x:C7 F C7 G F C7 F G Am Dm F G Am G F F6 C7 (F C7 G)2 F Dm G F C7 F G Am Dm F G C7 Am G F F6 G F C7 G F Dm G F C7 Am G F G (Am G F)3
-The Faith Is Mine	Rodney Crowell	1989	267	124		4		x:E Esus2 Esus4 (E Asus2 A)2 E B (E Esus2 Esus4)4 E Asus2 (A E B E C#m A C#m B/Eb E)2 Asus2 A (E B)3 E B7
-The Fan	Material Issue	1994	185	96		3		i:(C C/B Am G)2|v:(C C/B Am G F E F G)2|c:E F C C/B Am G Dm C Am C G F E F G|b:(C C/B Am G)2|v:(C C/B Am G F E F G)2|c:E F C C/B Am G Dm C Am C G F E F G|b:(C C/B Am G)2|s:C C/B Am G F E F G|c:E F C C/B Am G Dm C Am C G F E F G|o:(C C/B Am G)2
-The Farmer Is the Man (Who Feeds Us All)	Pete Seeger	2002	70	64	6	1		x:(G C D)2 (G D)2 C (G C D G C D G D G C D)2 G
-The Fast Lane	Milow	2016	221	140	2	3		i:F9 Am G|v:(Am G)4 (F9 G)2 F9 Am (G F9)2 Am G F9 Am G|v:(Am G)4 (F9 G)2 F9 Am (G F9)2 Am G F9 Am G|b:Dm C F Am G Dm F Am G|o:F9 Am G C
-The Feel Good Program Of The Year	Goldspot	2005	234	88		2		x:Am C G D Dm F Fm (Am C G)2 Am C D Dm (C G Am)3 (C D Dm Fm C D Dm C D)2 C D C
-The Feeling Again	Brendan Maclean	2018	253	120	3	4		x:F#7 (D A G A D F#m Em A)2 (D F#m Em A)2 D Dmaj7 F#7 (G A D A)2 G A D F#m Em (A D A G)2 A (Bm F#)3 G (A D F#m Em)2 A D Dmaj7 F#7 (G A D A)2 (G A D F#m Em A D A)2 (G A D A)3 G D A G A (D A G)2 (A D F#m Em A D A G)4 (A D A G)4
-The Fiddle Man	Red Steagall	2014	174	122	2	2		x:(C G C C7 F C G)2 (C F C G C F D7 G F C G)2 C
-The Fighter	Kris Kristofferson	1978	221	121		3		x:E B Bm B E B (A B E A E)2 B E B C#m E F#m (A B E A E)2 F# B E B F# B E A E
-The Final Song	The Juliana Theory	2020	251	160		5		x:Gm Eb Bb Cm F (Gm Bb Cm Eb)2 Gm Eb Gm Bb Cm Eb Gm Eb Bb Cm Gm Eb Bb F Gm (Eb Gm Bb Cm)2 (Eb Bb Eb F)2 Bb Eb (F Gm Eb Bb Cm Gm Eb Bb)2 F Gm Eb
-The Fine Art Of Falling Apart	Matthew Good	2006	219	133		5		x:C# (Ab C# F#)2 Bb Ab Eb (C# F# Bb F#)3 (Bb Ab F#)2 (C# F# Bb F#)2 (Bb Ab F#)4 C# F# Bb
-The First Christmas Morn	Charley Pride	1970	193	84		3		i:C Em F G|v:(C C7 F)2 Em C7 F C G C Dm7 G|v:(C C7 F)2 Em C7 F G C C7|c:F G Em C7 F (G C)2 C7 F C G C Em F|v:G (C C7 F)2 Em C7 F C G C Dm7 C7|c:F G Em C7 F (G C)2 C7 F C G C Em D G C
-The First Noel	Gardiner Sisters	2015	201	111		2		i:Em D C G D Em D C|v:(Em D C G D)4|c:Em D C G D (Em D G)2 Em D C|v:(Em D C G D)4|c:(Em D C G D)2|b:Em D C G D Em D C|c:G D C (D Em D C G)2 D C G D Em D C G D G
-The First Noel	Revive	2010	216	114		5		i:(Am Em Csus4 F C)2|v:(G Csus4 F C Cmaj9/B Am G Csus4 F C)2|c:(Am Em Csus4 F C)2|i:(Am Em Csus4 F C)2|v:(G Csus4 F C Cmaj9/B Am G Csus4 F C)2|c:(Am Em Csus4 F C)3 Am Em Csus4 F|b:(Am Em Csus4 F C Am G6 F)3|c:(Am Em Csus4 F C)3 Am Em Csus4 F|i:(Am Em Csus4 F C)2|c:(Am Em Csus4 F C)2
-The First One	Kittyhawk	2012	154	125		5		x:B F# Abm E F#/Bb C#m B (Abm F# E)2 (Abm B E)2 Abm F# E Abm B E B (Abm F# E)2 (Abm B E)2 (Abm F# E Abm B E)2 (Abm B E)2 (B F#/Bb Abm E F#)2 B C#m Abm E F# F#/Bb Abm
-The First Step To Heaven	The Oak Ridge Boys	2001	217	135	4	2		x:(C G7)2 F (C G7)3 C (F C G7 C G7 C G7)2 C F (C G7)2 C
-The Flats	Cambo, THE YARD	2023	156	180		5		i:G Em A7 C D|v:(G Em A7 C D)2 (Am D7)2|c:G D/F# G/E Dsus4 Cadd9 Dsus4 G G/B G D/F# G/E Dsus4 Cadd9|v:(G Em A7 C D)2 (Am D7)2|c:(G D/F# G/E Dsus4 Cadd9 Dsus4 G G/B)3 G D/F# G/E Dsus4 Cadd9 Dsus4 G|b:Bm C G D Bm C D Dsus4/F#|c:(G D/F# G/E Dsus4 Cadd9 Dsus4 G G/B)3 (G D/F# G/E Dsus4 Cadd9 Dsus4)2 G D/F# G/E Dsus4 Cadd9 G/B G
-The Flyder and the Spy	The Shadows	1990	124	154		3		x:(G D)2 (Bm A)4 D E7 D C (G D)2 (B7 E7 F#7)2 Bm A D E7 D C (G D)2 (B7 E7 F#7)2 Bm A D E7 D C (G D)2
-The Fog	Moonface, Spencer Krug	2014	209	82		2		x:(G D Bm)16 G
-The Freedom	Swan Lake	2006	180	121		2		v:(C G Dm F)2|c:(G Am)3 G|v:(C G Dm F)2 G Am (C G Dm F)2|c:(G Am)3 G F Em F
-The frog song	Robert Charlebois	1976	155	130	5	3		v:Am F G Am|c:A7 Dm G7 C E7|v:Am F G Am|c:A7 Dm G7 C E7|v:Am F G Am|c:A7 Dm G7 C E7|v:Am F G Am|c:A7 Dm G7 C E7
-The Future	Strange Ranger	2017	245	91		2		v:(Bm G D A)2 (Bm G E G)2|v:(Bm G D A)2 (Bm G E G)2 (E G)3|n:(Bm G D A)2
-The Game Called Rock And Roll	BZN	1990	238	110		2		i:(G C G D)2|v:G C G Em Bm Am G D Dsus4 D G C G Em Bm Am G D G C G Am C D|c:(G C G D)2 C D G C G D|v:G C G Em Bm Am G D G C G Am C D|c:(G C G D)2 C D G|c:C (G D)3 C D G|o:(C F C G)2 F G C F C
-The Garden	Amber Lena, Jesse Flim	2022	354	150		4		v:(Am F C)4|v:(Am F C)4|c:(Gadd11 F)2 Gadd11 Am Dm F Gadd11 C|v:(Am F C)4|c:(Gadd11 F)2 Gadd11 Am Dm F Gadd11 C|b:Am F C Gadd11|b:Am F C Gadd11|b:Am F C Gadd11|b:Am F C Gadd11|c:(F Gadd11)2 Am Dm (F Gadd11 C)2
-The Ghost of Canterville	Fans Of The Dark	2021	496	80		2		i:(Am C G)4 Dm C G Dm F G|v:(Am G)2 (Dm G)2|c:F C/E G Am G F C/E G Am C G Dm C G F G|n:(Am C G)4 Dm C G Dm F G|v:(Am G)2 (Dm G)2|c:F C/E G Am G F C/E G Am C G Dm C G F G|n:(Am C G)8|b:(F Am F C G)2|n:(Am C G)2|s:(F Am F C G)2|n:(Am C G)4 (Dm G)2|c:F C/E G Am G F C/E G Am C G Dm C G F G|o:(Am C G)8 Am
-The Ghost of the Empties	Jimi Goodwin	2014	237	174		4		i:Dsus2 E7sus4|v:(Dsus2 E7sus4)5|v:(Dsus2 E7sus4)5|b:(C9 G Dsus2 E7sus4 Dsus2 E7sus4)2|c:(G D)2 C9 G Dsus2 E7sus4 C9 G|s:D Dsus2 E7sus4 D Dsus2 C9 A A7 C|o:A
-The Gift	Joey + Rory	2011	258	137	6	2		v:(C G)2 (C F)2 C G|v:(C G)2 (C F C G)2|v:(C G C G C F C F)2 C G C
-The Girl Is Broken	Salt Water Taffy	2009	152	130	1	5		i:A7 C# Bm7|v:(E Dmaj7 Amaj7 Cmaj7 F#m7 B7)2|c:A E Dmaj7 E A E Dmaj7 F# Amaj7 Gmaj7|v:A Gmaj7 Dmaj7 Cmaj7 E7sus4 E7 A Gmaj7 Dmaj7 Cmaj7 F#m7 B7|c:D A Gmaj7 E D A Dmaj7 F# Amaj7 Cmaj7 E Dmaj7 Amaj7 Cmaj7 F#m7 B7|c:A E Dmaj7 E A E Dmaj7 F# Amaj7 Gmaj7
-The Girl They Talk About	Johnny Paycheck	2005	166	79	4	3		x:F# C# Eb C# E A D G B (D A7 D G D G A7)2 (D G)2 (D A7)2 (D G)2 A7 D
-The Girl Who Invented Love	Cassidy Civet	2020	188	116		4		c:Abm F# E Eb|v:(E Eb F# C#)2 Eb E Ebm|c:Abm F# E Eb|v:(E Eb F# C#)2|c:(Abm F# E Eb)2
-The Glory of God	Joe Day	2010	360	140		3		x:G A Bm F#m (G A Bm)2 F#m E (G F#m G Bm F#m G F#m Em)2 (G A Bm)2 (D G F#m A)2 (G F#m G Bm F#m G F#m Em)2
-The Good Part	Destiny McDonald, Summit Sounds	2018	545	134		3		i:C#m A E|v:C#m A E C#m A F#m (C#m A E)3 (A B C#m)2 A B|c:E B C#m B A B E B C#m B A|n:C#m A E|v:C#m A E C#m A F#m (C#m A E)3 A B C#m B A B|c:E B C#m B A B E B (C#m B A)2|b:(F#m A E B)3|c:E B C#m B A B E B (C#m B A)2 C#m A E
-The Goodness of the Lord	Travis Ryan	2016	317	171	4	2		i:G|v:D Em C G D Em C|c:(G D Em C)2|v:(G D Em C)2|b:(Em C G D)3 Em C Am C/B C D Em G/F#|c:(G D Em C)2
-The Great Bicycle Disaster	Kelly Mcguire	2007	236	204		2		x:(D G)3 (D Bm F#m G A G A D G)2 D Bm F#m G A D G D Bm F#m (G A)2 (D G)3 (D Bm F#m G A G A D G)2 D Bm F#m G A D G D Bm F#m (G A)2 (D G)3 D
-The Great Depression	Anti-Flag	2015	160	150		3		i:C F|v:C (F C G)2 F C F G F C F|v:Cadd9 (C G F)3 G F C|v:(G F C)2|v:G Am (F C G)2 Am F G C|o:G Am C F C
-The Great Procrastinator	Stornoway	2013	279	76		2		v:(G C G D)3 G C D G D|c:(G C)2 D G C Am D G|v:(C G D G)4|c:C G C D G C Am D G|n:(C F)2 G C F Dm (G C F)2 (G C)2 F Dm G C
-The Great Snowman	John D. Loudermilk	1970	152	143		2		x:G C G A D D7 G D G C (G D)3 D7 D G G7 C A D D7 D G C G A D D7 G D G C (G D)3 D7 D G G7 C A D D7 D G C G A D D7 G D G C (G D)3 G
-The Great Speckled Bird	The Louvin Brothers	2007	183	114		2		x:(G G7 C D D7)8 G
-The Great Storm Is Over	Bob Franke, Jack Hardy, Steven Baird	1982	218	182	3	3		v:(D G D Bm G)2 A|c:(D A Bm D G A A7)2|v:(D G D Bm G)2 A|c:(D A Bm D G A A7)2|v:(D G D Bm G)2 A|c:(D A Bm D G A A7)2|v:(D G D Bm G)2 A|c:(D A Bm D G A A7)4 D
-The Greatest Wonder	Legacy Five	2019	167	106		4		i:G|v:C Em G C (D G)2 C D G|c:(C D G)2 C D Em G C D G C|v:G C Em (G C D)2 Em G C D G|c:(C D G)2 C D Em G C D G|b:Em D G Em D C Em D G C Em D|c:(G C D)3 Em G C D G|c:Ab C# Fm (Eb Ab C#)3 Eb Fm Ab C# Eb Ab|o:C# Eb Ab
-The Green-Gold Girl of Summer	Martin Newell	1993	359	93		3		x:(Em G Am B7)2 Cmaj7 B7 Em A Cmaj7 B E G B7 G F B7
-The Green Light	Residents' Club	2023	228	156	4	6		i:Fmaj7 Cmaj7 G9 G Am Fmaj7 Cmaj7 Dm Am (C G F)2|v:Fmaj7 Cmaj7 G G9 Am Fmaj7 Cmaj7 Dm Am Fmaj7 Cmaj7 G G9 Am Fmaj7 Cmaj7 Dm Em F Cmaj7 Dm Am C Em Dm7 Fm7 Em7 Dm7 Fm7|c:(C Em F)3 C Em Fm|v:Fmaj7 Cmaj7 G G9 Am Fmaj7 Cmaj7 Dm Am Fmaj7 Cmaj7 G G9 Am Fmaj7 Cmaj7 Dm Em F Cmaj7 Dm Am C Em Dm7 Fm7|c:(C Em F)3 C Em Fm (C Em F)3 C Em Fm7|b:Dm Em F C6 Cmaj7 Dm Em F Em7 Dm7 Fm7|c:(C Em F C Em F C Em F C Em Fm)2 Em7 Dm7 Fm7 Cmaj7
-The Hangman And The Papist	Strawbs	1998	254	84	3	2		x:(Em G Am C)2 Am (D Am Em)3 D (Em G Am C)2 Am (D Am Em)3 D (Em G Am C)2 Am (D Am Em)3 D (Em G Am C)2 Am (D Am Em)6 D
-The Happiest Song on the Jukebox	Charley Pride	1973	170	134		3		c:(C F)2 G (C F)2 C G7 C|v:(F C G7)2 C F C G7 F C|c:F C F G (C F)2 C G7 C|v:(F C G7)2 C F C G7 F C|c:F C F G (C F)2 C G7 C|o:G7 C
-The Happy Song	Alex Chilton	2012	125	171		4		v:(E A B)3 C#m A B E|v:(A B E)2 A B C#m A B E|c:A Abm C#m F#m B|n:(E A B)3 C#m A B E|c:A Abm C#m F#m B|v:(E A B)3 C#m A B E
-The Heartbreak Moment	Her Space Holiday	2008	208	100		2		x:(G Bm Am D)10 (C D G)2 Bm Am D
-The Heartbreak Rides	A.C. Newman	2009	249	126		3		x:A F#m C#m/D (A F#m C#m D A F#m C#m D A Bm D)2 A Bm D A F#m D E
-The High Road	Peter Furler Band	2014	186	162	7	2		x:(Em Esus4)4 (D Cadd9 G A)2 (Em Esus4)4 (D Cadd9 G A)2 (Em Esus4)2 (D Cadd9 G A)3
-The Hobo	Kate Wolf	1983	301	133	5	3		v:Dm Dm/C# Dm/C G C C/B Am G Am E|v:Dm Dm/C# Dm/C G C C/B Am G Am E|c:F Fm C G F C|v:Dm Dm/C# Dm/C G C C/B Am G Am E|v:Dm Dm/C# Dm/C G C C/B Am G Am E|c:F Fm C G F C|v:Dm Dm/C# Dm/C G C C/B Am G Am E|c:F Fm C G F C
-The Hollows	Matt Pond PA	2000	204	138		5		i:Dm Bb Gm|v:(Dm F Bb Gm Bb)2|c:(F Bb Gm Bb)2 Dm F Bb Gm|v:(Dm F Bb Gm Bb)2|c:(F Bb Gm Bb)2 (Dm F Bb Gm)2 Bb|b:(Gm Bb)4 (F Bb Gm Bb)4|o:(F Bb Gm Bb)4 Dm
-The Holly and the Ivy	Cara Dillon	2018	270	94		2		v:(D A)2 D G D A D|c:G (D A)2 Bm7 G D A D|v:(A D)2 G D A D|c:G (D A)2 Bm7 G D A D|v:(A D)2 G D A D|c:G (D A)2 Bm7 G D A D|n:G (D A)2 Bm7 G D A D|v:(A D)2 G D A D|c:G (D A)2 Bm7 G D A D|v:A D A Bm7 G D A D|c:G (D A)2 Bm7 G D A D|v:A D A Bm7 G D A D|c:(G D A D A Bm7 G D A D)2|o:G (D A)2 Bm7 G D A D
-The Homestretch	Scenic Route to Alaska	2016	343	134	5	2		v:(Fmaj7 C)2|c:Fmaj7 Am G/B C Fmaj7 C|v:(Fmaj7 C)2|c:Fmaj7 Am G/B C Fmaj7 C|n:Fmaj7 C|c:Fmaj7 Am G/B C Fmaj7 C|v:(Fmaj7 C)2|c:Fmaj7 Am G/B C Fmaj7 C|o:Fmaj7 C
-The Honey Wind Blows	The Brothers Four	1970	153	106		2		i:D|v:(A D)2 G F A|c:G D G F (A D)2 G F A D|n:G F A D|v:(A D)2 G A|c:D A D F G F A D|o:A D G F A F D
-The Hopeless Ghosts	Dean Owens, Grant-Lee Phillips	2022	229	165	3	4		c:(Em G Cmaj7 Bm7)3|c:(Em G Cmaj7 Bm7)3 Cmaj7 B7sus4 Cmaj7 D|c:(Em G Cmaj7 Bm7)2|c:(Em G Cmaj7 Bm7)3 Cmaj7 B7sus4 Cmaj7 D|c:(Em G Cmaj7 Bm7)2|b:(Am C B7sus4)4 Cmaj7 B7sus4 Cmaj7 D|c:(Em G Cmaj7 Bm7)3 Em
-The House	Mello Crum	2022	190	124	2	4		v:(Em Adim7 G)2 C Am (Em Bm G)2 (Em Adim7 G)2 C Am|c:(Em Bm G)2 (Am C)2 B|v:(Em Adim7 G C Am)2 (Em Bm G)2|v:(Em Adim7 G C Am)2|c:(Em Bm G)2 (Am C)2 B|o:(Em Bm G)2 (Am C)2 B E
-The House That Love is Building	Sarah Hart	2020	187	160	1	4		i:(Gmaj7 Bm7 Asus4)2|v:D G D Bm7 A D Asus4 D G D Bm7 A D A Bm D D7/F# G Em7 D/F# G A D|v:G D Bm7 A D Asus4 D G D Bm7 A D A Bm D D7/F# G Em7 D/F# G A D|v:G D Bm7 A D Asus4 D G D Bm7 A D A Bm D D7/F# G Em7 D/F# G A D|o:Em7 D/F# G A D|o:(Gmaj7 Bm7 Asus4)2 D
-The House That Never Was	Kasey Chambers, Shane Nicholson	2008	186	202	1	1		i:D A D|v:(A D)2|c:G D A D|v:(A D)2|c:G D A D|n:G D A D|v:(A D)2 G (D A)2 D
-The Human Condition	Rhett Miller	2018	241	122		4		x:F A Bb G C Dm Gm (F A Bb)5 (G Bb)3 (F A Bb)4 (G Bb)3 (F C)2 F Dm F Gm (Bb F A)4 (Bb G)3 (Bb F G)2 Bb F
-The Hunt	Golden Slumbers	2016	223	122		3		v:(Dm C Gm)8|c:(Dm C Gm)4|v:(Dm C Gm)8|c:(Dm C Gm)4|b:(C Gm)4|c:(Dm C Gm)4|o:(Dm C Gm)5
-The Ice Factory	Cassino	2009	221	186		4		x:(E Aadd9 Dadd9 Aadd9 E Aadd9)2 E (A C#m B)2 (A E)2 Aadd9 Dadd9 (Aadd9 E)3 Aadd9 Dadd9 (Aadd9 E)2 (C#m B Aadd9)2 (E A)2
-The Imperatives	Rainer Maria	2003	269	127		5		x:C Ab Eb Eb/G Bb Fm Cm Gm (C Ab Eb/G Fm)2 (C Ab Eb Bb)2 (Cm Eb Ab Fm)2 (C Ab Eb/G Fm)2 (Cm Eb Ab Fm)2 C Ab Eb Bb Cm Eb Ab Fm (Bb Cm Eb Gm)2 (Fm Bb Cm Eb Gm)2 (Bb Cm Eb Gm)3 Bb (Cm Eb Ab Fm)2 (C Ab Eb Bb)2
-The Inbetweenies	The Goodies	2000	196	127		5		i:E|v:(A E)2 A E7 A B7 E E/D E/C# E/B|c:(A E)3 A D E A|v:(E A)2 E7 A B7 E E/D E/C# E/B|c:(A E)3 A D E A E7 (A E)3 A D E A|b:(Bb F)2 Bb F7 Bb C7 F F/Eb F/D F/C|c:(Bb F Bb F Bb F Bb Eb F Bb F7)3 (Bb F)3 Bb Eb F Bb
-The Indian Cowboy	Guy Clark	2006	142	156	2	2		v:D A7 D A D G D A7 D|v:A7 D A D G D A7 D|v:A7 D A D G D A7 D|v:A7 D A D G D A7 D|v:A7 D A D G D A7 D|v:A7 D A D G D A7 D|v:A7 D A D G D A7 D
-The International Narcotics Traffic	McCarthy	1987	147	143	5	3		i:A5 Asus4 A|v:(Asus4 A)8|c:(Bm D)3|v:(A Asus4)8 A|c:(Bm D)3|b:(A G F#m G)2|v:(Asus4 A)7 Asus4|o:(Bm D)3
-The Internet	The Egyptian Lover	2021	369	126	1	4		c:Am7 D7 G C Am B11 Em E7 Am7 D7 G C Am A7/Bb B11 (Em Am7 D7 G C F#7 B7)2|c:Am7 D7 G C Am B Em E7 Am7 D7 G C Am A7 B Em Am7 D7 G C F#7 B7 Am7 D7 G C Am B11 Em E7 Am7 D7 G C Am A7/Bb B11 Am7 D7 G C Am B11 Em E7 Am7 D7 G C Am Em B11 Am7 D7 G C Am A7 B11 Am7 D7 G C Am B Em
-The Island	Timothy B. Schmit	2016	371	88		6		i:Dmaj7|v:Gmaj7 Dmaj7 Gmaj7 F#m7 A|v:(Dmaj7 Gmaj7)2 F#m7 A|c:C/D Gmaj7 Bm7 Bbdim A6 Abdim7 Gmaj7 A Amaj7#5|v:(Dmaj7 Gmaj7)2 F#m7 A Amaj7#5 (Dmaj7 Gmaj7)2 F#m7 A|c:C/D Gmaj7 Bm7 Bbdim A6 Abdim7 Gmaj7 A Amaj7#5|v:(Dmaj7 Gmaj7)2 F#m7 A F#7 Gmaj7 A Dmaj7 A Bm7 Gmaj7 Gm7 Dmaj7 E/Ab Gmaj7 A Dmaj7
-The Island	The Skints	2019	179	108		3		v:(Bm D Bb)4 Bm Bb|v:(Bm D Bb)2|c:(G D A G D Bb)2 (G D Bb)4 Bm Bb|v:(Bm D Bb)2 G|c:(D A G D Bb G)2 (D Bb G)3 D Bb Bm (Bb G D)3 Bb G
-The John Bull Tin	Tom Russell	1997	171	95		1		x:(G D C)2 (G D)2 (C G D G)2 G7 (C G D G D)5 C D G
-The Keeper of the Keys	Chris de Burgh	2014	294	150		3		x:(Em Am)3 Bm C D Bm Em C Bm D B Em C Bm Am A (D Am C)2 D E Em C D G D Em (C G D)2 Em C G D F C G (Em Am)2 Bm C D Bm Em C Bm D B Em C Bm Am A (D Am C)2 (D C)2 D (G D Em C G D C)4 (G D C)3 G
-The Kid with the Butterfly Net	Graham Parker	1991	233	129		2		x:(G C)4 D (Em C)2 (Bm C)2 D G Bm (C G)2 (Em C)3 D G Bm (C G)2 (C Bm)2 C D (G Bm C)3 G C G D G
-The Kingdom Has Already Come	Iris DeMent	2012	281	106		6		i:D Gm C F Bb|v:F Bb D7 C# Bb G F Gm C7 Bb F Eb Cm F Bb|v:F Bb D7 Eb Bb F Gm C7 Bb F Eb Cm Bb|c:Gm Bb Eb Bb Gm Bb Cm Eb Bb F Eb Cm F Bb|v:F Bb D7 Eb Bb F Gm C Bb F Eb Cm Bb|c:Gm Bb C# Bb Gm Bb Cm Eb Bb F Gm C7 Bb F Bb Eb Bb
-The Kite String And The Anchor Rope	Prides	2015	300	130		2		x:(Am G D C)5 (D Dsus4 C)4 G D C Em (D C Am G)5 (D C Em D Am Em C G)2 D (C D Dsus4)4 (C G D C Em D)2 C Am G (D C)2
-The Knight in Shining Armour	Emil Bulls	2014	216	125		2		x:(C Am Em G)3 C Am (Em C Am D)2 Em (C Am Em G)3 C Am (Em C Am D)3 Em C Am (Em D Am C)2 Em Am Em D Am D (C Am D Em)3 C Am Em
-The Lady Came from Baltimore	Bobby Darin	1970	118	150		5		x:B F# E Ebm B E B F# Abm7 F# E B E Abm7 (B F# B F# E B E)2 B F# B Abm7 F# E B E Abm7 B F# B E F# B F# (E B)2 F# Abm7 F# E B E Abm7 B F# B E B F# B
-The Lady Is A Woman	Jerry Reed	1973	169	100		4		x:D A E F#m B Abm C#m D (A E A F#m B)2 A B E C#m B A F#m Abm C#m A D B E C#m B A F#m Abm C#m A B E D (A E A F#m B)2 A B E C#m B A F#m Abm C#m A D B E C#m B A F#m Abm C#m A B E
-The Lady's Changing Home	Tudor Lodge	1971	278	173		4		i:(G C D)2|v:(G C D)2 B C# F# E Eb B C# F# G|v:C D G C D B C# F# E Eb B C# F# G|b:Bb C Bb G Bb C Bb|n:(G Bb C Eb)4 G D|v:(G C D)2 B C# F# E Eb B C# F# G Bb C Bb
-The Lady Vanishes	White Rabbits	2009	210	145		4		x:Cm Eb G Dm Fm Bb (Cm Eb)2 (G Eb G Cm Eb Dm Fm Eb G Cm Eb)2 (Dm Fm Eb G Cm Eb)2 Bb (Eb G Cm Eb Dm Fm)3 G Cm
-The Last Confession Of Vivian Whip	Elvis Costello	2020	180	71		7		i:Ab Cm Eb7 Ab|v:Cm Eb Fm F# C7 Bbm Eb7 Ab Cm Eb7 Ab B F# C#7 F#7|b:(B F#7)2 B|b:Ab Bbm Ab C C# C#m Ab Bbm Eb C# Eb Eb7|v:Abmaj7 Cm Eb7 Fm C# Cm Bbm Eb Ab Cm Eb Ab B F# C#7 F#7|b:(B F#7)2 B
-The Last Leaf	Blackmore's Night	2013	245	80		3		i:Dm C Dm Am Dm Bb Dm Am Dm|v:(Am Dm)2 C Am Bb C Dm|v:(Am Dm)2 C Am Bb C Bb A Dm|c:C Bb C Dm Bb (Dm C)2 Bb C Dm C Bb C Dm Am Dm|v:(Am Dm)2 C Am Bb C Dm|v:(Am Dm)2 C Am Bb C Bb A Dm|c:C Bb C Dm Bb (Dm C)2 Bb C Dm C Bb C Dm|n:Bb C Dm Bb Am Dm Bb C Dm Bb Dm A Dm|v:(Am Dm)2 C Am Bb C Dm|v:(Am Dm)2 C Am Bb C Bb A Dm|c:C Bb C Dm Bb (Dm C)2 Bb C Dm C Bb C Dm|v:C Bb C Dm Bb (Dm C)2 Bb C Dm C Bb A Dm
-The Last of the Boys to Know	Jay-Jay Johanson	2005	241	114		4		x:(Gm Eb Gm Eb F Gm F Eb F)2 Gm (F Eb)2 (F Gm Eb)4 Gm (Eb F Gm F)4 Eb F Gm
-The Last Thing I Do	James Otto	2004	227	128		1		x:(D C G C G)2 (D C G)8 A (C G D C G)3 (D C G)2 (C G D)5
-The Last Time	Janiva Magness	2022	274	172	5	3		i:A7|v:D7 A7 A A7 D7 A7 E7 A A7|v:(D7 A7)2 A A7 D7 A7 E7 A7|c:(D7 Am7 A7)2 A A7 D7 D D7 A7 E7 A7|b:D7 E7 (A7 D7)2 A7 E7 A7|v:A (A7 D7)3 A7 E7 A7|o:D7 A7 E7 A7 D7 A7
-The Last Time I Saw Annie	David Mallett	1990	261	99		2		i:D|v:G D A D|v:G (D A)2 D Bm D|v:G D A (D G)3 (D A)2 (D Bm)2|v:(D G)2 A D G (D Bm)2
-The Leaving Of Limerick	Muireann Nic Amhlaoibh	2012	291	86	2	1		i:(G C)4 G|v:(C G)2 D (G C)2 G|c:D (C G)2 D (G C)3 G|v:C G D (G C)2 G|c:D (C G)2 D (G C)3 G|v:(C G)2 D (G C)2 G|c:D (C G)2 D (G C)3 G|c:D (C G)2 D (G C)3 G
-The Lessons I Learned	Bryan Scary	2006	232	129		8		i:C D G G7 (C Cmaj7)2|v:C Cmaj7/G C6 G6 D7 Gm C7 Fm Eb Ab Eb Bbm Bbdim7 Ab Bb7 C# G7 Ab|c:C# C7 E (Ab Eb)2 Ab G7 C G/B Am7 F#dim7 F G|v:C Cmaj7/G C6 G6 D7 Gm C7 Fm Eb Ab Eb Bbm Bbdim7 Ab Bb7 C# G7 Ab|c:C# C7 E (Ab Eb)2 Ab G7 C G/B Am7 F#dim7 F G|b:(Dm Am)2 C G F7 C (Dm Am)2 C G Bb F C G/B Am7 F#dim7 F G|v:C Cmaj7/G C6 G6 D7 Gm C7 Fm Eb Ab Eb Bbm Bbdim7 Ab Bb7 C# G7 Ab|c:C# C7 E (Ab Eb)2 Ab Abmaj7|o:E G A G
-The Letter	Steve Mason	2011	237	170		5		v:(Fm Cm)8|c:(Ab Eb Bb Fm)2|v:(Cm Fm)3 Cm|c:Ab Eb (Bb Fm)2 Cm (Fm Cm Ab Eb Bb)3 Fm
-The Lights from Carnaby	India Parkman	2022	220	159	2	3		i:G|v:Em C G D (Em7 C G)3 (D Em7 C G)2 Em7 C G Em7 C Am G D F|c:(G Em7)2 G B7 Em C G Em7 C G|v:Em7 C G D (Em7 C G)2 Em7 C Am Em G D Am Em G F|c:G Em7 Em G Em7 Cm G B Em C Cm (G Bm Em C)4|c:(G D Em)2 G B Em C Cm G Em C G
-The Lines	The Stranglers	2021	97	116		2		v:C F C G C|v:F C G C|v:F (C G)2 C
-The Little Engine Who Couldn't (Think Straight)	Bryan Scary	2006	306	140		8		i:Bb7|v:Eb Eb/D Cm F7 Ab Ab/G F7 Ab Bb7|v:Eb Eb/D Cm F7 Ab Ab/G F7 Ab Ab/Bb Gm7 Fm7 Gm7 Bb Fm7 Gm7 Ab Bb Cm Gm Fm|c:(Gm Cm Gm Fm)2 G7|b:(C C7/Bb F/A Ab Bb)4|v:Eb Eb/D Cm F7 Ab Ab/G F7 Ab Ab/Bb Gm7 Fm7 Gm7 Bb Fm7 Gm7 Ab Bb Cm Gm Fm|c:(Gm Cm Gm Fm)2 G7|b:(C C7/Bb F/A Ab Bb)4|v:Eb Eb/D Cm F7 Ab Ab/G F7 Ab (Cm Abm)2|o:(Cm Abm)13 Cm
-The Little Red-Haired Girl	Ezra Furman, The Harpoons	2013	278	117		2		x:(D G A)5 G D A G (A D A G6)3 A G A D G (A Asus4)2
-The Little Things	Smith & Wesley	2017	195	146		2		v:(G D Em C)2|v:(G D Em C)2|c:D C D Eb E C G|v:D Em C G D Em C|v:(G D Em C)2|c:D C D Eb E C G|b:(Em D C)2 D (Em D C)3|v:(G D Em C)5|o:G D Em C
-The Little Things	Ashley Abbink	2021	185	79		5		i:(Gadd9 A Bm)2|v:(Gadd9 A Bm Gadd9 A Bm E)2|c:(A Bm Gadd9)2 Asus2 D F#m G Bm A D|v:(Gadd9 A Bm Gadd9 A Bm E)2|c:(A Bm Gadd9)2 Asus2 D F#m G Bm A D|b:(Gadd9 Ab A D A/C# Bm)2 G|c:(A Bm Gadd9)2 Asus2 D F#m G Bm A D|c:(A Bm Gadd9)2 Asus2 D F#m G Bm A D
-The Littlest League Possible	Guided By Voices	2014	78	134		3		i:G5|v:(C5 D5)2 C5|v:G5 (C5 D5)2 C5 G5|c:D5 (C5 G5)2 D5 C5 Eb5 F5|o:D5 C5 G5 D5 C5 D5 Eb5 F5 D5 C5 G5
-The Lockdown Thank You Song	Mungo Jerry	2022	182	174		2		i:(C G D Em)2|v:(C G D Em)4|c:(C G D Em)4|n:(C G D Em)2|v:(C G D Em)4|c:(C G D Em)4|n:(C G D Em)2|v:(C G D Em)4|c:(C G D Em)4|o:(C G D Em)2 C G D
-The Long and Short of It	Pulley	2021	162	147		4		i:F C Bb|v:(F C Bb)4 Gm Bb|c:(F C Bb Am)2 C (F C Bb)2|v:(F C Bb)4 Gm Bb|c:(F C Bb Am)2 C|b:Dm Bb (Dm F)2 C Bb Am (F C Bb)3|c:(F C Bb)6 C F
-The Long Way Round	Deep Purple	2020	340	136		3		i:F5 G5|v:(C5 G5)3|c:(C5 F5 C5 G5)2 A5 E5 Bb5 F5 D5 A5|b:E5 A5 G5 D5 (G5 C5 F5)2 C5 G5 F5 C5 G5 A5 E5 Bb5 F5 (D5 G5)2 C5 G5 D5 G5 C5 G5 D5 A5 E5|b:A5 G5 D5 C5 F5|v:G5|c:(C5 F5 C5 G5)2 A5 E5 Bb5 F5 D5 F5
-The Longer the Waiting the Sweeter the Kiss	Kraken Shanty Band	2016	270	140	7	2		v:G C G Em C D Bm C Am G C Em D/F#|v:G C G Em C D Bm C Am G C Em C G D Em C D|c:G C G Em C D Bm C Am G C Em C G|n:C G Em C D Bm C Am G C Em C G D Em C D|v:G C G Em C D Bm C Am G C Em C G
-The Loser	Cosmic Rough Riders	2015	146	119	2	4		x:D A Bm G (A D)2 A Bm G A D Dsus4 Dsus2 D Bm E Bm A Aaug D A Bm G A D Dsus4 Dsus2 (D Bm G)2 (Em A)2 Aaug D A Bm G A D Dsus4 Dsus2 D Bm E Bm A Aaug D A Bm G A D Dsus4 Dsus2 D
-The Maker of the Sun and Moon	Jenny & Tyler	2016	316	104		2		i:C Am F C|v:(Am F C)2|v:(Am F C)2|c:Am F C|v:(Am F C)2|c:Am F C|b:(F G Am)7|c:(C Am F)3 C Am|o:(C Am F)2 C
-The Man Who Lost His Pride	Racoon	2018	197	122		3		i:C F G Am|v:(F G C F G C F G Am F G C)2|c:F G Am C F G Am|n:(F G C)2 F G Am F G C|v:(F G C F G C F G Am F G C)2 F G C|c:(F G Am C)2 (F G)2 (C F G)2 Am F G C
-The Man Who Ran	Elle-Kari, The Tiny	2009	226	61		4		c:Eb Bb Eb F|c:Eb Bb Eb F|b:Eb Bb Eb F
-The Man Who Shot Himself	Tom T. Hall	1978	195	83		2		i:(Bbdim7 D)2|v:G A D|c:(G D A)2 D|v:G A D|c:(G D A)2 D Bbdim7|v:D G A D|c:(G D A)2 D|v:G A D (G D A)2 D
-The Marco Polo	David Coffin	2019	158	81	3	4		i:Em D C Bm Em D Em|v:(G Bm Em Bm C Em G D Em D Em)2|c:(D C Bm Em D Em)2|v:(G Bm Em Bm C Em G D Em D Em)2|c:(D C Bm Em D Em)2|n:(G Bm Em Bm C Em G D Em D Em)2 (D C Bm Em D Em)2|v:(G Bm Em Bm C Em G D Em D Em)2|c:(D C Bm Em D Em)2
-The Master Is a Drunkard	Kettle Rebellion	2014	289	154		3		i:Dm Eb Dm|v:(Am Dm)2 Gm F Am Dm Gm F A Dm Gm F Am Bb Am Dm|v:(Am Dm Am Dm Gm F Am Dm)2|v:(Am Dm)2 Gm F Am Dm|v:(Am Dm)2 Gm F Am Dm
-The Match	The Damn Truth	2016	232	122		3		i:Dm|v:(F C Dm)2 C Dm C F C Dm C|c:(Bb C)3 F G (Bb C)2|s:Dm F C G Dm|v:(F C Dm G)2 F C Dm C|c:(Bb C)3 (F Bb C Bb C)2 (Bb C)4|o:Dm
-The Message Is Love	Arthur Baker And The Backbeat Disciples	1989	383	102		2		i:(A E G D A E G)2 A|v:(G Bm G A G A)2|c:E G D A E G A|v:(G Bm G A G A)2|c:E G D A E G A|c:E G D A E G A|b:F Dm G F A G Dm Em F G A|c:E G D A E G A|c:E G D A E G A
-The Midnight Hours	Harem Scarem	2014	240	124		3		x:(Bm A)6 (Em Bm A)2 (G A Bm D)3 G (A Bm)6 (A Em Bm)2 A (G A Bm D)3 G (A G D)2 A (G A Bm D)3 G A Bm
-The Mill Song (Everybody's Got a Dream)	Sylvia	1982	215	111		3		i:(G F C)2 G|v:(Dm C G)2 (Dm7 C G)2|c:C D Em G D G C D Em D G D C D G C Em C D Em D G|s:(F C G)2|v:(Dm C G)2 (Dm7 C G)2|c:C D Em G D G C D Em D G D C D G C Em C D Em D G|o:C D Em D G|s:(F C G)6
-The Mirror Phase	Damon & Naomi	2000	279	94		5		x:F9 F Am Bb Gm C F9 (F Am Bb)5 F Gm Bb C (F Am Bb)3 F Gm Bb C Bb F Gm Bb C F Am (Bb F)2 Gm (Bb F)2
-The Missing Arm of Viktor Krum	Harry and the Potters	2004	115	180		2		x:D G A D Bm (G A D)4 (Bm G A D)2 (G A D)3 (Bm G A D)3
-The Mixed Up Kind	Trader Horne	1970	386	77	5	2		x:(G C)2 G D (G C)2 (G Em C)2 (G C)7 (G Em C)2 (G C)4 G (F G C)2 (G C)4 (G Em)2 C G Em (C G)4
-The Modern Family	Miss Li	2011	201	172		3		x:(C F)20 G (F C)4 (F G)2 (F C)8
-The Moment You Believe	Eliot Morris	2006	243	155		2		x:(Am Asus2 Am G Em F)6 (C G Em F)2 Am Asus2 Am G F Em
-The Moon Was Yellow (And the Night Was Young)	Ethel Ennis	1970	162	87		6		i:Fm F#7 Fm|v:F#7 C7 Fm Fm7 Bbm7 Gm7 Fm7|v:F#7 C7 Fm Fm7 Bbm7 Gm7 C7 Fm7|b:Ebm7 Ab7 C# G7 Fm7 (C#7 C)2 C#7 C7|v:F#7 C7 Fm Fm7 Bbm7 C7 Fm7|b:Ebm7 Ab7 C# G7 Fm7 (C#7 C)2 C#7 C7|o:F#7 C7 Fm Fm7 Bbm7 C7 Fm F#7 Fm C# Fm
-The Moonn And Sixpence	Falling Up	2009	213	140		4		i:C#m B A C#m|v:A B A F#m (A B C#m)2|c:A Ab C#m F#m A Ab E F#m E Abm C#m|v:(F#m C#m B A)2|c:Ab C#m F#m A Ab E F#m E Abm C#m|c:A Abm B A B F#m A E G B C#m B A C#m|o:B A C#m
-The Morning Of The Rain	Jonathan Jackson, Nashville Cast	2012	195	174		3		x:(Am F C G)2 Dm (G Am F C)6 G Dm (G Am F C)6 Am F C G Am F C D (G Am F C)6 G
-The Moth	Lily James, PJ Harvey	2019	209	99		3		v:(Em Bm C D)4|c:(Am Em D C)2 B|v:(Em Bm C D)4|c:(Am Em D C)2 C#m|b:(Am Em D C#m)4
-The Mourning, The Silver, The Bell	Seth Avett	2006	339	129	3	2		v:(G C D G C D Em Am G C D)2 (Am G C)3 D|v:(G C D)2 Em Am G C D (Am G C)3 D|c:(G Am C D)2|v:(G C D G C D Em Am G C D)2 (Am G C)3 (D G Am C)6 D G
-The Music Of My Soul - Instrumental	David Bryan	2010	192	132		5		x:(C E7 F C/E Dm7)3 C G7 F#7 F7 C G/B Am C/G F G C F6 (C F)2 G C G (F C/E Dm7 C)2 (E7 F C/E Dm7 C)2 G7 F#7 F7 C G/B Am C/G F G (C F6)2 (C G)2 F C/E Dm7 (C F)6 G C G F C/E Dm7 C F C/E Dm7 F/G C
-The New Frontier	The Copyrights	2014	104	180		3		v:C Em F C G F|v:C Em F (G F C)2 G|c:C G Dm F|v:C Em F G F|v:C Am G F C G|c:(C G Dm F)3
-The New Kings, I: Fuck Everyone and Run	Marillion	2016	262	77		9		x:(Am G Fmaj7 Gsus4)3 Dm C/E F G Dm C/E F Gsus4 F#m E D E F#m E/Ab D E (Am G Fmaj7 Gsus4)2 Dm C/E F G Dm C/E F Gsus4 F#m E D E F#m E/Ab D E (Eb D Cm Gm)7 F Eb Gm F (Eb A Cm Gm)2 Bb Eb Ab (Gm Eb)2 Gm Bb Eb Ab (Gm Eb)2 Cm Bb Ab Gm Bb Eb Ab Gm Eb (Ab Cm Bb)2 Ab (Cm Ab Gm Fm)7 (Cm Eb Ab Fm Gm)4 (Bm D G A)5 (Em A Em Bm)2 C D Em Bm C D Em (Abm Ebm C#m F# Abm E B F#/Bb Abm E B F#/Bb)2 Abm Ebm C#m E (Bm F#m Em A)2 (Abm E B F#/Bb)9 (D C# Bm F#m)2
-The New Ride The Lightning	Mixtapes	2011	83	107		2		v:D (G A)3 G|v:D (G A)3 G|c:(Bm G D)3 A G|v:D (G A)3 G|v:D (G A)3 G|c:(A G)3 D
-The Next Best Western	Richard Shindell	2011	285	144		2		x:G C (G D G C Am)2 D G C Am D Am Bm C G (D Am C)2 Am D Am C (G C Am D)3 Am Bm C G (D Am C)2 Am D Am C G C Am D G C G Am (G D Am C)2 G Am Bm C G D C G C Am D Am Bm C G (D Am C)2 Am D Am (C G)3 Am G C G D
-The Night Is A Blackbird	Augie March	2002	323	86		2		v:(G C D Bm C Bm D)2 C (D G C D Bm C Bm)2 D|c:(C D)2 (Bm C D)4 G|s:C D Bm C Bm D G C D Bm C Bm D|v:(G C D Bm C Bm D)2 (C D)2 (Bm C D)4 (G C D)2 G
-The Nightingale	Chris de Burgh	2010	228	108		3		x:(C F G)2 C Am Em F Em Dm Am G F Am Em7 Em F C Dm Am (G F)2 (G C F)2 G C (Am Em F C Dm Am G F)2 G (F G C)3 (E B)2 C D G D C (Am D)3 E (C F G)5 C
-The Ninth Man	Megama & Moshe Yess	2010	240	103		3		v:C G G7 C C7 F C G G7 C|c:(F C)3 E7 Am F C G C|v:G G7 C C7 F C G G7 C|v:G G7 C C7 F C G G7 C|c:(F C)3 E7 Am F C G C|v:G G7 C C7 F C G G7 C|v:G G7 C C7 F C G G7 C|v:G G7 C C7 F C G G7 C|v:G G7 C C7 F C G G7 C|v:G G7 C C7 F C G G7 C|c:(F C)3 E7 Am F C G C
-The No Hotel	Gordon Lightfoot	2004	356	109	2	2		x:(Asus2 D Asus2 D Em G D)7 Asus2
-The Oak	Show Of Hands	2007	183	163	2	1		i:Am|v:(G Am)3 (G F G Am)2 G F G|b:Am|v:(G Am)3 G F G Am G F G|b:(Am G)4|v:(Am G)5 (F G Am G)3 F G
-The Obscenity Prayer (Give It To Me)	Rodney Crowell	2005	234	183		3		i:(A G F#m)2 G A G F#m G (A B)3 D B (A G F#m)2 G A G F#m G (A B)3 D B A G F#m A|b:B D E B E7 (A G F#m)2 (A B)3 D B (A G F#m)4 A|o:G F#m A
-The Odyssey	HYDRA	2023	405	124	3	1		v:(D Em G A)4 D|c:(G Em A D)2|v:(Em G A D)4|c:(G Em A D)2
-The Old Guard	Slaid Cleaves	2017	225	78		1		v:E B7 A E A B7|v:E B7 A E A B7|c:(A E A B7)2 E|s:A E B7 E|v:B7 A E A B7|v:E B7 A E A B7|c:(A E A B7)2 E|c:(A E A B7)2 E
-The Old Maid in the Garrett/b. Tam Lin (Reel)	Steeleye Span	1996	355	104		4		i:(F Bb)3 F|v:C (F Bb)2 F|c:(Bb F)2 C F|v:C (F Bb)2 F|c:(Bb F)2 C F|v:C (F Bb)2 F|c:(Bb F)2 C F|n:C (F Bb)4 F C F|v:C (F Bb)2 F|c:(Bb F)2 C F|c:(Bb F)2 C F Dm Bb C
-The Old Man & His Guitar	Lee Hazlewood	2022	133	66		3		x:(F#m A/C# F#m A/C# D A F#m Bm)2 F#m (A E)2 (D E)2
-The Old Man In The Shanty	Lonesome River Band	2012	236	113		1		v:(A D A E)4 A|c:(D A E A)2|v:(D A E A)4|c:(D A E A)6|c:D A E A D A E F#m D A E A
-The Old Oak Tree	The Easybeats	1970	182	174		4		i:F|c:Bb F C7 Bb F|c:(Bb F C7 Bb F)2|c:(Bb F C7 Bb F)2|c:Bb F C7 Bb F
-The Old Old House	George Jones	1970	149	97		1		x:(D G)2 A G D A (D G)2 D (A D G)2 D G (A D)2
-The Old Rugged Cross	Iris DeMent, Kari Bremnes, Tom Russell	1999	88	156		3		i:F C7 F|v:Bb G C C7 F C F Bb G C C7 F|v:(C F Bb F)2 C F
-The One	Ed Kowalczyk	2013	228	168		5		x:Cm Bbsus2 Abm Fm Gm (Cm Bbsus2)3 Abm (Fm Cm Bbsus2)2 Abm Fm Cm Bbsus2 Abm Gm (Cm Bbsus2)3 Abm (Fm Cm Bbsus2)2 Abm Fm Cm Bbsus2 Abm Gm (Cm Bbsus2 Fm)2 (Cm Bbsus2)2 (Abm Fm Cm Bbsus2)5 Abm
-The One That Got Away	Natasha Bedingfield	2004	256	120		3		c:(A E F#m D)2 (F#m E C# D)2|c:(A E F#m D)2 F#m Abm F# E C# D|c:(A E F#m D)2
-The One We Love	Derek Johnson	2015	271	105		5		i:F# Ebm7 Bbsus2 F#|v:Ebm7 (Bbsus2 F#)2 C#sus4 Ebm7 Bbsus2 F# C#sus4 (Bbsus2 C# Ebm7)3 F# C#|c:(Ebm7 Bbsus2 F# C#sus4)2 (Ebm7 Bbsus2)4|n:F# Ebm7 Bbsus2 F#|v:Ebm7 (Bbsus2 F#)2 C#sus4 Ebm7 Bbsus2 F# C#sus4 (Bbsus2 C# Ebm7)3 F# C#|c:(Ebm7 Bbsus2 F# C#sus4)2 (Ebm7 Bbsus2)4|c:(F# C#sus4 Ebm7 Bbsus2)2|o:F# Ebm7 Bbsus2 F#
-The Ones That You Love Lead You Nowhere	Del Amitri	1992	190	131	5	3		x:(D/A G/B D/A G/B D/A G/B G)2 D G/B (C G D)2 (D/A G/B)2 G (D/A G/B)3 Gsus4 G D G/B (C G D)2 D7 Bm7 (D G)2 D C Dsus4 D D7sus4 D7 Dsus4 D C (Dsus4 D)2 C (G D)4 D/A G/B G C D Gsus4 D7 D7sus4
-The Only King	the everybodyfields	2005	210	131		4		x:C#m E B F#m A (C#m E B F#m)4 A E B A E (C#m E B F#m)3 A E B (A E C#m E B F#m)2 (C#m E B F#m)2 A E B (A E C#m E B F#m)2 C#m E B F#m
-The Only One	The Mile After	2008	291	91	1	3		x:C F C Am7 G Am7 F C (G C F Am7)4 G (Am G F)2 G C F G F C Am G F C F G F C C/B Am7 C/B (F C F G)2 F (C F Am7 G)4 (Am F C G)3
-The Only Way To Get There	Jake Etheridge, Nashville Cast	2018	247	101		1		i:D|v:(G A Em D)2 G A|c:(D G D A)2 Em G D|v:G A Em (D G)2 A|c:D G|c:(D G D A)2 Em G D
-The Open Door	Chris de Burgh	2016	231	83		3		i:Em|v:D G C D Em D G C D (C G D Em)2|v:D G C D Em D G C D C G D Em C G (D C)2 D Gm|c:F Bb Eb Bb F Gm F Bb Eb F (Bb F Gm F Bb Eb)2 F Bb F G|b:C D G D|c:G D Em C (G D)3 Em C Am D G D Em C (G D)3 Em C Am D G D|o:G D Em C Am D G
-The Other Side of Lonely	Eddy Arnold	1970	159	113		3		x:(C F G7 C F G7 C C7 F C F G7)2 C C7 F C
-The Other Side of the Evening	The Irish Rovers	1989	250	145		3		i:(D A)2|v:D A (D G)2 A F#m Bm G A D A|v:D A (D G)2 A F#m Bm G A D A|c:G A7 F#m G A D G A F#m Bm E A|v:D A (D G)2 A F#m Bm G A D A|v:D A (D G)2 A F#m Bm G A D A|v:D A (D G)2 A F#m Bm G A D A|c:G A7 F#m G A D G A F#m Bm E A|v:D A (D G)2 A F#m Bm G A D A G A F#m Bm G A D A|v:D A (D G)2 A F#m Bm G (A D)3 G D G A F#m Bm G A D A
-The Overcoat	Kid Dakota	2002	595	81		3		x:D A (Bm A G D F#m)4 (Bm A G C#m A)2 (Bm A G D F#m)4 (Bm A G C#m A)2 Bm A G D A Bm A G
-The Pearl	Hooveriii	2022	215	110		2		x:C Cm (Dm Em Am C)2 Cm Dm Em Am C Am Dm Em Am C Dm Em C Cm Dm Em G C Dm Em Am C Cm C Dm Em Am (C Dm Em G C Dm Em)2 C
-The Pigs Of Uranus	The Pink Fairies	1972	206	120		2		v:E A B|v:E A B|v:E A B|o:E A B
-The Piper Came Today	Willie Nelson	1990	204	146	3	3		i:G A D Bm|v:D F#m Bm D (G A)2 D G D F#m Bm D7 (G A)2 D G A|c:D G D A A7 D|b:F#m Bm D G A G A7 D F#m Bm D7 G Am Bm D A G A D G D|o:G (D A A7)2 D G D
-The Placid Casual	Super Furry Animals	2017	169	109		2		i:(G F)4|v:(G F)2|c:(G F)2|v:(G F)2|c:(G F)2|c:(G F)4|o:(G F)2 G
-The Player	Bulldog	2002	171	185		3		x:Cm (G F C)4 G (F A C A C)2 F G (C G F)4 (A C A C F)2 G (C G F)9
-The Ploughboy And The Maid, Give It A Wee Try	Malinky	2008	237	108		3		i:(C F)4|v:C G (F C)2 (G F G C)2 F C F|v:C G (F C)2 (G F G C)2 F C F|v:C G (F C)2 G F G Am G F G C|n:(F C)3 F|v:C G (F C)2 G F G C G F G (Am C)2|v:G (F C)2 (G F G C)2 F C F|v:C G (F C)2 (G F G C)2
-The Pole Star of Eden	Death In June	2010	263	180		2		i:(D A C)2|v:(D A C)4|v:(D A C)4|c:(D A C)4|v:(D A C)2|v:(D A C)2|c:(D A C)4|b:(Em A Em G)3 Em A Em C|v:(D A C)2|c:(D A C)2|v:(D A C)6|c:(D A C)6
-The Portentous Beginnings of Daniel the Brave	Adam Ezra Group	2012	299	84		3		x:(Cmaj9 C)2 (Cmaj9 D C)3 (Cmaj9 C)3 (D C Cmaj9)4 (C Cmaj9)3 (D C Cmaj9)3 (C Cmaj9)3 (D C Cmaj9)3 C
-The Precious Blood	Sovereign Grace Music	2006	251	130		4		v:(Cadd9 Fmaj7)2 Am Fmaj7 C G F G Am Fmaj7 Gsus4 G|c:(F C Am G)2 F C Em F G Am F G C Fmaj7 Cadd9 Fmaj7|v:(Cadd9 Fmaj7)2 Am Fmaj7 C Gsus4 G F G Am Fmaj7 Gsus4 G|c:(F C Am G)2 F C Em F G Am F G C Fmaj7 Cadd9 Fmaj7|b:Cadd9 Am Cadd9/Bb Gsus4 G Cadd9 Am Cadd9/Bb Gsus4 Fadd9
-The Pretty Things Are Going to Hell	David Bowie	1999	281	128		2		i:C|v:F|c:(C Ab C G)2 (C F)2 C|v:F|c:(C Ab C G)2 (C F)2 C|o:(F C)4|n:(Ab C G C)2 (Ab C)2 G C
-The Prickilie Bush	Judy Collins	1970	207	127	2	2		i:(G D)3 G|c:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|c:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|c:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|v:D G C (D G)2 C G D G|c:D G C (D G)2 C G D G
-The Priest	Milow	2019	437	130	1	2		x:(Am G/B C)3 (G/B C)3 (Am G/B C)3 (G/B C)3 (F C G)2 F
-The Prom	Urban Cone	2013	192	75	5	2		x:E A D G B E (Em G C)17 (Em D C)7 (Em G C)5
-The Promise	One Bad Son	2017	242	129	4	1		v:(D G A)4 (G A G A D G A D)2|v:G A D (G A)3 (D G A D G A G A D G A)2|v:(D G A)2 (G A D)4
-The Promise	INVSN	2013	271	163		3		i:(C F)2|v:(C F)8|c:(C F Am F)3|v:(C F)6|b:(C F)2|c:C F Am (F C)2 F Am (F C Am G)2 (F C F Am)3 C
-The Promise	The Eyeliners	2004	206	121		3		i:E C#m A E|v:(C#m A E)2|c:C#m A E C#m B E|v:(C#m A E)2|c:C#m A E C#m B|c:E C#m A E C#m B|n:(E C#m A)2|c:(E C#m A E C#m B)2 C#m A E
-The Promised Land	Dave Carter & Tracy Grammer	2006	207	121	5	3		x:(Am C)3 G (C Am)2 C Dm Am G (C Am)2 (C F C G)2 C Am Em Dm G Am G C Em (F Am G C)2 (Am C)2 Dm Am G (C Am)2 (C F C G)2 C Am Em Dm G Am G C Em (F Am G C)2 (Am C)2 Dm Am G (C Am)2 C F C G C Am Em Dm G Am Em F G (Am C)2 Dm Am G (C Am)2 (C F C G)2 C Am Em Dm G Am G C Em F Am G C F Am G (Am C)2 Dm Am G (C Am)2 (C F C G)2 C Am Em Dm G Am G C Em (F Am G C)3 (Am C)2 Am G C
-The Queen Of Thorns And Roses	Michael Schenker Group	2021	243	147		3		x:(Bm A G F#)4 (Bm Em G F#)2 (Bm A G F#)4 (Bm Em G F#)2 Bm
-The Quest	Donovan	1974	212	89		4		x:C Cmaj9 Am C6 F G C7 E E7 C Cmaj9 Am C6 F (G C)2 Cmaj9 Am C6 F G C C7 (F G E)2 E7 F G E F (C G)4 C Cmaj9 Am C6 F (G C)2 Cmaj9 Am C6 F G C C7 (F G E)2 E7 F G E F (C G)5 E E7 (F G E)2 E7 F G E F (C G)4
-The Rebel Jesus	Bebo Norman	2010	227	58		2		x:(C G)2 Em (C G)3 F C D (C G)2 Em (C G)3 F (C G)3 Em (C G)3 F (C G)3 Em (C G)3 F C G C
-The Reckoning	Will Hoge	2017	222	115		2		i:G C G|v:(C G)4 (D Am)2 D G C G|v:(C G)4 (D Am)2 D G C G|b:(F C G)4 C|v:(G C)4 G (D Am)2 D G C G|o:(C G)3
-The Refugee	Ezra Furman	2016	268	75		2		v:(Am Dm G C E)2|v:(Am Dm G C E)2|v:(Am Dm G C E)2|v:(Am Dm G C E)3|n:Am Dm G C E|v:(Am Dm G C E)2|v:(Am Dm G C E)2|n:Am Dm G C E|v:(Am Dm G C E)2|v:(Am Dm G C E)2|v:(Am Dm G C E)3|o:(Am Dm G C E)3 Am Dm G
-The Rest Of The Day	Bedhead	2013	380	121		2		i:G C G A C|v:(G C G A C)2|n:G C Dsus2 Asus2 C|v:(G C G A C)2|n:G C Dsus2 Asus2 C G D/A C G D G D/A C|v:(G C G A C)2|n:G C Dsus2 Asus2 C|o:G D/A C G D G D/A C G
-The Rest Of The Sun Belongs To Me	Sonata Arctica	2022	352	76		4		v:(F#m Bm A)3 F#m E G (D E Bm)2 C# D E Bm A G C Bm A G|c:C Em Am F C G C Em Am F Em Am|v:(F#m Bm A)3 F#m E G (D E Bm)2 C# D E Bm A G C Bm A G|c:C Em Am F C G C Em Am F Em Am|s:E Bm D E Bm C# D E Bm A G C Bm A G|c:(C Em Am F C G C Em Am F Em Am)2
-The Return	The Waybacks	2002	464	124	5	3		x:D5/A G C D5/A C G D G C G D5/A C G Em D5/A G C G D5/A G C D5/A C G D G C G D5/A C G Em D5/A G C G D5/A G C D5/A C G D G C G D5/A C G Em D5/A G C G D5/A G C D5/A C G D G C G D5/A C G Em D5/A G C G D5/A G C D5/A C G D G C G D5/A C G Em D5/A G C G D5/A G C D5/A C G D G C G D5/A C G Em D5/A G C G D5/A Badd11/E A D Badd11/E D A E A D A Badd11/E D A F#m Badd11/E A D A Badd11/E A D Badd11/E D A E A D A Badd11/E D A F#m Badd11/E A D A Badd11/E A D Badd11/E D A E A D A Badd11/E D A F#m Badd11/E A D A Badd11/E
-The Right Mistakes	Deas Vail	2011	194	144		2		x:C G D Em C G D Am (C G Em D)3 (C D G)2 C G D Em C G D Am (C G Em D)2 (C D G)2 (Em D G)2 C G Em C G Am (C G Em D)2 (C D G)2
-The Rising	Gods Of Blitz	2005	187	78		3		x:(B A)8 D B A E D F# E B A D B A E D F# E B D F# B F#
-The Road	Bryan John Appleby	2011	386	76		1		v:(D G)4 D|c:G D G|v:(D G)8|o:(D G)2
-The Road	Aliose, Bastian Baker	2011	237	100		2		x:(D Fm)3 Em A D Fm Em A (C Em)3 (Dm G C Em)2 A C Em A
-The Road Home	Bob Porter	2017	216	90	2	2		i:G|v:(C G Em G D G)2|v:(C G Em G D G)2|c:(C G Em G D G)2|v:(C G Em G D G)2|v:(C G Em G D G)2|c:(C G Em G D G)2|v:(C G Em G D G)2|v:(C G Em G D G)2|c:(C G Em G D G)2|o:C G
-The Road It Gives, the Road It Takes Away	Tom Russell	2001	230	131		3		i:(C F)2 C|v:(F C)2 F G Am F C G|v:(C F)3 G Am F C G|c:C F Am G (C F)2 G C|n:(F C)2 F G C|v:(F C)2 F G Am F C G C|v:(F C)2 F G Am F C G|c:C F Am (G C F C F)2 G C|o:(F C)3
-The Road Tae Drumleman	Malinky	2008	286	115		2		i:D G Em D Bm E7 A G D Em G D A7 D|v:G Em D Bm E7 A G D Em A G D A7 D|v:G Em D Bm E7 A G D Em A G D A7 D|v:G Em D Bm E7 A G D Em A G D A7 D|v:G Em D Bm E7 A G D Em A G D A7 D|v:G Em D Bm E7 A G D Em A G D A7 D|v:G Em D Bm E7 A G D Em A G D A7 D
-The Rock	Amazing Rhythm Aces	2000	265	87		3		i:E|v:E7 A E C#m B E E7 A E B E E7|c:A E C#m B E E7 (A E)2 B E E7|s:A E C#m B E E7 (A E)2 B7 E|v:E7 A E C#m B E E7 A E B E E7|c:A E C#m B E E7 (A E)2 B E A|o:E B7 A E
-The Ruby Ring Man	Page France	2007	195	128	6	1		x:D G A (G D)4 A D
-The Same Language As Me	Crowded House	1993	182	104		3		i:F G C C/B Am F|c:(G C C/B Am F)3 G C C/B Am|v:F|c:G C C/B Am F G C C/B Am|b:(C D F)3 G C C/B Am F|c:(G C C/B Am F)2 G C C/B Am
-The Same Old Hurt	Burl Ives	1970	134	137		3		x:(E A B)2 (E A E B F# B F# B A B)2 E A B E
-The Same Song	Andy Gullahorn	2013	342	156		3		i:(C F)4|v:(C F)4 (Am F)2 C F|v:(C F)4 (Am F)2 C F|c:(Am F)2 (C F)3|v:(C F)4 (Am F)2 C F|c:(Am F)2 (C F)2 (Am F)3 (C F)2|v:(C F)4 (Am F)2|c:(C F C F Am F)2 (C F)2 C
-The Same Sweet Girl	Hank Locklin	1970	74	123		1		x:(G C G D7 G C D7)3 G
-The Santa Monica Pier	Christine Lavin	1988	240	83	1	1		i:D (A G D G)2 D A D G D A (D C)3 D G A D A G (D A)2 D
-The Sash My Father Wore	Liam Clancy	1999	217	127	3	2		v:C Am7 G G7 (C Am)2 G G7 C G C|c:Am7 G G7 (C Am)2 G G7 C G C|v:Am7 G G7 (C Am)2 G G7 C G C|c:Am7 G G7 (C Am)2 G G7 C G C|v:Am7 G G7 (C Am)2 G G7 C G C
-The Scrotum Song	Asylum Street Spankers	2009	682	134		3		v:(G E7 A D)2 G G7 C A G E7 A D7 G|c:(E7 A D7 G)2 G7 C A7 G E7 A7 D7 G|v:(E7 A7 D7 G)2 G7 C A G E7 A7 D7 G|v:E7 A7 D7 G E7 A A7 D7 G G7 C A7 G E7 A7 D7 G|v:E7 A D7 G E7 A A7 D7 G G7 C A7 G E7 A7 D7 G|v:E7 A A7 D7 G E7 A A7 D G G7 C A7 G E7 A D7 G|c:(E7 A7 D7 G)2 G7 C A7 G E7 (A7 D7 G)3
-The Sea	Matt Sorum's Fierce Joy	2014	187	118		1		x:(G C G C G D Em C)5 G D Em C G
-The Sea-Apprentice Boy	Altan	2002	231	117		2		v:C G F (C F G)2 C G F C|v:G F (C F G)2 C G F C|v:G F (C F G)2 C G F C|v:G F (C F G)2 C G F C|v:G F (C F G)2 C G F C|v:G F (C F G)2 C G F C|v:G F (C F G)2 C G F C
-The Seasons	Karan Casey & Friends	2000	195	192	6	3		i:(C F G)2|v:(C F G)7 C|c:(Am G C)3 F G|v:(C F G)7 C|c:(Am G C)3 F G|v:(C F G)7 C|c:(Am G C)3 F G|v:(C F G)7 C|c:(Am G C)3 F G|c:(C Am G)3 C
-THE SECOND I'M RICH	Brayton Bowman	2017	212	192		2		x:(Fmaj7 E7 A)20
-The Seeker	Merle Haggard, The Strangers	2010	175	82		3		v:C Gm B C Cm C G|v:C F C G C|v:B C G C|v:F C G|v:C F C G C|v:G C
-The Shadowsea	Patrick Wolf	2008	37	138	7	2		x:(F Dm Am C)4 F Dm Am
+Aleluya, Al Libertador	Krasia May	2017	392	175	5	2		x:(E A E B7)2 (A E)2 B7 E A C#m A B7 E A E B7 C#m A E B7 A	le
+Alexa	Lucca Dohr	2020	172	182		6		c:(G B)2|v:Em A C A7 Am7 G Adim Em Am Cm G|c:B G B|v:Em A C A7 D7 G Adim Am Cm G F|b:C Bb A Ab Cm Am F|c:(G B)2|v:Em A C A7 A G Bbdim Edim|o:Am Cm G Am C G Am Cm G	le
+Alfarero	Henry Crespo	2023	256	80		3		x:(C G E Am G F C Dm F F/G G)2 C E Am (G F C Dm)2 G	le
+Algebra	A Camp	2009	213	140	7	4		x:Asus2 Gm F A A7 A Gm F A Asus2 A A7 A Dm G7 C Am Dm Em A Gm F A A7 A Gm F A Asus2 A A7 A Dm G7 C Am Dm Em (A Gm F)2 A (Dm G7 C Am)2 Dm Em A	pr
+Algo mejor	Jere	2007	285	102		3		x:Cadd9 (G Am G C)2 G Am G Cadd9 (C G Am G)2 C F Am G C Bb F G F C G Am G C F Am G C Bb F G F Dm Am F Am Dm Am G F G Cadd9 C Am (G C F Am G C Bb F)2 G	po
+Algo Nuevo	Celeste Carballo	2001	198	85		2		x:(Am E7 F E)2 Am C G C E (F E Am C E Am)2 C G C E (F E Am C E Am)2	rl
+Alguna Vez	Don Adams	2008	196	104		1		x:(G Em)2 (Am D)3 (G Em Am D)2	po
+Alibi	Ringo Starr	1983	241	119	5	2		x:(E7 A A7 E7 A A7 E7 A A7 E7 A)2 E7 A (A7 E7)3 A7 A B (E7 A A7)3 (E7 A)2 A7 E7	ro
+Alibi	Empara Mi	2020	239	115		4		v:(F#m D C#)2 F#m D Bm C#m|c:(Bm D F#m C#)2|v:(F#m D C#)2 F#m D Bm C#|c:(Bm D F#m C#)2|b:Bm F#m D F#m C# Bm	po
+Alice Hyatt	Damien Jurado	2020	163	102		4		i:(Bm C#m A)2|v:(Bm C#m A)4|c:(Bm C#m A)3|v:(Bm C#m A)4|c:(Bm C#m A)2|b:(C#m Bm A D A)2 Bm C#m A|v:(Bm C#m A)4|c:(Bm C#m A)2|o:(C#m Bm A D A)3	fo
+Alice Springs	Mystery Jets	2010	318	155		3		x:(D A F#m E)2 (F#m A Bm)2 A D A E E7 (D A F#m E)2 (F#m A Bm)2 A (D A E E7)2 (C#m F#m C#m F#m E)2 E7 (D A F#m E)2 (F#m A Bm)2 A (D A E)2 A	rr
+Alien	Sean McConnell	2019	241	148		3		v:(C Am)2 F C G|c:(F C G)3 (F G)2 C|v:Am C Am F C G|c:(F C G)3 (F G)2 C|n:F Em C G C F Em C G|c:(F C G)6 (F G)6 C	fo
+Alive	Ed Sloan	2018	212	116	1	3		x:(D F#m E D A E D A E D F#m E)2 D F#m E A C#m F#m E D F#m E A C#m D A E Bm D F#m E Bm D A E Bm (D F#m E)2 A C#m F#m E (D F#m E A C#m)2 D E D F#m E D A (E D F#m)2 E	po
+Alive	Marshall Hall	2012	228	117		3		v:(A D/A)4 F#m D A E/Ab D|c:(A E Bm D)2 A E/Ab D F#m E Bm A|v:(D/A A)3 D/A F#m D A E/Ab D|b:(Bm F#m)3 E D E	po
+Alive	Electric Century	2021	216	123		1		i:G Em D|v:(G Em D)2 C D Em C D G|c:(C D G)3 C G|v:Em D G Em D C D Em C D G|c:(C D G)4|b:Em D G Em D|c:(G C D)3 G C|o:G	ro
+Alive And Well	Tammy Wynette	1970	192	78		5		x:F# F#maj7 F#7 B C#7 F# F#7 C#m F# B Bm F# (A7 G)2 D A7 D G A7 G D A7 D Ebm E C#	co
+Alive (Breathe On Me)	ICF Worship	2018	209	120		3		i:D F#m A E|v:(F#m A Bm)2 D|c:F#m (E D F#m A)3|v:(F#m A Bm)2 D|c:F#m (E D F#m A)3|b:Bm7 F#m A E Bm7 F#m A/E (E D F#m A)4 E	po
+All As It Should Be	Holly Williams	2004	184	126		3		x:(F#m C#m E)2 (F#m D E)3 F#m D F#m	fo
+All Be Okay	Lissie	2021	250	122	1	2		x:D G Bm A (D G)5 (A G D G)2 A Bm (D G)4 (A G)2 Bm (A G D G)2 A Bm (G Bm A)2 (G D G A)5 G D	fo
+All Creatures Of Our God And King	Point Of Grace	2022	238	107		3		i:G Cadd9 G D G|v:D G D Cadd9 G Cadd9 D G D/F# Em7 D (Cadd9 G)2 (C G)2 D G|n:Cadd9 G D G|v:D G D Cadd9 G Cadd9 D G D/F# Em7 D (Cadd9 G)2 (C G)2 D G|c:(Cadd9 G D Em7)3 Cadd9 D G|v:D G D Cadd9 G Cadd9 D G D/F# Em7 D (Cadd9 G)2 (C G)2 D G (Cadd9 G D Em7)3 Cadd9 D G (Cadd9 G D Em7)3 Cadd9 D G	po
+All die Schlachten, die wir schlagen	Sportfreunde Stiller	2006	243	162		3		i:E|v:F#m C#m Abm E F#m C#m B E F#m C#m Abm E F#m C#m B Em|c:(G Em)3 G E|v:(F#m C#m Abm E)3 F#m C#m B Em|c:(G Em)3 G E|n:(F#m Abm)2 E Em|c:(G Em)3 G E	pr
+All for Jesus	Allison Park Worship	2015	365	142		5		v:(Ebm C# F# Bb B)2 F# Bb B C# Ebm F# Bb B C# Abm|c:(F# C# Ebm B C# Ebm B)2|v:(Ebm C# F# Bb B)2|b:(F# Ebm B)2	pr
+All I Want for Christmas Is You	Bowling For Soup	2011	212	150		4		v:F Am Bb C# F Dm C# C D G C F Dm Bb C (F Bb C#)2 F Dm C Dm G C F Dm Bb (F Bb C#)2 F Dm C# C Dm G C F Dm Bb (A D)2 C# C D G C F Bb C# F Dm C# C D G Cm (C F Dm Bb)3 C F	pu
+All I Want For Christmas Is You	Buck Owens & The Buckaroos	2016	134	105		4		x:(Eb Ab Eb Ab Eb Ab C# Ab)2 (Eb Ab)2	po
+All I Want for Christmas Is You	Steve Grand	2016	169	143		2		i:A/F# G G/F# A|v:(G G/F# A)2 G Asus4 G A|c:D A G G6 D A G|v:A G G/F# A G Asus4 G A|c:D A G G6 D A G|b:(D A G G6)2|c:D A G G6 D A G	co
+All I Want Is You	John Cale	1996	176	110		4		x:(Dm Am Am7 G F G Am)2 (F G C Am)3 (F C#)2 C B Bb A	ro
+All I Want - The Voice Performance	Hunter Plake	2017	188	95		3		v:(D Em)2 Bm G A Bm G (D Em Bm)2 G A Bm G Bm A|c:G Bm D A G A Bm D|n:A (D Em Bm)2 G A Bm D Em Bm|v:(D Em)2 Bm G A Bm G D G Bm D A G A Bm D A (D Em Bm)2	po
+All In A Day	John Michael Montgomery	2008	228	77	2	2		i:(Em G)5 Em|v:G D Bm Em G D Bm B7|c:Em C G D Em D C G D Em C D (Em G)2|v:(Em G D Bm B7)2|c:Em C G D Em D C G D Em C D G|b:Cmaj7 Cm G D Em D C G Bb Am D|c:Em C G D Em D C G (D Em C)2|o:G D Em D C D (Em G)2	co
+All Mine	Jaremi Carey	2016	189	125		2		v:(G D C)2 G C Am A|c:G D E G|v:(D C G)2 C Am|c:G D E (G D C)2 (E A)3|c:G D C G D E G	po
+All My Days (Beautiful Saviour)	Stuart Townend	2009	284	175	3	4		x:Bm7 Cadd9 D G/B C G Bm7 Cadd9 D G/B C Am7 Cmaj7 D C G/B D Am7 Cmaj7 Bm7 E/Ab A A/G D/F# G A A/C# D Em Em/D A/C# Bm7 A A/G D/F# G A A/C# D Em Em/D (A Bm7)2 Cadd9 D Bm7 Cadd9 D G/B C G Bm7 Cadd9 D G/B C Am7 Cmaj7 D C G/B D Am7 Cmaj7 Bm7 E/Ab A Bm7 Cadd9 D G/B C G Bm7 Cadd9 D G/B C Am7 Cmaj7 D C G/B D Am7 Cmaj7 Bm7 E/Ab A	le
+All My Hard Times	Roy Drusky	1995	135	132		3		i:C|c:(F G7 C)2|v:F Fm C F Fm|c:(C F G7)2 C|v:F Fm C F Fm|c:(C F G7)2 C|v:F Fm C F Fm|c:(C F G7)2 C G7|c:(C F G7)2 C	co
+All My Life	Parachute Band	2008	259	96		3		x:(G Em C Am)2 (D7/C Dsus4 C)3 Cadd9 (D7/C Dsus4 C)3 (Dsus4 G Am G/B)2 C Dsus4 D7/C Dsus4 C	po
+All My Roads (Lead Back to You)	Ronnie Milsap	1974	152	103	4	2		x:(G C G D7)4 G C G A7 D7 (G C)2 (G D7 G C)5 G A7 D7 (G C)2 G D7 G C G A7 D7 (G C)2 G D7 G	co
+All Of Me	Prime Circle	2012	239	131		2		v:(Am F G)8|c:(C G Am F)2 Am|v:(F G Am)3 F G|c:(C G Am F)4|c:(C G Am F)2|c:(C G Am F)6	ro
+All Of The Stars (Bye Bye Bye)	Since September	2022	183	90		2		i:G Gm G D (Am G Gm G D C)2 (Am G Gm G D)3 G Gm (D C Am G Gm G)2 (D Am G Gm G)2 (D C Am G Gm G)2 (D Am G Gm G)2 D C Am G Gm G D	le
+All of Your Heart	Andrew and Mary Beth Jones	2022	287	141		5		v:(Gm F Eb)4 Fsus4|c:(Bb F Gm Eb)2 Gm F Eb Gm F Bb|v:(Gm F Eb)4 Fsus4|c:(Bb F Gm Eb)2 Gm F Eb Gm F Bb|b:(Gm Eb)2 F|c:(Bb F Gm Eb)2 Gm F Eb Gm F Bb|c:Gm F Eb Gm F Bb	pr
+All Or Nothing	theStart	2004	207	144		3		x:(Em Eadd9)2 G G/F# C Em C G A Eb C (Em Eadd9 Em Eadd9 G G/F#)2 C Em (C G A Eb)2 C (A C Em)2 (Eadd9 Em)2 (C G A Eb)2 C (Em Eadd9)2	pr
+All Our Yesterdays	Small Faces	1970	109	138		5		x:(C D)2 G (Bb C Bb C Bb Am F)2 (Dm C)4 (F Bb)2 D Eb E F E Eb D Eb E F (Bb C)2 Bb Am F (Dm C)4 (F Bb)2 (C F)2 Bb Dm F	bl
+All That That Implies	Michael Penn	1997	253	101	3	4		x:(G C G D C)2 G C G Bm C Em D C Em A G C G D (C G)2 D G C G Bm C Em D C Em A C Cm (G D Am C G D Cadd9)2 G D (G F# G A)2 (B A)2 Cadd9 F# G A G F# G (A B)2 A Cadd9 F# G A (G D C)2 Em D C Am Em A C Cm G Am D (G D Am C G D Cadd9)2 G D (G F# G A)2 (B A)2 Cadd9 F# G A G F# G (A B)2 A Cadd9 F# G A	po
+All The Beauty (Kati's Story)	JJ Heller	2006	236	102	1	2		i:Em D|v:Am G Am Em Am G Am C|c:D (Am G)2 Am D G Em|n:D|v:Am G Am Em Am C Am|n:G (Em Am)2|b:C D Em|c:D Am D Em (Am D)2 (Em D)2 Am Em|o:Am Em	po
+All the Stalls Stink (Parody of "All the Small Things")	ApologetiX	2010	170	148		2		v:(C G F G)4|c:(C G F)3|n:(C G Am F)2|v:(C G F G)2|v:(C G F)3|n:(C F G F G)2|c:(C G F)2 C|o:(G F)2 C	pr
+All the Things	Danielle Allard	2022	348	116		2		i:D F#m A E|v:(D F#m A E)6|c:(D F#m A E)2|v:(D F#m A E)4|c:(D F#m A E)2|o:(D F#m A E)2	po
+All the Way	Megan & Liz	2015	243	150	1	2		x:G Cadd9 Em7 D G (Cadd9 D/F#)6 (G Cadd9 Em7 D G Cadd9)2 G (Cadd9 D/F#)6 (G Cadd9 Em7 D G Cadd9)2 G (Em7 D/F#)4 (Cadd9 D/F#)2 (G Cadd9 Em7 D G Cadd9)2 G	pr
+All This Time	Pupil	2005	213	130		5		x:C#m7 C#m D (C#m Abm E F#)4 C#m D A B C#m D A (F# C#m Abm E)4 F# D C#m Abm E F# C#m D (A F# C#m Abm)3 (E F# C#m Abm)3 A	ro
+All You Can Eat	Ben Folds	2011	187	123	5	4		x:F C C/B Am G F Em Dm7 C C/B Am G F (G Am G F Em Dm7)2 G C C/B Am G F Em Dm7 C C/B Am G F (G Am G F Em Dm7)2 G C Am G F E7 F G Dm7 Am G F E7 F G Am G F E7 Dm7 C C/B Am G F Em Dm7 C C/B Am G F G C C/B Am G F Em Dm7 C C/B (Am G F)2 Em Dm7 G Am G F Em7 Dm7 G Am G F E7 F G Dm7 Am G F E7 F G Am G F E7 Dm7 C C/B Am G F Em Dm7 E7	ro
+Alle Vrouwen Van De Wereld	Corry Konings	2013	220	98		2		i:E A|v:(E A)2|c:(D A E A)2|v:(E A)2|c:D A E A D A E F G (A D A E)2 A|o:D/A Dm A	po
+Alles is op	Samson & Marie	2020	166	109		3		c:(D G)2 A D G D A D G Em A (D G)2 A D G C A7 (D G)2 A D G D A D G Em A (D G)2 A D|v:(G A D)2 G Em A Bm G Em A|c:(D G)2 A D G D A D G Em A (D G)2 A D G C A7|v:(D G A)2 D G Em A Bm G Em A A7|c:(D G)2 A D G D A D G Em A (D G)2 (A D G C A7 G)2 A D|o:(G D A D)2 G Em A (D G)2 A D	po
+Alles nur geklaut	Peter Kraus	2014	175	91		4		i:(F#m E D C# Bm C#)2|v:(F#m A E)2 (D A)3 C#|c:(F#m D)2 A E/Ab F#m C# (E C#/F F#m)2|v:A E F#m A E (D A)3 C#|c:(F#m D)2 A E/Ab F#m C# (E C#/F F#m)2|v:A E F#m A E (D A)3 C#|c:(F#m D)2 A E/Ab F#m C# (E C#/F F#m)2|s:D F#m D|b:F#m D F#m C#|c:(F#m D)2 A E/Ab F#m C# E C#/F F#m	co
+Alligator	Cayucas	2019	241	120	7	1		i:(A D)4|v:(A D)6|c:(A D)4|v:(A D)6|c:(A D)4|o:(A D)6	po
+Allô Maman Bobo	Alain Souchon	1995	228	112		3		i:G C Am B7 Em D|v:(G C)2 Am B7 Em D G|c:Am B7 Em E7 Am B7 Em D7|v:(G C)2 Am B7 Em D G|c:Am B7 Em E7 Am B7 Em D7|v:(G C)2 Am B7 Em D G|c:Am B7 Em E7 Am B7 Em D7|v:(G C)2 Am B7 Em D G|c:Am B7 Em E7 Am B7 Em E|c:Am B7 Em E7 Am B7 Em E|o:Am B7 Em E7 Am B7 Em D7	ro
+Alma Errante - Maqueta	El Canijo de Jerez	2022	149	104	2	2		x:D A G (D G Bm Em A)2 (Bm A Bm A Em)2 G A (D G)3 Bm Em A D G Bm Em (A Bm)2 A Em (Bm A)2 Em G A (D G)2	ro
+Almighty God	Tim Hughes	2007	215	170	3	2		x:(G Em7 D C)2 (G D Am G D)2 Em D G C Am C D Em D G C Am D	le
+Almost Lost My Mind	Sparklehorse	2010	86	120		3		x:(F5 G5 A5 Bb5 C5)2 (D5 A5 Ab5 G5)2 F5 G5 A5 Bb5	po
+Almost Persuaded	The Louvin Brothers	1970	214	94		2		v:(E A E B)2 E B A E|v:A E B E A E B7 E|v:A E B E A E B7 E B A E|v:A E B E A E B7 E|v:A E B E A E B A E	fl
+Almost Persuaded	Beth Rowley	2008	187	200	6	2		v:(A A7 D A E)2 A E7|v:(A A7 D A E)2 A E7|c:A A7 D A E A A7 D (A E7)2|v:A A7 D A E A A7 D (A E7)2|c:A A7 D A A7 E A A7 D (A E7)2 A A7 D A E D D7 A	fo
+Almost Saturday Night	Carla Olson, Gene Clark	2023	154	134	2	2		i:(G C)2 G Em Bm D G|v:(C G)2 Em Bm D G|v:(C G)2 Em Bm D G|c:C A C D G|v:(C G)2 Em Bm D G|n:(C G)2 Em Bm D C|c:G C A C D G|v:(C G)2 Em Bm D G|o:(C G D G)4 C	pr
+Almost True	Yo La Tengo	2005	185	97		3		x:A (Dmaj7 Amaj7 Dmaj7 G Bm E Amaj7)6 (Dmaj7 Amaj7)3	po
+Alone	Richard Hawley	2023	171	63		4		i:F#m|v:C#m F#m C#m|c:(D C#m)3|v:(F#m C#m)2|c:(D C#m)3|b:(F#m C#m)5|c:(D C#m)3|v:(F#m C#m)2|c:(D C#m)3|o:(F#m C#m)3 F#m E F#m	le
+Alone	Angel Blake	2008	317	100		2		x:A G (F A G A G A G A)2 F (A F D G A F D)2 (A G A G A G A F)2 (E G A E G B)2 D	me
+Alone, a Fool	The Thermals	2010	129	108		3		x:(F# E)3 (F# D F# G)2 F# D G F# G A G (F# E)3 (F# D)3 F# G F# D G F# G A G F# E F#	po
+Alone For The Holidays	Peter Cetera	2006	239	120		5		i:Bb D Gm Bb Eb F Bb Eb Bb|v:D Gm Bb Eb F Bb Eb Bb D Gm Bb Dm Eb F Bb|v:D Gm Bb Eb F Bb Eb Bb D Gm Bb Dm Eb F Bb|c:(Fm C# Ab Eb)3 C# Eb Ab|n:Bb D Gm Bb Eb F Bb Eb Bb|c:(Fm C# Ab Eb)3 C# Eb Ab|o:Bb D Gm Bb Eb F Bb Eb Bb	ro
+Alone In The Basement	Japanther	2010	207	89		3		x:Am C F C Am C F Am (F C)6 G (C F)6 C G Am C F C Am C F Am (F C)6 G (C F)15 C	le
+Alone in the Field With You	Aryeh Kunstler	2020	101	66	5	5		i:Dm G E7 Am F G C G7|v:C G Am Am/G F Am G C G Am Am/G F G C|n:Dm G C G7|v:C G Am Am/G F Am G C G Am Am/G F G C|c:Fm C Fm E7 Am Dm Dm/C G Fm G|v:C G Am Am/G F Am G C G Am Am/G F G C|b:F G C G7|v:C G Am Am/G F Am G C G Am Am/G F G C C7|c:Fm C Fm E7 Am Dm C G Fm G|b:Dm G E7 Am F G C C7|c:Fm C Fm E7 Am Dm C G Fm G E7 Am Am/G Fm Dm G7 C	le
+Alone Tonight	Cyanide Pills	2017	167	158		4		x:A (C# A F# D E)2 (A C# F# D E)2 (C# A F# D E)2 (A C# F# D E)2 (C# A F# D E)2 (A C# F# D E)2 C#m E B F# (A C# F# D E)10 A	pu
+Alone Without You	Mark Owen	2003	237	180		4		x:C#m7 A E Bsus4 F#m7 (C#m7 A E Bsus4)2 F#m7 A E Bsus4 A C#m7 A F#m7 E Bsus4 F#m7 (A E Bsus4 C#m7)2 A F#m7 A E Bsus4 A F#m7 E Bsus4 A C#m7 A F#m7 E Bsus4 F#m A (E Bsus4 A F#m7)2 E Bsus4 C#m7 (E Bsus4 A F#m7)3 E Bsus4	le
+Along the Mississippi	Charley Pride	1973	176	125		3		v:(G7 F C)2 Am Em A7 F (G7 F C)3 Am Em A7 F G7 F C|c:E7 F C E7 F G7 Am Em A7 F G7 F C|v:(G7 F C)2 Am Em A7 F G7 F C|c:E7 F C E7 F G7 Am Em A7 F G7 F C G7 F Am F C	co
+already homesick	Moira Bren	2021	150	100	4	2		v:(C G Am F)3 G|c:(C G Am F)2 G (C F)2|v:(C G Am F)3 G|c:(C G Am F)2 G (C F)2|b:C F G F C F G|c:(C G Am F)2 G C	po
+Already Lost	Rainer Maria	2006	248	141		5		x:F# C# B Abm F#/Bb (Abm B)3 (F# B)2 (Abm B)3 F# B F# F#/Bb (B F# C#)2 B F#/Bb Abm (F# C# B)2 F#/Bb Abm F# (Abm B)3 F# B F# F#/Bb (B F# C#)2 (B F#/Bb Abm F# C# B F# C#)2 B F#/Bb Abm F#/Bb (F# C# B)2	pu
+Already There	Big Sean, John West	2012	190	74		2		x:(Em C A D)4 (Em C G D)4 (Em C A D)2 Em C G D Em C A (D Em C G)4 (D Em C A)2 D Em C G D Em C A (D Em C G)2 (D Em C A)2 D Em C G D Em C A D	le
+Already Young	The Whigs	2008	198	166		2		x:(D F A)6 G (D F A)8 G A G (D F A)5 G	co
+Alright	Tree63	2007	264	79		3		x:F (A F D)3 (C F)2 D A F D (C F)2 (G C F)2 G F C G C F C G G7	rl
+Als Een Vogel Zo Vrij	Henk Bernard	2017	185	124		3		i:D Em A D|v:A Em A D A|c:D A D G Em A D|v:A Em A D A|c:D A D G Em A D Bb|c:Eb Bb Eb Ab Fm Bb Eb|o:Bb Eb Bb Ab Eb	po
+Als Sterren Flonk'rend Aan De Hemel Staan	Willeke Alberti	1970	148	124		4		i:A Bb A|c:D Em A A7 D Ddim7 Em Am/F# B7 E7 A7 Em A7 D Em A F#7 B7 E7 Ddim7 D Em A7 D|n:A Bb A|n:D Em A A7 D Ddim7 Em Am/F# B7 E7 A7 Em A7 D Em A F#7 B7 E7 Ddim7 D Em A7 D	po
+Altalena	Marco Ligabue	2020	230	118		2		v:(A D)2 A E A D A F#m E D A|c:(E F#m D A)2|v:D A E A F#m E D A|c:(E F#m D A)2|v:E F#m D|c:A E F#m D D5 (A E F#m D)2	po
+Alternativa Platino	Habeas Corpus	2000	681	108		3		x:(F# A)9 (B A F# A)2 (F# A)8 B A F# A B A F# B A G F# A F (F# A)8 (B A F# A)2	me
+Always	Generation Unleashed	2008	288	147		3		x:D F# G D A Bm G D (A D G Bm)2 (A D/F# G Bm)2 A/C# D/F# G D A Bm G D A D/F# G Bm A Bm (G D A D)2 G Bm A D (G Bm A D/F#)2 G Bm A/C# (D/F# G Bm A)2	pr
+Always Neighbours	Lemoncello	2022	333	139		2		i:(Em Am C D)2|v:(Em Am C D)5|n:Em Am C D|v:(Em Am C D)5|n:Em Am C D|v:(Em Am C D)6|c:(Em Am C D)5|b:(C D)7 C|n:(Em Am C D)2|c:(Em Am C D)9 Em	pr
+Always Never Be	The Thermals	2016	139	129		4		i:D5 G5 E5 A5|v:(D5 G5 E5 A5)2|c:G5 A5 B5 E5 A5 D5 G5 A5 G D A D5 G5 E5 A5 G D A E|v:(D5 G5 E5 A5)2 G5 A5 B5 E5 A5|c:G5 A5 B5 F#5 G5 D5 G5 F#5 C#5 G D A A5 G5 F#5 C#5 G D A|v:(D5 G5 E5 A5)2 G5 A5 B5 E5 A5|c:G5 A5 B5 F#5 G5 D	pr
+Always on My Way Back Home	Jay Jay Pistolet	2008	209	108	2	2		x:(A Bbmaj7 E)3 (A E)2 (A Bbmaj7 E)4 (A E A E A Bbmaj7 E A Bbmaj7 E)2 (A Bbmaj7 E)2	po
+Always One Step Ahead	Gold Motel	2012	260	165		3		x:A D (C#m D Bm C#m D Bm A F#m)2 (C#m D Bm)2 (D A E Bm)2 E (A D)2 (C#m D Bm)2 A F#m (C#m D Bm)2 (D A E Bm)2 (E A D)2 (Bm D A)6 (E Bm D A)2 E Bm (E A D)2	pr
+Always Share	Daryll-Ann	1996	214	130	5	4		i:Bm7 C|v:(Bm7 A7 G7 D F#)2|c:A G D A G|b:Bm7 C|v:(Bm7 A7 G7 D F#)2|c:A G D A G|b:Bm7 C Bm7|b:Em A F# Bm7 Em D Bm7|c:A G D A G Em A G D A G|b:Bm7 C Bm7	pr
+Always Stays the Same	SAB	2021	276	162		5		v:(Bb F Gm Eb)2|v:Bb F Gm Eb|c:(Bb F Gm Eb)3|v:(Bb F Gm Eb)2|v:Bb F Gm Eb|c:(Bb F Gm Eb)3|b:Bb Gm Eb|v:(Bb F Gm Eb)4 Bb	pr
+Always Summertime	Michael Gregory, Sarah Gregory	2010	149	144		4		x:G C D Em C Am Ebdim D G C D Em C Cm G (Am Cm G A)2 (Ebdim D G)2 C D Em C Am Ebdim D G C D Em C Cm G (Am Cm G A)2 (Ebdim D G)2 C D (Em C Cm G)3 C D Em C Cm G	pr
+Always True	John Conlee	2008	174	119	5	3		x:(C F)2 C D7 G7 C F D7 C F (C G7)3 C C7 (F C)2 G7 (C F)2 C D7 G7 C F D7 (C F C G7)2 F C	co
+Always You	The Digital Age	2013	316	111	3	3		i:(C Am)2 C|v:Am F C|c:Am F C|v:Am F C|c:Am F C|b:Am F|o:Am F C Gadd11 G C Am F C	po
+Alzo Mis Manos	Conquistando Fronteras	2018	320	134		2		x:(C F)4 Dm C/E F (Dm C)2 G C Dm C/E F C (Dm C/E)2 F Dm C/E G C	pr
+Am A.... verbii	Sandee	2006	278	105		3		i:Em C G Bm7 (Em C G D)2 (C B7sus4 B7 Em D Asus4 A)2 C G D Em D C G D Bm7|c:(Em C D Bm7)2 (Em C G D)2 C B7sus4 B7 Em D Asus4 A C G D Em D C G D Bm7|c:(Em C D Bm7)2|n:Em D C G D/F# D Em7/Eb Em D C G D/F# Bm7|c:(C D Bm7 Em)2	po
+Am Brunnen vor dem Tore	Heino	1972	178	141	5	1		v:(G D7)3 G C (G D7)3 G|v:(D7 G)3 C (G D7)3 G|v:(D7 G)3 C (G D7)3 G	pr
+Am I Not Right?	Tarkio	2006	230	122	7	3		v:(Em D Bsus2 Em A Bsus2)2|n:Em D Bsus2 Em A Bsus2|v:(Em D Bsus2 Em A Bsus2)2 Em|c:(B7 Em)2 A D Em A D B7|s:(Em D Bsus2 Em A Bsus2)3 Em|c:(B7 Em)2 A D Em A D B7|s:Em D Bsus2 Em A Bsus2|c:(B7 Em)2 (A D Em A D B7)2 (Em D Bsus2 Em A Bsus2)2 Em	po
+Am Tag als der Regen kam	Dalida	2015	175	104	2	3		i:D7 G Am7 D7|v:G G7 C G Am D Em Am D7 G G7 C G Am D7 Em B7 E7 A7 D7 G|b:Am (D7 G)2 Am G D Am (D7 G)2 Bm Am D|v:G G7 C G Am D Em Am D7 G G7 C G Am D7 Em B7 E7 (A7 D7 G)2	po
+AM Theme	Other Lives	2009	154	110		4		x:(Am C F D Dm Am C Gm F)2 Am F C E A F C D Bb F E Am C F D Dm Am Gm F Am C F C D F C Am D F D Am D F C E A F C D Bb F E Am C F D Dm Am C Gm F Am C F C D F C	po
+Am Un Pitic	Alina Manole	2011	222	128		2		c:(C/G C G Am A7 Dm G C)2|v:G Am A7 Dm (G C)2 G Am A7 Dm G C G|c:(C/G C G Am A7 Dm G C)2|v:G Am A7 Dm (G C)2 G Am A7 Dm G C G|c:(C/G C G Am A7 Dm G C)2|b:Dm G|c:(C/G C G Am A7 Dm G C)2 C/G	ro
+Amanecer ranchero	Jorge Negrete	2009	162	82		3		x:C G7 F (G7 C)4 (C7 F G7 C G7 C)2 (G7 C)2 (C7 F)3 (Bb F C7 F)2	ra
+Amantide	Daniele Celona	2015	380	144		2		i:C F|v:(C F)6 C (Am G Em F G)2 C|v:(F C)5 F Am G Em F G Am G Em Dm G C|n:F C G Am G C F|b:(Am G Em F)8 C|o:F C G Am C F C	pr
+Amar Sadh Na Mitilo	Pannalal Bhattacharya	1976	194	131		5		i:(Cm Eb)2 Cm Bb (Eb Cm)3 Eb Bb Cm Gm|v:(Cm Eb)2 (Cm Bb Cm Eb)2 Bb Cm Gm|v:(Cm Eb)2 (Cm Bb Cm Eb)2 Bb Cm Gm	pr
+Amaze Me	No Angels	2008	228	147	3	1		x:(G D C Em D)2 C G D Em C G D (C D Em)3 (C D)2 Em D Em G D C Em D G D C (Em C G D)2 (C D Em)3 (C D)2 Em D Em	pr
+Ambotsa	Rivermaya	2013	240	127		2		x:A G E G A G Bm D C G (A G Bm)2 G D A D C G	po
+Amelia	Erik Hassle	2009	195	107		2		x:(G C)2 (D Em C)2 D C G C (Em C D)3 (C G C D Bm Em)2 D (G C)2 (D Em C)2 D (C G C D Bm Em)2 D G	po
+Amen - Instrumental	Jae Jin	2015	167	69		3		v:(E A E C#m A E B)2|c:(A E B C#m A E B E)2|n:A E C#m B E|v:A E C#m A E B E A E C#m A E B|c:(A E B C#m A E B E)2|n:A E C#m B E|v:A E C#m A E B E A E C#m A E B|c:(A E B C#m A E B E)2	le
+America	Bert Sommer	1971	203	110		4		x:D F#m Bm D G D Bm Bm7 (F#m B)2 (A D)2 Bm7 D G D F#m Bm D G D Bm Bm7 (A E)2 Dmaj7 G D F#m Bm D G D Dmaj7 Bm Bm7 F#m B7 F#m7 B (A D)2 (A Bm7 D G D)2 F#m Bm Bm7 (A E)2 (Dmaj7 E A E)2 Dmaj7 D A Bm7 D G D	po
+America the Beautiful	The Rascals	1970	172	108		4		i:C F G|v:C F C G G7 C F C Am D7 G C|c:F Am C C7 G G7 C C7 F Am C A7 D7 G|v:C F C G G7 C F C Am D7 G C|c:F Am C C7 G G7 C C7 F Am C A7 D7 G|v:C F C G G7 C F C Am D7 G C|n:(G F)2 C G C|c:F Am C C7 G G7 C C7 F Am C A7 D7 G|v:C F C G G7 C F C Am D7 G F C	po
+American	Stone Cold Fox	2012	240	103		2		x:(D G D G Bm G Bm G D G D G)2 (Bm G)2 A7sus4 A (D G Bm G)2 (D G)4 Dmaj7 D Dmaj7 G	po
+American Nights	Austin Jenckes	2019	190	206		2		x:(C G C G C G Em D)18	co
+Amerika II	Roosbeef	2020	231	136		3		x:(C Em)6 (C Bb C Bb C Bb C Bb F C F G)2 (C F/C C F/C C F Em G)2 (C Em)2 (C Bb)4 F C F (G C F/C C F/C C F Em)2 G (C F/C)2 C F (C Em)8	pr
+Amico Mio	Alex Britti	2009	231	97		6		i:F# Ab F# C# F# Ab B|v:Abm Badd9 (F# Ab)2 B F# C# (B F#)2 F#m C# F# C# B Abm Ebm C# Abm C# F# B F# Bbm B F# Abm B (C# Abm)2 Ab Abm B F# Abm C# F#|v:Ab F# E D F# Am F#m F# C# F# (B Abm)2 C# (F# B)2 Abm B (C# Abm)2 B F# Abm F# Bbm C# Ebm Bb (Ebm C#)2 Abm Eb Abm F# B Abm F# Eb C# Abm B C# Ab C#|n:F# Ab B F#	po
+Amiga	Yahir, Yuridia	2023	271	145	4	4		x:(A E7)2 (D E7 A)2 E7 A E7 D E7 (A D E)2 A A7 D F C D E7 A E7 A7 C G F C7 (C G)2 F G7 C Bb7 F G7 C (F G7)2 C Bb7 F G C F G7 G C A7 (A E7)2 D E7 A C	pr
+Amigo	Rafa Pons	2015	232	125		3		x:(Em Am D C)3 Em D Em G B7 Em C B7 Em D C B Bb Em Am D C Em D Em G B7 Em C B7 Em D C B Bb Em D Em Am D C B7 Em D (C B Bb Em)2	fo
+Among My Souvenirs	Hank Snow	2022	102	94	1	2		i:G D7 G|v:(D7 G)2 G7 (G D7)2 G G7|v:C Cm7 G D7 G G7 (G D7)2 G G7|n:(G D7)4 (G G7 C)2 (G D7)2 G G7	co
+Amor	Mexicanto	1996	147	85		4		x:E A Cdim E E7 A C#m F#m B7 E A Cdim E E7 A Ddim C#m F#m A B7 E E7 A Cdim C#m Abm A F#m B7 (A E)2 F#m A B7 (A E)2 B7 E	fl
+Amor Amor Amor	Trini Lopez	1970	116	119		3		i:G (C Am)2|c:(C Am)2 C A (Dm G7)4 C|b:Em B7 Em G D7 G|c:(C Am)2 C A (Dm G7)4 C Am7|o:(Fm C Am)2 C Am C	po
+Amor De Cristal	Laureano Brizuela	2009	207	111		3		x:(G C)4 Am D Am Bm C D (Bb Eb)2 F (G D C)2 (G C)6 Am D Am Bm C D (Bb Eb)2 F G	ra
+Amor Del Alma	Los Alegres De Teran	2005	133	145		4		x:(F C7 F C7 F F7 Bb C7 F C7)3 F	no
+Amor, ya no me quieras tanto	Los Panchos	2017	174	115	5	4		x:Am E7 Am Dm Am B7 E7 Am Dm Am (E7 A Bm E7 A Bm E7 Bm)2 (E7 Bm E7 A Bm E7 A E7 Bm)2 (E7 Bm E7 A Bm E7 A Bm)2 E7 (Bm E7 A)2 E	bo
+Amore, Amore, Amore	Lill Babs	2017	130	124		6		i:Eb|c:(Ab Eb)3|v:(Ab Adim Bbm B Bbm Eb)2 Ab|c:(Eb Ab)2 Eb|v:(Ab Adim Bbm B Bbm Eb)2 Ab|c:(Eb Ab)2 E|v:(A Bbdim Bm C Bm E)2 A|c:(E A)2	po
+Amore Caro, Amore Bello	Bruno Lauzi	2009	197	121		6		x:(E A F#m B)2 E Abm Ebm B Bb F# B (C#m A)2 B F# B A B E A F#m A B E F Bb Gm C F F# B Abm (C# F# B)2 C# F#	po
+Amore sordo	Colapesce	2013	113	155	6	2		x:Am C Dm G C Am C Dm Em (Dm Am)2 G C Dm Em Am G Dm C G Am G Dm E (Dm Am)2 G C Dm Em	pr
+Amorino	Ally Kerr	2008	155	124		3		x:(Am F Am F Am F C C7)2 Am (C G Am F)2 (Am F)2 (C C7 Am F)2 C C7 Am	fo
+Amsterdam	Hildegard Knef	2009	128	102	4	5		i:(Dm Am)2 Dm A7 Bb A7 Dm F C Dm (A7 Bb)2 (A7 Dm A7 Dm A7 Dm A7 Bb)2 A7 Dm F C (Dm A7 Bb A7 Bb A7 Dm A7)4 Bb A7 Dm|i:(A7 Dm)2 A7 Bb A7 Dm F C Dm (A7 Bb)2 (A7 Dm A7 Dm A7 Dm A7 Bb)2 A7 Dm F C (Dm A7 Bb A7 Bb A7 Dm A7)4 Bb A7 Dm|v:Am Dm A7 Dm Am Bb A7 Dm|c:F C Dm A7 Bb Am Bb A7 Dm|v:(A7 Bb A7 Dm)2|c:F C Dm (A7 Bb)2 A7 Dm|v:A7 Dm (A7 Bb)2 A7 Dm|v:(A7 Bb A7 Dm)2|c:F C Dm (A7 Bb)2 A7 Dm A7 Bb A7 Dm	po
+An Affair to Remember	Johnny Mathis	1970	162	91		9		x:F Fdim C Cm Gm C7 F Dm7 G Em7 C Am7 Dm7 G9 G7 Gm7 C9 Caug F Fdim C Cm Gm C7 Cm6 D7 D9 D7 Gm Bbdim Am7 E Abm6 Gm7 Eb Am7 D9 D7 Gm7 Gm6 C7 F Fdim C Cm Gm G F Dm7 G Em7 C Am7 Dm7 G9 G7 Gm7 C9 Caug F Fdim C Cm Gm C7 Cm6 D7 D9 D7 Gm Bbdim Am7 E Abm6 Gm7 Eb Am7 D9 D7 Gm7 Gm6 C7 F	bl
+An Atlas to Follow	Wild Sweet Orange	2020	155	98		2		x:(D F#m G D A)2 (Bm D)2 (F#m G D A D)2	ro
+An Eye for an Eye	Ray Price	1970	196	97	4	2		i:C G D7 G|v:D (G C)2 G A7 D7 G D G C G D7 G|c:(C G D7 G)2|s:C (G D)2 (G C)2 G A7 D7 G D G C G D7 G|c:(C G D7 G)2	co
+An meiner Ziege hab ich Freude	Felix Glück und Freunde	2015	68	125		1		v:(G D)2 (G D7)2 G|v:(D G)2 (D7 G)2	po
+Anak Jalanan	Fadly	1993	304	176		3		x:Am Dm G C Bm Am Dm G F E Am Dm G C F Dm E F E Am Dm G Am C Am G F Dm E Am G C E Am C Am G C Dm F E Am Dm G C Bm Am Dm E Am Dm G Am C Am G F Dm E (Am B C)2 Am Dm G C Bm Am Dm G E F G (Am B C)4 Am	le
+Analease	Horseshoes & Hand Grenades	2013	278	138	2	2		i:C G D (Em C G)2 (C G)3|v:C G D (Em C G)2 (C G)3|v:C G D (Em C G)2 C G C|c:(D G C G C G C)2 G C G|n:C G D (Em C G)2 (C G)3|v:C G D (Em C G)2 (C G)3|v:C G D (Em C G)2 C G C|c:(D G C G C G C)2 G C G|n:C G D (Em C G)2 (C G)3|v:C G D (Em C G)2 (C G)3|v:C G D (Em C G)2 C G C|c:(D G C G C G C)2 G C G|n:C G D (Em C G)2 (C G)3|o:D (G C)3 D G C G	co
+Anchor	Fortunate Ones	2022	274	80		1		i:G C D|v:(G C D)2 Em D C Em D G C D|v:(G C D)2 (Em D C)2 D|c:G C D Em D G C D|n:G C D|v:(G C D)2 Em D C Em D G C D|c:G C D Em D G C D|b:(C G)3 Am D|c:(G C D Em D G C D)2 G	fl
+And Still We Move	Sera Cahoone	2012	193	65		3		x:C F C G (F C)2 F Am G (F C)4 (F Am G)2 (F C)2 (F Am G)2 F C	fl
+And the Moon Grew Brighter and Brighter	Kirk Douglas	2008	155	113		4		i:(Gmaj7 Am)2|v:Gmaj7 G C G A7 D7 G Gmaj7 G7 C C6 C D7 G C G|v:Gmaj7 G7 C G A7 D7 G Gmaj7 G7 C C6 C D7 G C G|b:C G A7 D7 G Gmaj7 G7 C C6 C D7 G C G|b:C G A7 D7 G Gmaj7 G7 C C6 C D7 G C G|v:Gmaj7 G7 C G A7 D7 G Gmaj7 G7 C C6 C D7 G C G|v:Gmaj7 G7 C G A7 D7 G Gmaj7 G7 C C6 C D7 G C G|b:C G A7 D7 G Gmaj7 G7 C C6 C D7 G C G|b:C G A7 D7 G Gmaj7 G7 C C6 C (D7 G Am)3 D7 G	po
+And Then She Smiles	The Mock Turtles	1990	198	136	5	5		i:(G C/E F C)2 (G C Fadd9 C)2|v:(D Fadd9 C)2 (C/B C/A Dsus4 D Fadd9 C)2 C/B C/A|c:(G C Fadd9 C)2|v:(D Fadd9 C)2 (C/B C/A Dsus4 D Fadd9 C)2 C/B C/A|c:(G C Fadd9 C)2|b:(Em D C C/B C/A)4|n:(E D Dsus4 A Asus4 C)2 C/B C/A|c:(G C/E F C)2 (G C Fadd9 C)2|o:(G C Fadd9 C)2 C/B C/A G	ro
+Andava A Rogoredo	Enzo Jannacci	2014	129	125		3		x:(Am E7)2 Am (G7 C F E7)2 A D A E7 A	po
+Anders Anders - Afrikaanse Versie	Herman van Veen	2023	225	126		6		i:(Am F E)2 Am|v:(F E Am)2 C Dm G Am F E Am E|c:(Am7 Dm G7 Cmaj7 Fmaj7 Dm Am E)2|n:(Am F E)2 Am|v:(F E Am)2 C Dm G Am F E Am E|c:(Am7 Dm G7 Cmaj7 Fmaj7 Dm Am E)2|n:(Bm G F#)2 Bm D Em A Bm G F# Bm F#|c:(Bm7 Em A7 Dmaj7 Gmaj7 Em Bm F#)4|o:(Bm G F#)2 Bm	po
+Andra elefanter	Marit Bergman	2016	203	98		3		i:(Bm F#m G)2|v:(Bm A G D A)2 (G Bm A)2|b:(D A Bm G)2|c:Bm G D A Em A (Bm F#m G)2|v:(Bm A G D A)2 (G Bm A)2|b:(D A Bm G)2|c:Bm G D A Em A (G F#m)2 G Em Gm G D G Bm A (D A Bm G)2 Bm G D A Em A (Bm F#m G)2	po
+ANDROID 18	Phillip Dark	2023	149	95		2		v:(D A Bm G)2|c:(D A Bm G)2|v:D A Bm G|c:(D A Bm G)2	po
+Andy	Neko Case	2015	101	121	2	3		i:C G|v:(Bm E C G)3 C G D E F C D Bm Em A G Bm E (C G)3	po
+Anekdotenbehindert	Basta	2004	155	83		1		v:D G A G D|v:G A D|c:(G A D)4|v:G A D|v:G A D|c:(G A D)4|o:(C G D)7 C A D	le
+Angel	Timoria	2018	227	182		3		i:C5|v:B5|c:G5 B5 C5|v:B5|c:G5 B5 G5 D5 C5 G5 D5|n:C5|v:B5|c:G5 B5 (G5 D5 C5)2 G5 D5|o:G5 D5	le
+Angel of Mercy	Dahong Palay	2017	265	78		2		i:D C G/B G|v:(D C G/B G)4 D|n:(C G/B G D)4 C G/B G A C G D C G/B G|c:(D C G/B G)3 D C G|n:(D C G/B G)5 A C G D C G/B G|n:D C G/B G|c:(D C G/B G)3 D C G|o:D C G/B G D	rl
+Angel Of The Moonlight	Texas Renegade	2007	229	96		3		i:E (A B E B)2 A B|v:(E B A B)2 (C#m E)2 B A (E B A B)2 (C#m E)2 B A|c:(E A C#m B)4 A B E|n:A C#m B E A C#m B|v:(E C#m B)2 (C#m E)2 B A|c:(E A C#m B)4 A B C#m (B A)2 E|o:(A C#m B E)3 A C#m B A B C#m A E	co
+Angel Tonight	Foreigner	2009	208	103		6		i:C#5 B5 A5 C#5|v:(B5 A5 C#5)2 Abm F# E F#|c:(Ebm B F# C#)2 Ebm F5 F#5 B C# Ebm B F# E|n:C#5 B5 A5 C#5|v:(B5 A5 C#5)2 Abm F# E F#|c:(Ebm B F# C#)2 Ebm F5 F#5 B C# Ebm B F# E|b:(B A F# E)2 B A B|s:(Ebm B F# C#)2 Ebm F5 F#5 B C#|c:(Ebm B F# C#)2 Ebm F5 F#5 B (C# Ebm B F#)7	ro
+Angels Cry	Everlife	2007	242	146		4		v:E C#m D A E C#m D B E C#m F#m A E F#m D B|c:E C#m F#m A E F#m D B|v:F#m Abm C#m F#m Abm A B|c:E C#m F#m A E F#m D B|v:F#m Abm C#m F#m Abm A B|c:E C#m F#m A E F#m D B/Eb|o:E C#m F#m A E F#m D B	pr
+Angels on Her Shoulders	Josh Ritter	1999	201	97		2		c:(A E)3 (D A E7 F#m)2 D E|c:(A E7 F#m D)2 E	fl
+Angesicht zu Angesicht	Selig	2021	227	122		4		x:(Bm A F#m)5 Em F#m Em G (Bm F#m G D F#m)2 (Bm A F#m)2 Em Bm Em G (Bm F#m G D F#m)2 (Bm F#m G D A)2 Bm F#m G D F#m Bm F#m G D A Bm	po
+Angles and Errors	Park	2006	197	125		2		x:(E A)4 (B A)5 B E	po
+Angry Heart	Radney Foster	1998	244	110		3		x:(C Am F)2 (G F)2 (Am F G)2 F C F Fm Am F G (C Am F)2 (G F)2 (Am F G)2 F C F Fm Am (F G)2 F Fm (Am F G)2 F C F Fm (Am F G)2	co
+Angst	De Hardheid	2006	204	96		3		x:(F# G)3 (F# A Bm G)4 (F# G)4 A (F# A Bm G)4 (F# G)5 (Bm G F# A)2 Bm (G F#)11	pu
+Annabel	Pat McGee Band	2005	243	147	2	4		x:E F#7 A (E F# A Am)2 (E F#7 A)2 E Amaj7 A E B Amaj7 A E B7 Amaj7 (A B)2 E F#7 A D E B A G E B A D A E F#7 A	fo
+Annapurna	Protoculture	2014	402	130	1	2		v:C F (C G7)2 C F C G7 C|c:Am Dm F (G7 C F C G7 C)2 Am Dm F (G7 C F C G7 C)2 Am Dm F (G7 C F C G7 C)2 Am Dm F (G7 C F C G7 C)2 Am Dm F (G7 C F C G7 C)2 Am Dm F (G7 C F C G7 C)2 (Am Dm F G7 C)2	pr
+Annette, du geile Schnecke!	Die Bengel	2019	204	130		5		i:Cm Fm Cm|v:(Fm Bb Cm)2 Ab Eb Bb Eb Ab Eb Bb|c:(Cm Fm Bb)4 Cm|n:Fm Cm|v:(Fm Bb Cm)2 Ab Eb Bb Eb Ab Eb Bb|c:(Cm Fm Bb)4 Cm|o:Fm Cm	pr
+Anocheciendo zambas	Jorge Cafrune	1988	225	76	6	2		x:Am E7 Am Dm Am E7 Am A7 Dm E7 Am Dm Am E7 Am	fl
+Anonymous	Pansy Division	1994	175	111		3		i:(D A)3 G A|v:(D A D A D A G A)4|c:Bm E Bm A Bm E G (A D)3 A G A|v:(D A D A D A G A)2|c:Bm E Bm A Bm E G (A D)3 A G A|v:(D A D A D A G A)2|c:(Bm E Bm A Bm E G A)2|o:(D A)3 G A D	po
+Another Day	Karan Casey	2003	243	104		2		i:Am|v:D Am C G Am F Am G Am|v:D Am C G Am F Am G Am D G Am|c:C G Am D F Am D G Am|v:D Am C G Am F Am G Am|v:D Am C G Am F Am G Am D G Am|c:C G Am D F Am D G Am|v:D Am C G Am F Am G Am|v:D Am C G Am F Am G Am D G Am|c:C G Am D F Am G|c:C G Am D F (Am D G)3 Am	fo
+Another Falling Star	Peter Cincotti	2007	278	177		6		v:F Eb F Bb Bbmaj7 Am Gm F Bb F G7 C7|v:F Eb Bb Am Gm F Bb F G7 C7 F C|c:F Am Dm F Gm7 C7 F Am Dm F Bbm Gm F F/E Dm7 G7 C7 C F Dm Gm7 C7|v:F Bb Am Bbmaj7 Am Gm F Bb F Gm7 C7|v:F Eb Bb Am Gm F Bb F G7 C7 F|c:Am Dm F Gm7 C7 F Am Dm F Bbm Gm F F/E Dm7 G7 C7|b:(F Dm7 Gm7 C7)2|o:F Am Dm F Bbm Gm F Am7 Dm7 G7 C7 C Dm7 Gm7 C7 F Dm7 G7 C7 F	bl
+Another Man's Woman	Carbon Leaf	2009	268	114		3		i:Dm|v:(F Em Dm)5|c:C G Am F C Em Am C G Am F Em Am|v:(Dm F Em)2 (Dm F C)2 Dm F Em Dm|c:C G Am F C Em Am C G Am F Em Am	ro
+Another Song	J.J. Cale	2004	206	106		1		i:G|v:Em G Em|v:G Em G|c:(C G)4|v:Em G Em|v:(G Em)2|c:(C G)8	bl
+Another Valley Left Behind	The Crabb Family	2000	229	87		4		i:C F Am (C F)2|v:C F (G C)2 F G C|c:C7 F (C G)2 F Am F G C F# A Ab|v:C# F# (Ab C#)2 F# Ab C#|b:F# C# Ab C# F# C#|c:D G Bm G A D|c:G A D G Bm D	le
+Answer Me	Vertical Horizon	1995	332	95		5		i:Abm|v:(E Abm)4 F#|c:(Abm F# E Ebm)2 (Ab Ebm Bbm F#)4 Abm|v:(E Abm)2 F#|c:(Abm F# E Ebm)2 (Ab Ebm Bbm F#)4 Abm|v:(E Abm)2 F#|c:(Abm F# E Ebm)2 (Ab Ebm Bbm F#)4 (Abm F#)4	ro
+Answer To Your Letter	Johnny Rodriguez	1973	194	92	5	1		x:(G C G D7)2 (G C D7)4 (G C G D7)2 (G C D7)4 G	co
+Ante la Duda	Sordromo	2000	209	100		3		x:B D E (C F)8 (Dm F C G)2 (C F)2 C	ro
+Ante Tu Trono	4x7	2005	230	138		5		x:(C Fm)2 C Am Dm7 G C A7 Dm7 G C Fm Dm7 G C Ab G Ab Fm Bb Eb G7 Fm Bb Eb Ab G7 C Am Dm7 G C A7 Dm7 G Ab Fm Bb C Ab Bb G7 G Ab Fm Bb Eb G7 Fm Bb Eb Ab G7 G Ab Fm Bb Eb G7 Fm Bb Eb Cm Ab Abm Eb	pr
+Anthropocene It, Say It, Sorted.	Boom Boom Racoon	2021	248	111		2		i:(C G Dm F)2 C|v:G Dm F C G Dm F|c:(C G Dm F)3 C|v:G Dm F C G Dm F|c:(C G Dm F)3 C|v:G Dm F C G Dm F|c:(C G Dm F)2|n:(C G Dm F)4|c:(C G Dm F)2|v:(C G Dm F)2|c:(C G Dm F)2 C	po
+Anti-Social	Cuff the Duke	2005	229	140		2		i:Am|v:(G Am C G Am)2|n:G F|v:(Am G Am C G)2 Am|n:G F Am G Dm C|v:(Am G Am C G)2 (Am G)4 Am	pr
+Antics	The Stanfields	2010	200	81	5	2		i:A D E A G A|v:(D A G D A)2|n:D E A G A|v:(D A G D A)2|c:(C G D A)2|n:(D E A G A)2|v:D A G D A|c:(C G D A)3|o:(D E A G A)2	pu
+Any Way the Wind Blows	Lindisfarne	1989	260	126		1		x:(G C G C D C G C G C D)3 G D (G C)3 (D G C G C D C G C G C)2 (D G)2 (C G)2 C (D G)5 (C G C D C G C G C D G)2 (D G C G C G C)3 G	fo
+Anybody	The Soldier Thread, Zeale	2012	191	92	7	2		c:(E A)3 E Bm (F#m C#m)2 Bm E|c:(A E)3 Bm (A E)6 Bm (A E)4 Bm	po
+Anything and Everything	The Icarus Account	2012	274	81		4		x:Aadd9 E C#m B Aadd9 E C#m Aadd9 E (Aadd9 B)2 (Aadd9 E C#m B)3 (Aadd9 E C#m)2 (B Aadd9)3 (E C#m B Aadd9)2 (B Aadd9)4 (E C#m B Aadd9)2 E C#m E Aadd9	rl
+Anything That's Part Of You	Roy Black	1970	129	110		2		i:D A D G D|v:Dmaj7 D7 G D A D G D|v:Dmaj7 D7 G D A D G D|b:G A D G D A|v:D Dmaj7 D7 G D A D G D	po
+Anywhere With You	Rubber Rodeo	1984	280	165	5	2		x:(G D C)5 A E G D A E F E (A E G D)3 F E	pu
+Aok	Karen Kilgariff	2014	338	124		1		v:D (G D A)3 D (G D A)2 G D|c:G D (G A)2 G D|v:(G D A)3|c:(D G)2 A G A D	po
+Apa Kabarmu - Acoustic	Funk Pink Vonk	2023	248	79		2		x:(Am Dm G E)5 (Am Dm E)2 (Am A Dm G C G Am Dm E)2 Am Dm G E Dm G C Am Dm E Am A Dm G C G Am Dm E Am A Dm E Am	le
+Apache	Agents, Vesa Haaja	2012	181	131	7	3		i:(Am D)2|v:(Am D)2 Dm G Dm Am D Am|c:(F Am)2|b:F G C Am F G C C7 F G C Am|c:(F Am)2|v:D Am D Dm G Dm Am D Am|b:F G C Am F G C C7 F G C Am|c:(F Am)2|o:(D Am)3	pr
+Apaiser le singe	Avec pas d'casque	2008	289	129	1	2		i:(D E G E)2|v:(D E G E)3 D|v:(E G E D)3|c:(G D)2 A D|n:E G E|v:(D E G E)3 D|c:(G D)2 A D|n:E G E|v:(D E G E)3 D|c:(G D)2 A D|n:E G E (Bb Ab E G)6 D	pr
+Apartment	Escondido	2016	222	116		3		i:E|v:F# A E F# A|c:(B A)2 B C# A G F|n:E|v:F# A E F# A|c:(B A)2 B C# A G F|n:E F# A E B|b:(F# A E B)3 A E|o:F# A E	co
+Apartment #9	Faron Young	2000	169	75		3		x:(C F G7 C C7 F G7)2 (F G7 C C7 F G7 C)3	co
+Apatxe Gaua	Negu Gorriak	2001	210	97		3		x:(E B C)5 (A Ab A C)4	ro
+Apokalipsa	Kult	2017	250	167		3		i:Em Am G F# Em Am G B7 (Em Am G F#)2|v:Em C G F# Em C G Am Em C G F# Em Am G B7|c:(Em Am G F# Em Am G B7)2|n:Em Am G F# Em Am G B7 (Em Am G F#)2|b:Em G C Am Em G D A Em C G B7 Em C G F#|c:(Em Am G F# Em Am G B7)2|v:Em C G F# Em C G Am Em C G F# Em Am G B7|c:(Em Am G F# Em Am G B7)2|o:Em Am G F# Em Am G B7 (Em Am G F#)2	rl
+Apology	Chuck Prophet	1999	261	187		3		i:(E A)3 (E C#m E Abm A B E A E A)4 E C#m E Abm A B E	ro
+Apothecary Love	The Low Anthem	2011	260	112		1		x:(A G D A G D D7 G D A D)7 G D A D	fo
+Apple Tree	Another Sky	2019	212	128		2		i:A Em D A Em G D|v:(A Em D A Em G D)2|c:(G A)4|n:Em G D|v:(A Em D A Em G D)2|b:(G D Bm A)2|v:Em G D A Em D (G A)2|c:(G A)5 G|n:A Em G D|o:(A Em D A Em G D)2	ro
+Apples & Oranges	Max Bennett Kelly	2023	175	182		6		x:F A Dm G Bb G7 F D G (C7 F)2 A7 Bbm G C7 F A7 Gm C F C7 F A7 Bbm G C7 F A7 Gm C7 F A7 D7 G7 C7 F A (Dm G)2 Gm C7 F A Dm G Bb G7 F D G C7 F A7 Bbm G C7 F A7 Gm (C F)2 A7 Bbm G C7 F A7 Gm C7 F A7 D7 G7 C7 F A (Dm G)2 Gm C7 F A Dm G Bb G7 F D G C7 F A7 D7 G7 C7 F A (Dm G)2 Gm C7 F A Dm G (Bb G7 F D G C7 F)2	le
+Apri gli occhi	Le Vibrazioni	2018	247	168		4		i:(F#m D)2|v:(F#m D)4 (Abm E)4|c:(B Ebm Abm E)2 Em|n:(F#m D)2|v:(F#m D)4 (Abm E)2|c:(B Ebm Abm E)2 Em|n:F#m Abm Bbm|c:(B Ebm Abm E)2 Em|n:(Abm E)2 Abm F#m Abm Am|o:B Ebm Abm E Em	le
+April Suzanne	Robert Lester Folsom	2014	244	64		3		i:Asus2 C Fmaj7 Em|v:Asus2 Cmaj7 Fmaj7 Em E7 Asus2 Cmaj7 Fmaj7 D7|c:C E Am D7 Fmaj7 D7 G|v:Asus2 Cmaj7 Fmaj7 Em E7 Asus2 Cmaj7 Fmaj7 D7|c:C E Am D7 Fmaj7 D7 G Asus2 Cmaj7 Fmaj7 Em E7 Asus2 Cmaj7 Fmaj7 D7 C E7 Am D7 Fmaj7 D7 G|v:Asus2 Cmaj7 Fmaj7 Em E7 Asus2 Cmaj7 Fmaj7 D7|c:C E Am D7 Fmaj7 D7 G|o:Asus2 Cmaj7 Fmaj7 Em E7 Asus2 Cmaj7 Fmaj7 E E7	fl
+Aquella Novia Primera	Alberto Cortez	2011	213	116	5	5		x:Dm Dm/C A7 D Bm Em A7 Dm F6 C7 F7 Cdim G Em Am7 Bsus4 B7 Em A	fo
+Arbre	Kate & Anna McGarrigle	2021	194	95		3		i:Em Dm C Am A|v:E7 A B7 C#m|v:A D B7 C#m A E A|c:Em Dm C Am C D E A|v:D B7 C#m A E A|c:Em Dm C Am C D E A|v:E7 A B7 C#m E A|o:Em Dm C Am C D (E A)2	fl
+Are You Happy Now?	Miss Li	2011	231	176		4		x:(Am C B Bb)40	le
+Are You Ticklish	Carly Simon	1975	148	85		3		x:C Em7 A7 (Dm7 G7 C)2 Em7 A7 Dm7 G7 C A7 (Dm7 G7 Eb A7 C# G7)2 Dm7 G7 C Em7 (A7 Dm7 G7 C)2	rl
+Are Your Eyes Still Blue	Shane McAnally	2000	256	171		6		i:F C/E Dm7 C Bb F Gm7 C|v:F Dm7 Bb Gm7 C F Dm7 Eb Bb (F Dm7 Bb F Gm7 C)2 (Bb F Gm7 C)2|c:(G Bm7 C G D)2 Am7 G/B C G/B Am7 G/B C D G D/F# Em7 D C G/B Am7 D|v:G Em7 C Am7 D G Em7 F C (G Em7 C G/B Am7 D)2 (C G/B Am7 D)2|c:(A C#m7 D A E)2 Bm7 A D A Bm7 A D E A|b:D A Bm7 D A Bm E|c:(B Ebm7 E B F#)2 C#m7 B E B C#m7 B E F# B F# Abm7 F# E B C#m7 F# B	co
+Aretha's Gold	Wild Sweet Orange	2020	410	168	3	2		x:(Am G Em)2 (Am G D Em)2 Am G D (C G C G C G Em)2 Am G (Em Am G D)3 (C G)3 Em (C G)3 D (C G Am Em)5	rl
+Argentina 2002	Palo Pandolfo	2009	95	152		5		x:(Gm Cm D7)2 Gm F Bb A7 D7 A7 (G5 F5 Eb5 D5 C#5 D5)3 Gm	rr
+Argue With Heaven	David Ramirez	2011	292	83		2		x:C/G F Am (G Am F)3 G (F G Am)2 F G (F Am G C/G)2 F Am (G Am F)3 G F Am (G Am F)2 G F (G C/G F Am)6 (G F Am)4 G	fl
+Arise My Love	Soul'd Out Quartet	2014	306	128	3	4		x:F Am A E Em D Dm A F#m E A E Em D Dm A F#m D (E A)2 D (A E)2 F# G E A F#m E Em D Dm A F#m A E C G Gm F G Am F Dm (G C)2 F (C G)2 A Bb G Eb Gm F Gm Eb F (G C)2 F (C G)2 A Bb C D	pr
+Arkansas	The Wilburn Brothers	1970	147	80	2	2		x:C Am C F C G7 C Am C F G7 (F C)2 (Am C)2 F C G7 C Am C F G7 (F C)2 Am C	co
+Armes Schwein	Daily Terror	1984	199	118		3		i:(D Bm G)2 A|v:(D Bm G)2 A|c:Em D Bm (Em D)2 Bm C D Em D Bm (Em D)2 Bm C A|v:(D Bm G)2 A|c:Em D Bm (Em D)2 Bm C D Em D Bm (Em D)2 Bm C A|s:Em D Bm (Em D)2 Bm C D Em D Bm (Em D)2 Bm C A|v:(D Bm G)2 A|c:Em D Bm (Em D)2 Bm C D Em D Bm (Em D)2 Bm C A|o:D	pu
+Arquitecto	McEnroe	2012	210	73	3	1		x:(Em C G)2 (C Em C G C G)2 (D C G)7 D C	le
+Arriva la bomba	Johnny Dorelli	1970	152	151	7	1		v:A D|c:A D|v:A D|c:A D|v:A D|c:A D	bl
+Arrows of Eros	Golden Silvers	2009	339	120	5	2		x:(G Em)5 (C D)2 (C G/B Am G)2 C G/B Am Em D (G Em)2 (C G F)3 (C G)2 F C G	ro
+Art's a Happy Man	The Plastic Cloud	2012	193	117		1		v:(E D)3 A E D A E|v:(D E)2 (D A E)4|v:(D E)2 (D A E)2|v:(D E)2 (D A E)2|o:(D E)3	ro
+Artie	The Goo Goo Dolls	1989	163	89	5	5		i:(A Aadd9 A Aadd11 E5 D5)5|c:(A/C# A5 D5)2 A/C# A5 (F#5 D5)2 A5 F#5 E5 (D5 A/C# A5)4 (F#5 D5)2 A5 F#5 E5|b:D5 A/C# A5 (A Aadd9 A Aadd11 E5 D5)4|c:(A/C# A5 D5)2 A/C# A5 (F#5 D5)2 A5 F#5 E5|s:(D5 A/C# A5)5 (F#5 D5)2 A5 F#5 E5 (D5 A/C# A5)3 (F#5 D5)2 A5 F#5 E5 (A Aadd9 A Aadd11 E5 D5)4|v:(A Aadd9 A Aadd11 E5 D5)8	ro
+Arvoitus	Egotrippi	2006	246	94		5		x:(F# Abm Bm)2 (F# Ab Bm)2 (F# Abm Bm)4 (F# Ab Bm)2 (F# Abm Bm)3 Bbm7 Am Abm F#	ro
+As Close As I Came to Being Right	Rhett Miller, Rosanne Cash	2012	232	77		3		x:(C F)4 (C Am G C F C F C F)2 C F C Am G (C F)3 C Am G C (F C G)3 F B (Am G C F C F C F C)2 Am G C C/B Am G F B	co
+As I Am	Joan Jett & the Blackhearts	1994	272	115		3		i:C|v:Am F (C F G)4|c:C Em Am Em F G C|v:Am F (C F G)4|c:C Em Am Em F G C Am Em F G Am Em F|n:(C G C F Bb)2 (G C Em Am Em F)2 G C	pu
+As I Roved Out	The Deep Dark Woods	2009	248	99		2		i:(C F)4 C G (C F)2 (C G)2 (C F)2 (G C)2 (F C)2 (G C)2 F C F (G C F C)2 (G C G C F C F)2 (C G)2 (C F)2 (G C F C)2 (G C G C F C F)2 (C G)2 (C F)2 (G C)2 (F C)2 (G C)2 F C F G C	co
+As It Comes	Fran Healy	2010	166	111		2		x:Am G E (Am G Am G F E Am F C)2 (F C G)3 Am G E Am	fo
+As Long as You Love Me	Adam Baldwin	2021	240	98		4		i:C Bb F Dm C|v:(Dm Bb C F Am)3 Dm Bb C F|c:Bb F Dm Bb C Bb F Dm F Bb C Bb F Am Dm C|v:Dm Bb C F Am Dm Bb C F|c:Bb F Dm Bb C Bb F Dm F Bb C Bb F Dm C|b:(Dm F Bb)2 C Bb F Dm C|c:Bb F Dm Bb C Bb F Dm F Bb C Bb F Dm (C Bb F Am Dm F Bb)2 C F	fl
+As We Pray	Bob Fitts, Integrity's Hosanna! Music	2009	487	78		4		c:(G C/G G C/G G C/G G D Em/D D Csus2 D)2 G|v:C/G G C G Em D G/D D Bm7/D D7 G C/G (G C)2 Em Am7 G/B C Dsus4 D|c:(G C/G G C/G G C/G G D Em/D D Csus2 D)2 G|v:C/G G C G Em D G/D D Bm7/D D7 G C/G (G C)2 Em Am7 G/B C Dsus4 D|c:C/D (G D C D)2 G/D D G|c:C/D (G D C D)2 G/D D G|c:C/D (G D C D)2 G/D D G|c:C/D (G D C D)2 G/D D G	le
+As We Worship You	The C.A. Worship Band, Tommy Walker	1999	427	124		3		v:(F C Dm Bb)2|c:Gm F Bb F C Gm F Bb (Dm C)2|v:(G D Em C)2|c:Am G C G D Am F C (Em D)2	po
+As You Leave (undone)	Canaan Cox	2022	128	156		3		x:(Am G C F)20	co
+Asesina Serial	Cirse	2010	181	132		2		i:(Em D C D)2|v:Em|c:(D C D Em)2 D A/C# C|v:Em|c:D C D Em D C D|s:(A C Em D)2|b:(Am C Em D)2|c:(Em D C D)2 Em	ro
+Ash Babe	Dan Mangan	2005	270	101		2		x:(G Em C)2 (G F C)3 (G Em C)2 (G F C)7 G F G	po
+Ask For No Favours	Joe Egan	1979	273	107		2		i:G (C D)2|v:G B C A (G C D)3 C D|v:G B C A (G C D)3 C D|c:C D G B C D G (C D)2|s:G B C A G (C D)2|v:G B C A (G C D)3 C D|c:C D G B C D G C D	fo
+Ask Me Don't Axe Me	The Bear Quartet	2003	128	146		4		x:(Em F#m Bm F#m)3 Em (D Bm F#m G)2 A (Em F#m Bm F#m)2 Em (D Bm F#m G)4 A Em D	rr
+Asleep in the Hay	Jonny Diaz	2014	233	140	4	5		i:(D E A)3 E/Ab D/F# Esus4|v:(D E A)2 D E Abm7 F#m7 Bm7 Esus4 E|v:(D E A)2 D E Abm7 F#m7 Bm7 Esus4 E|c:D E Aadd9 D E F#m F#m/E D E C#m Dmaj7 Bm7 A/C# D E7 (D E A)2|v:(D E A)2 D E C#m7 F#m Bm7 Esus4 E|c:D E Aadd9 D E F#m F#m/E D E C#m Dmaj7 Bm7 A/C# D E7 F#m F#m/E D (E Dmaj7)2 E|b:D E D/F# E/Ab D E F#m7 Dmaj7|c:D E Aadd9 D E F#m F#m/E D E C#m Dmaj7 Bm7 A/C# D E7 F#m F#m/E (D E)2 A D E A	pr
+Assembly Lines	Wintersleep	2003	189	184		2		x:(Em Bm G D)14	po
+Asshole	Babehoven	2019	221	166		2		x:(D Bm D Em)2 D Em (G E D)2 G Em (D Bm)3 (D Em)2 (D Bm)2 (D Em)3 (G E D)2 G Em (G E D)2 G D G	le
+Astral Days	Immanu El	2013	363	123		2		x:G C D C Em C D C G (C D Em)4 G Em C D C (G Em)2 C G Em D (C D Em)2 (G Em)2 G (C D Em)2 C/G C D Em Em/G C D Em C	ro
+Astral Projecting Through Liminal Spaces	Billy Cobb	2020	141	206		4		v:B Eb E Em B Eb E F# B Bb Abm F# E Eb Bb|v:B Eb E Em B Ebm E F# Abm F# E|c:(B Ebm E Em)2 B Ebm E B Eb E Em Bb Ebm E F# B	pu
+At Least We Tried	Benedict Cork	2021	189	150		6		i:(F#m7 B7 E Emaj7)3 E7 A F#m7 B E/B B7 E Abm C#m7 B (F#m7 B7 E Emaj7)2 E7 A F#m7 B E/B B Ab7 C#m7 Caug C#m/B F#7/Bb F#m7/A B A E F#m7 (E D A Am)4 E E7 A F#m7 B E/B B7	pr
+At The Close Of A Long, Long Day	Jimmy Wakely, Les Baxter	1996	163	163		2		v:(G B7 C G D7)2 G|v:B7 C G A7 C D7 G B7 C D7 G|v:(B7 C G D7 G)2|v:B7 C G A7 C D7 G B7 C D7 G|o:D7 G	co
+At the Cross	Among The Thirsty	2015	220	168		4		v:(F C Dm Bb)2|c:(F Cm Bb Bbm)2 F|v:C Dm Bb F C Dm Bb|c:(F Cm Bb Bbm)2 Dm|b:Bb F C Dm Bb F C|o:Bb F Cm Bb Bbm F	le
+At The End	Broadway Calls	2009	171	110		5		i:Ab Fm F#|v:(Ab Eb)2|c:(C# Ab Eb)2|c:(Ab Eb C#)2 Eb Ab Eb C# Eb Ab Fm Ab|v:Eb Ab Eb|c:(C# Ab Eb)2|c:(Ab Eb C#)2 Eb Ab Eb C# Eb Ab Eb|c:(Ab Eb C#)2 (Eb Ab Eb C#)2 Ab	po
+Ateina Dievas	Andrius Kulikauskas	2018	263	106		3		x:A E Bm C#m F#m D A Bm E A A7 (D A B7 E E7)2 A E Bm C#m F#m D A Bm E A A7 (D A B7 E E7)2 A E Bm C#m F#m (D A Bm E A A7)2 A Asus4 A	po
+Atem Gottes	Albert Frey	1999	360	84		3		v:(Bm D F#m Bm D E Gmaj7 Em F#m)2 Bm	le
+Atlantic City	Benjamin Francis Leftwich	2014	231	94	6	2		x:(C G C F C C/B Am C G)2 C (G Am)2 (F C Am G)7	fl
+Atlantic Shore	Maire Brennan	1992	245	127		2		i:D|v:(C Em)2 C|c:(F C)2 F D G D|v:(C Em)2 C|c:(F C)2 F D G|n:(Dm G)4 C|v:D C|o:(Em C)4	po
+Atontado	Coti	2007	224	89		6		x:Cm Eb Bb (Cm Eb Fm Ab)2 Gm Cm Fm Bbm Gm Cm Fm A F#m (E Abm C#m A)2 F#m B Cm Eb Bb (Cm Eb Fm Ab)2 Gm Cm Fm Bbm Gm Cm Fm A F#m (E Abm C#m A)3	ro
+Atrapando recuerdos	Carlos Ann	2010	243	115		3		x:Dm Gm C Am Dm Gm A (Dm Gm C)2 Dm C F Bb C E Am Dm Gm C A Dm Bb Dm Gm C A (Dm Gm C)2 Dm C F Bb C E Am Dm Gm Dm Bb Dm	po
+Audience With The Mind	The House of Love	1993	214	135	5	3		i:D (D7 D7sus4)2 G D5 Dsus4 D5 D (D7 D7sus4)2 G D C Am Em G D C Am C Em D|v:G D G A D C Am Em G D C Am C Em D|v:G D G A (D C Am Em G)2 D D5|v:G (D G A)3 D|o:D5 (D C Am Em G D C Am C Em)2 D	pr
+Augustine	Nevertheless	2008	268	130	6	2		x:(G C)3 (Em G D C)2 D Em D Am C Em D (G C)3 (Em G D C)2 D Em D Am C Em D C Em C Am Em C Em D G D/F# C Em G D C D Em D Am C Em D G	ro
+Aujourd'hui maintenant	Experience	2001	245	104		4		i:(E D)2 E|v:(C#m A)2 C#m B C#m C# C#m A C#m|v:B C#m F# C# F#m C#|c:(C#m A E B)2 C# A E B C#|v:A C#m A Ab C#m A|v:C#m A C#m F#m E B E C#m A F#m C# F# C# A C#m A|c:E B C#m A E B C# E C# C#m E	ro
+Aula de Matemática	Antônio Carlos Jobim	2001	159	134		10		x:Dmaj9 Ebdim7 Em7 Fdim7 D6/F# F# G7 G6 C#dim7 F# Bm7 E9 Bm9 E Em9 Eb9 Dmaj9 Ebdim7 Em7 Fdim7 D6/F# F# G7 Gmmaj7 F#m7 Bm7 Bb7 A7 Dmaj7/F# Fdim7 Abm11 G F#7 Gdim7 Abm7 C#9 F#7 Am7 D9 Abm9 C#7 A7 Bbdim7 Bm7 E9 A7 E G/A Ebmaj7 Dmaj9 Ebdim7 Em7 Fdim7 D6/F# F# G7 Gm6 Dmaj9 Bm7 E9 A7sus4 E9 Gm6 Bm Bmmaj7 Bm7 F/G G9 E9 A7sus4 Abdim7 Gm6 D6/F# F#dim7 Bm7 E7 A13 Ebdim7 Dmaj9 Bm9 F#7 Ebmaj7 Ebdim7 E Gdim7 Gm6 Em7 Em9 C#9 A7sus4 Fdim7 Eb9 Am7 Bm D6/F# Gmmaj7 D9 Bmmaj7 F# F#m7 Abm9 F/G G7 Bb7 C#6 G9 G6 A7 Abdim7 C#dim7 Dmaj7/F# Bbdim7 F#dim7 Bm7 Abm11 G/A A13 E9 G Ebdim7	bs
+Aunque Tropiece	Rodia	2010	132	123		2		x:(E G C B)2 E D E (C D E G)2 (E G C B)3 (E C G D)5 (E G)2 C D E G C B E G D	pu
+Aussie Doghouse Blues	Lee Kernaghan	2000	155	134	3	1		v:E A E B7 E|v:A (E B7)2 E|v:A E B7 E|v:(A E B7 E)2|v:A E B7 E|v:A (E B7)3 E	co
+Austin	Liddy Clark	2023	217	174	4	2		x:(G Cadd9)3 G Em Cadd9 G (D Cadd9 G Em)2 D Am7 Cadd9 D Em Cmaj7 G D G Cadd9 G Em Cadd9 G D Cadd9 G Em D Cadd9 G Em7 D Am Cadd9 D Em Cmaj7 G D Am Cmaj7 (Em D Cadd9 G)2 Em D Am Cadd9 D Em Cadd9 G D G Cadd9 G	le
+Autumn Cold	Miss Li	2007	126	130		2		x:(C Am G)2 (F Am C Em)2 Am (C Am G)2 (F Am C Em F Am C Em Am Em Am Em)2 (Am Em)5 Am	pr
+Av, ved og til deg	Acta lovsang	2018	315	134		3		x:(A F#m D E F#m E/Ab A F#m E)2 D E F#m E/Ab A Bm G E A D E C#m F#m D (E A F#m D E F#m E/Ab A F#m)2 E D E F#m E/Ab A Bm G E A D E C#m F#m (D E)2 A E/Ab F#m E D E A D E F#m E/Ab A Bm G E D E A D Bm E F#m D E A	pr
+Avaricia De Vejez	Poncho K	2001	159	177	3	2		x:(C G Em F G)2 (Am Em F G)2 C Em (C G Em F)3 (G Am Em F)2 (Am Em F G)3	rt
+Ave Maria No Morro	Helmut Lotti	2001	214	91		6		i:F|v:F7 Bb Bbm F C F F7 Bb F C F|b:F7/A Bb Bbm F/C (C7 F Bbm F)2 C7 F|c:F#dim7 G7sus4 Gm7 C7 Dm Bb A Bb F C7 Bb F|n:Bbm F C7 F|b:Bbm F C7 F|c:F#dim7 G7sus4 Gm7 C7 Dm Bb A (Bb F C7)2 F	fl
+Avec L'amour	Paul Piché	1996	244	136		3		i:(C Cadd9)2 (Am G C)4 (F G C)4 Am G F C G F (Am G)2 F C Dm (C Am G)4 (C F G)4 C Am G F C G F (Am G)2 F C G Am F C Dm (C Am G)4 (C F G)4 C Am G F C Dm C	pr
+Awakening	Oasis Worship	2013	311	164		2		i:C G F|v:(C G F)2 C|c:(F Am C G)2|v:(C G F)2 C|c:(F Am C G)2|c:(F Am C G)2|n:F Dm Am C Dm F G|b:(F Dm Am C Dm F G)2|b:(F Am C G)4 F|n:Am C G F Am C G|o:C G F C	pr
+Away	6cyclemind	2005	230	145		3		x:Eb Ab C# F# Bb Eb (D C)4 D F7 (D C)3 D (G D Em D C)2 (D C)2 G D Em D C G D Em D (Am F7)2 (G D Em D C)4	pr
+Away with Purity	Kettle Rebellion	2014	239	93		5		i:(Gm D7 Gm D7 Cm D Cm D)2|v:(Gm D7 Gm D7 Cm D Eb D)2|c:(Gm Cm D7)2 Gm (Eb Cm D)2 (Gm D7)2 (Cm D)2|v:(Gm D7 Gm D7 Cm D Eb D)2|c:(Gm Cm D7)2 Gm (Eb Cm D)2 Gm|b:D7 Gm D7 (Cm D)2 (Gm D7 Eb D7 Eb D7)2 (Gm Eb Cm D Eb Cm D Eb Cm D)2|c:Gm Cm D7 Gm (Eb Cm D)2 (Cm Gm D7 Gm)2|o:(Cm Gm D7 Gm)2 (Cm Gm Dm Gm)3 Cm Gm D7 Gm	fl
+Awesome Is He	Anna Hellebronth, Worship Central	2014	285	178		4		x:(F Bbsus2)2 Dm C F (Bbsus2 Dm C)2 Bbsus2 F Bbsus2 C (Bbsus2 F)2 (Bbsus2 Dm C)2 (Bbsus2 F)2 Dm Bbsus2 F Fsus4 Dm Bbsus2 F/A C Dm (Bbsus2 F)2 Bbsus2 F/A Bbsus2 C Dm F Bbsus2 F	le
+Awesome Is the Lord Most High	Oasis Worship	2013	198	133		4		v:(A Aadd9 A E Dadd9)2 Fm7 E|c:A Dadd9 Fm7 Dadd9|v:(A Aadd9 A E Dadd9)2 F7 E|c:(A Dadd9 Fm7 Dadd9)2|b:(A E Fm7 Dadd9)2|c:(A Dadd9 Fm7 Dadd9)2|c:(A Dadd9 Fm7 Dadd9)2 A	pr
+Awit ng Puso	JCSGO Worship	2021	273	140		2		i:G Am Bm C|v:(G Am Bm C)4|c:G D Em C G D Bm C G D Em C Am D|n:G Am Bm C|v:(G Am Bm C)4|c:G D Em C G D Bm C G D Em C Am D|n:G Am Bm C|b:(G Am Em D)2 Am Em Am D	pr
+Azken Abestia	Korroskada	1987	283	137		2		x:Dm C Em C (Am Em F C G)12 Am G Am	pu
+Azul Es Su Sangre	Los Twist	1991	166	157		2		x:E B A (E B)5 E	rr
+Baby	ICC	2018	226	90		4		i:D F#m Bm G|v:(D F#m Bm G)3 (F#m G)2 A D F#m Bm G D E G A|v:(D F#m Bm G)4 (F#m G)2 A D F#m Bm G D E G A|b:(Em F#m)3 G A B E Abm C#m A E F# (A B)3 E	cu
+Baby Be Brave	The Corrs	2004	238	110		4		x:(Dm Bb C F Gm Bb A7)3 (Bb C F Gm Bb A7 Dm)3	ro
+Baby Blue Eyes	Earl Scruggs, Lester Flatt, The Foggy Mountain Boys	2003	177	93		5		v:(F# C#7)4 F#|c:B F# B (C#7 F#)3|v:(C#7 F#)4|c:(B F# B C#7 F# C#7 F# C#7 F#)2|v:(C#7 F#)4|c:(B F# B C#7 F# C#7 F# C#7 F#)2	co
+Baby Brothers	Will Connolly	2017	349	134		3		v:(Am E C F E)2|v:Am E C F E Am G C (F C G)4 F|c:(G D F)4 Fm|n:Am E C F E|v:Am E C F E Am C (F C G)4 F|c:(G D F)4 Fm|o:(C G F)4	pr
+Baby I'm Sorry	Ricky Nelson	1970	142	175	5	1		x:(G C G D)3 (C G)2 (D G C G D G)2 C G D (C G)2 D G	bl
+Baby, It’s Cold Outside	Barns Courtney, Lennon Stella	2017	116	172		5		i:Bb C# Eb|v:(C# Ab)2 C#|v:F# C# Eb|v:(C# Ab)2 C#|v:F# Eb C# Bb Eb Ab C#|v:Eb C# Ab C#|v:F# C# Eb|v:(C# Ab)2 C#|v:F# Eb C# Bb Ebm Ab C#	rl
+Baby It's Love	Buddy Holly	1970	112	117		3		i:E A B E A E|v:A B E A E|v:A B E A E|n:A E A F# B|v:E A B E A E|s:(A B E A E)2 A E A F# (B E A)2 E|v:A B E A E|v:A B E A E|n:A E A F# B|v:E A B E A E	fo
+Baby Love	Eduardo Bergallo, Fabiana Cantilo	1995	221	116		3		x:(C F Am)8 (C G F)3 C G D (F C E F C G)3	ro
+Baby Make a Grab	Skydiggers	1990	174	110		2		i:(D C)2|v:(D C)11 Bm|c:G D F#7 Bm G D F#7 (D C)2|v:(D C)10 Bm|c:G D F#7 Bm G D F#7 (D C)2 (G D F#7 Bm)2	ro
+Baby Rocking Medley	The Wainwright Sisters	2015	244	188		2		i:C|v:Am C Am F (C Am Dm G)2 C|v:Am C Am F (C Am Dm G)2 C|v:Am C Am F (C Am Dm G)2 C|v:Am C Am F (C Am Dm G)2 C|v:Am C Am F (C Am Dm G)2 C|v:Am C Am|v:(C Am)2|v:C Am|v:(C Am)2	po
+Baby Save Me Tonight	The Dawn of MAY	2018	214	96		3		c:(F C F Bb F C)2|v:(F C Bb C)2|c:(F C F Bb F C)2|v:(F C Bb C)2|c:(F C F Bb F C)2|b:F Bb (C F)2 Bb F C|c:F C F Bb (F C)3 F	po
+Baby Teeth	Liar, Flower	2020	273	113		3		v:(Dm Bb)6 Dm|c:(Bb Dm)2 Bb A A7|v:(Dm Bb)7 Dm Asus4|c:(Dm Bb)3 A A7|b:(Dm Bb)3 Dm|c:(Bb Dm)2 Bb A A7|v:(Dm Bb)9 Dm	po

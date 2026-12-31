@@ -1,22 +1,25 @@
-14167	3	Un Poquito	Carlos Vives, Diego Torres
-23386	3	Poquito A Poco	Camela, El Arrebato
-31336	3	Poquito a Poco	Estopa
-57858	4	Poquita Fe (Sin Fe)	Los Tres Reyes
-67633	3	Poquito A Poco	Los Bukis
-68903	4	Un Poquito de Amor	Simplemente Naguel
-75892	2	De a Poquito	La Nueva Luna
-103642	2	Poquito A Poco	Los Diferentes De La Sierra
-125531	2	POCO A POQUITO	Marisol Cavero
-133433	1	Poquito a Poco	Cornelio Vega Y Sus Arrieros
-143602	5	Un Poquito De Celos	Los Nocheros
-176884	4	Un Poquito	Tommy Torres
-176885	2	UN POQUITO	Lérica, Samantha
-192478	3	Poquito A Poquito	Henry Santos
-212487	2	Un Poquito Más	Pedro Capó
-219045	5	Poquito	Anitta, Swae Lee
-219046	3	Poquito a poco	La Nueva Luna
-255048	3	Un Poquito de Amor	Arturo Meza
-263256	4	Un Poquito de Tu Amor	Gustavo Santaolalla
-340646	3	Poco a Poquito	Polo Negrete
-360490	2	Dame un Poquito de Tu Amor - Dame Amor	Internacional Carro Show
-372766	4	Poquita Fe	Los Tres Caballeros
+14985	3	Un Poquito	Carlos Vives, Diego Torres
+24928	3	Poquito A Poco	Camela, El Arrebato
+33407	3	Poquito a Poco	Estopa
+61340	4	Poquita Fe (Sin Fe)	Los Tres Reyes
+72060	3	Poquito A Poco	Los Bukis
+73566	4	Un Poquito de Amor	Simplemente Naguel
+81530	2	De a Poquito	La Nueva Luna
+111712	2	Poquito A Poco	Los Diferentes De La Sierra
+113664	3	Usame un Poquito Más	Sui Generis
+134753	2	POCO A POQUITO	Marisol Cavero
+143148	1	Poquito a Poco	Cornelio Vega Y Sus Arrieros
+153498	5	Un Poquito De Celos	Los Nocheros
+170980	3	Un Poquito Tuyo	Diego Torres
+188129	4	Un Poquito	Tommy Torres
+188130	2	UN POQUITO	Lérica, Samantha
+204255	3	Poquito A Poquito	Henry Santos
+224587	2	Un Poquito Más	Pedro Capó
+231193	5	Poquito	Anitta, Swae Lee
+231194	3	Poquito a poco	La Nueva Luna
+248764	3	Poquita Fe	Trio Los Panchos
+267814	3	Un Poquito de Amor	Arturo Meza
+276037	4	Un Poquito de Tu Amor	Gustavo Santaolalla
+353577	3	Poco a Poquito	Polo Negrete
+373421	2	Dame un Poquito de Tu Amor - Dame Amor	Internacional Carro Show
+385697	4	Poquita Fe	Los Tres Caballeros

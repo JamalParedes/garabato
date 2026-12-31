@@ -1,74 +1,77 @@
 510	5	Notion	The Rare Occasions
-7608	3	Notice Me	SZA
-7609	5	Notice Me	Migos, Post Malone
-8648	1	Please Notice	Christian Leave
-12227	3	Notion	Kings of Leon
-21070	3	Notif	Shay
-23608	2	Sin Noticias de Holanda	Funzo & Baby Loud, Melendi
-25252	4	Just A Notion	ABBA
-28429	3	Notion	Tash Sultana
-31193	2	Notice	Thomas Rhett
-33248	2	Genethlia	Notis Sfakianakis
-34243	3	O Aetos	Notis Sfakianakis
-35152	5	Ultimas Noticias	El Poder Del Norte
-36471	4	Giftissa Mera	Notis Sfakianakis
-37508	3	Noticed	MandoPony
-44659	3	Notice Me	Rebelution
-45702	3	Thelo Na Se Xanado	Notis Sfakianakis
-46738	2	Buenas Noticias	Patricio Rey y sus Redonditos de Ricota
-46747	3	Burning	NOTION
-51276	1	Dinei Ta Filia	Notis Sfakianakis
-51460	2	Ena Tsinganaki Eipe	Notis Sfakianakis
-57571	2	Notice Me	Quinn XCII
-57755	3	Parallila	Notis Sfakianakis
-58008	6	Resumen de Noticias	Silvio Rodríguez
-58186	7	Senpai Notice Me: a Yandere Simulator Musical	Random Encounters, SparrowRayne
-59438	5	Agalmata	Notis Sfakianakis
-72721	3	Notice	Little Mix
-74968	3	Agapi Ti Diskolo Pragma	Notis Sfakianakis
-76082	3	Dose Ena Telos	Notis Sfakianakis
-77979	3	Mi Me Rotate	Notis Sfakianakis
-85264	3	Taxidepse Me	Notis Sfakianakis
-87854	4	Eviction Notice	Kean Kavanagh, Kojaque
-89662	2	Maybe He'll Notice Her Now	Mindy McCready, Richie McDonald
-92904	5	An Tha Se Chaso	Notis Sfakianakis
-95621	3	La Noticia	Lilly Goodman
-103302	4	Notions	Hollow Coves
-117537	2	Noticed	Mutemath
-124533	2	Malas Noticias	Kutxi Romero, Los Suaves
-125132	2	Noticiero	Ricardo Arjona
-141671	4	Prepare to Be Noticed	State Champs
-142350	2	Sin Noticias De Gurb	Miki Núñez
-149336	2	Night Is the Notion	Dax Riggs
-151385	4	The First Eviction Notice	The Lawrence Arms
-153007	5	... And Then I Noticed That She Was a Gargoyle	NanowaR of Steel
-154303	3	Disconnection Notice	Pupil
-154948	1	For You to Notice	Dashboard Confessional
-166367	1	Ransom	Notions
-174291	3	Notice	Mayday Parade
-195420	2	You Might Have Noticed	The Academy Is...
-197844	3	Excited Eyes	The Notionaries
-200960	4	Notice	Gomez
-218583	6	Notice Me	SPINN
-226763	2	Moment's Notice	Joel Taylor
-235544	2	My Love Song	Thoughts And Notions
-236313	3	Primitive Notion	New Order
-247770	3	Advance Notice	Worriers
-252580	3	Notice Me	New Model Army
-262761	3	The Notion	FM Static
-289131	5	Eviction Notices	Wil Wagner
-290178	2	I Never Noticed	Lil' Chris
-291237	2	Malas Noticias (de un Tonto Corazón)	El Soldado
-291780	4	Notice Me	Alexa Ray Joel
-321031	3	A League of Notions	Al Stewart, Laurence Juber
-325175	2	Notion	Shy Boys
-332419	2	Noticin'	Frank Ray
-344952	3	Do You Feel The Same?	The Notions
-346459	6	I Miss You (It's Weird That You Don't Notice)	Nikki Cleary
-347134	3	Las Noticias Nacionales	Los Traidores
-348175	2	Nocturnal Notions	Anthony Amorim
-361066	5	Espalhem a notícia	Sergio Godinho
-363843	2	Never Noticed	Buffalo Tom
-364531	2	Questioning The Notion	Daily Planet
-367321	4	Address Change Notification	Deano Graham
-372130	5	Never Noticed	Harvey Andrews
+8161	3	Notice Me	SZA
+8162	5	Notice Me	Migos, Post Malone
+9216	1	Please Notice	Christian Leave
+12993	3	Notion	Kings of Leon
+22395	3	Notif	Shay
+25168	2	Sin Noticias de Holanda	Funzo & Baby Loud, Melendi
+26928	4	Just A Notion	ABBA
+30242	3	Notion	Tash Sultana
+33235	2	Notice	Thomas Rhett
+33236	7	Noticias Do Brasil	Milton Nascimento
+35409	2	Genethlia	Notis Sfakianakis
+36405	3	O Aetos	Notis Sfakianakis
+37316	5	Ultimas Noticias	El Poder Del Norte
+38695	4	Giftissa Mera	Notis Sfakianakis
+39761	3	Noticed	MandoPony
+47551	3	Notice Me	Rebelution
+48707	3	Thelo Na Se Xanado	Notis Sfakianakis
+49805	2	Buenas Noticias	Patricio Rey y sus Redonditos de Ricota
+49814	3	Burning	NOTION
+54483	1	Dinei Ta Filia	Notis Sfakianakis
+54669	2	Ena Tsinganaki Eipe	Notis Sfakianakis
+61031	2	Notice Me	Quinn XCII
+61229	3	Parallila	Notis Sfakianakis
+61503	6	Resumen de Noticias	Silvio Rodríguez
+61688	7	Senpai Notice Me: a Yandere Simulator Musical	Random Encounters, SparrowRayne
+63014	5	Agalmata	Notis Sfakianakis
+77864	3	Notice	Little Mix
+77865	6	Notícia de jornal	Chico Buarque
+80397	3	Agapi Ti Diskolo Pragma	Notis Sfakianakis
+81007	1	Buenas Noticias	Los Redonditos De Ricota
+81778	3	Dose Ena Telos	Notis Sfakianakis
+84109	3	Mi Me Rotate	Notis Sfakianakis
+91931	3	Taxidepse Me	Notis Sfakianakis
+94761	4	Eviction Notice	Kean Kavanagh, Kojaque
+96690	2	Maybe He'll Notice Her Now	Mindy McCready, Richie McDonald
+100210	5	An Tha Se Chaso	Notis Sfakianakis
+102974	3	La Noticia	Lilly Goodman
+111307	4	Notions	Hollow Coves
+126213	2	Noticed	Mutemath
+133679	2	Malas Noticias	Kutxi Romero, Los Suaves
+134327	2	Noticiero	Ricardo Arjona
+151550	4	Prepare to Be Noticed	State Champs
+152233	2	Sin Noticias De Gurb	Miki Núñez
+159685	2	Night Is the Notion	Dax Riggs
+161848	4	The First Eviction Notice	The Lawrence Arms
+163611	5	... And Then I Noticed That She Was a Gargoyle	NanowaR of Steel
+164997	3	Disconnection Notice	Pupil
+165669	1	For You to Notice	Dashboard Confessional
+177404	1	Ransom	Notions
+185486	3	Notice	Mayday Parade
+207244	2	You Might Have Noticed	The Academy Is...
+209715	3	Excited Eyes	The Notionaries
+212848	4	Notice	Gomez
+230731	6	Notice Me	SPINN
+238974	2	Moment's Notice	Joel Taylor
+248014	2	My Love Song	Thoughts And Notions
+248826	3	Primitive Notion	New Order
+260397	3	Advance Notice	Worriers
+265317	3	Notice Me	New Model Army
+275541	3	The Notion	FM Static
+301966	5	Eviction Notices	Wil Wagner
+303019	2	I Never Noticed	Lil' Chris
+304108	2	Malas Noticias (de un Tonto Corazón)	El Soldado
+304667	4	Notice Me	Alexa Ray Joel
+333962	3	A League of Notions	Al Stewart, Laurence Juber
+338106	2	Notion	Shy Boys
+345350	2	Noticin'	Frank Ray
+357883	3	Do You Feel The Same?	The Notions
+359390	6	I Miss You (It's Weird That You Don't Notice)	Nikki Cleary
+360065	3	Las Noticias Nacionales	Los Traidores
+361106	2	Nocturnal Notions	Anthony Amorim
+373997	5	Espalhem a notícia	Sergio Godinho
+376774	2	Never Noticed	Buffalo Tom
+377462	2	Questioning The Notion	Daily Planet
+380252	4	Address Change Notification	Deano Graham
+385061	5	Never Noticed	Harvey Andrews

@@ -1,55 +1,57 @@
-30809	6	La Última Lágrima	Memphis La Blusera
-33787	2	La Flor Más Bella	Memphis La Blusera
-47046	3	Daydreamer	Cyanea, Fuzzy & Glad, blushful
-48607	5	Montón de nada	Memphis La Blusera
-50824	3	Blush	Title Fight
-61098	4	Here with You	Cyanea, Fuzzy & Glad, blushful
-66362	5	Irresponsable	Gustavo Borner, Memphis La Blusera
-69623	2	Angelitos culones	Gustavo Borner, Memphis La Blusera
-81080	1	Blush	Orville Peck
-81483	5	Cosa de Hombres	Memphis La Blusera
-84731	1	Se Necesita	Memphis La Blusera
-86918	1	Blush	Wolf Alice
-88787	1	Ich möcht' der Knopf an deiner Bluse sein	Bata Illic
-89831	1	Moscato, Pizza y Fainá	Memphis La Blusera
-114303	3	Como una Mosca	Memphis La Blusera
-121204	3	Blush	Elekfantz, Vintage Culture
-121360	1	Caliente	Memphis La Blusera
-128113	2	Your Hand Is Safe in Mine	Blush
-148299	2	La Revolución	Memphis La Blusera
-149388	1	No Se Detiene	Memphis La Blusera
-153493	2	Blush	Matt Nathanson
-164870	3	Lo Único Importante Es el Blues	Memphis La Blusera
-177078	3	Vuelvo a Casa Mamá	Memphis La Blusera
-178596	5	Blush	Mr Twin Sister
-183479	4	Perro llorón	Memphis La Blusera
-193247	2	Silver Blush	Citizen Cope
-195336	3	Ya no me toques	Memphis La Blusera
-196461	6	Blues en Fa	Memphis La Blusera
-196468	3	blush	LEILAH, Mura Masa
-205307	4	Blush	Jeffree Star
-205308	5	Blush	The Raveonettes
-211302	1	Sopa de letras	Memphis La Blusera
-213047	2	Without A Blush	Hatchie
-215384	1	Estaño de Bar	Memphis La Blusera
-231483	2	Blusa Transparente	Joe Vasconcellos, Quique Neira
-233720	2	Hoy Es Hoy	Memphis La Blusera
-238406	1	Vad har du under blusen Rut	Schytts
-243387	3	Lobo de Mar	Memphis La Blusera
-245875	2	Sweet Respite	Blush Response, Warm
-248200	1	Batiendo los Boogies	Memphis La Blusera
-248421	1	Blues del Tren	Memphis La Blusera
-253074	1	Potpourri: Perro Llorón / Boogie del Preso / Boogie Mama	Memphis La Blusera
-255113	3	Vad har du under blusen Rut	Streaplers
-264739	4	Blush	Mat Kerekes
-277932	1	Sr. Basurero	Memphis La Blusera
-287399	7	A Punto De Estallar De Amor	Memphis La Blusera
-288045	3	Blush	Josh Abbott Band
-302640	2	Blush	RIZHA
-302898	5	Chau Catalana	Memphis La Blusera
-308990	2	Adicción	Memphis La Blusera
-316117	4	Cuentan las Monedas	Memphis La Blusera
-320483	4	Viaja paloma viaja	Gustavo Borner, Memphis La Blusera
-328611	1	Blues de Hamburgo	Memphis La Blusera
-344122	2	blush	Chey Rose
-367796	4	Bajo su blusa	Javier Krahe
+25027	2	Rock The blus Away	AC/DC
+32819	6	La Última Lágrima	Memphis La Blusera
+35948	2	La Flor Más Bella	Memphis La Blusera
+50124	3	Daydreamer	Cyanea, Fuzzy & Glad, blushful
+51729	5	Montón de nada	Memphis La Blusera
+54021	3	Blush	Title Fight
+64731	4	Here with You	Cyanea, Fuzzy & Glad, blushful
+70532	5	Irresponsable	Gustavo Borner, Memphis La Blusera
+74409	2	Angelitos culones	Gustavo Borner, Memphis La Blusera
+87639	1	Blush	Orville Peck
+88054	5	Cosa de Hombres	Memphis La Blusera
+91384	1	Se Necesita	Memphis La Blusera
+93664	1	Blush	Wolf Alice
+95730	1	Ich möcht' der Knopf an deiner Bluse sein	Bata Illic
+96876	1	Moscato, Pizza y Fainá	Memphis La Blusera
+122826	3	Como una Mosca	Memphis La Blusera
+130084	3	Blush	Elekfantz, Vintage Culture
+130258	1	Caliente	Memphis La Blusera
+137530	2	Your Hand Is Safe in Mine	Blush
+141943	1	Luciendo mi Saquito blusero	La Renga
+158574	2	La Revolución	Memphis La Blusera
+159741	1	No Se Detiene	Memphis La Blusera
+164111	2	Blush	Matt Nathanson
+175890	3	Lo Único Importante Es el Blues	Memphis La Blusera
+188328	3	Vuelvo a Casa Mamá	Memphis La Blusera
+189889	5	Blush	Mr Twin Sister
+194947	4	Perro llorón	Memphis La Blusera
+205045	2	Silver Blush	Citizen Cope
+207157	3	Ya no me toques	Memphis La Blusera
+208306	6	Blues en Fa	Memphis La Blusera
+208313	3	blush	LEILAH, Mura Masa
+217231	4	Blush	Jeffree Star
+217232	5	Blush	The Raveonettes
+223384	1	Sopa de letras	Memphis La Blusera
+225163	2	Without A Blush	Hatchie
+227520	1	Estaño de Bar	Memphis La Blusera
+243755	2	Blusa Transparente	Joe Vasconcellos, Quique Neira
+246109	2	Hoy Es Hoy	Memphis La Blusera
+250975	1	Vad har du under blusen Rut	Schytts
+255999	3	Lobo de Mar	Memphis La Blusera
+258496	2	Sweet Respite	Blush Response, Warm
+260831	1	Batiendo los Boogies	Memphis La Blusera
+261052	1	Blues del Tren	Memphis La Blusera
+265821	1	Potpourri: Perro Llorón / Boogie del Preso / Boogie Mama	Memphis La Blusera
+267883	3	Vad har du under blusen Rut	Streaplers
+277521	4	Blush	Mat Kerekes
+290714	1	Sr. Basurero	Memphis La Blusera
+300181	7	A Punto De Estallar De Amor	Memphis La Blusera
+300837	3	Blush	Josh Abbott Band
+315571	2	Blush	RIZHA
+315829	5	Chau Catalana	Memphis La Blusera
+321921	2	Adicción	Memphis La Blusera
+329048	4	Cuentan las Monedas	Memphis La Blusera
+333414	4	Viaja paloma viaja	Gustavo Borner, Memphis La Blusera
+341542	1	Blues de Hamburgo	Memphis La Blusera
+357053	2	blush	Chey Rose
+380727	4	Bajo su blusa	Javier Krahe

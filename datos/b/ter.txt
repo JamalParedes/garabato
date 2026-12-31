@@ -5,1441 +5,1476 @@
 1587	5	Tere Bina	A.R. Rahman, Chinmayi, Murtuza Khan
 1588	2	Tere Sang Yaara	Atif Aslam, Manoj Muntashir
 1589	2	Teri Deewani	Kailash Kher, Naresh Kamath, Paresh Kamath
-1951	2	Aku Yang Tersakiti	Judika
-2094	3	Kenangan Terindah	SAMSONS
-2219	3	Tanpa Pesan Terakhir	Seventeen
-2226	4	Tere Hawaale	Arijit Singh, Pritam, Shilpa Rao
-2227	5	Tertawan Hati	Awdella
-2271	3	Aashiq Tera	Altamash Faridi, Mudassar Aziz, Sohail Sen
-2348	3	Ek Din Teri Raahon	Javed Ali, Pritam
-2582	2	Terendap Laraku	NaFF
-3010	4	Terlalu Cinta	Rossa
-3222	2	Gitme	Dolu Kadehi Ters Tut, Sedef Sebüktekin
-3475	1	Tera Hone Laga Hoon	Alisha Chinai, Atif Aslam, Pritam
-3476	4	Teri Yaadon Mein	KK, Shreya Ghoshal
-3477	2	TERRITORY	The Blaze
-4029	3	Tak Pernah Ternilai	Last Child
-4032	5	Takkan Terganti	Marcell
-4044	4	Termina Comigo Antes	Gusttavo Lima
-4325	4	Hal Terindah	Seventeen
-4645	4	Tera Rastaa Chhodoon Na	Amitabh Bhattacharya, Anusha Mani, Vishal-Shekhar
-5203	9	Pilihan Yang Terbaik	Ziva Magnolya
-5337	2	Tera Yaar Hoon Main	Arijit Singh, Rochak Kohli
-5338	3	Tercipta Untukku	Ungu
-5339	6	Terlukis Indah	Rizky Febian, Ziva Magnolya
-5483	1	Anugerah Terindah Yang Pernah Kumiliki	Sheila On 7
-5840	2	Madem	Dolu Kadehi Ters Tut
-5914	2	No Quiero Terminar	Los Inquietos Del Norte
-6067	5	Tak Terbaca	Juicy Luicy
-6086	2	Tera Chehra	Adnan Sami
-6087	3	Tere Liye	Javed Akhtar, Lata Mangeshkar, Madan Mohan
-6088	2	Tere Naina	Shafqat Amanat Ali, Shankar-Ehsaan-Loy
-6089	2	TERRAZA	WOS
-6218	5	Absolute Territory	Ken Ashcorp
-6882	2	Tercer Tipo	Enjambre
-6883	2	Tere Dar Par Sanam	Kumar Sanu
-6884	5	Teri Meri	Rahat Fateh Ali Khan, Shreya Ghoshal
-6885	2	Terlatih Patah Hati	The Rain
-6998	2	Yapma N'olursun	Dolu Kadehi Ters Tut
-7101	2	Bewafa Tera Masoom Chehra	Jubin Nautiyal, Rashmi Virag, Rochak Kohli
-7269	3	Este Terco Corazón	Emmanuel
-7675	2	Rasa Yang Tertinggal	ST12
-7705	2	Saat Terakhir	ST12
-7822	2	Tera Hua	Atif Aslam, Tanishk Bagchi
-7823	2	Tera Zikr	Darshan Raval
-7824	2	Tere Bin	Asees Kaur, Rahat Fateh Ali Khan, Tanishk Bagchi
-7825	4	Tere Naina	Shankar Mahadevan, Shreya Ghoshal
-7826	7	Tergila-Gila	Tulus
-7827	2	Teri Khair Mangdi	Bilal Saeed, Kumaar
-8011	4	Aku Terjatuh	ST12
-8568	3	Não Sei Viver Sem Ter Você	CPM 22
-8636	2	Perpisahan Termanis	Lovarian
-8812	2	Tere Liye	Atif Aslam, Shreya Ghoshal
-8813	2	Tere Mast Mast Do Nain	Rahat Fateh Ali Khan
-8814	3	Terriblemente Cruel	Leiva
-9102	2	Bin Tere Sanam	Kavita Krishnamurthy, Udit Narayan
-9535	3	Lagu Terakhir Untukmu	Last Child
-9929	4	Terminal Giwangan	NDX A.K.A.
-9930	5	Tersenyum, Untuk Siapa?	Hivi!
-10114	2	Yang Terlewatkan	Sheila On 7
-10337	3	Cinta Terbaik	Cassandra
-10998	6	Putus Atau Terus	Judika
-11041	2	Sab Tera	Armaan Malik, Shraddha Kapoor
-11130	6	Stayed On Him (Isaiah 26:3)	Terrian
-11179	2	Terbang Bersamaku	Kangen Band
-11362	4	You're All I Need To Get By	Marvin Gaye, Tammi Terrell
-11533	1	Buat Aku Tersenyum	Sheila On 7
-11975	4	Kereta Ini Melaju Terlalu Cepat	Nadin Amizah
-12105	2	Ma Belle Evangeline	Jim Cummings, Terence Blanchard
-12107	5	Maafkan Aku #terlanjurmencinta	Tiara Andini
-12528	1	Tere Bin Nahi Laage	Uzair Jaswal
-12529	5	Terlanjur Cinta	Rossa
-12530	6	Territory	Sepultura
-12841	5	Baaton Ko Teri	Arijit Singh, Himesh Reshammiya, Shabbir Ahmed
-12965	5	Cinta Terlarang	The Virgin
-13709	10	O Que Será (A Flor Da Terra)	Chico Buarque, Milton Nascimento
-14055	2	Terakhir	Sufian Suhaimi
-14056	4	Terminales	Cruzando El Charco
-14057	5	Terra de Gigantes	Engenheiros Do Hawaii
-14058	3	Terrence Loves You	Lana Del Rey
-14059	2	Territorial Pissings	Nirvana
-14060	4	Tertanam	Tony Q Rastafara
-14300	3	3 Strikes	Terror Jr
-15645	3	Sucker for You	Matt Terry
-15701	2	tere bina	Zaeden
-16768	1	Kisi Nazar Ko Tera Intezar	Asha Bhosle, Bhupinder Singh
-17185	3	Raaz Aankhein Teri	Arijit Singh, Rashmi Virag
-17459	5	Tere Binaa	Mustafa Zahid
-17460	2	Tere Naam	Alka Yagnik, Udit Narayan
-17461	5	Terlalu	ST12
-17462	3	Terlalu Singkat	Sheila On 7
-17875	2	Apapun Yang Terjadi	Hindia
-18252	6	El Fantasma del Amor	Grupo Ternura Dinastia Toxqui
-18630	4	In the Arms	Terrian
-18684	2	Jika Itu Yang Terbaik	Ungu
-19273	5	Sen Ve Ben	Dolu Kadehi Ters Tut, Sedef Sebüktekin
-19442	4	Tere Mere	Amaal Mallik, Armaan Malik
-19443	7	Terlalu Besar	Mike Mohede
-19444	3	Termentahkan	For Revenge
-19445	2	Terrible Lie	Nine Inch Nails
-19717	2	月亮代表我的心	Teresa Teng
-19755	5	Act Up	Terry Presume
-20381	1	Give Thanks	Iya Terra, Stick Figure
-21525	5	Teri Tasveer	Bayaan
-21526	3	Teri Umeed Tera Intezar	Kumar Sanu, Sadhana Sargam
-21527	4	Terlalu Lama Sendiri	Kunto Aji
-21528	4	Terpukau	Astrid
-21858	2	Yoko	Terno Rei
-22142	3	Body Terror Song	AJJ
-22837	3	Jadoo Hai Tera	Alka Yagnik, Kumar Sanu
-22878	3	Kau Tercipta Bukan Untukku	Ratih Purwasih
-22884	3	Kekasih Terhebat	Anji
-23069	1	Main Hoon Hero Tera	Salman Khan
-23070	2	Maiya Teri Jai Jaikaar	Arijit Singh, Jeet Gannguli, Manoj Muntashir
-23503	3	S.O.S. d'un terrien en détresse	Daniel Balavoine, Starmania
-23511	5	Salahkah Aku Terlalu Mencintaimu	Fatin
-23774	3	Terhebat	Coboy Junior
-23775	2	Teringat Apa Yang Kau Berikan	Last Child
-23776	6	Terlalu Indah	Setia Band
-23777	6	Tertatih	Kerispatih
-24135	8	Your Precious Love	Marvin Gaye, Tammi Terrell
-25280	3	Kembali Terjalin	Slam
-25545	6	Mengapa Kita #terlanjurmencinta	Lyodra
-25689	4	No Termino	Morat
-25831	2	Poor, Poor Pitiful Me	Terri Clark
-26236	1	Tanah Indah Untuk Para Terabaikan Rusak Dan Ditinggalkan	Fstvlst
-26258	4	Tere Hi Hum	Prateek Kuhad
-26259	2	Terima Kasih	Last Child
-26260	2	Terlalu Sayang	Denda
-26261	3	Ternyata Cinta	Padi
-26262	5	Terraform	Lowswimmer, Novo Amor
-26643	2	Yaara Teri Yaari	Darshan Raval
-26720	2	A Terra Gira	Os Quatro e Meia
-26961	2	Biraz Delisin	Dolu Kadehi Ters Tut
-28015	4	Kesepian Kita	Pas Band, Tere
-28041	5	KuasaMu terlebih besar	NDC Worship
-28078	3	Lamunan Terhenti	Aris Ariwatan
-28222	3	Main Title Terminator 2 Theme	Brad Fiedel
-28534	3	Pesos	The Terrys
-28947	3	Takkan Terganti	Kangen Band
-28979	3	Tempat Terakhir	Padi
-28984	4	Terbaik Untukmu	Tangga
-28985	4	Tercer movimiento: lo de dentro	Extremoduro
-28986	2	Tere Pyaar Mein	Amitabh Bhattacharya, Arijit Singh, Nikhita Gandhi
-28987	3	Terlalu Pahit	Slank
-28988	2	Terrible Things	Brick + Mortar
-29407	2	You Still Do	Terrian
-29598	2	Apa Yang Terjadi	D'Bagindas
-29892	5	Cinta Datang Terlambat	Maudy Ayunda
-30410	6	Harusnya Kau Pilih Aku	Terry
-30474	1	Hoist the Colours	Hans Zimmer, Ted Elliot, Terry Rossio
-30692	3	Jaadu Teri Nazar	Udit Narayan
-30752	3	Kemenangan Terjadi Di Sini	GMS Live
-31256	2	Our Paradise	The Terrys
-31759	4	Tak Terbatas	NDC Worship
-31813	3	Tera Mera Pyar	Kumar Sanu, Prem & Hardeep
-31814	2	Terbang	The Fly
-31815	2	Tercer movimiento: Un instante de luz	Robe
-31816	2	Tereza My Love	Antônio Carlos Jobim
-32002	4	TTM tewas tertimbun masalalu	NDX A.K.A.
-32089	5	Volta e Meia	Devendra Banhart, O Terno, Shintaro Sakamoto
-32727	2	Canto Della Terra	Andrea Bocelli, Sarah Brightman
-32938	3	Di Persimpangan Dilema	Terry
-33280	4	God With Us	Terrian
-33710	3	Karya Terbesar	Sari Simorangkir
-33907	4	Live With Me	Massive Attack, Terry Callier
-34026	2	Masih Terserlah Ayumu	Exists
-34816	1	Stars	Iya Terra
-34944	3	Terapi	kent
-34945	2	Tere Jeya Hor Disda	The Yellow Diary
-34946	2	Terlintas 2 Kata	Sheila On 7
-34947	1	Terminal	Franky Sahilatua, Iwan Fals
-34948	5	Terong Dicabein	Siti Badriah
-34949	2	Tertatih	Sheila On 7
-35384	7	Yang Tercinta	Bilal Indrajaya, Noh Salleh, Romantic Echoes
-35385	2	Yeh Jo Des Hai Tera	A.R. Rahman
-35956	4	Cinta Terakhir	Aiman Sidek
-36101	3	Detik Terakhir	Lyla
-36111	2	Dia Lindo	Terno Rei
-36159	3	Don't Matta	Iya Terra
-36667	4	holy terrain	FKA twigs, Future
-36931	5	Johnny and Mary	Bryan Ferry, Todd Terje
-37228	2	Madre Eres Ternura	Signum Musica Catolica
-38216	3	Tak Terima	Donne Maula, Sheila Dara Aisha
-38262	5	Terbakar Cemburu - Edited ver	Padi
-38263	2	Tercipta Satu Senyuman	Reedzwann
-38264	5	Terdiam	MALIQ & D'Essentials
-38265	2	Tere Jaane Se	Anurag Vashisht
-38266	4	Terminal Frost	Pink Floyd
-38267	3	Tertawa	GMS Live
-39067	5	Bagian yang Terbaik	NDC Worship
-39111	3	Bella	Grupo Ternura
-39336	5	Colgado De Un Árbol	Los terribles Del Norte
-39382	3	Cost the Peace	The Terrys
-39627	4	El Carretonero - Track	Los terribles Del Norte
-39845	2	Full Circle	Iya Terra
-40252	5	If This World Were Mine	Marvin Gaye, Tammi Terrell
-40563	4	Light It Up	Terrian
-40648	3	Love is Crucial	Iya Terra
-40821	4	Morto	O Terno
-41099	3	Penantian Yang Tertunda	Kangen Band
-41332	3	Salahkah Aku Terlalu Mencintaimu	Ratu
-41720	2	Tempat Terindah	Ungu
-41730	5	Terbunuh Sepi	Slank
-41731	4	teresa	YUNGBLUD
-41732	3	Tergamak Kau	Ukays
-41733	4	Terima Kasih	Jamrud
-41734	5	Terima Kasih Cinta	Afgan
-41735	4	Terpesona	Audy, Glenn Fredly
-41736	5	Terra promessa	Eros Ramazzotti
-41737	2	Teruna & Dara	Masdo
-42526	4	Another Terrible Day	George Salazar, Rob Rokicki
-42784	4	Brutal	Terno Rei
-42915	2	Cintaku Tak Terbatas Waktu	Anie Carera
-43931	5	Il sale della terra	Ligabue
-44008	3	Jalan Terbaik	ST12
-44402	5	Medo	Terno Rei
-44818	1	Peikkoäidin kehtolaulu	Suvi Teräsniska
-45387	4	Speaking Terms	Snail Mail
-45491	2	Suspicion	Terry Stafford
-45578	6	Terpujilah Nama-Mu	JPCC Worship
-45579	9	Tersiksa Lagi	Utha Likumahuwa
-45888	5	untuk hati yang terluka.	Isyana Sarasvati
-45909	3	Vento na Cara	Terno Rei
-45955	3	Waktu-Mu yang Terbaik	GMS Live
-46315	5	Ai, Ai, Como Eu Me Iludo	O Terno
-46508	5	Awal Yang Indah	Tere
-46760	2	By My Side	Iya Terra
-47232	5	Ehsan Tera Hoga Mujh Par - Male Vocals	Mohammed Rafi
-47952	6	Ingenting om dig	Terra 
-48082	4	Kau Terbaik Bagiku	Maria Calista, Michael Joe
-48125	1	Kom Terug	Spinvis
-48128	3	Kongen på havet	Kaptein Sabeltann, Terje Formoe
-48229	5	Lelaki Teragung	Dayang Nurfaizah
-49171	2	Rindu Yang Terlarang	Broery Marantika, Dewi Yull
-49289	3	Se Va a Terminar	Yuridia
-49624	4	Tak Tertandingi	NDC Worship
-49625	6	Takdir Tercipta	Adira Suhaimi, Hafiz Suip
-49685	4	Terbang	Gigi
-49686	3	Tere Bin	Pritam, Sonu Nigam
-49687	4	Terima Kasih Tuhanku	Maria Calista
-49688	6	Terra da Saudade	Mayra Andrade
-49689	3	Terrible Love	Birdy
-50410	2	#23	Dolu Kadehi Ters Tut
-50605	6	Anugerah Terindah	Regina
-50790	2	Bin Tere - Reprise	Shekhar Ravjiani, Vishal-Shekhar
-51256	5	Dias da Juventude	Terno Rei
-51401	2	Ehi Ena Feggari Apopse	Pashalis Terzis
-51729	2	Girls Lie Too	Terri Clark
-52351	4	Kemenangan Terjadi Di Sini / Engkau Raja	Franky Kuncoro, Sidney Mohede
-52889	2	Nattpojken & Dagflickan	Anna Ternheim, kent
-53976	4	Terbang	Kotak
-53977	9	Terminal - Widescereen	Rupert Holmes
-53978	4	Terra	Tanxugueiras
-54508	5	We Will Go	Isa Fabregas, Teri Sambajon-Ho, Victor Asuncion
-54745	2	小城故事 - 電影「小城故事」主題曲	Teresa Teng
-55597	5	Culpa	O Terno
-55663	3	Demente	Annette Moreno, Tercer Cielo
-56294	3	Har Zulm Tera Yaad Hai	Sajjad Ali
-56305	2	Hati Yang Terluka	Broery Marantika
-56520	2	I Just Wanna Be Mad	Terri Clark
-56862	2	la carga blanca	Los Alegres De Teran
-56906	5	La Zona del Terror	Sekta Core
-57084	2	Lord of All	Teri Sambajon-Ho, Victory Worship
-57134	1	Loving Design	Iya Terra, Jacob Iosia
-57210	5	Mataku Tertuju PadaMu	Angel Pieters
-57290	2	Minne menee, mistä tulee	Suvi Teräsniska
-57708	4	Outer Space	Iya Terra, Stick Figure
-58096	3	Saat - Saat Terindah	Rama Band
-58171	3	Seed Of Memory	Terry Reid
-58268	3	Sininen uni	Arttu Wiskari, Suvi Teräsniska
-58574	6	Terlambat	Adera
-58575	2	Terug over de Maas	C.V. de Kapotte Kachels
-59056	4	Wanita Terakhir	Fattah Amin
-59264	6	Yang Terakhir Di Hatinya	Judika
-59462	5	Aku Tergoda	Five Minutes
-59604	2	Anugerah Terbesar	Maria Shandi
-59798	2	Beni Yordun	Dolu Kadehi Ters Tut
-59822	3	Beyler	Dolu Kadehi Ters Tut
-59961	4	Bunga Terakhir	Bebi Romeo
-60993	3	Hal Tersulit	Flanella
-61199	3	Hyvin hiljaa	Suvi Teräsniska
-61217	3	I Can Swing My Sword!	TeraBrite, Tobuscus
-61365	7	If I Could Build My Whole World Around You	Marvin Gaye, Tammi Terrell
-61716	2	Lapin äidin kehtolaulu	Suvi Teräsniska
-61959	3	Luzes de Natal	Terno Rei
-62585	6	Pesto (Ternet Ninja)	Anders Matthesen
-62874	3	Rough Terrain	Born Without Bones
-63335	2	Tak Terkalahkan	Bondan Prakoso, Fade2Black
-63386	1	Terang Dalam Gelapku	Ungu
-63387	3	Terapia De Amor Intensiva	Soda Stereo
-63388	2	Tere Jaisa Yaar Kahan	Kishore Kumar
-63389	3	Tere Liye	Ankit Tiwari, Mithoon
-63390	4	Teri Meri Ladayi	AKASA, Maninder Buttar, MixSingh
-63391	2	Terimalah Sayang Cintaku Seadanya	ARROW
-63392	3	Terlalu Indah	The Rain
-63393	3	Terlena	Ikke Nurjanah
-63394	2	Terma	Giorgos Mazonakis
-63395	4	Terrapin Station Medley	Grateful Dead
-63396	4	Terserah	Slank
-63397	4	Terug Bij Af ft. Ronnie Flex	FLEMMING, Ronnie Flex
-63398	3	Terug Naar De Kust	Maggie MacNeal
-63493	2	The Longer The Waiting (The Sweeter The Kiss)	Anna Ternheim, David Ferguson
-64224	2	A Tear Fell	Teresa Brewer
-64359	1	Amarillo Highway (for Dave Hickey)	Terry Allen
-64382	2	Anaranjado - Mas Allá De La Ternura	Los Changos
-64450	5	Ases y Tercia de Reyes	Juan Gabriel
-64574	4	Belum Terlambat	Padi
-64650	4	Bless Up	Iya Terra, Karim Israel, Kennedy Peneueta-PeaPea
-64895	3	Chasing The Sky	Empire Cast, Jussie Smollett, Terrence Howard
-64907	3	Chew Me Up	Saint Asonia, Terrible Johnny
-64925	4	Chroma	EMELINE, Pixel Terror
-64967	4	Come First	Terror Jr
-66226	3	I Wanna Do It All	Terri Clark
-67264	4	No Estoy Solo	Tercer Cielo
-67346	3	Now That I Found You	Terri Clark
-67981	3	Segalanya Ku Terima	Illusi
-68420	3	Taivas lyö tulta	Teräsbetoni
-68494	2	Tera Zikr	A.M. Turaz, Rakesh Pandit, Sanjay Leela Bhansali
-68495	4	Terasing	Dato' Sudirman
-68496	2	Tere Mere Sapne Ab Ek Rang Hain	Mohammed Rafi
-68497	2	Teri Stuti Mein Karu	Joseph Raj Allam
-68498	3	Terima Kasih Ayah	Adiba, Opick
-68499	2	Teringin	Shima
-68500	3	Terlalu Lelah	Evo
-68501	5	Terrifyer	AJJ
-68505	2	Tetap Tersenyum Kawan	Dhyo Haw
-68794	3	Todo Terminó	Alejandro Fernández
-69408	5	93	Terno Rei
-69507	3	Aku Patut Membenci Dia	Tere
-69602	3	Amor-Perfeito	Terno Rei
-69652	3	Anugerah Terbesar	True Worshippers
-70169	4	Cinta Abadi Yang Terluka (C.A.Y.T)	Flanella
-71032	3	Glorify Thy Name	Terry Clark
-71317	5	Holy Are You Lord	Terry MacAlmon
-71646	3	Ingrato Amor	Los Alegres De Teran
-71702	8	It Takes A Man And A Woman	Teri DeSario
-72255	3	Maaf Aku Terlalu Mencintainya	Kerispatih
-72741	3	Nyali Terakhir	Glenn Fredly
-72743	3	Nyt kerron mä sulle lapseni	Suvi Teräsniska
-72996	3	Pilvipeiton alla	Suvi Teräsniska
-73320	3	Salam Terakhir	Dato' Sudirman
-73646	6	Sorte Ainda	Terno Rei
-73917	2	Terminal Tirtonadi	Didi Kempot
-73918	3	Ternyata Cinta	Anji
-73919	2	Terrible Hands	Soda Blonde
-73920	5	Terrify the Dark	Skillet
-73921	5	Terry's Taxidermy	Teddy Hyde
-73922	4	Terus Mencintaimu	Wanns Ahmad
-73923	2	Terwijl Jullie Nog Bij Me Zijn	Ali B, Ruben Annink
-74081	4	The Riddle	Terry Mann
-74726	2	Yang Terlupakan	Dhyo Haw
-76711	2	Gypsy Girl	E.N Young, Iya Terra
-77082	3	I'm In Love (w/ Ian Alxndr)	Ian Alxndr, Terrian
-77413	5	Kau Terlebih Besar	WTC Worship
-77436	7	Kenikmatan Tersendiri	Utha Likumahuwa
-77888	3	Marching On	Iya Terra, Jesse Royal
-78042	2	Moneda Sin Valor	Los Alegres De Teran
-78307	3	O Inferno Vai Ter Que Esperar	Rosa Tattooada
-78711	5	Putus Terpaksa	Ziana Zain
-78850	6	Roda Gigante	Terno Rei
-79456	5	Suojelusenkeli	Suvi Teräsniska
-79568	3	Terapeut	Pavel Callta
-79569	3	Terlalu Cepat Mencintaimu	Keyla
-79570	3	Terra	Eugenio In Via Di Gioia
-79571	2	Territory Time	Tom Curtain
-79572	4	Tersimpan Di Hati	Eka Gustiwana, Prince Husein, Sara Fajira
-79881	2	Trailers	Terno Rei
-80130	3	Wash Away	Iya Terra
-80262	2	Which Way You Goin', Billy?	Susan Jacks, Terry Jacks, The Poppy Family
-80311	2	Wise Man	The Terrys
-80392	5	You Deserve the Glory	Terry MacAlmon
-81968	2	Estava Ali	Terno Rei
-82248	3	Gimme a Ride to Heaven Boy	Terry Allen, The Panhandle Mystery Band
-83237	2	La terre est ronde	Orelsan
-84309	3	Perjalanan Terindah	Aska Pratama, Hoolahoop
-84467	2	Raaz Tera Mera	Akanksha Sethi
-84685	2	Sang Hoon Tere	Bhuvan Bam
-84734	2	Sebelum Kau Terlelap	Dewa 19
-85130	5	Strange Terrain	Circa Survive
-85254	2	Talk	Devvon Terrell, Futuristic, Tech N9ne
-85300	4	Teratai Layu Di Tasik Madu	Fauziah Latiff
-85301	4	Teresa	Max Gazzè
-85302	5	Terindah Saat Aku Mencintaimu	Kerispatih
-85303	4	Terra Mia	Pino Daniele
-85304	2	Terrapin	Syd Barrett
-85305	2	Terrible Love	The National
-85306	2	Terserah	Joe Mellow Mood, Steven Jam
-85704	6	Tuhan Yang Tak Terbatas	Jason
-85900	4	Wanita Terbahagia	Bunga Citra Lestari
-86158	5	Yang Terindah Hanyalah Sementara	Erra Fazira
-86206	1	You're Easy On The Eyes	Terri Clark
-86245	2	Zahir Tak Terucap	Nash
-86852	3	Bintang Terindah	Angga Candra
-87428	3	Dean	Terry Reid
-87671	5	Ease & Grace	Iya Terra
-88268	3	Hal Terbesar	Armada
-88733	3	I Sing Praises	Terry MacAlmon
-89600	1	Maka Tersenyumlah	Monkey Boots
-90230	5	Oogoe Diamond (Teriakan Diamond)	JKT48
-90373	5	Perpisahan Terasing	KRU
-91497	2	Terbaik Terbaik	Dewa 19
-91498	2	Terbang Tunduk	Fynn Jamal
-91499	2	Teri Aaradhana Ho	Allen Ganta, Bridge Music, Philemon Anand
-91500	2	Teri Ay	Umer Farooq
-91501	6	Teri Meri Kahani	Ananya Birla
-91502	3	Teringat Selalu	Tetty Kadi
-91503	4	Terlalu Indah	Cokelat
-91504	2	Terminal B	070 Shake
-91505	1	Termiskin Di Dunia	Hamdan Att
-91506	3	Terms of Surrender	Hiss Golden Messenger
-91507	5	Terpikat Senyummu	Idgitaf
-91508	2	Terrible Things	Ashley McBryde, Halestorm
-91509	4	Terzo Cuore	Leo Gassmann
-92034	3	Ungu (Tak Terulang)	Ungu
-92104	5	Viento 'e terra	Pino Daniele
-92453	5	Yang Termulia	GMS Live
-92774	3	Alexander the Great vs Ivan the Terrible	Epic Rap Battles of History
-94044	4	Dosa Termanis	Tere
-94117	5	Een Stap Terug	Miss Montreal
-94836	6	Hento kuiskaus	Suvi Teräsniska
-95473	2	Kackerlacka	Terra 
-95498	2	Kau Harus Terima	Armada
-95504	3	Ke Bin Tere	Mithoon
-96029	9	Ma L'Amore No	Lina Termini
-96098	3	Mantan Terbaik	Govinda
-96173	3	Menunggu Bintang Terang	Closehead, Ink Rosemary
-96278	2	Mon terroriste	Saez
-96849	2	Pertama Dan Terakhir	Rusty Blade
-96914	1	Poliahu	Teresa Bright
-97815	6	Sugar	Terror Jr
-97977	2	Terciopelo	Hazel
-97978	3	Terdalam	Andra & The Backbone
-97979	5	Terobsesi	Rocket Rockers
-97980	3	Terra do Nunca	Forfun
-97981	2	Terra Firme	Barney Keen, Benjamim
-97982	2	Terrified	Terror Jr
-97983	5	Tersiksa	Putera Band
-97984	3	Terveiset sinne taivaaseen	Ilpo Kaikkonen
-97985	2	Terveisin Doris	Mariska
-98059	6	The Eco-Terrorist In Me	Rise Against
-98181	8	The Scorpion and the Frog / Trust Me	Jessica Lowndes, Marc Senter, Terrance Zdunich
-98316	5	Till I Waltz Again With You	Teresa Brewer
-98472	3	Tuhan Tak Terbatas	Sound of Praise
-98673	6	Wanneer zie ik jou terug	K3
-98993	2	Yeshu Tere Kareeb	Mark Tribhuvan
-99119	2	雨夜花 - 台語	Teresa Teng
-99128	6	12 Tahun Terindah	Bunga Citra Lestari
-99150	1	#21	Dolu Kadehi Ters Tut
-99717	5	biarkan aku tertidur	Isyana Sarasvati
-99738	4	Birds	Terrence Williams Jr., Thomas Sanders
-100114	3	Cinta Terbaik	Aisyahrani, Syahrini
-100314	5	Dad - #heimkommen	Neele Ternes
-100605	1	Dreamer	Terry Oldfield
-100686	2	El Color de la Chacarera	Dúo Terral, Horacio Banegas
-100834	3	Exagerado Amor	Tercer Cielo
-101397	3	He Who Began A Good Work In You	Terry Clark
-101433	2	Heile Livet	Terje Tysland
-101890	6	In All My Dreams I Drown	Jessica Lowndes, Terrance Zdunich
-101929	2	Insan Terhina	Khalifah
-101936	2	Internet	Terno Rei
-102130	2	Kaitseta	Terminaator
-102143	4	Kau Yang Terindah	Robert & Lea Sutanto
-103045	5	Mr. Mistoffelees	"Cats" 1983 Broadway Cast, Andrew Lloyd Webber, Terrence Mann
-103292	2	Nota Terakhir	Alleycats
-103325	3	O Cio Da Terra	Milton Nascimento
-103363	3	Ojos De Terciopelo	Sumo
-104795	2	Terbesar dan mulia	NDC Worship
-104796	1	Tere Liye	Sachin Gupta
-104797	2	Tere Mere Honthon Pe	Anand Bakshi, Babla Mehta, Lata Mangeshkar
-104798	3	Terrorystan	Farben Lehre
-104799	4	Tersesal	J-Rocks
-104800	3	Terve, Sirkka Lautamies	J. Karjalainen
-105003	5	The Rum Tum Tugger	"Cats" 1983 Broadway Cast, Andrew Lloyd Webber, Terrence Mann
-105140	1	Tiba Tiba Terjadi	Morfem
-105435	2	Victory Chant (Hail Jesus You're My King)	Terry Clark
-105602	3	What Color Is Love	Terry Callier
-106018	4	A Short Term Effect	The Cure
-106094	10	Ain’t Nothing Gonna Keep Me From You	Teri DeSario
-106304	4	Apapun Yang Terjadi	Welyar Kauntu
-106305	6	Apapun Yang Terjadi	Utopia
-106348	2	Assis par terre	Louisy Joseph
-107090	2	Coming to Terms	Carolina Liar
-107239	5	Dalla terra all'universo	Ditonellapiaga
-107682	1	Emotional Girl	Terri Clark
-108079	3	Get Me Golden	Terraplane Sun
-108982	2	In the Devil's Territory	Sufjan Stevens
-109113	2	Jaisi Teri Marzi	Amit Trivedi, Bhanu Pratap Singh, Harshdeep Kaur
-109255	3	Kerana Terluka	Nurul
-109651	2	Los términos de mi rendición	Bunbury
-109741	3	Lovers Never Say Goodbye	Anna Ternheim, Weeping Willows
-109915	4	Melhor do Que Parece	O Terno
-109947	3	Mi Terrible Soledad	Charlie Monttana
-110499	4	Oniro Mou	Padé, Yianna Terzi
-110853	5	Pyar Tere Da Asar	Gurnazar, Prabh Gill
-111100	5	Saat Terindah	Sudirman Worship
-111302	4	She Didn't Have Time	Terri Clark
-111450	2	So Terlambat	Gunawan, Shella Marcela
-111881	3	Teresa	Shordie Shordie
-111882	1	Teri Yaadein	Lucky Ali
-111883	3	Terminal Paradise	Big Thief
-111884	4	terrified	isaac gracie
-111885	4	Territories	Rush
-111886	5	Tersenyumlah	Teenebelle
-111887	5	Terus Mencintai	Siti Nordiana
-112125	5	The Tension And The Terror	Straylight Run
-112301	3	Todo Cambia (Y Todo Se Termina)	Diego Torres
-113214	3	A Terrible Ride	Justin Huertas, Kirsten Delohr Helland, Lizard Boy Original Cast
-113786	4	Bila Terasa Rindu	Dafi
-113789	5	Bimbang Serumpun Kasih Terbuang	Eye
-114263	3	Come Holy Spirit	Terry MacAlmon
-114640	3	Dioses de Terciopelo	La Renga
-115138	4	Figli della terra	Eros Ramazzotti, Jovanotti
-115949	4	I'm A Terrible Person	Rooney
-116436	3	Kenangan Terpendam	Repvblik
-116897	5	Love & Respect	Iya Terra
-117018	1	Many Rhythms One Sound	Iya Terra
-117435	2	Night Terror	Laura Marling
-117915	4	Pivete	Terno Rei, Tuyo
-118198	5	Retrovisor	Terno Rei
-118415	2	Schmetterling	Skinhead Black, Terrorgruppe
-119193	2	Tere Paas	Yeshua Ministries
-119194	3	Teri Kami	Akhil
-119195	5	Terra	Caetano Veloso
-119196	5	Terra Seca	Fernando Iglesias
-119197	3	Teruslah Bermimpi	Ipang
-119700	2	Tresna Terlarang	Lebri Partami
-119975	1	Walking Aimlessly	Anna Ternheim
-120175	5	Whether Terrified or Unafraid	'68
-120855	5	Appreciation	Terror Jr
-121553	3	Cinta Terlarang	Mahkota
-121654	4	Compagna Teresa	Il Teatro Degli Orrori
-121810	5	Dan Ternyata	Kerispatih
-121875	3	De Dag Dat Het Zonlicht Niet Meer Scheen	John Terra
-122275	1	El Tercero De La Foto	Ska-P
-122810	3	Gizemli Gizem	Dolu Kadehi Ters Tut
-123722	4	Isabella	Terno Rei
-123772	4	Jalan Terus	Afgan
-123899	5	Kaisa Tera Pyaar Hai	Sheldon Bangera
-124595	5	Masih Tetap Tersenyum	Padi
-124737	4	Missä miehet ratsastaa	Teräsbetoni
-124857	5	My God and King	Terry MacAlmon
-125466	5	Perseverance	Terrorvision
-125653	2	(Put Another Nickel In) Music! Music! Music!	Teresa Brewer
-126795	2	Teratai	Sweet Charity
-126796	2	Terbaik Bagimu	Dato' Sri Siti Nurhaliza
-126797	2	Tere Jaisa	Kamakshi Khanna, Vaibhav Bundhoo
-126798	4	Terluka	Padi
-126799	2	Terrible Thing	The Killers
-126800	4	Terrien	Emma Peters
-126801	3	Teruslah Bernyanyi	Padi
-127613	2	Waktu Tersisa - KLakustik	Kla Project
-128092	7	You've Got What It Takes	Marvin Gaye, Tammi Terrell
-128181	3	13 Sammu	Terminaator
-128262	2	Aajkal Tere Mere Pyar Ke Charche	Sanah Moidutty, Sanam
-129026	2	Bukan Yang Terbaik	Adzrin
-129085	3	Cahaya Terang	Sheila On 7
-129287	3	Cinta Terakhir	Gigi
-129877	4	Drinkin' Terms	Cody Purvis
-130345	3	For the Lord Is Holy	Terry MacAlmon
-130408	3	Frutto della nostra terra	Francesco Buttazzo, Greg Studio Ensemble, Gregorio Puccio
-131748	4	Kleine Biere	Daily Terror
-131820	2	La Lluvia Terminó	Los Iracundos
-132509	5	Mi Tercer Amor	Victor Yturbe "El Piruli"
-133118	3	One Life	Cas Haley, Iya Terra, Satsang
-133386	2	Pintu Terakhir	Radja
-133464	5	Prabhu Tera Pyaar	Virendra Patil
-134659	5	Take Me Serious	Devvon Terrell
-134702	5	Te Fuiste	Los terribles Del Norte
-134749	4	Tera Mera Pyar Amar	Lata Mangeshkar
-134750	3	Tera Naam	Sajjad Ali
-134751	5	Tera Pyaar	Bridge Music, Hemant Sharma, Philemon Anand
-134752	4	Terms And Conditions	Chet Faker
-134758	2	Thank You Jesus	Terry Clark
-135328	3	Tulkoon joulu	Suvi Teräsniska
-135454	3	Untukmu Tercinta	Kangen Band
-135755	1	When You Were Mine	Night Terrors of 1927, Sa-Ra, Tegan
-138052	5	El Dios de Lo Extraordinario	Inlight, Tercer Cielo
-138176	2	Even So	Terry MacAlmon
-138243	2	Fall	The Terrordactyls
-138934	3	Heaven Wasn't Made for Me	Terror Jr
-139715	3	Jättiläinen (Vain elämää kausi 12)	Suvi Teräsniska
-139830	3	Kau Terindah	Aliando
-139983	4	La nuit des parachutes	Terrenoire
-140651	3	Mengapa Ini Yang Terjadi	Tere, Valent
-140795	4	Monsters in Your Bedroom	Tertia May
-142747	2	Superlungs My Supergirl	Terry Reid
-142925	1	Terhenti Di Sini	Asfan
-142926	2	Teri Galiyon Mein	Mohammed Rafi
-142927	2	Teri Meri Kahani	Bhuvan Bam, Permanent Roommates
-142928	7	Terra Nova	James Taylor
-143131	8	The Onion Song	Marvin Gaye, Tammi Terrell
-143881	2	We All Walk Our Own Roads	Iya Terra, Trevor Hall
-144715	3	Always Take You Back	Night Terrors of 1927
-145792	2	Cover Me	Terry MacAlmon
-145815	3	Creepers Are Terrible	Abtmelody
-146451	3	Entre Tu y Yo	Tercer Cielo
-146744	3	Forever J	Terry Hall
-146882	2	Girl!	Terror Pigeon
-148041	5	Jis Gali Mein Tera Ghar	Mukesh
-148181	5	Kinjirareta Futari - Dua Orang Yang Terlarang	JKT48
-148244	4	L'ultimo giorno della Terra	Thegiornalisti
-148381	5	Laymen's Terms	Lagwagon
-148838	4	Malam Terakhir	Elvy Sukaesih, Rhoma Irama
-149115	3	Montague Terrace (In Blue)	Scott Walker
-149363	3	No Hurry	Terra Lightfoot
-149689	5	Out of the Dark	Terminal Choice
-149861	3	Piscine hors terre	Les Trois Accords
-150061	4	Quiet Night	Anna Ternheim, Fleshquartet
-150502	2	Seventeen	Anna Ternheim, Johnossi
-150919	5	Stand Strong	Iya Terra
-151141	2	Tak Terukur KasihMu Yesus	Mission Singers, Pdt. Dr. Ir. Niko Njotorahardjo
-151261	1	Tera Mujhse	Kishore Kumar, R. D. Burman, Sushma Shrestha
-151262	3	Tercer Cielo	Sonnus
-151263	5	Tere Bina Zindagi Se	Kishore Kumar, Lata Mangeshkar
-151264	5	Tere perestroika	J.M.K.E.
-151265	2	Tere Siva	Ram Sampath, Tarannum Malik Jain
-151266	3	Teri Mitti	Manoj Muntashir, Parineeti Chopra
-151267	10	Terik Lampu Kota	Senandung
-151268	4	Terjamah Yang Lain	Sheila On 7
-151269	4	Terlalu Rindu	Eleena Harris
-151270	5	Terpanah Asmara	Bunga Citra Lestari
-151271	5	Terpesona	Isyana Sarasvati, gamaliél
-151272	2	Terraplane Blues	Robert Johnson
-151273	5	Terrible Love	Boston Manor
-151274	3	terrible person	Johnny Orlando
-151275	3	Terror in the Canyons (The Wounded Master)	Phosphorescent
-151276	2	Terry's Song	Bruce Springsteen
-151793	2	Torm	Terminaator
-151980	6	Unless You Care	Terry Black
-152745	2	A Little Gasoline	Terri Clark
-153403	2	Bin Tere Kya Hai Jeena	Jawad Ahmad
-153938	5	Con Tu Misma Moneda	Los terribles Del Norte
-156185	3	Jab Tere Sheher Se	Ali Zafar
-156474	2	La terza guerra mondiale	The Zen Circus
-157149	4	Metallisydän	Teräsbetoni
-157227	6	Miten sydämet toimii? (Vain elämää kausi 12)	Suvi Teräsniska
-157230	2	Mjelle	Terje Nilsen
-158036	3	Pilihan yang Terbaik / Kagum akan Engkau	Franky Kuncoro
-158697	2	Semuanya Sudah Terlambat	Shidee
-159410	3	Tere Bin	Raghav Chaitanya
-159411	3	Teristimewa	Raisa
-159412	5	Terlambat Sudah	Hanin Dhiya
-159413	6	Terminal	MNQN
-159414	3	Terra Endins	Manu Chao, Txarango
-159415	5	Terrible! How Terrible For The Great City!	As Cities Burn
-159416	1	Terrified	The Rural Alberta Advantage
-159417	3	Terrified	Story Of The Year
-159418	4	Terrorismo Policial	RIP
-159419	2	Terry	Twinkle
-159465	2	The Ballad of Terrasen	Victoria Carbol
-159956	4	Tre Metri Sotto Terra	Galeffi
-160130	2	Uusi aamunkoi	Suvi Teräsniska
-160183	3	Viimeinen tuoppi	Teräsbetoni
-160853	2	20 Minuts d'Espera	Teràpia de Shock
-161323	7	At the Airport Terminal	Bill Wurtz
-161760	3	Bumi Terindah	Alffy Rev, Farhad
-161855	4	Candilejas - The Terry Theme	José José
-161951	3	Charno Mein Tere	Amit Kamble
-162315	4	De sudor y ternura	Lucybell
-162392	5	Detta Huset	Terra 
-162737	2	Encuentros cercanos del tercer sexo	El Tri
-163539	4	Hei mummo	Suvi Teräsniska
-163691	3	Homenatge a Teresa	Ovidi Montllor
-163778	5	Humble Yourself	Iya Terra
-163947	2	I Love to Love You Lord	Terry MacAlmon
-164586	2	La terre ferme	Luke
-165413	3	Movement	Iya Terra
-166542	3	Roop Tera Mastana	Kishore Kumar
-167381	2	Tak Terbatas KuasaMu	IFGF Praise
-167488	3	Tere Bin Nahin Lagda	Nusrat Fateh Ali Khan, Partners in Rhyme
-167489	5	Terhukum Rindu	Andika Mahesa
-167490	3	Termosen	Eddie Meduza
-167491	4	Terrified	Guster
-167492	3	Territorio Caníbal	Skay Beilinson
-168226	3	Un terrain en pente	Alain Souchon
-168400	1	Wahan Kaun Hai Tera Musafir	S. D. Burman
-168831	4	Yang Terbaik	Sari Simorangkir
-169641	3	Bang Bang (My Baby Shot Me Down)	Terry Reid
-170257	4	Cinta Masih Bisa Tersenyum	Ada Band
-170818	3	Donde Termina el Asfalto	Coqui Sosa, Mercedes Sosa
-171153	2	Everytime I Cry	Terri Clark
-172619	6	In the Presence of Jehovah	Terry MacAlmon
-172758	2	Jangan Bimbang Walau Galau - Terus Berlari	Lyla
-172788	4	Jessicas sang (Ternet Ninja)	Anders Matthesen
-173086	4	La Terminal	Pol 3.14
-173087	1	La Tertulia	Chava Flores Con Mariachi Azteca Y Grupo La Miel
-173417	3	Looking For Some Light	Iya Terra, Kyle Ahern
-173600	5	Maine Tere Liye	Mukesh
-173677	2	Masih Aku Terasa	Gersang
-173684	5	Mataku Tertuju PadaMu	Pdt. Dr. Ir. Niko Njotorahardjo
-173804	5	Miguitas de ternura	Alberto Cortez
-173821	3	Mimpi Terindah	TOFU
-174788	3	Pretty	Terror Jr
-175221	2	Sar Jo Tera Chakraye	Mohammed Rafi
-176038	4	Taivas sylissäni	Suvi Teräsniska
-176150	5	Terbang Helang	Datuk Sharifah Aini
-176151	4	Terciopelo y Piedra	Camilo Sesto
-176152	5	Teri Tarah	Nikhil D'Souza
-176153	2	Teri Yaad	Jal -The Band
-176154	2	Teri Yaad	Ankur Tewari, The Ghalat Family
-176155	2	Terima Kasih	Loving Born
-176156	2	Terima Kasih	IamNeeta
-176157	2	Terminal Cinta	Samudera
-176158	3	Terrible Times	Bantams
-176159	5	Terrific	Drake Bell
-176322	5	The Inquiry of Ms. Terri	The Dear Hunter
-177482	5	Wrath of the Termite King	The Scary Jokes
-177504	3	Yang Tersayang	Imam S Arifin, Nana Mardiana
-177825	5	Aajkal Tere Mere Pyar Ke Charche	Mohammed Rafi, Suman Kalyanpur
-177903	3	Alasan Aku Tersenyum	Still Virgin
-177910	4	Algo No Ha Terminado	Mi Amigo Invencible, Ruzzi
-177945	3	All I Need For Christmas	Terrian, TobyMac
-178230	3	Atentado Terrorista	I.R.A. Infexion Respiratoria Aguda
-178382	4	Beautiful Terrible Cross	Selah
-180969	5	I Came to Worship You	Terry MacAlmon
-181443	5	Is er een ander (tussen jou en mij)?	John Terra
-181674	3	Kaikki joiden jäljet säästin	Suvi Teräsniska
-181686	4	Kapal Terbang Kertas	Exists
-181865	2	La terra trema, amore mio	Ligabue
-181866	3	La terre tournera sans nous	Alain Barrière
-181880	3	Lambaian Terakhir	Imam. S. Arifin
-182251	2	Louvor e Glória	Ministério Sarando a Terra Ferida
-182363	4	Madre terra	Grazia Di Michele
-182517	3	Menghapus Yang Terukir	Mytha Lestari
-182674	4	More Love	Iya Terra
-184906	4	Tak Melebihi Kekuatanku / Kau Terlebih Besar (Medley)	Jeffry, Kezia Azaria, WTC Worship
-184908	4	Tak Pernah Terlambat	Veren
-184956	4	Talkin’ Baseball® (Willie, Mickey And “the Duke”)	Terry Cashman
-185034	1	Tera Rahun	Dj Ruchir, Ronit Vinta
-185035	3	Terbaik Untukmu	CAPTIVATE
-185036	4	Terluka	Kotak
-185037	3	Terra Degli Uomini	Jovanotti
-185038	2	Terra Rossa	Ultima Frontiera
-185039	2	Terrain vague	BB Brunes
-185040	2	Terraplane '99	Madrugada
-185041	2	Terre inconnue	Black M, Madame Monsieur
-185042	3	Terri	UFO
-185043	5	Terrified	KONGOS
-185044	1	Tersenyumlah	Lyla
-185045	2	Tersname	Kaan Tangöze
-185046	6	Terug	Eefje de Visser
-185084	6	That's Where I Went Wrong	Susan Jacks, Terry Jacks, The Poppy Family
-185387	3	The Thing About Love	Matt Terry
-185561	3	Titanic Terrarium	The Tragically Hip
-186472	2	You Bring Out The Boogie In Me	Brownie McGhee, Sonny Terry
-186848	2	Ainult sina võid mu maailma muuta	Terminaator
-187109	1	Antonte vinte	Terbutalina
-187164	2	Askes farvelsang (Ternet Ninja)	Anders Matthesen
-187210	5	Az Ember Tervez	Tankcsapda
-187250	3	Bad Actress	Terrorvision
-187693	2	Bunga Teratai	Asep Irama
-187951	3	Cielo e terra	Nek
-188043	3	Come Together	Primal Scream, Terry Farley
-189369	3	God You're So Good	Terry Clark
-189691	1	Hemp Cultivation Acoustic	Iya Terra
-190046	6	I'll Touch a Star	Terry Stafford
-190959	3	Les terres de la Couronne	Patrice Michaud
-191099	5	Little White Bars	Terror Jr
-191502	3	Mi Destino	Tercer Cielo
-191687	4	Muurame	Terri
-193532	2	Star Six Seven	Terrorbyte
-193835	3	Tambor Del Monte	Terror/Cactus
-193916	4	Teray Saath	Ali Noor
-193917	3	Terdiam Sepi 2	Nazia Marwiana
-193918	3	Tere Khushboo Mein Base Khat	Jagjit Singh
-193919	2	Teri Khaamiyan	Akhil
-193920	2	Terminus	Urma
-193921	2	Ternyata	Estrella
-194175	3	The Path of Thorns (Terms)	Sarah McLachlan
-194295	2	The World Needs A Drink	Terri Clark
-194791	3	Vestido de Ternura	Arturo Giraldo Jr.
-194835	2	Volver a la Ternura	Iván Ovalle
-195344	5	Yang Terbaik	Maria Simorangkir
-195794	9	All Hail the Brain / Terminal Illness	13 Original Broadway Cast, Aaron Simon Gross, Eric Nelsen
-196193	2	Ballaad Jimmyst	Terminaator
-196479	3	Boneka Tersayang	Slank
-196740	2	Caramel	Terror Jr
-197052	3	Cortez Sail	Terry Allen
-197295	3	Dejate	Tere Larrain
-197644	2	El Canto del Tero Tero	Chaqueño Palavecino
-198183	2	Gham Ka Khazana Tera Bhi Hai Mera Bhi	Jagjit Singh, Lata Mangeshkar
-198699	2	Holding Your Tongue	Terror Jr
-199128	2	Iemand heeft je pijn gedaan	John Terra
-199866	3	Lembaran Terakhir	Datuk Ahmad Jais
-199935	3	Levande	Terra 
-200264	5	Main Pyar Hoon Tera Jaane Na Tu	Sonu Nigam
-200615	4	Muinheira de Costa	Terbutalina
-200968	2	Novocaine	Night Terrors of 1927
-201354	3	Pettävällä jäällä	Oskari Teräsniska, Suvi Teräsniska
-201687	6	Ricochet (Rick-O-Shay)	Teresa Brewer
-201845	4	Sail Away	Brownie McGhee, Sonny Terry
-202705	4	Tämä maailma tarvitsee rakkautta	Suvi Teräsniska
-202772	3	Tera Raha	AMAN
-202773	3	Terceiro	Ultraje a Rigor
-202774	2	Tere Ghar Ke Samne	Lata Mangeshkar, Mohammed Rafi
-202775	3	Terima Kasih	Endank Soekamti
-202776	6	Tersendiri	Ramli Sarip
-202777	5	Tersiksa Lagi	5 Wanita
-202778	6	Terug naar Eden	Eline Bakker, Reyer, Talitha Govers
-203115	2	The Terrors of Nightlife	Dax Riggs
-203215	6	This Guy's in Love with You	Terry Hall
-203339	2	Todo Termino Asi	Binomio de Oro de América
-203656	3	Varpunen jouluaamuna	Suvi Teräsniska
-203692	3	Vihaton	Suvi Teräsniska
-204750	2	Amara terra mia	Domenico Modugno
-204872	4	Apa Yang Kan Terjadi?	Eclat Story
-205694	4	Cinderella Wa Damasarenai - Cinderella Tak Akan Tertipu	JKT48
-205973	7	Cuando Termina Un Amor	Riccardo Cocciante
-206124	2	Death of the Last Stripper	Terry Allen, The Panhandle Mystery Band
-206434	4	É Terça-Feira	Sergio Godinho
-207091	4	Go	Grant Terry
-207287	4	Hanes Eldon Terrace	Daniel Lloyd A Mr Pinc
-207643	6	hungoverheadcrack	Terror Jr
-208222	2	Jeevan Se Bhari Teri Ankhen	Kishore Kumar
-208380	3	Kembang Terhalang	Gamma
-208418	2	Kita Terpaksa Bermusuhan	Slam
-208528	4	La Terre Tremblante	Dirk Powell, Marco Beltrami
-208907	2	Loomade Farm	Terminaator
-208917	2	Lorelie-Marie	Anna Ternheim
-209979	1	One Of The Guys	Terri Clark
-210178	3	Pencuri Hati	Tere
-210826	3	Say It's Possible	Terra Naomi
-211036	5	Shyam Teri Bansi Pukare	Aarti Mukherji, Jaspal Singh
-211617	3	Tak to teraz	Pogodno
-211657	2	Tangisan Yang Terakhir	Alda Rizma
-211731	3	Terdampar Di Hatimu	Five Minutes
-211732	4	Teresa	Sergio Endrigo
-211733	2	Terkesima	Noer Halimah, Rhoma Irama
-211734	3	Terrified	Mr. Sam & the People People
-211735	2	Terug Naar Nu	Glen Faria, Jaïr Faria
-212178	2	Three Mississippi	Terri Clark
-212587	2	Vastasmaja Aknad	Terminaator
-212618	1	Villiers Terrace	Echo & the Bunnymen
-212806	3	Western Terminal	Banner Pilot
-213377	3	A-OK (Everything's Perfect)	Terror Jr
-213416	2	Ab Tere Bin Jee Lenge Hum	Kumar Sanu
-213476	4	Agua viva	Tercer Cielo
-213893	3	Bajo el Cielo de Mantilla	Teresa Parodi
-214537	3	Cinta Terlarang	BIMBO
-214650	3	Concrete Sea	Terry Jacks
-215142	3	Down the Dream	Maggie and Terre Roche
-215248	5	Eens Kom Ik Weer Terug In Griekenland	Jannes
-215926	4	Good Friends?	Susan Jacks, Terry Jacks, The Poppy Family
-216021	2	Guyana Baboo	Terry Gajraj
-216805	2	IDK + IDC	Terror Jr
-217374	8	La terre et le père	Michel Jonasz
-217919	2	Maker	Terror Jr
-219541	1	Sballi Ravvicinati del Terzo Tipo (da Rewind)	Vasco Rossi
-220403	5	TER Centre	Tim Dup
-220404	4	Terbuai Asmara	Souljah
-220405	2	Tere Bina	Salman Khan
-220406	2	Terlingua Girl	Lillie Mae
-220407	2	Terminal	Jon Foreman
-220408	1	Terrible	The Tiger Lillies
-220409	2	Terug Van Weggeweest	Boudewijn de Groot
-221104	2	Truth	Terror Jr
-221793	4	Yamaguchi	Terror Jr
-221797	6	Yang Terbaik	Ari Lasso
-221958	3	Zero And Blind Terry	Bruce Springsteen
-222146	2	Abandonitis	Terry Allen, The Panhandle Mystery Band
-222302	1	Allein Gegen Alle	Terrorgruppe
-222879	2	Botas de terciopelo	Amaral
-223543	1	De Ramones a Terán	Los Invasores De Nuevo León
-223889	3	Dust and Bones	Night Terrors of 1927
-224128	5	Extra Terrestrial	No Hot Ashes
-224775	6	Have You	Terror Jr
-225412	2	Idk	Devvon Terrell
-225413	2	IDWT	Terror Jr
-225753	3	July	Terry Reid
-226377	5	Love Is a Terrible Thing	Marlon Williams
-226701	3	Mil Razones para Amarte	Grupo Ternura
-226731	3	Miriams sang	Kaptein Sabeltann, Terje Formoe
-226879	4	My House	Terrorvision
-226946	3	Nani Teri Morni Ko	Ranu Mukherjee
-227086	2	No, I Don't Remember	Anna Ternheim
-227149	2	Northern Girl	Terri Clark
-228257	3	Setan Tertawa	God Bless
-228816	2	Suddenly Single	Terri Clark
-229029	3	Terbang	TreeHill
-229030	3	Tercera guerra mundial	Yoly Saa
-229031	4	Tere Mar Khane Se	Ernest Mall
-229032	2	Teresa	Audrey Assad
-229033	7	Tereza My Love	Dan Fontaine
-229034	3	Terrenal	La Rondalla Motivos
-229035	2	Terribly Beautiful	Luke La Volpe
-229036	3	Territorios Libres	Loquillo Y Los Trogloditas
-229630	2	Trammipeatuses	Terminaator
-230146	2	What Have I Done	Anna Ternheim
-230186	1	When Christmas Comes Around	Matt Terry
-230424	3	Yang Terbaik	Hanin Dhiya
-230801	3	Älä tyri nyt (Vain elämää kausi 12)	Suvi Teräsniska
-231040	3	Anugerah Terindah Yang Pernah Kumiliki	Marcello Tahitoe
-231410	3	Black Cowboys	Terry Blade
-232659	4	El Uno Para El Otro	Tercer Cielo
-232719	1	Enfant terrible	Isolation Berlin
-233462	4	He Mirat Aquesta Terra - En Directe	Raimon
-233954	5	I Thought Of You Again	Susan Jacks, Terry Jacks, The Poppy Family
-234113	2	In My Next Life	Terri Clark
-234203	1	Is Fort Worth Worth It	Terri Clark
-234685	3	Le cul par terre	Miossec
-234982	3	Losers R Lovers	Terror Jr
-235907	3	On n'est pas seul sur la terre	Pascal Obispo
-236587	2	Rock'n'Roll (I Gave You The Best Years Of My Life)	Terry Jacks
-236805	3	Selamat Tinggal Terpuruk	Pas Band
-237604	3	Terbang	DEF-GAB-C
-237605	1	Terminal - Acoustic	Echosmith
-237606	3	Termini	Blue Virus, Jack Sapienza
-237607	2	Terremoto	Passiflora
-237608	2	Terrifying Nature	Jason Boland & The Stragglers
-237609	2	Terrorforming	The Howl & The Hum
-238341	2	Un Terremoto Por Vos	La Banda Sergio
-238942	2	Ya Never Know	Terraplane Sun
-239155	2	4B	Terminaator
-239489	4	American T.V.	Terrorvision
-239912	3	Beyond The Clouds	Susan Jacks, Terry Jacks, The Poppy Family
-240851	5	Do or Die	Terror Jr
-241342	6	Favorite Bitch	Terror Jr
-241957	5	Heartbreaks	Terror Jr
-242328	2	I Just Called To Say Goodbye	Terri Clark
-242589	3	Ik Weet Niet Waarom	John Terra
-242641	1	In Terms Of Love	SHeDAISY
-242915	2	Just The Same	Terri Clark
-243033	6	Kudapatkan Yang Terbaik	Regina Pangkerego
-243144	4	Lapsuusjoulut	Suvi Teräsniska
-243798	2	Mi gatico Vinagrito	Teresita Fernández
-243803	3	Mi tercer pie	Los Piratas
-244168	4	No. 8	Conway, Statik Selektah, Termanology
-244604	3	Pedro Canoero	Mercedes Sosa, Teresa Parodi
-244622	4	Permintaan Terakhir	Lela
-245321	3	Shine	Night Terrors of 1927
-245701	2	Stay with Me Baby	Terry Reid
-245716	2	Still A Beautiful Day	Anna Ternheim
-245999	2	Terakhir	Slank
-246000	3	Terangi Dunia	GMS Live
-246001	2	Tercapai	Elvy Sukaesih, Rhoma Irama
-246002	4	Tereza And Tomas	Bright Eyes
-246003	2	Terlambat	Koes Plus
-246004	5	Terrible Things	Dark Thoughts
-246005	3	Terry, Peter Y Yo	La Casa Azul
-246006	4	Terry's Inside	Paul Oxley's Unit
-246007	3	Tersenyum Dalam Tangis	Fajrian Amaliah, Silent Please
-246348	1	The Terrible Sea	The Rumjacks
-246581	7	Tonttu	Suvi Teräsniska
-246707	7	Tulus	Aril, Terry
-247325	9	Wir sind alle Terroristen	Barbara Peters, Georg Kreisler
-247436	1	Yesterdays	Clark Terry, Orchester Peter Herbolzheimer
-248684	3	Catching A Wave	Steve & Teresa
-248930	2	Cowboy Days	Terri Clark
-248978	3	Cuatro Milpas	Los Alegres De Teran
-248979	2	Cuentos De Terror	Expulsados
-249003	4	dalla terra a marte	rovere
-249164	4	Dhanya Tera naam	Sheldon Bangera
-249352	4	Dream	Terry Reid
-249577	3	Es Navidad	Tercer Cielo
-250452	6	Hiljaisuus	Suvi Teräsniska
-250769	2	I Love Your Presence Lord	Terry MacAlmon
-251013	3	In Terms of Two	Chicago
-251492	4	Lafaz Yang Tersimpan	Unic
-251756	5	Loner	Terror Jr
-252095	3	Men Who Dream	Mackenzie Brown, Remember Hymn, Teresa Brown
-252356	4	My Terrible Friend	The Pains Of Being Pure At Heart
-252384	3	Natal Terindah	Mauline Kauntu, Welyar Kauntu
-252969	4	Perjalanan Cinta (Terima Kasih Sayang)	Armand Maulana, Dewi Gita
-253156	3	Put The Bone In	Terry Jacks
-253607	5	Semua Yang Terlambat	Marcell
-253763	3	Sirpa (Vain elämää kausi 8)	Terhi Kokkonen
-254126	3	Sulla terra	Litfiba
-254321	3	Terca noche	Luis Eduardo Aute
-254322	2	Terlingua Sky	Gary P. Nunn
-254323	3	Terminal beauty	Les Rita Mitsouko, Serj Tankian
-254324	4	Terperangkap Dalam Sinaran	Hanafie Warren
-254325	4	Terrible Hands	12 RODS
-254954	1	Truckload of Art	Terry Allen
-255100	3	Untukmu Terkasih	Iwan Fals
-255682	3	Yang Terbaik	The Virgin
-257042	6	Cinta Yang Terhumban	Syed Sobrie
-257325	5	Dancing At the Terminal	The Icarus Account
-257677	3	Du og jeg	Janne Formoe, Kaptein Sabeltann, Terje Formoe
-258012	4	FFA	Terry Allen
-258544	5	Heal Me	Terry MacAlmon
-258990	2	I'm Gonna Love You Too	Terry Jacks
-259003	2	I'm So Lonely Here Today	Terry Jacks
-259598	6	Kleiner Terrorist	Fahnenflucht
-259707	1	La Terza Guerra Mondiale	Adriano Celentano
-259738	3	Land of my Fathers (Hen Wlad Fy Nhadau)	Bryn Terfel, Evan James, Gareth Jones
-259944	1	Little Bit	Terror Jr
-261103	1	Paradise	Terra Lightfoot
-261166	3	Personal	Terror Jr
-261634	3	Sahabat Terbaik	Sari Simorangkir
-262532	2	Tera Ghata	Gajendra Verma
-262533	3	Terlerai Janji	Exists
-262534	2	Terminals	Dowsing
-262535	9	Terre de France	Julien Clerc
-262536	3	Terug Bij Af - Lied	Harrie Jekkers
-262537	4	Terug naar de kust	Mama's Jasje
-262538	2	Terug Naar Het Zuiden	BZB
-263001	1	Tihore Mai	Teresa Bright
-263046	2	To Live and Die in New England	Terence Ryan
-263291	2	Unha terra, un pobo, unha fala	Keltoi!
-263514	2	We're Here for a Good Time	Terri Clark
-264102	3	Aaja Aaja Main Hoon Pyar Tera	Asha Bhosle, Mohammed Rafi
-264136	3	Again And Again	Terry Jacks
-264294	5	Alzati Teresa	Negrita
-265083	4	Christina	Terry Jacks
-265108	2	Cinta Tak Terpisahkan	Cak Diqin
-265109	4	Cinta Terpendam	The Rain
-265117	2	City By The Sea	Terminal
-265679	5	Dreams	Jay Harper, Nicole Visco, Terrence Williams Jr.
-266421	5	Gorzko mi	Teresa Tutinas
-266576	4	Hati Terluka	Billy Zulkarnain
-266808	2	Honky Tonk Song	Terri Clark
-267311	3	In My Father's House	Terry Kelly
-267610	2	Kaktusviin	Terminaator
-267670	4	Kinda Iconic	Terror Jr
-268357	2	Me And You	Terry Jacks
-268368	3	Me vain (Vain elämää kausi 8)	Terhi Kokkonen
-268457	2	Mil Mentiras	Ternura
-268762	2	Night Terrors	Diet Cig
-268922	5	O Sal Da Terra	Beto Guedes
-269006	4	On the Terrace	Shack
-270533	4	Terang	Glenn Fredly
-270534	2	Terasa Baiknya	Exists
-270535	3	Terbiasa Sendiri	Govinda
-270536	2	Tere Aasan Ke Paas	Virendra Patil
-270537	4	Teri Soorat	Shehzad Roy
-270538	4	Terminal	plazmic
-270539	2	Terrible Storm	Tegan and Sara
-270776	3	The One That Got Away	Drake White, Terri Clark
-270965	2	This Ole Heart	Terri Clark
-271699	5	Wisher	Terminal
-271780	4	Yadaan Teriyaan	Kailash Kher
-272173	3	Aku Nak Kaya	Terrer
-272641	2	Beyond the Terra	Chris Hadfield
-273325	2	Dacw ‘Nghariad	Terez Wrau
-274341	4	Golden Circle	Terry Callier
-274809	2	I Choose The Road	Jay Terrestrial and Firepit Collective
-274840	4	I Don't Want to See Myself Without You	Terry Callier
-274912	3	I'm Alright	Terri Clark
-274977	1	I Think Everybody Should Be Terrified	Beans on Toast
-275327	6	Jouluna taas lapsi olla saan	Suvi Teräsniska
-275414	3	Kes uskus	Terminaator
-276848	3	Paint My Life	John Michael & Terry Talbot
-277084	2	Puerto Montt / Iracundo / Todo Terminó / Calla / Retén La Noche / Va Cayendo Una Lágrima / El Desengaño / Es La Lluvia Que Cae / Tu ya No Estarás / Yo Se Que No Volverás / Felicidad Felicidad / La Bambola / El Domingo / El Juguete / ...	Los Iracundos
-277535	5	Selamat Tinggal Kekasih Terbaik	Marcello Tahitoe
-277569	1	Sexo en la Tercera Edad	Chivi, José Córdoba
-277914	4	Speak Now or Forever Hold Your Peace	Terry Reid
-278251	5	Terminal Eyes	Al Stewart
-278252	5	Termorregulador	Zander
-278253	1	Terrible Things	The Ready Set
-278254	3	Terrified	Emily Burns
-278255	5	Terror Australia	Alice Skye, Midnight Oil
-278256	4	Terry	Kirsty MacColl
-278281	2	That's Me Not Loving You	Terri Clark
-278885	1	Twang Thang	Terri Clark
-278967	2	Untitled	Evergreen Terrace
-279242	2	What A Good Man He Is	Tammi Terrell
-279519	5	Yang Terbaik	Ahmad Abdul
-279575	4	You for Me	Terra Naomi
-279826	1	Aelita	Futuro Terror
-281055	1	Deep Sea	Jay Terrestrial and Firepit Collective
-281353	4	Ein leiser Hauch von Terror	Tocotronic
-282800	2	İnsanlar Hep Tersine	Kargo
-283965	1	My Heart Still Beats For You	Anna Ternheim
-284541	6	Penyesalan Terdalam	Dygta
-285321	2	Since You Broke My Heart	Terry Jacks
-285349	4	Six Pieds Sous Terre	The Alan Peters Orchestra And Chorus
-285433	2	Som En Stut	Terje Tysland
-285467	3	Something You Should've Said	Terri Clark
-285868	1	Tere Bin Main	Gersson Edinbaro
-285869	2	Terminus	Half Man Half Biscuit
-285870	3	Terminus	Ralph McTell
-285871	1	Terremoto	Chinoy
-285872	3	Terrified	RIVVRS
-285873	5	Terrorize It	Jr Thomas & The Volcanos
-286087	3	The Northern Territory	Alamo Race Track
-286186	1	The Vicodin Song	Terra Naomi
-286200	2	The Whole of the Moon	Terry Reid
-286779	2	Was There A Girl On Your Boy's Night Out	Terri Clark
-286913	3	When I Decide	My Terrible Friend
-287223	7	Youkali: Tango Habanera	Kurt Weill, Teresa Stratas
-287622	3	Amor Inusual	Tercer Cielo
-287791	3	Aye Malik Tere Bandhe Hum	Chorus, Lata Mangeshkar
-287912	3	Belum Terlambat	Sandhy Sondoro
-288577	2	Damn Right	Terri Clark
-288932	3	Easy Terms / Tell Me It's Not True	Rebecca Storm
-289357	2	Frenemies	Terra
-289478	4	Givin' Up Givin' a Damn	Terri Clark
-289669	5	Hard Time in a Terrible Land	Ezra Furman, The Harpoons
-290189	3	I Saw The Light	Terry Hall
-290769	6	La salve "Todos dicen tu nombre" - Por Padre Pedro y Maria Teresa	Maria Teresa Ochoa Rodriguez, Padre Pedro
-291239	5	Maljanne nostakaa	Teräsbetoni
-291573	5	My Terms	Emma Blackery
-291590	6	Nagi no Asukara - Aqua Terrarium	Otaku Muisc
-291741	5	Nocturno a Rosario	Los Alegres De Teran
-291779	5	Nothingness Vs. The Optimistic Spirit	St. Terrible
-291970	3	Op Een Antwerps Terras	Ed Kooyman, Herman Van Haeren
-292235	2	Prayer For My Friends	Terri Hendrix
-292254	2	Prisionero de Tus Brazos	Los Alegres De Teran
-292435	3	Rich Kid Blues	Terry Reid
-292666	2	Season of the Witch	Terry Reid
-292855	4	Silver White Light	Terry Reid
-293271	2	Sweater	Terry Reid
-293395	1	Tere Mere Milan Ki Yeh Raina	Kishore Kumar, Lata Mangeshkar
-293396	4	Terlalu Indah	Dygta
-293397	5	Terlanjur Sayang	Nathan Hartono
-293398	3	Terrible Vision	Rhett Miller
-293399	4	Tersiksa	Wayang
-293694	3	The Summer Lady	Sir Terry Pratchett, Steeleye Span
-293923	1	Too Much Terrible	Jessica Lea Mayfield
-293967	2	Trois milliards de gens sur terre	Mireille Mathieu
-294011	2	Tumbuh Dan Tergesa	Iksan Skuter
-294113	3	Up Here	Terra Naomi
-294364	4	West Virginia	Maggie and Terre Roche
-294944	4	Advent Suite, Part 1	John Michael & Terry Talbot
-295171	2	Anybody Else's Heart But Mine	Terri Gibbs
-295304	3	Bahasa Terindah (Al-Amin)	Ramli Sarip
-295824	3	Cinta Terakhir	Domino
-295873	1	Coi Piedi Per Terra	Modena City Ramblers
-296194	3	Diamonds and Gold	My Terrible Friend
-296496	3	Empty	Terri Clark
-296619	3	Faith to Arise	Terry Reid
-296732	1	Flowers After The Fact	Terri Clark
-296863	3	Gestorben auf dem Weg zur Arbeit	Terrorgruppe
-296939	3	God And Me	Terri Clark
-297056	3	Gypsy Boots	Terri Clark
-297472	2	I Know	Jonathan Terrell
-297665	3	If You Want Fire	Terri Clark
-297949	3	Kaipaan	Terapia
-298001	3	Killing Time	Terrorvision
-298173	2	Lean On Me	Terry Callier
-298205	2	Lenny and Terence	Carter The Unstoppable Sex Machine
-298313	3	Lindo Viaje	Tercer Cielo
-298681	3	Melawan Tekanan Perasaan Tertekan Kenyataan	The Changcuters
-298841	3	Mr. Coyote and the Terrible Things He Taught His Children	James Spaite, Roa Paselio
-298856	2	Mungkinkah Terjadi	Thito
-300519	3	Tagu-Taguan	Terazza
-300523	3	Tak Terlupakan	Endank Soekamti
-300606	1	Tere Naam Ka Diwana	Mohammed Rafi
-300607	4	Teresa	Eddie Cochran
-300608	5	Terima Kasihku	Gita Gutawa
-300609	2	Teriyaki	Indoor Pets
-300610	4	Teriyan Siftan De	Barbara Massey, Ishaque Fehroz
-300611	4	Terlanjur Benci	The Potters
-300612	3	Terroristas Tercermundistas	Cienfue
-300918	2	The Truth Is A Terrible Thing	You Me At Six
-301294	3	Unsung Hero	Terri Clark
-301825	1	You Do Or You Don't	Terri Clark
-301868	4	You Should Be Terrified	Cistem Failure
-301989	4	A French Love	Anna Ternheim
-302315	3	Any Woman	Terri Clark
-303099	3	Cowboy Band	Jonathan Terrell
-303362	4	Doktor, Doktor	Terrorgruppe
-303465	5	Dukhan De Welay Teri Yahowah	Yaqoub Pasha
-304748	2	If You Empty Out All Your Pockets You Could Not Make the Change	Maggie and Terre Roche
-305190	2	La Changa De Los Domingos	Teresa Parodi
-305560	3	Loving Time	Terry Reid
-306117	2	Not A Bad Thing	Terri Clark
-306536	2	Por Amarte Busco El Cielo	Teresa Parodi
-306979	1	Set Me Free	Terez Wrau
-307321	6	Stars [Les Misérables]	Bryn Terfel, Claude-Michel Schönberg, Paul Gemignani
-307573	5	Terasa Nyaman	Abirama
-307574	6	Tere	Hans Eijkenaar, Jel Jongen, Marcel Schimscheimer
-307575	4	Terluka	Armand Maulana
-307685	3	The First To Fall	Terri Clark
-307688	1	The Flower of Kilkenny [Song]	Athena Tergis, Billy McComiskey, Jerry O'Sullivan
-307856	1	The Term Time	Malinky
-307980	4	Tiada Kata Terlambat	Jeffry S. Tjandra
-308084	2	Tower Terrain	Greg Holden
-308615	1	Wigglin' Man	Maggie and Terre Roche
-308719	3	Yang Terluka	Keyla
-308906	4	A Garota do Sorriso de Marshmellow	Trio Ternura
-309447	2	Black Sunday Afternoon	Anna Ternheim
-310285	3	Eres	Tercer Cielo
-311013	3	Horror-Teria (The Beginning): A) Captain Howdy B) Street Justice	Twisted Sister
-311512	3	Joy Terrell Brown	Shawn Mullins
-311575	4	Keep Your Heart Right	Terry Callier
-311625	3	Kom Terug Bij Mij	Frans Duijts
-312395	7	My little Welsh home	Bryn Terfel, Gareth Jones, Welsh National Opera Orchestra
-313065	4	Questa Terra Bellissima	Tiromancino
-313318	2	Schattenspiele	Daily Terror
-313621	4	Something's Gotten Hold of My Heart	Terry Reid
-313863	4	Takkan Pernah Terlambat	Jeffry S. Tjandra
-313917	3	Teresa	Joe Dolan, RTE Concert Orchestra
-313918	3	Terhanyut	IFGF Praise
-313919	5	Terima Kasih Mama	Jason Surya
-313920	3	Terlalu	Majoret
-313921	2	Terluka	Cokelat
-313922	4	Terrible Tangled Web	Bobbie Gentry, Glen Campbell
-313923	5	Terrible Woman	Siobhan Wilson
-313924	4	Terug Naar De Kust	Gerard Joling
-313925	6	Terus Bernyanyi	Korekayu
-314208	4	These Are the Gates	Terry Clark
-314283	3	Till I Get There	Terri Clark
-314404	1	Truck Driving Man	Terry Fell
-314861	4	Wind Cries the Blues	Teresa James
-315043	5	Young and Vicious	Night Terrors of 1927
-315508	3	Bad Terms, Pt. 1	Jude Lipkin, Sawyer Nunes
-316030	8	Connie and the Bomb	Terence Blanchard
-316282	1	Dirty Talking With the Spirits	St. Terrible
-316700	4	Flits Me Terug	Frimout
-316818	1	Get Down	Terez Wrau
-317726	5	Kali Terakhir Ku Lihat Wajahmu	Uji Rashid
-318165	1	Lucas Terry	Buitres
-318434	3	Mujizat Pasti Terjadi	Jeffry S. Tjandra
-319139	1	Radical Praise Mix 1	Lanre Teriba
-319909	5	Terlenka	Bart Peeters
-319910	4	Terrible Slave	Craig's Brother
-319911	3	Terrified	Rainer Maria
-319912	3	Terukir Namamu	Jikustik
-319913	4	Tervetuloa	Olavi Uusivirta
-320149	2	The Wee Free Men	Sir Terry Pratchett, Steeleye Span
-320487	3	Victoria	Tercer Cielo
-320540	3	Wajah Tersenyum	Katon Bagaskara
-320777	4	Winter Milk	Susan Jacks, Terry Jacks, The Poppy Family
-320833	4	Yang Terakhir	Dochi Sadega
-320836	2	Yeh Shaam Aur Tera Naam	Alamgir
-320934	9	Ze Komen Samen Niet Meer Terug	Ramses Shaffy
-320963	3	1977	Terrorgruppe
-321260	4	Amor Del Alma	Los Alegres De Teran
-321339	3	Armes Schwein	Daily Terror
-321864	3	CDU	Terrorgruppe
-322134	4	Dagger, Dagger: Terror, Terror	Farewell Continental
-322387	5	Don't Shoot My Dog	Terrorvision
-322625	5	Erica	Terry Reid
-322903	1	Free Us	Terry Clark
-322906	5	Freedom's Song	Otieno Terry, Sol
-323066	3	GONE	St. Terrible
-323077	4	Good for Now	Terra Cotta
-323335	4	Hey Country Girl	Terry Jacks
-323393	5	Holly	Terry Jacks
-323474	2	Hoy te permito odiar	Inspiraciones Del Tercer Cielo 1, Tercer Cielo
-323988	5	Jason	Terrorvision
-324055	1	Juanito Tergal	La Polla Records
-324117	3	Kaulah Yang Terakhir	Marcello Tahitoe
-324243	4	La Lucha	Luciana Jury, Teresa Parodi
-324495	2	Lo Que Pueden Los Indios	Teresa Parodi
-325068	3	Night Terrors	Wild Sweet Orange
-325129	4	No Tengas Miedo	Tercer Cielo
-326547	2	Tara, I'm Terrible	The Rocket Summer
-326593	3	Tera Nasha	Anirudh Ravichander
-326594	3	Ternyata Cinta	SAMSONS
-326860	2	The Terrible Dinner Guest	Danielle Ate The Sandwich
-327258	4	Up At Night	Terrible Things
-327711	2	Writing on the Wall / Summertime Blues	Terry Reid
-327983	3	A Million Ways to Run	Terri Clark
-328120	1	All over the World	Terry Butler
-328820	6	Carta de Luto	Los Alegres De Teran
-329046	4	Confidence	David De La Hoz, Terra
-329304	2	Desolation Town	Terrorvision
-329652	5	Empiezo Al Terminar	Shaila
-329896	4	Fire & Ice	Sir Terry Pratchett, Steeleye Span
-330292	5	Hand of Dimes	Terry Reid
-330390	2	Heile Welt	Daily Terror
-331311	3	Kom terug, ik mis je	De Kreuners
-331392	2	La Terra Promessa Si Scioglie Di Colpo	Afterhours
-331606	1	Lily's Fair	Terra Lightfoot
-331863	4	Malam Terang	Element, Ryan Flings
-332003	3	Midnight's Gone	Terri Clark
-332264	2	Never Quite Discussed	Terra Naomi
-332321	2	No Dejes de Cantar	Teresa Parodi
-332398	2	Not Sorry	Terra Naomi
-332440	3	Nuori Ja Kaunis	Jonna Tervomaa, Olavi Uusivirta
-332845	3	Pounce	Dane Terry
-332956	3	Radiant With Terror	John Vanderslice
-332965	7	Ragtime: Ragtime: Wheels of a Dream	Bryn Terfel, Paul Gemignani, Renée Fleming
-333353	4	Semua Terjadi (Karena Alasan)	Jikustik
-333382	5	Setelah Hati Terluka	AXL
-333544	2	Sinner's Devotion	Tammi Terrell
-334044	3	Terang, Berpijar Harapan	Ddhear
-334045	2	Terang Bulan Yang Sedih	Koes Plus
-334046	8	Teresa da Praia	Antônio Carlos Jobim
-334047	2	Terharu	Sweet Charity
-334048	2	Terperangkap	Anugrah Aditya
-334049	3	Terpsichore	Gob
-334050	2	Terrified	Ilana Degann
-334051	3	Teru No Uta	East Winds Ensemble
-334368	4	The Terminal	Philmont
-334470	3	This Time	Peter Jay's Jaywalkers, Terry Reid
-334551	3	To Tell You Everything	Terri Clark
-335293	3	Y' Don't Fight the Sea	Terry Jacks
-335575	2	A Waste Is A Terrible Thing To Mind	LeAnn Rimes
-335590	2	Abrazo en un Terremoto	Surfin' Bichos
-336268	4	Boys Don't Cry	Juan Terrenal
-336657	4	Coming and Going On Easy Terms	John Vanderslice
-337231	4	El Contrabando del Paso	Los Alegres De Teran
-337249	2	El Poder De Un Lo Siento	Tercer Cielo
-337352	4	Eres Dios	Barak, Tercer Cielo
-338180	3	Hiver	Sir Terry Pratchett, Steeleye Span
-338283	5	How Important Can It Be?	Teresa Brewer
-338619	2	If I Fall in Love With You	Terry St.Clair
-339012	6	Kau Yang Terindah	Sari Simorangkir
-339143	2	La Negra Ulogia	Teresa Parodi
-339169	1	La Vida Reclama	Teresa Parodi
-339215	2	Last Term - Bisrock	OSSIFIED
-339272	3	Lejos	Millo Torres Y El Tercer Planeta
-339586	4	Luka Lama Terguris Kembali	Alleycats
-339593	2	Lunenburg Moon	Terra Spencer, The Bombadils
-339604	6	Ma petite terre	Julien Clerc
-340174	2	No Subtle Men	Anna Ternheim
-340552	4	Penny	Terry Reid
-340902	2	Ride Suite Ride (Intro)	Terry Callier
-341309	4	Simple Terms	The Accidentals
-341579	1	Stanley by God Terry	Elizabeth Cook
-341868	5	Ter Hisus Ari	Artash Asatryan
-341869	2	Tere Dwar Khada Ek Jogi	Hemant Kumar, Rajendra Krishan
-341870	3	Tere Hoke Rehengay	Arijit Singh
-342324	2	Tip On In	George Thorogood, Terry Manning
-342355	4	Today Is A Good Day	Anna Ternheim
-342676	5	Vuelve a la Ternura	Omar Herrera
-342892	2	When Tomorrow Comes	Anna Ternheim
-343101	4	Yesus yang Terbaik	Sound of Praise
-343190	3	You Send Me	Teresa Brewer
-343509	4	Algunas Cosas Por Terminar	Txarrena
-343666	3	Ancient Eyes	Sir Terry Pratchett, Steeleye Span
-343680	2	Angel de ternura	Los Acosta
-343747	4	Arbeit sein muss bleibt	Terrorgruppe
-344212	3	Bring On The Terror	Robbers On High Street
-344525	3	Close To Your Head	Terra Naomi
-344665	1	Cowboy Christmas	Ricky Skaggs, Terri Clark
-344684	4	Creo	Teresa Parodi
-344708	6	Cuando un Amor Termina	Julia Zenko
-344734	1	Damaged Ones	Anna Ternheim
-345352	4	Éxtasis y Terror	Karma Sudaca
-345683	3	Girl Laying Down	Anna Ternheim
-346393	3	I'll Be Waiting	Terra Naomi
-346399	3	I'll Follow You Tonight	Anna Ternheim
-346430	2	I'm Happy	Terra Naomi
-346601	3	Ik Kom Wel Terecht	Bart Herman
-346834	4	Jenny	Terra Naomi
-347033	5	Ku Menangis Kau Tertawa	Novita Dewi
-347034	4	Kucari Jalan Terbaik	Yuni Shara
-347218	5	Les tremblements de terre	Da Silva, Elsa Lunghini
-347238	5	Let My Dreams Fly	Stu Garrard, Terrian Bass
-347653	2	Matthew 11	Wes Terasaki
-347829	2	Morgen Komt Ze Terug	Poels Giesen
-347981	4	My Terrible Ways	Frank Black
-348225	4	Nothing Like A Crime	Terry Hoax
-348862	1	Redneck Gigolo	Charlie Terrell and the Murdered Johns
-349089	4	Save Me	Terra
-349570	3	Sozialer Misserfolg	Terrorgruppe
-349883	4	Terlalu Sakit	Indah Dewi Pertiwi
-349884	7	Terra amata	Michel Fugain
-349885	3	Terra Firma	The Daylights
-349886	3	Terra, Que de Dona Tens el Nom	Esquirols
-349887	3	Terrace Lights	Ryan Horne
-349888	4	Terrence	Jodie Goffe
-349889	6	Terrible Things	Darlingside
-349890	1	Terror Time	Old Blind Dogs
-349891	5	Terrorise Me	Neil Finn
-349892	4	Terveisiä Seutulasta	Irwin Goodman
-350078	2	The Making of a Man	Steeleye Span, Terry Pratchett
-350339	2	To Be Gone	Anna Ternheim
-350474	5	Tu Veneno	Grupo Ternura
-350945	2	When You Get Home	Terry Reid
-351154	3	Yang Tersendiri	Iwan Fals
-351174	4	Yo Amo la Navidad	Tercer Cielo
-351615	2	Allah Tero Naam Ishwar Tero Naam	Lata Mangeshkar
-352435	3	Cinta Terlarang	Gigi
-353132	2	Ella y el	Tercer Cielo
-353180	2	Entre Suspiro y Suspiro	Los Alegres De Teran
-353358	5	Final Del Camino	Tercer Cielo
-353857	6	Hazla volver	Tercer Cielo
-354103	7	How could I ever know [The Secret Garden]	Bryn Terfel, Lucy Simon, Paul Gemignani
-354880	2	Ku Tak Mau Kau Tergesa-Gesa	Sandhy Sondoro
-355237	2	Lonesome's Last Call	Terri Clark
-355746	4	My Little Terrorist	Regurgitator
-356228	2	Our Christmas Song	Terrorvision
-356363	5	Pinnan alla (Vain elämää kausi 8)	Pauliina Kokkonen, Terhi Kokkonen
-356396	6	Pomme de terre	Blair
-356436	5	Prenda Del Alma	Los Alegres De Teran
-356790	2	Sangre, Babas y Terror	Buitres
-356793	5	Sans toucher terre	Salvatore Adamo
-356829	4	Schein Der Vergangenheit	Daily Terror
-357188	3	Something Good To Show You	Terra Naomi
-357212	5	Song For Maddie	Terra
-357519	3	Taivaassa Perseet Tervataan	Eppu Normaali
-357546	3	Talk Is Cheap	Terra
-357621	3	Terima Kasih Untuk SalibMu	Jeffry S. Tjandra
-357622	2	Termite Song	Woodbox Gang
-357623	4	Terra incognita	Zucchero
-357624	2	Terwijl Ik Stil De Stad Verlaat	Bart Herman
-357625	2	Terzetto nella nebbia	Umberto Palazzo
-358392	2	Verboden Terrein	Gorki
-358442	4	Vojska Od Terakote	Vatra
-358459	3	Vuela aguila	Tercer Cielo
-358545	2	Watercolour	Terra
-359368	4	All Messed Up	Beatnik Termites
-359481	3	Anak Terang	Franky Sihombing
-359497	4	Anfonaf Angel	Bryn Terfel
-359566	4	Arrows	Daniel Cullen-Richards, Terra
-359714	4	Be Careful What You Wish For	Steeleye Span, Terry Pratchett
-359828	2	Big River	Larry Campbell, Larry Campbell & Teresa Williams, Teresa Williams
-359847	6	Bimbang Terluka Lagi	Dato' Sudirman, Noorkumalasari
-360021	1	Broken Man	Terrell
-360374	3	Compta Amb Mi	Teràpia de Shock
-360901	3	Easy Terms	Barbara Dickson
-360993	2	Elogio del Musiquero	Teresa Parodi
-361211	4	Federico & Marcello	Corrado Terzi, Daniele Benati, Fabio Di Bari
-361261	3	First Dance	Steeleye Span, Terry Pratchett
-361461	2	Gerryt Sinnema's Video Terreur	Piter Wilkens
-361743	4	Harapan Terakhir	Kembara
-362741	3	Just One Heart	Steeleye Span, Terry Pratchett
-362852	5	Kya Hua Tera Vada	Mohammed Rafi
-362915	3	La Terraza	Caramelos De Cianuro
-363173	4	Living with the Blues	Sonny Terry and Brownie McGhee
-363385	2	Make It On My Own	Anna Ternheim
-363506	4	Melayani yang Tak Terlayani	Anastassya Sari Purba
-364213	2	Oye, Manuela	Teresa Parodi
-364215	3	Pa' Festejarlo	Teresa Parodi
-364491	3	Pujian Termulia	True Worshippers Youth
-364611	3	Regalo De Dios	Tercer Cielo
-364783	5	S-a terminat	Vank
-365242	5	Someday Soon	Terra Naomi
-365629	2	Ten Gallon Hat	Terry Scott Taylor
-365638	4	Terrenal	Man Ray
-365639	2	Terry and June	Nick Parker
-365695	1	The Beggar's Terms	Michael Hurley
-366328	3	Tu sens bon la terre	Hugues Aufray
-368606	2	Cry of My Heart	Terry Butler
-368652	2	Dame Una Oportunidad	Beto Terrazas
-368695	1	Dawning of The Day	Terry O' Neill
-369211	4	En El Justo Momento	Tercer Cielo
-371120	2	La Calle del Terror	Duendes Negros
-371777	4	Me & You & Terry & Julie	Roxette
-371795	2	Mejor Tercero	Leo Quinteros
-371934	2	More Songs with Keyboard Solos	Terror Pigeon
-372059	2	My Secret	Anna Ternheim
-372170	3	Night Terrors	Michael Guy Bowman
-372192	2	No Faltar a la Cita	Teresa Parodi
-372494	2	Orar contigo otra vez	Tercer Cielo
-372542	2	Overlapping Circles	The Terrordactyls
-372855	3	Psalm 19 (May the Words of My Mouth)	Terry Butler
-373053	2	Rindu Terbalas Kecewa	Andra Respati
-374017	2	Terbang	Edward Chen
-374018	2	Terug	Maaike Ouboter
-374286	3	The Night All Hell Broke	Terry St.Clair
-374369	3	The Terrifying Truth About Getting Too Old	Kalob Griffin
-374527	1	Tiada Yang Tersisa	Ady
-375123	2	Werd De Tijd Maar Teruggedraaid	Jeroen Van Der Boom
-375584	3	Zel de la Terra	Maria del Mar Bonet
+1998	2	Aku Yang Tersakiti	Judika
+2150	3	Kenangan Terindah	SAMSONS
+2283	3	Tanpa Pesan Terakhir	Seventeen
+2290	4	Tere Hawaale	Arijit Singh, Pritam, Shilpa Rao
+2291	5	Tertawan Hati	Awdella
+2341	3	Aashiq Tera	Altamash Faridi, Mudassar Aziz, Sohail Sen
+2423	3	Ek Din Teri Raahon	Javed Ali, Pritam
+2667	2	Terendap Laraku	NaFF
+3139	4	Terlalu Cinta	Rossa
+3430	2	Gitme	Dolu Kadehi Ters Tut, Sedef Sebüktekin
+3786	1	Tera Hone Laga Hoon	Alisha Chinai, Atif Aslam, Pritam
+3787	4	Teri Yaadon Mein	KK, Shreya Ghoshal
+3788	2	TERRITORY	The Blaze
+4389	3	Tak Pernah Ternilai	Last Child
+4392	5	Takkan Terganti	Marcell
+4404	4	Termina Comigo Antes	Gusttavo Lima
+4685	4	Hal Terindah	Seventeen
+5005	4	Tera Rastaa Chhodoon Na	Amitabh Bhattacharya, Anusha Mani, Vishal-Shekhar
+5563	9	Pilihan Yang Terbaik	Ziva Magnolya
+5697	2	Tera Yaar Hoon Main	Arijit Singh, Rochak Kohli
+5698	3	Tercipta Untukku	Ungu
+5699	6	Terlukis Indah	Rizky Febian, Ziva Magnolya
+5848	1	Anugerah Terindah Yang Pernah Kumiliki	Sheila On 7
+6268	2	Madem	Dolu Kadehi Ters Tut
+6357	2	No Quiero Terminar	Los Inquietos Del Norte
+6535	5	Tak Terbaca	Juicy Luicy
+6559	2	Tera Chehra	Adnan Sami
+6560	3	Tere Liye	Javed Akhtar, Lata Mangeshkar, Madan Mohan
+6561	2	Tere Naina	Shafqat Amanat Ali, Shankar-Ehsaan-Loy
+6562	2	TERRAZA	WOS
+6697	5	Absolute Territory	Ken Ashcorp
+7424	2	Tercer Tipo	Enjambre
+7425	2	Tere Dar Par Sanam	Kumar Sanu
+7426	5	Teri Meri	Rahat Fateh Ali Khan, Shreya Ghoshal
+7427	2	Terlatih Patah Hati	The Rain
+7550	2	Yapma N'olursun	Dolu Kadehi Ters Tut
+7654	2	Bewafa Tera Masoom Chehra	Jubin Nautiyal, Rashmi Virag, Rochak Kohli
+7822	3	Este Terco Corazón	Emmanuel
+8228	2	Rasa Yang Tertinggal	ST12
+8258	2	Saat Terakhir	ST12
+8375	2	Tera Hua	Atif Aslam, Tanishk Bagchi
+8376	2	Tera Zikr	Darshan Raval
+8377	2	Tere Bin	Asees Kaur, Rahat Fateh Ali Khan, Tanishk Bagchi
+8378	4	Tere Naina	Shankar Mahadevan, Shreya Ghoshal
+8379	7	Tergila-Gila	Tulus
+8380	2	Teri Khair Mangdi	Bilal Saeed, Kumaar
+8565	4	Aku Terjatuh	ST12
+9134	3	Não Sei Viver Sem Ter Você	CPM 22
+9204	2	Perpisahan Termanis	Lovarian
+9381	2	Tere Liye	Atif Aslam, Shreya Ghoshal
+9382	2	Tere Mast Mast Do Nain	Rahat Fateh Ali Khan
+9383	3	Terriblemente Cruel	Leiva
+9690	2	Bin Tere Sanam	Kavita Krishnamurthy, Udit Narayan
+10182	3	Lagu Terakhir Untukmu	Last Child
+10637	4	Terminal Giwangan	NDX A.K.A.
+10638	5	Tersenyum, Untuk Siapa?	Hivi!
+10832	2	Yang Terlewatkan	Sheila On 7
+11068	3	Cinta Terbaik	Cassandra
+11755	6	Putus Atau Terus	Judika
+11799	2	Sab Tera	Armaan Malik, Shraddha Kapoor
+11891	6	Stayed On Him (Isaiah 26:3)	Terrian
+11941	2	Terbang Bersamaku	Kangen Band
+12128	4	You're All I Need To Get By	Marvin Gaye, Tammi Terrell
+12299	1	Buat Aku Tersenyum	Sheila On 7
+12741	4	Kereta Ini Melaju Terlalu Cepat	Nadin Amizah
+12871	2	Ma Belle Evangeline	Jim Cummings, Terence Blanchard
+12873	5	Maafkan Aku #terlanjurmencinta	Tiara Andini
+13294	1	Tere Bin Nahi Laage	Uzair Jaswal
+13295	5	Terlanjur Cinta	Rossa
+13296	6	Territory	Sepultura
+13611	5	Baaton Ko Teri	Arijit Singh, Himesh Reshammiya, Shabbir Ahmed
+13740	5	Cinta Terlarang	The Virgin
+14514	10	O Que Será (A Flor Da Terra)	Chico Buarque, Milton Nascimento
+14872	2	Terakhir	Sufian Suhaimi
+14873	4	Terminales	Cruzando El Charco
+14874	5	Terra de Gigantes	Engenheiros Do Hawaii
+14875	3	Terrence Loves You	Lana Del Rey
+14876	2	Territorial Pissings	Nirvana
+14877	4	Tertanam	Tony Q Rastafara
+15121	3	3 Strikes	Terror Jr
+16279	5	Onde irei ter	Disney
+16590	3	Sucker for You	Matt Terry
+16651	2	tere bina	Zaeden
+17810	1	Kisi Nazar Ko Tera Intezar	Asha Bhosle, Bhupinder Singh
+18261	3	Raaz Aankhein Teri	Arijit Singh, Rashmi Virag
+18554	5	Tere Binaa	Mustafa Zahid
+18555	2	Tere Naam	Alka Yagnik, Udit Narayan
+18556	5	Terlalu	ST12
+18557	3	Terlalu Singkat	Sheila On 7
+18984	2	Apapun Yang Terjadi	Hindia
+19381	6	El Fantasma del Amor	Grupo Ternura Dinastia Toxqui
+19786	4	In the Arms	Terrian
+19842	2	Jika Itu Yang Terbaik	Ungu
+20474	5	Sen Ve Ben	Dolu Kadehi Ters Tut, Sedef Sebüktekin
+20654	4	Tere Mere	Amaal Mallik, Armaan Malik
+20655	7	Terlalu Besar	Mike Mohede
+20656	3	Termentahkan	For Revenge
+20657	2	Terrible Lie	Nine Inch Nails
+20947	2	月亮代表我的心	Teresa Teng
+20988	5	Act Up	Terry Presume
+21660	1	Give Thanks	Iya Terra, Stick Figure
+22888	5	Teri Tasveer	Bayaan
+22889	3	Teri Umeed Tera Intezar	Kumar Sanu, Sadhana Sargam
+22890	4	Terlalu Lama Sendiri	Kunto Aji
+22891	4	Terpukau	Astrid
+23250	2	Yoko	Terno Rei
+23559	3	Body Terror Song	AJJ
+24334	3	Jadoo Hai Tera	Alka Yagnik, Kumar Sanu
+24378	3	Kau Tercipta Bukan Untukku	Ratih Purwasih
+24384	3	Kekasih Terhebat	Anji
+24581	1	Main Hoon Hero Tera	Salman Khan
+24582	2	Maiya Teri Jai Jaikaar	Arijit Singh, Jeet Gannguli, Manoj Muntashir
+25056	3	S.O.S. d'un terrien en détresse	Daniel Balavoine, Starmania
+25064	5	Salahkah Aku Terlalu Mencintaimu	Fatin
+25345	3	Terhebat	Coboy Junior
+25346	2	Teringat Apa Yang Kau Berikan	Last Child
+25347	6	Terlalu Indah	Setia Band
+25348	2	Territorial Pissing	Nirvana
+25349	6	Tertatih	Kerispatih
+25747	8	Your Precious Love	Marvin Gaye, Tammi Terrell
+26956	3	Kembali Terjalin	Slam
+27228	6	Mengapa Kita #terlanjurmencinta	Lyodra
+27375	4	No Termino	Morat
+27524	2	Poor, Poor Pitiful Me	Terri Clark
+27959	1	Tanah Indah Untuk Para Terabaikan Rusak Dan Ditinggalkan	Fstvlst
+27981	4	Tere Hi Hum	Prateek Kuhad
+27982	2	Terima Kasih	Last Child
+27983	2	Terlalu Sayang	Denda
+27984	3	Ternyata Cinta	Padi
+27985	5	Terraform	Lowswimmer, Novo Amor
+28396	2	Yaara Teri Yaari	Darshan Raval
+28475	2	A Terra Gira	Os Quatro e Meia
+28727	2	Biraz Delisin	Dolu Kadehi Ters Tut
+29805	4	Kesepian Kita	Pas Band, Tere
+29831	5	KuasaMu terlebih besar	NDC Worship
+29880	3	Lamunan Terhenti	Aris Ariwatan
+30027	3	Main Title Terminator 2 Theme	Brad Fiedel
+30351	3	Pesos	The Terrys
+30777	3	Takkan Terganti	Kangen Band
+30811	3	Tempat Terakhir	Padi
+30816	4	Terbaik Untukmu	Tangga
+30817	4	Tercer movimiento: lo de dentro	Extremoduro
+30818	2	Tere Pyaar Mein	Amitabh Bhattacharya, Arijit Singh, Nikhita Gandhi
+30819	3	Terlalu Pahit	Slank
+30820	2	Terrible Things	Brick + Mortar
+31255	2	You Still Do	Terrian
+31467	2	Apa Yang Terjadi	D'Bagindas
+31799	5	Cinta Datang Terlambat	Maudy Ayunda
+31803	4	Cio Da Terra	Milton Nascimento
+32380	6	Harusnya Kau Pilih Aku	Terry
+32448	1	Hoist the Colours	Hans Zimmer, Ted Elliot, Terry Rossio
+32701	3	Jaadu Teri Nazar	Udit Narayan
+32762	3	Kemenangan Terjadi Di Sini	GMS Live
+33314	2	Our Paradise	The Terrys
+33858	4	Tak Terbatas	NDC Worship
+33920	3	Tera Mera Pyar	Kumar Sanu, Prem & Hardeep
+33921	2	Terbang	The Fly
+33922	2	Tercer movimiento: Un instante de luz	Robe
+33923	2	Tereza My Love	Antônio Carlos Jobim
+34123	4	TTM tewas tertimbun masalalu	NDX A.K.A.
+34224	5	Volta e Meia	Devendra Banhart, O Terno, Shintaro Sakamoto
+34887	2	Canto Della Terra	Andrea Bocelli, Sarah Brightman
+35098	3	Di Persimpangan Dilema	Terry
+35441	4	God With Us	Terrian
+35871	3	Karya Terbesar	Sari Simorangkir
+36069	4	Live With Me	Massive Attack, Terry Callier
+36188	2	Masih Terserlah Ayumu	Exists
+36980	1	Stars	Iya Terra
+37108	3	Terapi	kent
+37109	2	Tere Jeya Hor Disda	The Yellow Diary
+37110	2	Terlintas 2 Kata	Sheila On 7
+37111	1	Terminal	Franky Sahilatua, Iwan Fals
+37112	5	Terong Dicabein	Siti Badriah
+37113	2	Tertatih	Sheila On 7
+37548	7	Yang Tercinta	Bilal Indrajaya, Noh Salleh, Romantic Echoes
+37549	2	Yeh Jo Des Hai Tera	A.R. Rahman
+38066	2	Canción para un Terrorista Bonito	Indio Solari
+38145	4	Cinta Terakhir	Aiman Sidek
+38297	3	Detik Terakhir	Lyla
+38307	2	Dia Lindo	Terno Rei
+38357	3	Don't Matta	Iya Terra
+38894	4	holy terrain	FKA twigs, Future
+39167	5	Johnny and Mary	Bryan Ferry, Todd Terje
+39471	2	Madre Eres Ternura	Signum Musica Catolica
+40497	3	Tak Terima	Donne Maula, Sheila Dara Aisha
+40544	5	Terbakar Cemburu - Edited ver	Padi
+40545	2	Tercipta Satu Senyuman	Reedzwann
+40546	5	Terdiam	MALIQ & D'Essentials
+40547	2	Tere Jaane Se	Anurag Vashisht
+40548	4	Terminal Frost	Pink Floyd
+40549	3	Tertawa	GMS Live
+41140	5	40 Orsett Terrace	Joaquín Sabina
+41387	5	Bagian yang Terbaik	NDC Worship
+41434	3	Bella	Grupo Ternura
+41680	5	Colgado De Un Árbol	Los terribles Del Norte
+41743	3	Cost the Peace	The Terrys
+42017	4	El Carretonero - Track	Los terribles Del Norte
+42253	2	Full Circle	Iya Terra
+42671	5	If This World Were Mine	Marvin Gaye, Tammi Terrell
+43006	4	Light It Up	Terrian
+43099	3	Love is Crucial	Iya Terra
+43285	4	Morto	O Terno
+43594	3	Penantian Yang Tertunda	Kangen Band
+43848	3	Salahkah Aku Terlalu Mencintaimu	Ratu
+44250	2	Tempat Terindah	Ungu
+44260	5	Terbunuh Sepi	Slank
+44261	4	teresa	YUNGBLUD
+44262	3	Tergamak Kau	Ukays
+44263	4	Terima Kasih	Jamrud
+44264	5	Terima Kasih Cinta	Afgan
+44265	4	Terpesona	Audy, Glenn Fredly
+44266	5	Terra promessa	Eros Ramazzotti
+44267	2	Teruna & Dara	Masdo
+45117	4	Another Terrible Day	George Salazar, Rob Rokicki
+45405	4	Brutal	Terno Rei
+45563	2	Cintaku Tak Terbatas Waktu	Anie Carera
+46701	5	Il sale della terra	Ligabue
+46784	3	Jalan Terbaik	ST12
+47257	5	Medo	Terno Rei
+47741	1	Peikkoäidin kehtolaulu	Suvi Teräsniska
+48373	4	Speaking Terms	Snail Mail
+48482	2	Suspicion	Terry Stafford
+48581	6	Terpujilah Nama-Mu	JPCC Worship
+48582	9	Tersiksa Lagi	Utha Likumahuwa
+48773	2	Todo Termina	Fito Paez
+48909	5	untuk hati yang terluka.	Isyana Sarasvati
+48938	3	Vento na Cara	Terno Rei
+48996	3	Waktu-Mu yang Terbaik	GMS Live
+49373	5	Ai, Ai, Como Eu Me Iludo	O Terno
+49573	5	Awal Yang Indah	Tere
+49828	2	By My Side	Iya Terra
+50319	5	Ehsan Tera Hoga Mujh Par - Male Vocals	Mohammed Rafi
+51057	6	Ingenting om dig	Terra 
+51189	4	Kau Terbaik Bagiku	Maria Calista, Michael Joe
+51232	1	Kom Terug	Spinvis
+51235	3	Kongen på havet	Kaptein Sabeltann, Terje Formoe
+51340	5	Lelaki Teragung	Dayang Nurfaizah
+52326	2	Rindu Yang Terlarang	Broery Marantika, Dewi Yull
+52449	3	Se Va a Terminar	Yuridia
+52796	4	Tak Tertandingi	NDC Worship
+52797	6	Takdir Tercipta	Adira Suhaimi, Hafiz Suip
+52860	4	Terbang	Gigi
+52861	3	Tere Bin	Pritam, Sonu Nigam
+52862	4	Terima Kasih Tuhanku	Maria Calista
+52863	6	Terra da Saudade	Mayra Andrade
+52864	3	Terrible Love	Birdy
+53601	2	#23	Dolu Kadehi Ters Tut
+53800	6	Anugerah Terindah	Regina
+53987	2	Bin Tere - Reprise	Shekhar Ravjiani, Vishal-Shekhar
+54463	5	Dias da Juventude	Terno Rei
+54609	2	Ehi Ena Feggari Apopse	Pashalis Terzis
+54941	2	Girls Lie Too	Terri Clark
+55567	4	Kemenangan Terjadi Di Sini / Engkau Raja	Franky Kuncoro, Sidney Mohede
+56115	2	Nattpojken & Dagflickan	Anna Ternheim, kent
+57219	4	Terbang	Kotak
+57220	9	Terminal - Widescereen	Rupert Holmes
+57221	4	Terra	Tanxugueiras
+57759	5	We Will Go	Isa Fabregas, Teri Sambajon-Ho, Victor Asuncion
+58001	2	小城故事 - 電影「小城故事」主題曲	Teresa Teng
+58912	5	Culpa	O Terno
+58983	3	Demente	Annette Moreno, Tercer Cielo
+59661	3	Har Zulm Tera Yaad Hai	Sajjad Ali
+59672	2	Hati Yang Terluka	Broery Marantika
+59894	2	I Just Wanna Be Mad	Terri Clark
+60252	2	la carga blanca	Los Alegres De Teran
+60306	5	La Zona del Terror	Sekta Core
+60493	2	Lord of All	Teri Sambajon-Ho, Victory Worship
+60552	1	Loving Design	Iya Terra, Jacob Iosia
+60641	5	Mataku Tertuju PadaMu	Angel Pieters
+60733	2	Minne menee, mistä tulee	Suvi Teräsniska
+61174	4	Outer Space	Iya Terra, Stick Figure
+61593	3	Saat - Saat Terindah	Rama Band
+61671	3	Seed Of Memory	Terry Reid
+61776	3	Sininen uni	Arttu Wiskari, Suvi Teräsniska
+62098	6	Terlambat	Adera
+62099	2	Terug over de Maas	C.V. de Kapotte Kachels
+62614	4	Wanita Terakhir	Fattah Amin
+62831	6	Yang Terakhir Di Hatinya	Judika
+63038	5	Aku Tergoda	Five Minutes
+63183	2	Anugerah Terbesar	Maria Shandi
+63380	2	Beni Yordun	Dolu Kadehi Ters Tut
+63405	3	Beyler	Dolu Kadehi Ters Tut
+63547	4	Bunga Terakhir	Bebi Romeo
+64623	3	Hal Tersulit	Flanella
+64835	3	Hyvin hiljaa	Suvi Teräsniska
+64853	3	I Can Swing My Sword!	TeraBrite, Tobuscus
+65005	7	If I Could Build My Whole World Around You	Marvin Gaye, Tammi Terrell
+65370	2	Lapin äidin kehtolaulu	Suvi Teräsniska
+65470	3	Lija y terciopelo	Marea
+65625	3	Luzes de Natal	Terno Rei
+66276	6	Pesto (Ternet Ninja)	Anders Matthesen
+66574	3	Rough Terrain	Born Without Bones
+67050	2	Tak Terkalahkan	Bondan Prakoso, Fade2Black
+67105	1	Terang Dalam Gelapku	Ungu
+67106	3	Terapia De Amor Intensiva	Soda Stereo
+67107	2	Tere Jaisa Yaar Kahan	Kishore Kumar
+67108	3	Tere Liye	Ankit Tiwari, Mithoon
+67109	4	Teri Meri Ladayi	AKASA, Maninder Buttar, MixSingh
+67110	2	Terimalah Sayang Cintaku Seadanya	ARROW
+67111	3	Terlalu Indah	The Rain
+67112	3	Terlena	Ikke Nurjanah
+67113	2	Terma	Giorgos Mazonakis
+67114	4	Terrapin Station Medley	Grateful Dead
+67115	4	Terserah	Slank
+67116	4	Terug Bij Af ft. Ronnie Flex	FLEMMING, Ronnie Flex
+67117	3	Terug Naar De Kust	Maggie MacNeal
+67214	2	The Longer The Waiting (The Sweeter The Kiss)	Anna Ternheim, David Ferguson
+67990	2	A Tear Fell	Teresa Brewer
+68157	1	Amarillo Highway (for Dave Hickey)	Terry Allen
+68189	2	Anaranjado - Mas Allá De La Ternura	Los Changos
+68277	5	Ases y Tercia de Reyes	Juan Gabriel
+68413	4	Belum Terlambat	Padi
+68492	4	Bless Up	Iya Terra, Karim Israel, Kennedy Peneueta-PeaPea
+68784	3	Chasing The Sky	Empire Cast, Jussie Smollett, Terrence Howard
+68796	3	Chew Me Up	Saint Asonia, Terrible Johnny
+68815	4	Chroma	EMELINE, Pixel Terror
+68867	4	Come First	Terror Jr
+69408	5	El Show Ya Terminó	Roberto Carlos
+70384	3	I Wanna Do It All	Terri Clark
+71606	4	No Estoy Solo	Tercer Cielo
+71661	2	Noite de Terror	Roberto Carlos
+71704	3	Now That I Found You	Terri Clark
+71740	8	O Show ja terminou	Roberto Carlos
+72193	3	Quero ter Você Perto de Mim	Roberto Carlos
+72509	3	Segalanya Ku Terima	Illusi
+73003	3	Taivas lyö tulta	Teräsbetoni
+73094	2	Tera Zikr	A.M. Turaz, Rakesh Pandit, Sanjay Leela Bhansali
+73095	4	Terasing	Dato' Sudirman
+73096	2	Tere Mere Sapne Ab Ek Rang Hain	Mohammed Rafi
+73097	4	Terezin	Silvio Rodríguez
+73098	2	Teri Stuti Mein Karu	Joseph Raj Allam
+73099	3	Terima Kasih Ayah	Adiba, Opick
+73100	2	Teringin	Shima
+73101	3	Terlalu Lelah	Evo
+73102	3	Ternura	Roberto Carlos
+73103	7	Ternura Antiga	Roberto Carlos
+73104	5	Terrifyer	AJJ
+73110	2	Tetap Tersenyum Kawan	Dhyo Haw
+73418	3	Todo Terminó	Alejandro Fernández
+74142	5	93	Terno Rei
+74272	3	Aku Patut Membenci Dia	Tere
+74385	3	Amor-Perfeito	Terno Rei
+74444	3	Anugerah Terbesar	True Worshippers
+75033	4	Cinta Abadi Yang Terluka (C.A.Y.T)	Flanella
+76003	3	Glorify Thy Name	Terry Clark
+76304	5	Holy Are You Lord	Terry MacAlmon
+76649	3	Ingrato Amor	Los Alegres De Teran
+76711	8	It Takes A Man And A Woman	Teri DeSario
+77318	3	Maaf Aku Terlalu Mencintainya	Kerispatih
+77890	3	Nyali Terakhir	Glenn Fredly
+77892	3	Nyt kerron mä sulle lapseni	Suvi Teräsniska
+77894	3	O cio Da Terra	Chico Buarque
+77897	10	O Filho que Eu Quero ter	Chico Buarque
+78181	3	Pilvipeiton alla	Suvi Teräsniska
+78550	3	Salam Terakhir	Dato' Sudirman
+78918	6	Sorte Ainda	Terno Rei
+79212	8	Teresinha	Chico Buarque
+79213	6	Terezinha	Chico Buarque
+79214	2	Terminal Tirtonadi	Didi Kempot
+79215	3	Ternyata Cinta	Anji
+79216	2	Terrible Hands	Soda Blonde
+79217	5	Terrify the Dark	Skillet
+79218	5	Terry's Taxidermy	Teddy Hyde
+79219	4	Terus Mencintaimu	Wanns Ahmad
+79220	2	Terwijl Jullie Nog Bij Me Zijn	Ali B, Ruben Annink
+79383	4	The Riddle	Terry Mann
+80100	2	Yang Terlupakan	Dhyo Haw
+80527	2	Amor a Tercera Vista	Ivan Noble
+82582	2	Gypsy Girl	E.N Young, Iya Terra
+82978	3	I'm In Love (w/ Ian Alxndr)	Ian Alxndr, Terrian
+83334	5	Kau Terlebih Besar	WTC Worship
+83358	7	Kenikmatan Tersendiri	Utha Likumahuwa
+83982	3	Marching On	Iya Terra, Jesse Royal
+84192	2	Moneda Sin Valor	Los Alegres De Teran
+84518	3	O Inferno Vai Ter Que Esperar	Rosa Tattooada
+85010	5	Putus Terpaksa	Ziana Zain
+85137	1	Rey del Terror	El Mató a un Policía Motorizado
+85189	6	Roda Gigante	Terno Rei
+85876	5	Suojelusenkeli	Suvi Teräsniska
+86001	3	Terapeut	Pavel Callta
+86002	3	Terlalu Cepat Mencintaimu	Keyla
+86003	3	Terra	Eugenio In Via Di Gioia
+86004	2	Territory Time	Tom Curtain
+86005	1	Terror	El Mató a un Policía Motorizado
+86006	4	Tersimpan Di Hati	Eka Gustiwana, Prince Husein, Sara Fajira
+86335	2	Trailers	Terno Rei
+86653	3	Wash Away	Iya Terra
+86787	2	Which Way You Goin', Billy?	Susan Jacks, Terry Jacks, The Poppy Family
+86837	2	Wise Man	The Terrys
+86886	4	Ya Parte el galgo Terrible	Victor Jara
+86933	5	You Deserve the Glory	Terry MacAlmon
+88560	2	Estava Ali	Terno Rei
+88846	3	Gimme a Ride to Heaven Boy	Terry Allen, The Panhandle Mystery Band
+89856	2	La terre est ronde	Orelsan
+90951	3	Perjalanan Terindah	Aska Pratama, Hoolahoop
+91112	2	Raaz Tera Mera	Akanksha Sethi
+91337	2	Sang Hoon Tere	Bhuvan Bam
+91387	2	Sebelum Kau Terlelap	Dewa 19
+91793	5	Strange Terrain	Circa Survive
+91920	2	Talk	Devvon Terrell, Futuristic, Tech N9ne
+91967	4	Teratai Layu Di Tasik Madu	Fauziah Latiff
+91968	4	Teresa	Max Gazzè
+91969	5	Terindah Saat Aku Mencintaimu	Kerispatih
+91970	4	Terra Mia	Pino Daniele
+91971	2	Terrapin	Syd Barrett
+91972	2	Terrible Love	The National
+91973	2	Terserah	Joe Mellow Mood, Steven Jam
+92384	6	Tuhan Yang Tak Terbatas	Jason
+92584	4	Wanita Terbahagia	Bunga Citra Lestari
+92848	5	Yang Terindah Hanyalah Sementara	Erra Fazira
+92896	1	You're Easy On The Eyes	Terri Clark
+92937	2	Zahir Tak Terucap	Nash
+93149	2	Algo Terminó Mal	Los Enanitos Verdes
+93595	3	Bintang Terindah	Angga Candra
+94234	3	Dean	Terry Reid
+94503	5	Ease & Grace	Iya Terra
+95194	3	Hal Terbesar	Armada
+95674	3	I Sing Praises	Terry MacAlmon
+96619	1	Maka Tersenyumlah	Monkey Boots
+97316	5	Oogoe Diamond (Teriakan Diamond)	JKT48
+97476	5	Perpisahan Terasing	KRU
+97850	2	Rodrigo y Teresa	Revólver
+98715	2	Terbaik Terbaik	Dewa 19
+98716	2	Terbang Tunduk	Fynn Jamal
+98717	2	Teri Aaradhana Ho	Allen Ganta, Bridge Music, Philemon Anand
+98718	2	Teri Ay	Umer Farooq
+98719	6	Teri Meri Kahani	Ananya Birla
+98720	3	Teringat Selalu	Tetty Kadi
+98721	4	Terlalu Indah	Cokelat
+98722	2	Terminal B	070 Shake
+98723	1	Termiskin Di Dunia	Hamdan Att
+98724	3	Terms of Surrender	Hiss Golden Messenger
+98725	5	Terpikat Senyummu	Idgitaf
+98726	2	Terrible Things	Ashley McBryde, Halestorm
+98727	4	Terzo Cuore	Leo Gassmann
+99295	3	Ungu (Tak Terulang)	Ungu
+99371	5	Viento 'e terra	Pino Daniele
+99737	5	Yang Termulia	GMS Live
+100079	3	Alexander the Great vs Ivan the Terrible	Epic Rap Battles of History
+101376	4	Dosa Termanis	Tere
+101450	5	Een Stap Terug	Miss Montreal
+102183	6	Hento kuiskaus	Suvi Teräsniska
+102825	2	Kackerlacka	Terra 
+102850	2	Kau Harus Terima	Armada
+102856	3	Ke Bin Tere	Mithoon
+103391	9	Ma L'Amore No	Lina Termini
+103460	3	Mantan Terbaik	Govinda
+103536	3	Menunggu Bintang Terang	Closehead, Ink Rosemary
+103641	2	Mon terroriste	Saez
+104221	2	Pertama Dan Terakhir	Rusty Blade
+104287	1	Poliahu	Teresa Bright
+105199	6	Sugar	Terror Jr
+105368	2	Terciopelo	Hazel
+105369	3	Terdalam	Andra & The Backbone
+105370	5	Terobsesi	Rocket Rockers
+105371	3	Terra do Nunca	Forfun
+105372	2	Terra Firme	Barney Keen, Benjamim
+105373	2	Terrified	Terror Jr
+105374	5	Tersiksa	Putera Band
+105375	3	Terveiset sinne taivaaseen	Ilpo Kaikkonen
+105376	2	Terveisin Doris	Mariska
+105450	6	The Eco-Terrorist In Me	Rise Against
+105573	8	The Scorpion and the Frog / Trust Me	Jessica Lowndes, Marc Senter, Terrance Zdunich
+105709	5	Till I Waltz Again With You	Teresa Brewer
+105867	3	Tuhan Tak Terbatas	Sound of Praise
+106078	6	Wanneer zie ik jou terug	K3
+106400	2	Yeshu Tere Kareeb	Mark Tribhuvan
+106526	2	雨夜花 - 台語	Teresa Teng
+106536	6	12 Tahun Terindah	Bunga Citra Lestari
+106560	1	#21	Dolu Kadehi Ters Tut
+106630	8	A Outra Banda Da Terra	Caetano Veloso
+107226	5	biarkan aku tertidur	Isyana Sarasvati
+107251	4	Birds	Terrence Williams Jr., Thomas Sanders
+107685	3	Cinta Terbaik	Aisyahrani, Syahrini
+107919	5	Dad - #heimkommen	Neele Ternes
+108255	1	Dreamer	Terry Oldfield
+108348	2	El Color de la Chacarera	Dúo Terral, Horacio Banegas
+108528	3	Exagerado Amor	Tercer Cielo
+109137	3	He Who Began A Good Work In You	Terry Clark
+109174	2	Heile Livet	Terje Tysland
+109682	6	In All My Dreams I Drown	Jessica Lowndes, Terrance Zdunich
+109724	2	Insan Terhina	Khalifah
+109732	2	Internet	Terno Rei
+109961	2	Kaitseta	Terminaator
+109975	4	Kau Yang Terindah	Robert & Lea Sutanto
+111004	5	Mr. Mistoffelees	"Cats" 1983 Broadway Cast, Andrew Lloyd Webber, Terrence Mann
+111297	2	Nota Terakhir	Alleycats
+111336	3	O Cio Da Terra	Milton Nascimento
+111390	3	Ojos De Terciopelo	Sumo
+112360	4	Sin Daños a terceros	Ricardo Arjona
+113004	2	Terbesar dan mulia	NDC Worship
+113005	1	Tere Liye	Sachin Gupta
+113006	2	Tere Mere Honthon Pe	Anand Bakshi, Babla Mehta, Lata Mangeshkar
+113007	3	Terrorystan	Farben Lehre
+113008	4	Tersesal	J-Rocks
+113009	3	Terve, Sirkka Lautamies	J. Karjalainen
+113222	5	The Rum Tum Tugger	"Cats" 1983 Broadway Cast, Andrew Lloyd Webber, Terrence Mann
+113371	1	Tiba Tiba Terjadi	Morfem
+113712	2	Victory Chant (Hail Jesus You're My King)	Terry Clark
+113897	3	What Color Is Love	Terry Callier
+114350	4	A Short Term Effect	The Cure
+114428	10	Ain’t Nothing Gonna Keep Me From You	Teri DeSario
+114646	4	Apapun Yang Terjadi	Welyar Kauntu
+114647	6	Apapun Yang Terjadi	Utopia
+114691	2	Assis par terre	Louisy Joseph
+115448	2	Coming to Terms	Carolina Liar
+115605	5	Dalla terra all'universo	Ditonellapiaga
+116067	1	Emotional Girl	Terri Clark
+116472	3	Get Me Golden	Terraplane Sun
+117384	2	In the Devil's Territory	Sufjan Stevens
+117518	2	Jaisi Teri Marzi	Amit Trivedi, Bhanu Pratap Singh, Harshdeep Kaur
+117660	3	Kerana Terluka	Nurul
+118067	2	Los términos de mi rendición	Bunbury
+118157	3	Lovers Never Say Goodbye	Anna Ternheim, Weeping Willows
+118336	4	Melhor do Que Parece	O Terno
+118369	3	Mi Terrible Soledad	Charlie Monttana
+118928	4	Oniro Mou	Padé, Yianna Terzi
+119288	5	Pyar Tere Da Asar	Gurnazar, Prabh Gill
+119540	5	Saat Terindah	Sudirman Worship
+119748	4	She Didn't Have Time	Terri Clark
+119897	2	So Terlambat	Gunawan, Shella Marcela
+120334	3	Teresa	Shordie Shordie
+120335	1	Teri Yaadein	Lucky Ali
+120336	3	Terminal Paradise	Big Thief
+120337	4	terrified	isaac gracie
+120338	4	Territories	Rush
+120339	5	Tersenyumlah	Teenebelle
+120340	5	Terus Mencintai	Siti Nordiana
+120582	5	The Tension And The Terror	Straylight Run
+120759	3	Todo Cambia (Y Todo Se Termina)	Diego Torres
+121696	3	A Terrible Ride	Justin Huertas, Kirsten Delohr Helland, Lizard Boy Original Cast
+122290	4	Bila Terasa Rindu	Dafi
+122293	5	Bimbang Serumpun Kasih Terbuang	Eye
+122786	3	Come Holy Spirit	Terry MacAlmon
+123173	3	Dioses de Terciopelo	La Renga
+123699	4	Figli della terra	Eros Ramazzotti, Jovanotti
+124536	4	I'm A Terrible Person	Rooney
+125048	3	Kenangan Terpendam	Repvblik
+125539	5	Love & Respect	Iya Terra
+125666	1	Many Rhythms One Sound	Iya Terra
+126105	2	Night Terror	Laura Marling
+126599	4	Pivete	Terno Rei, Tuyo
+126894	5	Retrovisor	Terno Rei
+127123	2	Schmetterling	Skinhead Black, Terrorgruppe
+127930	2	Tere Paas	Yeshua Ministries
+127931	3	Teri Kami	Akhil
+127932	5	Terra	Caetano Veloso
+127933	5	Terra Seca	Fernando Iglesias
+127934	3	Teruslah Bermimpi	Ipang
+128461	2	Tresna Terlarang	Lebri Partami
+128748	1	Walking Aimlessly	Anna Ternheim
+128962	5	Whether Terrified or Unafraid	'68
+129696	5	Appreciation	Terror Jr
+130464	3	Cinta Terlarang	Mahkota
+130573	4	Compagna Teresa	Il Teatro Degli Orrori
+130744	5	Dan Ternyata	Kerispatih
+130813	3	De Dag Dat Het Zonlicht Niet Meer Scheen	John Terra
+131248	1	El Tercero De La Foto	Ska-P
+131819	3	Gizemli Gizem	Dolu Kadehi Ters Tut
+132800	4	Isabella	Terno Rei
+132858	4	Jalan Terus	Afgan
+132993	5	Kaisa Tera Pyaar Hai	Sheldon Bangera
+133133	1	La canción que no termina	Maldita Nerea
+133747	5	Masih Tetap Tersenyum	Padi
+133899	4	Missä miehet ratsastaa	Teräsbetoni
+134032	5	My God and King	Terry MacAlmon
+134679	5	Perseverance	Terrorvision
+134885	2	(Put Another Nickel In) Music! Music! Music!	Teresa Brewer
+136116	2	Teratai	Sweet Charity
+136117	2	Terbaik Bagimu	Dato' Sri Siti Nurhaliza
+136118	2	Tere Jaisa	Kamakshi Khanna, Vaibhav Bundhoo
+136119	4	Terluka	Padi
+136120	2	Terrible Thing	The Killers
+136121	4	Terrien	Emma Peters
+136122	2	Terrys Song	Bruce Springsteen
+136123	3	Teruslah Bernyanyi	Padi
+136997	2	Waktu Tersisa - KLakustik	Kla Project
+137508	7	You've Got What It Takes	Marvin Gaye, Tammi Terrell
+137601	3	13 Sammu	Terminaator
+137689	2	Aajkal Tere Mere Pyar Ke Charche	Sanah Moidutty, Sanam
+138496	2	Bukan Yang Terbaik	Adzrin
+138556	3	Cahaya Terang	Sheila On 7
+138765	3	Cinta Terakhir	Gigi
+139401	4	Drinkin' Terms	Cody Purvis
+139538	3	El Terco	La Renga
+139900	3	For the Lord Is Holy	Terry MacAlmon
+139971	3	Frutto della nostra terra	Francesco Buttazzo, Greg Studio Ensemble, Gregorio Puccio
+141369	4	Kleine Biere	Daily Terror
+141445	2	La Lluvia Terminó	Los Iracundos
+142173	5	Mi Tercer Amor	Victor Yturbe "El Piruli"
+142407	2	My terracotta Heart	Blur
+142811	3	One Life	Cas Haley, Iya Terra, Satsang
+143095	2	Pintu Terakhir	Radja
+143184	5	Prabhu Tera Pyaar	Virendra Patil
+144421	5	Take Me Serious	Devvon Terrell
+144466	5	Te Fuiste	Los terribles Del Norte
+144521	4	Tera Mera Pyar Amar	Lata Mangeshkar
+144522	3	Tera Naam	Sajjad Ali
+144523	5	Tera Pyaar	Bridge Music, Hemant Sharma, Philemon Anand
+144524	4	Terms And Conditions	Chet Faker
+144530	2	Thank You Jesus	Terry Clark
+145124	3	Tulkoon joulu	Suvi Teräsniska
+145254	3	Untukmu Tercinta	Kangen Band
+145569	1	When You Were Mine	Night Terrors of 1927, Sa-Ra, Tegan
+147907	5	El Dios de Lo Extraordinario	Inlight, Tercer Cielo
+148034	2	Even So	Terry MacAlmon
+148101	2	Fall	The Terrordactyls
+148794	3	Heaven Wasn't Made for Me	Terror Jr
+149576	3	Jättiläinen (Vain elämää kausi 12)	Suvi Teräsniska
+149691	3	Kau Terindah	Aliando
+149845	4	La nuit des parachutes	Terrenoire
+150515	3	Mengapa Ini Yang Terjadi	Tere, Valent
+150662	4	Monsters in Your Bedroom	Tertia May
+152635	2	Superlungs My Supergirl	Terry Reid
+152815	1	Terhenti Di Sini	Asfan
+152816	2	Teri Galiyon Mein	Mohammed Rafi
+152817	2	Teri Meri Kahani	Bhuvan Bam, Permanent Roommates
+152818	7	Terra Nova	James Taylor
+153021	8	The Onion Song	Marvin Gaye, Tammi Terrell
+153777	2	We All Walk Our Own Roads	Iya Terra, Trevor Hall
+154638	3	Always Take You Back	Night Terrors of 1927
+155800	2	Cover Me	Terry MacAlmon
+155823	3	Creepers Are Terrible	Abtmelody
+156509	3	Entre Tu y Yo	Tercer Cielo
+156815	3	Forever J	Terry Hall
+156956	2	Girl!	Terror Pigeon
+158292	5	Jis Gali Mein Tera Ghar	Mukesh
+158441	5	Kinjirareta Futari - Dua Orang Yang Terlarang	JKT48
+158509	4	L'ultimo giorno della Terra	Thegiornalisti
+158661	5	Laymen's Terms	Lagwagon
+159152	4	Malam Terakhir	Elvy Sukaesih, Rhoma Irama
+159452	3	Montague Terrace (In Blue)	Scott Walker
+159713	3	No Hurry	Terra Lightfoot
+160057	5	Out of the Dark	Terminal Choice
+160241	3	Piscine hors terre	Les Trois Accords
+160455	4	Quiet Night	Anna Ternheim, Fleshquartet
+160915	2	Seventeen	Anna Ternheim, Johnossi
+161352	5	Stand Strong	Iya Terra
+161585	2	Tak Terukur KasihMu Yesus	Mission Singers, Pdt. Dr. Ir. Niko Njotorahardjo
+161713	1	Tera Mujhse	Kishore Kumar, R. D. Burman, Sushma Shrestha
+161714	3	Tercer Cielo	Sonnus
+161715	5	Tere Bina Zindagi Se	Kishore Kumar, Lata Mangeshkar
+161716	5	Tere perestroika	J.M.K.E.
+161717	2	Tere Siva	Ram Sampath, Tarannum Malik Jain
+161718	3	Teri Mitti	Manoj Muntashir, Parineeti Chopra
+161719	10	Terik Lampu Kota	Senandung
+161720	4	Terjamah Yang Lain	Sheila On 7
+161721	4	Terlalu Rindu	Eleena Harris
+161722	5	Terpanah Asmara	Bunga Citra Lestari
+161723	5	Terpesona	Isyana Sarasvati, gamaliél
+161724	2	Terraplane Blues	Robert Johnson
+161725	5	Terrible Love	Boston Manor
+161726	3	terrible person	Johnny Orlando
+161727	3	Terror in the Canyons (The Wounded Master)	Phosphorescent
+161728	2	Terry's Song	Bruce Springsteen
+162288	2	Torm	Terminaator
+162486	6	Unless You Care	Terry Black
+163325	2	A Little Gasoline	Terri Clark
+164021	2	Bin Tere Kya Hai Jeena	Jawad Ahmad
+164594	5	Con Tu Misma Moneda	Los terribles Del Norte
+166923	3	Jab Tere Sheher Se	Ali Zafar
+167251	2	La terza guerra mondiale	The Zen Circus
+167958	4	Metallisydän	Teräsbetoni
+168040	6	Miten sydämet toimii? (Vain elämää kausi 12)	Suvi Teräsniska
+168043	2	Mjelle	Terje Nilsen
+168879	3	Pilihan yang Terbaik / Kagum akan Engkau	Franky Kuncoro
+169572	2	Semuanya Sudah Terlambat	Shidee
+170307	3	Tere Bin	Raghav Chaitanya
+170308	3	Teristimewa	Raisa
+170309	5	Terlambat Sudah	Hanin Dhiya
+170310	6	Terminal	MNQN
+170311	3	Terra Endins	Manu Chao, Txarango
+170312	5	Terrible! How Terrible For The Great City!	As Cities Burn
+170313	1	Terrified	The Rural Alberta Advantage
+170314	3	Terrified	Story Of The Year
+170315	4	Terrorismo Policial	RIP
+170316	2	Terry	Twinkle
+170362	2	The Ballad of Terrasen	Victoria Carbol
+170864	4	Tre Metri Sotto Terra	Galeffi
+171050	2	Uusi aamunkoi	Suvi Teräsniska
+171107	3	Viimeinen tuoppi	Teräsbetoni
+171791	2	20 Minuts d'Espera	Teràpia de Shock
+172274	7	At the Airport Terminal	Bill Wurtz
+172714	3	Bumi Terindah	Alffy Rev, Farhad
+172810	4	Candilejas - The Terry Theme	José José
+172907	3	Charno Mein Tere	Amit Kamble
+173275	4	De sudor y ternura	Lucybell
+173353	5	Detta Huset	Terra 
+173708	2	Encuentros cercanos del tercer sexo	El Tri
+174521	4	Hei mummo	Suvi Teräsniska
+174676	3	Homenatge a Teresa	Ovidi Montllor
+174766	5	Humble Yourself	Iya Terra
+174942	2	I Love to Love You Lord	Terry MacAlmon
+175603	2	La terre ferme	Luke
+176438	3	Movement	Iya Terra
+177581	3	Roop Tera Mastana	Kishore Kumar
+178432	2	Tak Terbatas KuasaMu	IFGF Praise
+178541	3	Tere Bin Nahin Lagda	Nusrat Fateh Ali Khan, Partners in Rhyme
+178542	5	Terhukum Rindu	Andika Mahesa
+178543	3	Termosen	Eddie Meduza
+178544	4	Terrified	Guster
+178545	3	Territorio Caníbal	Skay Beilinson
+179286	3	Un terrain en pente	Alain Souchon
+179460	1	Wahan Kaun Hai Tera Musafir	S. D. Burman
+179902	4	Yang Terbaik	Sari Simorangkir
+180733	3	Bang Bang (My Baby Shot Me Down)	Terry Reid
+181364	4	Cinta Masih Bisa Tersenyum	Ada Band
+181943	3	Donde Termina el Asfalto	Coqui Sosa, Mercedes Sosa
+182297	2	Everytime I Cry	Terri Clark
+183778	6	In the Presence of Jehovah	Terry MacAlmon
+183919	2	Jangan Bimbang Walau Galau - Terus Berlari	Lyla
+183949	4	Jessicas sang (Ternet Ninja)	Anders Matthesen
+184256	4	La Terminal	Pol 3.14
+184257	1	La Tertulia	Chava Flores Con Mariachi Azteca Y Grupo La Miel
+184594	3	Looking For Some Light	Iya Terra, Kyle Ahern
+184777	5	Maine Tere Liye	Mukesh
+184857	2	Masih Aku Terasa	Gersang
+184864	5	Mataku Tertuju PadaMu	Pdt. Dr. Ir. Niko Njotorahardjo
+184989	5	Miguitas de ternura	Alberto Cortez
+185006	3	Mimpi Terindah	TOFU
+185997	3	Pretty	Terror Jr
+186442	2	Sar Jo Tera Chakraye	Mohammed Rafi
+187271	4	Taivas sylissäni	Suvi Teräsniska
+187383	5	Terbang Helang	Datuk Sharifah Aini
+187384	4	Terciopelo y Piedra	Camilo Sesto
+187385	5	Teri Tarah	Nikhil D'Souza
+187386	2	Teri Yaad	Jal -The Band
+187387	2	Teri Yaad	Ankur Tewari, The Ghalat Family
+187388	2	Terima Kasih	Loving Born
+187389	2	Terima Kasih	IamNeeta
+187390	2	Terminal Cinta	Samudera
+187391	3	Terrible Times	Bantams
+187392	5	Terrific	Drake Bell
+187555	5	The Inquiry of Ms. Terri	The Dear Hunter
+188733	5	Wrath of the Termite King	The Scary Jokes
+188757	3	Yang Tersayang	Imam S Arifin, Nana Mardiana
+189085	5	Aajkal Tere Mere Pyar Ke Charche	Mohammed Rafi, Suman Kalyanpur
+189166	3	Alasan Aku Tersenyum	Still Virgin
+189173	4	Algo No Ha Terminado	Mi Amigo Invencible, Ruzzi
+189208	3	All I Need For Christmas	Terrian, TobyMac
+189503	3	Atentado Terrorista	I.R.A. Infexion Respiratoria Aguda
+189663	4	Beautiful Terrible Cross	Selah
+192350	5	I Came to Worship You	Terry MacAlmon
+192837	5	Is er een ander (tussen jou en mij)?	John Terra
+193077	3	Kaikki joiden jäljet säästin	Suvi Teräsniska
+193089	4	Kapal Terbang Kertas	Exists
+193275	2	La terra trema, amore mio	Ligabue
+193276	3	La terre tournera sans nous	Alain Barrière
+193294	3	Lambaian Terakhir	Imam. S. Arifin
+193675	2	Louvor e Glória	Ministério Sarando a Terra Ferida
+193789	4	Madre terra	Grazia Di Michele
+193950	3	Menghapus Yang Terukir	Mytha Lestari
+194109	4	More Love	Iya Terra
+196416	4	Tak Melebihi Kekuatanku / Kau Terlebih Besar (Medley)	Jeffry, Kezia Azaria, WTC Worship
+196418	4	Tak Pernah Terlambat	Veren
+196467	4	Talkin’ Baseball® (Willie, Mickey And “the Duke”)	Terry Cashman
+196546	1	Tera Rahun	Dj Ruchir, Ronit Vinta
+196547	3	Terbaik Untukmu	CAPTIVATE
+196548	4	Terluka	Kotak
+196549	3	Terra Degli Uomini	Jovanotti
+196550	2	Terra Rossa	Ultima Frontiera
+196551	2	Terrain vague	BB Brunes
+196552	2	Terraplane '99	Madrugada
+196553	2	Terre inconnue	Black M, Madame Monsieur
+196554	3	Terri	UFO
+196555	5	Terrified	KONGOS
+196556	1	Tersenyumlah	Lyla
+196557	2	Tersname	Kaan Tangöze
+196558	6	Terug	Eefje de Visser
+196597	6	That's Where I Went Wrong	Susan Jacks, Terry Jacks, The Poppy Family
+196918	3	The Thing About Love	Matt Terry
+197095	3	Titanic Terrarium	The Tragically Hip
+198036	2	You Bring Out The Boogie In Me	Brownie McGhee, Sonny Terry
+198434	2	Ainult sina võid mu maailma muuta	Terminaator
+198706	1	Antonte vinte	Terbutalina
+198764	2	Askes farvelsang (Ternet Ninja)	Anders Matthesen
+198812	5	Az Ember Tervez	Tankcsapda
+198852	3	Bad Actress	Terrorvision
+199301	2	Bunga Teratai	Asep Irama
+199577	3	Cielo e terra	Nek
+199617	3	Cobertura 95 % del territorio nacional	Ismael Serrano
+199673	3	Come Together	Primal Scream, Terry Farley
+200913	5	Fue terrible aquel año	Ismael Serrano
+201068	3	God You're So Good	Terry Clark
+201395	1	Hemp Cultivation Acoustic	Iya Terra
+201751	6	I'll Touch a Star	Terry Stafford
+202708	3	Les terres de la Couronne	Patrice Michaud
+202848	5	Little White Bars	Terror Jr
+203259	3	Mi Destino	Tercer Cielo
+203447	4	Muurame	Terri
+205331	2	Star Six Seven	Terrorbyte
+205635	3	Tambor Del Monte	Terror/Cactus
+205722	4	Teray Saath	Ali Noor
+205723	3	Terdiam Sepi 2	Nazia Marwiana
+205724	3	Tere Khushboo Mein Base Khat	Jagjit Singh
+205725	2	Teri Khaamiyan	Akhil
+205726	2	Terminus	Urma
+205727	2	Ternyata	Estrella
+205981	3	The Path of Thorns (Terms)	Sarah McLachlan
+206101	2	The World Needs A Drink	Terri Clark
+206606	3	Vestido de Ternura	Arturo Giraldo Jr.
+206653	2	Volver a la Ternura	Iván Ovalle
+207167	5	Yang Terbaik	Maria Simorangkir
+207636	9	All Hail the Brain / Terminal Illness	13 Original Broadway Cast, Aaron Simon Gross, Eric Nelsen
+208038	2	Ballaad Jimmyst	Terminaator
+208324	3	Boneka Tersayang	Slank
+208590	2	Caramel	Terror Jr
+208907	3	Cortez Sail	Terry Allen
+209155	3	Dejate	Tere Larrain
+209508	2	El Canto del Tero Tero	Chaqueño Palavecino
+210054	2	Gham Ka Khazana Tera Bhi Hai Mera Bhi	Jagjit Singh, Lata Mangeshkar
+210572	2	Holding Your Tongue	Terror Jr
+211001	2	Iemand heeft je pijn gedaan	John Terra
+211744	3	Lembaran Terakhir	Datuk Ahmad Jais
+211813	3	Levande	Terra 
+212146	5	Main Pyar Hoon Tera Jaane Na Tu	Sonu Nigam
+212501	4	Muinheira de Costa	Terbutalina
+212856	2	Novocaine	Night Terrors of 1927
+213243	3	Pettävällä jäällä	Oskari Teräsniska, Suvi Teräsniska
+213584	6	Ricochet (Rick-O-Shay)	Teresa Brewer
+213742	4	Sail Away	Brownie McGhee, Sonny Terry
+214604	4	Tämä maailma tarvitsee rakkautta	Suvi Teräsniska
+214671	3	Tera Raha	AMAN
+214672	3	Terceiro	Ultraje a Rigor
+214673	2	Tere Ghar Ke Samne	Lata Mangeshkar, Mohammed Rafi
+214674	3	Terima Kasih	Endank Soekamti
+214675	6	Tersendiri	Ramli Sarip
+214676	5	Tersiksa Lagi	5 Wanita
+214677	6	Terug naar Eden	Eline Bakker, Reyer, Talitha Govers
+215014	2	The Terrors of Nightlife	Dax Riggs
+215114	6	This Guy's in Love with You	Terry Hall
+215238	2	Todo Termino Asi	Binomio de Oro de América
+215555	3	Varpunen jouluaamuna	Suvi Teräsniska
+215591	3	Vihaton	Suvi Teräsniska
+216665	2	Amara terra mia	Domenico Modugno
+216791	4	Apa Yang Kan Terjadi?	Eclat Story
+217629	4	Cinderella Wa Damasarenai - Cinderella Tak Akan Tertipu	JKT48
+217915	7	Cuando Termina Un Amor	Riccardo Cocciante
+218072	2	Death of the Last Stripper	Terry Allen, The Panhandle Mystery Band
+218393	4	É Terça-Feira	Sergio Godinho
+219075	4	Go	Grant Terry
+219276	4	Hanes Eldon Terrace	Daniel Lloyd A Mr Pinc
+219640	6	hungoverheadcrack	Terror Jr
+220222	2	Jeevan Se Bhari Teri Ankhen	Kishore Kumar
+220381	3	Kembang Terhalang	Gamma
+220419	2	Kita Terpaksa Bermusuhan	Slam
+220535	4	La Terre Tremblante	Dirk Powell, Marco Beltrami
+220922	2	Loomade Farm	Terminaator
+220932	2	Lorelie-Marie	Anna Ternheim
+222022	1	One Of The Guys	Terri Clark
+222223	3	Pencuri Hati	Tere
+222898	3	Say It's Possible	Terra Naomi
+223112	5	Shyam Teri Bansi Pukare	Aarti Mukherji, Jaspal Singh
+223707	3	Tak to teraz	Pogodno
+223747	2	Tangisan Yang Terakhir	Alda Rizma
+223823	3	Terdampar Di Hatimu	Five Minutes
+223824	4	Teresa	Sergio Endrigo
+223825	2	Terkesima	Noer Halimah, Rhoma Irama
+223826	3	Terrified	Mr. Sam & the People People
+223827	2	Terug Naar Nu	Glen Faria, Jaïr Faria
+224270	2	Three Mississippi	Terri Clark
+224695	2	Vastasmaja Aknad	Terminaator
+224730	1	Villiers Terrace	Echo & the Bunnymen
+224922	3	Western Terminal	Banner Pilot
+225501	3	A-OK (Everything's Perfect)	Terror Jr
+225540	2	Ab Tere Bin Jee Lenge Hum	Kumar Sanu
+225600	4	Agua viva	Tercer Cielo
+226018	3	Bajo el Cielo de Mantilla	Teresa Parodi
+226669	3	Cinta Terlarang	BIMBO
+226782	3	Concrete Sea	Terry Jacks
+227277	3	Down the Dream	Maggie and Terre Roche
+227383	5	Eens Kom Ik Weer Terug In Griekenland	Jannes
+228064	4	Good Friends?	Susan Jacks, Terry Jacks, The Poppy Family
+228159	2	Guyana Baboo	Terry Gajraj
+228943	2	IDK + IDC	Terror Jr
+229517	8	La terre et le père	Michel Jonasz
+230063	2	Maker	Terror Jr
+231692	1	Sballi Ravvicinati del Terzo Tipo (da Rewind)	Vasco Rossi
+232558	5	TER Centre	Tim Dup
+232559	4	Terbuai Asmara	Souljah
+232560	2	Tere Bina	Salman Khan
+232561	2	Terlingua Girl	Lillie Mae
+232562	2	Terminal	Jon Foreman
+232563	1	Terrible	The Tiger Lillies
+232564	2	Terug Van Weggeweest	Boudewijn de Groot
+233261	2	Truth	Terror Jr
+233954	4	Yamaguchi	Terror Jr
+233958	6	Yang Terbaik	Ari Lasso
+234120	3	Zero And Blind Terry	Bruce Springsteen
+234311	2	Abandonitis	Terry Allen, The Panhandle Mystery Band
+234467	1	Allein Gegen Alle	Terrorgruppe
+235048	2	Botas de terciopelo	Amaral
+235729	1	De Ramones a Terán	Los Invasores De Nuevo León
+236078	3	Dust and Bones	Night Terrors of 1927
+236329	5	Extra Terrestrial	No Hot Ashes
+236976	6	Have You	Terror Jr
+237615	2	Idk	Devvon Terrell
+237616	2	IDWT	Terror Jr
+237957	3	July	Terry Reid
+238587	5	Love Is a Terrible Thing	Marlon Williams
+238912	3	Mil Razones para Amarte	Grupo Ternura
+238942	3	Miriams sang	Kaptein Sabeltann, Terje Formoe
+239090	4	My House	Terrorvision
+239157	3	Nani Teri Morni Ko	Ranu Mukherjee
+239297	2	No, I Don't Remember	Anna Ternheim
+239360	2	Northern Girl	Terri Clark
+240475	3	Setan Tertawa	God Bless
+241039	2	Suddenly Single	Terri Clark
+241255	3	Terbang	TreeHill
+241256	3	Tercera guerra mundial	Yoly Saa
+241257	4	Tere Mar Khane Se	Ernest Mall
+241258	2	Teresa	Audrey Assad
+241259	7	Tereza My Love	Dan Fontaine
+241260	3	Terrenal	La Rondalla Motivos
+241261	2	Terribly Beautiful	Luke La Volpe
+241262	3	Territorios Libres	Loquillo Y Los Trogloditas
+241856	2	Trammipeatuses	Terminaator
+242375	2	What Have I Done	Anna Ternheim
+242415	1	When Christmas Comes Around	Matt Terry
+242654	3	Yang Terbaik	Hanin Dhiya
+243048	3	Älä tyri nyt (Vain elämää kausi 12)	Suvi Teräsniska
+243302	3	Anugerah Terindah Yang Pernah Kumiliki	Marcello Tahitoe
+243681	3	Black Cowboys	Terry Blade
+245016	4	El Uno Para El Otro	Tercer Cielo
+245082	1	Enfant terrible	Isolation Berlin
+245846	4	He Mirat Aquesta Terra - En Directe	Raimon
+246343	5	I Thought Of You Again	Susan Jacks, Terry Jacks, The Poppy Family
+246503	2	In My Next Life	Terri Clark
+246594	1	Is Fort Worth Worth It	Terri Clark
+246973	2	La Colina sobre el Terciopelo	León Gieco
+247112	3	Le cul par terre	Miossec
+247421	3	Losers R Lovers	Terror Jr
+248398	3	On n'est pas seul sur la terre	Pascal Obispo
+249115	2	Rock'n'Roll (I Gave You The Best Years Of My Life)	Terry Jacks
+249338	3	Selamat Tinggal Terpuruk	Pas Band
+250157	3	Terbang	DEF-GAB-C
+250158	1	Terminal - Acoustic	Echosmith
+250159	3	Termini	Blue Virus, Jack Sapienza
+250160	2	Terremoto	Passiflora
+250161	2	Terrifying Nature	Jason Boland & The Stragglers
+250162	2	Terrorforming	The Howl & The Hum
+250906	2	Un Terremoto Por Vos	La Banda Sergio
+251521	2	Ya Never Know	Terraplane Sun
+251743	2	4B	Terminaator
+252078	4	American T.V.	Terrorvision
+252504	3	Beyond The Clouds	Susan Jacks, Terry Jacks, The Poppy Family
+253452	5	Do or Die	Terror Jr
+253947	6	Favorite Bitch	Terror Jr
+254565	5	Heartbreaks	Terror Jr
+254936	2	I Just Called To Say Goodbye	Terri Clark
+255197	3	Ik Weet Niet Waarom	John Terra
+255249	1	In Terms Of Love	SHeDAISY
+255524	2	Just The Same	Terri Clark
+255642	6	Kudapatkan Yang Terbaik	Regina Pangkerego
+255754	4	Lapsuusjoulut	Suvi Teräsniska
+256414	2	Mi gatico Vinagrito	Teresita Fernández
+256419	3	Mi tercer pie	Los Piratas
+256786	4	No. 8	Conway, Statik Selektah, Termanology
+257225	3	Pedro Canoero	Mercedes Sosa, Teresa Parodi
+257243	4	Permintaan Terakhir	Lela
+257942	3	Shine	Night Terrors of 1927
+258322	2	Stay with Me Baby	Terry Reid
+258337	2	Still A Beautiful Day	Anna Ternheim
+258620	2	Terakhir	Slank
+258621	3	Terangi Dunia	GMS Live
+258622	2	Tercapai	Elvy Sukaesih, Rhoma Irama
+258623	4	Tereza And Tomas	Bright Eyes
+258624	2	Terlambat	Koes Plus
+258625	5	Terrible Things	Dark Thoughts
+258626	3	Terry, Peter Y Yo	La Casa Azul
+258627	4	Terry's Inside	Paul Oxley's Unit
+258628	3	Tersenyum Dalam Tangis	Fajrian Amaliah, Silent Please
+258969	1	The Terrible Sea	The Rumjacks
+259202	7	Tonttu	Suvi Teräsniska
+259328	7	Tulus	Aril, Terry
+259946	9	Wir sind alle Terroristen	Barbara Peters, Georg Kreisler
+260057	1	Yesterdays	Clark Terry, Orchester Peter Herbolzheimer
+261321	3	Catching A Wave	Steve & Teresa
+261575	2	Cowboy Days	Terri Clark
+261624	3	Cuatro Milpas	Los Alegres De Teran
+261626	2	Cuentos De Terror	Expulsados
+261650	4	dalla terra a marte	rovere
+261815	4	Dhanya Tera naam	Sheldon Bangera
+262005	4	Dream	Terry Reid
+262247	3	Es Navidad	Tercer Cielo
+263138	6	Hiljaisuus	Suvi Teräsniska
+263455	2	I Love Your Presence Lord	Terry MacAlmon
+263700	3	In Terms of Two	Chicago
+264201	4	Lafaz Yang Tersimpan	Unic
+264470	5	Loner	Terror Jr
+264824	3	Men Who Dream	Mackenzie Brown, Remember Hymn, Teresa Brown
+265090	4	My Terrible Friend	The Pains Of Being Pure At Heart
+265118	3	Natal Terindah	Mauline Kauntu, Welyar Kauntu
+265711	4	Perjalanan Cinta (Terima Kasih Sayang)	Armand Maulana, Dewi Gita
+265903	3	Put The Bone In	Terry Jacks
+266358	5	Semua Yang Terlambat	Marcell
+266516	3	Sirpa (Vain elämää kausi 8)	Terhi Kokkonen
+266882	3	Sulla terra	Litfiba
+267081	3	Terca noche	Luis Eduardo Aute
+267082	2	Terlingua Sky	Gary P. Nunn
+267083	3	Terminal beauty	Les Rita Mitsouko, Serj Tankian
+267084	4	Terperangkap Dalam Sinaran	Hanafie Warren
+267085	4	Terrible Hands	12 RODS
+267716	1	Truckload of Art	Terry Allen
+267869	3	Untukmu Terkasih	Iwan Fals
+268458	3	Yang Terbaik	The Virgin
+269819	6	Cinta Yang Terhumban	Syed Sobrie
+270102	5	Dancing At the Terminal	The Icarus Account
+270454	3	Du og jeg	Janne Formoe, Kaptein Sabeltann, Terje Formoe
+270789	4	FFA	Terry Allen
+271321	5	Heal Me	Terry MacAlmon
+271767	2	I'm Gonna Love You Too	Terry Jacks
+271780	2	I'm So Lonely Here Today	Terry Jacks
+272377	6	Kleiner Terrorist	Fahnenflucht
+272486	1	La Terza Guerra Mondiale	Adriano Celentano
+272517	3	Land of my Fathers (Hen Wlad Fy Nhadau)	Bryn Terfel, Evan James, Gareth Jones
+272723	1	Little Bit	Terror Jr
+273883	1	Paradise	Terra Lightfoot
+273946	3	Personal	Terror Jr
+274414	3	Sahabat Terbaik	Sari Simorangkir
+275312	2	Tera Ghata	Gajendra Verma
+275313	3	Terlerai Janji	Exists
+275314	2	Terminals	Dowsing
+275315	9	Terre de France	Julien Clerc
+275316	3	Terug Bij Af - Lied	Harrie Jekkers
+275317	4	Terug naar de kust	Mama's Jasje
+275318	2	Terug Naar Het Zuiden	BZB
+275781	1	Tihore Mai	Teresa Bright
+275826	2	To Live and Die in New England	Terence Ryan
+276073	2	Unha terra, un pobo, unha fala	Keltoi!
+276296	2	We're Here for a Good Time	Terri Clark
+276884	3	Aaja Aaja Main Hoon Pyar Tera	Asha Bhosle, Mohammed Rafi
+276918	3	Again And Again	Terry Jacks
+277076	5	Alzati Teresa	Negrita
+277865	4	Christina	Terry Jacks
+277890	2	Cinta Tak Terpisahkan	Cak Diqin
+277891	4	Cinta Terpendam	The Rain
+277899	2	City By The Sea	Terminal
+278461	5	Dreams	Jay Harper, Nicole Visco, Terrence Williams Jr.
+279203	5	Gorzko mi	Teresa Tutinas
+279358	4	Hati Terluka	Billy Zulkarnain
+279590	2	Honky Tonk Song	Terri Clark
+280093	3	In My Father's House	Terry Kelly
+280392	2	Kaktusviin	Terminaator
+280452	4	Kinda Iconic	Terror Jr
+281139	2	Me And You	Terry Jacks
+281150	3	Me vain (Vain elämää kausi 8)	Terhi Kokkonen
+281239	2	Mil Mentiras	Ternura
+281544	2	Night Terrors	Diet Cig
+281704	5	O Sal Da Terra	Beto Guedes
+281788	4	On the Terrace	Shack
+283315	4	Terang	Glenn Fredly
+283316	2	Terasa Baiknya	Exists
+283317	3	Terbiasa Sendiri	Govinda
+283318	2	Tere Aasan Ke Paas	Virendra Patil
+283319	4	Teri Soorat	Shehzad Roy
+283320	4	Terminal	plazmic
+283321	2	Terrible Storm	Tegan and Sara
+283558	3	The One That Got Away	Drake White, Terri Clark
+283747	2	This Ole Heart	Terri Clark
+284481	5	Wisher	Terminal
+284562	4	Yadaan Teriyaan	Kailash Kher
+284955	3	Aku Nak Kaya	Terrer
+285423	2	Beyond the Terra	Chris Hadfield
+286107	2	Dacw ‘Nghariad	Terez Wrau
+287123	4	Golden Circle	Terry Callier
+287591	2	I Choose The Road	Jay Terrestrial and Firepit Collective
+287622	4	I Don't Want to See Myself Without You	Terry Callier
+287694	3	I'm Alright	Terri Clark
+287759	1	I Think Everybody Should Be Terrified	Beans on Toast
+288109	6	Jouluna taas lapsi olla saan	Suvi Teräsniska
+288196	3	Kes uskus	Terminaator
+289630	3	Paint My Life	John Michael & Terry Talbot
+289866	2	Puerto Montt / Iracundo / Todo Terminó / Calla / Retén La Noche / Va Cayendo Una Lágrima / El Desengaño / Es La Lluvia Que Cae / Tu ya No Estarás / Yo Se Que No Volverás / Felicidad Felicidad / La Bambola / El Domingo / El Juguete / ...	Los Iracundos
+290317	5	Selamat Tinggal Kekasih Terbaik	Marcello Tahitoe
+290351	1	Sexo en la Tercera Edad	Chivi, José Córdoba
+290696	4	Speak Now or Forever Hold Your Peace	Terry Reid
+291033	5	Terminal Eyes	Al Stewart
+291034	5	Termorregulador	Zander
+291035	1	Terrible Things	The Ready Set
+291036	3	Terrified	Emily Burns
+291037	5	Terror Australia	Alice Skye, Midnight Oil
+291038	4	Terry	Kirsty MacColl
+291063	2	That's Me Not Loving You	Terri Clark
+291667	1	Twang Thang	Terri Clark
+291749	2	Untitled	Evergreen Terrace
+292024	2	What A Good Man He Is	Tammi Terrell
+292301	5	Yang Terbaik	Ahmad Abdul
+292357	4	You for Me	Terra Naomi
+292608	1	Aelita	Futuro Terror
+293837	1	Deep Sea	Jay Terrestrial and Firepit Collective
+294135	4	Ein leiser Hauch von Terror	Tocotronic
+295582	2	İnsanlar Hep Tersine	Kargo
+296747	1	My Heart Still Beats For You	Anna Ternheim
+297323	6	Penyesalan Terdalam	Dygta
+298103	2	Since You Broke My Heart	Terry Jacks
+298131	4	Six Pieds Sous Terre	The Alan Peters Orchestra And Chorus
+298215	2	Som En Stut	Terje Tysland
+298249	3	Something You Should've Said	Terri Clark
+298650	1	Tere Bin Main	Gersson Edinbaro
+298651	2	Terminus	Half Man Half Biscuit
+298652	3	Terminus	Ralph McTell
+298653	1	Terremoto	Chinoy
+298654	3	Terrified	RIVVRS
+298655	5	Terrorize It	Jr Thomas & The Volcanos
+298869	3	The Northern Territory	Alamo Race Track
+298968	1	The Vicodin Song	Terra Naomi
+298982	2	The Whole of the Moon	Terry Reid
+299561	2	Was There A Girl On Your Boy's Night Out	Terri Clark
+299695	3	When I Decide	My Terrible Friend
+300005	7	Youkali: Tango Habanera	Kurt Weill, Teresa Stratas
+300408	3	Amor Inusual	Tercer Cielo
+300581	3	Aye Malik Tere Bandhe Hum	Chorus, Lata Mangeshkar
+300703	3	Belum Terlambat	Sandhy Sondoro
+301389	2	Damn Right	Terri Clark
+301749	3	Easy Terms / Tell Me It's Not True	Rebecca Storm
+302192	2	Frenemies	Terra
+302314	4	Givin' Up Givin' a Damn	Terri Clark
+302507	5	Hard Time in a Terrible Land	Ezra Furman, The Harpoons
+303030	3	I Saw The Light	Terry Hall
+303627	6	La salve "Todos dicen tu nombre" - Por Padre Pedro y Maria Teresa	Maria Teresa Ochoa Rodriguez, Padre Pedro
+304111	5	Maljanne nostakaa	Teräsbetoni
+304452	5	My Terms	Emma Blackery
+304470	6	Nagi no Asukara - Aqua Terrarium	Otaku Muisc
+304627	5	Nocturno a Rosario	Los Alegres De Teran
+304666	5	Nothingness Vs. The Optimistic Spirit	St. Terrible
+304859	3	Op Een Antwerps Terras	Ed Kooyman, Herman Van Haeren
+305129	2	Prayer For My Friends	Terri Hendrix
+305151	2	Prisionero de Tus Brazos	Los Alegres De Teran
+305337	3	Rich Kid Blues	Terry Reid
+305573	2	Season of the Witch	Terry Reid
+305768	4	Silver White Light	Terry Reid
+306186	2	Sweater	Terry Reid
+306313	2	Teràpia de Murga	Ruben Rada
+306314	1	Tere Mere Milan Ki Yeh Raina	Kishore Kumar, Lata Mangeshkar
+306315	4	Terlalu Indah	Dygta
+306316	5	Terlanjur Sayang	Nathan Hartono
+306317	3	Terrible Vision	Rhett Miller
+306318	4	Tersiksa	Wayang
+306613	3	The Summer Lady	Sir Terry Pratchett, Steeleye Span
+306809	3	Todo Terminó	Ruben Rada
+306844	1	Too Much Terrible	Jessica Lea Mayfield
+306889	2	Trois milliards de gens sur terre	Mireille Mathieu
+306935	2	Tumbuh Dan Tergesa	Iksan Skuter
+307039	3	Up Here	Terra Naomi
+307294	4	West Virginia	Maggie and Terre Roche
+307875	4	Advent Suite, Part 1	John Michael & Terry Talbot
+308102	2	Anybody Else's Heart But Mine	Terri Gibbs
+308235	3	Bahasa Terindah (Al-Amin)	Ramli Sarip
+308755	3	Cinta Terakhir	Domino
+308804	1	Coi Piedi Per Terra	Modena City Ramblers
+309125	3	Diamonds and Gold	My Terrible Friend
+309427	3	Empty	Terri Clark
+309550	3	Faith to Arise	Terry Reid
+309663	1	Flowers After The Fact	Terri Clark
+309794	3	Gestorben auf dem Weg zur Arbeit	Terrorgruppe
+309870	3	God And Me	Terri Clark
+309987	3	Gypsy Boots	Terri Clark
+310403	2	I Know	Jonathan Terrell
+310596	3	If You Want Fire	Terri Clark
+310880	3	Kaipaan	Terapia
+310932	3	Killing Time	Terrorvision
+311104	2	Lean On Me	Terry Callier
+311136	2	Lenny and Terence	Carter The Unstoppable Sex Machine
+311244	3	Lindo Viaje	Tercer Cielo
+311612	3	Melawan Tekanan Perasaan Tertekan Kenyataan	The Changcuters
+311772	3	Mr. Coyote and the Terrible Things He Taught His Children	James Spaite, Roa Paselio
+311787	2	Mungkinkah Terjadi	Thito
+313450	3	Tagu-Taguan	Terazza
+313454	3	Tak Terlupakan	Endank Soekamti
+313537	1	Tere Naam Ka Diwana	Mohammed Rafi
+313538	4	Teresa	Eddie Cochran
+313539	5	Terima Kasihku	Gita Gutawa
+313540	2	Teriyaki	Indoor Pets
+313541	4	Teriyan Siftan De	Barbara Massey, Ishaque Fehroz
+313542	4	Terlanjur Benci	The Potters
+313543	3	Terroristas Tercermundistas	Cienfue
+313849	2	The Truth Is A Terrible Thing	You Me At Six
+314225	3	Unsung Hero	Terri Clark
+314756	1	You Do Or You Don't	Terri Clark
+314799	4	You Should Be Terrified	Cistem Failure
+314920	4	A French Love	Anna Ternheim
+315246	3	Any Woman	Terri Clark
+316030	3	Cowboy Band	Jonathan Terrell
+316293	4	Doktor, Doktor	Terrorgruppe
+316396	5	Dukhan De Welay Teri Yahowah	Yaqoub Pasha
+317679	2	If You Empty Out All Your Pockets You Could Not Make the Change	Maggie and Terre Roche
+318121	2	La Changa De Los Domingos	Teresa Parodi
+318491	3	Loving Time	Terry Reid
+319048	2	Not A Bad Thing	Terri Clark
+319467	2	Por Amarte Busco El Cielo	Teresa Parodi
+319910	1	Set Me Free	Terez Wrau
+320252	6	Stars [Les Misérables]	Bryn Terfel, Claude-Michel Schönberg, Paul Gemignani
+320504	5	Terasa Nyaman	Abirama
+320505	6	Tere	Hans Eijkenaar, Jel Jongen, Marcel Schimscheimer
+320506	4	Terluka	Armand Maulana
+320616	3	The First To Fall	Terri Clark
+320619	1	The Flower of Kilkenny [Song]	Athena Tergis, Billy McComiskey, Jerry O'Sullivan
+320787	1	The Term Time	Malinky
+320911	4	Tiada Kata Terlambat	Jeffry S. Tjandra
+321015	2	Tower Terrain	Greg Holden
+321546	1	Wigglin' Man	Maggie and Terre Roche
+321650	3	Yang Terluka	Keyla
+321837	4	A Garota do Sorriso de Marshmellow	Trio Ternura
+322378	2	Black Sunday Afternoon	Anna Ternheim
+323216	3	Eres	Tercer Cielo
+323944	3	Horror-Teria (The Beginning): A) Captain Howdy B) Street Justice	Twisted Sister
+324443	3	Joy Terrell Brown	Shawn Mullins
+324506	4	Keep Your Heart Right	Terry Callier
+324556	3	Kom Terug Bij Mij	Frans Duijts
+325326	7	My little Welsh home	Bryn Terfel, Gareth Jones, Welsh National Opera Orchestra
+325996	4	Questa Terra Bellissima	Tiromancino
+326249	2	Schattenspiele	Daily Terror
+326552	4	Something's Gotten Hold of My Heart	Terry Reid
+326794	4	Takkan Pernah Terlambat	Jeffry S. Tjandra
+326848	3	Teresa	Joe Dolan, RTE Concert Orchestra
+326849	3	Terhanyut	IFGF Praise
+326850	5	Terima Kasih Mama	Jason Surya
+326851	3	Terlalu	Majoret
+326852	2	Terluka	Cokelat
+326853	4	Terrible Tangled Web	Bobbie Gentry, Glen Campbell
+326854	5	Terrible Woman	Siobhan Wilson
+326855	4	Terug Naar De Kust	Gerard Joling
+326856	6	Terus Bernyanyi	Korekayu
+327139	4	These Are the Gates	Terry Clark
+327214	3	Till I Get There	Terri Clark
+327335	1	Truck Driving Man	Terry Fell
+327792	4	Wind Cries the Blues	Teresa James
+327974	5	Young and Vicious	Night Terrors of 1927
+328439	3	Bad Terms, Pt. 1	Jude Lipkin, Sawyer Nunes
+328961	8	Connie and the Bomb	Terence Blanchard
+329213	1	Dirty Talking With the Spirits	St. Terrible
+329631	4	Flits Me Terug	Frimout
+329749	1	Get Down	Terez Wrau
+330657	5	Kali Terakhir Ku Lihat Wajahmu	Uji Rashid
+331096	1	Lucas Terry	Buitres
+331365	3	Mujizat Pasti Terjadi	Jeffry S. Tjandra
+332070	1	Radical Praise Mix 1	Lanre Teriba
+332840	5	Terlenka	Bart Peeters
+332841	4	Terrible Slave	Craig's Brother
+332842	3	Terrified	Rainer Maria
+332843	3	Terukir Namamu	Jikustik
+332844	4	Tervetuloa	Olavi Uusivirta
+333080	2	The Wee Free Men	Sir Terry Pratchett, Steeleye Span
+333418	3	Victoria	Tercer Cielo
+333471	3	Wajah Tersenyum	Katon Bagaskara
+333708	4	Winter Milk	Susan Jacks, Terry Jacks, The Poppy Family
+333764	4	Yang Terakhir	Dochi Sadega
+333767	2	Yeh Shaam Aur Tera Naam	Alamgir
+333865	9	Ze Komen Samen Niet Meer Terug	Ramses Shaffy
+333894	3	1977	Terrorgruppe
+334191	4	Amor Del Alma	Los Alegres De Teran
+334270	3	Armes Schwein	Daily Terror
+334795	3	CDU	Terrorgruppe
+335065	4	Dagger, Dagger: Terror, Terror	Farewell Continental
+335318	5	Don't Shoot My Dog	Terrorvision
+335556	5	Erica	Terry Reid
+335834	1	Free Us	Terry Clark
+335837	5	Freedom's Song	Otieno Terry, Sol
+335997	3	GONE	St. Terrible
+336008	4	Good for Now	Terra Cotta
+336266	4	Hey Country Girl	Terry Jacks
+336324	5	Holly	Terry Jacks
+336405	2	Hoy te permito odiar	Inspiraciones Del Tercer Cielo 1, Tercer Cielo
+336919	5	Jason	Terrorvision
+336986	1	Juanito Tergal	La Polla Records
+337048	3	Kaulah Yang Terakhir	Marcello Tahitoe
+337174	4	La Lucha	Luciana Jury, Teresa Parodi
+337426	2	Lo Que Pueden Los Indios	Teresa Parodi
+337999	3	Night Terrors	Wild Sweet Orange
+338060	4	No Tengas Miedo	Tercer Cielo
+339478	2	Tara, I'm Terrible	The Rocket Summer
+339524	3	Tera Nasha	Anirudh Ravichander
+339525	3	Ternyata Cinta	SAMSONS
+339791	2	The Terrible Dinner Guest	Danielle Ate The Sandwich
+340189	4	Up At Night	Terrible Things
+340642	2	Writing on the Wall / Summertime Blues	Terry Reid
+340914	3	A Million Ways to Run	Terri Clark
+341051	1	All over the World	Terry Butler
+341751	6	Carta de Luto	Los Alegres De Teran
+341977	4	Confidence	David De La Hoz, Terra
+342235	2	Desolation Town	Terrorvision
+342583	5	Empiezo Al Terminar	Shaila
+342827	4	Fire & Ice	Sir Terry Pratchett, Steeleye Span
+343223	5	Hand of Dimes	Terry Reid
+343321	2	Heile Welt	Daily Terror
+344242	3	Kom terug, ik mis je	De Kreuners
+344323	2	La Terra Promessa Si Scioglie Di Colpo	Afterhours
+344537	1	Lily's Fair	Terra Lightfoot
+344794	4	Malam Terang	Element, Ryan Flings
+344934	3	Midnight's Gone	Terri Clark
+345195	2	Never Quite Discussed	Terra Naomi
+345252	2	No Dejes de Cantar	Teresa Parodi
+345329	2	Not Sorry	Terra Naomi
+345371	3	Nuori Ja Kaunis	Jonna Tervomaa, Olavi Uusivirta
+345776	3	Pounce	Dane Terry
+345887	3	Radiant With Terror	John Vanderslice
+345896	7	Ragtime: Ragtime: Wheels of a Dream	Bryn Terfel, Paul Gemignani, Renée Fleming
+346284	4	Semua Terjadi (Karena Alasan)	Jikustik
+346313	5	Setelah Hati Terluka	AXL
+346475	2	Sinner's Devotion	Tammi Terrell
+346975	3	Terang, Berpijar Harapan	Ddhear
+346976	2	Terang Bulan Yang Sedih	Koes Plus
+346977	8	Teresa da Praia	Antônio Carlos Jobim
+346978	2	Terharu	Sweet Charity
+346979	2	Terperangkap	Anugrah Aditya
+346980	3	Terpsichore	Gob
+346981	2	Terrified	Ilana Degann
+346982	3	Teru No Uta	East Winds Ensemble
+347299	4	The Terminal	Philmont
+347401	3	This Time	Peter Jay's Jaywalkers, Terry Reid
+347482	3	To Tell You Everything	Terri Clark
+348224	3	Y' Don't Fight the Sea	Terry Jacks
+348506	2	A Waste Is A Terrible Thing To Mind	LeAnn Rimes
+348521	2	Abrazo en un Terremoto	Surfin' Bichos
+349199	4	Boys Don't Cry	Juan Terrenal
+349588	4	Coming and Going On Easy Terms	John Vanderslice
+350162	4	El Contrabando del Paso	Los Alegres De Teran
+350180	2	El Poder De Un Lo Siento	Tercer Cielo
+350283	4	Eres Dios	Barak, Tercer Cielo
+351111	3	Hiver	Sir Terry Pratchett, Steeleye Span
+351214	5	How Important Can It Be?	Teresa Brewer
+351550	2	If I Fall in Love With You	Terry St.Clair
+351943	6	Kau Yang Terindah	Sari Simorangkir
+352074	2	La Negra Ulogia	Teresa Parodi
+352100	1	La Vida Reclama	Teresa Parodi
+352146	2	Last Term - Bisrock	OSSIFIED
+352203	3	Lejos	Millo Torres Y El Tercer Planeta
+352517	4	Luka Lama Terguris Kembali	Alleycats
+352524	2	Lunenburg Moon	Terra Spencer, The Bombadils
+352535	6	Ma petite terre	Julien Clerc
+353105	2	No Subtle Men	Anna Ternheim
+353483	4	Penny	Terry Reid
+353833	2	Ride Suite Ride (Intro)	Terry Callier
+354240	4	Simple Terms	The Accidentals
+354510	1	Stanley by God Terry	Elizabeth Cook
+354799	5	Ter Hisus Ari	Artash Asatryan
+354800	2	Tere Dwar Khada Ek Jogi	Hemant Kumar, Rajendra Krishan
+354801	3	Tere Hoke Rehengay	Arijit Singh
+355255	2	Tip On In	George Thorogood, Terry Manning
+355286	4	Today Is A Good Day	Anna Ternheim
+355607	5	Vuelve a la Ternura	Omar Herrera
+355823	2	When Tomorrow Comes	Anna Ternheim
+356032	4	Yesus yang Terbaik	Sound of Praise
+356121	3	You Send Me	Teresa Brewer
+356440	4	Algunas Cosas Por Terminar	Txarrena
+356597	3	Ancient Eyes	Sir Terry Pratchett, Steeleye Span
+356611	2	Angel de ternura	Los Acosta
+356678	4	Arbeit sein muss bleibt	Terrorgruppe
+357143	3	Bring On The Terror	Robbers On High Street
+357456	3	Close To Your Head	Terra Naomi
+357596	1	Cowboy Christmas	Ricky Skaggs, Terri Clark
+357615	4	Creo	Teresa Parodi
+357639	6	Cuando un Amor Termina	Julia Zenko
+357665	1	Damaged Ones	Anna Ternheim
+358283	4	Éxtasis y Terror	Karma Sudaca
+358614	3	Girl Laying Down	Anna Ternheim
+359324	3	I'll Be Waiting	Terra Naomi
+359330	3	I'll Follow You Tonight	Anna Ternheim
+359361	2	I'm Happy	Terra Naomi
+359532	3	Ik Kom Wel Terecht	Bart Herman
+359765	4	Jenny	Terra Naomi
+359964	5	Ku Menangis Kau Tertawa	Novita Dewi
+359965	4	Kucari Jalan Terbaik	Yuni Shara
+360149	5	Les tremblements de terre	Da Silva, Elsa Lunghini
+360169	5	Let My Dreams Fly	Stu Garrard, Terrian Bass
+360584	2	Matthew 11	Wes Terasaki
+360760	2	Morgen Komt Ze Terug	Poels Giesen
+360912	4	My Terrible Ways	Frank Black
+361156	4	Nothing Like A Crime	Terry Hoax
+361793	1	Redneck Gigolo	Charlie Terrell and the Murdered Johns
+362020	4	Save Me	Terra
+362501	3	Sozialer Misserfolg	Terrorgruppe
+362814	4	Terlalu Sakit	Indah Dewi Pertiwi
+362815	7	Terra amata	Michel Fugain
+362816	3	Terra Firma	The Daylights
+362817	3	Terra, Que de Dona Tens el Nom	Esquirols
+362818	3	Terrace Lights	Ryan Horne
+362819	4	Terrence	Jodie Goffe
+362820	6	Terrible Things	Darlingside
+362821	1	Terror Time	Old Blind Dogs
+362822	5	Terrorise Me	Neil Finn
+362823	4	Terveisiä Seutulasta	Irwin Goodman
+363009	2	The Making of a Man	Steeleye Span, Terry Pratchett
+363270	2	To Be Gone	Anna Ternheim
+363405	5	Tu Veneno	Grupo Ternura
+363876	2	When You Get Home	Terry Reid
+364085	3	Yang Tersendiri	Iwan Fals
+364105	4	Yo Amo la Navidad	Tercer Cielo
+364546	2	Allah Tero Naam Ishwar Tero Naam	Lata Mangeshkar
+365366	3	Cinta Terlarang	Gigi
+366063	2	Ella y el	Tercer Cielo
+366111	2	Entre Suspiro y Suspiro	Los Alegres De Teran
+366289	5	Final Del Camino	Tercer Cielo
+366788	6	Hazla volver	Tercer Cielo
+367034	7	How could I ever know [The Secret Garden]	Bryn Terfel, Lucy Simon, Paul Gemignani
+367811	2	Ku Tak Mau Kau Tergesa-Gesa	Sandhy Sondoro
+368168	2	Lonesome's Last Call	Terri Clark
+368677	4	My Little Terrorist	Regurgitator
+369159	2	Our Christmas Song	Terrorvision
+369294	5	Pinnan alla (Vain elämää kausi 8)	Pauliina Kokkonen, Terhi Kokkonen
+369327	6	Pomme de terre	Blair
+369367	5	Prenda Del Alma	Los Alegres De Teran
+369721	2	Sangre, Babas y Terror	Buitres
+369724	5	Sans toucher terre	Salvatore Adamo
+369760	4	Schein Der Vergangenheit	Daily Terror
+370119	3	Something Good To Show You	Terra Naomi
+370143	5	Song For Maddie	Terra
+370450	3	Taivaassa Perseet Tervataan	Eppu Normaali
+370477	3	Talk Is Cheap	Terra
+370552	3	Terima Kasih Untuk SalibMu	Jeffry S. Tjandra
+370553	2	Termite Song	Woodbox Gang
+370554	4	Terra incognita	Zucchero
+370555	2	Terwijl Ik Stil De Stad Verlaat	Bart Herman
+370556	2	Terzetto nella nebbia	Umberto Palazzo
+371323	2	Verboden Terrein	Gorki
+371373	4	Vojska Od Terakote	Vatra
+371390	3	Vuela aguila	Tercer Cielo
+371476	2	Watercolour	Terra
+372299	4	All Messed Up	Beatnik Termites
+372412	3	Anak Terang	Franky Sihombing
+372428	4	Anfonaf Angel	Bryn Terfel
+372497	4	Arrows	Daniel Cullen-Richards, Terra
+372645	4	Be Careful What You Wish For	Steeleye Span, Terry Pratchett
+372759	2	Big River	Larry Campbell, Larry Campbell & Teresa Williams, Teresa Williams
+372778	6	Bimbang Terluka Lagi	Dato' Sudirman, Noorkumalasari
+372952	1	Broken Man	Terrell
+373305	3	Compta Amb Mi	Teràpia de Shock
+373832	3	Easy Terms	Barbara Dickson
+373924	2	Elogio del Musiquero	Teresa Parodi
+374142	4	Federico & Marcello	Corrado Terzi, Daniele Benati, Fabio Di Bari
+374192	3	First Dance	Steeleye Span, Terry Pratchett
+374392	2	Gerryt Sinnema's Video Terreur	Piter Wilkens
+374674	4	Harapan Terakhir	Kembara
+375672	3	Just One Heart	Steeleye Span, Terry Pratchett
+375783	5	Kya Hua Tera Vada	Mohammed Rafi
+375846	3	La Terraza	Caramelos De Cianuro
+376104	4	Living with the Blues	Sonny Terry and Brownie McGhee
+376316	2	Make It On My Own	Anna Ternheim
+376437	4	Melayani yang Tak Terlayani	Anastassya Sari Purba
+377144	2	Oye, Manuela	Teresa Parodi
+377146	3	Pa' Festejarlo	Teresa Parodi
+377422	3	Pujian Termulia	True Worshippers Youth
+377542	3	Regalo De Dios	Tercer Cielo
+377714	5	S-a terminat	Vank
+378173	5	Someday Soon	Terra Naomi
+378560	2	Ten Gallon Hat	Terry Scott Taylor
+378569	4	Terrenal	Man Ray
+378570	2	Terry and June	Nick Parker
+378626	1	The Beggar's Terms	Michael Hurley
+379259	3	Tu sens bon la terre	Hugues Aufray
+381537	2	Cry of My Heart	Terry Butler
+381583	2	Dame Una Oportunidad	Beto Terrazas
+381626	1	Dawning of The Day	Terry O' Neill
+382142	4	En El Justo Momento	Tercer Cielo
+384051	2	La Calle del Terror	Duendes Negros
+384708	4	Me & You & Terry & Julie	Roxette
+384726	2	Mejor Tercero	Leo Quinteros
+384865	2	More Songs with Keyboard Solos	Terror Pigeon
+384990	2	My Secret	Anna Ternheim
+385101	3	Night Terrors	Michael Guy Bowman
+385123	2	No Faltar a la Cita	Teresa Parodi
+385425	2	Orar contigo otra vez	Tercer Cielo
+385473	2	Overlapping Circles	The Terrordactyls
+385786	3	Psalm 19 (May the Words of My Mouth)	Terry Butler
+385984	2	Rindu Terbalas Kecewa	Andra Respati
+386948	2	Terbang	Edward Chen
+386949	2	Terug	Maaike Ouboter
+387217	3	The Night All Hell Broke	Terry St.Clair
+387300	3	The Terrifying Truth About Getting Too Old	Kalob Griffin
+387458	1	Tiada Yang Tersisa	Ady
+388054	2	Werd De Tijd Maar Teruggedraaid	Jeroen Van Der Boom
+388515	3	Zel de la Terra	Maria del Mar Bonet

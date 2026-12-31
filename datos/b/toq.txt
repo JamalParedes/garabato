@@ -1,38 +1,40 @@
-7160	8	Comerte Entera	C. Tangana, Toquinho
-15328	2	Nostalgias: No Me Toquen Ese Vals / Reminiscencias	Charlie Zaa
-17037	2	No Me Toquen Ese Vals	Julio Jaramillo
-34245	7	O Caderno	Toquinho
-35843	5	Business	TOQUEL
-39286	8	Carta Ao Tom 74	Quarteto Em Cy, Toquinho, Vinícius de Moraes
-39670	3	Era Uma Vez...	Sandy e Junior, Toquinho
-45104	7	Samba Pra Vinícius	Chico Buarque, Toquinho
-57501	2	No Lo Tomes a Mal - No Me Toques, Ando Chido	Chingadazo de Kung Fu
-64202	2	A Casa/O Caderno	Toquinho E Banda, Orquestra E Coro Do Projeto Guri
-74220	8	Tomara	Marilia Medalha, Toquinho, Vinícius de Moraes
-79871	2	Toque De Queda	GIT
-91937	4	Tú Toque/ Cristo Yo Te Amo Feat. Joseph Espinoza	Gadiel Espinoza
-93743	6	Cuando Te Toque Llorar	José Feliciano
-99251	4	Acquarello	Toquinho
-124030	2	La Bocina	La Toquilla
-125941	9	Samba Em Preludio	Maria Creuza, Toquinho, Vinícius de Moraes
-160173	3	Viajero	Toque Profundo
-168055	5	Toque de Queda	Vilma Palma e Vampiros
-195336	3	Ya no me toques	Memphis La Blusera
-201863	6	Samba da Rosa	Maria Bethânia, Toquinho, Vinícius de Moraes
-209323	10	Minha Namorada	Maria Creuza, Toquinho, Vinícius de Moraes
-227137	4	Noche Sin Luna	Toque Profundo
-227762	2	Que me toquen las golondrinas	David Zaizar
-235733	2	No Toquen Esa Cancion	Yordano
-246756	2	Un Toque de Tu Amor	Veinte Veinte
-249476	2	El Gevito	Toque Profundo
-270390	2	Super Hit Dos (No la Toqué / Lo Voy a Hacer Contigo / Lavate la Cara / Agarrala)	Grupo Trinidad
-287616	1	Amigo	Toque Profundo
-294930	4	Acquarello / Aquarela	Toquinho
-303327	3	Dios Salve Al Viajero	Toque Profundo
-312515	5	No Ire	Toque Profundo
-320353	2	Tu Sombra	Toque Profundo
-331883	2	Mantelito Blanco / Paloma / Cuando Llora Mi Guitarra / Puentecito de Mi Río / Esta Navidad Sin Ti / No Me Toquen Ese Vals	Los Cantores del Alba
-347155	2	Latidos	Toque Profundo
-348511	2	Paradisso	Toque Profundo
-353109	4	El Toque del Amor	Dragon & Caballero
-366396	3	Un Toque De Cerezas	Iskander
+7713	8	Comerte Entera	C. Tangana, Toquinho
+16246	2	Nostalgias: No Me Toquen Ese Vals / Reminiscencias	Charlie Zaa
+18096	2	No Me Toquen Ese Vals	Julio Jaramillo
+36407	7	O Caderno	Toquinho
+38026	5	Business	TOQUEL
+41623	8	Carta Ao Tom 74	Quarteto Em Cy, Toquinho, Vinícius de Moraes
+42070	3	Era Uma Vez...	Sandy e Junior, Toquinho
+48063	7	Samba Pra Vinícius	Chico Buarque, Toquinho
+60955	2	No Lo Tomes a Mal - No Me Toques, Ando Chido	Chingadazo de Kung Fu
+67948	2	A Casa/O Caderno	Toquinho E Banda, Orquestra E Coro Do Projeto Guri
+77809	2	No Toquen	Charly García
+79529	8	Tomara	Marilia Medalha, Toquinho, Vinícius de Moraes
+86322	2	Toque De Queda	GIT
+86323	2	Toque de Queda	Jorge Drexler
+99186	4	Tú Toque/ Cristo Yo Te Amo Feat. Joseph Espinoza	Gadiel Espinoza
+101066	6	Cuando Te Toque Llorar	José Feliciano
+106685	4	Acquarello	Toquinho
+133128	2	La Bocina	La Toquilla
+135203	9	Samba Em Preludio	Maria Creuza, Toquinho, Vinícius de Moraes
+171096	3	Viajero	Toque Profundo
+179115	5	Toque de Queda	Vilma Palma e Vampiros
+207157	3	Ya no me toques	Memphis La Blusera
+213760	6	Samba da Rosa	Maria Bethânia, Toquinho, Vinícius de Moraes
+221353	10	Minha Namorada	Maria Creuza, Toquinho, Vinícius de Moraes
+239348	4	Noche Sin Luna	Toque Profundo
+239976	2	Que me toquen las golondrinas	David Zaizar
+248211	2	No Toquen Esa Cancion	Yordano
+259377	2	Un Toque de Tu Amor	Veinte Veinte
+262137	2	El Gevito	Toque Profundo
+283172	2	Super Hit Dos (No la Toqué / Lo Voy a Hacer Contigo / Lavate la Cara / Agarrala)	Grupo Trinidad
+300402	1	Amigo	Toque Profundo
+307861	4	Acquarello / Aquarela	Toquinho
+316258	3	Dios Salve Al Viajero	Toque Profundo
+325446	5	No Ire	Toque Profundo
+333284	2	Tu Sombra	Toque Profundo
+344814	2	Mantelito Blanco / Paloma / Cuando Llora Mi Guitarra / Puentecito de Mi Río / Esta Navidad Sin Ti / No Me Toquen Ese Vals	Los Cantores del Alba
+360086	2	Latidos	Toque Profundo
+361442	2	Paradisso	Toque Profundo
+366040	4	El Toque del Amor	Dragon & Caballero
+379327	3	Un Toque De Cerezas	Iskander

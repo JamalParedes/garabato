@@ -1,42 +1,43 @@
-15078	3	Le parole più grandi	Coez
-15172	2	Ma il cielo è sempre più blu	Rino Gaetano
-28052	1	La ballata dell'uomo in piu	Peppino Gagliardi
-30626	5	Il posto più freddo	I Cani
-37029	5	La più bella	CoCo, Mecna
-44863	3	Piu' Ci Penso	Gianni Bella
-48436	5	Mai Più	Rkomi
-52929	3	Niente Di Più	Lùnapop
-57829	4	Più su	Renato Zero
-62350	3	Non ti passa più	883
-65325	3	Eccoti (La storia più incredibile che conosco)	Max Pezzali
-67355	2	Nuntereggae più	Rino Gaetano
-80089	4	Voglio Di Più	Pino Daniele
-89564	5	Ma Non Ho Più La Mia Città	Gerardina Trovato
-92007	4	Una ragione di più	Ornella Vanoni
-94583	7	Gli anni più belli	Claudio Baglioni
-98512	6	Un po' di più	Claudio Baglioni
-116119	6	Il Regalo Più Grande	Tiziano Ferro
-122197	4	E non andar più via	Lucio Dalla
-125087	2	Non Voglio Più	Matrioska
-131369	2	Il mio sbaglio più grande	Laura Pausini
-140507	4	Mai Più Sola	Neri Per Caso
-166140	4	Piuma	Alessandra Amoroso
-166141	3	Piume	Leo Gassmann
-172568	2	Il serpente piumato	Nomadi
-179682	2	E non ti penso più	COMETE
-199698	2	La cosa più triste	Blue Virus, Jack Sapienza
-201391	10	Piu' che posso	Gigi Finizio
-217361	1	La più grande che ci sia	Dente
-244239	6	Non ti amo più	Marco Masini
-244581	3	Parla Piu Piano	Patrizio Buanne
-253011	2	Piupali paupali	J. Karjalainen
-267760	4	La Notte Più Lunga	Carmen Consoli
-269294	2	Piu Avanti	Bulldog
-274153	4	Forse più tardi un mango adesso	Lo Stato Sociale
-301249	2	Un anno in più che non hai	Pooh
-318976	3	Piuma	Verdena
-328922	5	Ci sono cose più grandi - Il est des choses	Françoise Hardy
-345097	3	E Ti Amo Più Di Me	Mango
-355949	5	Non c'è più niente da fare	Bobby Solo
-356368	3	Pius Porteous	Michael Marra, Mr McFall's Chamber
-363419	5	Mani di piuma	Sula Ventrebianco
+9893	6	E più Ti penso	Ariana Grande
+15966	3	Le parole più grandi	Coez
+16067	2	Ma il cielo è sempre più blu	Rino Gaetano
+29842	1	La ballata dell'uomo in piu	Peppino Gagliardi
+32615	5	Il posto più freddo	I Cani
+39268	5	La più bella	CoCo, Mecna
+47793	3	Piu' Ci Penso	Gianni Bella
+51551	5	Mai Più	Rkomi
+56155	3	Niente Di Più	Lùnapop
+61309	4	Più su	Renato Zero
+66031	3	Non ti passa più	883
+69329	3	Eccoti (La storia più incredibile che conosco)	Max Pezzali
+71718	2	Nuntereggae più	Rino Gaetano
+86604	4	Voglio Di Più	Pino Daniele
+96580	5	Ma Non Ho Più La Mia Città	Gerardina Trovato
+99267	4	Una ragione di più	Ornella Vanoni
+101928	7	Gli anni più belli	Claudio Baglioni
+105908	6	Un po' di più	Claudio Baglioni
+124712	6	Il Regalo Più Grande	Tiziano Ferro
+131162	4	E non andar più via	Lucio Dalla
+134279	2	Non Voglio Più	Matrioska
+140971	2	Il mio sbaglio più grande	Laura Pausini
+150371	4	Mai Più Sola	Neri Per Caso
+177177	4	Piuma	Alessandra Amoroso
+177178	3	Piume	Leo Gassmann
+183727	2	Il serpente piumato	Nomadi
+191020	2	E non ti penso più	COMETE
+211573	2	La cosa più triste	Blue Virus, Jack Sapienza
+213280	10	Piu' che posso	Gigi Finizio
+229504	1	La più grande che ci sia	Dente
+256859	6	Non ti amo più	Marco Masini
+257202	3	Parla Piu Piano	Patrizio Buanne
+265755	2	Piupali paupali	J. Karjalainen
+280542	4	La Notte Più Lunga	Carmen Consoli
+282076	2	Piu Avanti	Bulldog
+286935	4	Forse più tardi un mango adesso	Lo Stato Sociale
+314180	2	Un anno in più che non hai	Pooh
+331907	3	Piuma	Verdena
+341853	5	Ci sono cose più grandi - Il est des choses	Françoise Hardy
+358028	3	E Ti Amo Più Di Me	Mango
+368880	5	Non c'è più niente da fare	Bobby Solo
+369299	3	Pius Porteous	Michael Marra, Mr McFall's Chamber
+376350	5	Mani di piuma	Sula Ventrebianco

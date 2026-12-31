@@ -37,932 +37,1155 @@
 1488	2	Lavender Haze	Taylor Swift
 1612	9	What More Can I Say	Teddy Swims
 1620	3	You're Still The One	Teddy Swims
-1648	3	Back To December	Taylor Swift
-1746	5	Hits Different	Taylor Swift
-1773	2	invisible string	Taylor Swift
-1829	2	New Romantics	Taylor Swift
-2095	2	King Of My Heart	Taylor Swift
-2104	3	Labyrinth	Taylor Swift
-2106	8	Light Switch	Charlie Puth
-2114	1	Long Live	Taylor Swift
-2131	2	Maroon	Taylor Swift
-2202	2	She Had Me At Heads Carolina	Cole Swindell
-2217	3	Swing Lynn	Harmless
-2239	2	tolerate it	Taylor Swift
-2331	3	Dancing With Our Hands Tied	Taylor Swift
-2403	5	I Forgot That You Existed	Taylor Swift
-2408	5	I Think He Knows	Taylor Swift
-2468	2	Message In A Bottle	Taylor Swift
-2494	3	Nothing New	Phoebe Bridgers, Taylor Swift
-2574	2	Swim Good	Frank Ocean
-2616	2	Vigilante Shit	Taylor Swift
-2683	3	Better Than Revenge	Taylor Swift
-2800	2	I Bet You Think About Me	Chris Stapleton, Taylor Swift
-2879	3	Mastermind	Taylor Swift
-2971	2	seven	Taylor Swift
-3082	5	911	Teddy Swims
-3122	2	Begin Again	Taylor Swift
-3130	5	Blowin’ Smoke	Teddy Swims
-3459	3	Sultans of Swing	Dire Straits
-3491	3	This Is Why We Can't Have Nice Things	Taylor Swift
-3525	2	Welcome To New York	Taylor Swift
-3588	2	Bad Blood	Taylor Swift
-3870	2	Mean	Taylor Swift
-3999	3	So It Goes...	Taylor Swift
-4025	3	Sweet Nothing	Taylor Swift
-4027	1	Swing	Danny Ocean
-4051	2	The Great War	Taylor Swift
-4056	3	The Very First Night	Taylor Swift
-4059	2	Timeless	Taylor Swift
-4543	2	Porch Swing Angel	Muscadine Bloodline
-4781	3	Babe	Taylor Swift
-4787	3	Bad For Me	Meghan Trainor, Teddy Swims
-4795	3	Bed on Fire	Teddy Swims
-4804	5	Bigger Than The Whole Sky	Taylor Swift
-4939	1	Forever & Always	Taylor Swift
-4992	2	Highway Don't Care	Keith Urban, Taylor Swift, Tim McGraw
-5005	3	I Can't Make You Love Me	Teddy Swims
-5014	1	I Wish You Would	Taylor Swift
-5032	2	it’s time to go	Taylor Swift
-5229	2	Question...?	Taylor Swift
-5255	2	Sad Beautiful Tragic	Taylor Swift
-5574	3	cowboy like me	Taylor Swift
-5677	3	Flip A Switch.	RAYE
-5762	3	I Know Places	Taylor Swift
-5791	1	It’s Nice To Have A Friend	Taylor Swift
-5847	4	marjorie	Taylor Swift
-5902	3	Never Grow Up	Taylor Swift
-6023	3	Simple Things	Teddy Swims
-6037	3	Soon You’ll Get Better	Taylor Swift, The Chicks
-6049	1	State Of Grace	Taylor Swift
-6097	3	The Joker And The Queen	Ed Sheeran, Taylor Swift
-6514	3	Holy Ground	Taylor Swift
-6654	2	Meant to Live	Switchfoot
-6721	2	Paris	Taylor Swift
-7049	3	Amazing	Teddy Swims
-7113	3	Booty Swing	Parov Stelar
-7123	3	Broke	Teddy Swims, Thomas Rhett
-7142	2	Chillin' It	Cole Swindell
-7168	2	coney island	Taylor Swift, The National
-7190	2	Dear Reader	Taylor Swift
-7260	5	Enchanted	Taylor Swift
-7304	2	Forever Winter	Taylor Swift
-7368	5	High Infidelity	Taylor Swift
-7782	3	Stay Stay Stay	Taylor Swift
-7851	1	The Other Side Of The Door	Taylor Swift
-7872	2	Trees and Flowers	Strawberry Switchblade
-8295	1	Glitch	Taylor Swift
-8573	3	Never Say Never	Cole Swindell, Lainey Wilson
-8616	2	Only The Young - Featured in Miss Americana	Taylor Swift
-8700	3	Safe & Sound	Taylor Swift, The Civil Wars
-8776	2	Starlight	Taylor Swift
-8806	2	Teardrops On My Guitar	Taylor Swift
-8981	2	You Should Be Here	Cole Swindell
-9173	2	Clean	Taylor Swift
-9271	2	dorothea	Taylor Swift
-9335	2	Flatliner	Cole Swindell, Dierks Bentley
-9641	1	My Bad	Teddy Swims
-9850	2	Single Saturday Night	Cole Swindell
-9902	2	Superman	Taylor Swift
-9926	2	Tell Me Why	Taylor Swift
-10081	2	We Were Happy	Taylor Swift
-10332	2	Christmas Tree Farm	Taylor Swift
-10529	4	Ghosts 'n' Stuff	Rob Swire, deadmau5
-11156	2	Swing Life Away	Rise Against
-11157	1	Switch	6LACK
-11526	2	Break Up in the End	Cole Swindell
-11592	2	Come In With The Rain	Taylor Swift
-11804	4	Gasoline	HAIM, Taylor Swift
-12404	3	September	Taylor Swift
-12453	2	Somebody Should Kiss You	Teddy Swims
-12502	4	Swim and Sleep (Like a Shark)	Unknown Mortal Orchestra
-12912	5	Breakout	Swing Out Sister
-13551	2	Love You Too Late	Cole Swindell
-13972	2	Someone Who Loved You	Teddy Swims
-14028	3	Superstar	Taylor Swift
-15381	2	Panic Switch	Silversun Pickups
-17426	4	Swine	Lady Gaga
-17427	2	Swingin Party	The Replacements
-17553	2	Tire Swing	Kimya Dawson
-18606	4	I Won't Let You Go	Lauren Daigle, Switchfoot
-19412	4	Swim	Beach Chapel
-19413	2	Swingin'	John Anderson
-21490	4	Swimmers	Jem Cooke, Zero 7
-21491	5	Swingtown	Steve Miller Band
-21492	2	Symphony	Dillon Chase, Switch
-21600	2	The Trapeze Swinger	Iron & Wine
-22679	3	Hold Me	Teddy Swims
-23910	1	Trip Switch	Nothing But Thieves
-24382	3	Besteste Band	Swiss & Die Andern
-24575	5	Come Out Swinging	The Offspring
-24961	4	Greedy	OR3O, Swiblet
-26212	1	Swim	Alec Benjamin
-26213	4	Swimming in the Moonlight	Bad Suns
-26368	2	Tied Together with a Smile	Taylor Swift
-26601	2	Will It Find Me	Teddy Swims
-27357	1	Drinkaby	Cole Swindell
-27408	7	El Swing De La Propuesta	Manuel Medrano
-28278	7	Message In A Bottle	Fat Max Gsus, Taylor Swift
-28297	5	Minor Swing	Django Reinhardt, Quintette du Hot Club de France, Stéphane Grappelli
-28891	5	Still Swingin'	Papa Roach
-28928	1	Swing	Trace Adkins
-28929	3	Swing On This	Alice In Chains
-29045	2	The Outside	Taylor Swift
-29719	5	betty	Taylor Swift
-29720	3	Betty Boop (Electro Swing)	Betty Booom
-30782	3	Kuhle Typen	Die Atzen, Swiss & Die Andern
-31752	3	swim	04 Limited Sazabys
-31863	3	The Orphan	Paleface Swiss
-32338	3	A Perfectly Good Heart	Taylor Swift
-32873	2	Dad's Old Number	Cole Swindell
-33808	2	Lady Luck	Richard Swift
-33886	2	Linksradikaler Schlager	Swiss, Swiss & Die Andern
-34893	3	Swimming with the Crocodiles	The Veils
-34894	5	Swings And Waterslides	Viola Beach
-35128	2	Trust	SWIM
-35434	2	Your Love Is a Song	Switchfoot
-35991	4	Coming for You - Freestyle	SwitchOTR
-36534	3	Greenback Boogie - Suits Theme Song	The Swinging Suits
-37050	2	Last Christmas	Taylor Swift
-38207	5	Swing de Campo Grande	Novos Baianos
-38208	5	Swingin Party	Lorde
-38209	2	Swiss Boy	Lou Sern
-38320	3	The Half	DJ Snake, Jeremih, Swizz Beatz
-40236	4	I Won’t Let You Down	Barry Can't Swim, Blackboxx, Falle Nioke
-41669	4	Swim	Madonna
-41670	1	Swing Low, Sweet Chariot	Josh Turner
-41671	1	Swingin'	Tom Petty and the Heartbreakers
-41883	4	This Is Your Life	Switchfoot
-42593	2	Back To December/Apologize/You're Not Sorry	Taylor Swift
-43008	3	Crazy in Love	Karina Kappel, Swing Republic
-43548	4	Go Away	Strawberry Switchblade
-44240	2	Live It Well	Switchfoot
-44928	2	Pulling On A Line	Great Lake Swimmers
-45459	3	Strawberry Swisher, Pt. 2	Dance Gavin Dance
-45508	2	Swim Until You Can't See Land	Frightened Rabbit
-45509	3	Swimming	Lunar Vacation
-45510	4	Swimming Pool	The Front Bottoms
-45511	2	Swing & A Miss	Oliver Tree
-45512	2	Swing Low, Sweet Chariot	Fardeen Evans
-45513	1	Swinging Doors	Merle Haggard
-46066	5	Which Light Switch Is Which?	Scooter
-46208	3	Zamigotał świat	Kasia Stankiewicz, Varius Manx
-48004	5	Jaws Theme Swimming	Brand New
-48366	2	Love Alone Is Worth the Fight	Switchfoot
-48384	6	Love Over And Over Again	Switch
-48682	4	NATIVE TONGUE	Switchfoot
-49182	1	Rivage	Le Motel, Swing
-49613	5	Swing	VST & Company
-49614	4	Switch	Anitta, Iggy Azalea
-49900	3	Tinseltown Swimming in Blood	Destroyer
-50348	9	You On My Mind	Swing Out Sister
-50962	3	Carry Me	NEEDTOBREATHE, Switchfoot
-51024	3	Christmases When You Were Mine	Taylor Swift
-51112	3	Count Me In	Switch
-52417	3	La Det Swinge	Bobbysocks
-52838	3	Mr. Swing King	Gnags
-53294	2	Przezroczysty świat	Kwiat Jabłoni
-53888	6	Surrender	Swing Out Sister
-53910	3	Swim	ADOY
-54762	2	20 in a Chevy	Cole Swindell
-55626	4	Dark Horses	Switchfoot
-56522	2	I Just Want You	Cole Swindell
-57103	2	Love for a Minute	Teddy Swims
-58233	3	Should've Ran After You	Cole Swindell
-58413	2	Stay Downtown	Cole Swindell
-58418	2	Stereotype	Cole Swindell
-58506	2	Swim Good	Dermot Kennedy
-58507	2	Swim With Sam - rerecorded	a balladeer
-58508	5	Swimming in Stars	Wayfarers
-58509	4	Swinging On A Star	Bing Crosby
-58627	5	The Devil's Swing	The Bridge City Sinners
-59393	3	A Swingin' Safari	Bert Kaempfert
-59780	1	Beer With My Friends	Cole Swindell, David Lee Murphy, Shy Carter
-59811	2	Bette Davis Eyes	Taylor Swift
-61179	3	How Is She	Cole Swindell
-61217	3	I Can Swing My Sword!	TeraBrite, Tobuscus
-62109	4	Midwest Swing	St. Lunatics
-63211	3	Stars	Switchfoot
-63320	3	Swim	Fickle Friends
-63321	2	Swim	In Flames
-63322	3	Swim	Jack's Mannequin
-63323	3	Swimming Beach	Parokya Ni Edgar
-63324	3	Swimming In The Flood	Passion Pit
-63325	2	Swimmingpool	Marie Bothmer
-63363	3	Taylor Swift 1989 Medley	Gardiner Sisters
-63591	3	This Is Home	Switchfoot
-64754	3	Bullenwagen	Ferris MC, SHOCKY, Swiss & Die Andern
-64883	2	Changing Colours	Great Lake Swimmers
-65141	1	Deep Water	Strawberry Switchblade
-65477	4	Everything Is Moving So Fast	Great Lake Swimmers
-66713	5	Life Is Just A Tire Swing	Jimmy Buffett
-67284	5	No Strings Attached	Swingrowers
-67500	4	Pancake	Swirlies
-68404	2	Swim Down	Moose Blood
-68405	5	Swim Naked	Betcha
-68406	5	Swimming	Kero Kero Bonito
-68407	1	Swimming Pool	Ben&Ben, Chito Miranda
-68408	2	Swimming Song	Kate & Anna McGarrigle
-68409	3	Switchblade	LP
-69334	1	Zegarmistrz swiatla	Tadeusz Wozniak
-69946	2	Boys Keep Swinging	David Bowie
-69975	4	Broke Down	Cole Swindell
-72635	5	Night Swimmers	Foals
-73336	2	Santa Baby	Taylor Swift
-73823	2	Swim - Reprise	Valley
-73824	2	Swimming	Florence + The Machine
-73825	3	Swing Lo Magellan	Dirty Projectors
-73826	4	Swingin' With My Eyes Closed	Shania Twain
-74097	4	The Swing of Things	a-ha
-76635	3	Gone	Owl City, Switchfoot
-76645	4	Good Golly Miss Molly	The Swinging Blue Jeans
-76826	4	Hello Hurricane	Switchfoot
-76862	3	Hey Y'all	Cole Swindell
-76921	4	Home - The Voice Of Switzerland	Remo Forrer
-76934	1	Honey	Swim Deep
-77135	4	I Want You Back	Taylor Swift
-77968	4	Mess of Me	Switchfoot
-78062	2	More Than Fine	Switchfoot
-78206	6	Nighttime in the Switching Yard	Warren Zevon
-79242	2	Somebody's Been Drinkin'	Cole Swindell
-79485	3	Swimming In Your Ocean	Crash Test Dummies
-79486	5	Swing	Josiah and the Bonnevilles
-79487	1	Swing Low, Sweet Chariot	Johnny Cash
-79616	3	The Boredom Is The Reason I Started Swimming. It's Also The Reason I Started Sinking	The Front Bottoms
-81236	3	Cameos	Swimming Tapes
-82560	2	Hippy Hippy Shake	The Swinging Blue Jeans
-83076	2	JOY INVINCIBLE	Switchfoot
-83599	2	Making My Way to You	Cole Swindell
-83759	5	Mittelfinger Richtung Zukunft	Henning Wehland, Saltatio Mortis, Swiss & Die Andern
-83796	3	Morgenland	Dag SDP, Swiss & Die Andern
-84645	2	S'en aller	Angèle, Swing
-85207	3	Świecie nasz	Marek Grechuta
-85208	4	Swimmer's Delight (SOS)	Oliver Tree
-85209	2	Swimmers	Broken Social Scene
-85210	3	Swimming Home	Evanescence
-85266	4	Taylor Swift Mash-Up	Anthem Lights
-85727	2	Two Note Swivel - Unfinished Outtake	Talking Heads
-85858	3	VOICES	Switchfoot
-86413	6	Ah Yeah!!	Sukima Switch
-86453	2	ALL I NEED	Switchfoot
-87587	4	Don't Make Me Over	The Swinging Blue Jeans
-88392	1	Hello Sunshine	Damien Jurado, Richard Swift
-89108	5	King City	Swim Deep
-89910	3	My Swimming Brain	Blossoms
-90141	4	Oh! Gravity.	Switchfoot
-90832	4	Scheiss auf gestern	Rantanplan, Swiss & Die Andern
-90926	4	SHALLOW (PPL SWIM IN SHALLOW WATER)	Saya Gray
-91211	2	Spanish Song	Strawberry Switchblade
-91401	2	ŚWIEĆ GWIAZDECZKO ŚWIEĆ	Arka Noego
-91402	3	Swing Down Sweet Chariot	Elvis Presley
-91403	3	Swinging	Black Box Recorder
-91607	2	The Great Exhale	Great Lake Swimmers
-91767	2	Think That You Might Be Wrong	Great Lake Swimmers
-92323	2	White Christmas	Taylor Swift
-92719	6	Adding To The Noise	Dayglow, Switchfoot
-92857	3	Alone but Not Alone	Great Lake Swimmers
-94051	2	Down to the Bar	Cole Swindell, HARDY
-95369	3	It Was a Swift Not a Swallow (I Never Listen)	Crywank
-95737	2	Let Her Go	Strawberry Switchblade
-95748	2	Let Me Swim	Cactus
-96288	4	Mood Swings	THEY.
-96845	4	perfection	Switch
-97672	1	Southern Gospel Medley: I'll Fly Away / Swing Low (Sweet Chariot) / I Saw the Light	Anthem Lights
-97878	6	Swing My Way	Cha Cha Malone, Phe R.E.D.S
-98198	2	THE STRENGTH TO LET GO	Switchfoot
-98202	4	The Swiss Army Romance	Dashboard Confessional
-98336	5	To był świat w zupełnie starym stylu	Urszula Sipinska
-98854	3	Who We Are	Switchfoot
-98899	4	Wir gegen die	Dirk Jora, Swiss & Die Andern
-99358	2	All of It	Cole Swindell
-100327	5	Dance the Way I Feel	Ou Est Le Swimming Pool
-100582	1	Double Shot (Of My Baby’s Love)	The Swingin' Medallions
-100598	2	Dozen Roses & a Six-Pack	Cole Swindell
-101351	2	happy place	swiftly
-101414	2	Heartbreak Swing	Sumbuck
-102976	4	Modern Swinger	The Pink Spiders
-102990	5	Monday Comes Around	Sleeping At Last, Switchfoot
-104042	3	Schwarzer Block	Swiss, Swiss & Die Andern
-104411	2	Sounded Good Last Night	Cole Swindell
-104645	2	Swarm Swamp Swim	Cosmo Sheldrake, Tom Rosenthal
-104664	5	Swim	Hope D
-104665	2	Swimming	Baby Goth, Lil Xan, Trippie Redd
-104666	3	Swimming In The Stars	Britney Spears
-104667	3	Swimming Pools	Lxandra
-104668	5	Swing	Knuckle Puck
-104669	3	Swing	Zero 7
-104670	2	Swingin' Door	Catherine Britt
-105029	4	The Switch and the Spur	The Raconteurs
-105573	3	WE'RE GONNA BE ALRIGHT	Switchfoot
-106192	3	Always	Switchfoot
-106427	2	Backstage With The Modern Dancers	Great Lake Swimmers
-106516	3	Beautiful End	Strawberry Switchblade
-107434	2	Dirty Jim	Richard Swift
-109509	3	Let That Be Enough	Switchfoot
-110178	3	Needle and Haystack Life	Switchfoot
-110790	5	Precious Words	Swing Out Sister
-110956	2	Remember Boys	Cole Swindell
-111762	4	Swimmingpoolaugen	Maeckes
-111763	3	Switching Gears	Wulf
-112121	2	The Swimming Pool Song	Laura Jane Grace
-112833	4	Where The Light Shines Through	Switchfoot
-113820	1	Black Swamp Village	The Speakeasies' Swing Band!
-114536	5	Death Deserves a Name	Can't Swim
-114821	5	Dziwny jest ten świat	Niemen
-114914	2	England Swings	Roger Miller
-115908	3	i heard they found you face down inside your living room	Can't Swim
-115957	2	I'm Gonna Let Her	Cole Swindell
-116371	2	Just Keep Swimming	Dory, Marlin, Moonfish
-116386	6	Justice For Saint Mary	Diablo Swing Orchestra
-117958	1	Pool Swimmers	Real Estate
-118138	2	Reason to Drink	Cole Swindell
-118667	6	Skating	Swim Rest
-118758	4	Somebody New	Swim Mountain
-118988	1	Sublunar Swing	Moon Tide Gallery
-119071	3	Swimmingpool	LEA
-119390	5	The Ones Who Got Me Here	Cole Swindell
-119838	2	Unison Falling Into Harmony	Great Lake Swimmers
-120378	2	You Found Me (Unbroken: Path to Redemption)	Switchfoot
-120615	3	Afterlife	Switchfoot
-120776	6	Ammunition	Relient K, Switchfoot
-120804	3	And There She Was	John Swihart, The Solids
-121966	4	Devils Swing	Godsmack
-122157	2	Drinkin' Hours	Cole Swindell
-122492	4	Faust, Midas, And Myself	Switchfoot
-122586	2	Flip The Switch	The Rolling Stones
-123103	5	Hello Especially	Sukima Switch
-123494	2	I Sing I Swim	Seabear
-123930	5	Keep Swingin'	Good Charlotte, Kellin Quinn
-125168	1	October Swimmer	JJ72
-125245	5	One Great Song and I Could Change the World	Swim Deep
-125824	5	River Swimming	Jill Andrews
-125988	3	Sayin' You Love Me	Cole Swindell
-126026	2	Secrets	Strawberry Switchblade
-126305	3	Smile	Atomic Swing
-126538	1	Still	Great Lake Swimmers
-126673	1	Swingamajig	The Electric Swing Circus
-126674	2	Swingin'	The Mavericks
-126675	3	Switchboard Susan	Nick Lowe
-126732	3	Tanto Swing	Voz Veis
-126850	2	The Blues	Switchfoot
-126988	3	The Ol' Switcheroo	The Struts
-127085	3	The War Inside	Switchfoot
-127822	2	Where In The World Are You	Great Lake Swimmers
-128012	4	Yet	Switchfoot
-128227	4	A Dark Switch	Snow Patrol
-128505	3	Another Time	Pearls Before Swine
-128670	4	Bait And Switch	The Shins
-128751	2	Being Cold	Strawberry Switchblade
-129012	2	Brought to You by Beer	Cole Swindell
-129400	3	Concrete Heart	Great Lake Swimmers
-130114	1	Every Beer	Cole Swindell
-131168	2	I'll Be Your Small Town	Cole Swindell
-131338	3	If the Sun Stops Shinin'	Damien Jurado, Richard Swift
-131724	3	Killing Switch	Last Lynx
-132518	2	Middle of the Night	Wes Swing
-132825	5	New Way To Be Human	Switchfoot
-133559	3	Queen Jane Approximately	Emma Swift
-133909	3	Say It Like You Mean It	Switchfoot
-134163	5	Sink Or Swim	Bigwig
-134415	2	Stars	Cole Swindell
-134617	2	Swimsuit Issue	Sonic Youth
-134618	2	Swing	Taking Back Sunday
-135157	3	Tides	Swimming Tapes
-136011	5	You Look Like You Can't Swim	Matilda Mann
-138585	2	Girl Goes Crazy	Cole Swindell
-138867	2	Harmony Hall	Switchfoot
-139026	2	Hit the Switch	Bright Eyes
-139073	1	Home Game	Cole Swindell
-139331	3	I'm Losing Friends	Tanner Swift
-139891	1	Kiss	Cole Swindell
-141019	2	New Wild Everywhere	Great Lake Swimmers
-141185	4	Now I Must Go	The Swinging Blue Jeans
-142038	2	Run River	Jon Swift
-142365	5	Sink or Swim	Jacob Banks
-142397	2	Sleeping Moon	Wes Swing
-142768	2	Swayin'	Cole Swindell
-142788	1	Swim Club	The Cave Singers
-142820	6	TAKE MY FIRE	Switchfoot
-142977	8	The Beautiful Letdown	Jonas Brothers, Switchfoot
-143181	5	The Shadow Proves the Sunshine	Switchfoot
-145562	3	Chemical Switches	Andrew Bird
-148677	4	lost ‘cause	Switchfoot
-149063	3	Miss Wherever	Cole Swindell
-149162	2	Moving Pictures Silent Films	Great Lake Swimmers
-149475	3	Nuovo swing	Enrico Ruggeri
-149725	5	OXYGEN	Switchfoot
-149914	1	Porch Swing	Collective Soul
-149975	2	PRODIGAL SOUL	Switchfoot
-150338	2	Salute To A Switchblade	Tom T. Hall
-151114	1	Swim to You	Dotan
-151115	3	Swimming In Miami	Owl City
-151116	4	Swims	Mount Eerie
-151117	3	Swinging Like Tiger Woods	The Porkers
-151118	2	Switchblade Heart	Goodbye June
-151119	1	Switzerland	The Last Bison
-151333	2	The Bully	Richard Swift
-151567	3	The Swimmer	Amidst the Grave's Demons, Jarrod Alonge
-151568	2	The Swimming Song	Vetiver
-151569	5	The Swiss Maid	Del Shannon
-151570	2	The Switch	Emily King
-151684	4	Thrive	Switchfoot
-152288	4	When Mac Was Swimming	The Innocence Mission
-152459	4	WONDERFUL FEELING	Switchfoot
-152591	2	You've Got My Number	Cole Swindell
-152907	3	All or Nothing at All	Switchfoot
-153115	2	Asche zu Staub	Swiss & Die Andern
-153605	1	Bullet Soul	Switchfoot
-156166	5	It's Too Late Now	The Swinging Blue Jeans
-156343	2	Keep Swinging	Blitz Kids
-156385	2	Kleiner Kopf	Ferris MC, Phoenix aus der Klapse, Swiss & Die Andern
-156392	5	Knucklehugs	Diablo Swing Orchestra
-156579	2	Learn To Swim	Ellie Dixon
-156624	5	LET IT HAPPEN	Switchfoot
-157955	4	Passenger Song	Great Lake Swimmers
-158457	4	Rope Swing	Dijon, Zack Villere
-158925	6	Smiling Swine	The Dear Hunter
-159216	3	Stupid Deep	Switchfoot
-159285	5	Swans and the Swimming	Iron & Wine
-159305	3	Swim Home	Cautious Clay
-159306	2	Swimming Pool	Millie Turner
-159307	3	Swing Set	Moving Mountains
-159687	2	The Shores Of The Swilly	Phil Coulter
-159754	2	There Was a Man	Pearls Before Swine
-160254	4	Walk on Whiskey	Cole Swindell
-161358	1	BA55	Switchfoot
-162543	2	Down to Earth	Cole Swindell
-163219	6	Girl on a Swing	Gerry & The Pacemakers
-163357	2	Grape Swisher	Goody Grace
-163712	2	Hope Is The Anthem	Switchfoot
-163859	5	I Dare You To Move	Switchfoot
-164227	4	Innocence Again	Switchfoot
-164906	6	Long Legs	Karina Kappel, Swing Republic
-166340	6	R U SWIMMING?	Mademoiselle K
-166788	3	Shake This Feeling	Switchfoot
-167366	2	Swim Good	Switchfoot
-167367	5	swimming	Teen Suicide
-167368	4	Swingin'	LOVE PSYCHEDELICO
-167369	2	Swingset	Thorsteinn Einarsson
-167537	3	The Back Roads & the Back Row	Cole Swindell
-167641	4	THE HARDEST ART	Kaela Sinclair, Switchfoot
-169124	2	A Promise to Distinction	Swingin' Utters
-169875	2	Blue Line Swinger	Yo La Tengo
-171440	3	Free	Switchfoot
-171516	3	Gangster vom Asylheim	Swiss & Die Andern
-171923	5	Head Over Heels (In This Life)	Switchfoot
-172453	4	I-Swing Mo Ako	Sharon Cuneta
-172611	3	In The Dust	Atomic Swing
-172662	1	Invisible	Switchblade Symphony
-173233	6	Let It Swing	Bobbysocks
-173492	4	Love Is The Movement	Switchfoot
-173795	3	Midnight Swim	Incubus
-173890	3	Mood Swings	Tove Styrke
-174384	3	Old Porch Swing	Tony Jackson
-175225	4	Sarah Sitting	Swirlies
-175493	4	Sincere Replies	Damien Jurado, Richard Swift
-175510	4	Sinking And Swimming On Long Island	Bayside
-176019	2	Swimming Ground	Meat Puppets
-176020	3	Swimming Pool	Freezepop
-176021	3	Swing and Dine	The Melodians
-176022	2	Swing Down Chariot	Randy Travis
-176023	3	Swing Sets and Neighborhoods	Moses Campbell
-176024	4	Swipe	Bizi, Cledos, Gracias
-176025	5	Switch	Ashley Tisdale
-176261	4	The Edge of the Earth	Switchfoot
-176403	4	The Original	Switchfoot
-177475	3	Would You?	Richard Swift
-177535	3	You Already Take Me There	Switchfoot
-178045	4	AM 2 DM	SWIMS
-179695	1	Easy Come Easy Go	Great Lake Swimmers
-181737	2	Kill the Switch	Addison Grace
-183816	3	Red Eyes	Switchfoot
-184401	2	Sink or Swim	Marlin's Dreaming
-184691	3	Stealing Tomorrow	Great Lake Swimmers
-184883	5	Swim	Nick Kingswell
-184884	1	Swing Low Sweet Chariot	She & Him
-184885	1	Swing Low, Sweet Chariot	Gaither
-184886	3	Swingin'	Thad Cockrell
-184887	2	Switch	The Cure
-184888	5	Switchblade	Roy Blair
-185115	3	the bones of us	Switchfoot
-185346	5	The Sea	Swim Deep
-185651	3	Translucent Carriages	Pearls Before Swine
-186529	6	YOU'RE THE ONE I WANT	Switchfoot
-186899	5	All For Swinging You Around	The New Pornographers
-187393	4	beloved	Switchfoot
-187534	3	Blinding Light	Switchfoot
-187685	4	Bull In A China Shop	Switchfoot
-188418	4	DIG NEW STREAMS	Switchfoot
-188434	4	Dirty Second Hands	Switchfoot
-188936	2	Fading West	Switchfoot
-189106	4	fluorescent	Switchfoot
-189196	3	From A Tire Swing	Lydia
-189710	5	Heres to Swimming with Bow Legged Women	Four Year Strong
-189927	1	I Became Awake	Great Lake Swimmers
-190230	4	if i were you	Switchfoot
-190291	5	Immer noch	Swiss & Die Andern
-191170	6	Looking For America	Lecrae, Switchfoot
-192437	3	Playing For Keeps	Switchfoot
-192469	3	Politicians	Switchfoot
-192815	5	Rise Above It	Switchfoot
-192868	3	Roots	Swingin Hammers
-193081	2	Selling the News	Switchfoot
-193143	3	She Comes To Me In Dreams	Great Lake Swimmers
-193242	5	Silhouettes	Swimming With Dolphins
-193456	3	Sooner Or Later (Soren's Song)	Switchfoot
-193520	3	St. Swithin's Day	Billy Bragg
-193761	2	Swim	Mating Ritual
-193762	6	Swimming	Ultracrush
-193763	2	Swimming & Horses	Michael Brook
-193764	2	Swimming Pool	Emmy The Great, Tom Fleming
-193765	2	Swimming Stone	20syl
-193766	5	Swing	White Lies
-193767	4	Swing Low	The Kooks
-193768	2	Swing Low Sail High	The Wailin' Jennys
-193769	2	Swing Low, Sweet Chariot	Jerry Garcia, Jerry Garcia Acoustic Band
-193770	1	Swinging for the Fences	Summer Salt
-193771	2	Swinging London	The Magnetic Fields
-193772	2	Switchblade	Roger Clyne & The Peacemakers
-194131	4	The Loser	Switchfoot
-194218	4	The Setting Sun	Switchfoot
-196603	3	Building a Swing	Skullcrusher
-197284	3	Deep Water Swim	David Gray
-197576	4	Du gehst nicht ran	Swiss, Swiss & Die Andern
-197606	4	Easier Than Love	Switchfoot
-198540	3	Healer Of Souls	Switchfoot
-199270	4	Incomplete	Switchfoot
-199927	4	Let Your Love Be Strong	Switchfoot
-200106	3	Looking Back, I Should Have Been Home More	Richard Swift
-201439	4	Poparazzi	Switchfoot
-201573	3	Radioactivity	Damien Jurado, Richard Swift
-202177	4	sink or swim	Lewis Watson
-202640	2	Swimming	Worst Party Ever
-202641	3	Swimming	Breathe Owl Breathe
-202642	3	Swimming Upstream	Passenger
-202643	3	Swing of Things	MAY-A
-202644	2	Swinger in the Trees	Dead Horses
-202645	2	Swinging from the Chandeliers	Roger Creager
-202646	4	Switching Off	Elbow
-202890	3	The Economy Of Mercy	Switchfoot
-202938	3	the hard way	Switchfoot
-203622	5	Up in the Stars	Swimming With Dolphins
-204632	4	Alkohol	Swiss & Die Andern
-204639	5	All I Care About	Swim Mountain
-204753	3	Amateur Lovers	Switchfoot
-204975	6	Back of Your Car	Swimming Girls
-206588	4	Erosion	Switchfoot
-206618	3	Evening of Swing (Has Been Cancelled)	Half Man Half Biscuit
-207057	2	Girl on a Swing	Kevin Ayers
-208816	3	Living Is Simple	Switchfoot
-209483	4	My Brother Taught Me How to Swim	Passion Pit
-210150	3	Passing Ships	Swimming Tapes
-211172	2	So bereuen	Swiss & Die Andern
-211227	2	Solikasse mit Joshi	Swiss, Swiss & Die Andern, ZSK
-211259	4	Something More (Augustine's Confession)	Switchfoot
-211551	2	Sunset, 1989	Swimming With Dolphins
-211599	4	Swim Like a Fish	The Wiggles
-211600	3	Swim the River	Christian Lopez
-211601	5	Swimming Big	Porches
-211602	2	Swimming Pool	Camera Obscura
-211603	5	Swimming Pool Blues	Miniature Tigers
-211604	4	Swingin' School	Bobby Rydell
-211605	3	Switchblade	PHILDEL
-211846	3	The Fatal Wound	Switchfoot
-212518	4	Underwater	Switchfoot
-212545	3	Untitled 21	Swingin' Utters
-212799	7	Wenn der Nagel den Sarg trifft	Swiss & Die Andern
-213660	3	Amy's Song	Switchfoot
-213877	2	backwards in time	Switchfoot
-214174	5	Bomb	Switchfoot
-214649	5	Concrete Girl	Switchfoot
-216495	3	I Can't Swim There	Johnny Flynn, Robert Macfarlane
-216728	4	I Turn Everything Over	Switchfoot
-217606	3	Lights Up	Switchfoot
-217914	1	Make My Sun Shine	Swim Deep
-218595	3	Nowhere Fast	Swingin' Utters
-219093	6	Promise You'll Tell Her	The Swinging Blue Jeans
-219217	2	Really Wanna Know	SwizZz
-220279	4	Swim to New York State	Tori Amos
-220280	2	Swimmer...	Amanda Shires
-220281	5	Swing	Joel Fletcher, Savage, The Only
-220282	2	Swing of lie	YUI
-220283	8	Switch Me Off	Noga Erez
-220898	4	Throwback Taylor Swift Medley	Cimorelli
-221273	2	Various Stages	Great Lake Swimmers
-222579	3	Back in the Swing of Things	Vern Gosdin
-222665	3	Beautiful Swimmers	Jimmy Buffett
-223003	3	C'mon And Swim	Bobby Freeman
-223721	4	Don't Be There	Switchfoot
-223801	2	Down the Line	Jon Swift, Todd Hannigan
-224772	2	Hauptsache	Swiss, Swiss & Die Andern
-224867	2	Her	Cole Swindell
-225483	1	Imaginary Bars	Great Lake Swimmers
-227275	2	Ol' Man Mose	The Swinging Blue Jeans
-227427	1	Outside My Window	Damien Jurado, Richard Swift
-228612	3	Song for the Angels	Great Lake Swimmers
-228669	2	splinter	Switchfoot
-228898	4	Swimming Pool	Eliza & The Delusionals
-228899	5	Swimming Pools	Thao, Thao & The Get Down Stay Down
-228900	4	Swing Low	UB40, United Colours Of Sound
-228901	2	Swing Set	Gord Downie
-229847	6	Upstairs	Swirlies
-229879	6	Vanha swingi	Eija Kantola
-229977	5	Wait Forever	Swirlies
-231305	4	Begin Forever	Switchfoot
-232512	3	Dream On	Atomic Swing
-233043	2	Francisco	Swim Deep
-233762	2	I Am Part Of A Large Family	Great Lake Swimmers
-233866	2	I'll Swim, I'll Swim	The Kelly Family
-234797	3	Liberty	Switchfoot
-234828	3	Light And Heavy	Switchfoot
-235375	1	Molly's Desk	Can't Swim
-235746	6	Noch nicht kaputt	Diggen, Swiss & Die Andern
-236038	5	Oxygen Swimming	GROUPLOVE
-236136	4	Pendulum Swinger	Indigo Girls
-236156	3	Perfekte Imperfektion	Swiss & Die Andern
-236262	7	Porch Swing In Tupelo	Elton John
-236943	3	Sick Boy	Switchfoot
-237024	3	Skin and Bones	Switchfoot
-237040	3	Sleep To Dream	Swimming With Dolphins
-237469	2	Swim	Madder Rose
-237470	4	Switchblade	Deep Sea Diver
-237471	2	Switchblade Smiles	Kasabian
-238019	5	There Is A Light	Great Lake Swimmers
-239632	4	As I Go	Richard Swift
-240860	2	Do You Know	The Swinging Blue Jeans
-241122	4	electricity	Switchfoot
-241453	5	Fly Like You (Swing)	The Wasteland Wailers
-241621	4	Get In The Swing	Sparks
-241993	4	Her Life Of Artistic Freedom	Swirlies
-242687	1	interrobang - b-side	Switchfoot
-244992	1	River's Edge	Great Lake Swimmers
-245407	3	Sink Or Swim	Bad Lieutenant
-245614	2	Soul Trippin	Swim Deep
-245685	6	Start Swimming	Delain
-245725	3	Stitches	Switchfoot
-245775	2	Strong Swimmer	Vistas
-245879	2	Swimming Pool	The Submarines
-246139	3	The Edge Of My Seat	Switchfoot
-246450	2	This Is Not Like Home	Great Lake Swimmers
-246771	2	Under The Floor	Switchfoot
-246909	2	Wait	Tanner Swift
-247114	5	What It Costs	Switchfoot
-247323	2	Winter of Cicada	Can't Swim
-247364	3	wolves	Sir Sly, Switchfoot
-248125	4	Baby Let's Swing / The Last Thing You Said / Don't Tie My Hands	Todd Rundgren
-248709	1	Chains	Swingin Hammers
-249273	4	Don't Blame Me - Commentary	Taylor Swift
-249892	4	Frau die mich rettet	SHOCKY, Swiss
-249933	3	Fruitless Fortunes	Swingin' Utters
-250251	1	Happy as Larrie	Swim Deep
-252448	4	New Year's Day - Commentary	Taylor Swift
-252936	3	Pearls B4 the Swine	Prince
-253374	2	Roeiboot	Swifty Official
-253792	3	Slow Down My Heartbeat	Switchfoot
-254199	4	Swimming Through Molasses	Tsunami Bomb
-254200	2	Swing All Night Long With You	Reba McEntire
-254201	2	Swing 'Em High	The Tiger Lillies
-254202	3	SWINGING	Muramasa Star
-255374	2	Wendy	Richard Swift
-255943	3	A Room of Her Own	Like Swimming
-255962	1	Above Ground Swimming Pools	Headstones
-256912	4	Carnival Stall	Atomic Swing
-257508	3	Diplomat	Swimming With Dolphins
-257628	4	Drama Queen	Switches
-258721	4	Hometown Christmas	JUDAH., NEEDTOBREATHE, Switchfoot
-258859	2	I Could Be Nothing	Great Lake Swimmers
-259325	3	It Gets Old	Swimming Tapes
-259330	2	It Isn't There	The Swinging Blue Jeans
-260402	5	Mirador	Swimming Tapes
-261330	2	Pyrenees	Swimming Tapes
-262416	2	Swimming In A Cage	Andy Shauf
-262417	3	Swing Against The Nazis	Mischief Brew
-262418	3	Swiped Out	Future Teens
-262419	2	Switchblade	Jenny And Johnny
-262672	2	The Girl in the Swing	The Waterboys
-262707	2	The Key	Ou Est Le Swimming Pool
-262834	4	the sound of holding breath - b-side	Switchfoot
-262842	6	The Swimmer	Frank Black & The Catholics
-264430	3	As You Start Leaving	Swingin' Utters
-264766	2	Books	Swiss Lips
-270438	2	Swim	Ani DiFranco
-270439	3	Swing The Cellar Door	Hey Rosetta!
-270440	1	Swingset Assassin	Two Cow Garage
-270441	3	Switch	David Archuleta
-270946	1	This Door Swings Both Ways	Herman's Hermits
-271428	2	Watching the Wayfarers	Swingin' Utters
-272376	4	Are You Swimming In Her Pools?	Swan Lake
-274495	1	Harm's Swift Way	Robert Plant
-275034	3	Ides of Swing	Andrew Bird
-276233	4	Moon-Light Swim	Tony Perkins
-278084	5	Sunrays	Sink or Swim
-278099	5	Superstar Ng Buhay ko	Swissy
-278137	2	Swimming Song	Lucy Kaplansky
-278138	5	Swing and a Miss	Cokie the Clown
-278139	3	Swing It	Liquido
-278140	7	Swing Little Girl	Charlie Chaplin
-278141	5	Swing Me Down	Danny Schmidt
-278142	4	Switched On	Islands
-278203	3	Taylor Swift	Beans on Toast
-278690	3	This Swirling	Frankie Cosmos
-279046	3	Volcano Swing	Amanda Jenssen
-279311	3	When It Flows	Great Lake Swimmers
-281105	5	Did You Dream of Unicorns	Pearls Before Swine
-282035	5	Grosse Freiheit	Swiss & Die Andern
-282650	1	I Will Never See the Sun	Great Lake Swimmers
-283299	1	Let Go	Like Swimming
-283316	3	Let's Go Swimming Wild	Sweet Baboo
-283649	2	Maman n'aime pas ma musique - "mama sure could swing a deal"	Dick Rivers
-283734	5	me vs me vs all of y'all	Can't Swim
-283921	2	Moving, Shaking	Great Lake Swimmers
-284745	4	Punkah auf Sri Lanka	Swiss & Die Andern
-285154	3	See It Out	Swimming Tapes
-285323	3	Sing	Veronica Swift
-285770	5	Swimming	Pearl and the Beard
-285771	2	Swingin' on a String	Otis Redding
-285772	3	Swish and Spit	Cher Strauberry
-287914	4	Beneath You	Swimming Girls
-288926	3	Easy	Swimming With Dolphins
-289299	2	Follow Me	Damien Jurado, Richard Swift
-290489	5	Jacques Cousteau	Swimming With Dolphins
-290629	3	Keep Her Closer	Swimming Tapes
-291653	3	New Year’s Day	Switchfoot
-293285	4	Swimming in the Pool	The Radios
-293286	2	Swimming Pools, Movie Stars	The Wedding Present
-293287	3	Swingin' Doors	Martina McBride
-293288	4	Swiss	UNX
-293289	3	Switchblade	Jefferson Starship
-293290	1	Switchin' in the Kitchen	Emmy Lou and The Rhythm Boys
-294531	6	Wild Raging Rivers (How to Swim)	The Feelings Parade
-295981	2	Crazy Like a Fox	Damien Jurado, Richard Swift
-296419	3	Effortless Amnesiac	Swingin' Utters
-298243	2	Let's Trade Skins	Great Lake Swimmers
-298783	4	Mocking Swing	Black Honey
-299112	3	Not Your Savior	Swingin' Utters
-299319	4	Out of Line	Swimming Tapes
-300099	5	Silhouette	Swimming Tapes
-300127	1	Sink n' Swim	Plumb
-300255	2	Something With A Swing To It	Aaron Watson
-300503	2	Swim	The Ready Set
-300504	2	Swingset	ME REX
-300505	2	Switch Off The Moment	Dolores O'Riordan
-300506	2	Switzerland	Girls In Hawaii
-300976	2	Theseus	Patrick Wolf, Tilda Swinton
-301871	3	You Started	Ou Est Le Swimming Pool
-301921	4	1 2 Many	Swimming Girls
-302342	3	Arlington	emmet swimming
-303407	3	Don't You Worry About Me	The Swinging Blue Jeans
-304534	3	I Follow	Swingin' Utters
-306099	3	Noar Stad	Swinder
-306271	1	On The Water	Great Lake Swimmers
-307453	3	Swimming	BLOXX
-307454	5	Swimming	Spencer Krug, Sunset Rubdown
-307455	3	Swing	Milliarden
-307456	3	Swing It Far	Ian Anderson
-307457	1	Swing Low Sweet Chariot	Brady Toops
-307458	1	Swing the Big Eyes Rabbit	The Cramps
-307459	4	Swipe Up	King's X
-307460	5	Switchblade	The Rubens
-310324	4	Evergreen	Switchfoot
-311989	2	Losing Sleep	Richard Swift
-312786	2	Outside	Ou Est Le Swimming Pool
-313388	3	Shaking Feeling	The Swinging Blue Jeans
-313829	1	Swimming	Alanna Matty
-313830	5	swimming in the lake	Cyborg9K
-313831	1	Swing Low	Dustbowl Revival
-313832	1	Swinging	Headstones
-313880	5	Taylor Swift - Cruel Summer	Piano Covers
-314572	4	Viper Mad	Noble Sissle's Swingsters, Sidney "Pops" Bechet With
-316603	5	Fair Swiss Maiden	Roger Miller
-318764	2	On the Run	Prairie Switch
-319563	1	Smile Like a Switch	Six Gallery
-319762	3	Strong Swimmers	Said The Whale
-319825	3	Swim	Bowling For Soup
-319826	3	Swimming	Tancred
-319827	2	Swing Low	Shovels & Rope
-319828	2	Swing Your Heartache	Young Galaxy
-319873	2	Tastes Like Money	Swimming Girls
-320959	5	17 de Marzo	Los Viernes Swing Band
-320968	6	2 Kids	Swimming Girls
-321532	2	Better	Ou Est Le Swimming Pool
-323414	2	Honey	Swiss Lips
-323572	3	I Don't Wanna Get to Heaven	Swimming Girls
-324394	3	Let You Love	Swimming With Dolphins
-324888	3	Morning Swim	Turbo Goth
-325110	2	No One Can Make It All Alone	Guy Swinnen
-325215	2	O Que Swingnifica Isso?	Arnaldo Antunes
-325276	4	On/Off Switches	Cheap Girls
-325783	5	River Swimming	Nashville Cast, Rainee Blake
-326491	4	Swing	Tabitha's Secret
-326492	6	Swiss Army Girlfriend	The Mr. T Experience
-326493	5	Switch	Andrea Valle, Gianni Lee, Tunji Ige
-326494	2	Switchblade	DBMK
-326495	2	Switchblades	The Copyrights
-326773	5	The Million Dollar Baby	Richard Swift
-327030	3	To Leave It Behind	Great Lake Swimmers
-327824	2	You've Got Love	The Swinging Blue Jeans
-328020	3	A Walk With the Postman	Swingin' Utters
-328309	4	Asking for It	Swimming Girls
-329009	1	Come Out Swinging	Fallen Pine
-329828	3	Falling into the Sky	Great Lake Swimmers
-330098	3	Gimme Some Freedom	Guy Swinnen Band
-331531	2	Let's Leave Town	Guy Swinnen Band
-332409	1	Nothing But The Blood	The Swift
-332637	4	Outdoor Elvis	The Swirling Eddies
-332778	4	Piosenka światłoczuła	Natalia Kukulska
-332935	5	Queen Size Swimming Pool	Seb Adams
-333542	2	Sink or Swim	The Delgados
-333543	3	Sink or Swim	Mark Sharp & the Bicycle Thieves
-333585	2	Slow Swinging Western Tunes	Sunny Sweeney
-333937	4	Swim	Empty Country
-333938	2	Swim Instead of Drown	Parker Rudd
-333939	2	Swimming in the Swamp	The National Lights
-333940	1	Swing and Turn Jubilee	Carolyn Hester
-333941	3	Swing Left	Jeremy Neale
-333942	2	Swing Low	The Kelly Family
-333943	2	Swing Wide Your Gate Of Love	Hank Williams
-333944	3	Switch Hearts	Megan & Liz
-333945	6	Switching Lanes	Sawyer Nunes
-334482	3	Three Days At Sea (Three Lost Years)	Great Lake Swimmers
-334987	4	We Should Be Swimming	Zulu Winter
-335217	6	Wildly Swinging	Broadway Calls
-335249	2	Without You	Guy Swinnen Band
-336253	4	Bossanova Swap Meet	Atomic Swing
-337722	2	Get Rid of Her	The Swinging Blue Jeans
-338151	3	Hide the Beer, The Pastor's Here	The Swirling Eddies
-338459	1	I'm an Old Rock 'N' Roller	The Swinging Blue Jeans
-338759	1	Insomnio y Alcohol	Los Viernes Swing Band
-338837	3	It's True	The Swinging Blue Jeans
-339772	4	Message From Yuz	Switches
-340187	3	Nobody but Me	The Swinging Blue Jeans
-340224	4	Not Wasting Time	Richard Swift
-341756	1	Swing All Night	The Kelly Family
-341757	4	Swing Low	Gabriel Rios
-341758	1	Swing Your Sickle	Chris Burns
-341759	3	Swirling	Mixtapes
-342329	3	Tired Eyes	Guy Swinnen Band
-342620	3	Vekaanzie	Swinder
-342815	5	What Can I Do Today	The Swinging Blue Jeans
-345062	2	Driving In England	The Swirling Eddies
-345764	3	Gone Swimming	Mark Curry
-346161	5	Holy Place	Swimming Girls
-347367	3	Living Room	emmet swimming
-348076	2	New Rubbing On That Darned Old Thing	Oscar's Chicago Swingers
-348956	3	Rock Me Grandpa	Swift Creek
-349676	1	Strong Swimmer	Shelby Earl
-349765	3	Sweet Stranger	Guy Swinnen Band
-349772	7	Świat Oddala Się Ode Mnie	Mikromusic
-349773	3	swimming	Dafna
-349774	4	Swimming In Winter	British India
-349775	7	Swimmingg	Wax Cowboy
-349776	3	Swinburne Ashes	Halfway
-349777	1	Swingin' Doors	Faron Young
-349778	6	Swiss Lady	Pepe Lienhard Band
-349842	3	Taylor Swift	Matt Cooper
-350182	4	The Twist	The Swirling Eddies
-352347	3	Catch That Angel	The Swirling Eddies
-352954	3	Down Swinging	Old Bear Mountain
-353579	2	Get Home To You	Guy Swinnen Band
-354021	2	Hold Back The Wind, Donna	The Swirling Eddies
-355163	2	Listen To The River	emmet swimming
-356214	2	Organ Grinder's Swing	Brenda Lee
-356264	6	Pan Swimmer	Guided By Voices
-357283	4	Spirit	Switchfoot
-357497	2	Swieta W Nas	Blue Cafe
-357498	2	Swift Arrows	Shelby Earl
-357499	3	Swim with Me	Herrick & Hooley, Hooley
-357500	2	Swimming Lesson	Eels
-357501	4	swing	Carajas KS
-357502	3	Switzerland	Ghost Mice
-357644	3	That's the Way It Goes	The Swinging Blue Jeans
-358637	3	What A World, What A World	The Swirling Eddies
-358975	4	You'd Better Stop	The Swinging Blue Jeans
-359360	3	All I Want Is You	The Swinging Blue Jeans
-360752	2	Don't Blame It on Me	Dick D'Agostin & The Swingers, Eddie Cochran
-361044	5	Envy Moon	Atomic Swing
-361112	4	Every Second Counts	Switches
-362571	2	It's All over Now	The Swinging Blue Jeans
-362687	1	Johnson Grass Farm	Cary Swinney
-362798	4	Killer Karma	Switches
-363253	2	Lose Yourself	emmet swimming
-365418	3	Strange Days	The Swirling Eddies
-365448	5	Suburban Wing	Atomic Swing
-365460	3	Suicide At the Wishing Well	Swinging Steaks
-365538	5	Swimming	Brendan Benson
-365539	3	Swing Is the Thing	Eva Eastwood, The Major Keys
-365829	4	The King of Western Swing	Hank Thompson
-368966	3	Don't It Make You Feel Good	The Swinging Blue Jeans
-369188	2	Elimination (The Band That Wont Go Away)	The Swirling Eddies
-371579	3	Love Is A Swingin' Thing	The Shirelles
-371594	2	Love Machine	The Swinging Blue Jeans
-372637	3	Pearls and Swine	Drunken Prayer
-372680	4	Pide Boogie	Los Viernes Swing Band
-372801	4	Pray in Silence	Swimming Girls
-373491	2	Sink or Swim	Berkley Hart
-373492	8	Sink Or Swim	Sorta
-373636	4	Something's Coming Along	The Swinging Blue Jeans
-373891	2	Swing a Chicken 3 Times over Your Head	Geoff Berner
-373892	1	Swing Low, Sweet Chariot	Bill Monroe
-374022	5	Testify	Switches
-374028	2	Texas Swing	Troy Cassar-Daley
-375401	5	Yard Sale	The Jimmy Swift Band
+1651	3	Back To December	Taylor Swift
+1764	5	Hits Different	Taylor Swift
+1795	2	invisible string	Taylor Swift
+1857	2	New Romantics	Taylor Swift
+2151	2	King Of My Heart	Taylor Swift
+2160	3	Labyrinth	Taylor Swift
+2162	8	Light Switch	Charlie Puth
+2170	1	Long Live	Taylor Swift
+2188	2	Maroon	Taylor Swift
+2264	2	She Had Me At Heads Carolina	Cole Swindell
+2281	3	Swing Lynn	Harmless
+2303	2	tolerate it	Taylor Swift
+2405	3	Dancing With Our Hands Tied	Taylor Swift
+2478	5	I Forgot That You Existed	Taylor Swift
+2483	5	I Think He Knows	Taylor Swift
+2544	2	Message In A Bottle	Taylor Swift
+2573	3	Nothing New	Phoebe Bridgers, Taylor Swift
+2658	2	Swim Good	Frank Ocean
+2703	2	Vigilante Shit	Taylor Swift
+2776	3	Better Than Revenge	Taylor Swift
+2904	2	I Bet You Think About Me	Chris Stapleton, Taylor Swift
+2993	3	Mastermind	Taylor Swift
+3094	2	seven	Taylor Swift
+3218	6	2019 American Music Awards	Taylor Swift
+3219	3	22	Taylor Swift
+3223	5	911	Teddy Swims
+3225	2	A Place In This World	Taylor Swift
+3234	3	Aint Nothing Bout You	Taylor Swift
+3240	2	All Night Dinner	Taylor Swift
+3242	2	All You Had To Do Was Stay	Taylor Swift
+3247	1	American Boy	Taylor Swift
+3248	4	American Girl	Taylor Swift
+3251	1	Angelina	Taylor Swift
+3254	4	August	Taylor Swift
+3258	2	Baby Dont Break My Heart Slow	Taylor Swift
+3265	1	Barnyard Song	Taylor Swift
+3271	2	Beautiful Eyes	Taylor Swift
+3272	3	Beautiful Ghosts	Taylor Swift
+3275	2	Begin Again	Taylor Swift
+3276	2	Being With My Baby	Taylor Swift
+3277	3	Bejeweled	Taylor Swift
+3280	4	Better Man	Taylor Swift
+3281	1	Better Off	Taylor Swift
+3287	5	Blowin’ Smoke	Teddy Swims
+3289	1	Both of Us	Taylor Swift
+3291	1	Brand New World	Taylor Swift
+3293	3	Breathe	Taylor Swift
+3294	2	Breathless	Taylor Swift
+3296	3	Brought Up That Way	Taylor Swift
+3299	3	But Daddy I Love Him	Taylor Swift
+3300	4	Bye Bye Baby	Taylor Swift
+3301	2	Call It What You Want	Taylor Swift
+3303	1	Can I Go With You	Taylor Swift
+3306	3	Cant Stop Loving You	Taylor Swift
+3307	2	Carolina	Taylor Swift
+3308	5	Cassandra	Taylor Swift
+3312	3	Change	Taylor Swift
+3314	2	Check Out This View	Taylor Swift
+3317	2	Chloe or Sam or Sophia or Marcus	Taylor Swift
+3318	1	Christmas Must Be Something More	Taylor Swift
+3321	2	Clara Bow	Taylor Swift
+3324	2	Closest To a Cowboy	Taylor Swift
+3326	2	Closure	Taylor Swift
+3327	3	Cold As You	Taylor Swift
+3329	3	Come Back Be Here	Taylor Swift
+3337	2	Cowboy Take me Away	Taylor Swift
+3338	2	Crazier	Taylor Swift
+3343	1	Cross My Heart	Taylor Swift
+3349	2	Dark Blue Tennessee	Taylor Swift
+3351	3	Dear John	Taylor Swift
+3352	3	Death By a Thousand Cuts	Taylor Swift
+3359	1	Didnt They	Taylor Swift
+3366	2	Dont Blame me	Taylor Swift
+3367	2	Dont Hate me For Loving You	Taylor Swift
+3368	3	Dont You	Taylor Swift
+3369	4	Down Bad	Taylor Swift
+3371	2	Drama Queen	Taylor Swift
+3373	2	Drops of Jupiter	Taylor Swift
+3384	2	Electric Touch	Taylor Swift
+3389	3	Epiphany	Taylor Swift
+3392	3	Evermore	Taylor Swift
+3393	6	Everything Has Changed	Taylor Swift
+3398	1	Eyes Open	Taylor Swift
+3401	1	Fall Back On You	Taylor Swift
+3402	2	Fall Into me	Taylor Swift
+3405	2	False God	Taylor Swift
+3408	2	Fearless	Taylor Swift
+3409	1	Fearless The Way I Loved You The Other Side of The Door	Taylor Swift
+3413	1	Fifteen	Taylor Swift
+3415	1	Firefly	Taylor Swift
+3418	2	Foolish One	Taylor Swift
+3419	1	For You	Taylor Swift
+3421	4	Forever and Always	Taylor Swift
+3425	2	Fresh Out The Slammer	Taylor Swift
+3429	2	Girl At Home	Taylor Swift
+3434	2	Gold Rush	Taylor Swift
+3438	2	Gorgeous	Taylor Swift
+3442	2	Guilty As sin	Taylor Swift
+3450	5	Happiness	Taylor Swift
+3454	2	Haunted	Taylor Swift
+3460	1	Hey Stephen	Taylor Swift
+3461	2	Highway Dont Care	Taylor Swift
+3463	2	Hoax	Taylor Swift
+3467	1	Honey Baby	Taylor Swift
+3473	2	How Did It End	Taylor Swift
+3474	1	How You Get The Girl	Taylor Swift
+3477	3	I Almost Do	Taylor Swift
+3480	3	I Can Do It With a Broken Heart	Taylor Swift
+3481	2	I Can See You	Taylor Swift
+3484	2	I Hate It Here	Taylor Swift
+3486	4	I Heart	Taylor Swift
+3488	2	I Knew You Were Trouble	Taylor Swift
+3492	1	I Wished On a Plane	Taylor Swift
+3494	2	Id Lie	Taylor Swift
+3499	4	Illicit Affairs	Taylor Swift
+3500	2	Im Only me When im With You	Taylor Swift
+3502	1	Imgonnagetyouback	Taylor Swift
+3506	4	Innocent	Taylor Swift
+3507	1	Invisible	Taylor Swift
+3508	2	Is It Over Now	Taylor Swift
+3509	3	Is It Over Now X Out of The Woods	Taylor Swift
+3510	1	Its Nice To Have a Friend	Taylor Swift
+3511	3	Its Time To Go	Taylor Swift
+3512	3	Ivy	Taylor Swift
+3519	2	Jump Then Fall	Taylor Swift
+3524	2	Just South of Knowing Why	Taylor Swift
+3541	4	Last Kiss	Taylor Swift
+3552	1	Lets Go Battle	Taylor Swift
+3560	2	Loml	Taylor Swift
+3561	3	London Boy	Taylor Swift
+3563	3	Long Story Short	Taylor Swift
+3564	1	Long Time Going	Taylor Swift
+3565	2	Look At You Like That	Taylor Swift
+3566	2	Look What You Made me Do	Taylor Swift
+3572	1	Love They Havent Thought of Yet	Taylor Swift
+3573	2	Love To Lose	Taylor Swift
+3577	1	Lucky You	Taylor Swift
+3579	5	Mad Woman	Taylor Swift
+3580	1	Made Up You	Taylor Swift
+3584	1	Mandolin	Taylor Swift
+3586	1	Marys Song	Taylor Swift
+3587	2	Marys Song Oh My My My	Taylor Swift
+3589	1	Matches	Taylor Swift
+3590	2	Me	Taylor Swift
+3591	1	Me and Britney	Taylor Swift
+3603	3	Mine	Taylor Swift
+3606	5	Mirrorball	Taylor Swift
+3607	2	Miss Americana and The Heartbreak Prince	Taylor Swift
+3608	2	Missing You	Taylor Swift
+3612	2	Monologue Song	Taylor Swift
+3617	3	Mr Perfectly Fine	Taylor Swift
+3620	3	My Boy Only Breaks His Favorite Toys	Taylor Swift
+3621	2	My Cure	Taylor Swift
+3627	2	Nashville	Taylor Swift
+3628	3	Need	Taylor Swift
+3629	3	Need You Now	Taylor Swift
+3630	1	Never Fade	Taylor Swift
+3631	1	Never Mind	Taylor Swift
+3633	2	Nevermind	Taylor Swift
+3645	2	One Thing	Taylor Swift
+3646	2	Only The Young	Taylor Swift
+3649	1	Our Song	Taylor Swift
+3650	2	Ours	Taylor Swift
+3651	2	Out of The Woods	Taylor Swift
+3652	3	Outside	Taylor Swift
+3663	1	Perfect Have I Loved	Taylor Swift
+3664	1	Permanent Marker	Taylor Swift
+3665	3	Peter	Taylor Swift
+3666	1	Picture To Burn	Taylor Swift
+3668	2	Point of View	Taylor Swift
+3681	1	R E V E N G E	Taylor Swift
+3686	4	Red	Taylor Swift
+3693	2	Revenge	Taylor Swift
+3697	2	Riptide	Taylor Swift
+3701	3	Robin	Taylor Swift
+3703	2	Ronan	Taylor Swift
+3709	2	Safe and Sound	Taylor Swift
+3710	1	Same Girl	Taylor Swift
+3723	2	Shouldve Said no	Taylor Swift
+3730	2	Silent Night	Taylor Swift
+3736	3	Snow On The Beach	Taylor Swift
+3737	2	So High School	Taylor Swift
+3739	3	So Long London	Taylor Swift
+3746	3	Soon youll Get Better	Taylor Swift
+3748	3	Sparks Fly	Taylor Swift
+3749	1	Speak Now	Taylor Swift
+3750	2	Spinning Around	Taylor Swift
+3752	3	Stay Beautiful	Taylor Swift
+3758	2	Stupid Boy	Taylor Swift
+3759	4	Style	Taylor Swift
+3760	2	Suburban Legends	Taylor Swift
+3762	2	Sugar	Taylor Swift
+3764	3	Sultans of Swing	Dire Straits
+3766	3	Summer of 69	Taylor Swift
+3771	3	Sweet Escape	Taylor Swift
+3772	3	Sweeter Than Fiction	Taylor Swift
+3776	3	Take a Bow	Taylor Swift
+3784	2	Tell me	Taylor Swift
+3785	2	Tennessee	Taylor Swift
+3789	3	Thats Life	Taylor Swift
+3790	2	Thats When	Taylor Swift
+3791	3	The Albatross	Taylor Swift
+3792	3	The Alchemy	Taylor Swift
+3794	1	The Best Day	Taylor Swift
+3795	2	The Black Dog	Taylor Swift
+3797	2	The bolter	Taylor Swift
+3799	2	The Diary of me	Taylor Swift
+3801	1	The Electric Barnyard	Taylor Swift
+3804	2	The Last Time	Taylor Swift
+3806	2	The Lucky One	Taylor Swift
+3807	2	The Manuscript	Taylor Swift
+3808	3	The Moment I Knew	Taylor Swift
+3810	2	The Prophecy	Taylor Swift
+3811	5	The Smallest Man Who Ever Lived	Taylor Swift
+3812	2	The Star Spangled Banner	Taylor Swift
+3813	2	The Story of Us	Taylor Swift
+3815	2	The Tortured Poets Department	Taylor Swift
+3818	2	Thinking About You	Taylor Swift
+3819	2	Thirteen Blocks	Taylor Swift
+3822	2	This Is What You Came For	Taylor Swift
+3823	3	This Is Why We Can't Have Nice Things	Taylor Swift
+3824	3	This Is Why We Cant Have Nice Things	Taylor Swift
+3825	3	This Love	Taylor Swift
+3828	1	Thug Story	Taylor Swift
+3830	1	Till Brad Pitt Comes Along	Taylor Swift
+3831	3	Tim McGraw	Taylor Swift
+3835	2	Tis The Damn Season	Taylor Swift
+3837	3	Treacherous	Taylor Swift
+3838	5	Trouble	Taylor Swift
+3845	2	Two Is Better Than One	Taylor Swift
+3847	1	Under My Head	Taylor Swift
+3849	2	Unperfect	Taylor Swift
+3850	2	Unpretty	Taylor Swift
+3851	1	Untouchable	Taylor Swift
+3859	2	Viva la Vida	Taylor Swift
+3867	5	We Are Never Ever Getting Back Together	Taylor Swift
+3872	2	Welcome Distraction	Taylor Swift
+3873	2	Welcome To New York	Taylor Swift
+3875	3	What Do You Say	Taylor Swift
+3878	2	When Emma Falls In Love	Taylor Swift
+3879	2	White Horse	Taylor Swift
+3880	2	Who ive Always Been	Taylor Swift
+3883	2	Wonderland	Taylor Swift
+3888	3	You All Over me	Taylor Swift
+3889	1	You Are In Love	Taylor Swift
+3891	1	You Dont Have To Call	Taylor Swift
+3896	2	You shouldve Said no	Taylor Swift
+3897	2	Your Anything	Taylor Swift
+3898	1	Your Face	Taylor Swift
+3900	5	Youre Not Sorry	Taylor Swift
+3948	2	Bad Blood	Taylor Swift
+4230	2	Mean	Taylor Swift
+4359	3	So It Goes...	Taylor Swift
+4385	3	Sweet Nothing	Taylor Swift
+4387	1	Swing	Danny Ocean
+4411	2	The Great War	Taylor Swift
+4416	3	The Very First Night	Taylor Swift
+4419	2	Timeless	Taylor Swift
+4903	2	Porch Swing Angel	Muscadine Bloodline
+5141	3	Babe	Taylor Swift
+5147	3	Bad For Me	Meghan Trainor, Teddy Swims
+5155	3	Bed on Fire	Teddy Swims
+5164	5	Bigger Than The Whole Sky	Taylor Swift
+5299	1	Forever & Always	Taylor Swift
+5352	2	Highway Don't Care	Keith Urban, Taylor Swift, Tim McGraw
+5365	3	I Can't Make You Love Me	Teddy Swims
+5374	1	I Wish You Would	Taylor Swift
+5392	2	it’s time to go	Taylor Swift
+5589	2	Question...?	Taylor Swift
+5615	2	Sad Beautiful Tragic	Taylor Swift
+5960	3	cowboy like me	Taylor Swift
+6091	3	Flip A Switch.	RAYE
+6180	3	I Know Places	Taylor Swift
+6210	1	It’s Nice To Have A Friend	Taylor Swift
+6278	4	marjorie	Taylor Swift
+6341	3	Never Grow Up	Taylor Swift
+6489	3	Simple Things	Teddy Swims
+6504	3	Soon You’ll Get Better	Taylor Swift, The Chicks
+6517	1	State Of Grace	Taylor Swift
+6570	3	The Joker And The Queen	Ed Sheeran, Taylor Swift
+7025	3	Holy Ground	Taylor Swift
+7179	2	Meant to Live	Switchfoot
+7257	2	Paris	Taylor Swift
+7602	3	Amazing	Teddy Swims
+7666	3	Booty Swing	Parov Stelar
+7676	3	Broke	Teddy Swims, Thomas Rhett
+7695	2	Chillin' It	Cole Swindell
+7721	2	coney island	Taylor Swift, The National
+7743	2	Dear Reader	Taylor Swift
+7813	5	Enchanted	Taylor Swift
+7857	2	Forever Winter	Taylor Swift
+7921	5	High Infidelity	Taylor Swift
+8335	3	Stay Stay Stay	Taylor Swift
+8404	1	The Other Side Of The Door	Taylor Swift
+8425	2	Trees and Flowers	Strawberry Switchblade
+8857	1	Glitch	Taylor Swift
+9139	3	Never Say Never	Cole Swindell, Lainey Wilson
+9184	2	Only The Young - Featured in Miss Americana	Taylor Swift
+9268	3	Safe & Sound	Taylor Swift, The Civil Wars
+9345	2	Starlight	Taylor Swift
+9375	2	Teardrops On My Guitar	Taylor Swift
+9553	2	You Should Be Here	Cole Swindell
+9770	2	Clean	Taylor Swift
+9876	2	dorothea	Taylor Swift
+9949	2	Flatliner	Cole Swindell, Dierks Bentley
+10303	1	My Bad	Teddy Swims
+10547	2	Single Saturday Night	Cole Swindell
+10608	2	Superman	Taylor Swift
+10634	2	Tell Me Why	Taylor Swift
+10796	2	We Were Happy	Taylor Swift
+11062	2	Christmas Tree Farm	Taylor Swift
+11269	4	Ghosts 'n' Stuff	Rob Swire, deadmau5
+11917	2	Swing Life Away	Rise Against
+11918	1	Switch	6LACK
+12292	2	Break Up in the End	Cole Swindell
+12358	2	Come In With The Rain	Taylor Swift
+12570	4	Gasoline	HAIM, Taylor Swift
+13170	3	September	Taylor Swift
+13219	2	Somebody Should Kiss You	Teddy Swims
+13268	4	Swim and Sleep (Like a Shark)	Unknown Mortal Orchestra
+13682	5	Breakout	Swing Out Sister
+14348	2	Love You Too Late	Cole Swindell
+14788	2	Someone Who Loved You	Teddy Swims
+14844	3	Superstar	Taylor Swift
+16302	2	Panic Switch	Silversun Pickups
+18516	4	Swine	Lady Gaga
+18517	2	Swingin Party	The Replacements
+18651	2	Tire Swing	Kimya Dawson
+19758	4	I Won't Let You Go	Lauren Daigle, Switchfoot
+20621	4	Swim	Beach Chapel
+20622	2	Swingin'	John Anderson
+22852	4	Swimmers	Jem Cooke, Zero 7
+22853	5	Swingtown	Steve Miller Band
+22854	2	Symphony	Dillon Chase, Switch
+22964	2	The Trapeze Swinger	Iron & Wine
+24154	3	Hold Me	Teddy Swims
+25497	1	Trip Switch	Nothing But Thieves
+26004	3	Besteste Band	Swiss & Die Andern
+26214	5	Come Out Swinging	The Offspring
+26616	4	Greedy	OR3O, Swiblet
+27934	1	Swim	Alec Benjamin
+27935	4	Swimming in the Moonlight	Bad Suns
+28104	2	Tied Together with a Smile	Taylor Swift
+28350	2	Will It Find Me	Teddy Swims
+29136	1	Drinkaby	Cole Swindell
+29191	7	El Swing De La Propuesta	Manuel Medrano
+30086	7	Message In A Bottle	Fat Max Gsus, Taylor Swift
+30106	5	Minor Swing	Django Reinhardt, Quintette du Hot Club de France, Stéphane Grappelli
+30721	5	Still Swingin'	Papa Roach
+30758	1	Swing	Trace Adkins
+30759	3	Swing On This	Alice In Chains
+30877	2	The Outside	Taylor Swift
+31602	5	betty	Taylor Swift
+31603	3	Betty Boop (Electro Swing)	Betty Booom
+32792	3	Kuhle Typen	Die Atzen, Swiss & Die Andern
+33851	3	swim	04 Limited Sazabys
+33975	3	The Orphan	Paleface Swiss
+34497	3	A Perfectly Good Heart	Taylor Swift
+35033	2	Dad's Old Number	Cole Swindell
+35970	2	Lady Luck	Richard Swift
+36048	2	Linksradikaler Schlager	Swiss, Swiss & Die Andern
+37057	3	Swimming with the Crocodiles	The Veils
+37058	5	Swings And Waterslides	Viola Beach
+37292	2	Trust	SWIM
+37598	2	Your Love Is a Song	Switchfoot
+38182	4	Coming for You - Freestyle	SwitchOTR
+38759	3	Greenback Boogie - Suits Theme Song	The Swinging Suits
+39289	2	Last Christmas	Taylor Swift
+40486	5	Swing de Campo Grande	Novos Baianos
+40487	5	Swingin Party	Lorde
+40488	2	Swiss Boy	Lou Sern
+40603	3	The Half	DJ Snake, Jeremih, Swizz Beatz
+42655	4	I Won’t Let You Down	Barry Can't Swim, Blackboxx, Falle Nioke
+44198	4	Swim	Madonna
+44199	1	Swing Low, Sweet Chariot	Josh Turner
+44200	1	Swingin'	Tom Petty and the Heartbreakers
+44419	4	This Is Your Life	Switchfoot
+45198	2	Back To December/Apologize/You're Not Sorry	Taylor Swift
+45669	3	Crazy in Love	Karina Kappel, Swing Republic
+46295	4	Go Away	Strawberry Switchblade
+47061	2	Live It Well	Switchfoot
+47860	2	Pulling On A Line	Great Lake Swimmers
+48448	3	Strawberry Swisher, Pt. 2	Dance Gavin Dance
+48499	2	Swim Until You Can't See Land	Frightened Rabbit
+48500	3	Swimming	Lunar Vacation
+48501	4	Swimming Pool	The Front Bottoms
+48502	2	Swing & A Miss	Oliver Tree
+48503	2	Swing Low, Sweet Chariot	Fardeen Evans
+48504	1	Swinging Doors	Merle Haggard
+49109	5	Which Light Switch Is Which?	Scooter
+49260	3	Zamigotał świat	Kasia Stankiewicz, Varius Manx
+51110	5	Jaws Theme Swimming	Brand New
+51481	2	Love Alone Is Worth the Fight	Switchfoot
+51499	6	Love Over And Over Again	Switch
+51809	4	NATIVE TONGUE	Switchfoot
+52338	1	Rivage	Le Motel, Swing
+52785	5	Swing	VST & Company
+52786	4	Switch	Anitta, Iggy Azalea
+53077	3	Tinseltown Swimming in Blood	Destroyer
+53539	9	You On My Mind	Swing Out Sister
+54162	3	Carry Me	NEEDTOBREATHE, Switchfoot
+54227	3	Christmases When You Were Mine	Taylor Swift
+54316	3	Count Me In	Switch
+55634	3	La Det Swinge	Bobbysocks
+56063	3	Mr. Swing King	Gnags
+56527	2	Przezroczysty świat	Kwiat Jabłoni
+57130	6	Surrender	Swing Out Sister
+57152	3	Swim	ADOY
+58019	2	20 in a Chevy	Cole Swindell
+58942	4	Dark Horses	Switchfoot
+59896	2	I Just Want You	Cole Swindell
+60518	2	Love for a Minute	Teddy Swims
+61737	3	Should've Ran After You	Cole Swindell
+61931	2	Stay Downtown	Cole Swindell
+61936	2	Stereotype	Cole Swindell
+62026	2	Swim Good	Dermot Kennedy
+62027	2	Swim With Sam - rerecorded	a balladeer
+62028	5	Swimming in Stars	Wayfarers
+62029	4	Swinging On A Star	Bing Crosby
+62152	5	The Devil's Swing	The Bridge City Sinners
+62969	3	A Swingin' Safari	Bert Kaempfert
+63362	1	Beer With My Friends	Cole Swindell, David Lee Murphy, Shy Carter
+63394	2	Bette Davis Eyes	Taylor Swift
+64813	3	How Is She	Cole Swindell
+64853	3	I Can Swing My Sword!	TeraBrite, Tobuscus
+65780	4	Midwest Swing	St. Lunatics
+66925	3	Stars	Switchfoot
+67035	3	Swim	Fickle Friends
+67036	2	Swim	In Flames
+67037	3	Swim	Jack's Mannequin
+67038	3	Swimming Beach	Parokya Ni Edgar
+67039	3	Swimming In The Flood	Passion Pit
+67040	2	Swimmingpool	Marie Bothmer
+67079	3	Taylor Swift 1989 Medley	Gardiner Sisters
+67315	3	This Is Home	Switchfoot
+68605	3	Bullenwagen	Ferris MC, SHOCKY, Swiss & Die Andern
+68772	2	Changing Colours	Great Lake Swimmers
+69102	1	Deep Water	Strawberry Switchblade
+69575	4	Everything Is Moving So Fast	Great Lake Swimmers
+70950	5	Life Is Just A Tire Swing	Jimmy Buffett
+71631	5	No Strings Attached	Swingrowers
+71905	4	Pancake	Swirlies
+72987	2	Swim Down	Moose Blood
+72988	5	Swim Naked	Betcha
+72989	5	Swimming	Kero Kero Bonito
+72990	1	Swimming Pool	Ben&Ben, Chito Miranda
+72991	2	Swimming Song	Kate & Anna McGarrigle
+72992	3	Switchblade	LP
+74066	1	Zegarmistrz swiatla	Tadeusz Wozniak
+74777	2	Boys Keep Swinging	David Bowie
+74809	4	Broke Down	Cole Swindell
+77761	5	Night Swimmers	Foals
+78570	2	Santa Baby	Taylor Swift
+79108	2	Swim - Reprise	Valley
+79109	2	Swimming	Florence + The Machine
+79110	3	Swing Lo Magellan	Dirty Projectors
+79111	4	Swingin' With My Eyes Closed	Shania Twain
+79399	4	The Swing of Things	a-ha
+82498	3	Gone	Owl City, Switchfoot
+82508	4	Good Golly Miss Molly	The Swinging Blue Jeans
+82703	4	Hello Hurricane	Switchfoot
+82741	3	Hey Y'all	Cole Swindell
+82806	4	Home - The Voice Of Switzerland	Remo Forrer
+82819	1	Honey	Swim Deep
+83031	4	I Want You Back	Taylor Swift
+84087	4	Mess of Me	Switchfoot
+84212	2	More Than Fine	Switchfoot
+84381	6	Nighttime in the Switching Yard	Warren Zevon
+85653	2	Somebody's Been Drinkin'	Cole Swindell
+85908	3	Swimming In Your Ocean	Crash Test Dummies
+85909	5	Swing	Josiah and the Bonnevilles
+85910	1	Swing Low, Sweet Chariot	Johnny Cash
+86050	3	The Boredom Is The Reason I Started Swimming. It's Also The Reason I Started Sinking	The Front Bottoms
+87797	3	Cameos	Swimming Tapes
+89164	2	Hippy Hippy Shake	The Swinging Blue Jeans
+89692	2	JOY INVINCIBLE	Switchfoot
+90225	2	Making My Way to You	Cole Swindell
+90388	5	Mittelfinger Richtung Zukunft	Henning Wehland, Saltatio Mortis, Swiss & Die Andern
+90427	3	Morgenland	Dag SDP, Swiss & Die Andern
+91295	2	S'en aller	Angèle, Swing
+91873	3	Świecie nasz	Marek Grechuta
+91874	4	Swimmer's Delight (SOS)	Oliver Tree
+91875	2	Swimmers	Broken Social Scene
+91876	3	Swimming Home	Evanescence
+91933	4	Taylor Swift Mash-Up	Anthem Lights
+92407	2	Two Note Swivel - Unfinished Outtake	Talking Heads
+92540	3	VOICES	Switchfoot
+93116	6	Ah Yeah!!	Sukima Switch
+93162	2	ALL I NEED	Switchfoot
+94412	4	Don't Make Me Over	The Swinging Blue Jeans
+95325	1	Hello Sunshine	Damien Jurado, Richard Swift
+96066	5	King City	Swim Deep
+96966	3	My Swimming Brain	Blossoms
+97224	4	Oh! Gravity.	Switchfoot
+97993	4	Scheiss auf gestern	Rantanplan, Swiss & Die Andern
+98094	4	SHALLOW (PPL SWIM IN SHALLOW WATER)	Saya Gray
+98404	2	Spanish Song	Strawberry Switchblade
+98602	2	ŚWIEĆ GWIAZDECZKO ŚWIEĆ	Arka Noego
+98603	3	Swing Down Sweet Chariot	Elvis Presley
+98604	3	Swinging	Black Box Recorder
+98825	2	The Great Exhale	Great Lake Swimmers
+98986	2	Think That You Might Be Wrong	Great Lake Swimmers
+99599	2	White Christmas	Taylor Swift
+100019	6	Adding To The Noise	Dayglow, Switchfoot
+100162	3	Alone but Not Alone	Great Lake Swimmers
+101383	2	Down to the Bar	Cole Swindell, HARDY
+102720	3	It Was a Swift Not a Swallow (I Never Listen)	Crywank
+103094	2	Let Her Go	Strawberry Switchblade
+103105	2	Let Me Swim	Cactus
+103651	4	Mood Swings	THEY.
+104217	4	perfection	Switch
+105056	1	Southern Gospel Medley: I'll Fly Away / Swing Low (Sweet Chariot) / I Saw the Light	Anthem Lights
+105263	6	Swing My Way	Cha Cha Malone, Phe R.E.D.S
+105590	2	THE STRENGTH TO LET GO	Switchfoot
+105594	4	The Swiss Army Romance	Dashboard Confessional
+105729	5	To był świat w zupełnie starym stylu	Urszula Sipinska
+106260	3	Who We Are	Switchfoot
+106305	4	Wir gegen die	Dirk Jora, Swiss & Die Andern
+106807	2	All of It	Cole Swindell
+107935	5	Dance the Way I Feel	Ou Est Le Swimming Pool
+108229	1	Double Shot (Of My Baby’s Love)	The Swingin' Medallions
+108246	2	Dozen Roses & a Six-Pack	Cole Swindell
+109087	2	happy place	swiftly
+109154	2	Heartbreak Swing	Sumbuck
+110924	4	Modern Swinger	The Pink Spiders
+110938	5	Monday Comes Around	Sleeping At Last, Switchfoot
+112164	3	Schwarzer Block	Swiss, Swiss & Die Andern
+112582	2	Sounded Good Last Night	Cole Swindell
+112830	2	Swarm Swamp Swim	Cosmo Sheldrake, Tom Rosenthal
+112851	5	Swim	Hope D
+112852	2	Swimming	Baby Goth, Lil Xan, Trippie Redd
+112853	3	Swimming In The Stars	Britney Spears
+112854	3	Swimming Pools	Lxandra
+112855	5	Swing	Knuckle Puck
+112856	3	Swing	Zero 7
+112857	2	Swingin' Door	Catherine Britt
+113253	4	The Switch and the Spur	The Raconteurs
+113868	3	WE'RE GONNA BE ALRIGHT	Switchfoot
+114530	3	Always	Switchfoot
+114774	2	Backstage With The Modern Dancers	Great Lake Swimmers
+114864	3	Beautiful End	Strawberry Switchblade
+115811	2	Dirty Jim	Richard Swift
+117921	3	Let That Be Enough	Switchfoot
+118604	3	Needle and Haystack Life	Switchfoot
+119224	5	Precious Words	Swing Out Sister
+119393	2	Remember Boys	Cole Swindell
+120212	4	Swimmingpoolaugen	Maeckes
+120213	3	Switching Gears	Wulf
+120578	2	The Swimming Pool Song	Laura Jane Grace
+121305	4	Where The Light Shines Through	Switchfoot
+122325	1	Black Swamp Village	The Speakeasies' Swing Band!
+123066	5	Death Deserves a Name	Can't Swim
+123361	5	Dziwny jest ten świat	Niemen
+123463	2	England Swings	Roger Miller
+124495	3	i heard they found you face down inside your living room	Can't Swim
+124544	2	I'm Gonna Let Her	Cole Swindell
+124982	2	Just Keep Swimming	Dory, Marlin, Moonfish
+124998	6	Justice For Saint Mary	Diablo Swing Orchestra
+125612	4	Mad The Swine	Queen
+126644	1	Pool Swimmers	Real Estate
+126833	2	Reason to Drink	Cole Swindell
+127382	6	Skating	Swim Rest
+127476	4	Somebody New	Swim Mountain
+127717	1	Sublunar Swing	Moon Tide Gallery
+127803	3	Swimmingpool	LEA
+128136	5	The Ones Who Got Me Here	Cole Swindell
+128607	2	Unison Falling Into Harmony	Great Lake Swimmers
+129172	2	You Found Me (Unbroken: Path to Redemption)	Switchfoot
+129428	3	Afterlife	Switchfoot
+129605	6	Ammunition	Relient K, Switchfoot
+129635	3	And There She Was	John Swihart, The Solids
+130917	4	Devils Swing	Godsmack
+131122	2	Drinkin' Hours	Cole Swindell
+131479	4	Faust, Midas, And Myself	Switchfoot
+131580	2	Flip The Switch	The Rolling Stones
+132135	5	Hello Especially	Sukima Switch
+132552	2	I Sing I Swim	Seabear
+133024	5	Keep Swingin'	Good Charlotte, Kellin Quinn
+134366	1	October Swimmer	JJ72
+134447	5	One Great Song and I Could Change the World	Swim Deep
+135073	5	River Swimming	Jill Andrews
+135256	3	Sayin' You Love Me	Cole Swindell
+135295	2	Secrets	Strawberry Switchblade
+135594	3	Smile	Atomic Swing
+135841	1	Still	Great Lake Swimmers
+135985	1	Swingamajig	The Electric Swing Circus
+135986	2	Swingin'	The Mavericks
+135987	3	Switchboard Susan	Nick Lowe
+136047	3	Tanto Swing	Voz Veis
+136177	2	The Blues	Switchfoot
+136332	3	The Ol' Switcheroo	The Struts
+136437	3	The War Inside	Switchfoot
+137217	2	Where In The World Are You	Great Lake Swimmers
+137422	4	Yet	Switchfoot
+137652	4	A Dark Switch	Snow Patrol
+137948	3	Another Time	Pearls Before Swine
+138120	4	Bait And Switch	The Shins
+138207	2	Being Cold	Strawberry Switchblade
+138481	2	Brought to You by Beer	Cole Swindell
+138888	3	Concrete Heart	Great Lake Swimmers
+139663	1	Every Beer	Cole Swindell
+140763	2	I'll Be Your Small Town	Cole Swindell
+140937	3	If the Sun Stops Shinin'	Damien Jurado, Richard Swift
+141345	3	Killing Switch	Last Lynx
+142183	2	Middle of the Night	Wes Swing
+142511	5	New Way To Be Human	Switchfoot
+143282	3	Queen Jane Approximately	Emma Swift
+143648	3	Say It Like You Mean It	Switchfoot
+143916	5	Sink Or Swim	Bigwig
+144175	2	Stars	Cole Swindell
+144379	2	Swimsuit Issue	Sonic Youth
+144380	2	Swing	Taking Back Sunday
+144942	3	Tides	Swimming Tapes
+145840	5	You Look Like You Can't Swim	Matilda Mann
+148445	2	Girl Goes Crazy	Cole Swindell
+148727	2	Harmony Hall	Switchfoot
+148886	2	Hit the Switch	Bright Eyes
+148933	1	Home Game	Cole Swindell
+149192	3	I'm Losing Friends	Tanner Swift
+149752	1	Kiss	Cole Swindell
+150887	2	New Wild Everywhere	Great Lake Swimmers
+151053	4	Now I Must Go	The Swinging Blue Jeans
+151921	2	Run River	Jon Swift
+152249	5	Sink or Swim	Jacob Banks
+152281	2	Sleeping Moon	Wes Swing
+152656	2	Swayin'	Cole Swindell
+152676	1	Swim Club	The Cave Singers
+152708	6	TAKE MY FIRE	Switchfoot
+152867	8	The Beautiful Letdown	Jonas Brothers, Switchfoot
+153071	5	The Shadow Proves the Sunshine	Switchfoot
+155553	3	Chemical Switches	Andrew Bird
+158981	4	lost ‘cause	Switchfoot
+159398	3	Miss Wherever	Cole Swindell
+159466	2	Moonlight Swim	Elvis Presley
+159502	2	Moving Pictures Silent Films	Great Lake Swimmers
+159833	3	Nuovo swing	Enrico Ruggeri
+160094	5	OXYGEN	Switchfoot
+160301	1	Porch Swing	Collective Soul
+160363	2	PRODIGAL SOUL	Switchfoot
+160745	2	Salute To A Switchblade	Tom T. Hall
+161557	1	Swim to You	Dotan
+161558	3	Swimming In Miami	Owl City
+161559	4	Swims	Mount Eerie
+161560	3	Swinging Like Tiger Woods	The Porkers
+161561	2	Switchblade Heart	Goodbye June
+161562	1	Switzerland	The Last Bison
+161792	2	The Bully	Richard Swift
+162044	3	The Swimmer	Amidst the Grave's Demons, Jarrod Alonge
+162045	2	The Swimming Song	Vetiver
+162046	5	The Swiss Maid	Del Shannon
+162047	2	The Switch	Emily King
+162171	4	Thrive	Switchfoot
+162813	4	When Mac Was Swimming	The Innocence Mission
+162999	4	WONDERFUL FEELING	Switchfoot
+163145	2	You've Got My Number	Cole Swindell
+163507	3	All or Nothing at All	Switchfoot
+163725	2	Asche zu Staub	Swiss & Die Andern
+164225	1	Bullet Soul	Switchfoot
+166904	5	It's Too Late Now	The Swinging Blue Jeans
+167087	2	Keep Swinging	Blitz Kids
+167129	2	Kleiner Kopf	Ferris MC, Phoenix aus der Klapse, Swiss & Die Andern
+167136	5	Knucklehugs	Diablo Swing Orchestra
+167363	2	Learn To Swim	Ellie Dixon
+167409	5	LET IT HAPPEN	Switchfoot
+168791	4	Passenger Song	Great Lake Swimmers
+169328	4	Rope Swing	Dijon, Zack Villere
+169808	6	Smiling Swine	The Dear Hunter
+170102	3	Stupid Deep	Switchfoot
+170177	5	Swans and the Swimming	Iron & Wine
+170197	3	Swim Home	Cautious Clay
+170198	2	Swimming Pool	Millie Turner
+170199	3	Swing Set	Moving Mountains
+170584	2	The Shores Of The Swilly	Phil Coulter
+170651	2	There Was a Man	Pearls Before Swine
+171180	4	Walk on Whiskey	Cole Swindell
+172309	1	BA55	Switchfoot
+173510	2	Down to Earth	Cole Swindell
+174196	6	Girl on a Swing	Gerry & The Pacemakers
+174335	2	Grape Swisher	Goody Grace
+174697	2	Hope Is The Anthem	Switchfoot
+174851	5	I Dare You To Move	Switchfoot
+175234	4	Innocence Again	Switchfoot
+175926	6	Long Legs	Karina Kappel, Swing Republic
+177377	6	R U SWIMMING?	Mademoiselle K
+177833	3	Shake This Feeling	Switchfoot
+178417	2	Swim Good	Switchfoot
+178418	5	swimming	Teen Suicide
+178419	4	Swingin'	LOVE PSYCHEDELICO
+178420	2	Swingset	Thorsteinn Einarsson
+178591	3	The Back Roads & the Back Row	Cole Swindell
+178697	4	THE HARDEST ART	Kaela Sinclair, Switchfoot
+180204	2	A Promise to Distinction	Swingin' Utters
+180968	2	Blue Line Swinger	Yo La Tengo
+182589	3	Free	Switchfoot
+182666	3	Gangster vom Asylheim	Swiss & Die Andern
+183075	5	Head Over Heels (In This Life)	Switchfoot
+183611	4	I-Swing Mo Ako	Sharon Cuneta
+183770	3	In The Dust	Atomic Swing
+183822	1	Invisible	Switchblade Symphony
+184406	6	Let It Swing	Bobbysocks
+184669	4	Love Is The Movement	Switchfoot
+184980	3	Midnight Swim	Incubus
+185076	3	Mood Swings	Tove Styrke
+185581	3	Old Porch Swing	Tony Jackson
+186446	4	Sarah Sitting	Swirlies
+186720	4	Sincere Replies	Damien Jurado, Richard Swift
+186737	4	Sinking And Swimming On Long Island	Bayside
+187252	2	Swimming Ground	Meat Puppets
+187253	3	Swimming Pool	Freezepop
+187254	3	Swing and Dine	The Melodians
+187255	2	Swing Down Chariot	Randy Travis
+187256	3	Swing Sets and Neighborhoods	Moses Campbell
+187257	4	Swipe	Bizi, Cledos, Gracias
+187258	5	Switch	Ashley Tisdale
+187494	4	The Edge of the Earth	Switchfoot
+187636	4	The Original	Switchfoot
+188726	3	Would You?	Richard Swift
+188789	3	You Already Take Me There	Switchfoot
+189310	4	AM 2 DM	SWIMS
+191033	1	Easy Come Easy Go	Great Lake Swimmers
+193141	2	Kill the Switch	Addison Grace
+195301	3	Red Eyes	Switchfoot
+195901	2	Sink or Swim	Marlin's Dreaming
+196198	3	Stealing Tomorrow	Great Lake Swimmers
+196393	5	Swim	Nick Kingswell
+196394	1	Swing Low Sweet Chariot	She & Him
+196395	1	Swing Low, Sweet Chariot	Gaither
+196396	3	Swingin'	Thad Cockrell
+196397	2	Switch	The Cure
+196398	5	Switchblade	Roy Blair
+196631	3	the bones of us	Switchfoot
+196875	5	The Sea	Swim Deep
+197192	3	Translucent Carriages	Pearls Before Swine
+198095	6	YOU'RE THE ONE I WANT	Switchfoot
+198488	5	All For Swinging You Around	The New Pornographers
+198998	4	beloved	Switchfoot
+199141	3	Blinding Light	Switchfoot
+199293	4	Bull In A China Shop	Switchfoot
+200070	4	DIG NEW STREAMS	Switchfoot
+200086	4	Dirty Second Hands	Switchfoot
+200631	2	Fading West	Switchfoot
+200803	4	fluorescent	Switchfoot
+200893	3	From A Tire Swing	Lydia
+201414	5	Heres to Swimming with Bow Legged Women	Four Year Strong
+201632	1	I Became Awake	Great Lake Swimmers
+201935	4	if i were you	Switchfoot
+201996	5	Immer noch	Swiss & Die Andern
+202921	6	Looking For America	Lecrae, Switchfoot
+204212	3	Playing For Keeps	Switchfoot
+204246	3	Politicians	Switchfoot
+204605	5	Rise Above It	Switchfoot
+204658	3	Roots	Swingin Hammers
+204872	2	Selling the News	Switchfoot
+204937	3	She Comes To Me In Dreams	Great Lake Swimmers
+205040	5	Silhouettes	Swimming With Dolphins
+205255	3	Sooner Or Later (Soren's Song)	Switchfoot
+205319	3	St. Swithin's Day	Billy Bragg
+205561	2	Swim	Mating Ritual
+205562	6	Swimming	Ultracrush
+205563	2	Swimming & Horses	Michael Brook
+205564	2	Swimming Pool	Emmy The Great, Tom Fleming
+205565	2	Swimming Stone	20syl
+205566	5	Swing	White Lies
+205567	4	Swing Low	The Kooks
+205568	2	Swing Low Sail High	The Wailin' Jennys
+205569	2	Swing Low, Sweet Chariot	Jerry Garcia, Jerry Garcia Acoustic Band
+205570	1	Swinging for the Fences	Summer Salt
+205571	2	Swinging London	The Magnetic Fields
+205572	2	Switchblade	Roger Clyne & The Peacemakers
+205937	4	The Loser	Switchfoot
+206024	4	The Setting Sun	Switchfoot
+208448	3	Building a Swing	Skullcrusher
+209144	3	Deep Water Swim	David Gray
+209439	4	Du gehst nicht ran	Swiss, Swiss & Die Andern
+209469	4	Easier Than Love	Switchfoot
+210413	3	Healer Of Souls	Switchfoot
+211143	4	Incomplete	Switchfoot
+211805	4	Let Your Love Be Strong	Switchfoot
+211987	3	Looking Back, I Should Have Been Home More	Richard Swift
+213329	4	Poparazzi	Switchfoot
+213467	3	Radioactivity	Damien Jurado, Richard Swift
+214076	4	sink or swim	Lewis Watson
+214539	2	Swimming	Worst Party Ever
+214540	3	Swimming	Breathe Owl Breathe
+214541	3	Swimming Upstream	Passenger
+214542	3	Swing of Things	MAY-A
+214543	2	Swinger in the Trees	Dead Horses
+214544	2	Swinging from the Chandeliers	Roger Creager
+214545	4	Switching Off	Elbow
+214789	3	The Economy Of Mercy	Switchfoot
+214837	3	the hard way	Switchfoot
+215521	5	Up in the Stars	Swimming With Dolphins
+216545	4	Alkohol	Swiss & Die Andern
+216552	5	All I Care About	Swim Mountain
+216668	3	Amateur Lovers	Switchfoot
+216898	6	Back of Your Car	Swimming Girls
+218564	4	Erosion	Switchfoot
+218596	3	Evening of Swing (Has Been Cancelled)	Half Man Half Biscuit
+219040	2	Girl on a Swing	Kevin Ayers
+220828	3	Living Is Simple	Switchfoot
+221518	4	My Brother Taught Me How to Swim	Passion Pit
+222195	3	Passing Ships	Swimming Tapes
+223251	2	So bereuen	Swiss & Die Andern
+223307	2	Solikasse mit Joshi	Swiss, Swiss & Die Andern, ZSK
+223341	4	Something More (Augustine's Confession)	Switchfoot
+223638	2	Sunset, 1989	Swimming With Dolphins
+223689	4	Swim Like a Fish	The Wiggles
+223690	3	Swim the River	Christian Lopez
+223691	5	Swimming Big	Porches
+223692	2	Swimming Pool	Camera Obscura
+223693	5	Swimming Pool Blues	Miniature Tigers
+223694	4	Swingin' School	Bobby Rydell
+223695	3	Switchblade	PHILDEL
+223938	3	The Fatal Wound	Switchfoot
+224624	4	Underwater	Switchfoot
+224652	3	Untitled 21	Swingin' Utters
+224915	7	Wenn der Nagel den Sarg trifft	Swiss & Die Andern
+225785	3	Amy's Song	Switchfoot
+226002	2	backwards in time	Switchfoot
+226301	5	Bomb	Switchfoot
+226781	5	Concrete Girl	Switchfoot
+228633	3	I Can't Swim There	Johnny Flynn, Robert Macfarlane
+228866	4	I Turn Everything Over	Switchfoot
+229750	3	Lights Up	Switchfoot
+230058	1	Make My Sun Shine	Swim Deep
+230743	3	Nowhere Fast	Swingin' Utters
+231241	6	Promise You'll Tell Her	The Swinging Blue Jeans
+231365	2	Really Wanna Know	SwizZz
+232433	4	Swim to New York State	Tori Amos
+232434	2	Swimmer...	Amanda Shires
+232435	5	Swing	Joel Fletcher, Savage, The Only
+232436	2	Swing of lie	YUI
+232437	8	Switch Me Off	Noga Erez
+233053	4	Throwback Taylor Swift Medley	Cimorelli
+233430	2	Various Stages	Great Lake Swimmers
+234748	3	Back in the Swing of Things	Vern Gosdin
+234834	3	Beautiful Swimmers	Jimmy Buffett
+235173	3	C'mon And Swim	Bobby Freeman
+235910	4	Don't Be There	Switchfoot
+235990	2	Down the Line	Jon Swift, Todd Hannigan
+236973	2	Hauptsache	Swiss, Swiss & Die Andern
+237068	2	Her	Cole Swindell
+237686	1	Imaginary Bars	Great Lake Swimmers
+239487	2	Ol' Man Mose	The Swinging Blue Jeans
+239639	1	Outside My Window	Damien Jurado, Richard Swift
+240834	3	Song for the Angels	Great Lake Swimmers
+240891	2	splinter	Switchfoot
+241122	4	Swimming Pool	Eliza & The Delusionals
+241123	5	Swimming Pools	Thao, Thao & The Get Down Stay Down
+241124	4	Swing Low	UB40, United Colours Of Sound
+241125	2	Swing Set	Gord Downie
+242075	6	Upstairs	Swirlies
+242107	6	Vanha swingi	Eija Kantola
+242206	5	Wait Forever	Swirlies
+243573	4	Begin Forever	Switchfoot
+244850	3	Dream On	Atomic Swing
+245420	2	Francisco	Swim Deep
+246151	2	I Am Part Of A Large Family	Great Lake Swimmers
+246255	2	I'll Swim, I'll Swim	The Kelly Family
+247224	3	Liberty	Switchfoot
+247255	3	Light And Heavy	Switchfoot
+247842	1	Molly's Desk	Can't Swim
+248224	6	Noch nicht kaputt	Diggen, Swiss & Die Andern
+248530	5	Oxygen Swimming	GROUPLOVE
+248637	4	Pendulum Swinger	Indigo Girls
+248661	3	Perfekte Imperfektion	Swiss & Die Andern
+248775	7	Porch Swing In Tupelo	Elton John
+249481	3	Sick Boy	Switchfoot
+249568	3	Skin and Bones	Switchfoot
+249584	3	Sleep To Dream	Swimming With Dolphins
+250018	2	Swim	Madder Rose
+250019	4	Switchblade	Deep Sea Diver
+250020	2	Switchblade Smiles	Kasabian
+250572	5	There Is A Light	Great Lake Swimmers
+252222	4	As I Go	Richard Swift
+253461	2	Do You Know	The Swinging Blue Jeans
+253725	4	electricity	Switchfoot
+254059	5	Fly Like You (Swing)	The Wasteland Wailers
+254227	4	Get In The Swing	Sparks
+254601	4	Her Life Of Artistic Freedom	Swirlies
+255296	1	interrobang - b-side	Switchfoot
+257613	1	River's Edge	Great Lake Swimmers
+258028	3	Sink Or Swim	Bad Lieutenant
+258235	2	Soul Trippin	Swim Deep
+258306	6	Start Swimming	Delain
+258346	3	Stitches	Switchfoot
+258396	2	Strong Swimmer	Vistas
+258500	2	Swimming Pool	The Submarines
+258760	3	The Edge Of My Seat	Switchfoot
+259071	2	This Is Not Like Home	Great Lake Swimmers
+259392	2	Under The Floor	Switchfoot
+259530	2	Wait	Tanner Swift
+259735	5	What It Costs	Switchfoot
+259944	2	Winter of Cicada	Can't Swim
+259985	3	wolves	Sir Sly, Switchfoot
+260754	4	Baby Let's Swing / The Last Thing You Said / Don't Tie My Hands	Todd Rundgren
+261346	1	Chains	Swingin Hammers
+261925	4	Don't Blame Me - Commentary	Taylor Swift
+262571	4	Frau die mich rettet	SHOCKY, Swiss
+262613	3	Fruitless Fortunes	Swingin' Utters
+262936	1	Happy as Larrie	Swim Deep
+265182	4	New Year's Day - Commentary	Taylor Swift
+265678	3	Pearls B4 the Swine	Prince
+266123	2	Roeiboot	Swifty Official
+266545	3	Slow Down My Heartbeat	Switchfoot
+266955	4	Swimming Through Molasses	Tsunami Bomb
+266956	2	Swing All Night Long With You	Reba McEntire
+266957	2	Swing 'Em High	The Tiger Lillies
+266958	3	SWINGING	Muramasa Star
+268148	2	Wendy	Richard Swift
+268720	3	A Room of Her Own	Like Swimming
+268739	1	Above Ground Swimming Pools	Headstones
+269689	4	Carnival Stall	Atomic Swing
+270285	3	Diplomat	Swimming With Dolphins
+270405	4	Drama Queen	Switches
+271498	4	Hometown Christmas	JUDAH., NEEDTOBREATHE, Switchfoot
+271636	2	I Could Be Nothing	Great Lake Swimmers
+272103	3	It Gets Old	Swimming Tapes
+272108	2	It Isn't There	The Swinging Blue Jeans
+273181	5	Mirador	Swimming Tapes
+274110	2	Pyrenees	Swimming Tapes
+275196	2	Swimming In A Cage	Andy Shauf
+275197	3	Swing Against The Nazis	Mischief Brew
+275198	3	Swiped Out	Future Teens
+275199	2	Switchblade	Jenny And Johnny
+275452	2	The Girl in the Swing	The Waterboys
+275487	2	The Key	Ou Est Le Swimming Pool
+275614	4	the sound of holding breath - b-side	Switchfoot
+275622	6	The Swimmer	Frank Black & The Catholics
+277212	3	As You Start Leaving	Swingin' Utters
+277548	2	Books	Swiss Lips
+283220	2	Swim	Ani DiFranco
+283221	3	Swing The Cellar Door	Hey Rosetta!
+283222	1	Swingset Assassin	Two Cow Garage
+283223	3	Switch	David Archuleta
+283728	1	This Door Swings Both Ways	Herman's Hermits
+284210	2	Watching the Wayfarers	Swingin' Utters
+285158	4	Are You Swimming In Her Pools?	Swan Lake
+287277	1	Harm's Swift Way	Robert Plant
+287816	3	Ides of Swing	Andrew Bird
+289015	4	Moon-Light Swim	Tony Perkins
+290866	5	Sunrays	Sink or Swim
+290881	5	Superstar Ng Buhay ko	Swissy
+290919	2	Swimming Song	Lucy Kaplansky
+290920	5	Swing and a Miss	Cokie the Clown
+290921	3	Swing It	Liquido
+290922	7	Swing Little Girl	Charlie Chaplin
+290923	5	Swing Me Down	Danny Schmidt
+290924	4	Switched On	Islands
+290985	3	Taylor Swift	Beans on Toast
+291472	3	This Swirling	Frankie Cosmos
+291828	3	Volcano Swing	Amanda Jenssen
+292093	3	When It Flows	Great Lake Swimmers
+293887	5	Did You Dream of Unicorns	Pearls Before Swine
+294817	5	Grosse Freiheit	Swiss & Die Andern
+295432	1	I Will Never See the Sun	Great Lake Swimmers
+296081	1	Let Go	Like Swimming
+296098	3	Let's Go Swimming Wild	Sweet Baboo
+296431	2	Maman n'aime pas ma musique - "mama sure could swing a deal"	Dick Rivers
+296516	5	me vs me vs all of y'all	Can't Swim
+296703	2	Moving, Shaking	Great Lake Swimmers
+297527	4	Punkah auf Sri Lanka	Swiss & Die Andern
+297936	3	See It Out	Swimming Tapes
+298105	3	Sing	Veronica Swift
+298552	5	Swimming	Pearl and the Beard
+298553	2	Swingin' on a String	Otis Redding
+298554	3	Swish and Spit	Cher Strauberry
+300705	4	Beneath You	Swimming Girls
+301743	3	Easy	Swimming With Dolphins
+302134	2	Follow Me	Damien Jurado, Richard Swift
+303332	5	Jacques Cousteau	Swimming With Dolphins
+303473	3	Keep Her Closer	Swimming Tapes
+304534	3	New Year’s Day	Switchfoot
+306200	4	Swimming in the Pool	The Radios
+306201	2	Swimming Pools, Movie Stars	The Wedding Present
+306202	3	Swingin' Doors	Martina McBride
+306203	4	Swiss	UNX
+306204	3	Switchblade	Jefferson Starship
+306205	1	Switchin' in the Kitchen	Emmy Lou and The Rhythm Boys
+307461	6	Wild Raging Rivers (How to Swim)	The Feelings Parade
+308912	2	Crazy Like a Fox	Damien Jurado, Richard Swift
+309350	3	Effortless Amnesiac	Swingin' Utters
+311174	2	Let's Trade Skins	Great Lake Swimmers
+311714	4	Mocking Swing	Black Honey
+312043	3	Not Your Savior	Swingin' Utters
+312250	4	Out of Line	Swimming Tapes
+313030	5	Silhouette	Swimming Tapes
+313058	1	Sink n' Swim	Plumb
+313186	2	Something With A Swing To It	Aaron Watson
+313434	2	Swim	The Ready Set
+313435	2	Swingset	ME REX
+313436	2	Switch Off The Moment	Dolores O'Riordan
+313437	2	Switzerland	Girls In Hawaii
+313907	2	Theseus	Patrick Wolf, Tilda Swinton
+314802	3	You Started	Ou Est Le Swimming Pool
+314852	4	1 2 Many	Swimming Girls
+315273	3	Arlington	emmet swimming
+316338	3	Don't You Worry About Me	The Swinging Blue Jeans
+317465	3	I Follow	Swingin' Utters
+319030	3	Noar Stad	Swinder
+319202	1	On The Water	Great Lake Swimmers
+320384	3	Swimming	BLOXX
+320385	5	Swimming	Spencer Krug, Sunset Rubdown
+320386	3	Swing	Milliarden
+320387	3	Swing It Far	Ian Anderson
+320388	1	Swing Low Sweet Chariot	Brady Toops
+320389	1	Swing the Big Eyes Rabbit	The Cramps
+320390	4	Swipe Up	King's X
+320391	5	Switchblade	The Rubens
+323255	4	Evergreen	Switchfoot
+324920	2	Losing Sleep	Richard Swift
+325717	2	Outside	Ou Est Le Swimming Pool
+326319	3	Shaking Feeling	The Swinging Blue Jeans
+326760	1	Swimming	Alanna Matty
+326761	5	swimming in the lake	Cyborg9K
+326762	1	Swing Low	Dustbowl Revival
+326763	1	Swinging	Headstones
+326811	5	Taylor Swift - Cruel Summer	Piano Covers
+327503	4	Viper Mad	Noble Sissle's Swingsters, Sidney "Pops" Bechet With
+329534	5	Fair Swiss Maiden	Roger Miller
+331695	2	On the Run	Prairie Switch
+332494	1	Smile Like a Switch	Six Gallery
+332693	3	Strong Swimmers	Said The Whale
+332756	3	Swim	Bowling For Soup
+332757	3	Swimming	Tancred
+332758	2	Swing Low	Shovels & Rope
+332759	2	Swing Your Heartache	Young Galaxy
+332804	2	Tastes Like Money	Swimming Girls
+333890	5	17 de Marzo	Los Viernes Swing Band
+333899	6	2 Kids	Swimming Girls
+334463	2	Better	Ou Est Le Swimming Pool
+336345	2	Honey	Swiss Lips
+336503	3	I Don't Wanna Get to Heaven	Swimming Girls
+337325	3	Let You Love	Swimming With Dolphins
+337819	3	Morning Swim	Turbo Goth
+338041	2	No One Can Make It All Alone	Guy Swinnen
+338146	2	O Que Swingnifica Isso?	Arnaldo Antunes
+338207	4	On/Off Switches	Cheap Girls
+338714	5	River Swimming	Nashville Cast, Rainee Blake
+339422	4	Swing	Tabitha's Secret
+339423	6	Swiss Army Girlfriend	The Mr. T Experience
+339424	5	Switch	Andrea Valle, Gianni Lee, Tunji Ige
+339425	2	Switchblade	DBMK
+339426	2	Switchblades	The Copyrights
+339704	5	The Million Dollar Baby	Richard Swift
+339961	3	To Leave It Behind	Great Lake Swimmers
+340755	2	You've Got Love	The Swinging Blue Jeans
+340951	3	A Walk With the Postman	Swingin' Utters
+341240	4	Asking for It	Swimming Girls
+341940	1	Come Out Swinging	Fallen Pine
+342759	3	Falling into the Sky	Great Lake Swimmers
+343029	3	Gimme Some Freedom	Guy Swinnen Band
+344462	2	Let's Leave Town	Guy Swinnen Band
+345340	1	Nothing But The Blood	The Swift
+345568	4	Outdoor Elvis	The Swirling Eddies
+345709	4	Piosenka światłoczuła	Natalia Kukulska
+345866	5	Queen Size Swimming Pool	Seb Adams
+346473	2	Sink or Swim	The Delgados
+346474	3	Sink or Swim	Mark Sharp & the Bicycle Thieves
+346516	2	Slow Swinging Western Tunes	Sunny Sweeney
+346868	4	Swim	Empty Country
+346869	2	Swim Instead of Drown	Parker Rudd
+346870	2	Swimming in the Swamp	The National Lights
+346871	1	Swing and Turn Jubilee	Carolyn Hester
+346872	3	Swing Left	Jeremy Neale
+346873	2	Swing Low	The Kelly Family
+346874	2	Swing Wide Your Gate Of Love	Hank Williams
+346875	3	Switch Hearts	Megan & Liz
+346876	6	Switching Lanes	Sawyer Nunes
+347413	3	Three Days At Sea (Three Lost Years)	Great Lake Swimmers
+347918	4	We Should Be Swimming	Zulu Winter
+348148	6	Wildly Swinging	Broadway Calls
+348180	2	Without You	Guy Swinnen Band
+349184	4	Bossanova Swap Meet	Atomic Swing
+350653	2	Get Rid of Her	The Swinging Blue Jeans
+351082	3	Hide the Beer, The Pastor's Here	The Swirling Eddies
+351390	1	I'm an Old Rock 'N' Roller	The Swinging Blue Jeans
+351690	1	Insomnio y Alcohol	Los Viernes Swing Band
+351768	3	It's True	The Swinging Blue Jeans
+352703	4	Message From Yuz	Switches
+353118	3	Nobody but Me	The Swinging Blue Jeans
+353155	4	Not Wasting Time	Richard Swift
+354687	1	Swing All Night	The Kelly Family
+354688	4	Swing Low	Gabriel Rios
+354689	1	Swing Your Sickle	Chris Burns
+354690	3	Swirling	Mixtapes
+355260	3	Tired Eyes	Guy Swinnen Band
+355551	3	Vekaanzie	Swinder
+355746	5	What Can I Do Today	The Swinging Blue Jeans
+357993	2	Driving In England	The Swirling Eddies
+358695	3	Gone Swimming	Mark Curry
+359092	5	Holy Place	Swimming Girls
+360298	3	Living Room	emmet swimming
+361007	2	New Rubbing On That Darned Old Thing	Oscar's Chicago Swingers
+361887	3	Rock Me Grandpa	Swift Creek
+362607	1	Strong Swimmer	Shelby Earl
+362696	3	Sweet Stranger	Guy Swinnen Band
+362703	7	Świat Oddala Się Ode Mnie	Mikromusic
+362704	3	swimming	Dafna
+362705	4	Swimming In Winter	British India
+362706	7	Swimmingg	Wax Cowboy
+362707	3	Swinburne Ashes	Halfway
+362708	1	Swingin' Doors	Faron Young
+362709	6	Swiss Lady	Pepe Lienhard Band
+362773	3	Taylor Swift	Matt Cooper
+363113	4	The Twist	The Swirling Eddies
+365278	3	Catch That Angel	The Swirling Eddies
+365885	3	Down Swinging	Old Bear Mountain
+366510	2	Get Home To You	Guy Swinnen Band
+366952	2	Hold Back The Wind, Donna	The Swirling Eddies
+368094	2	Listen To The River	emmet swimming
+369145	2	Organ Grinder's Swing	Brenda Lee
+369195	6	Pan Swimmer	Guided By Voices
+370214	4	Spirit	Switchfoot
+370428	2	Swieta W Nas	Blue Cafe
+370429	2	Swift Arrows	Shelby Earl
+370430	3	Swim with Me	Herrick & Hooley, Hooley
+370431	2	Swimming Lesson	Eels
+370432	4	swing	Carajas KS
+370433	3	Switzerland	Ghost Mice
+370575	3	That's the Way It Goes	The Swinging Blue Jeans
+371568	3	What A World, What A World	The Swirling Eddies
+371906	4	You'd Better Stop	The Swinging Blue Jeans
+372291	3	All I Want Is You	The Swinging Blue Jeans
+373683	2	Don't Blame It on Me	Dick D'Agostin & The Swingers, Eddie Cochran
+373975	5	Envy Moon	Atomic Swing
+374043	4	Every Second Counts	Switches
+375502	2	It's All over Now	The Swinging Blue Jeans
+375618	1	Johnson Grass Farm	Cary Swinney
+375729	4	Killer Karma	Switches
+376184	2	Lose Yourself	emmet swimming
+378349	3	Strange Days	The Swirling Eddies
+378379	5	Suburban Wing	Atomic Swing
+378391	3	Suicide At the Wishing Well	Swinging Steaks
+378469	5	Swimming	Brendan Benson
+378470	3	Swing Is the Thing	Eva Eastwood, The Major Keys
+378760	4	The King of Western Swing	Hank Thompson
+381897	3	Don't It Make You Feel Good	The Swinging Blue Jeans
+382119	2	Elimination (The Band That Wont Go Away)	The Swirling Eddies
+384510	3	Love Is A Swingin' Thing	The Shirelles
+384525	2	Love Machine	The Swinging Blue Jeans
+385568	3	Pearls and Swine	Drunken Prayer
+385611	4	Pide Boogie	Los Viernes Swing Band
+385732	4	Pray in Silence	Swimming Girls
+386422	2	Sink or Swim	Berkley Hart
+386423	8	Sink Or Swim	Sorta
+386567	4	Something's Coming Along	The Swinging Blue Jeans
+386822	2	Swing a Chicken 3 Times over Your Head	Geoff Berner
+386823	1	Swing Low, Sweet Chariot	Bill Monroe
+386953	5	Testify	Switches
+386959	2	Texas Swing	Troy Cassar-Daley
+388332	5	Yard Sale	The Jimmy Swift Band

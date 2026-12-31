@@ -1,46 +1,46 @@
-6883	2	Tere Dar Par Sanam	Kumar Sanu
-7383	1	Humko Sirf Tumse	Alka Yagnik, Kumar Sanu
-7956	4	Ye Kaali Kaali Aankhen	Anu Malik, Kumar Sanu
-8537	3	Meri Mehbooba	Alka Yagnik, Kumar Sanu
-9249	3	Dil Mera Churaya Kyun	Anu Malik, Kumar Sanu
-9287	3	Ek Din Aap	Alka Yagnik, Kumar Sanu
-11397	4	Aankhon Ki Gustakhiyan	Kavita Krishnamurthy, Kumar Sanu
-11716	3	Ek Sanam Chahiye Aashiqui Ke Liye	Kumar Sanu, Sameer Anjaan, Super Cassettes Industries Private Limited
-12142	1	Mera Dil Bhi Kitna Pagal Hai	Alka Yagnik, Kumar Sanu
-12443	2	Sochenge Tumhe Pyar	Kumar Sanu
-12617	2	Tu Pyar Hai Kisi Aur Ka	Anuradha Paudwal, Kumar Sanu
-12963	5	Chura Ke Dil Mera	Alka Yagnik, Kumar Sanu
-17583	2	Tumhein Apna Banane Ki Kasam Khai Hai	Kumar Sanu
-18179	4	Dil Ka Rishta	Alka Yagnik, Kumar Sanu, Udit Narayan
-18180	2	Dil Kehta Hai	Alka Yagnik, Kumar Sanu
-20727	5	Kitna Haseen Chehra	Kumar Sanu
-20922	3	Mere Khwabon Mein Tu	Alka Yagnik, Kumar Sanu
-21526	3	Teri Umeed Tera Intezar	Kumar Sanu, Sadhana Sargam
-22350	2	Dil Hai Tumhaara	Alka Yagnik, Kumar Sanu, Udit Narayan
-22837	3	Jadoo Hai Tera	Alka Yagnik, Kumar Sanu
-24671	2	Dil Mein Sanam Ki Soorat	Alka Yagnik, Kumar Sanu
-27265	5	Dheere Dheere Se Meri Zindagi Mein Aana	Anuradha Paudwal, Kumar Sanu
-28695	2	Sambhala Hai Maine	Kumar Sanu
-29627	2	Baadalon Mein Chup Raha Chand	Alka Yagnik, Kumar Sanu
-31468	3	Saawariya	Aastha Gill, Arjun Bijlani, Kumar Sanu
-31813	3	Tera Mera Pyar	Kumar Sanu, Prem & Hardeep
-32772	3	Chori Chori Jab Nazrein Mili, Pt. 1	Kumar Sanu, Sanjivani
-40422	2	Khata Toh Jab Ho	Alka Yagnik, Kumar Sanu
-41977	2	Tujhe Dekha To	Kumar Sanu, Lata Mangeshkar
-45112	4	Sansara Sihine	SANUKA
-54833	1	Aankhon Mein Neendein Na Dil	Alka Yagnik, Kumar Sanu
-64877	2	Chand Sitare	Kumar Sanu
-64928	5	Ciao Malli	SANUKA
-81856	5	Ek Ladki Ko Dekha	Kumar Sanu
-86649	5	Awasan Satana	SANUKA
-90812	1	Sanu Ek Pal Chain	Nusrat Fateh Ali Khan
-192801	2	Rim Jhim Rim Jhim	Kavita Krishnamurthy, Kumar Sanu
-210163	2	Payalay Chunmun Chunmun - Duet	K. S. Chithra, Kumar Sanu
-213416	2	Ab Tere Bin Jee Lenge Hum	Kumar Sanu
-257309	5	Daiba Hey	Kali Prasad Baskota, Sanup Paudel
-261690	2	Sanu Ek Pal Acoustic	Jubin Nautiyal, Tanishk Bagchi, Team Av
-271778	2	Yaadon Ki Baaraat	Kumar Sanu, Majrooh Sultanpuri
-284798	2	Raah Mein Unse Mulaqat - Jhankar	Alka Yagnik, Kumar Sanu
-302077	2	Aguner Din Sesh Hobe Ekdin	Kavita Krishnamurthy, Kumar Sanu
-319349	1	Sanu Ik Pal Chain Na Aawe	Rahat Fateh Ali Khan
-333894	4	Suno Zara	Alka Yagnik, Kumar Sanu
+7425	2	Tere Dar Par Sanam	Kumar Sanu
+7936	1	Humko Sirf Tumse	Alka Yagnik, Kumar Sanu
+8509	4	Ye Kaali Kaali Aankhen	Anu Malik, Kumar Sanu
+9103	3	Meri Mehbooba	Alka Yagnik, Kumar Sanu
+9851	3	Dil Mera Churaya Kyun	Anu Malik, Kumar Sanu
+9895	3	Ek Din Aap	Alka Yagnik, Kumar Sanu
+12163	4	Aankhon Ki Gustakhiyan	Kavita Krishnamurthy, Kumar Sanu
+12482	3	Ek Sanam Chahiye Aashiqui Ke Liye	Kumar Sanu, Sameer Anjaan, Super Cassettes Industries Private Limited
+12908	1	Mera Dil Bhi Kitna Pagal Hai	Alka Yagnik, Kumar Sanu
+13209	2	Sochenge Tumhe Pyar	Kumar Sanu
+13383	2	Tu Pyar Hai Kisi Aur Ka	Anuradha Paudwal, Kumar Sanu
+13736	5	Chura Ke Dil Mera	Alka Yagnik, Kumar Sanu
+18681	2	Tumhein Apna Banane Ki Kasam Khai Hai	Kumar Sanu
+19306	4	Dil Ka Rishta	Alka Yagnik, Kumar Sanu, Udit Narayan
+19307	2	Dil Kehta Hai	Alka Yagnik, Kumar Sanu
+22028	5	Kitna Haseen Chehra	Kumar Sanu
+22240	3	Mere Khwabon Mein Tu	Alka Yagnik, Kumar Sanu
+22889	3	Teri Umeed Tera Intezar	Kumar Sanu, Sadhana Sargam
+23789	2	Dil Hai Tumhaara	Alka Yagnik, Kumar Sanu, Udit Narayan
+24334	3	Jadoo Hai Tera	Alka Yagnik, Kumar Sanu
+26315	2	Dil Mein Sanam Ki Soorat	Alka Yagnik, Kumar Sanu
+29041	5	Dheere Dheere Se Meri Zindagi Mein Aana	Anuradha Paudwal, Kumar Sanu
+30521	2	Sambhala Hai Maine	Kumar Sanu
+31499	2	Baadalon Mein Chup Raha Chand	Alka Yagnik, Kumar Sanu
+33551	3	Saawariya	Aastha Gill, Arjun Bijlani, Kumar Sanu
+33920	3	Tera Mera Pyar	Kumar Sanu, Prem & Hardeep
+34932	3	Chori Chori Jab Nazrein Mili, Pt. 1	Kumar Sanu, Sanjivani
+42853	2	Khata Toh Jab Ho	Alka Yagnik, Kumar Sanu
+44519	2	Tujhe Dekha To	Kumar Sanu, Lata Mangeshkar
+48072	4	Sansara Sihine	SANUKA
+58095	1	Aankhon Mein Neendein Na Dil	Alka Yagnik, Kumar Sanu
+68766	2	Chand Sitare	Kumar Sanu
+68818	5	Ciao Malli	SANUKA
+88443	5	Ek Ladki Ko Dekha	Kumar Sanu
+93378	5	Awasan Satana	SANUKA
+97972	1	Sanu Ek Pal Chain	Nusrat Fateh Ali Khan
+204591	2	Rim Jhim Rim Jhim	Kavita Krishnamurthy, Kumar Sanu
+222208	2	Payalay Chunmun Chunmun - Duet	K. S. Chithra, Kumar Sanu
+225540	2	Ab Tere Bin Jee Lenge Hum	Kumar Sanu
+270086	5	Daiba Hey	Kali Prasad Baskota, Sanup Paudel
+274470	2	Sanu Ek Pal Acoustic	Jubin Nautiyal, Tanishk Bagchi, Team Av
+284560	2	Yaadon Ki Baaraat	Kumar Sanu, Majrooh Sultanpuri
+297580	2	Raah Mein Unse Mulaqat - Jhankar	Alka Yagnik, Kumar Sanu
+315008	2	Aguner Din Sesh Hobe Ekdin	Kavita Krishnamurthy, Kumar Sanu
+332280	1	Sanu Ik Pal Chain Na Aawe	Rahat Fateh Ali Khan
+346825	4	Suno Zara	Alka Yagnik, Kumar Sanu

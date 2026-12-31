@@ -1,575 +1,964 @@
-1915	3	Velha Infância	Tribalistas
-2943	4	Psycho	Red Velvet
-3036	5	Velvet Ring	Big Thief
-3589	3	Bad Boy	Red Velvet
-5667	4	Feel My Rhythm	Red Velvet
-7013	1	Zafar	La Vela Puerca
-7188	7	Day 1	Red Velvet
-7644	4	Peek-A-Boo	Red Velvet
-7896	4	Va A Escampar	La Vela Puerca
-9295	5	El Viejo	La Vela Puerca
-9763	5	Queendom	Red Velvet
-9975	3	The Veldt Cinema	BYNX, Benny Benassi, Gary Go
-10648	3	In My Dreams	Red Velvet
-10767	3	Llenos De Magia	La Vela Puerca
-12022	3	Lason Mong Halik	Katrina Velarde
-12166	2	Monster	Red Velvet - IRENE & SEULGI
-13734	3	On the Wings of Love	Regine Velasquez
-15474	5	Reza vela	O Rappa
-15754	3	This Velvet Glove	Red Hot Chili Peppers
-15937	5	You've Made Me Stronger	Regine Velasquez
-16083	2	Baby	Caetano Veloso, Gal Costa
-16219	4	Chao Lola	Juan Fernando Velasco
-16683	3	Ice Cream Cake	Red Velvet
-17619	3	Você Não Me Ensinou a Te Esquecer	Caetano Veloso
-17762	5	행복 (Happiness)	Red Velvet
-17879	6	Aquarela do Brasil (Participação especial de Gilberto Gil e Caetano Veloso)	Caetano Veloso, Gilberto Gil, João Gilberto
-18070	3	Clarobscuro	La Vela Puerca
-18573	4	I Found a Reason	The Velvet Underground
-18957	3	Naughty	Red Velvet - IRENE & SEULGI
-19140	5	Power Up	Red Velvet
-19595	4	Velonica	Aqua Timez
-21234	4	RBB (Really Bad Boy)	Red Velvet
-21718	4	Velouria	Pixies
-21719	3	Velvet Mood	Alice Phoebe Lou
-21850	3	Ya Te Vele	Los Tigres Del Norte
-21863	6	You Are My Song	Regine Velasquez
-21887	7	멋지게 인사하는 법 (Hello Tutorial) of Red Velvet)	SEULGI, Zion.T
-22136	7	Blue Velvet	Bobby Vinton
-22312	3	De Atar	La Vela Puerca
-22445	5	En EL Limbo	La Vela Puerca
-23311	3	Oração Ao Tempo	Caetano Veloso
-23380	2	Poesia senza veli	Ultimo
-23520	4	Sampa	Caetano Veloso
-23688	3	Stephanie Says	The Velvet Underground
-23970	4	Velvet Elvis	Kacey Musgraves
-24315	7	Automatic	Red Velvet
-25177	9	In Love with You	Jacky Cheung, Regine Velasquez
-25904	2	Red Velvet	3x3cute
-25946	5	Rookie	Red Velvet
-26690	6	Zimzalabim	Red Velvet
-27058	6	BYE BYE	Red Velvet
-27275	2	Dicen	Juan Fernando Velasco
-28027	4	Kingdom Come	Red Velvet
-28354	4	Needle In A Haystack	The Velvelettes
-29424	3	ZOOM	Red Velvet
-30646	9	In Your Eyes	Regine Velasquez
-31426	2	Ride Into The Sun	The Velvet Underground
-31992	7	Trem Das Cores	Caetano Veloso
-32567	7	Be Natural	Red Velvet, TAEYONG
-32957	3	Dirty Little Thing	Velvet Revolver
-33618	4	In & Out	Red Velvet
-34170	3	Não há estrelas no céu	Rui Veloso
-34244	6	O Anjo Mais Velho	O Teatro Mágico
-35147	5	Tuwing Umuulan	Regine Velasquez
-37230	3	Magkaibang Mundo	Katrina Velarde
-37422	1	Negra Ron y Velas	Grupo Kual?
-38389	3	There She Goes Again	Nico, The Velvet Underground
-38542	4	Velvet Skies	Lyall Moloney, Sticky Fingers
-40982	3	O Quereres	Caetano Veloso
-41195	7	Qualquer Coisa	Caetano Veloso
-41472	1	Sin Avisar	La Vela Puerca
-41699	4	Tanging Mahal	Regine Velasquez
-42000	3	Umpah Umpah	Red Velvet
-43428	4	Fly Me to the Moon	GBSN, Marcus Veltri, TheDooo
-43949	9	In the Back of My Mind You Died	JW Velly
-44110	4	Kung Maibabalik KO Lang	Regine Velasquez
-44673	2	Nunca me esqueci de ti	Rui Veloso
-44679	2	O prometido é devido	Rui Veloso
-45215	2	She Builds Quick Machines	Velvet Revolver
-45790	3	Tracksuit Velours	Nina Chuba
-46193	2	You Were There	Regine Velasquez
-46513	7	Babalikang Muli	Regine Velasquez
-46852	3	Chica Ye Ye	Concha Velasco
-48415	8	Luz Do Sol	Caetano Veloso
-48818	4	Oh Boy	Red Velvet
-49224	5	Russian Roulette	Red Velvet
-49252	5	Sana Maulit Muli	Regine Velasquez
-49391	2	Sin Palabras	La Vela Puerca
-49564	3	Sucker Train Blues	Velvet Revolver
-50057	3	Velocidad Ayudame	Los Playeros
-50058	5	Velours	Anomalie
-50819	4	Blue Lemonade	Red Velvet
-50907	6	Butterflies	Red Velvet
-52026	3	I Don't Wanna Miss a Thing	Regine Velasquez
-52079	4	I'm Sticking With You	The Velvet Underground
-53352	6	Rainbow Halo	Red Velvet
-54237	5	Todo el Karma	La Vela Puerca
-54404	3	velkommen tilbage	andreas odbjerg
-54405	6	Velvet	KIRBY
-54406	5	Velveteen	Alvvays
-55257	8	Blue Velvet	Johnny Tillotson
-55546	3	Cool It Down	The Velvet Underground
-55863	2	El Profeta	La Vela Puerca
-56068	6	Forever Blue	Cacai Velasquez
-56518	2	I Just	Red Velvet
-57292	3	Minsan Lang Kitang Iibigin	Regine Velasquez
-57732	4	Pale Blue Eyes	The Velvet Underground
-58474	4	Sunny Side Up!	Red Velvet
-58603	2	The Black Angel's Death Song	Nico, The Velvet Underground
-59248	7	Would U	Red Velvet
-60349	5	Desde Que O Samba E Samba	Caetano Veloso e Gilberto Gil
-60369	2	Dice	La Vela Puerca
-61393	5	Imagine Me Without You	Jaci Velasquez
-61831	2	Little Little	Red Velvet
-61952	2	LP	Red Velvet
-62210	8	My Dear	Red Velvet
-62433	5	On My Knees	Jaci Velasquez
-63485	2	The Last Fight	Velvet Revolver
-64567	3	Beleza Pura	Caetano Veloso
-64641	5	Black Velveteen	Lenny Kravitz
-65543	3	Feel Good	Red Velvet - IRENE & SEULGI
-65581	2	Fix Me	Velvet
-66646	3	Le Velo Pour Deux	The Brobecks
-66879	3	Loving The Alien	Velvet Revolver
-67021	2	MI Diablo	La Vela Puerca
-67755	5	Ravijn	Veldhuis & Kemper
-68529	2	The Camper Velourium I: Faint of Hearts	Coheed and Cambria
-68773	3	Time Slip	Red Velvet
-69100	1	What Goes On	The Velvet Underground
-70244	3	Con la gente que me gusta	A Dos Velas
-70499	4	Do It For The Kids	Velvet Revolver
-71133	3	Haciendose Pasar Por Luz	La Vela Puerca
-71923	3	Lado lunar	Rui Veloso
-72285	3	Maldita Gitana	Jorge Veliz
-72424	4	Milky Way	Red Velvet
-73177	3	Red Velvet	New Beat Fund, R5
-73330	3	Sanar	La Vela Puerca
-73600	1	Some Kinda Love	The Velvet Underground
-74329	5	Un Frasco	La Vela Puerca
-74831	2	사탕 (Candy)	Red Velvet
-75394	2	Black Velvet Band	Dropkick Murphys
-75634	2	Chico Fininho	Rui Veloso
-75715	4	Come In, Come On	Velvet Revolver
-76183	3	El Alma En Los Labios	Fonseca, Juan Fernando Velasco
-76211	5	Elegia	Caetano Veloso
-76444	2	Footprints in the Sand	Velvet Dreamer
-76850	2	Here She Comes Now	The Velvet Underground
-77184	8	Ikaw Ang Lahat Sa Akin	Regine Velasquez
-80055	3	Velcro	Gus Dapperton, spill tab
-80056	2	Velvet	Kittendust, Kurosuke
-80057	1	Velvet Morning	The Verve
-80058	1	Velvet Sheets	Goth Babe
-80272	2	White Light/White Heat	The Velvet Underground
-83722	4	Mi Querido, Mi Viejo, Mi Amigo (Meu Querido, Meu Velho, Meu Amigo)	Roberto Carlos
-84397	4	Primeiro beijo	Rui Veloso
-84649	3	Sa Aking Pag-Iisa	Regine Velasquez
-84651	6	Sa Piling Mo	Regine Velasquez
-84769	3	Set Me Free	Velvet Revolver
-85349	6	The Camper Velourium III: Al the Killer	Coheed and Cambria
-85640	2	Tormenta	Andrea Echeverri, Aterciopelados, La Vela Puerca
-85742	2	Un mensaje de Texto	Jorge Veliz
-85746	2	Un Velero Llamado Libertad	Los Leales
-85821	2	Velvet	Stoney LaRue
-86340	2	A Lo Verde	La Vela Puerca
-87120	7	Cavaleiro andante	Rui Veloso
-87150	4	Charmer And The Snake	The Velveteers
-87696	1	El Amanecer	Adriana Lizcano, Edson Velandia, Fernando Cely
-89453	4	Lonesome Cowboy Bill	The Velvet Underground
-90310	9	Pangarap KO Ang Ibigin Ka	Ogie Alcasid, Regine Velasquez
-90320	2	Par godina za nas	Ekatarina Velika
-91843	3	Todo o tempo do mundo	Rui Veloso
-92008	2	Una rima una jam	Coez, Cor Veleno, Gemitaiz
-92076	2	Veled Minden	Margaret Island
-92077	5	Velvet Ditch	The Arcs
-92491	3	You Got No Right	Velvet Revolver
-92594	2	17	Black Velvet
-93145	2	Beginning To See The Light	The Velvet Underground
-93209	3	Big Machine	Velvet Revolver
-93273	8	Blue Velvet	Tony Bennett, k.d. lang
-93692	1	Cotton & Velvet	Cotton Jones
-94788	3	Headspace	Velvet Revolver
-95411	3	Jesus	The Velvet Underground
-96269	2	Mojito	Red Velvet
-97129	1	Respira	La Vela Puerca
-97330	3	Se Le Va	La Vela Puerca
-97805	4	Stupid Cupid	Red Velvet
-98025	1	The Black Velvet Band	The High Kings
-98418	1	Train Round the Bend	The Velvet Underground
-98581	2	Velvet Crush	Jfbm
-98632	4	Volkomen Kut	Veldhuis & Kemper
-99118	2	처음인가요 First Time	Red Velvet
-99224	2	A Última Partida de Bilhar	Benito Di Paula, Velhas Virgens
-99299	3	Aitai-tai	Red Velvet
-99954	5	Caldo Precoz	La Vela Puerca
-100029	3	Catch the Wave	VELVET MOON
-100269	4	Crazy Town	Velocity Girl
-103509	5	Parade	Red Velvet
-103806	6	Rebirth	Red Velvet
-104727	3	Tanto Amor	Juan Fernando Velasco
-105416	3	Veleno	Subsonica
-105417	2	Velvet	a-ha
-105418	5	Velvet Rope	Rita Ora
-106997	6	Chuvas De Verão	Caetano Veloso
-107464	3	Doble Filo	La Vela Puerca
-108316	4	Hanging from the Ceiling	The Velveteins
-108930	3	If You Wear That Velvet Dress	U2
-109166	3	Jorge De Capadocia	Caetano Veloso
-109316	5	Krug	Ekatarina Velika
-109388	3	La Vela	Los Cafres
-109933	7	Meu Bem, Meu Mal	Caetano Veloso
-109962	3	Midnight Surf	The Velveteins
-111534	2	Sorry Again	Velocity Girl
-111872	3	Temptation Inside Your Heart	The Velvet Underground
-112181	5	These Things Will Keep Me Loving You	The Velvelettes
-112552	3	Velvet Goldmine	David Bowie
-112553	4	Velvet Green	Jethro Tull
-112554	2	Velvet Snow	Kings of Leon
-113110	4	세가지 소원 Wish Tree	Red Velvet
-113541	2	Atrás Do Trio Elétrico	Caetano Veloso
-115290	2	Fuego De Amor	Jaci Velasquez
-116566	1	Lady Godiva's Operation	The Velvet Underground
-117950	4	Polidoro	La Vela Puerca
-118557	2	Shedding My Velvet	Jack White
-119195	5	Terra	Caetano Veloso
-119892	3	Velvet Sky	Los Lonely Boys
-119951	2	Wading in the Velvet Sea	Phish
-120453	5	장미꽃 향기는 바람에 날리고 Rose Scent Breeze	Red Velvet
-120564	6	A Un Paso De Mi Amor	Jaci Velasquez
-121079	4	Bendito Amor	Jaci Velasquez
-121653	7	Como Una Flor - Flower In The Rain	Jaci Velasquez
-122187	2	Dulce y Veloz	Mar de Copas
-122279	2	El Velador	Joan Sebastian
-122593	5	Flower In the Rain	Jaci Velasquez
-123024	2	Harmony, CA	Omar Velasco
-123436	3	I Love You	The Velvet Underground
-123708	3	Irene	Caetano Veloso
-127496	3	Vaca Profana	Caetano Veloso
-127527	6	Velvet	Breathe Carolina
-127528	5	Velvet Alley	Strung Out
-127529	2	Velvet Underground	Jonathan Richman
-127530	4	Velvet Waltz	Built To Spill
-128453	2	Amor veloz	Carlos Arellano
-128570	3	As regras da sensatez	Rui Veloso
-129118	3	Can't Get It Out Of My Head	Velvet Revolver
-129395	4	Con Tu Amor	Jaci Velasquez
-129408	4	Conocerte Más	CRYS, Crystal Velez, Living
-129508	5	Cucurrucucu Paloma	Caetano Veloso
-129597	2	De No Olvidar	La Vela Puerca
-131639	5	Jura	Rui Veloso
-131790	3	L'inizio del mondo (sigla)	F, Facchinetti, N, Agliardi, S, Patrizi, Greta, E, Meta, E, Roberts, M, Velluti
-133962	3	Sei De Uma Camponesa	Rui Veloso
-134456	5	Stick Around	Marcus Veltri, Mr. Wobbles
-135491	2	Velcro	Bell X1
-135492	2	Velocity Girl	Snow Patrol
-135493	2	Velvet Chains	Gary Morris
-135554	1	Vuelan Palos	La Vela Puerca
-136797	6	Beirã	Rui Veloso
-138580	1	Ginetai Mia Fasaria	Giorgos Velissaris
-138741	3	Gravedancer	Velvet Revolver
-139813	6	Kaes On Aeg	Velly Joonas
-140352	3	Louise	The Velvet Underground
-140447	1	Lucha Por Su Dinero (She Works Hard For The Money )	Antonio Álvarez Vélez, Pitingo
-141246	4	Oj, djevojko Selen Velen	Zdravko Čolić
-141828	2	Ramona	Velociraptor
-142160	4	Se Despierta	La Vela Puerca
-142579	3	Spectacle	Velvet Revolver
-143710	4	Velvet	Toadies
-143711	2	Velvet Morning	Richard Ashcroft
-143712	2	Velvet Mornings	Demis Roussos
-144410	2	3 Minutos	La Vela Puerca
-146016	5	Dentro Está Tu Voz - Little Voice Inside	Jaci Velasquez
-146456	4	Es Amor	Jaci Velasquez
-146475	5	Esta Vez	Jaci Velasquez
-147321	4	Hippe Shit	Veldhuis & Kemper
-147549	3	I Heard Her Call My Name	The Velvet Underground
-147660	3	I Promise	Jaci Velasquez
-147790	3	If This World	Jaci Velasquez
-147844	3	In Dit Huis	Veldhuis & Kemper
-149254	3	Não me mintas	Rui Veloso
-150639	3	Sinhro	Ekatarina Velika
-152024	2	Veleta	Torsten Hugo
-152025	3	Velvet Heartbreak	Carrie Underwood
-153134	4	At This Velocity	Thursday
-153714	2	Canto Do Povo De Um Lugar / Um Tom	Caetano Veloso, Moreno Veloso, Tom Veloso
-153753	3	'Cause it's you	Red Velvet
-154126	4	Dancing Queen	Regine Velasquez
-154165	3	De Negro y Rojo	La Vela Puerca
-155889	1	I Vlaxa Tha Alaxo Geitonia Ginete Mia Farsa	Giorgos Velissaris
-155919	3	I Will Rest In You	Jaci Velasquez
-156735	3	Little Jack	The Velvet Underground
-156890	4	Love Story	VELVET MOON
-157431	5	Nao enche	Caetano Veloso
-157529	3	No Hace Falta Un Hombre	Jaci Velasquez
-158531	3	Sad Song	The Velvet Underground
-159392	10	Tell Me	Ariel Rivera, Regine Velasquez
-160155	3	Velveteen	Christa Wells
-160989	5	Adore	Jaci Velasquez
-161871	2	Caridad	La Vela Puerca
-162531	6	Dovevo Dirti Molte Cose	Velvet
-163116	3	Friends	The Velvet Underground
-163563	5	Herbal Tea	VELVET MOON
-164132	3	Ik Geloof Niet	Veldhuis & Kemper
-164435	3	Just Sixteen	Velvet Revolver
-164959	5	Lost In The Paradise	Caetano Veloso
-166133	2	Pino	La Vela Puerca
-166408	5	Rebuscado	La Vela Puerca
-167209	4	Still in Love with You	Electro Velvet
-167426	5	Tarjetitas	Juan Fernando Velasco
-168101	4	Treno a vela	Lucio Dalla
-168299	6	Velha Amiga	Tim Bernardes
-168300	2	Velvet Red	Ashley McBryde
-169409	6	Andy's Chest	The Velvet Underground
-169414	2	Angel De Luz	Israel Brito, Juan Fernando Velasco
-169554	1	Audrey's Eyes	Velocity Girl
-169627	2	Bairro do Oriente	Rui Veloso
-170056	2	Cada Palabra	La Vela Puerca
-170978	2	El Buitre	La Vela Puerca
-171012	7	Eleanor Rigby	Caetano Veloso
-173201	3	Lembra-Te de Mim	HMB, Rui Veloso
-174315	5	Nunca	Jessi Uribe, Juan Fernando Velasco, Paola Jara
-175021	4	Réquiem por Vos	La Vela Puerca
-175389	4	She Mine	Velvet Revolver
-175973	6	Superbacana	Caetano Veloso
-176878	2	Un amor cuando se va	Jorge Veliz
-177002	1	Veľkou palicou III	Iné Kafe
-177003	2	Velsignelsen	Anita Gjerlaug, David Andre Østby, Evangeliesenteret
-177004	3	Velvet	The Big Pink
-177005	3	Velvet Blue Sky	Novastar
-177165	6	We Can Make a Difference	Jaci Velasquez
-177663	2	Zeshkanja ime	Veli Sahiti
-177757	3	A Donde Vas	Juan Fernando Velasco
-177811	1	A Su Bola	La Vela Puerca
-178031	6	Altijd Wel Een Ander	Veldhuis & Kemper
-179732	3	El Borde	La Vela Puerca
-183365	5	Palavras Erradas	O BANDO DO VELHO JACK
-184341	5	Si Te Pierdo	Jorge Villamizar, Juan Fernando Velasco
-184362	3	Sigo Creyendo	La Vela Puerca
-184723	4	Stinging Velvet	Neko Case
-185876	2	Velocity	Neuroticfish
-185877	4	Velvet	Tree Theater
-187266	2	Baile da paróquia	Rui Veloso
-189574	3	Hardloop in Die Veld In	Joshua Na Die Reën
-191318	1	Madre Resistencia	La Vela Puerca
-191403	3	Mary Mary	Velvet Revolver
-194773	3	Velho Sermão	Ivan Lins
-194774	4	Velsignelsen	Oslo Gospel Choir
-195607	4	A Ilha	Rui Veloso
-195896	3	American Man	Velvet Revolver
-195940	3	Anestezija	Ekatarina Velika
-196179	9	Bahia Com H	Caetano Veloso, Gilberto Gil, João Gilberto
-196408	2	Black Velvet Band	Luke Kelly
-197033	2	Consolador	Abraham Velazquez
-198030	4	For A Brother	Velvet Revolver
-199360	2	It's All Right	The Velvet Underground
-199697	1	La complainte de l'heure de pointe (A vélo dans Paris)	Joe Dassin
-199744	3	La Torre de la Vela	091
-199813	1	Lay It Down	Jaci Velasquez
-200120	3	Los Reyes de los Buzones	La Vela Puerca
-200495	5	Mijn Hart Is Groot Genoeg	Veldhuis & Kemper
-200992	3	O Ciúme	Caetano Veloso, Ivan Sacerdote
-203267	3	Tierra de los Olvidados	Christian Velazquez
-203663	3	Velvet Heart - Acoustic	Rothwell
-203684	3	Vida Boa	Caetano Veloso
-204517	2	A Velha Novidade	Catch Side
-205012	4	Balcony	VELVET MOON
-206097	2	De Tal Palo, Tal Astilla	La Vela Puerca
-206556	1	En Vela	La Vela Puerca
-206998	2	Gente	La Vela Puerca
-207262	3	Hade Velat Vara Med (Tillägnad Rock-Olga)	Eva Eastwood
-208499	3	La Madriguera	La Vela Puerca
-208969	2	Love in a Modern Age	The Velveteins
-209129	3	Manabi	Juan Fernando Velasco, Trio Pambil
-209302	2	Mijne Velo	Willem Vermandere
-209846	3	O negro do rádio de pilhas	Rui Veloso
-210184	5	Peony	GBSN, Marcus Veltri
-210232	3	Pino Kapnizo	Giorgos Velissaris
-210701	2	Run to You - I Wanna	Regine Velasquez
-210752	3	Saiu para a rua	Rui Veloso
-210784	3	Sandra	Black Velvet
-212280	3	Tonight Could Be the Night	The Velvets
-212350	4	Três Caravelas (Las Tres Carabelas)	Caetano Veloso, Gilberto Gil
-212590	4	Velodrome	2nd Grade
-213909	5	Baptize Me	Jaci Velasquez
-214151	2	Blue Velvet	Tia Gostelow
-214403	7	Carolina	Caetano Veloso
-215330	4	En rock i Velinga	Eddie Meduza
-215930	4	Good Man	VELVET MOON
-216258	2	Hey Lady	The New Velvet
-217674	2	Lo Que Tu Silencio Otorga	Juan Fernando Velasco
-217841	5	Lucid Dream	1000mods, Akis Zois, Nikos Veliotis
-218126	1	Mira Cómo Es	La Vela Puerca
-220031	4	Spay	Velvet Revolver
-221277	5	Velkommen Hjem	Shaka Loveless, Suspekt
-221278	5	Velocidad	Los De Adentro
-221608	5	Where I Belong	Jaci Velasquez
-222796	3	Black Velvet Sun	My Indigo
-223010	2	Cabo de la Vela	Adrián Berra, la Vaca Perdida
-225699	4	Jesus Is	Jaci Velasquez
-226021	4	Las Polillas	La Vela Puerca
-229894	2	Velo de Novia	Hello Seahorse!
-232025	5	Conillet de Vellut	Joan Manuel Serrat
-232209	2	De Amar	La Vela Puerca
-232319	4	Di Ka Nag-iisa	Regine Velasquez
-234648	3	Las Diabluras	Eduardo Carrizosa Navarro, Jorge Velosa, Orquesta Sinfónica Nacional de Colombia
-234858	6	Limboland	The Velveteers
-235234	1	Me Valga Dios	Jaci Velasquez
-235301	4	Mi lesz velem?	Locomotiv GT
-237978	2	The Velocity Of Love	World / Inferno Friendship Society
-238435	6	Veles e Vents	Raimon
-238436	1	Vell Llop de Mar	Els Catarres
-238437	6	Velvet Covered Brick	Anberlin
-239202	1	A la Luz de una Vela de Cera	Dueto del Sur
-239252	2	A Velocidad	Chinoy
-239964	6	Bless Your Little Heart	The Velveteers
-243724	6	Me Voy	Juan Fernando Velasco
-245115	4	Salud	Juan Fernando Velasco
-245158	4	Saturn in Velvet	The Night Flight Orchestra
-246359	3	The Velocity of Saul at the Time of his Conversion	Okkervil River
-246719	4	Tutto Da Rifare	Velvet
-246852	3	Velcro	Jerry Williams
-246853	1	Velcro	Single File
-246854	3	Velkommen hjem	Sissel
-246855	3	Velocidades Luz	Circo
-246856	6	Velour and Velcro	The Districts
-247086	4	What A Smile Can Hide	The Velveteers
-247711	2	A Toda Velocidad	Barricada
-247714	2	A Velha Europa	B Fachada
-249195	2	Die Veld	Spoegwolf
-252083	4	Mei Velo	Granada
-254453	2	The Girl in the Blue Velvet Band	Mac Wiseman
-255131	4	Velkommen i hus	Ola Bremnes
-259677	3	La Hiedra	La Vela Puerca
-259720	5	Labrador	Velocity Girl
-262262	4	Steeples of the Reaper	VELVETEARS
-262399	6	Sweatpants On The Living Room Floor	Julian Velard
-262406	2	Sweet Mary	Chris Velan
-262585	1	The Black Velvet Band	Seamus Kennedy
-263346	2	Velasco	Montana
-263347	4	Velociraptor!	Kasabian
-267271	2	Il Mio Veleno	Negrita
-267335	1	In Vlaamse Velden	Het Zesde Metaal
-267604	2	'K Heb Mijn Wagen Volgeladen	Kinderkoor Henk van der Velde
-268533	4	Monica Louise	The Velveteins
-269806	4	Se Van	Juan Fernando Velasco
-270429	3	Sweet Surrender	Jaci Velasquez
-272108	6	Acceptance	Akira Yamaoka, Sombre Velleity
-272844	9	Buhay Ng Buhay ko	Regine Velasquez
-274196	2	From a Vauxhall Velox	Billy Bragg
-274311	2	Go Coastal	Velocity Girl
-276090	7	Medley: Nega Maluca / Billie Jean / Eleanor Rigby	Caetano Veloso
-276382	4	Nativa	Rui Veloso
-277763	3	Sneakers	Velociraptor
-279005	6	Velvet Sunsets	Ulver
-281226	2	Dos Días / Antes / un Velero Llamado Libertad / Fórmula de Amor	Ezequiel Y La Clave
-281381	3	El Tiempo Es Veloz	Mercedes Sosa
-282033	7	Grijs	Veldhuis & Kemper
-284871	2	Red Velvet Rope	Andrew Bird, Jimbo Mathus
-286022	1	The Guy Who	Julian Velard
-286653	5	Veleno	Alejandro Sanz
-286654	4	Velodrome	Amason
-286655	4	Velours	Zed Yun Pavarotti
-286656	4	Velvet Generation	Douwe Bob
-287683	3	Another Velvet Nightmare	Frank Black
-288458	5	Con El Viento A Mi Favor	Jaci Velasquez
-288770	4	Dm Me	Velvet Bloom
-289248	3	Fina estampa	Caetano Veloso
-290775	2	La vela	Andy Heermans, Fabiana Cantilo
-293652	2	The Real Me	Jaci Velasquez
-293801	3	This Life Is Killing Me	Velvet Crush
-294143	1	Vampiro	Velhas Virgens
-294151	3	Vela El Sol	Illya Kuryaki & The Valderramas
-295920	2	Coneja Velóz	Heroicos sobrevivientes
-295969	2	Coyote	The Velvet Underground
-299044	3	No Need to Beg Pardon	VELVET MOON
-299557	2	Prominent Men	The Velvet Underground
-301260	8	Un vestido y un amor	Caetano Veloso
-301336	2	Veleno	Afterhours
-301337	5	Velho	Grupo Logos, Paulo Cézar
-301503	2	Weskus	Ryno Velvet
-301504	2	Wesley	Velli Roze
-302641	8	Boas Festas	Caetano Veloso, Eliane Elias, Gilberto Gil
-303718	5	Fast	Regine Velasquez
-304036	4	God Loves You	Jaci Velasquez
-305210	2	La noche en vela	Despistaos
-305686	3	Me Da Miedo Preguntarte	A Dos Velas
-306487	2	Pink And Velvet	Berlin
-308056	4	Tonight	Jaci Velasquez
-308514	2	When Justice Came	The Black Velvet Band
-309006	2	Afurada	Rui Veloso
-310232	3	El Tiempo Es Veloz	Ayra Bolivia
-310575	2	Galaxia Azul	Juan Fernando Velasco
-313122	2	Red Velvet	Gordon Lightfoot
-313567	10	So in Love	Caetano Veloso
-314543	1	Velasquez	Roberto Vecchioni
-314544	3	Velkommen igen	Odd Nordstoga, Sissel
-314545	4	Velvet	Savoy
-314546	4	Velvet Wedding	The Seasons
-314547	2	Ven a Nuestro Mundo	Antonio Alcalde, Bernardo Velado
-315341	1	Always Grace	Jaci Velasquez, Matt Redman
-316005	3	Come to the Table	Common Hymnal, JonCarlos Velez, Mark Alan Schoolmeesters
-316928	2	Got Velvet	The Jezabels
-317662	4	Jimmy Dean & Steve McQueen	Julian Velard
-318000	4	Liefde Is Van Niemand	Veldhuis & Kemper
-319176	2	Red Velvet	Johnny Cash
-319329	2	Same Old City	Velocity Girl
-319753	3	Strange Love	Lucy Michelle And The Velvet Lapelles
-320389	2	Un Cigarrillo y Te Vas / Velocidad Ayúdame / Si Yo Fuera él / Te Quiero Tanto / Como Vos No Hay Dos / Elizabeth	Sabroso
-320467	3	Velvet Nursery Rhyme	The Velvet Underground
-321548	3	Bienvenida La Velocidad II	Alex Ferreira
-322554	4	El Velo	La Barranca
-323834	4	Ik Zing Van De Dagen	Wannes Van De Velde
-324015	2	Jesus (The Way)	Jaci Velasquez
-324799	6	Mica serve avere fatto la guerra	Cor Veleno, Tre Allegri Ragazzi Morti
-324816	6	Mimar voce	Caetano Veloso
-325170	2	Nothing But Sky	Jaci Velasquez
-325846	6	Run	Velvet Bloom
-326044	3	Shimmy Shake	The Velveteins
-327287	2	Velocity	Face To Face
-329814	2	Fall For You	Jaci Velasquez
-329973	3	Forlorn	The Velvet Teen
-330072	9	Get Out of Town	Caetano Veloso
-330470	6	Hij Is De Zomer	Veldhuis & Kemper
-332730	5	Peltirumpu	Sielun Veljet
-332826	3	Poor Celine	The Velvet Teen
-333016	7	Red, Like Roses	The Velvet Teen
-333256	2	Sarah Everyday	Cris Velasco, David Feldstein
-334709	3	Un-American Gothic	Chris Velan
-334820	2	Velvet Elvis	Stir
-334821	4	Velvet Goldmine	Matt Alber
-334999	1	We Were Bound (To Bend the Rules)	The Velvet Teen
-336001	3	Baião Atemporal	Caetano Veloso e Gilberto Gil
-336232	5	Bolunji	VELCRO
-336781	10	Cry Me a River	Caetano Veloso
-338972	2	Jupiter and Pluto	Joan Velasquez
-340642	2	Plegando velas	Dusminguet
-340736	3	Puget Sound	Lucy Michelle And The Velvet Lapelles
-342621	3	Veljeni	Hovimuusikko Ilkka
-342622	3	Velocidad	Cementerio Club
-342623	3	Velvet Train	Status Quo
-343503	3	Alexandre	Caetano Veloso
-343768	5	As Coisas	Caetano Veloso e Gilberto Gil
-345565	1	Fredrikshavn	Prestestranna Vel Vel Vel
-345626	1	Gasolina	O BANDO DO VELHO JACK
-346057	3	Hesitate (Acoustic)	Janina Vela
-347271	3	Lichten Van De Steden	Wannes Van De Velde
-347543	3	Luz de Vela	Ray Morteo
-347890	7	Musta Been Somebody Else	Julian Velard
-348340	4	Oldest Trick	Chris Velan
-348427	3	Oorlogsgeleerden	Wannes Van De Velde
-350134	2	The Raining Curtains	The Velvet Teen
-350710	2	Vrika Ton Bela Mou	Giorgos Velissaris
-351470	4	Aboio	Caetano Veloso e Gilberto Gil
-352436	5	Cipreste	Rui Veloso
-352892	3	Don't Ask Me About Hamilton (Anymore)	Julian Velard
-353340	5	Fellow Americans	Julian Velard
-355496	2	Meinasin, meinasin	J. Karjalainen, Veli-Matti Järvenpää
-356349	2	Piedras Vivas	Antonio Alcalde, Bernardo Velado
-358249	4	Turning Away	Nouveau Vélo
-358385	2	Veligden	Mizar
-358386	4	Velvet Lies	Bananarama
-359200	4	A Luz de Vela	Marcos Llunas
-359860	5	Bitter Pills	Velvet Starlings
-364567	5	Rakkaudesta	Sielun Veljet
-364714	3	Rocks	Caetano Veloso
-365398	7	Still In Love	Julian Velard
-366369	5	U Velikom Stilu	Sara Renar
-367991	4	Black Velvet	Christopher Ward
-368078	2	Botecito de vela	Julio Jaramillo
-368357	4	Charleroi	Wannes Van De Velde
-369756	3	Godless	Some Velvet Morning
-370659	1	Imaginary Girl	The New Velvet
-371282	5	Lectura Veloz	Jirafa Ardiendo
-372463	1	One Velvet Day	My Best Fiend
-373695	6	Sozinho	Caetano Veloso
-374726	5	Tu Amor	Common Hymnal, Gabriella Velez, JonCarlos Velez
+1956	3	Velha Infância	Tribalistas
+3064	4	Psycho	Red Velvet
+3171	5	Velvet Ring	Big Thief
+3949	3	Bad Boy	Red Velvet
+6081	4	Feel My Rhythm	Red Velvet
+7566	1	Zafar	La Vela Puerca
+7741	7	Day 1	Red Velvet
+8197	4	Peek-A-Boo	Red Velvet
+8449	4	Va A Escampar	La Vela Puerca
+9903	5	El Viejo	La Vela Puerca
+10449	5	Queendom	Red Velvet
+10685	3	The Veldt Cinema	BYNX, Benny Benassi, Gary Go
+11391	3	In My Dreams	Red Velvet
+11514	3	Llenos De Magia	La Vela Puerca
+12788	3	Lason Mong Halik	Katrina Velarde
+12932	2	Monster	Red Velvet - IRENE & SEULGI
+13887	3	El Tiempo es Veloz	Serú Girán
+14540	3	On the Wings of Love	Regine Velasquez
+16406	5	Reza vela	O Rappa
+16704	3	This Velvet Glove	Red Hot Chili Peppers
+16911	5	You've Made Me Stronger	Regine Velasquez
+17071	2	Baby	Caetano Veloso, Gal Costa
+17221	4	Chao Lola	Juan Fernando Velasco
+17720	3	Ice Cream Cake	Red Velvet
+18719	3	Você Não Me Ensinou a Te Esquecer	Caetano Veloso
+18866	5	행복 (Happiness)	Red Velvet
+18988	6	Aquarela do Brasil (Participação especial de Gilberto Gil e Caetano Veloso)	Caetano Veloso, Gilberto Gil, João Gilberto
+19190	3	Clarobscuro	La Vela Puerca
+19724	4	I Found a Reason	The Velvet Underground
+20137	3	Naughty	Red Velvet - IRENE & SEULGI
+20333	5	Power Up	Red Velvet
+20817	4	Velonica	Aqua Timez
+22574	4	RBB (Really Bad Boy)	Red Velvet
+23094	4	Velouria	Pixies
+23095	3	Velvet Mood	Alice Phoebe Lou
+23241	3	Ya Te Vele	Los Tigres Del Norte
+23255	6	You Are My Song	Regine Velasquez
+23279	7	멋지게 인사하는 법 (Hello Tutorial) of Red Velvet)	SEULGI, Zion.T
+23553	7	Blue Velvet	Bobby Vinton
+23748	3	De Atar	La Vela Puerca
+23893	5	En EL Limbo	La Vela Puerca
+24847	3	Oração Ao Tempo	Caetano Veloso
+24922	2	Poesia senza veli	Ultimo
+25073	4	Sampa	Caetano Veloso
+25256	3	Stephanie Says	The Velvet Underground
+25565	4	Velvet Elvis	Kacey Musgraves
+25932	7	Automatic	Red Velvet
+26848	9	In Love with You	Jacky Cheung, Regine Velasquez
+27600	2	Red Velvet	3x3cute
+27650	5	Rookie	Red Velvet
+28444	6	Zimzalabim	Red Velvet
+28825	6	BYE BYE	Red Velvet
+29052	2	Dicen	Juan Fernando Velasco
+29817	4	Kingdom Come	Red Velvet
+30164	4	Needle In A Haystack	The Velvelettes
+31273	3	ZOOM	Red Velvet
+32649	9	In Your Eyes	Regine Velasquez
+33099	10	Morro Velho	Milton Nascimento
+33506	2	Ride Into The Sun	The Velvet Underground
+34112	7	Trem Das Cores	Caetano Veloso
+34726	7	Be Natural	Red Velvet, TAEYONG
+35117	3	Dirty Little Thing	Velvet Revolver
+35779	4	In & Out	Red Velvet
+36332	3	Não há estrelas no céu	Rui Veloso
+36406	6	O Anjo Mais Velho	O Teatro Mágico
+37311	5	Tuwing Umuulan	Regine Velasquez
+39473	3	Magkaibang Mundo	Katrina Velarde
+39668	1	Negra Ron y Velas	Grupo Kual?
+40673	3	There She Goes Again	Nico, The Velvet Underground
+40835	4	Velvet Skies	Lyall Moloney, Sticky Fingers
+43466	3	O Quereres	Caetano Veloso
+43698	7	Qualquer Coisa	Caetano Veloso
+43994	1	Sin Avisar	La Vela Puerca
+44229	4	Tanging Mahal	Regine Velasquez
+44544	3	Umpah Umpah	Red Velvet
+46167	4	Fly Me to the Moon	GBSN, Marcus Veltri, TheDooo
+46720	9	In the Back of My Mind You Died	JW Velly
+46890	4	Kung Maibabalik KO Lang	Regine Velasquez
+46948	6	La Velocidad del Tiempo	Fito Paez
+47566	2	Nunca me esqueci de ti	Rui Veloso
+47576	2	O prometido é devido	Rui Veloso
+48187	2	She Builds Quick Machines	Velvet Revolver
+48458	4	Sueños lentos, aviones veloces	Izal
+48797	3	Tracksuit Velours	Nina Chuba
+49243	2	You Were There	Regine Velasquez
+49578	7	Babalikang Muli	Regine Velasquez
+49877	1	Carro Velho	Os Paralamas Do Sucesso
+49928	3	Chica Ye Ye	Concha Velasco
+51530	8	Luz Do Sol	Caetano Veloso
+51961	4	Oh Boy	Red Velvet
+52381	5	Russian Roulette	Red Velvet
+52410	5	Sana Maulit Muli	Regine Velasquez
+52557	2	Sin Palabras	La Vela Puerca
+52736	3	Sucker Train Blues	Velvet Revolver
+53246	3	Velocidad Ayudame	Los Playeros
+53247	5	Velours	Anomalie
+54016	4	Blue Lemonade	Red Velvet
+54105	6	Butterflies	Red Velvet
+55240	3	I Don't Wanna Miss a Thing	Regine Velasquez
+55293	4	I'm Sticking With You	The Velvet Underground
+56586	6	Rainbow Halo	Red Velvet
+57482	5	Todo el Karma	La Vela Puerca
+57653	3	velkommen tilbage	andreas odbjerg
+57654	6	Velvet	KIRBY
+57655	5	Velveteen	Alvvays
+58539	8	Blue Velvet	Johnny Tillotson
+58853	3	Cool It Down	The Velvet Underground
+59200	2	El Profeta	La Vela Puerca
+59427	6	Forever Blue	Cacai Velasquez
+59892	2	I Just	Red Velvet
+60735	3	Minsan Lang Kitang Iibigin	Regine Velasquez
+61202	4	Pale Blue Eyes	The Velvet Underground
+61993	4	Sunny Side Up!	Red Velvet
+62127	2	The Black Angel's Death Song	Nico, The Velvet Underground
+62810	7	Would U	Red Velvet
+63952	5	Desde Que O Samba E Samba	Caetano Veloso e Gilberto Gil
+63973	2	Dice	La Vela Puerca
+65036	5	Imagine Me Without You	Jaci Velasquez
+65491	2	Little Little	Red Velvet
+65618	2	LP	Red Velvet
+65884	8	My Dear	Red Velvet
+66121	5	On My Knees	Jaci Velasquez
+67206	2	The Last Fight	Velvet Revolver
+67462	3	Una Vela	Intoxicados
+68406	3	Beleza Pura	Caetano Veloso
+68482	5	Black Velveteen	Lenny Kravitz
+69647	3	Feel Good	Red Velvet - IRENE & SEULGI
+69691	2	Fix Me	Velvet
+70876	3	Le Velo Pour Deux	The Brobecks
+71140	3	Loving The Alien	Velvet Revolver
+71310	5	Meu Querido Meu Velho	Roberto Carlos
+71311	5	Meu Querido Meu Velho Meu Amigo	Roberto Carlos
+71315	2	MI Diablo	La Vela Puerca
+71736	5	O moco Velho	Roberto Carlos
+71836	3	Os velhinhos	Roberto Carlos
+72235	5	Ravijn	Veldhuis & Kemper
+73135	2	The Camper Velourium I: Faint of Hearts	Coheed and Cambria
+73387	3	Time Slip	Red Velvet
+73805	1	What Goes On	The Velvet Underground
+75112	3	Con la gente que me gusta	A Dos Velas
+75402	4	Do It For The Kids	Velvet Revolver
+76114	3	Haciendose Pasar Por Luz	La Vela Puerca
+76957	3	Lado lunar	Rui Veloso
+77352	3	Maldita Gitana	Jorge Veliz
+77516	4	Milky Way	Red Velvet
+77905	9	O Velho	Chico Buarque
+77906	6	O Velho Francisco	Chico Buarque
+78390	3	Red Velvet	New Beat Fund, R5
+78564	3	Sanar	La Vela Puerca
+78868	1	Some Kinda Love	The Velvet Underground
+79663	5	Un Frasco	La Vela Puerca
+80215	2	사탕 (Candy)	Red Velvet
+80892	2	Black Velvet Band	Dropkick Murphys
+81142	2	Catro vellos marineiros	Popular
+81200	2	Chico Fininho	Rui Veloso
+81295	4	Come In, Come On	Velvet Revolver
+81891	3	El Alma En Los Labios	Fonseca, Juan Fernando Velasco
+82005	5	Elegia	Caetano Veloso
+82289	2	Footprints in the Sand	Velvet Dreamer
+82727	2	Here She Comes Now	The Velvet Underground
+83084	8	Ikaw Ang Lahat Sa Akin	Regine Velasquez
+86554	3	Velcro	Gus Dapperton, spill tab
+86555	2	Velvet	Kittendust, Kurosuke
+86556	1	Velvet Morning	The Verve
+86557	1	Velvet Sheets	Goth Babe
+86797	2	White Light/White Heat	The Velvet Underground
+90350	4	Mi Querido, Mi Viejo, Mi Amigo (Meu Querido, Meu Velho, Meu Amigo)	Roberto Carlos
+90659	3	Noche en velero	Sidecars
+91042	4	Primeiro beijo	Rui Veloso
+91299	3	Sa Aking Pag-Iisa	Regine Velasquez
+91301	6	Sa Piling Mo	Regine Velasquez
+91422	3	Set Me Free	Velvet Revolver
+92018	6	The Camper Velourium III: Al the Killer	Coheed and Cambria
+92317	2	Tormenta	Andrea Echeverri, Aterciopelados, La Vela Puerca
+92423	2	Un mensaje de Texto	Jorge Veliz
+92427	2	Un Velero Llamado Libertad	Los Leales
+92503	2	Velvet	Stoney LaRue
+93038	2	A Lo Verde	La Vela Puerca
+93888	7	Cavaleiro andante	Rui Veloso
+93920	4	Charmer And The Snake	The Velveteers
+94531	1	El Amanecer	Adriana Lizcano, Edson Velandia, Fernando Cely
+96459	4	Lonesome Cowboy Bill	The Velvet Underground
+97403	9	Pangarap KO Ang Ibigin Ka	Ogie Alcasid, Regine Velasquez
+97413	2	Par godina za nas	Ekatarina Velika
+99074	3	Todo o tempo do mundo	Rui Veloso
+99269	2	Una rima una jam	Coez, Cor Veleno, Gemitaiz
+99339	2	Veled Minden	Margaret Island
+99340	5	Velvet Ditch	The Arcs
+99787	3	You Got No Right	Velvet Revolver
+99890	2	17	Black Velvet
+100459	2	Beginning To See The Light	The Velvet Underground
+100524	3	Big Machine	Velvet Revolver
+100589	8	Blue Velvet	Tony Bennett, k.d. lang
+101013	1	Cotton & Velvet	Cotton Jones
+102135	3	Headspace	Velvet Revolver
+102762	3	Jesus	The Velvet Underground
+103632	2	Mojito	Red Velvet
+104503	1	Respira	La Vela Puerca
+104706	3	Se Le Va	La Vela Puerca
+105189	4	Stupid Cupid	Red Velvet
+105416	1	The Black Velvet Band	The High Kings
+105812	1	Train Round the Bend	The Velvet Underground
+105979	2	Velvet Crush	Jfbm
+106033	4	Volkomen Kut	Veldhuis & Kemper
+106525	2	처음인가요 First Time	Red Velvet
+106597	7	A Cor Amarela	Caetano Veloso
+106605	5	A filha Da Chiquita bacana	Caetano Veloso
+106612	5	A Little More Blue	Caetano Veloso
+106617	5	A Luz de tietä	Caetano Veloso
+106630	8	A Outra Banda Da Terra	Caetano Veloso
+106633	10	A Ra	Caetano Veloso
+106635	9	A Rita	Caetano Veloso
+106649	8	A Tua presenca Morena	Caetano Veloso
+106651	2	A Última Partida de Bilhar	Benito Di Paula, Velhas Virgens
+106653	2	A Volta Da Asa Branca	Caetano Veloso
+106654	5	A Voz Do Morto	Caetano Veloso
+106669	3	Aboio	Caetano Veloso
+106675	2	Abracaco	Caetano Veloso
+106692	7	Adeus Meu Santo Amaro	Caetano Veloso
+106722	2	Agua	Caetano Veloso
+106728	5	Ai de Mim Copacabana	Caetano Veloso
+106742	3	Aitai-tai	Red Velvet
+106764	5	Alegría Alegría	Caetano Veloso
+106767	3	Alexandrino	Caetano Veloso
+106769	3	Alfomega	Caetano Veloso
+106771	4	Alguém Cantando	Caetano Veloso
+106772	3	Alguém me avisou	Caetano Veloso
+106868	3	Amanhã	Caetano Veloso
+106870	7	Amante Amado	Caetano Veloso
+106893	9	Amor Mais que discreto	Caetano Veloso
+106936	4	Anjos tronchos	Caetano Veloso
+106979	10	Aquele frevo Axe	Caetano Veloso
+106983	2	Araca Azul	Caetano Veloso
+107000	7	Armandinho	Caetano Veloso
+107010	8	As camelias Do quilombo Do leblon	Caetano Veloso
+107011	4	As Coisas	Caetano Veloso
+107012	8	As Curvas Da Estrada de Santos	Caetano Veloso
+107037	8	Atrás Da Verde E Rosa	Caetano Veloso
+107043	8	Autoacalanto	Caetano Veloso
+107050	10	Avarandado	Caetano Veloso
+107051	4	Ave Maria	Caetano Veloso
+107058	10	Ay Amor	Caetano Veloso
+107107	3	Baião Atemporal	Caetano Veloso
+107108	5	Baião Da penha	Caetano Veloso
+107139	5	Base de Guantanamo	Caetano Veloso
+107151	4	Be Kind To Your Parents	Caetano Veloso
+107192	7	Bem devagar	Caetano Veloso
+107244	6	Billie Jean	Caetano Veloso
+107245	6	Billie Jean Eleanor Rigby	Caetano Veloso
+107323	7	Boas Vindas	Caetano Veloso
+107324	9	Bobagens Meu Filho bobagens	Caetano Veloso
+107329	10	Body and Soul	Caetano Veloso
+107333	5	Bom E Batuta	Caetano Veloso
+107371	6	Branquinha	Caetano Veloso
+107478	9	Ça ja	Caetano Veloso
+107479	10	Cabelos brancos	Caetano Veloso
+107482	6	Cada qual Com Sua Mania	Caetano Veloso
+107486	7	Cais	Caetano Veloso
+107487	6	Cajuina	Caetano Veloso
+107488	5	Caldo Precoz	La Vela Puerca
+107492	6	Calice	Caetano Veloso
+107504	7	Calunia	Caetano Veloso
+107511	7	Caminhos Cruzados	Caetano Veloso
+107512	10	Camisa Amarela	Caetano Veloso
+107527	10	Canção de Amor	Caetano Veloso
+107533	5	Cantar	Caetano Veloso
+107535	9	Cantiga de Boi	Caetano Veloso
+107537	2	Canto de um Povo de um Lugar	Caetano Veloso
+107538	8	Canto Do Mundo	Caetano Veloso
+107546	6	Capullito de alelí	Caetano Veloso
+107549	5	Carcara	Caetano Veloso
+107584	3	Catch the Wave	VELVET MOON
+107591	9	Cavaleiro de Jorge	Caetano Veloso
+107607	6	Céu de Santo Amaro	Caetano Veloso
+107623	4	Chao Da praca	Caetano Veloso
+107624	1	Charles Anjo 45	Caetano Veloso
+107639	10	Chega de Saudade	Caetano Veloso
+107661	6	Chora Tua Tristeza	Caetano Veloso
+107672	5	Ciclamen Do libano	Caetano Veloso
+107673	7	Ciclo	Caetano Veloso
+107674	10	Cidade maravilhosa	Caetano Veloso
+107682	9	Cinema Novo	Caetano Veloso
+107688	2	Circulado de fulo	Caetano Veloso
+107700	8	Clarao	Caetano Veloso
+107701	9	Clarice	Caetano Veloso
+107720	7	Cobra Coral	Caetano Veloso
+107721	6	Cobre	Caetano Veloso
+107729	6	Coimbra	Caetano Veloso
+107730	6	Coisa assassina	Caetano Veloso
+107744	8	Com que Roupa	Caetano Veloso
+107768	5	Come Prima	Caetano Veloso
+107774	8	Comeu	Caetano Veloso
+107793	8	Como Uma Onda	Caetano Veloso
+107818	9	Contigo en la Distancia	Caetano Veloso
+107831	8	Coqueiro de itapoa	Caetano Veloso
+107832	4	Coração materno	Caetano Veloso
+107833	9	Coração Vagabundo	Caetano Veloso
+107835	9	Corazón Vagabundo	Caetano Veloso
+107868	4	Crazy Town	Velocity Girl
+107900	6	Cuesta Abajo	Caetano Veloso
+107920	6	Dada	Caetano Veloso
+107926	6	Dama Das camelias	Caetano Veloso
+107947	10	Dans Mon île	Caetano Veloso
+107977	8	De Noite Na Cama	Caetano Veloso
+107999	2	Debaixo Dos caracois Dos Seus cabelos	Caetano Veloso
+108011	4	Deixa Sangrar	Caetano Veloso
+108034	3	Depois que o île Passar	Caetano Veloso
+108040	10	Desde que o Samba E Samba	Caetano Veloso
+108058	3	Deus E o Diabo	Caetano Veloso
+108059	4	Deusa Do Amor	Caetano Veloso
+108060	6	Deusa Urbana	Caetano Veloso
+108069	5	Diamante Verdadeiro	Caetano Veloso
+108077	4	Diana	Caetano Veloso
+108094	10	Diferentemente	Caetano Veloso
+108131	6	Disseram que Eu voltei americanizada	Caetano Veloso
+108136	4	Divino maravilhoso	Caetano Veloso
+108163	8	Dom de iludir	Caetano Veloso
+108165	10	Domingo	Caetano Veloso
+108251	8	Drama	Caetano Veloso
+108252	8	Drao	Caetano Veloso
+108276	4	Drume negrinha	Caetano Veloso
+108298	9	E de Manhã	Caetano Veloso
+108299	6	E Hoje	Caetano Veloso
+108301	7	E Preciso Perdoar	Caetano Veloso
+108302	3	E Proibido proibir	Caetano Veloso
+108321	3	Eclipse oculto	Caetano Veloso
+108384	7	Ela E Eu	Caetano Veloso
+108386	7	Ele me Deu um Beijo Na Boca	Caetano Veloso
+108412	4	Empty Boat	Caetano Veloso
+108442	5	Enzo Gabriel	Caetano Veloso
+108447	7	Erratica	Caetano Veloso
+108451	8	Escándalo	Caetano Veloso
+108461	8	Esse Cara	Caetano Veloso
+108470	7	Este Amor	Caetano Veloso
+108472	6	Estou Triste	Caetano Veloso
+108475	5	Estranha Forma Da Vida	Caetano Veloso
+108477	10	Etc	Caetano Veloso
+108482	9	Eu Sei que Vou te Amar	Caetano Veloso
+108483	2	Eu Sou neguinha	Caetano Veloso
+108484	10	Eu te Amo	Caetano Veloso
+108560	7	Faixa de cetim	Caetano Veloso
+108579	5	Falou Amizade	Caetano Veloso
+108595	5	Farol Da Barra	Caetano Veloso
+108621	8	Feelings	Caetano Veloso
+108624	3	Felicidade	Caetano Veloso
+108631	8	Festa imodesta	Caetano Veloso
+108660	7	Fire	Caetano Veloso
+108697	8	Flor Do Cerrado	Caetano Veloso
+108726	6	For no One	Caetano Veloso
+108734	3	Fora de Ordem	Caetano Veloso
+108735	9	Forca Estranha	Caetano Veloso
+108785	5	Frevo Do Trio Elétrico	Caetano Veloso
+108807	4	Fuerza Extraña	Caetano Veloso
+108812	3	Funk melodico	Caetano Veloso
+108839	10	Gatas extraordinarias	Caetano Veloso
+108843	5	Gayana	Caetano Veloso
+108851	8	Gema	Caetano Veloso
+108855	6	Genesis	Caetano Veloso
+108856	9	Genipapo Absoluto	Caetano Veloso
+108858	7	Gente	Caetano Veloso
+108902	6	Giulietta masina	Caetano Veloso
+109031	9	Guarde Seu conselho	Caetano Veloso
+109053	6	Haiti	Caetano Veloso
+109189	3	Help	Caetano Veloso
+109264	6	Hino Do Senhor Do bonfim	Caetano Veloso
+109304	3	Homem	Caetano Veloso
+109322	6	Hora Da Razão	Caetano Veloso
+109546	5	I Only Have Eyes For You	Caetano Veloso
+109601	5	Ia	Caetano Veloso
+109603	3	Iansa	Caetano Veloso
+109678	4	Imperio Da Lei	Caetano Veloso
+109701	1	In The Hot Sun of a Christmas Day	Caetano Veloso
+109721	8	Ingenuidade	Caetano Veloso
+109818	9	Itapua	Caetano Veloso
+109845	8	Janelas Abertas no2	Caetano Veloso
+109864	8	Jeito de Corpo	Caetano Veloso
+109904	2	Jokerman	Caetano Veloso
+109907	8	José	Caetano Veloso
+109963	3	Kalú	Caetano Veloso
+110087	9	La Barca	Caetano Veloso
+110113	8	La Flor de la Canela	Caetano Veloso
+110117	4	La Golondrina	Caetano Veloso
+110151	10	Labios que beijei	Caetano Veloso
+110160	4	Lady Madonna	Caetano Veloso
+110174	5	Lamento boricano	Caetano Veloso
+110175	5	Lamento Borincano	Caetano Veloso
+110234	7	Lealdade	Caetano Veloso
+110369	8	Lindeza	Caetano Veloso
+110370	6	Lindoneia	Caetano Veloso
+110373	2	Lingua	Caetano Veloso
+110374	8	Linha Do equador	Caetano Veloso
+110379	5	Lisbela	Caetano Veloso
+110424	7	Livros	Caetano Veloso
+110437	4	Lobao Tem Razão	Caetano Veloso
+110446	3	London London	Caetano Veloso
+110511	8	Louco por Você	Caetano Veloso
+110544	7	Love Love Love	Caetano Veloso
+110588	8	Lua de São Jorge	Caetano Veloso
+110589	6	Lua Lua Lua Lua	Caetano Veloso
+110603	8	Luna Rossa	Caetano Veloso
+110613	4	Luz E Misterio	Caetano Veloso
+110631	10	Madre Deus	Caetano Veloso
+110632	5	Mae	Caetano Veloso
+110645	8	Magrelinha	Caetano Veloso
+110680	9	Mamãe natureza	Caetano Veloso
+110693	8	Manhattan	Caetano Veloso
+110699	8	Mansidao	Caetano Veloso
+110711	3	Maria Bethânia	Caetano Veloso
+110713	8	Maria Bonita	Caetano Veloso
+110714	7	Maria Joana	Caetano Veloso
+110715	6	Maria la o	Caetano Veloso
+110725	2	Marinheiro So	Caetano Veloso
+110794	2	Meia Lua Inteira	Caetano Veloso
+110799	7	Mel	Caetano Veloso
+110813	5	Menina Da Ria	Caetano Veloso
+110814	8	Menino Deus	Caetano Veloso
+110815	9	Menino Do Rio	Caetano Veloso
+110818	8	Mensagem de Amor	Caetano Veloso
+110833	9	Meu barracao	Caetano Veloso
+110834	6	Meu Coco	Caetano Veloso
+110835	10	Meu Rio	Caetano Veloso
+110836	10	Meus cabelos brancos	Caetano Veloso
+110837	4	Meus telefonemas	Caetano Veloso
+110841	5	Mi Cocodrilo Verde	Caetano Veloso
+110851	8	Michelangelo antonioni	Caetano Veloso
+110868	5	Milagres Do Povo	Caetano Veloso
+110882	9	Minha Mulher	Caetano Veloso
+110884	10	Minha Voz Minha Vida	Caetano Veloso
+110885	5	Minhas Lágrimas	Caetano Veloso
+110894	8	Miragem de Carnaval	Caetano Veloso
+110923	9	Moça	Caetano Veloso
+110959	8	Mora Na filosofía	Caetano Veloso
+110980	4	Mortal Loucura	Caetano Veloso
+111000	6	Moza	Caetano Veloso
+111015	9	Muito	Caetano Veloso
+111016	4	Muito Romántico	Caetano Veloso
+111017	4	Muitos carnavais	Caetano Veloso
+111027	6	Musa hibrida	Caetano Veloso
+111085	4	Na Asa Do Vento	Caetano Veloso
+111086	10	Na baixa Do sapateiro	Caetano Veloso
+111090	10	Nada	Caetano Veloso
+111099	5	Não Chores por Mim Argentina	Caetano Veloso
+111100	5	Não identificado	Caetano Veloso
+111101	3	Não me arrependo	Caetano Veloso
+111102	8	Não Vou Deixar	Caetano Veloso
+111104	6	Naquela estacao	Caetano Veloso
+111112	7	Nature Boy	Caetano Veloso
+111128	4	Neide candolina	Caetano Veloso
+111212	2	Nine Out of Ten	Caetano Veloso
+111214	4	Ninguém viu	Caetano Veloso
+111272	10	Noite de Cristal	Caetano Veloso
+111273	10	Noites Do Norte	Caetano Veloso
+111274	7	Noites olindenses	Caetano Veloso
+111282	5	Nossa Gente	Caetano Veloso
+111283	6	Nosso Estranho Amor	Caetano Veloso
+111320	6	Nu Com a Minha Música	Caetano Veloso
+111322	7	Nua ideia	Caetano Veloso
+111325	6	Nube Gris	Caetano Veloso
+111335	5	O Bater Do Tambor	Caetano Veloso
+111338	4	O conteudo	Caetano Veloso
+111339	7	O cu Do Mundo	Caetano Veloso
+111342	7	O estrangeiro	Caetano Veloso
+111343	10	O fundo	Caetano Veloso
+111345	4	O Homem Velho	Caetano Veloso
+111347	4	O Leãozinho	Caetano Veloso
+111348	4	O leonzinho	Caetano Veloso
+111349	7	O Meu Pai	Caetano Veloso
+111352	6	O Namorado	Caetano Veloso
+111353	5	O Nome Da Cidade	Caetano Veloso
+111355	4	O Seu Amor	Caetano Veloso
+111357	7	O Ultimo Romántico	Caetano Veloso
+111363	9	Oceano	Caetano Veloso
+111366	7	Odara	Caetano Veloso
+111368	3	Odeio	Caetano Veloso
+111371	6	Ofertorio	Caetano Veloso
+111397	3	Olha o Menino	Caetano Veloso
+111431	10	Onde andaras	Caetano Veloso
+111432	5	Onde Eu Nasci Passa um Rio	Caetano Veloso
+111481	5	Os argonautas	Caetano Veloso
+111482	3	Os Mais doces Barbaros	Caetano Veloso
+111484	10	Os passistas	Caetano Veloso
+111496	3	Ouro de Tolo	Caetano Veloso
+111505	9	Outras Palavras	Caetano Veloso
+111506	3	Outro	Caetano Veloso
+111542	2	Panis et circenses	Caetano Veloso
+111554	5	Parabens	Caetano Veloso
+111558	5	Parade	Red Velvet
+111567	5	Pardo	Caetano Veloso
+111573	4	Parque Industrial	Caetano Veloso
+111575	3	Partido Alto	Caetano Veloso
+111586	6	Passaro Proibido	Caetano Veloso
+111591	4	Patricia	Caetano Veloso
+111598	5	Pe Do Meu Samba	Caetano Veloso
+111605	6	Pecado	Caetano Veloso
+111606	10	Pecado Original	Caetano Veloso
+111607	3	Peco a Deus	Caetano Veloso
+111613	3	Peixe	Caetano Veloso
+111619	6	Pensando Em Ti	Caetano Veloso
+111653	9	Peter gast	Caetano Veloso
+111737	2	Pra chatear	Caetano Veloso
+111738	6	Pra te Lembrar	Caetano Veloso
+111797	3	Purificar o subae	Caetano Veloso
+111813	10	Quando Eu penso Na Bahia	Caetano Veloso
+111814	8	Quando o Galo cantou	Caetano Veloso
+111833	8	Queixa	Caetano Veloso
+111836	1	Quem Esta batendo Na portinha Do Meu Coração	Caetano Veloso
+111837	7	Quem me Dera	Caetano Veloso
+111839	3	Quero Ir a Cuba	Caetano Veloso
+111840	6	Quero Ser Justo	Caetano Veloso
+111841	7	Quero um Baby Seu	Caetano Veloso
+111869	3	Rai Das Cores	Caetano Veloso
+111888	4	Rapte me camaleoa	Caetano Veloso
+111910	6	Rebirth	Red Velvet
+111918	3	Recuerdos de Ypacarai	Caetano Veloso
+111935	7	Remelexo	Caetano Veloso
+112031	6	Rosa	Caetano Veloso
+112051	9	Rugas	Caetano Veloso
+112057	4	Rumba Azul	Caetano Veloso
+112107	10	Samba de Verão	Caetano Veloso
+112108	6	Samba Em Paz	Caetano Veloso
+112129	2	São João xango Menino	Caetano Veloso
+112147	8	Saudosismo	Caetano Veloso
+112213	3	Sem cais	Caetano Veloso
+112214	8	Sem Samba Não Da	Caetano Veloso
+112234	7	Sete Mil Vezes	Caetano Veloso
+112298	2	Shoot me Dead	Caetano Veloso
+112317	3	Shy Moon	Caetano Veloso
+112356	4	Sim Foi Você	Caetano Veloso
+112430	7	Smoke Gets In Your Eyes	Caetano Veloso
+112456	10	So Vou Gostar de Quem Gosta de Mim	Caetano Veloso
+112464	5	Sol Negro	Caetano Veloso
+112474	5	Solidão	Caetano Veloso
+112477	6	Solito	Caetano Veloso
+112551	8	Sonhos	Caetano Veloso
+112568	7	Sorte	Caetano Veloso
+112569	6	Sorvete	Caetano Veloso
+112573	10	Sou Seu Sabia	Caetano Veloso
+112599	3	Soy Loco por Ti America	Caetano Veloso
+112749	6	Suas Maos	Caetano Veloso
+112821	9	Surpresa	Caetano Veloso
+112861	6	Ta combinado	Caetano Veloso
+112919	3	Tanto Amor	Juan Fernando Velasco
+112924	10	Tapete Mágico	Caetano Veloso
+112925	5	Tarado	Caetano Veloso
+112926	4	Tarado Ni Você	Caetano Veloso
+112990	8	Tempestades Solares	Caetano Veloso
+112992	5	Tempo de estio	Caetano Veloso
+113109	3	The Empty Boat	Caetano Veloso
+113376	5	Tigresa	Caetano Veloso
+113395	9	Tiranizar	Caetano Veloso
+113419	2	Todo Errado	Caetano Veloso
+113421	6	Todo Homem	Caetano Veloso
+113431	3	Tonada de la Luna Llena	Caetano Veloso
+113432	3	Tonada de Luna Llena	Caetano Veloso
+113452	3	Totalmente Demais	Caetano Veloso
+113464	6	Tradicao	Caetano Veloso
+113467	4	Trampolim	Caetano Veloso
+113483	6	Trilha Do Amor	Caetano Veloso
+113484	8	Trilhos Urbanos	Caetano Veloso
+113492	5	Tropicalia	Caetano Veloso
+113535	9	Tudo se transformou	Caetano Veloso
+113593	3	Um Comunista	Caetano Veloso
+113594	10	Um Dia	Caetano Veloso
+113595	8	Um frevo Novo	Caetano Veloso
+113596	3	Um Indio	Caetano Veloso
+113597	3	Um passo a Frente	Caetano Veloso
+113598	10	Um Sonho	Caetano Veloso
+113599	4	Um Tom	Caetano Veloso
+113649	5	Uns	Caetano Veloso
+113670	8	Vai levando	Caetano Veloso
+113672	10	Valsa de Uma Cidade	Caetano Veloso
+113678	3	Vampiro	Caetano Veloso
+113688	3	Veleno	Subsonica
+113689	2	Velvet	a-ha
+113690	5	Velvet Rope	Rita Ora
+113694	6	Vera Gata	Caetano Veloso
+113695	2	Verdura	Caetano Veloso
+113703	6	Vete de mi	Caetano Veloso
+113742	2	Voa Voa perereca	Caetano Veloso
+113743	9	Você esteve Com Meu Bem	Caetano Veloso
+113744	4	Você Não entende Nada	Caetano Veloso
+113745	8	Você Não Gosta de Mim	Caetano Veloso
+113746	5	Você Não me Ensinou a te esqueser	Caetano Veloso
+113761	3	Vou Tirar Você Desse Lugar	Caetano Veloso
+113765	3	Vuelvo al Sur	Caetano Veloso
+113774	3	Wait Until Tomorrow	Caetano Veloso
+113987	6	White Christmas	Caetano Veloso
+114172	4	You Dont Know me	Caetano Veloso
+114230	10	Zabele	Caetano Veloso
+114247	5	Zumbi	Caetano Veloso
+115353	6	Chuvas De Verão	Caetano Veloso
+115841	3	Doble Filo	La Vela Puerca
+116712	4	Hanging from the Ceiling	The Velveteins
+117330	3	If You Wear That Velvet Dress	U2
+117571	3	Jorge De Capadocia	Caetano Veloso
+117721	5	Krug	Ekatarina Velika
+117796	3	La Vela	Los Cafres
+118354	7	Meu Bem, Meu Mal	Caetano Veloso
+118384	3	Midnight Surf	The Velveteins
+119982	2	Sorry Again	Velocity Girl
+120325	3	Temptation Inside Your Heart	The Velvet Underground
+120638	5	These Things Will Keep Me Loving You	The Velvelettes
+121021	3	Velvet Goldmine	David Bowie
+121022	4	Velvet Green	Jethro Tull
+121023	2	Velvet Snow	Kings of Leon
+121588	4	세가지 소원 Wish Tree	Red Velvet
+122039	2	Atrás Do Trio Elétrico	Caetano Veloso
+123856	2	Fuego De Amor	Jaci Velasquez
+125184	1	Lady Godiva's Operation	The Velvet Underground
+126636	4	Polidoro	La Vela Puerca
+127267	2	Shedding My Velvet	Jack White
+127932	5	Terra	Caetano Veloso
+128661	3	Velvet Sky	Los Lonely Boys
+128722	2	Wading in the Velvet Sea	Phish
+129251	5	장미꽃 향기는 바람에 날리고 Rose Scent Breeze	Red Velvet
+129374	6	A Un Paso De Mi Amor	Jaci Velasquez
+129944	4	Bendito Amor	Jaci Velasquez
+130572	7	Como Una Flor - Flower In The Rain	Jaci Velasquez
+131152	2	Dulce y Veloz	Mar de Copas
+131254	2	El Velador	Joan Sebastian
+131587	5	Flower In the Rain	Jaci Velasquez
+132054	2	Harmony, CA	Omar Velasco
+132491	3	I Love You	The Velvet Underground
+132786	3	Irene	Caetano Veloso
+136872	3	Vaca Profana	Caetano Veloso
+136904	6	Velvet	Breathe Carolina
+136905	5	Velvet Alley	Strung Out
+136906	2	Velvet Underground	Jonathan Richman
+136907	4	Velvet Waltz	Built To Spill
+137894	2	Amor veloz	Carlos Arellano
+138014	3	As regras da sensatez	Rui Veloso
+138589	3	Can't Get It Out Of My Head	Velvet Revolver
+138883	4	Con Tu Amor	Jaci Velasquez
+138896	4	Conocerte Más	CRYS, Crystal Velez, Living
+139009	5	Cucurrucucu Paloma	Caetano Veloso
+139101	2	De No Olvidar	La Vela Puerca
+141258	5	Jura	Rui Veloso
+141412	3	L'inizio del mondo (sigla)	F, Facchinetti, N, Agliardi, S, Patrizi, Greta, E, Meta, E, Roberts, M, Velluti
+143702	3	Sei De Uma Camponesa	Rui Veloso
+144216	5	Stick Around	Marcus Veltri, Mr. Wobbles
+145291	2	Velcro	Bell X1
+145292	2	Velocity Girl	Snow Patrol
+145293	2	Velvet Chains	Gary Morris
+145360	1	Vuelan Palos	La Vela Puerca
+146637	6	Beirã	Rui Veloso
+148440	1	Ginetai Mia Fasaria	Giorgos Velissaris
+148601	3	Gravedancer	Velvet Revolver
+149674	6	Kaes On Aeg	Velly Joonas
+150216	3	Louise	The Velvet Underground
+150311	1	Lucha Por Su Dinero (She Works Hard For The Money )	Antonio Álvarez Vélez, Pitingo
+151114	4	Oj, djevojko Selen Velen	Zdravko Čolić
+151709	2	Ramona	Velociraptor
+152043	4	Se Despierta	La Vela Puerca
+152466	3	Spectacle	Velvet Revolver
+153606	4	Velvet	Toadies
+153607	2	Velvet Morning	Richard Ashcroft
+153608	2	Velvet Mornings	Demis Roussos
+154309	2	3 Minutos	La Vela Puerca
+156036	5	Dentro Está Tu Voz - Little Voice Inside	Jaci Velasquez
+156514	4	Es Amor	Jaci Velasquez
+156533	5	Esta Vez	Jaci Velasquez
+157430	4	Hippe Shit	Veldhuis & Kemper
+157697	3	I Heard Her Call My Name	The Velvet Underground
+157818	3	I Promise	Jaci Velasquez
+157965	3	If This World	Jaci Velasquez
+158055	3	In Dit Huis	Veldhuis & Kemper
+159599	3	Não me mintas	Rui Veloso
+161057	3	Sinhro	Ekatarina Velika
+162531	2	Veleta	Torsten Hugo
+162532	3	Velvet Heartbreak	Carrie Underwood
+163745	4	At This Velocity	Thursday
+164349	2	Canto Do Povo De Um Lugar / Um Tom	Caetano Veloso, Moreno Veloso, Tom Veloso
+164393	3	'Cause it's you	Red Velvet
+164801	4	Dancing Queen	Regine Velasquez
+164842	3	De Negro y Rojo	La Vela Puerca
+166625	1	I Vlaxa Tha Alaxo Geitonia Ginete Mia Farsa	Giorgos Velissaris
+166655	3	I Will Rest In You	Jaci Velasquez
+167521	3	Little Jack	The Velvet Underground
+167684	4	Love Story	VELVET MOON
+168247	5	Nao enche	Caetano Veloso
+168346	3	No Hace Falta Un Hombre	Jaci Velasquez
+169403	3	Sad Song	The Velvet Underground
+170288	10	Tell Me	Ariel Rivera, Regine Velasquez
+171076	3	Velveteen	Christa Wells
+171929	5	Adore	Jaci Velasquez
+172826	2	Caridad	La Vela Puerca
+173497	6	Dovevo Dirti Molte Cose	Velvet
+174093	3	Friends	The Velvet Underground
+174545	5	Herbal Tea	VELVET MOON
+175132	3	Ik Geloof Niet	Veldhuis & Kemper
+175452	3	Just Sixteen	Velvet Revolver
+175980	5	Lost In The Paradise	Caetano Veloso
+177170	2	Pino	La Vela Puerca
+177446	5	Rebuscado	La Vela Puerca
+178258	4	Still in Love with You	Electro Velvet
+178478	5	Tarjetitas	Juan Fernando Velasco
+179161	4	Treno a vela	Lucio Dalla
+179359	6	Velha Amiga	Tim Bernardes
+179360	2	Velvet Red	Ashley McBryde
+180493	6	Andy's Chest	The Velvet Underground
+180498	2	Angel De Luz	Israel Brito, Juan Fernando Velasco
+180646	1	Audrey's Eyes	Velocity Girl
+180719	2	Bairro do Oriente	Rui Veloso
+181154	2	Cada Palabra	La Vela Puerca
+182106	2	El Buitre	La Vela Puerca
+182147	7	Eleanor Rigby	Caetano Veloso
+182158	2	Els vels amants	Joan Manuel Serrat
+184374	3	Lembra-Te de Mim	HMB, Rui Veloso
+185510	5	Nunca	Jessi Uribe, Juan Fernando Velasco, Paola Jara
+186238	4	Réquiem por Vos	La Vela Puerca
+186613	4	She Mine	Velvet Revolver
+187205	6	Superbacana	Caetano Veloso
+188121	2	Un amor cuando se va	Jorge Veliz
+188250	1	Veľkou palicou III	Iné Kafe
+188251	2	Velsignelsen	Anita Gjerlaug, David Andre Østby, Evangeliesenteret
+188252	3	Velvet	The Big Pink
+188253	3	Velvet Blue Sky	Novastar
+188415	6	We Can Make a Difference	Jaci Velasquez
+188917	2	Zeshkanja ime	Veli Sahiti
+189014	3	A Donde Vas	Juan Fernando Velasco
+189070	1	A Su Bola	La Vela Puerca
+189296	6	Altijd Wel Een Ander	Veldhuis & Kemper
+191072	3	El Borde	La Vela Puerca
+194829	5	Palavras Erradas	O BANDO DO VELHO JACK
+195838	5	Si Te Pierdo	Jorge Villamizar, Juan Fernando Velasco
+195859	3	Sigo Creyendo	La Vela Puerca
+196230	4	Stinging Velvet	Neko Case
+197419	2	Velocity	Neuroticfish
+197420	4	Velvet	Tree Theater
+198871	2	Baile da paróquia	Rui Veloso
+201277	3	Hardloop in Die Veld In	Joshua Na Die Reën
+203071	1	Madre Resistencia	La Vela Puerca
+203159	3	Mary Mary	Velvet Revolver
+206587	3	Velho Sermão	Ivan Lins
+206588	4	Velsignelsen	Oslo Gospel Choir
+207448	4	A Ilha	Rui Veloso
+207741	3	American Man	Velvet Revolver
+207785	3	Anestezija	Ekatarina Velika
+208024	9	Bahia Com H	Caetano Veloso, Gilberto Gil, João Gilberto
+208253	2	Black Velvet Band	Luke Kelly
+208886	2	Consolador	Abraham Velazquez
+209901	4	For A Brother	Velvet Revolver
+211233	2	It's All Right	The Velvet Underground
+211572	1	La complainte de l'heure de pointe (A vélo dans Paris)	Joe Dassin
+211622	3	La Torre de la Vela	091
+211691	1	Lay It Down	Jaci Velasquez
+212001	3	Los Reyes de los Buzones	La Vela Puerca
+212380	5	Mijn Hart Is Groot Genoeg	Veldhuis & Kemper
+212880	3	O Ciúme	Caetano Veloso, Ivan Sacerdote
+215166	3	Tierra de los Olvidados	Christian Velazquez
+215562	3	Velvet Heart - Acoustic	Rothwell
+215583	3	Vida Boa	Caetano Veloso
+216425	2	A Velha Novidade	Catch Side
+216935	4	Balcony	VELVET MOON
+218044	2	De Tal Palo, Tal Astilla	La Vela Puerca
+218531	1	En Vela	La Vela Puerca
+218981	2	Gente	La Vela Puerca
+219250	3	Hade Velat Vara Med (Tillägnad Rock-Olga)	Eva Eastwood
+220505	3	La Madriguera	La Vela Puerca
+220984	2	Love in a Modern Age	The Velveteins
+221149	3	Manabi	Juan Fernando Velasco, Trio Pambil
+221331	2	Mijne Velo	Willem Vermandere
+221889	3	O negro do rádio de pilhas	Rui Veloso
+222230	5	Peony	GBSN, Marcus Veltri
+222279	3	Pino Kapnizo	Giorgos Velissaris
+222770	2	Run to You - I Wanna	Regine Velasquez
+222822	3	Saiu para a rua	Rui Veloso
+222856	3	Sandra	Black Velvet
+224375	3	Tonight Could Be the Night	The Velvets
+224446	4	Três Caravelas (Las Tres Carabelas)	Caetano Veloso, Gilberto Gil
+224698	4	Velodrome	2nd Grade
+226034	5	Baptize Me	Jaci Velasquez
+226278	2	Blue Velvet	Tia Gostelow
+226531	7	Carolina	Caetano Veloso
+227466	4	En rock i Velinga	Eddie Meduza
+228068	4	Good Man	VELVET MOON
+228396	2	Hey Lady	The New Velvet
+229818	2	Lo Que Tu Silencio Otorga	Juan Fernando Velasco
+229985	5	Lucid Dream	1000mods, Akis Zois, Nikos Veliotis
+230272	1	Mira Cómo Es	La Vela Puerca
+232183	4	Spay	Velvet Revolver
+233434	5	Velkommen Hjem	Shaka Loveless, Suspekt
+233435	5	Velocidad	Los De Adentro
+233768	5	Where I Belong	Jaci Velasquez
+234965	3	Black Velvet Sun	My Indigo
+235180	2	Cabo de la Vela	Adrián Berra, la Vaca Perdida
+237903	4	Jesus Is	Jaci Velasquez
+238230	4	Las Polillas	La Vela Puerca
+242122	2	Velo de Novia	Hello Seahorse!
+244331	5	Conillet de Vellut	Joan Manuel Serrat
+244530	2	De Amar	La Vela Puerca
+244648	4	Di Ka Nag-iisa	Regine Velasquez
+247070	3	Las Diabluras	Eduardo Carrizosa Navarro, Jorge Velosa, Orquesta Sinfónica Nacional de Colombia
+247285	6	Limboland	The Velveteers
+247684	1	Me Valga Dios	Jaci Velasquez
+247753	4	Mi lesz velem?	Locomotiv GT
+250531	2	The Velocity Of Love	World / Inferno Friendship Society
+251007	6	Veles e Vents	Raimon
+251008	1	Vell Llop de Mar	Els Catarres
+251009	6	Velvet Covered Brick	Anberlin
+251790	1	A la Luz de una Vela de Cera	Dueto del Sur
+251840	2	A Velocidad	Chinoy
+252556	6	Bless Your Little Heart	The Velveteers
+256339	6	Me Voy	Juan Fernando Velasco
+257736	4	Salud	Juan Fernando Velasco
+257779	4	Saturn in Velvet	The Night Flight Orchestra
+258980	3	The Velocity of Saul at the Time of his Conversion	Okkervil River
+259340	4	Tutto Da Rifare	Velvet
+259473	3	Velcro	Jerry Williams
+259474	1	Velcro	Single File
+259475	3	Velkommen hjem	Sissel
+259476	3	Velocidades Luz	Circo
+259477	6	Velour and Velcro	The Districts
+259707	4	What A Smile Can Hide	The Velveteers
+260336	2	A Toda Velocidad	Barricada
+260340	2	A Velha Europa	B Fachada
+261846	2	Die Veld	Spoegwolf
+264812	4	Mei Velo	Granada
+267213	2	The Girl in the Blue Velvet Band	Mac Wiseman
+267901	4	Velkommen i hus	Ola Bremnes
+272456	3	La Hiedra	La Vela Puerca
+272499	5	Labrador	Velocity Girl
+275042	4	Steeples of the Reaper	VELVETEARS
+275179	6	Sweatpants On The Living Room Floor	Julian Velard
+275186	2	Sweet Mary	Chris Velan
+275365	1	The Black Velvet Band	Seamus Kennedy
+276128	2	Velasco	Montana
+276129	4	Velociraptor!	Kasabian
+280053	2	Il Mio Veleno	Negrita
+280117	1	In Vlaamse Velden	Het Zesde Metaal
+280386	2	'K Heb Mijn Wagen Volgeladen	Kinderkoor Henk van der Velde
+281315	4	Monica Louise	The Velveteins
+282588	4	Se Van	Juan Fernando Velasco
+283211	3	Sweet Surrender	Jaci Velasquez
+284890	6	Acceptance	Akira Yamaoka, Sombre Velleity
+285626	9	Buhay Ng Buhay ko	Regine Velasquez
+286978	2	From a Vauxhall Velox	Billy Bragg
+287093	2	Go Coastal	Velocity Girl
+288872	7	Medley: Nega Maluca / Billie Jean / Eleanor Rigby	Caetano Veloso
+289164	4	Nativa	Rui Veloso
+290545	3	Sneakers	Velociraptor
+291787	6	Velvet Sunsets	Ulver
+294008	2	Dos Días / Antes / un Velero Llamado Libertad / Fórmula de Amor	Ezequiel Y La Clave
+294163	3	El Tiempo Es Veloz	Mercedes Sosa
+294815	7	Grijs	Veldhuis & Kemper
+297653	2	Red Velvet Rope	Andrew Bird, Jimbo Mathus
+298804	1	The Guy Who	Julian Velard
+299435	5	Veleno	Alejandro Sanz
+299436	4	Velodrome	Amason
+299437	4	Velours	Zed Yun Pavarotti
+299438	4	Velvet Generation	Douwe Bob
+300470	3	Another Velvet Nightmare	Frank Black
+301266	5	Con El Viento A Mi Favor	Jaci Velasquez
+301585	4	Dm Me	Velvet Bloom
+302083	3	Fina estampa	Caetano Veloso
+303637	2	La vela	Andy Heermans, Fabiana Cantilo
+306571	2	The Real Me	Jaci Velasquez
+306720	3	This Life Is Killing Me	Velvet Crush
+307069	1	Vampiro	Velhas Virgens
+307077	3	Vela El Sol	Illya Kuryaki & The Valderramas
+308851	2	Coneja Velóz	Heroicos sobrevivientes
+308900	2	Coyote	The Velvet Underground
+311975	3	No Need to Beg Pardon	VELVET MOON
+312488	2	Prominent Men	The Velvet Underground
+314191	8	Un vestido y un amor	Caetano Veloso
+314267	2	Veleno	Afterhours
+314268	5	Velho	Grupo Logos, Paulo Cézar
+314434	2	Weskus	Ryno Velvet
+314435	2	Wesley	Velli Roze
+315572	8	Boas Festas	Caetano Veloso, Eliane Elias, Gilberto Gil
+316649	5	Fast	Regine Velasquez
+316967	4	God Loves You	Jaci Velasquez
+318141	2	La noche en vela	Despistaos
+318617	3	Me Da Miedo Preguntarte	A Dos Velas
+319418	2	Pink And Velvet	Berlin
+320987	4	Tonight	Jaci Velasquez
+321445	2	When Justice Came	The Black Velvet Band
+321937	2	Afurada	Rui Veloso
+323163	3	El Tiempo Es Veloz	Ayra Bolivia
+323506	2	Galaxia Azul	Juan Fernando Velasco
+326053	2	Red Velvet	Gordon Lightfoot
+326498	10	So in Love	Caetano Veloso
+327474	1	Velasquez	Roberto Vecchioni
+327475	3	Velkommen igen	Odd Nordstoga, Sissel
+327476	4	Velvet	Savoy
+327477	4	Velvet Wedding	The Seasons
+327478	2	Ven a Nuestro Mundo	Antonio Alcalde, Bernardo Velado
+328272	1	Always Grace	Jaci Velasquez, Matt Redman
+328936	3	Come to the Table	Common Hymnal, JonCarlos Velez, Mark Alan Schoolmeesters
+329859	2	Got Velvet	The Jezabels
+330593	4	Jimmy Dean & Steve McQueen	Julian Velard
+330931	4	Liefde Is Van Niemand	Veldhuis & Kemper
+332107	2	Red Velvet	Johnny Cash
+332260	2	Same Old City	Velocity Girl
+332684	3	Strange Love	Lucy Michelle And The Velvet Lapelles
+333320	2	Un Cigarrillo y Te Vas / Velocidad Ayúdame / Si Yo Fuera él / Te Quiero Tanto / Como Vos No Hay Dos / Elizabeth	Sabroso
+333398	3	Velvet Nursery Rhyme	The Velvet Underground
+334479	3	Bienvenida La Velocidad II	Alex Ferreira
+335485	4	El Velo	La Barranca
+336765	4	Ik Zing Van De Dagen	Wannes Van De Velde
+336946	2	Jesus (The Way)	Jaci Velasquez
+337730	6	Mica serve avere fatto la guerra	Cor Veleno, Tre Allegri Ragazzi Morti
+337747	6	Mimar voce	Caetano Veloso
+338101	2	Nothing But Sky	Jaci Velasquez
+338777	6	Run	Velvet Bloom
+338975	3	Shimmy Shake	The Velveteins
+340218	2	Velocity	Face To Face
+342745	2	Fall For You	Jaci Velasquez
+342904	3	Forlorn	The Velvet Teen
+343003	9	Get Out of Town	Caetano Veloso
+343401	6	Hij Is De Zomer	Veldhuis & Kemper
+345661	5	Peltirumpu	Sielun Veljet
+345757	3	Poor Celine	The Velvet Teen
+345947	7	Red, Like Roses	The Velvet Teen
+346187	2	Sarah Everyday	Cris Velasco, David Feldstein
+347640	3	Un-American Gothic	Chris Velan
+347751	2	Velvet Elvis	Stir
+347752	4	Velvet Goldmine	Matt Alber
+347930	1	We Were Bound (To Bend the Rules)	The Velvet Teen
+348932	3	Baião Atemporal	Caetano Veloso e Gilberto Gil
+349163	5	Bolunji	VELCRO
+349712	10	Cry Me a River	Caetano Veloso
+351903	2	Jupiter and Pluto	Joan Velasquez
+353573	2	Plegando velas	Dusminguet
+353667	3	Puget Sound	Lucy Michelle And The Velvet Lapelles
+355552	3	Veljeni	Hovimuusikko Ilkka
+355553	3	Velocidad	Cementerio Club
+355554	3	Velvet Train	Status Quo
+356434	3	Alexandre	Caetano Veloso
+356699	5	As Coisas	Caetano Veloso e Gilberto Gil
+358496	1	Fredrikshavn	Prestestranna Vel Vel Vel
+358557	1	Gasolina	O BANDO DO VELHO JACK
+358988	3	Hesitate (Acoustic)	Janina Vela
+360202	3	Lichten Van De Steden	Wannes Van De Velde
+360474	3	Luz de Vela	Ray Morteo
+360821	7	Musta Been Somebody Else	Julian Velard
+361271	4	Oldest Trick	Chris Velan
+361358	3	Oorlogsgeleerden	Wannes Van De Velde
+363065	2	The Raining Curtains	The Velvet Teen
+363641	2	Vrika Ton Bela Mou	Giorgos Velissaris
+364401	4	Aboio	Caetano Veloso e Gilberto Gil
+365367	5	Cipreste	Rui Veloso
+365823	3	Don't Ask Me About Hamilton (Anymore)	Julian Velard
+366271	5	Fellow Americans	Julian Velard
+368427	2	Meinasin, meinasin	J. Karjalainen, Veli-Matti Järvenpää
+369280	2	Piedras Vivas	Antonio Alcalde, Bernardo Velado
+371180	4	Turning Away	Nouveau Vélo
+371316	2	Veligden	Mizar
+371317	4	Velvet Lies	Bananarama
+372131	4	A Luz de Vela	Marcos Llunas
+372791	5	Bitter Pills	Velvet Starlings
+377498	5	Rakkaudesta	Sielun Veljet
+377645	3	Rocks	Caetano Veloso
+378329	7	Still In Love	Julian Velard
+379300	5	U Velikom Stilu	Sara Renar
+380922	4	Black Velvet	Christopher Ward
+381009	2	Botecito de vela	Julio Jaramillo
+381288	4	Charleroi	Wannes Van De Velde
+382687	3	Godless	Some Velvet Morning
+383590	1	Imaginary Girl	The New Velvet
+384213	5	Lectura Veloz	Jirafa Ardiendo
+385394	1	One Velvet Day	My Best Fiend
+386626	6	Sozinho	Caetano Veloso
+387657	5	Tu Amor	Common Hymnal, Gabriella Velez, JonCarlos Velez

@@ -1,29 +1,33 @@
-20078	1	Coqueta	Intocable
-22906	2	La Coqueta	Grupo Laberinto
-24594	2	Coquio Castro	Chalino Sanchez, Los Amables Del Norte
-68344	1	Suave	Celso Piña, Coque Malla, Eskorzo
-69695	3	au temps des coquillages	Meimuna
-69935	3	Borracho Hasta El Amanecer	Los Coquillos
-80990	2	Berlin	Coque Malla, Leonor Watling
-91997	4	Un lazo rojo, un agujero	Coque Malla, Kase.O
-97482	4	Sin Rencor	Gran Coquivacoa
-115303	5	Gaita Onomatopéyica	Gran Coquivacoa
-119813	3	Una moneda	Coque Malla, Jeanette
-166337	2	Quiero volverte a ver	Coque Malla
-170818	3	Donde Termina el Asfalto	Coqui Sosa, Mercedes Sosa
-179148	3	Coqueteo Sin Amor	FrioLento
-189589	5	Hasta el final	Coque Malla
-192975	4	Santo Santo	Coque Malla, Jorge Drexler
-197044	3	Coquet Coquette	of Montreal
-216024	2	Hace tiempo	Coque Malla, Vilma Y Los Señores
-248907	3	Coquette	Paul McCartney
-251473	7	La Retreta	Gran Coquivacoa, Javier Zalez
-261867	2	She's My Baby	Coque Malla
-284746	5	Punta Icotea	Gran Coquivacoa
-290840	10	Le coq et la pendule	Claude Nougaro
-291995	4	Otro Trago Mas	Coque Malla, La Frontera
-316048	3	Coqueta	Hugo Segovia
-336710	4	Coqueluche	Safari
-347061	1	La coqueta	Jorge Negrete
-352404	3	Chipette la vache coquette	Delphine Galou, Jacky Galou
-355710	7	My Beautiful Monster	Coque Malla
+21331	1	Coqueta	Intocable
+24406	2	La Coqueta	Grupo Laberinto
+26234	2	Coquio Castro	Chalino Sanchez, Los Amables Del Norte
+68936	4	Coqueiro Verde	Roberto Carlos
+72921	1	Suave	Celso Piña, Coque Malla, Eskorzo
+74502	3	au temps des coquillages	Meimuna
+74765	3	Borracho Hasta El Amanecer	Los Coquillos
+87548	2	Berlin	Coque Malla, Leonor Watling
+99251	4	Un lazo rojo, un agujero	Coque Malla, Kase.O
+104863	4	Sin Rencor	Gran Coquivacoa
+107831	8	Coqueiro de itapoa	Caetano Veloso
+123870	5	Gaita Onomatopéyica	Gran Coquivacoa
+128579	3	Una moneda	Coque Malla, Jeanette
+155778	1	Coquita y Alcohol	Jorge Cafrune
+177374	2	Quiero volverte a ver	Coque Malla
+181943	3	Donde Termina el Asfalto	Coqui Sosa, Mercedes Sosa
+190461	3	Coqueteo Sin Amor	FrioLento
+201293	5	Hasta el final	Coque Malla
+204765	4	Santo Santo	Coque Malla, Jorge Drexler
+208898	3	Coquet Coquette	of Montreal
+228162	2	Hace tiempo	Coque Malla, Vilma Y Los Señores
+244353	2	Coquena y el ucumar	León Gieco
+261552	3	Coquette	Paul McCartney
+264178	7	La Retreta	Gran Coquivacoa, Javier Zalez
+274647	2	She's My Baby	Coque Malla
+297528	5	Punta Icotea	Gran Coquivacoa
+303705	10	Le coq et la pendule	Claude Nougaro
+304885	4	Otro Trago Mas	Coque Malla, La Frontera
+328979	3	Coqueta	Hugo Segovia
+349641	4	Coqueluche	Safari
+359992	1	La coqueta	Jorge Negrete
+365335	3	Chipette la vache coquette	Delphine Galou, Jacky Galou
+368641	7	My Beautiful Monster	Coque Malla
