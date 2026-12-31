@@ -1,6 +1,6 @@
 # Garabato
 
-Busca una canción y tócala: más de 375.000 con acordes, letra y dificultad del 1 al 10, con estilo de
+Busca una canción y tócala: más de 388.000 con acordes, letra y dificultad del 1 al 10, con estilo de
 cuaderno rayado. Es una página web que funciona en la laptop y en el celular.
 
 **Ábrela en <https://jamalparedes.github.io/garabato/>**
@@ -24,7 +24,8 @@ Para llevar tus canciones al celular: **ajustes > exportar** y luego **importar*
 
 - Los acordes y su orden vienen de una base abierta; **el lugar exacto sobre cada palabra es aproximado**.
 - La base la hizo mucha gente, así que hay canciones con errores. Puedes **corregir** la hoja o **pegar** otra versión.
-- El rasgueo y el riff solo aparecen cuando son los de esa canción. Hay unos 25 riffs y muy pocos rasgueos.
+- Unas 160 canciones traen **su propio rasgueo**. En las demás se muestra uno **sugerido** según el estilo, el compás y el
+  tempo; no es el original, y la página lo dice. Hay unos 25 riffs.
 - La dificultad se calcula con los acordes, los cambios y la velocidad; no cuenta solos ni riffs.
 
 ## Privacidad y derechos
@@ -43,7 +44,9 @@ Las pruebas se ejecutan con `node prueba.js`.
 
 ## Créditos
 
-Acordes derivados de [Chordonomicon](https://arxiv.org/abs/2410.22046), de Kantarelis y otros
-([CC BY-NC 4.0](datos/LICENCIA.md), sin uso comercial). Diagramas de
-[chords-db](https://github.com/tombatossals/chords-db) (MIT). Fuentes Permanent Marker (Apache 2.0) y
-Patrick Hand (OFL). Código con licencia [MIT](LICENSE).
+- Acordes: [Chordonomicon](https://arxiv.org/abs/2410.22046), de Kantarelis y otros
+  ([CC BY-NC 4.0](datos/LICENCIA.md), sin uso comercial), y la secuencia de acordes de dos cancioneros públicos de GitHub.
+- Rasgueos: [The Strumming Ladder](https://github.com/pedromsantos/strumming-ladder), de Pedro Santos
+  (CC BY-SA 4.0), y [Melodika](https://github.com/ftr-Melodika/BACKEND_MELODIKA).
+- Diagramas: [chords-db](https://github.com/tombatossals/chords-db) (MIT).
+- Fuentes: Permanent Marker (Apache 2.0) y Patrick Hand (OFL). Código con licencia [MIT](LICENSE).
